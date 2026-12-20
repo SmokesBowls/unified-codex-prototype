@@ -1,0 +1,45 @@
+{
+ "settings": {
+  "model": "qwen3:8b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "batch": 40,
+  "think": false,
+  "prompt_sha": "6cc85df27f62",
+  "vocabulary_sha": "f4e89f209c34",
+  "method": "context-qualifier-v1"
+ },
+ "processed": [
+  {
+   "chapter": "the_ragnarok/highland_giants",
+   "occurrences": 428,
+   "unclassified": 17,
+   "calls": 11,
+   "truncated_calls": 0,
+   "unparsed_lines": 17,
+   "direction": 88,
+   "context_physical": 358,
+   "movement": 106,
+   "position": 75,
+   "context_figurative": 1,
+   "departure": 30,
+   "containment": 52,
+   "time": 17,
+   "context_temporal": 20,
+   "other": 7,
+   "context_mental": 31,
+   "distance": 33,
+   "context_means": 1,
+   "orientation": 3,
+   "seconds": 167.4
+  }
+ ],
+ "resumed": [],
+ "failed": []
+}

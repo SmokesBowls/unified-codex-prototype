@@ -1,0 +1,5736 @@
+{
+ "basis": "environmental details stated in the text, chapter level; no ownership, placement or hierarchy",
+ "groups": {
+  "terrain": [
+   {
+    "line": 195,
+    "words": "obsidian floors",
+    "occ": [
+     "w4603occ3",
+     "w2230"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w4603occ3",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 219,
+    "words": "rock",
+    "occ": [
+     "w632occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w632occ3",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 446,
+    "words": "uneven floor",
+    "occ": [
+     "w7380",
+     "w3710occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7380",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 549,
+    "words": "barely disturbing the dust",
+    "occ": [
+     "w1249occ10",
+     "w7445",
+     "w20occ370",
+     "w2508occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1249occ10",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 654,
+    "words": "stone",
+    "occ": [
+     "w340occ22"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ22",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 700,
+    "words": "stone",
+    "occ": [
+     "w340occ27"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ27",
+    "categories": [
+     "terrain",
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 946,
+    "words": "Dust swirled",
+    "occ": [
+     "w2497occ2",
+     "w7799"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2497occ2",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1015,
+    "words": "funneled through passages",
+    "occ": [
+     "w7843",
+     "w35occ56",
+     "w2737occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7843",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1118,
+    "words": "bodies sprawled across stone",
+    "occ": [
+     "w316occ15",
+     "w1341occ4",
+     "w84occ20",
+     "w340occ38"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w316occ15",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "stone",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w340occ38"
+     }
+    ]
+   },
+   {
+    "line": 1250,
+    "words": "Bodies sprawled across stone",
+    "occ": [
+     "w1340occ2",
+     "w1341occ5",
+     "w84occ23",
+     "w340occ41"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1340occ2",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "stone",
+      "categories": [
+       "material",
+       "terrain"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w340occ41"
+     }
+    ]
+   }
+  ],
+  "water": [
+   {
+    "line": 444,
+    "words": "Moisture condensed on the ceiling and ran down in irregular streams, creating pools",
+    "occ": [
+     "w7371",
+     "w7372",
+     "w605occ22",
+     "w20occ303",
+     "w4928occ2",
+     "w24occ85",
+     "w1769",
+     "w402occ7",
+     "w19occ72",
+     "w7373",
+     "w528occ2",
+     "p26occ346",
+     "w588occ5",
+     "w232"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7371",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Moisture condensed on the ceiling and ran down in irregular streams",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7371"
+     },
+     {
+      "words": "Moisture condensed on the ceiling",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7371"
+     },
+     {
+      "words": "ran down in irregular streams",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w1769"
+     },
+     {
+      "words": "creating pools",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w588occ5"
+     },
+     {
+      "words": "pools",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w232"
+     }
+    ]
+   },
+   {
+    "line": 510,
+    "words": "quiet drip of water down weeping walls",
+    "occ": [
+     "w1783",
+     "w7417",
+     "w38occ145",
+     "w571occ2",
+     "w402occ9",
+     "w7063occ3",
+     "w1114occ10"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1783",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "quiet drip of water",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w1783"
+     },
+     {
+      "words": "weeping walls",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7063occ3"
+     }
+    ]
+   }
+  ],
+  "structure": [
+   {
+    "line": 29,
+    "words": "stone itself",
+    "occ": [
+     "w340occ2",
+     "w271occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "stone",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w340occ2"
+     }
+    ]
+   },
+   {
+    "line": 29,
+    "words": "floor",
+    "occ": [
+     "w3710"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3710",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 29,
+    "words": "chains",
+    "occ": [
+     "w427occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w427occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 37,
+    "words": "floor",
+    "occ": [
+     "w3710occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3710occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 37,
+    "words": "pale, newly-formed skin",
+    "occ": [
+     "w4951occ2",
+     "p26occ51",
+     "w1252",
+     "p189occ5",
+     "w419",
+     "w1045occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w4951occ2",
+    "categories": [
+     "structure",
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 37,
+    "words": "thick, ornate shackles",
+    "occ": [
+     "w6862occ2",
+     "p26occ48",
+     "w6897",
+     "w6842occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6862occ2",
+    "categories": [
+     "structure",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 51,
+    "words": "Towering figures stood in a semicircle along a raised platform overlooking the chamber",
+    "occ": [
+     "w6916",
+     "w6892occ2",
+     "w464",
+     "w19occ10",
+     "w27occ10",
+     "w1417",
+     "w430occ2",
+     "w27occ11",
+     "w2304",
+     "w2842",
+     "w2552",
+     "w20occ39",
+     "w2662occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6916",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "overlooking the chamber",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2552"
+     },
+     {
+      "words": "a raised platform",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w27occ11"
+     }
+    ]
+   },
+   {
+    "line": 53,
+    "words": "Their eyes—those terrible eyes—were like camera lenses, mechanical and precise, pupils that dilated and contracted independently as they scanned the chamber below",
+    "occ": [
+     "w293",
+     "w1180occ2",
+     "p9occ14",
+     "w407",
+     "w2697occ3",
+     "w1180occ3",
+     "p9occ15",
+     "w365occ6",
+     "w32occ2",
+     "w6925",
+     "w6926",
+     "p26occ71",
+     "w5604",
+     "w24occ13",
+     "w699",
+     "p26occ72",
+     "w1991",
+     "w60occ24",
+     "w6927",
+     "w24occ14",
+     "w6134",
+     "w5643",
+     "w52occ4",
+     "w139occ2",
+     "w6928",
+     "w20occ43",
+     "w2662occ6",
+     "w416"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w293",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 85,
+    "words": "field deployment",
+    "occ": [
+     "w125",
+     "w3080"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w125",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 95,
+    "words": "A massive door—scale suggesting it had been carved for beings far larger than the cowering forms chained to the floor—began to open with ponderous weight",
+    "occ": [
+     "w233occ6",
+     "w420",
+     "w6984",
+     "p9occ22",
+     "w2729",
+     "w4103",
+     "w281occ9",
+     "w98occ12",
+     "w244occ4",
+     "w443occ3",
+     "w324occ11",
+     "w325occ2",
+     "w2165occ2",
+     "w1452",
+     "w253",
+     "w20occ80",
+     "w6985",
+     "w456occ2",
+     "w6986",
+     "w71occ28",
+     "w20occ81",
+     "w3710occ4",
+     "p9occ23",
+     "w577occ2",
+     "w71occ29",
+     "w4455",
+     "w88occ12",
+     "w6863occ2",
+     "w343occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w233occ6",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 107,
+    "words": "The Reptilians moved among them with casual cruelty, using the butt-ends of their weapons to prod, to strike, to force compliance from those who couldn't or wouldn't move quickly enough",
+    "occ": [
+     "w10occ44",
+     "w3366occ2",
+     "w457occ3",
+     "w666occ2",
+     "w147occ10",
+     "w88occ16",
+     "w2341",
+     "w2342",
+     "p26occ124",
+     "w6093",
+     "w20occ92",
+     "w7011",
+     "p189occ10",
+     "w3474",
+     "w38occ56",
+     "w48occ19",
+     "w3042",
+     "w71occ32",
+     "w7012",
+     "p26occ125",
+     "w71occ33",
+     "w5019",
+     "p26occ126",
+     "w71occ34",
+     "w620occ2",
+     "w7013",
+     "w63occ11",
+     "w407occ3",
+     "w81occ3",
+     "w78occ5",
+     "p395occ4",
+     "w386occ6",
+     "w704occ6",
+     "p395occ5",
+     "w578",
+     "w4102occ2",
+     "w370occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ44",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 129,
+    "words": "the mines",
+    "occ": [
+     "w20occ105",
+     "w6830occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ105",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 155,
+    "words": "straight passages somehow bent without turning",
+    "occ": [
+     "w5819",
+     "w2737",
+     "w1595occ3",
+     "w1321",
+     "w356occ11",
+     "w1373"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w5819",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 155,
+    "words": "Angles refused to behave properly",
+    "occ": [
+     "w7072",
+     "w4369occ2",
+     "w71occ43",
+     "w2608",
+     "w655"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7072",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 155,
+    "words": "corners that should have been sharp blurred into curves",
+    "occ": [
+     "w7073",
+     "w60occ51",
+     "w818occ3",
+     "w243occ3",
+     "w244occ5",
+     "w4707occ3",
+     "w7074",
+     "w65occ8",
+     "w7075"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7073",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 157,
+    "words": "concentrated packets of information",
+    "occ": [
+     "w1362",
+     "w7078",
+     "w38occ68",
+     "w1799"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1362",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 157,
+    "words": "glowing symbols pulsed with alien meaning",
+    "occ": [
+     "w1837occ4",
+     "w6460occ4",
+     "w2167occ2",
+     "w88occ25",
+     "w3010occ4",
+     "w1131occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1837occ4",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 189,
+    "words": "The Anunnaki complex was vast beyond comprehension, a three-dimensional labyrinth that mocked conventional understanding of space and direction",
+    "occ": [
+     "w10occ69",
+     "w2976occ10",
+     "w1313occ2",
+     "w69occ19",
+     "w2181occ3",
+     "w378occ5",
+     "w2935occ2",
+     "p26occ187",
+     "w27occ24",
+     "w696",
+     "p189occ21",
+     "w95",
+     "w7104",
+     "w60occ63",
+     "w7105",
+     "w5174occ3",
+     "w638occ2",
+     "w38occ72",
+     "w190occ2",
+     "w24occ41",
+     "w2921"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ69",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "mocked conventional understanding of space and direction",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7105"
+     },
+     {
+      "words": "a three-dimensional labyrinth",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w27occ24"
+     },
+     {
+      "words": "three-dimensional labyrinth",
+      "categories": [
+       "shape_size",
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w696"
+     },
+     {
+      "words": "vast beyond comprehension",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2181occ3"
+     },
+     {
+      "words": "The Anunnaki complex",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w10occ69"
+     }
+    ]
+   },
+   {
+    "line": 189,
+    "words": "Passages",
+    "occ": [
+     "w7102"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7102",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 189,
+    "words": "Stairways",
+    "occ": [
+     "w7103"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7103",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 191,
+    "words": "the mining operation",
+    "occ": [
+     "w20occ135",
+     "w7046occ2",
+     "w3760occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ135",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 191,
+    "words": "adjacent corridors",
+    "occ": [
+     "w3254",
+     "w2206occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3254",
+    "categories": [
+     "structure",
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 195,
+    "words": "side passages",
+    "occ": [
+     "w2961",
+     "w2737occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2961",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 217,
+    "words": "mining operation",
+    "occ": [
+     "w7046occ3",
+     "w3760occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7046occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 217,
+    "words": "corridor",
+    "occ": [
+     "w7141"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7141",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 219,
+    "words": "tunnel mouths that dotted the cavern walls",
+    "occ": [
+     "w2838",
+     "w6995occ2",
+     "w60occ72",
+     "w2845",
+     "w20occ155",
+     "w7142occ2",
+     "w1114occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2838",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "tunnel mouths",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2838"
+     },
+     {
+      "words": "cavern walls",
+      "categories": [
+       "surroundings",
+       "terrain"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7142occ2"
+     }
+    ]
+   },
+   {
+    "line": 219,
+    "words": "narrow walkways",
+    "occ": [
+     "w7153",
+     "w7154"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7153",
+    "categories": [
+     "structure",
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 260,
+    "words": "cavern",
+    "occ": [
+     "w7142occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7142occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 365,
+    "words": "central viewing column",
+    "occ": [
+     "w2636",
+     "w408",
+     "w7062occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2636",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 365,
+    "words": "holographic data streamed past in cascading arrays",
+    "occ": [
+     "w7302",
+     "w1804occ2",
+     "w7303",
+     "w2282occ2",
+     "w19occ61",
+     "w5676",
+     "w4283"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7302",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 403,
+    "words": "dormitory section",
+    "occ": [
+     "w7353",
+     "w4200"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7353",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 409,
+    "words": "The observatory",
+    "occ": [
+     "w10occ148",
+     "w7297occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ148",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 442,
+    "words": "cold stone",
+    "occ": [
+     "w2268occ11",
+     "w340occ18"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2268occ11",
+    "categories": [
+     "structure",
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 456,
+    "words": "dormitory population",
+    "occ": [
+     "w7353occ5",
+     "w2713"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7353occ5",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 545,
+    "words": "opening in the cavern's ceiling",
+    "occ": [
+     "w2418",
+     "w19occ86",
+     "w20occ363",
+     "w7142occ5",
+     "p117occ42",
+     "w4928occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2418",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 591,
+    "words": "mining complex",
+    "occ": [
+     "w7046occ9",
+     "w1313occ10"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7046occ9",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 591,
+    "words": "spacecraft interior",
+    "occ": [
+     "w7437occ2",
+     "w2062"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7437occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 591,
+    "words": "viewscreens",
+    "occ": [
+     "w7495"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7495",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 621,
+    "words": "vessel",
+    "occ": [
+     "w2960occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2960occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 652,
+    "words": "elevated platforms",
+    "occ": [
+     "w4443occ2",
+     "w7470occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w4443occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 654,
+    "words": "Pickaxes",
+    "occ": [
+     "w7533"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7533",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 654,
+    "words": "Baskets",
+    "occ": [
+     "w7534"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7534",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 666,
+    "words": "The excavation chamber",
+    "occ": [
+     "w10occ217",
+     "w3551occ4",
+     "w2662occ20"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ217",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 700,
+    "words": "slave dormitory sections",
+    "occ": [
+     "w3274occ13",
+     "w7353occ8",
+     "w7583"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3274occ13",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 706,
+    "words": "their work station",
+    "occ": [
+     "w48occ87",
+     "w371occ9",
+     "w3255occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w48occ87",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 759,
+    "words": "The shackles around its wrists and ankles glowed with the same blue-white luminescence as those worn by every other being in the chamber",
+    "occ": [
+     "w10occ254",
+     "w6842occ7",
+     "w267occ16",
+     "w265occ29",
+     "w6906occ3",
+     "w24occ128",
+     "w6844occ5",
+     "w1722occ4",
+     "w88occ124",
+     "w20occ509",
+     "w1018occ8",
+     "w449occ4",
+     "p189occ75",
+     "w2131occ3",
+     "w7451occ2",
+     "w52occ47",
+     "w407occ11",
+     "w7185occ3",
+     "w618occ34",
+     "w1116occ11",
+     "w199occ20",
+     "w80occ19",
+     "w19occ116",
+     "w20occ510",
+     "w2662occ24"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ254",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "blue-white luminescence",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w449occ4"
+     },
+     {
+      "words": "shackles",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6842occ7"
+     }
+    ]
+   },
+   {
+    "line": 789,
+    "words": "chains",
+    "occ": [
+     "w427occ29"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w427occ29",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 789,
+    "words": "brands",
+    "occ": [
+     "w7568occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7568occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 878,
+    "words": "towering walls",
+    "occ": [
+     "w2174",
+     "w1114occ11"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2174",
+    "categories": [
+     "structure",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 878,
+    "words": "Guard towers",
+    "occ": [
+     "w7194occ2",
+     "w7706"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7194occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 878,
+    "words": "Crude barracks",
+    "occ": [
+     "w7704",
+     "w7705"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7704",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 880,
+    "words": "arranged by species and apparent capability",
+    "occ": [
+     "w1884",
+     "w618occ38",
+     "w1944occ5",
+     "w24occ147",
+     "w626occ3",
+     "w1971occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1884",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 890,
+    "words": "engines generating thrust",
+    "occ": [
+     "w7727occ2",
+     "w3243",
+     "w6867occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7727occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 894,
+    "words": "vessels",
+    "occ": [
+     "w2948occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2948occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 916,
+    "words": "She disappeared into the Pleiadian ship",
+    "occ": [
+     "w771",
+     "w1831occ3",
+     "w65occ38",
+     "w20occ617",
+     "w7421occ14",
+     "w7448occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w771",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 922,
+    "words": "the mines",
+    "occ": [
+     "w20occ623",
+     "w6830occ15"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ623",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 952,
+    "words": "the passages that led down into the mines",
+    "occ": [
+     "w20occ653",
+     "w2737occ4",
+     "w60occ235",
+     "w529occ2",
+     "w402occ14",
+     "w65occ40",
+     "w20occ654",
+     "w6830occ17"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ653",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "passages that led down into the mines",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2737occ4"
+     }
+    ]
+   },
+   {
+    "line": 974,
+    "words": "The passages",
+    "occ": [
+     "w10occ324",
+     "w2737occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ324",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1003,
+    "words": "dormitory's atmosphere",
+    "occ": [
+     "w7353occ14",
+     "p117occ93",
+     "w1244"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7353occ14",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1027,
+    "words": "elevated platforms",
+    "occ": [
+     "w4443occ3",
+     "w7470occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w4443occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1029,
+    "words": "Ramps extended from the largest Federation vessel",
+    "occ": [
+     "w7446occ3",
+     "w135occ4",
+     "w63occ69",
+     "w20occ713",
+     "w1422occ2",
+     "w7822occ7",
+     "w2960occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7446occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "extended from the largest Federation vessel",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w135occ4"
+     }
+    ]
+   },
+   {
+    "line": 1033,
+    "words": "perimeter that encompassed the entire assembly area",
+    "occ": [
+     "w3536occ3",
+     "w60occ261",
+     "w5129",
+     "w20occ716",
+     "w381",
+     "w185occ4",
+     "w4198"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3536occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1055,
+    "words": "their platforms",
+    "occ": [
+     "w48occ152",
+     "w7470occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w48occ152",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1061,
+    "words": "The commander returned to the massive vessel",
+    "occ": [
+     "w10occ364",
+     "w7859occ5",
+     "w272occ11",
+     "w71occ280",
+     "w20occ739",
+     "w420occ10",
+     "w2960occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ364",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1061,
+    "words": "The ramps retracted",
+    "occ": [
+     "w10occ365",
+     "w7888",
+     "w2366"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ365",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1136,
+    "words": "elevated observation posts",
+    "occ": [
+     "w4443occ4",
+     "w137occ7",
+     "w7926"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w4443occ4",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1148,
+    "words": "The dormitory was sealed",
+    "occ": [
+     "w10occ391",
+     "w7353occ18",
+     "w69occ105",
+     "w5138occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ391",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1148,
+    "words": "The chains prevented more than minimal movement",
+    "occ": [
+     "w10occ392",
+     "w427occ31",
+     "w3424",
+     "w359occ28",
+     "w253occ51",
+     "w3051",
+     "w1276occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ392",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "light_atmosphere": [
+   {
+    "line": 23,
+    "words": "scents of mineral dust, ancient rock, and something else—something organic and sour that would later be recognized as fear",
+    "occ": [
+     "w3309",
+     "w38occ8",
+     "w436",
+     "w2508",
+     "p26occ17",
+     "w821",
+     "w632",
+     "p26occ18",
+     "w24occ3",
+     "w128",
+     "w524",
+     "p9occ3",
+     "w128occ2",
+     "w1036",
+     "w24occ4",
+     "w6848",
+     "w60occ6",
+     "w704",
+     "w1485",
+     "w368",
+     "w935",
+     "w52",
+     "w1397"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3309",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "ancient rock",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w821"
+     },
+     {
+      "words": "mineral dust",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w436"
+     }
+    ]
+   },
+   {
+    "line": 23,
+    "words": "Air moved across exposed nerve endings",
+    "occ": [
+     "w6845",
+     "w457",
+     "w84",
+     "w2442",
+     "w6846",
+     "w6847"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6845",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Air",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6845"
+     }
+    ]
+   },
+   {
+    "line": 27,
+    "words": "The air itself felt heavy, thick, as though the chamber breathed with slow, ponderous rhythm",
+    "occ": [
+     "w10occ7",
+     "w1245occ2",
+     "w271",
+     "w1077",
+     "w4146",
+     "p26occ23",
+     "w6862",
+     "p26occ24",
+     "w52occ2",
+     "w247",
+     "w20occ12",
+     "w2662occ3",
+     "w481",
+     "w88occ5",
+     "w473",
+     "p26occ25",
+     "w6863",
+     "w2060"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ7",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 27,
+    "words": "Light trickled through cracks in a vast, vaulted ceiling impossibly far above—weak, filtered illumination that did nothing to soften the oppressive darkness of the chamber",
+    "occ": [
+     "w6849",
+     "w6850",
+     "w35occ4",
+     "w629",
+     "w19occ2",
+     "w27occ4",
+     "w2181",
+     "p26occ19",
+     "w6851",
+     "w4928",
+     "w3578",
+     "w2165",
+     "w1213",
+     "p9occ4",
+     "w6147",
+     "p26occ20",
+     "w6852",
+     "w5909",
+     "w60occ8",
+     "w695",
+     "w574",
+     "w71occ4",
+     "w5389",
+     "w20occ8",
+     "w6853",
+     "w1694",
+     "w38occ9",
+     "w20occ9",
+     "w2662occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6849",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "weak, filtered illumination",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6147"
+     },
+     {
+      "words": "vast, vaulted ceiling",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2181"
+     },
+     {
+      "words": "impossibly far above",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w3578"
+     },
+     {
+      "words": "oppressive darkness",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6853"
+     },
+     {
+      "words": "chamber",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2662occ2"
+     }
+    ]
+   },
+   {
+    "line": 29,
+    "words": "The walls mourned",
+    "occ": [
+     "w10occ8",
+     "w1114occ2",
+     "w6869"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ8",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 29,
+    "words": "faint thrumming",
+    "occ": [
+     "w1839",
+     "w6864"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1839",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 31,
+    "words": "hot, stale, tasting of copper and stone",
+    "occ": [
+     "w1168",
+     "p26occ35",
+     "w6886",
+     "p26occ36",
+     "w6887",
+     "w38occ14",
+     "w1386",
+     "w24occ5",
+     "w340occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1168",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 37,
+    "words": "cold, blue-white light",
+    "occ": [
+     "w2268occ5",
+     "p26occ50",
+     "w449",
+     "p189occ4",
+     "w2131",
+     "w1136"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2268occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 37,
+    "words": "harsh shadows",
+    "occ": [
+     "w6145",
+     "w2068"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6145",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 53,
+    "words": "golden skin that reflected the weak light in sharp, geometric patterns",
+    "occ": [
+     "w3008",
+     "w1045occ4",
+     "w60occ23",
+     "w1653",
+     "w20occ42",
+     "w6147occ2",
+     "w1136occ2",
+     "w19occ12",
+     "w4707",
+     "p26occ70",
+     "w1175",
+     "w97"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3008",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 59,
+    "words": "confusion, beneath the fear and the cold and the overwhelming strangeness of existence",
+    "occ": [
+     "w1489occ2",
+     "p26occ77",
+     "w341occ3",
+     "w20occ49",
+     "w1397occ2",
+     "w24occ16",
+     "w20occ50",
+     "w2268occ8",
+     "w24occ17",
+     "w20occ51",
+     "w1198",
+     "w6942",
+     "w38occ32",
+     "w377occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1489occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 77,
+    "words": "resonant tones that rippled through the chamber like physical force—not sound alone, but vibration that pressed against bone and tissue and the nascent consciousness struggling to orient itself",
+    "occ": [
+     "w1409",
+     "w6950",
+     "w60occ32",
+     "w87",
+     "w35occ9",
+     "w20occ61",
+     "w2662occ7",
+     "w32occ3",
+     "w192occ2",
+     "w620",
+     "p9occ17",
+     "w51occ5",
+     "w567occ2",
+     "w353",
+     "p26occ91",
+     "w55occ5",
+     "w1473",
+     "w60occ33",
+     "w952occ5",
+     "w197occ5",
+     "w1282",
+     "w24occ24",
+     "w3347",
+     "w24occ25",
+     "w20occ62",
+     "w824",
+     "w30occ3",
+     "w1468occ2",
+     "w71occ24",
+     "w6866occ2",
+     "w271occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1409",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 95,
+    "words": "Dust fell from ancient hinges. Light spilled in from the passage beyond, harsh and unforgiving after the chamber's gloom",
+    "occ": [
+     "w2497",
+     "w584",
+     "w63occ8",
+     "w821occ2",
+     "w6987",
+     "p7occ119",
+     "w6849occ2",
+     "w3612",
+     "w19occ16",
+     "w63occ9",
+     "w20occ82",
+     "w1718",
+     "w378occ3",
+     "p26occ107",
+     "w6145occ2",
+     "w24occ29",
+     "w6988",
+     "w2590",
+     "w20occ83",
+     "w2662occ10",
+     "p117occ4",
+     "w6989"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2497",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Light spilled in from the passage beyond, harsh and unforgiving after the chamber's gloom",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6849occ2"
+     }
+    ]
+   },
+   {
+    "line": 129,
+    "words": "voices resonating through stone",
+    "occ": [
+     "w2284",
+     "w1442occ2",
+     "w35occ14",
+     "w340occ8"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2284",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 151,
+    "words": "reflecting distorted images",
+    "occ": [
+     "w4307",
+     "w7053",
+     "w2334"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w4307",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 153,
+    "words": "echoed off the walls",
+    "occ": [
+     "w2236occ2",
+     "w4222",
+     "w20occ114",
+     "w1114occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2236occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 217,
+    "words": "harsh illumination provided by floating light-spheres that drifted through the air like captured stars",
+    "occ": [
+     "w6145occ4",
+     "w5909occ2",
+     "w887",
+     "w618occ9",
+     "w5223",
+     "w1136occ4",
+     "p189occ24",
+     "w7147",
+     "w60occ71",
+     "w2899",
+     "w35occ22",
+     "w20occ153",
+     "w1245occ5",
+     "w32occ11",
+     "w2748",
+     "w1133"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6145occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "floating light-spheres that drifted through the air like captured stars",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w5223"
+     },
+     {
+      "words": "harsh illumination",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6145occ4"
+     }
+    ]
+   },
+   {
+    "line": 219,
+    "words": "sound was overwhelming",
+    "occ": [
+     "w567occ5",
+     "w69occ24",
+     "w1198occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w567occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 260,
+    "words": "eternal half-light",
+    "occ": [
+     "w49",
+     "w1208",
+     "p189occ30",
+     "w1136occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w49",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 260,
+    "words": "no sun rose or set",
+    "occ": [
+     "w828occ14",
+     "w797",
+     "w422",
+     "w386occ15",
+     "w1696"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w828occ14",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 286,
+    "words": "violet energy crackling with frustrated hunger",
+    "occ": [
+     "w7233",
+     "w375occ5",
+     "w5605occ2",
+     "w88occ53",
+     "w5850",
+     "w5690"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7233",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 409,
+    "words": "hum of data streams",
+    "occ": [
+     "w4495occ2",
+     "w38occ127",
+     "w1804occ6",
+     "w528"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w4495occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "data streams",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w1804occ6"
+     }
+    ]
+   },
+   {
+    "line": 444,
+    "words": "did nothing to dispel the oppressive darkness",
+    "occ": [
+     "w695occ10",
+     "w574occ4",
+     "w71occ104",
+     "w7378",
+     "w20occ305",
+     "w6853occ2",
+     "w1694occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w695occ10",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "oppressive darkness",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6853occ2"
+     }
+    ]
+   },
+   {
+    "line": 444,
+    "words": "Bioluminescent fungi grew in patches along the floor, casting weak, blue-green light",
+    "occ": [
+     "w7375",
+     "w7376",
+     "w954occ2",
+     "w19occ73",
+     "w7377",
+     "w430occ5",
+     "w20occ304",
+     "w3710occ5",
+     "p26occ347",
+     "w798",
+     "w6147occ6",
+     "p26occ348",
+     "w449occ2",
+     "p189occ48",
+     "w1119",
+     "w1136occ10"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7375",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Bioluminescent fungi grew in patches along the floor",
+      "categories": [
+       "vegetation"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7375"
+     },
+     {
+      "words": "casting weak, blue-green light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w798"
+     },
+     {
+      "words": "weak, blue-green light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6147occ6"
+     },
+     {
+      "words": "Bioluminescent fungi",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7375"
+     }
+    ]
+   },
+   {
+    "line": 510,
+    "words": "dormitory fell silent",
+    "occ": [
+     "w7353occ7",
+     "w584occ3",
+     "w2944occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7353occ7",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 535,
+    "words": "eternal half-light of the mines",
+    "occ": [
+     "w49occ2",
+     "w1208occ2",
+     "p189occ53",
+     "w1136occ11",
+     "w38occ147",
+     "w20occ354",
+     "w6830occ8"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w49occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the mines",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w20occ354"
+     }
+    ]
+   },
+   {
+    "line": 543,
+    "words": "brilliant, blinding radiance that flooded the main excavation chamber from above",
+    "occ": [
+     "w7434",
+     "p26occ407",
+     "w4848",
+     "w1728",
+     "w60occ129",
+     "w1907occ2",
+     "w20occ360",
+     "w7435",
+     "w3551occ2",
+     "w2662occ17",
+     "w63occ28",
+     "w1213occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7434",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 543,
+    "words": "impossible brightness",
+    "occ": [
+     "w802occ4",
+     "w7436"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w802occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 621,
+    "words": "mechanical grace",
+    "occ": [
+     "w5604occ7",
+     "w778occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w5604occ7",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 621,
+    "words": "brilliant light fading",
+    "occ": [
+     "w7434occ2",
+     "w1136occ14",
+     "w1650occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7434occ2",
+    "categories": [
+     "light_atmosphere",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 623,
+    "words": "oppressive gloom",
+    "occ": [
+     "w6853occ3",
+     "w6989occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6853occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 652,
+    "words": "golden forms casting long shadows",
+    "occ": [
+     "w3008occ3",
+     "w456occ4",
+     "w798occ2",
+     "w2024occ7",
+     "w2068occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3008occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 678,
+    "words": "The Anunnaki's voice resonated through the chamber—not through air, but through stone and bone and the fundamental substrate of existence itself:",
+    "occ": [
+     "w10occ223",
+     "w2976occ51",
+     "p117occ58",
+     "w1472occ9",
+     "w1070occ2",
+     "w35occ47",
+     "w20occ449",
+     "w2662occ21",
+     "p9occ114",
+     "w51occ34",
+     "w35occ48",
+     "w1245occ12",
+     "p26occ490",
+     "w55occ31",
+     "w35occ49",
+     "w340occ25",
+     "w24occ114",
+     "w1282occ6",
+     "w24occ115",
+     "w20occ450",
+     "w755occ3",
+     "w6973occ2",
+     "w38occ181",
+     "w377occ3",
+     "w271occ15",
+     "p4occ69"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ223",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 710,
+    "words": "darkness of the lower tunnels",
+    "occ": [
+     "w1694occ9",
+     "w38occ191",
+     "w20occ481",
+     "w194occ3",
+     "w4893"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1694occ9",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "lower tunnels",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w194occ3"
+     }
+    ]
+   },
+   {
+    "line": 874,
+    "words": "Twin suns that blazed with light so intense",
+    "occ": [
+     "w7701",
+     "w3136",
+     "w60occ207",
+     "w7083occ4",
+     "w88occ139",
+     "w1136occ16",
+     "w559occ9",
+     "w5236"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7701",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "blazed with light so intense",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7083occ4"
+     },
+     {
+      "words": "Twin suns",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7701"
+     }
+    ]
+   },
+   {
+    "line": 876,
+    "words": "open air",
+    "occ": [
+     "w4455occ5",
+     "w1245occ13"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w4455occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 876,
+    "words": "squinting against illumination that felt like physical assault",
+    "occ": [
+     "w7703",
+     "w197occ28",
+     "w5909occ5",
+     "w60occ210",
+     "w1077occ24",
+     "w32occ35",
+     "w192occ10",
+     "w1268occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7703",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "illumination that felt like physical assault",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w5909occ5"
+     }
+    ]
+   },
+   {
+    "line": 878,
+    "words": "harsh sunlight",
+    "occ": [
+     "w6145occ5",
+     "w1400"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6145occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 892,
+    "words": "The sky darkened",
+    "occ": [
+     "w10occ297",
+     "w445",
+     "w7537occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ297",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 892,
+    "words": "suns' glare",
+    "occ": [
+     "w3136occ3",
+     "p763occ14",
+     "w7728"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3136occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 892,
+    "words": "shadow fell across the field",
+    "occ": [
+     "w799occ2",
+     "w584occ6",
+     "w84occ14",
+     "w20occ598",
+     "w125occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w799occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 946,
+    "words": "painting the field in orange and crimson",
+    "occ": [
+     "w1614",
+     "w20occ645",
+     "w125occ9",
+     "w19occ149",
+     "w1616",
+     "w24occ163",
+     "w7797"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1614",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 946,
+    "words": "twin suns began their descent",
+    "occ": [
+     "w7719occ3",
+     "w3136occ5",
+     "w577occ9",
+     "w48occ129",
+     "w1682"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7719occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 952,
+    "words": "darkness and the dust",
+    "occ": [
+     "w1694occ12",
+     "w24occ165",
+     "w20occ657",
+     "w2508occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1694occ12",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the dust",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w20occ657"
+     }
+    ]
+   },
+   {
+    "line": 952,
+    "words": "the darkness",
+    "occ": [
+     "w20occ656",
+     "w1694occ12"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ656",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 974,
+    "words": "Darkness replaced the twin suns' harsh glare",
+    "occ": [
+     "w2920",
+     "w7144occ2",
+     "w20occ674",
+     "w7719occ4",
+     "w3136occ6",
+     "p763occ17",
+     "w6145occ6",
+     "w7728occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2920",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Darkness",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2920"
+     }
+    ]
+   },
+   {
+    "line": 974,
+    "words": "oppressive weight",
+    "occ": [
+     "w6853occ4",
+     "w343occ12"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6853occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1015,
+    "words": "tide of flesh",
+    "occ": [
+     "w2739",
+     "w38occ258",
+     "w790occ9"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2739",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1017,
+    "words": "twin suns hung lower",
+    "occ": [
+     "w7719occ5",
+     "w3136occ7",
+     "w1364occ5",
+     "w194occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7719occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1017,
+    "words": "casting long shadows",
+    "occ": [
+     "w798occ3",
+     "w2024occ12",
+     "w2068occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w798occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1017,
+    "words": "under different sky",
+    "occ": [
+     "w976occ5",
+     "w390occ12",
+     "w445occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w976occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1019,
+    "words": "The sky was dark",
+    "occ": [
+     "w10occ345",
+     "w445occ4",
+     "w69occ91",
+     "w1698occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ345",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1021,
+    "words": "blocking out significant portions of visible sky",
+    "occ": [
+     "w2910",
+     "w725occ7",
+     "w876",
+     "w4043",
+     "w38occ261",
+     "w1552occ4",
+     "w445occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2910",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1023,
+    "words": "darkening sky",
+    "occ": [
+     "w5733occ2",
+     "w445occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w5733occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1063,
+    "words": "The field fell quiet",
+    "occ": [
+     "w10occ368",
+     "w125occ17",
+     "w584occ8",
+     "w1783occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ368",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1063,
+    "words": "painting everything in shades of blood and copper",
+    "occ": [
+     "w1614occ2",
+     "w649occ5",
+     "w19occ166",
+     "w1615",
+     "w38occ273",
+     "w3611occ6",
+     "w24occ188",
+     "w1386occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1614occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1063,
+    "words": "twin suns began their final descent",
+    "occ": [
+     "w7719occ6",
+     "w3136occ8",
+     "w577occ10",
+     "w48occ153",
+     "w1046occ3",
+     "w1682occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7719occ6",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1085,
+    "words": "larger, stranger, more complex",
+    "occ": [
+     "w1452occ5",
+     "p26occ804",
+     "w7057occ2",
+     "p26occ805",
+     "w359occ27",
+     "w1313occ14"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1452occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1118,
+    "words": "The bioluminescent fungi pulsed with their steady, indifferent rhythm, casting just enough light to make the darkness visible without dispelling it",
+    "occ": [
+     "w10occ381",
+     "w1720occ2",
+     "w7376occ3",
+     "w2167occ5",
+     "w88occ193",
+     "w48occ162",
+     "w348occ5",
+     "p26occ818",
+     "w5262",
+     "w2060occ8",
+     "p26occ819",
+     "w798occ4",
+     "w1079occ16",
+     "w370occ9",
+     "w1136occ19",
+     "w71occ288",
+     "w2355occ8",
+     "w20occ782",
+     "w1694occ13",
+     "w1552occ6",
+     "w356occ33",
+     "w7917",
+     "w281occ101"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ381",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "bioluminescent fungi",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w1720occ2"
+     }
+    ]
+   },
+   {
+    "line": 1118,
+    "words": "Night fell—or what passed for night in a place where time had become meaningless",
+    "occ": [
+     "w7360occ9",
+     "w584occ9",
+     "p9occ193",
+     "w386occ47",
+     "w205occ30",
+     "w664occ11",
+     "w324occ85",
+     "w1683occ6",
+     "w19occ168",
+     "w27occ119",
+     "w2711occ11",
+     "w29occ30",
+     "w328occ26",
+     "w98occ152",
+     "w363occ10",
+     "w2374occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7360occ9",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1138,
+    "words": "fungi's dim light",
+    "occ": [
+     "w7376occ4",
+     "p117occ110",
+     "w2901occ5",
+     "w1136occ20"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7376occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1144,
+    "words": "shimmer",
+    "occ": [
+     "w1237occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1237occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1250,
+    "words": "The bioluminescent fungi pulsed their steady rhythm",
+    "occ": [
+     "w10occ419",
+     "w1720occ3",
+     "w7376occ6",
+     "w2167occ7",
+     "w48occ203",
+     "w348occ7",
+     "w2060occ9"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ419",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "The bioluminescent fungi",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w10occ419"
+     }
+    ]
+   }
+  ],
+  "surroundings": [
+   {
+    "line": 27,
+    "words": "walls sweating the accumulated moisture of millennia",
+    "occ": [
+     "w1114",
+     "w6861",
+     "w20occ11",
+     "w2043",
+     "w3950",
+     "w38occ11",
+     "w491"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1114",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 878,
+    "words": "perimeter",
+    "occ": [
+     "w3536"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3536",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 882,
+    "words": "other slaves shifted with anxious energy born of uncertainty",
+    "occ": [
+     "w199occ23",
+     "w3584occ32",
+     "w1572occ10",
+     "w88occ142",
+     "w7715",
+     "w375occ9",
+     "w3468occ3",
+     "w38occ226",
+     "w1101occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w199occ23",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 946,
+    "words": "contrails across the darkening sky",
+    "occ": [
+     "w7800",
+     "w84occ18",
+     "w20occ648",
+     "w5733",
+     "w445occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7800",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "darkening sky",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w5733"
+     }
+    ]
+   }
+  ],
+  "material": [
+   {
+    "line": 19,
+    "words": "cold",
+    "occ": [
+     "w2268occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2268occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 23,
+    "words": "shackles",
+    "occ": [
+     "w6842"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6842",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 27,
+    "words": "The space was carved from blackened stone that glistened with condensation",
+    "occ": [
+     "w10occ6",
+     "w190",
+     "w69occ2",
+     "w443",
+     "w63occ2",
+     "w6858",
+     "w340",
+     "w60occ9",
+     "w6859",
+     "w88occ4",
+     "w6860"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ6",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "blackened stone",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6858"
+     },
+     {
+      "words": "condensation",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6860"
+     }
+    ]
+   },
+   {
+    "line": 29,
+    "words": "the stone",
+    "occ": [
+     "w20occ14",
+     "w340occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ14",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 37,
+    "words": "polished metal",
+    "occ": [
+     "w2731",
+     "w6899"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2731",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 39,
+    "words": "cellular structure",
+    "occ": [
+     "w6908",
+     "w1594"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6908",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 47,
+    "words": "the cold stone",
+    "occ": [
+     "w20occ36",
+     "w2268occ6",
+     "w340occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ36",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 63,
+    "words": "the cold",
+    "occ": [
+     "w20occ53",
+     "w2268occ9"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ53",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 93,
+    "words": "the darkness",
+    "occ": [
+     "w20occ77",
+     "w1694occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ77",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 151,
+    "words": "polished to mirror-smoothness",
+    "occ": [
+     "w2731occ2",
+     "w71occ40",
+     "w4582",
+     "p189occ19",
+     "w7052"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2731occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 151,
+    "words": "carved from obsidian",
+    "occ": [
+     "w443occ4",
+     "w63occ13",
+     "w4603occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w443occ4",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 157,
+    "words": "the walls",
+    "occ": [
+     "w20occ118",
+     "w1114occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ118",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 193,
+    "words": "flesh and rock had begun to merge",
+    "occ": [
+     "w790occ4",
+     "w24occ44",
+     "w632occ2",
+     "w98occ23",
+     "w434",
+     "w71occ55",
+     "w5867"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w790occ4",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 219,
+    "words": "crude tools",
+    "occ": [
+     "w614",
+     "w2862occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w614",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 221,
+    "words": "The air",
+    "occ": [
+     "w10occ79",
+     "w1245occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ79",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 260,
+    "words": "stone",
+    "occ": [
+     "w340occ15"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ15",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 268,
+    "words": "stone",
+    "occ": [
+     "w340occ16"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ16",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 310,
+    "words": "stone",
+    "occ": [
+     "w340occ17"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ17",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 361,
+    "words": "The walls were transparent—not glass or any physical material, but solidified perception that showed whatever the observers wished to see",
+    "occ": [
+     "w10occ129",
+     "w1114occ6",
+     "w365occ19",
+     "w7298",
+     "p9occ74",
+     "w51occ23",
+     "w1227occ2",
+     "w386occ17",
+     "w254occ2",
+     "w192occ7",
+     "w2725",
+     "p26occ317",
+     "w55occ17",
+     "w1210",
+     "w3112",
+     "w60occ97",
+     "w5518occ3",
+     "w1836",
+     "w20occ252",
+     "w7299",
+     "w3717",
+     "w71occ85",
+     "w1118"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ129",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "The walls were transparent—not glass or any physical material, but solidified perception",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w10occ129"
+     }
+    ]
+   },
+   {
+    "line": 367,
+    "words": "crystal walls",
+    "occ": [
+     "w1113occ2",
+     "w1114occ7"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1113occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 409,
+    "words": "crystalline resonance of walls",
+    "occ": [
+     "w36occ2",
+     "w496occ2",
+     "w38occ128",
+     "w1114occ8"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w36occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 417,
+    "words": "darkness",
+    "occ": [
+     "w1694occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1694occ5",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 444,
+    "words": "carved from the same black stone",
+    "occ": [
+     "w443occ6",
+     "w63occ24",
+     "w20occ299",
+     "w1018occ3",
+     "w2923occ2",
+     "w340occ19"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w443occ6",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "black stone",
+      "categories": [
+       "structure",
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2923occ2"
+     }
+    ]
+   },
+   {
+    "line": 444,
+    "words": "comprised the rest of the complex",
+    "occ": [
+     "w7369",
+     "w20occ300",
+     "w3791occ2",
+     "w38occ133",
+     "w20occ301",
+     "w1313occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7369",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 486,
+    "words": "stone",
+    "occ": [
+     "w340occ20"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ20",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 561,
+    "words": "stone",
+    "occ": [
+     "w340occ21"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ21",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 666,
+    "words": "the Gruuliths",
+    "occ": [
+     "w20occ437",
+     "w7040occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ437",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 688,
+    "words": "the Reptilian's wrists",
+    "occ": [
+     "w20occ455",
+     "w3095occ25",
+     "p117occ60",
+     "w6906occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ455",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 690,
+    "words": "stone",
+    "occ": [
+     "w340occ26"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ26",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 722,
+    "words": "stone",
+    "occ": [
+     "w340occ29"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ29",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 759,
+    "words": "Its scaled body trembled—not from cold, though the dormitory was frigid, but from shock that hadn't diminished in the hours since its enslavement",
+    "occ": [
+     "w1403occ6",
+     "w3786occ6",
+     "w565occ9",
+     "w2115occ3",
+     "p9occ124",
+     "w51occ43",
+     "w63occ44",
+     "w2268occ15",
+     "p26occ541",
+     "w247occ18",
+     "w20occ507",
+     "w7353occ11",
+     "w69occ58",
+     "w7618",
+     "p26occ542",
+     "w55occ34",
+     "w63occ45",
+     "w482occ3",
+     "w60occ183",
+     "w98occ93",
+     "p395occ33",
+     "w2161",
+     "w19occ115",
+     "w20occ508",
+     "w1693occ2",
+     "w140occ5",
+     "w265occ28",
+     "w7607occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1403occ6",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "frigid",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7618"
+     }
+    ]
+   },
+   {
+    "line": 779,
+    "words": "the stone floor",
+    "occ": [
+     "w20occ529",
+     "w340occ31",
+     "w3710occ7"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ529",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 789,
+    "words": "stone floor",
+    "occ": [
+     "w340occ32",
+     "w3710occ8"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ32",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 805,
+    "words": "stone floor",
+    "occ": [
+     "w340occ33",
+     "w3710occ9"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ33",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 837,
+    "words": "stone",
+    "occ": [
+     "w340occ34"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ34",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 849,
+    "words": "darkness",
+    "occ": [
+     "w1694occ10"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1694occ10",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 849,
+    "words": "Pleiadian crystal",
+    "occ": [
+     "w7421occ11",
+     "w1113occ8"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7421occ11",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 900,
+    "words": "dusty ground",
+    "occ": [
+     "w7738",
+     "w196occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7738",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 930,
+    "words": "The twin suns",
+    "occ": [
+     "w10occ308",
+     "w7719occ2",
+     "w3136occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ308",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 954,
+    "words": "the Pleiadian crystal",
+    "occ": [
+     "w20occ660",
+     "w7421occ15",
+     "w1113occ9"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ660",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 974,
+    "words": "stone",
+    "occ": [
+     "w340occ35"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ35",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 1011,
+    "words": "stone",
+    "occ": [
+     "w340occ36"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w340occ36",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 1021,
+    "words": "atmosphere",
+    "occ": [
+     "w1244occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1244occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 1063,
+    "words": "The twin suns",
+    "occ": [
+     "w10occ367",
+     "w7719occ6",
+     "w3136occ8"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ367",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 1130,
+    "words": "the dormitory's gloom",
+    "occ": [
+     "w20occ794",
+     "w7353occ16",
+     "p117occ108",
+     "w6989occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ794",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 1194,
+    "words": "the stone",
+    "occ": [
+     "w20occ824",
+     "w340occ39"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ824",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 1240,
+    "words": "the darkness",
+    "occ": [
+     "w20occ854",
+     "w1694occ16"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ854",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   }
+  ],
+  "appearance": [
+   {
+    "line": 23,
+    "words": "Stone pressed against naked skin",
+    "occ": [
+     "w2395",
+     "w952occ2",
+     "w197",
+     "w6840",
+     "w1045"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2395",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Stone",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2395"
+     }
+    ]
+   },
+   {
+    "line": 27,
+    "words": "Motes of dust danced in the pale beams, swirling with hypnotic slowness",
+    "occ": [
+     "w6854",
+     "w38occ10",
+     "w2508occ2",
+     "w5920",
+     "w19occ3",
+     "w20occ10",
+     "w4951",
+     "w6855",
+     "p26occ21",
+     "w6856",
+     "w88occ3",
+     "w6857",
+     "w3574"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6854",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Motes of dust danced",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6854"
+     },
+     {
+      "words": "hypnotic slowness",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w6857"
+     },
+     {
+      "words": "pale beams",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w4951"
+     }
+    ]
+   },
+   {
+    "line": 37,
+    "words": "glowing symbols",
+    "occ": [
+     "w1837",
+     "w6460"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1837",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 95,
+    "words": "The grinding sound of stone on stone reverberated through the chamber",
+    "occ": [
+     "w10occ42",
+     "w966occ3",
+     "w567occ3",
+     "w38occ48",
+     "w340occ5",
+     "w605occ2",
+     "w340occ6",
+     "w6983",
+     "w35occ13",
+     "w20occ79",
+     "w2662occ9"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ42",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 141,
+    "words": "obsidian corridors",
+    "occ": [
+     "w4603",
+     "w2206"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w4603",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 193,
+    "words": "skin had taken on the appearance and texture of the stone they mined",
+    "occ": [
+     "w1045occ6",
+     "w98occ22",
+     "w2694occ2",
+     "w605occ8",
+     "w20occ136",
+     "w1507",
+     "w24occ43",
+     "w1510",
+     "w38occ75",
+     "w20occ137",
+     "w340occ10",
+     "w139occ13",
+     "w7111"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1045occ6",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 217,
+    "words": "vast cavern that stole breath and replaced it with despair",
+    "occ": [
+     "w2181occ4",
+     "w7142",
+     "w60occ69",
+     "w7143",
+     "w2163",
+     "w24occ50",
+     "w7144",
+     "w281occ21",
+     "w88occ40",
+     "w3675occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2181occ4",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "stole breath and replaced it with despair",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7143"
+     },
+     {
+      "words": "vast cavern",
+      "categories": [
+       "surroundings",
+       "shape_size"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2181occ4"
+     }
+    ]
+   },
+   {
+    "line": 217,
+    "words": "vision of methodical hell",
+    "occ": [
+     "w2717",
+     "w38occ83",
+     "w4664",
+     "w7145"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2717",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 219,
+    "words": "Thousands of slaves worked the excavation",
+    "occ": [
+     "w7148",
+     "w38occ85",
+     "w3584occ5",
+     "w765",
+     "w20occ154",
+     "w3551"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7148",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 403,
+    "words": "darkness",
+    "occ": [
+     "w1694occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1694occ4",
+    "categories": [
+     "appearance",
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 444,
+    "words": "the walls wept",
+    "occ": [
+     "w20occ302",
+     "w1114occ9",
+     "w7370"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w20occ302",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "walls wept",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w1114occ9"
+     }
+    ]
+   },
+   {
+    "line": 446,
+    "words": "stared at the ceiling",
+    "occ": [
+     "w5892occ2",
+     "w220occ11",
+     "w20occ307",
+     "w4928occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w5892occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 482,
+    "words": "weeping ceiling",
+    "occ": [
+     "w7063occ2",
+     "w4928occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7063occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 549,
+    "words": "cleared landing platform",
+    "occ": [
+     "w448",
+     "w1251",
+     "w2842occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w448",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 666,
+    "words": "fell silent",
+    "occ": [
+     "w584occ5",
+     "w2944occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w584occ5",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 874,
+    "words": "slaves who had known only darkness wept from the pain of exposure",
+    "occ": [
+     "w3584occ30",
+     "w81occ35",
+     "w98occ119",
+     "w2772occ9",
+     "w507occ13",
+     "w1694occ11",
+     "w7370occ2",
+     "w63occ50",
+     "w20occ584",
+     "w1199occ5",
+     "w38occ221",
+     "w1853"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3584occ30",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 894,
+    "words": "sleek where efficiency demanded it, ostentatious where reputation required display",
+    "occ": [
+     "w514occ3",
+     "w29occ25",
+     "w3121occ7",
+     "w3316",
+     "w281occ89",
+     "p26occ640",
+     "w7732",
+     "w29occ26",
+     "w7733",
+     "w376occ6",
+     "w5595occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w514occ3",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1118,
+    "words": "The dormitory settled into its fitful approximation of rest",
+    "occ": [
+     "w10occ380",
+     "w7353occ15",
+     "w668occ7",
+     "w65occ46",
+     "w265occ41",
+     "w7685occ2",
+     "w7916",
+     "w38occ279",
+     "w3791occ5"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ380",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1250,
+    "words": "The dormitory returned to its fitful approximation of silence",
+    "occ": [
+     "w10occ418",
+     "w7353occ19",
+     "w272occ13",
+     "w71occ328",
+     "w265occ55",
+     "w7685occ3",
+     "w7916occ2",
+     "w38occ303",
+     "w665occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ418",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "shape_size": [
+   {
+    "line": 141,
+    "words": "shifting geometry",
+    "occ": [
+     "w173",
+     "w34"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w173",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 155,
+    "words": "expand again without transition",
+    "occ": [
+     "w5537",
+     "w239",
+     "w356occ10",
+     "w1063occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w5537",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 155,
+    "words": "Dimensions shifted",
+    "occ": [
+     "w7067",
+     "w1572"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7067",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 155,
+    "words": "ceilings that had towered impossibly high",
+    "occ": [
+     "w7068",
+     "w60occ50",
+     "w98occ14",
+     "w7069",
+     "w3578occ2",
+     "w2758occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7068",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 155,
+    "words": "press down to barely twice the height of the Reptilian guards",
+    "occ": [
+     "w7070",
+     "w402occ3",
+     "w71occ42",
+     "w1249occ6",
+     "w7071",
+     "w20occ116",
+     "w2390",
+     "w38occ67",
+     "w20occ117",
+     "w3095occ6",
+     "w3476"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7070",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 195,
+    "words": "confined spaces",
+    "occ": [
+     "w7120",
+     "w21"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7120",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 217,
+    "words": "tier upon tier of excavated stone descending into depths that disappeared into darkness",
+    "occ": [
+     "w7146",
+     "w2814",
+     "w7146occ2",
+     "w38occ84",
+     "w2782",
+     "w340occ12",
+     "w2966",
+     "w65occ11",
+     "w1088occ2",
+     "w60occ70",
+     "w1831",
+     "w65occ12",
+     "w1694occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7146",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "depths that disappeared into darkness",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w1088occ2"
+     },
+     {
+      "words": "descending into depths",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2966"
+     },
+     {
+      "words": "excavated stone",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2782"
+     },
+     {
+      "words": "darkness",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w1694occ3"
+     }
+    ]
+   },
+   {
+    "line": 219,
+    "words": "massive baskets of ore",
+    "occ": [
+     "w420occ3",
+     "w7151",
+     "w38occ86",
+     "w7152"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w420occ3",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 444,
+    "words": "a vast chamber",
+    "occ": [
+     "w27occ61",
+     "w2181occ5",
+     "w2662occ15"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w27occ61",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "vast chamber",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2181occ5"
+     }
+    ]
+   },
+   {
+    "line": 666,
+    "words": "Thousands of slaves",
+    "occ": [
+     "w7148occ5",
+     "w38occ175",
+     "w3584occ20"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7148occ5",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 878,
+    "words": "The field was massive",
+    "occ": [
+     "w10occ294",
+     "w125occ3",
+     "w69occ75",
+     "w420occ8"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ294",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 878,
+    "words": "massive—kilometers of packed earth",
+    "occ": [
+     "w420occ8",
+     "p9occ149",
+     "w3165",
+     "w38occ222",
+     "w2248",
+     "w1717"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w420occ8",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "kilometers of packed earth",
+      "categories": [
+       "terrain",
+       "shape_size"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w3165"
+     },
+     {
+      "words": "packed earth",
+      "categories": [
+       "terrain",
+       "material"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w2248"
+     }
+    ]
+   },
+   {
+    "line": 880,
+    "words": "rough formations",
+    "occ": [
+     "w1334",
+     "w1389"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1334",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 882,
+    "words": "grouping of several hundred humans",
+    "occ": [
+     "w7714",
+     "w38occ225",
+     "w1265",
+     "w297",
+     "w2618occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7714",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 890,
+    "words": "Massive engines",
+    "occ": [
+     "w455occ2",
+     "w7727occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w455occ2",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 894,
+    "words": "Dozens of ships",
+    "occ": [
+     "w3575occ4",
+     "w38occ228",
+     "w7730"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w3575occ4",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 896,
+    "words": "a row of ships that stretched beyond sight",
+    "occ": [
+     "w27occ109",
+     "w7024occ3",
+     "w38occ229",
+     "w7730occ3",
+     "w60occ217",
+     "w1020occ3",
+     "w378occ19",
+     "w6049"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w27occ109",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 944,
+    "words": "The field continued to empty",
+    "occ": [
+     "w10occ316",
+     "w125occ8",
+     "w659occ10",
+     "w71occ236",
+     "w6677"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ316",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1015,
+    "words": "designed for hundreds",
+    "occ": [
+     "w754occ10",
+     "w324occ79",
+     "w713occ7"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w754occ10",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1029,
+    "words": "The ramp itself was wider than many of the trader ships had been in their entirety",
+    "occ": [
+     "w10occ351",
+     "w7851",
+     "w271occ17",
+     "w69occ95",
+     "w7852",
+     "w253occ45",
+     "w2086occ3",
+     "w38occ268",
+     "w20occ714",
+     "w7798occ2",
+     "w7730occ9",
+     "w98occ143",
+     "w244occ45",
+     "w19occ159",
+     "w48occ146",
+     "w7853"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ351",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1029,
+    "words": "a craft so massive it seemed impossible that atmosphere could support its weight",
+    "occ": [
+     "w27occ115",
+     "w734occ3",
+     "w559occ13",
+     "w420occ9",
+     "w281occ97",
+     "w780occ14",
+     "w802occ8",
+     "w60occ255",
+     "w1244occ3",
+     "w78occ39",
+     "w2349",
+     "w265occ40",
+     "w343occ14"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w27occ115",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "spatial": [
+   {
+    "line": 35,
+    "words": "scattered across the vast chamber floor",
+    "occ": [
+     "w783",
+     "w84occ3",
+     "w20occ24",
+     "w2181occ2",
+     "w2662occ4",
+     "w3710occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w783",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 55,
+    "words": "nowhere to hide. Nowhere to run. The chains saw to that.",
+    "occ": [
+     "w6064",
+     "w71occ19",
+     "w6937occ2",
+     "p7occ70",
+     "w6940",
+     "w71occ20",
+     "w1490",
+     "p7occ71",
+     "w10occ23",
+     "w427occ5",
+     "w412",
+     "w71occ21",
+     "w60occ25",
+     "p7occ72"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6064",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 81,
+    "words": "The mines are incomplete. The extraction schedule has fallen behind acceptable parameters.",
+    "occ": [
+     "w10occ33",
+     "w6830occ2",
+     "w119",
+     "w3836",
+     "p123occ2",
+     "w10occ34",
+     "w3026",
+     "w3731",
+     "w126",
+     "w1374",
+     "w2506",
+     "w3166",
+     "w756",
+     "p123occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ33",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 83,
+    "words": "Their telekinetic capabilities register below expected baseline.",
+    "occ": [
+     "w293occ2",
+     "w6961",
+     "w1740",
+     "w873",
+     "w416occ2",
+     "w1771",
+     "w4440",
+     "p123occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w293occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 107,
+    "words": "Around the chamber, the Nameless Ones struggled to their feet",
+    "occ": [
+     "w1207",
+     "w20occ88",
+     "w2662occ12",
+     "p26occ121",
+     "w20occ89",
+     "w6821occ17",
+     "w6824occ5",
+     "w1405occ2",
+     "w71occ31",
+     "w48occ18",
+     "w342"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1207",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 123,
+    "words": "high on the observation platform",
+    "occ": [
+     "w2758",
+     "w605occ5",
+     "w20occ100",
+     "w137",
+     "w2842occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2758",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the observation platform",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w20occ100"
+     }
+    ]
+   },
+   {
+    "line": 183,
+    "words": "scattered through the column",
+    "occ": [
+     "w783occ2",
+     "w35occ19",
+     "w20occ130",
+     "w7062occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w783occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 189,
+    "words": "intersected at angles",
+    "occ": [
+     "w1947",
+     "w220occ5",
+     "w2651"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1947",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 189,
+    "words": "descended through levels",
+    "occ": [
+     "w2155",
+     "w35occ20",
+     "w4055"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2155",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 189,
+    "words": "led down, then up, then somehow both simultaneously",
+    "occ": [
+     "w529",
+     "w402occ4",
+     "p26occ185",
+     "w235occ2",
+     "w1006occ3",
+     "p26occ186",
+     "w235occ3",
+     "w1595occ4",
+     "w689occ2",
+     "w251"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w529",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 191,
+    "words": "Other slaves passed them in",
+    "occ": [
+     "w1412",
+     "w3584occ3",
+     "w664occ3",
+     "w147occ18",
+     "w19occ35"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1412",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 217,
+    "words": "opened into a vast cavern",
+    "occ": [
+     "w1407occ3",
+     "w65occ10",
+     "w27occ26",
+     "w2181occ4",
+     "w7142"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1407occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 361,
+    "words": "The crystalline observatory existed in a space that wasn't quite part of the mining complex, wasn't quite separate from it",
+    "occ": [
+     "w10occ128",
+     "w36",
+     "w7297",
+     "w18occ3",
+     "w19occ59",
+     "w27occ50",
+     "w190occ4",
+     "w60occ96",
+     "w69occ32",
+     "p395occ20",
+     "w1190occ3",
+     "w1825",
+     "w38occ115",
+     "w20occ249",
+     "w7046occ6",
+     "w1313occ3",
+     "p26occ315",
+     "w69occ33",
+     "p395occ21",
+     "w1190occ4",
+     "w1241occ2",
+     "w63occ21",
+     "w281occ31"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ128",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "existed in a space that wasn't quite part of the mining complex",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w18occ3"
+     }
+    ]
+   },
+   {
+    "line": 361,
+    "words": "Dimensions folded strangely around the chamber, creating a pocket of reality where the Anunnaki could observe their operations without being truly present within them",
+    "occ": [
+     "w7067occ2",
+     "w6890occ3",
+     "w2659",
+     "w267occ6",
+     "w20occ250",
+     "w2662occ14",
+     "p26occ316",
+     "w588occ4",
+     "w27occ51",
+     "w6139",
+     "w38occ116",
+     "w62occ3",
+     "w29occ12",
+     "w20occ251",
+     "w2976occ18",
+     "w78occ17",
+     "w736",
+     "w48occ47",
+     "w2993",
+     "w356occ18",
+     "w80occ11",
+     "w730occ3",
+     "w681occ2",
+     "w258occ3",
+     "w147occ25"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w7067occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 371,
+    "words": "through corridors",
+    "occ": [
+     "w35occ36",
+     "w2206occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w35occ36",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 411,
+    "words": "far below",
+    "occ": [
+     "w2165occ5",
+     "w416occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2165occ5",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 474,
+    "words": "deep below the dormitory",
+    "occ": [
+     "w494occ4",
+     "w416occ5",
+     "w20occ325",
+     "w7353occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w494occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "dormitory",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w7353occ6"
+     }
+    ]
+   },
+   {
+    "line": 474,
+    "words": "deeper than the mines",
+    "occ": [
+     "w847occ5",
+     "w253occ11",
+     "w20occ326",
+     "w6830occ7"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w847occ5",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 474,
+    "words": "deeper than the complex itself",
+    "occ": [
+     "w847occ6",
+     "w253occ12",
+     "w20occ327",
+     "w1313occ5",
+     "w271occ11"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w847occ6",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 476,
+    "words": "in the deep places",
+    "occ": [
+     "w19occ79",
+     "w20occ328",
+     "w494occ5",
+     "w951occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w19occ79",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 591,
+    "words": "from orbit",
+    "occ": [
+     "w63occ37",
+     "w266"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w63occ37",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 621,
+    "words": "through the opening",
+    "occ": [
+     "w35occ45",
+     "w20occ411",
+     "w2418occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w35occ45",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 652,
+    "words": "across the excavation chamber",
+    "occ": [
+     "w84occ11",
+     "w20occ424",
+     "w3551occ3",
+     "w2662occ19"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w84occ11",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "excavation chamber",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w3551occ3"
+     }
+    ]
+   },
+   {
+    "line": 676,
+    "words": "descended from the platform",
+    "occ": [
+     "w2155occ3",
+     "w63occ40",
+     "w20occ445",
+     "w2842occ10"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2155occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the platform",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w20occ445"
+     }
+    ]
+   },
+   {
+    "line": 759,
+    "words": "The fallen Reptilian sat alone in the far corner of the chamber, as far from the other slaves as the limited space allowed",
+    "occ": [
+     "w10occ253",
+     "w1374occ7",
+     "w3095occ36",
+     "w1741",
+     "w353occ11",
+     "w19occ114",
+     "w20occ503",
+     "w2165occ9",
+     "w7617",
+     "w38occ199",
+     "w20occ504",
+     "w2662occ23",
+     "p26occ540",
+     "w52occ45",
+     "w2165occ10",
+     "w63occ43",
+     "w20occ505",
+     "w199occ19",
+     "w3584occ24",
+     "w52occ46",
+     "w20occ506",
+     "w3402occ2",
+     "w190occ8",
+     "w280occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ253",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 880,
+    "words": "across the field",
+    "occ": [
+     "w84occ13",
+     "w20occ590",
+     "w125occ4"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w84occ13",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 896,
+    "words": "across the field's northern section",
+    "occ": [
+     "w84occ15",
+     "w20occ600",
+     "w125occ6",
+     "p117occ81",
+     "w958",
+     "w4200occ3"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w84occ15",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "field's northern section",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_nameless_one/the_first_spark#w125occ6"
+     }
+    ]
+   },
+   {
+    "line": 944,
+    "words": "lift off",
+    "occ": [
+     "w2391",
+     "w4222occ7"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2391",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 950,
+    "words": "Around the field",
+    "occ": [
+     "w1207occ7",
+     "w20occ651",
+     "w125occ10"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w1207occ7",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1017,
+    "words": "onto the field",
+    "occ": [
+     "w503occ6",
+     "w20occ702",
+     "w125occ11"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w503occ6",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1027,
+    "words": "overlooking the field",
+    "occ": [
+     "w2552occ2",
+     "w20occ711",
+     "w125occ13"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w2552occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1033,
+    "words": "across the field",
+    "occ": [
+     "w84occ19",
+     "w20occ715",
+     "w125occ14"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w84occ19",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1061,
+    "words": "The ships remained in position overhead",
+    "occ": [
+     "w10occ366",
+     "w7730occ10",
+     "w286occ16",
+     "w19occ165",
+     "w274occ10",
+     "w6038"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w10occ366",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1085,
+    "words": "overhead",
+    "occ": [
+     "w6038occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w6038occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1144,
+    "words": "between sleeping forms",
+    "occ": [
+     "w22occ20",
+     "w1125occ3",
+     "w456occ6"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w22occ20",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1248,
+    "words": "beneath the mines",
+    "occ": [
+     "w341occ8",
+     "w20occ862",
+     "w6830occ22"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w341occ8",
+    "categories": [
+     "spatial",
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 1248,
+    "words": "these tunnels",
+    "occ": [
+     "w511occ6",
+     "w4893occ2"
+    ],
+    "ref": "the_nameless_one/the_first_spark#w511occ6",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ]
+ },
+ "counts": {
+  "description_copies": 383,
+  "unique_spans": 346,
+  "entries": 271,
+  "nested": 75,
+  "by_category": {
+   "terrain": 10,
+   "water": 2,
+   "structure": 68,
+   "light_atmosphere": 63,
+   "surroundings": 4,
+   "material": 47,
+   "appearance": 19,
+   "shape_size": 21,
+   "spatial": 37
+  }
+ },
+ "chapter": "the_nameless_one/the_first_spark",
+ "chapter_number": "024",
+ "source": {
+  "path": "book_05_the_nameless_one/024_the_first_spark.md",
+  "sha256": "40968861ef6d535744aa5bed0abfe7d8ea783228390bb601c413f49fbe227037"
+ },
+ "inputs": {
+  "descriptions_sha256": "30010112164f9a911240ced21f4f6d16e652b91dcaf60330dfbe2038afb52c25",
+  "locations_sha256": "a9904b8ecdce83864fa8b509f8d12d628c2c92cbb8222363e783eebbda328b1c"
+ }
+}

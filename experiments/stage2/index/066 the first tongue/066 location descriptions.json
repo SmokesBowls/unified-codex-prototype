@@ -1,0 +1,4677 @@
+{
+ "chapter": "blood_and_legacy/the_first_tongue",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w2635occ2",
+   "surface": "Ironspire",
+   "types": [
+    "region",
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    8,
+    30,
+    50,
+    52,
+    68
+   ],
+   "context_lines": [
+    6,
+    8,
+    10,
+    28,
+    30,
+    32,
+    48,
+    50,
+    52,
+    54,
+    66,
+    68,
+    70
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "appearance",
+     "words": "city that seemed to defy the natural limitations of human engineering and ambition",
+     "occ": [
+      "w2632",
+      "w60",
+      "w780",
+      "w71occ2",
+      "w4530",
+      "w20occ2",
+      "w1888",
+      "w6003",
+      "w38",
+      "w5447",
+      "w2716",
+      "w24",
+      "w12506"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2632"
+    },
+    {
+     "line": 8,
+     "aspect": "appearance",
+     "words": "Ironspire thrust itself upward from the plains",
+     "occ": [
+      "w2635occ3",
+      "w6867",
+      "w271",
+      "w1135",
+      "w63occ2",
+      "w20occ6",
+      "w11349"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2635occ3"
+    },
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "impressive facades",
+     "occ": [
+      "w3382",
+      "w17951"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w3382"
+    },
+    {
+     "line": 10,
+     "aspect": "structure",
+     "words": "central spires",
+     "occ": [
+      "w2636",
+      "w2586"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2636"
+    },
+    {
+     "line": 30,
+     "aspect": "structure",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2635occ4"
+    },
+    {
+     "line": 52,
+     "aspect": "structure",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ6"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2635occ6"
+    },
+    {
+     "line": 52,
+     "aspect": "structure",
+     "words": "library",
+     "occ": [
+      "w262"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w262"
+    },
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "Grand Library",
+     "occ": [
+      "w4896",
+      "w8886occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w4896"
+    },
+    {
+     "line": 68,
+     "aspect": "spatial",
+     "words": "central district",
+     "occ": [
+      "w2636occ2",
+      "w17986"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2636occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 8,
+     "aspect": "structure",
+     "words": "gleaming towers"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 1227,
+    "generated_tokens": 99,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w11361",
+   "surface": "Sundrift",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    8,
+    316
+   ],
+   "context_lines": [
+    6,
+    8,
+    10,
+    314,
+    316,
+    318
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the city"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2635occ2"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the landscape around it",
+     "occ": [
+      "w20occ3",
+      "w782",
+      "w267",
+      "w281"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ3"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "hillside",
+     "occ": [
+      "w14726"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w14726"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "valley",
+     "occ": [
+      "w2643"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2643"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the plains",
+     "occ": [
+      "w20occ6",
+      "w11349"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ6"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 745,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w14726",
+   "surface": "hillside",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "hillside and valley",
+     "occ": [
+      "w14726",
+      "w24occ3",
+      "w2643"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w14726"
+    },
+    {
+     "line": 8,
+     "aspect": "structure",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2635occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "Sundrift",
+     "occ": [
+      "w11361"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w11361"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w2643",
+   "surface": "valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "hillside",
+     "occ": [
+      "w14726"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w14726"
+    },
+    {
+     "line": 8,
+     "aspect": "spatial",
+     "words": "valley",
+     "occ": [
+      "w2643"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2643"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "Sundrift",
+     "occ": [
+      "w11361"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w11361"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 535,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w11349",
+   "surface": "plains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "plains",
+     "occ": [
+      "w11349"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w11349"
+    },
+    {
+     "line": 8,
+     "aspect": "structure",
+     "words": "city",
+     "occ": [
+      "w2632"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2632"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "dawn",
+     "occ": [
+      "w1674"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1674"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 8,
+     "aspect": "structure",
+     "words": "towers"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "Sundrift",
+     "occ": [
+      "w11361"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w11361"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 535,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ10",
+   "surface": "the city",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10,
+    22,
+    44,
+    48,
+    72,
+    182
+   ],
+   "context_lines": [
+    8,
+    10,
+    12,
+    20,
+    22,
+    24,
+    42,
+    44,
+    46,
+    48,
+    50,
+    70,
+    72,
+    74,
+    180,
+    182,
+    184
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "appearance",
+     "words": "a city that seemed to defy the natural limitations of human engineering and ambition",
+     "occ": [
+      "w27",
+      "w2632",
+      "w60",
+      "w780",
+      "w71occ2",
+      "w4530",
+      "w20occ2",
+      "w1888",
+      "w6003",
+      "w38",
+      "w5447",
+      "w2716",
+      "w24",
+      "w12506"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w27"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "plains",
+     "occ": [
+      "w11349"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w11349"
+    },
+    {
+     "line": 8,
+     "aspect": "surroundings",
+     "words": "Sundrift",
+     "occ": [
+      "w11361"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w11361"
+    },
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "impressive facades and gleaming towers",
+     "occ": [
+      "w3382",
+      "w17951",
+      "w24occ4",
+      "w7564",
+      "w7706"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w3382"
+    },
+    {
+     "line": 10,
+     "aspect": "structure",
+     "words": "central spires",
+     "occ": [
+      "w2636",
+      "w2586"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2636"
+    },
+    {
+     "line": 20,
+     "aspect": "shape_size",
+     "words": "towers stretched toward the sky",
+     "occ": [
+      "w7706occ2",
+      "w1020",
+      "w174occ2",
+      "w20occ17",
+      "w445"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w7706occ2"
+    },
+    {
+     "line": 20,
+     "aspect": "material",
+     "words": "metals and alloys",
+     "occ": [
+      "w10009",
+      "w24occ6",
+      "w17959"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10009"
+    },
+    {
+     "line": 22,
+     "aspect": "appearance",
+     "words": "impressive facade",
+     "occ": [
+      "w3382occ2",
+      "w17960"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w3382occ2"
+    },
+    {
+     "line": 22,
+     "aspect": "structure",
+     "words": "geometric precision of its construction",
+     "occ": [
+      "w1175",
+      "w153occ3",
+      "w38occ10",
+      "w265occ3",
+      "w2668"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1175"
+    },
+    {
+     "line": 24,
+     "aspect": "structure",
+     "words": "architectural innovations",
+     "occ": [
+      "w9104",
+      "w17962"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w9104"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "tension in the air",
+     "occ": [
+      "w967",
+      "w19occ8",
+      "w20occ48",
+      "w1245"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w967"
+    },
+    {
+     "line": 48,
+     "aspect": "spatial",
+     "words": "safer districts",
+     "occ": [
+      "w4201",
+      "w17971"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w4201"
+    },
+    {
+     "line": 50,
+     "aspect": "structure",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ5"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2635occ5"
+    },
+    {
+     "line": 72,
+     "aspect": "appearance",
+     "words": "advanced architecture and impressive scale",
+     "occ": [
+      "w3036",
+      "w1186occ2",
+      "w24occ33",
+      "w3382occ6",
+      "w2729"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w3036"
+    },
+    {
+     "line": 72,
+     "aspect": "structure",
+     "words": "energy-siphoning infrastructure",
+     "occ": [
+      "w375occ4",
+      "p189occ11",
+      "w17043occ2",
+      "w59"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w375occ4"
+    },
+    {
+     "line": 74,
+     "aspect": "structure",
+     "words": "accessible knowledge\" displays",
+     "occ": [
+      "w2775",
+      "w270occ7",
+      "p107occ18",
+      "w12948"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2775"
+    },
+    {
+     "line": 74,
+     "aspect": "structure",
+     "words": "Restricted sections",
+     "occ": [
+      "w17992",
+      "w7583"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w17992"
+    },
+    {
+     "line": 180,
+     "aspect": "structure",
+     "words": "chamber",
+     "occ": [
+      "w2662"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2662"
+    },
+    {
+     "line": 180,
+     "aspect": "surroundings",
+     "words": "artifacts and documents",
+     "occ": [
+      "w9177occ3",
+      "w24occ99",
+      "w18043occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w9177occ3"
+    },
+    {
+     "line": 182,
+     "aspect": "spatial",
+     "words": "around the city",
+     "occ": [
+      "w267occ3",
+      "w20occ173",
+      "w2632occ15"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w267occ3"
+    },
+    {
+     "line": 184,
+     "aspect": "structure",
+     "words": "impressive achievements of current civilization",
+     "occ": [
+      "w3382occ9",
+      "w6242occ4",
+      "w38occ142",
+      "w580occ4",
+      "w709occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w3382occ9"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 5.1,
+    "truncated": false,
+    "prompt_tokens": 1366,
+    "generated_tokens": 213,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w2636",
+   "surface": "central spires",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "structure",
+     "words": "impressive facades and gleaming towers",
+     "occ": [
+      "w3382",
+      "w17951",
+      "w24occ4",
+      "w7564",
+      "w7706"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w3382"
+    },
+    {
+     "line": 10,
+     "aspect": "structure",
+     "words": "central spires",
+     "occ": [
+      "w2636",
+      "w2586"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2636"
+    },
+    {
+     "line": 8,
+     "aspect": "structure",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2635occ2"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "plains",
+     "occ": [
+      "w11349"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w11349"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "dawn",
+     "occ": [
+      "w1674"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1674"
+    },
+    {
+     "line": 8,
+     "aspect": "surroundings",
+     "words": "hillside and valley",
+     "occ": [
+      "w14726",
+      "w24occ3",
+      "w2643"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w14726"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 10,
+     "aspect": "new place",
+     "words": "Sundrift"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 551,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w1950occ4",
+   "surface": "fragments",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    186
+   ],
+   "context_lines": [
+    184,
+    186,
+    188
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 186,
+     "aspect": "material",
+     "words": "tablets and fragments",
+     "occ": [
+      "w9500occ3",
+      "w24occ105",
+      "w1950occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w9500occ3"
+    },
+    {
+     "line": 186,
+     "aspect": "shape_size",
+     "words": "whose age and origins challenged conventional understanding of human civilizational development",
+     "occ": [
+      "w131occ5",
+      "w2859",
+      "w24occ106",
+      "w4101occ4",
+      "w2864occ8",
+      "w5174occ8",
+      "w638occ25",
+      "w38occ146",
+      "w5447occ10",
+      "w6343",
+      "w2794occ5"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w131occ5"
+    },
+    {
+     "line": 186,
+     "aspect": "structure",
+     "words": "construction and preservation evidence of knowledge and capabilities that transcended current achievement",
+     "occ": [
+      "w2668occ6",
+      "w24occ107",
+      "w4387occ5",
+      "w5434occ5",
+      "w38occ147",
+      "w270occ26",
+      "w24occ108",
+      "w1740occ7",
+      "w60occ150",
+      "w1658occ13",
+      "w580occ5",
+      "w6530occ6"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2668occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w1116occ2",
+   "surface": "every street",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    12,
+    14,
+    16
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 14,
+     "aspect": "structure",
+     "words": "every street",
+     "occ": [
+      "w1116occ2",
+      "w11637"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1116occ2"
+    },
+    {
+     "line": 14,
+     "aspect": "spatial",
+     "words": "every street",
+     "occ": [
+      "w1116occ2",
+      "w11637"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1116occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w1116occ3",
+   "surface": "every intersection",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    12,
+    14,
+    16
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 14,
+     "aspect": "structure",
+     "words": "every intersection a checkpoint",
+     "occ": [
+      "w1116occ3",
+      "w2358",
+      "w27occ5",
+      "w17956"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1116occ3"
+    },
+    {
+     "line": 14,
+     "aspect": "spatial",
+     "words": "every intersection a checkpoint",
+     "occ": [
+      "w1116occ3",
+      "w2358",
+      "w27occ5",
+      "w17956"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1116occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w14716",
+   "surface": "Falcon Ridge",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    16,
+    34
+   ],
+   "context_lines": [
+    14,
+    16,
+    18,
+    32,
+    34,
+    36
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 732,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w1403",
+   "surface": "Its towers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    20
+   ],
+   "context_lines": [
+    18,
+    20,
+    22
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 20,
+     "aspect": "appearance",
+     "words": "stretched toward the sky",
+     "occ": [
+      "w1020",
+      "w174occ2",
+      "w20occ17",
+      "w445"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1020"
+    },
+    {
+     "line": 20,
+     "aspect": "material",
+     "words": "surfaces gleaming with metals and alloys",
+     "occ": [
+      "w1380",
+      "w7564occ2",
+      "w88occ7",
+      "w10009",
+      "w24occ6",
+      "w17959"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1380"
+    },
+    {
+     "line": 22,
+     "aspect": "structure",
+     "words": "geometric precision of its construction",
+     "occ": [
+      "w1175",
+      "w153occ3",
+      "w38occ10",
+      "w265occ3",
+      "w2668"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1175"
+    },
+    {
+     "line": 22,
+     "aspect": "surroundings",
+     "words": "apparent reality",
+     "occ": [
+      "w626",
+      "w62"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w626"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 477,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ22",
+   "surface": "the final hill",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    24
+   ],
+   "context_lines": [
+    22,
+    24,
+    26
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 24,
+     "aspect": "spatial",
+     "words": "crested the final hill",
+     "occ": [
+      "w4617",
+      "w20occ22",
+      "w1046",
+      "w13659"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w4617"
+    },
+    {
+     "line": 24,
+     "aspect": "spatial",
+     "words": "offered an unobstructed view of the metropolis spread before them",
+     "occ": [
+      "w2255",
+      "w1138",
+      "w9905",
+      "w7682",
+      "w38occ13",
+      "w20occ23",
+      "w17949occ2",
+      "w440",
+      "w326",
+      "w147occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2255"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 578,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ23",
+   "surface": "the metropolis",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    24
+   ],
+   "context_lines": [
+    22,
+    24,
+    26
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 22,
+     "aspect": "structure",
+     "words": "geometric precision of its construction",
+     "occ": [
+      "w1175",
+      "w153occ3",
+      "w38occ10",
+      "w265occ3",
+      "w2668"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1175"
+    },
+    {
+     "line": 22,
+     "aspect": "structure",
+     "words": "sacred architecture",
+     "occ": [
+      "w2875",
+      "w1186"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2875"
+    },
+    {
+     "line": 22,
+     "aspect": "structure",
+     "words": "structural mechanics",
+     "occ": [
+      "w2653",
+      "w134"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2653"
+    },
+    {
+     "line": 22,
+     "aspect": "structure",
+     "words": "urban planning",
+     "occ": [
+      "w17961",
+      "w2768"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w17961"
+    },
+    {
+     "line": 24,
+     "aspect": "spatial",
+     "words": "spread before them",
+     "occ": [
+      "w440",
+      "w326",
+      "w147occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w440"
+    },
+    {
+     "line": 24,
+     "aspect": "structure",
+     "words": "architectural innovations",
+     "occ": [
+      "w9104",
+      "w17962"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w9104"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 578,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ42",
+   "surface": "the outer defenses",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    38
+   ],
+   "context_lines": [
+    36,
+    38,
+    40
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 38,
+     "aspect": "structure",
+     "words": "formal checkpoints",
+     "occ": [
+      "w2980",
+      "w17967"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2980"
+    },
+    {
+     "line": 38,
+     "aspect": "structure",
+     "words": "outer defenses",
+     "occ": [
+      "w12468",
+      "w3707"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w12468"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "buildings",
+     "occ": [
+      "w9890"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w9890"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 38,
+     "aspect": "new place",
+     "words": "the city proper",
+     "occ": [
+      "w20occ43",
+      "w2632occ6",
+      "w273"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ43"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 574,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ43",
+   "surface": "the city proper",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    38
+   ],
+   "context_lines": [
+    36,
+    38,
+    40
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "terrain",
+     "words": "streets",
+     "occ": [
+      "w14768"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w14768"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "buildings",
+     "occ": [
+      "w9890"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w9890"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 38,
+     "aspect": "spatial",
+     "words": "inside the outer defenses and formal checkpoints"
+    },
+    {
+     "line": 40,
+     "aspect": "spatial",
+     "words": "lining those streets"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 38,
+     "aspect": "new place",
+     "words": "the outer defenses",
+     "occ": [
+      "w20occ42",
+      "w12468",
+      "w3707"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ42"
+    },
+    {
+     "line": 38,
+     "aspect": "new place",
+     "words": "formal checkpoints",
+     "occ": [
+      "w2980",
+      "w17967"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2980"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 574,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w10occ10",
+   "surface": "The streets",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    40
+   ],
+   "context_lines": [
+    38,
+    40,
+    42
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "shape_size",
+     "words": "patterns that seemed designed to channel and focus energies",
+     "occ": [
+      "w97occ3",
+      "w60occ36",
+      "w780occ4",
+      "w754occ2",
+      "w71occ24",
+      "w3502",
+      "w24occ19",
+      "w2564",
+      "w6055"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w97occ3"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "The buildings that lined those streets",
+     "occ": [
+      "w10occ11",
+      "w9890",
+      "w60occ38",
+      "w3183",
+      "w407occ2",
+      "w14768occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ11"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "construction techniques that incorporated understanding of harmonic resonance and geometric relationships",
+     "occ": [
+      "w2668occ2",
+      "w488",
+      "w60occ39",
+      "w2226occ2",
+      "w638occ5",
+      "w38occ35",
+      "w112",
+      "w496",
+      "w24occ20",
+      "w1175occ2",
+      "w707occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2668occ2"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "tension in the air",
+     "occ": [
+      "w967",
+      "w19occ8",
+      "w20occ48",
+      "w1245"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w967"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 557,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w10occ11",
+   "surface": "The buildings",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    40
+   ],
+   "context_lines": [
+    38,
+    40,
+    42
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "The buildings that lined those streets",
+     "occ": [
+      "w10occ11",
+      "w9890",
+      "w60occ38",
+      "w3183",
+      "w407occ2",
+      "w14768occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ11"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "construction techniques that incorporated understanding of harmonic resonance and geometric relationships that transcended simple architectural knowledge",
+     "occ": [
+      "w2668occ2",
+      "w488",
+      "w60occ39",
+      "w2226occ2",
+      "w638occ5",
+      "w38occ35",
+      "w112",
+      "w496",
+      "w24occ20",
+      "w1175occ2",
+      "w707occ2",
+      "w60occ40",
+      "w1658occ3",
+      "w985occ4",
+      "w9104occ2",
+      "w270occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2668occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 557,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w407occ3",
+   "surface": "those streets",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    42
+   ],
+   "context_lines": [
+    40,
+    42,
+    44
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "The buildings that lined those streets",
+     "occ": [
+      "w10occ11",
+      "w9890",
+      "w60occ38",
+      "w3183",
+      "w407occ2",
+      "w14768occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ11"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "construction techniques that incorporated understanding of harmonic resonance and geometric relationships",
+     "occ": [
+      "w2668occ2",
+      "w488",
+      "w60occ39",
+      "w2226occ2",
+      "w638occ5",
+      "w38occ35",
+      "w112",
+      "w496",
+      "w24occ20",
+      "w1175occ2",
+      "w707occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2668occ2"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "tension in the air",
+     "occ": [
+      "w967",
+      "w19occ8",
+      "w20occ48",
+      "w1245"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w967"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "secrets maintained through careful discipline",
+     "occ": [
+      "w4027",
+      "w47",
+      "w35occ5",
+      "w1580",
+      "w7224"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w4027"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "knowledge that was preserved by some while being systematically hidden from others",
+     "occ": [
+      "w270occ3",
+      "w60occ43",
+      "w69occ7",
+      "w4390",
+      "w618occ3",
+      "w544",
+      "w312",
+      "w80",
+      "w4878",
+      "w2715",
+      "w63occ4",
+      "w114"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w270occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 533,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ54",
+   "surface": "the safer districts",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    48
+   ],
+   "context_lines": [
+    46,
+    48,
+    50
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 48,
+     "aspect": "new place",
+     "words": "Ironspire"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 504,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ58",
+   "surface": "the library",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    52,
+    82,
+    140,
+    320,
+    322,
+    326,
+    396,
+    398
+   ],
+   "context_lines": [
+    50,
+    52,
+    54,
+    80,
+    82,
+    84,
+    138,
+    140,
+    142,
+    318,
+    320,
+    322,
+    324,
+    326,
+    328,
+    394,
+    396,
+    398,
+    400
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 82,
+     "aspect": "structure",
+     "words": "the library's main entrance",
+     "occ": [
+      "w20occ82",
+      "w262occ5",
+      "p117occ19",
+      "w7435",
+      "w3573"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ82"
+    },
+    {
+     "line": 82,
+     "aspect": "spatial",
+     "words": "on the broad steps that led to the library",
+     "occ": [
+      "w605occ5",
+      "w20occ81",
+      "w12056",
+      "w1401",
+      "w60occ67",
+      "w529",
+      "w71occ45",
+      "w20occ82",
+      "w262occ5"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w605occ5"
+    },
+    {
+     "line": 320,
+     "aspect": "structure",
+     "words": "the main level of the library",
+     "occ": [
+      "w20occ319",
+      "w7435occ4",
+      "w399occ4",
+      "w38occ244",
+      "w20occ320",
+      "w262occ19"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ319"
+    },
+    {
+     "line": 322,
+     "aspect": "light_atmosphere",
+     "words": "the library's lighting",
+     "occ": [
+      "w20occ324",
+      "w262occ20",
+      "p117occ68",
+      "w9109occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ324"
+    },
+    {
+     "line": 326,
+     "aspect": "structure",
+     "words": "the library's stones",
+     "occ": [
+      "w20occ326",
+      "w262occ21",
+      "p117occ71",
+      "w1886"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ326"
+    },
+    {
+     "line": 394,
+     "aspect": "structure",
+     "words": "the library's entrance",
+     "occ": [
+      "w20occ367",
+      "w262occ23",
+      "p117occ92",
+      "w3573occ3"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ367"
+    },
+    {
+     "line": 396,
+     "aspect": "structure",
+     "words": "the library",
+     "occ": [
+      "w20occ370",
+      "w262occ24"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ370"
+    },
+    {
+     "line": 398,
+     "aspect": "light_atmosphere",
+     "words": "the normal quiet of the library environment",
+     "occ": [
+      "w20occ371",
+      "w5638occ23",
+      "w1783occ2",
+      "w38occ296",
+      "w20occ372",
+      "w262occ25",
+      "w5874occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ371"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 52,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ6"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2635occ6"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 1505,
+    "generated_tokens": 111,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ62",
+   "surface": "the capital",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    52
+   ],
+   "context_lines": [
+    50,
+    52,
+    54
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 52,
+     "aspect": "new place",
+     "words": "the capital",
+     "occ": [
+      "w20occ62",
+      "w17977"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ62"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 594,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w10occ13",
+   "surface": "The library doors",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    60
+   ],
+   "context_lines": [
+    58,
+    60,
+    62
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 60,
+     "aspect": "light_atmosphere",
+     "words": "7Hz vibration",
+     "occ": [
+      "w17982",
+      "w1473"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w17982"
+    },
+    {
+     "line": 60,
+     "aspect": "structure",
+     "words": "The library doors",
+     "occ": [
+      "w10occ13",
+      "w262occ2",
+      "w10242"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ13"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ70",
+   "surface": "the city streets",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    68
+   ],
+   "context_lines": [
+    66,
+    68,
+    70
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "the Grand Library that dominated the central district",
+     "occ": [
+      "w20occ71",
+      "w4896",
+      "w8886occ2",
+      "w60occ60",
+      "w2585",
+      "w20occ72",
+      "w2636occ2",
+      "w17986"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ71"
+    },
+    {
+     "line": 68,
+     "aspect": "surroundings",
+     "words": "the city streets",
+     "occ": [
+      "w20occ70",
+      "w2632occ10",
+      "w14768occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ70"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 530,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ71",
+   "surface": "the Grand Library",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    68
+   ],
+   "context_lines": [
+    66,
+    68,
+    70
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "the Grand Library",
+     "occ": [
+      "w20occ71",
+      "w4896",
+      "w8886occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ71"
+    },
+    {
+     "line": 68,
+     "aspect": "shape_size",
+     "words": "dominated the central district",
+     "occ": [
+      "w2585",
+      "w20occ72",
+      "w2636occ2",
+      "w17986"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2585"
+    },
+    {
+     "line": 68,
+     "aspect": "surroundings",
+     "words": "city streets",
+     "occ": [
+      "w2632occ10",
+      "w14768occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2632occ10"
+    },
+    {
+     "line": 68,
+     "aspect": "spatial",
+     "words": "toward the Grand Library",
+     "occ": [
+      "w174occ4",
+      "w20occ71",
+      "w4896",
+      "w8886occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w174occ4"
+    },
+    {
+     "line": 68,
+     "aspect": "surroundings",
+     "words": "central district",
+     "occ": [
+      "w2636occ2",
+      "w17986"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2636occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 530,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ72",
+   "surface": "the central district",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    68
+   ],
+   "context_lines": [
+    66,
+    68,
+    70
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "the Grand Library",
+     "occ": [
+      "w20occ71",
+      "w4896",
+      "w8886occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ71"
+    },
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "a temple",
+     "occ": [
+      "w27occ14",
+      "w9070"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w27occ14"
+    },
+    {
+     "line": 68,
+     "aspect": "spatial",
+     "words": "dominated the central district",
+     "occ": [
+      "w2585",
+      "w20occ72",
+      "w2636occ2",
+      "w17986"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2585"
+    },
+    {
+     "line": 68,
+     "aspect": "surroundings",
+     "words": "city streets",
+     "occ": [
+      "w2632occ10",
+      "w14768occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2632occ10"
+    },
+    {
+     "line": 68,
+     "aspect": "spatial",
+     "words": "toward the Grand Library",
+     "occ": [
+      "w174occ4",
+      "w20occ71",
+      "w4896",
+      "w8886occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w174occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 530,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w10occ15",
+   "surface": "The Grand Library",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    72
+   ],
+   "context_lines": [
+    70,
+    72,
+    74
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 72,
+     "aspect": "structure",
+     "words": "The Grand Library itself was a structure",
+     "occ": [
+      "w10occ15",
+      "w4896occ2",
+      "w8886occ4",
+      "w271occ2",
+      "w69occ10",
+      "w27occ17",
+      "w1594"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ15"
+    },
+    {
+     "line": 72,
+     "aspect": "appearance",
+     "words": "Its outer appearance suggested nothing more exotic than advanced architecture and impressive scale",
+     "occ": [
+      "w1403occ2",
+      "w12468occ2",
+      "w1507",
+      "w1562occ4",
+      "w574occ3",
+      "w359occ4",
+      "w10516",
+      "w253occ5",
+      "w3036",
+      "w1186occ2",
+      "w24occ33",
+      "w3382occ6",
+      "w2729"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1403occ2"
+    },
+    {
+     "line": 72,
+     "aspect": "structure",
+     "words": "energy-siphoning infrastructure that characterized the rest of the city",
+     "occ": [
+      "w375occ4",
+      "p189occ11",
+      "w17043occ2",
+      "w59",
+      "w60occ65",
+      "w2258occ2",
+      "w20occ78",
+      "w3791",
+      "w38occ50",
+      "w20occ79",
+      "w2632occ12"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w375occ4"
+    },
+    {
+     "line": 74,
+     "aspect": "structure",
+     "words": "The building's \"accessible knowledge\" displays flickered",
+     "occ": [
+      "w10occ16",
+      "w899",
+      "p117occ17",
+      "p102occ18",
+      "w2775",
+      "w270occ7",
+      "p107occ18",
+      "w12948",
+      "w2048occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ16"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 494,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w10occ16",
+   "surface": "The building",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    74
+   ],
+   "context_lines": [
+    72,
+    74,
+    76
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 72,
+     "aspect": "structure",
+     "words": "The Grand Library itself was a structure",
+     "occ": [
+      "w10occ15",
+      "w4896occ2",
+      "w8886occ4",
+      "w271occ2",
+      "w69occ10",
+      "w27occ17",
+      "w1594"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ15"
+    },
+    {
+     "line": 72,
+     "aspect": "appearance",
+     "words": "Its outer appearance suggested nothing more exotic than advanced architecture and impressive scale",
+     "occ": [
+      "w1403occ2",
+      "w12468occ2",
+      "w1507",
+      "w1562occ4",
+      "w574occ3",
+      "w359occ4",
+      "w10516",
+      "w253occ5",
+      "w3036",
+      "w1186occ2",
+      "w24occ33",
+      "w3382occ6",
+      "w2729"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1403occ2"
+    },
+    {
+     "line": 72,
+     "aspect": "structure",
+     "words": "energy-siphoning infrastructure that characterized the rest of the city",
+     "occ": [
+      "w375occ4",
+      "p189occ11",
+      "w17043occ2",
+      "w59",
+      "w60occ65",
+      "w2258occ2",
+      "w20occ78",
+      "w3791",
+      "w38occ50",
+      "w20occ79",
+      "w2632occ12"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w375occ4"
+    },
+    {
+     "line": 74,
+     "aspect": "structure",
+     "words": "The building's \"accessible knowledge\" displays flickered",
+     "occ": [
+      "w10occ16",
+      "w899",
+      "p117occ17",
+      "p102occ18",
+      "w2775",
+      "w270occ7",
+      "p107occ18",
+      "w12948",
+      "w2048occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ16"
+    },
+    {
+     "line": 74,
+     "aspect": "structure",
+     "words": "Restricted sections emitted infrasound",
+     "occ": [
+      "w17992",
+      "w7583",
+      "w11462occ2",
+      "w17993"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w17992"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 517,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w10occ17",
+   "surface": "The library",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76,
+    162,
+    388,
+    420
+   ],
+   "context_lines": [
+    74,
+    76,
+    78,
+    160,
+    162,
+    164,
+    386,
+    388,
+    390,
+    418,
+    420,
+    422
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "The library itself",
+     "occ": [
+      "w10occ17",
+      "w262occ4",
+      "w271occ3"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ17"
+    },
+    {
+     "line": 162,
+     "aspect": "structure",
+     "words": "The library",
+     "occ": [
+      "w10occ36",
+      "w262occ12"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ36"
+    },
+    {
+     "line": 162,
+     "aspect": "structure",
+     "words": "a living repository",
+     "occ": [
+      "w27occ27",
+      "w470",
+      "w8938"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w27occ27"
+    },
+    {
+     "line": 164,
+     "aspect": "spatial",
+     "words": "on the third level",
+     "occ": [
+      "w605occ10",
+      "w20occ152",
+      "w2781",
+      "w399occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w605occ10"
+    },
+    {
+     "line": 388,
+     "aspect": "structure",
+     "words": "The library's censorship systems",
+     "occ": [
+      "w10occ92",
+      "w262occ22",
+      "p117occ91",
+      "w17996occ2",
+      "w2649"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ92"
+    },
+    {
+     "line": 388,
+     "aspect": "structure",
+     "words": "automated scroll-catchers deploying from the ceiling",
+     "occ": [
+      "w10500",
+      "w15178",
+      "p189occ32",
+      "w18102",
+      "w3662",
+      "w63occ30",
+      "w20occ364",
+      "w4928"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10500"
+    },
+    {
+     "line": 390,
+     "aspect": "structure",
+     "words": "The building itself",
+     "occ": [
+      "w10occ93",
+      "w899occ5",
+      "w271occ13"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ93"
+    },
+    {
+     "line": 420,
+     "aspect": "structure",
+     "words": "The library",
+     "occ": [
+      "w10occ104",
+      "w262occ26"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ104"
+    },
+    {
+     "line": 420,
+     "aspect": "spatial",
+     "words": "the site of Isla's awakening",
+     "occ": [
+      "w20occ386",
+      "w1260occ4",
+      "w38occ321",
+      "w17249occ45",
+      "p117occ95",
+      "w6039occ20"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ386"
+    },
+    {
+     "line": 420,
+     "aspect": "spatial",
+     "words": "the launching point",
+     "occ": [
+      "w20occ388",
+      "w1137",
+      "w279"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ388"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 1004,
+    "generated_tokens": 109,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w1403occ3",
+   "surface": "Its proportions",
+   "types": [
+    "ambiguous"
+   ],
+   "named": false,
+   "anchor_lines": [
+    80
+   ],
+   "context_lines": [
+    78,
+    80,
+    82
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 80,
+     "aspect": "shape_size",
+     "words": "Its proportions",
+     "occ": [
+      "w1403occ3",
+      "w2575"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1403occ3"
+    },
+    {
+     "line": 80,
+     "aspect": "spatial",
+     "words": "geometric relationships",
+     "occ": [
+      "w1175occ3",
+      "w707occ3"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1175occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 482,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ81",
+   "surface": "the broad steps",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    82
+   ],
+   "context_lines": [
+    80,
+    82,
+    84
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 82,
+     "aspect": "shape_size",
+     "words": "broad steps",
+     "occ": [
+      "w12056",
+      "w1401"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w12056"
+    },
+    {
+     "line": 82,
+     "aspect": "structure",
+     "words": "steps that led to the library's main entrance",
+     "occ": [
+      "w1401",
+      "w60occ67",
+      "w529",
+      "w71occ45",
+      "w20occ82",
+      "w262occ5",
+      "p117occ19",
+      "w7435",
+      "w3573"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1401"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 490,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w9131occ2",
+   "surface": "Echo Temple",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    116,
+    130
+   ],
+   "context_lines": [
+    114,
+    116,
+    118,
+    128,
+    130,
+    132
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 726,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ105",
+   "surface": "the carved library steps",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    118
+   ],
+   "context_lines": [
+    116,
+    118,
+    120
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 118,
+     "aspect": "structure",
+     "words": "carved library steps",
+     "occ": [
+      "w443",
+      "w262occ8",
+      "w1401occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w443"
+    },
+    {
+     "line": 118,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w340"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 118,
+     "aspect": "surroundings",
+     "words": "ruins beneath Echo Temple"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 562,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w3601occ2",
+   "surface": "traditions",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    188
+   ],
+   "context_lines": [
+    186,
+    188,
+    190
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 547,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ130",
+   "surface": "the steps",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    146
+   ],
+   "context_lines": [
+    144,
+    146,
+    148
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 146,
+     "aspect": "structure",
+     "words": "the steps",
+     "occ": [
+      "w20occ130",
+      "w1401occ3"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ130"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 658,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ131",
+   "surface": "the library's main entrance",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    146
+   ],
+   "context_lines": [
+    144,
+    146,
+    148
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 146,
+     "aspect": "structure",
+     "words": "the library's main entrance",
+     "occ": [
+      "w20occ131",
+      "w262occ10",
+      "p117occ39",
+      "w7435occ2",
+      "w3573occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ131"
+    },
+    {
+     "line": 146,
+     "aspect": "spatial",
+     "words": "As they climbed the steps together toward the library's main entrance",
+     "occ": [
+      "w764occ4",
+      "w139occ14",
+      "w7720",
+      "w20occ130",
+      "w1401occ3",
+      "w1230occ2",
+      "w174occ7",
+      "w20occ131",
+      "w262occ10",
+      "p117occ39",
+      "w7435occ2",
+      "w3573occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w764occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 661,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ132",
+   "surface": "the pouch",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    146
+   ],
+   "context_lines": [
+    144,
+    146,
+    148
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 144,
+     "aspect": "structure",
+     "words": "protective pouch",
+     "occ": [
+      "w6053occ2",
+      "w11865"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w6053occ2"
+    },
+    {
+     "line": 146,
+     "aspect": "spatial",
+     "words": "where Lyra had hidden the sphere",
+     "occ": [
+      "w29occ6",
+      "w10622occ10",
+      "w98occ19",
+      "w2715occ2",
+      "w20occ133",
+      "w8647occ11"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w29occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 658,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w10occ32",
+   "surface": "The interior of the Grand Library",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    154
+   ],
+   "context_lines": [
+    152,
+    154,
+    156
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 154,
+     "aspect": "shape_size",
+     "words": "central hall stretched upward for what seemed like impossible distances",
+     "occ": [
+      "w2636occ3",
+      "w11988",
+      "w1020occ2",
+      "w1135occ2",
+      "w324occ15",
+      "w205occ12",
+      "w780occ12",
+      "w32occ13",
+      "w802",
+      "w1965"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2636occ3"
+    },
+    {
+     "line": 154,
+     "aspect": "structure",
+     "words": "walls lined with texts and documents",
+     "occ": [
+      "w1114",
+      "w3183occ2",
+      "w88occ40",
+      "w10252occ3",
+      "w24occ78",
+      "w18043"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1114"
+    },
+    {
+     "line": 156,
+     "aspect": "structure",
+     "words": "Certain shelves",
+     "occ": [
+      "w2769",
+      "w4995"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2769"
+    },
+    {
+     "line": 156,
+     "aspect": "material",
+     "words": "shelves",
+     "occ": [
+      "w4995"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w4995"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 502,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w10occ33",
+   "surface": "The central hall",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    154
+   ],
+   "context_lines": [
+    152,
+    154,
+    156
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 154,
+     "aspect": "shape_size",
+     "words": "stretched upward for what seemed like impossible distances",
+     "occ": [
+      "w1020occ2",
+      "w1135occ2",
+      "w324occ15",
+      "w205occ12",
+      "w780occ12",
+      "w32occ13",
+      "w802",
+      "w1965"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1020occ2"
+    },
+    {
+     "line": 154,
+     "aspect": "structure",
+     "words": "walls lined with texts and documents",
+     "occ": [
+      "w1114",
+      "w3183occ2",
+      "w88occ40",
+      "w10252occ3",
+      "w24occ78",
+      "w18043"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1114"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 499,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ147",
+   "surface": "the entire city",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    156
+   ],
+   "context_lines": [
+    154,
+    156,
+    158
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 156,
+     "aspect": "new place",
+     "words": "the entire city",
+     "occ": [
+      "w20occ147",
+      "w381occ3",
+      "w2632occ13"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ147"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 546,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ178",
+   "surface": "the collection",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    186
+   ],
+   "context_lines": [
+    184,
+    186,
+    188
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 186,
+     "aspect": "structure",
+     "words": "tablets and fragments",
+     "occ": [
+      "w9500occ3",
+      "w24occ105",
+      "w1950occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w9500occ3"
+    },
+    {
+     "line": 186,
+     "aspect": "material",
+     "words": "tablets and fragments",
+     "occ": [
+      "w9500occ3",
+      "w24occ105",
+      "w1950occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w9500occ3"
+    },
+    {
+     "line": 188,
+     "aspect": "appearance",
+     "words": "beautiful",
+     "occ": [
+      "w1056occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1056occ4"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "craftsmanship and design",
+     "occ": [
+      "w8928occ2",
+      "w24occ109",
+      "w1897occ3"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w8928occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 546,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ152",
+   "surface": "the third level",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    164
+   ],
+   "context_lines": [
+    162,
+    164,
+    166
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 164,
+     "aspect": "spatial",
+     "words": "on the third level",
+     "occ": [
+      "w605occ10",
+      "w20occ152",
+      "w2781",
+      "w399occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w605occ10"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 588,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ156",
+   "surface": "the basement archives",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    166,
+    176
+   ],
+   "context_lines": [
+    164,
+    166,
+    168,
+    174,
+    176,
+    178
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 176,
+     "aspect": "spatial",
+     "words": "As they descended toward the basement archives",
+     "occ": [
+      "w764occ5",
+      "w139occ17",
+      "w2155",
+      "w174occ9",
+      "w20occ164",
+      "w18050occ2",
+      "w303occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w764occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 166,
+     "aspect": "new place",
+     "words": "the basement archives",
+     "occ": [
+      "w20occ156",
+      "w18050",
+      "w303"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ156"
+    },
+    {
+     "line": 176,
+     "aspect": "new place",
+     "words": "the basement archives",
+     "occ": [
+      "w20occ164",
+      "w18050occ2",
+      "w303occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ164"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 807,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w9500occ3",
+   "surface": "tablets",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    186
+   ],
+   "context_lines": [
+    184,
+    186,
+    188
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 186,
+     "aspect": "shape_size",
+     "words": "tablets and fragments",
+     "occ": [
+      "w9500occ3",
+      "w24occ105",
+      "w1950occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w9500occ3"
+    },
+    {
+     "line": 186,
+     "aspect": "material",
+     "words": "construction and preservation",
+     "occ": [
+      "w2668occ6",
+      "w24occ107",
+      "w4387occ5"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2668occ6"
+    },
+    {
+     "line": 188,
+     "aspect": "appearance",
+     "words": "beautiful",
+     "occ": [
+      "w1056occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1056occ4"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "craftsmanship and design",
+     "occ": [
+      "w8928occ2",
+      "w24occ109",
+      "w1897occ3"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w8928occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w821occ3",
+   "surface": "ancient tablets",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    190
+   ],
+   "context_lines": [
+    188,
+    190,
+    192
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 190,
+     "aspect": "material",
+     "words": "symbols carved into the ancient tablets",
+     "occ": [
+      "w6460occ5",
+      "w443occ2",
+      "w65occ6",
+      "w20occ180",
+      "w821occ3",
+      "w9500occ4"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w6460occ5"
+    },
+    {
+     "line": 190,
+     "aspect": "appearance",
+     "words": "The symbols carved into the ancient tablets represented forms of expression",
+     "occ": [
+      "w10occ44",
+      "w6460occ5",
+      "w443occ2",
+      "w65occ6",
+      "w20occ180",
+      "w821occ3",
+      "w9500occ4",
+      "w3742occ4",
+      "w456occ2",
+      "w38occ150",
+      "w1756occ6"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ44"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 498,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ167",
+   "surface": "the library's complex architecture",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    176
+   ],
+   "context_lines": [
+    174,
+    176,
+    178
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 176,
+     "aspect": "spatial",
+     "words": "descended toward the basement archives",
+     "occ": [
+      "w2155",
+      "w174occ9",
+      "w20occ164",
+      "w18050occ2",
+      "w303occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2155"
+    },
+    {
+     "line": 176,
+     "aspect": "structure",
+     "words": "the library's complex architecture",
+     "occ": [
+      "w20occ167",
+      "w262occ14",
+      "p117occ43",
+      "w1313occ3",
+      "w1186occ5"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ167"
+    },
+    {
+     "line": 178,
+     "aspect": "structure",
+     "words": "the library's impressive facade",
+     "occ": [
+      "w20occ170",
+      "w262occ15",
+      "p117occ44",
+      "w3382occ8",
+      "w17960occ3"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ170"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 176,
+     "aspect": "new place",
+     "words": "the basement archives",
+     "occ": [
+      "w20occ164",
+      "w18050occ2",
+      "w303occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ164"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 592,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w27occ33",
+   "surface": "a chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    180
+   ],
+   "context_lines": [
+    178,
+    180,
+    182
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 180,
+     "aspect": "appearance",
+     "words": "filled with artifacts and documents",
+     "occ": [
+      "w2924",
+      "w88occ48",
+      "w9177occ3",
+      "w24occ99",
+      "w18043occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2924"
+    },
+    {
+     "line": 180,
+     "aspect": "structure",
+     "words": "a chamber",
+     "occ": [
+      "w27occ33",
+      "w2662"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w27occ33"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 572,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w580occ4",
+   "surface": "current civilization",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    184
+   ],
+   "context_lines": [
+    182,
+    184,
+    186
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 540,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w18060",
+   "surface": "Elderan",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    200
+   ],
+   "context_lines": [
+    198,
+    200,
+    202
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 477,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w17530",
+   "surface": "Mara",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    200
+   ],
+   "context_lines": [
+    198,
+    200,
+    202
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w821occ4",
+   "surface": "ancient artifacts",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    204
+   ],
+   "context_lines": [
+    202,
+    204,
+    206
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 204,
+     "aspect": "light_atmosphere",
+     "words": "internal light",
+     "occ": [
+      "w2116occ2",
+      "w1136occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2116occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 204,
+     "aspect": "new place",
+     "words": "her capabilities"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 204,
+     "aspect": "new place",
+     "words": "her own nature",
+     "occ": [
+      "w109occ116",
+      "w928occ9",
+      "w922occ12"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w109occ116"
+    },
+    {
+     "line": 206,
+     "aspect": "new place",
+     "words": "her conscious awareness",
+     "occ": [
+      "w109occ117",
+      "w2317occ6",
+      "w83occ11"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w109occ117"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 526,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w11361occ2",
+   "surface": "Sundrift village",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    230
+   ],
+   "context_lines": [
+    228,
+    230,
+    232
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 232,
+     "aspect": "light_atmosphere",
+     "words": "warmth of the fire that provided both illumination and comfort against the evening chill",
+     "occ": [
+      "w1744occ5",
+      "w38occ171",
+      "w20occ217",
+      "w3135occ2",
+      "w60occ186",
+      "w887occ3",
+      "w689occ19",
+      "w5909",
+      "w24occ141",
+      "w3470",
+      "w197occ5",
+      "w20occ218",
+      "w2889occ2",
+      "w2917"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1744occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 230,
+     "aspect": "new place",
+     "words": "Ironspire's Grand Library",
+     "occ": [
+      "w2635occ8",
+      "p117occ52",
+      "w4896occ4",
+      "w8886occ7"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2635occ8"
+    },
+    {
+     "line": 230,
+     "aspect": "new place",
+     "words": "Sundrift village",
+     "occ": [
+      "w11361occ2",
+      "w17149"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w11361occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 560,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ212",
+   "surface": "the basement archives of Ironspire's Grand Library",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    230
+   ],
+   "context_lines": [
+    228,
+    230,
+    232
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 230,
+     "aspect": "structure",
+     "words": "basement archives of Ironspire's Grand Library",
+     "occ": [
+      "w18050occ3",
+      "w303occ3",
+      "w38occ169",
+      "w2635occ8",
+      "p117occ52",
+      "w4896occ4",
+      "w8886occ7"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w18050occ3"
+    },
+    {
+     "line": 230,
+     "aspect": "spatial",
+     "words": "alone in the basement archives of Ironspire's Grand Library",
+     "occ": [
+      "w353occ3",
+      "w19occ47",
+      "w20occ212",
+      "w18050occ3",
+      "w303occ3",
+      "w38occ169",
+      "w2635occ8",
+      "p117occ52",
+      "w4896occ4",
+      "w8886occ7"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w353occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 567,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ214",
+   "surface": "the cottage",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    230
+   ],
+   "context_lines": [
+    228,
+    230,
+    232
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 230,
+     "aspect": "structure",
+     "words": "basement archives of Ironspire's Grand Library",
+     "occ": [
+      "w18050occ3",
+      "w303occ3",
+      "w38occ169",
+      "w2635occ8",
+      "p117occ52",
+      "w4896occ4",
+      "w8886occ7"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w18050occ3"
+    },
+    {
+     "line": 230,
+     "aspect": "structure",
+     "words": "cottage",
+     "occ": [
+      "w17176"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w17176"
+    },
+    {
+     "line": 232,
+     "aspect": "light_atmosphere",
+     "words": "warmth of the fire",
+     "occ": [
+      "w1744occ5",
+      "w38occ171",
+      "w20occ217",
+      "w3135occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1744occ5"
+    },
+    {
+     "line": 232,
+     "aspect": "light_atmosphere",
+     "words": "illumination",
+     "occ": [
+      "w5909"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w5909"
+    },
+    {
+     "line": 232,
+     "aspect": "light_atmosphere",
+     "words": "evening chill",
+     "occ": [
+      "w2889occ2",
+      "w2917"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2889occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 559,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ217",
+   "surface": "the fire",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    232
+   ],
+   "context_lines": [
+    230,
+    232,
+    234
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 232,
+     "aspect": "light_atmosphere",
+     "words": "provided both illumination",
+     "occ": [
+      "w887occ3",
+      "w689occ19",
+      "w5909"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w887occ3"
+    },
+    {
+     "line": 232,
+     "aspect": "light_atmosphere",
+     "words": "warmth of the fire",
+     "occ": [
+      "w1744occ5",
+      "w38occ171",
+      "w20occ217",
+      "w3135occ2"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w1744occ5"
+    },
+    {
+     "line": 232,
+     "aspect": "light_atmosphere",
+     "words": "against the evening chill",
+     "occ": [
+      "w197occ5",
+      "w20occ218",
+      "w2889occ2",
+      "w2917"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w197occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 610,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w10occ56",
+   "surface": "The candle",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    236
+   ],
+   "context_lines": [
+    234,
+    236,
+    238
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 236,
+     "aspect": "material",
+     "words": "simple wax and wick",
+     "occ": [
+      "w985occ21",
+      "w1169",
+      "w24occ143",
+      "w18073"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w985occ21"
+    },
+    {
+     "line": 236,
+     "aspect": "appearance",
+     "words": "ordinary",
+     "occ": [
+      "w5760"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w5760"
+    },
+    {
+     "line": 238,
+     "aspect": "light_atmosphere",
+     "words": "the flame responded",
+     "occ": [
+      "w20occ228",
+      "w5258",
+      "w347occ3"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ228"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 533,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w2709",
+   "surface": "home",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    348
+   ],
+   "context_lines": [
+    346,
+    348,
+    350
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 348,
+     "aspect": "new place",
+     "words": "home",
+     "occ": [
+      "w2709"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w2709"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 593,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ364",
+   "surface": "the ceiling",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    388
+   ],
+   "context_lines": [
+    386,
+    388,
+    390
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 388,
+     "aspect": "structure",
+     "words": "the ceiling",
+     "occ": [
+      "w20occ364",
+      "w4928"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ364"
+    },
+    {
+     "line": 388,
+     "aspect": "structure",
+     "words": "automated scroll-catchers deploying from the ceiling",
+     "occ": [
+      "w10500",
+      "w15178",
+      "p189occ32",
+      "w18102",
+      "w3662",
+      "w63occ30",
+      "w20occ364",
+      "w4928"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10500"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w10occ93",
+   "surface": "The building itself",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    390
+   ],
+   "context_lines": [
+    388,
+    390,
+    392
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 390,
+     "aspect": "appearance",
+     "words": "seemed to be trying to contain whatever knowledge Isla had awakened",
+     "occ": [
+      "w780occ29",
+      "w71occ252",
+      "w368occ29",
+      "w1016occ2",
+      "w71occ253",
+      "w1656",
+      "w1836occ4",
+      "w270occ43",
+      "w17249occ41",
+      "w98occ122",
+      "w3114occ17"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w780occ29"
+    },
+    {
+     "line": 390,
+     "aspect": "structure",
+     "words": "The building itself",
+     "occ": [
+      "w10occ93",
+      "w899occ5",
+      "w271occ13"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w10occ93"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 474,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ367",
+   "surface": "the library's entrance",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    394
+   ],
+   "context_lines": [
+    392,
+    394,
+    396
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 394,
+     "aspect": "new place",
+     "words": "the library",
+     "occ": [
+      "w20occ367",
+      "w262occ23"
+     ],
+     "ref": "blood_and_legacy/the_first_tongue#w20occ367"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w10622occ17",
+   "surface": "Lyra",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ106",
+   "surface": "the stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w109occ106",
+   "surface": "her throat",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w109occ107",
+   "surface": "her fingertips",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w5174occ10",
+   "surface": "conventional written language",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w109occ111",
+   "surface": "her lips",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w109occ117",
+   "surface": "her conscious awareness",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w20occ231",
+   "surface": "the candle flame",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/the_first_tongue#w1091",
+   "surface": "end of chapter 066-the first tongue",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Ironspire",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w11361",
+    "blood_and_legacy/the_first_tongue#w20occ58"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w2635occ2",
+    "blood_and_legacy/the_first_tongue#w2635occ6"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the landscape around it",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w11361"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w20occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "hillside",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w11361"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w14726"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "valley",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w11361"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w2643"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the plains",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w11361"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w20occ6"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Sundrift",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w14726",
+    "blood_and_legacy/the_first_tongue#w2643",
+    "blood_and_legacy/the_first_tongue#w11349"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w11361",
+    "blood_and_legacy/the_first_tongue#w11361",
+    "blood_and_legacy/the_first_tongue#w11361"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the city proper",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w20occ42"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w20occ43"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the outer defenses",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w20occ43"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w20occ42"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "formal checkpoints",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w20occ43"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w2980"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the capital",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w20occ62"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w20occ62"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the entire city",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w20occ147"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w20occ147"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the basement archives",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w20occ156",
+    "blood_and_legacy/the_first_tongue#w20occ156",
+    "blood_and_legacy/the_first_tongue#w20occ167"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w20occ156",
+    "blood_and_legacy/the_first_tongue#w20occ164",
+    "blood_and_legacy/the_first_tongue#w20occ164"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "her own nature",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w821occ4"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w109occ116"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "her conscious awareness",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w821occ4"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w109occ117"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Ironspire's Grand Library",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w11361occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w2635occ8"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Sundrift village",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w11361occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w11361occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "home",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w2709"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w2709"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the library",
+   "seen_in": [
+    "blood_and_legacy/the_first_tongue#w20occ367"
+   ],
+   "refs": [
+    "blood_and_legacy/the_first_tongue#w20occ367"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 60,
+  "skipped": 9,
+  "described": 48,
+  "no description": 10,
+  "unresolved": 2,
+  "incomplete": 0,
+  "facts": 172,
+  "unverified": 9,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 5,
+  "model_seconds": 61.8
+ },
+ "seconds_total": 62.2,
+ "chapter_number": "066",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "aa5381159404"
+ },
+ "source": {
+  "path": "book_11_blood_and_legacy/066_the_first_tongue.md",
+  "sha256": "bc2090957a3694bcb019a59a9b51915046226af581ab5cbc6c7e4a0ce6574953"
+ },
+ "discovery": {
+  "file": "066 locations.json",
+  "sha256": "aa53811594047958cba64963e7b29dc8dc8061935e472c9743b64c59989d943f",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

@@ -1,0 +1,5228 @@
+{
+ "chapter": "forged_identity/cosmic_teachers_arrive",
+ "chapter_number": "071",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "67ec2581d036",
+  "descriptions_sha": "8af668ea32f2"
+ },
+ "source": {
+  "path": "book_12_forged_identity/071_cosmic_teachers_arrive.md",
+  "sha256": "f35c527039bc9a32ffbfa60390231f4c82bc9a6e9d6f978e833773ccf55715f5"
+ },
+ "subjects": [
+  {
+   "key": "echo temple's underground chamber",
+   "variants": [
+    {
+     "surface": "Echo Temple's underground chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w9131"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w9131",
+     "occs": [
+      "w9131",
+      "w9068",
+      "p117",
+      "w2146",
+      "w2662"
+     ],
+     "line": 4,
+     "text": "Echo Temple's underground chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Echo Temple's underground chamber",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "confined reality",
+     "ref": "forged_identity/cosmic_teachers_arrive#w7120",
+     "place": "Echo Temple's underground chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "flesh and stone",
+     "ref": "forged_identity/cosmic_teachers_arrive#w790",
+     "place": "Echo Temple's underground chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "single point of space-time",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1201",
+     "place": "Echo Temple's underground chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "ancient chamber",
+     "ref": "forged_identity/cosmic_teachers_arrive#w821",
+     "place": "Echo Temple's underground chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "stone floor",
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ2",
+     "place": "Echo Temple's underground chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "infinite expanse of the Akashic Records",
+     "occ": [
+      "w1203",
+      "w4799",
+      "w38",
+      "w20occ2",
+      "w259",
+      "w260"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w1203",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "confined reality",
+     "occ": [
+      "w7120",
+      "w62"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w7120",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "flesh and stone",
+     "occ": [
+      "w790",
+      "w24",
+      "w340"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w790",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "single point of space-time",
+     "occ": [
+      "w1201",
+      "w279",
+      "w38occ7",
+      "w190occ2",
+      "p189occ2",
+      "w328"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w1201",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "ancient chamber",
+     "occ": [
+      "w821",
+      "w2662occ2"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w821",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "stone floor",
+     "occ": [
+      "w340occ2",
+      "w3710"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 859,
+    "generated_tokens": 83,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\n4 | surroundings | infinite expanse of the Akashic Records\n4 | surroundings | confined reality\n4 | surroundings | flesh and stone\n4 | surroundings | single point of space-time\n6 | surroundings | ancient chamber\n6 | surroundings | stone floor"
+  },
+  {
+   "key": "underground chamber",
+   "variants": [
+    {
+     "surface": "underground chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w2146occ2"
+    },
+    {
+     "surface": "the underground chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w20occ115"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146",
+     "occs": [
+      "w2146",
+      "w2662"
+     ],
+     "line": 4,
+     "text": "underground chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ2",
+     "occs": [
+      "w2146occ2",
+      "w2662occ3"
+     ],
+     "line": 16,
+     "text": "underground chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ6",
+     "occs": [
+      "w2146occ6",
+      "w2662occ8"
+     ],
+     "line": 56,
+     "text": "underground chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ9",
+     "occs": [
+      "w2146occ9",
+      "w2662occ12"
+     ],
+     "line": 88,
+     "text": "underground chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground chamber",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "the underground chamber",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    16,
+    56,
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "underground chamber",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ2",
+     "place": "underground chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 56,
+     "words": "underground chamber",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ6",
+     "place": "underground chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 56,
+     "words": "within the underground chamber",
+     "ref": "forged_identity/cosmic_teachers_arrive#w258occ10",
+     "place": "underground chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "underground chamber",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ9",
+     "place": "the underground chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "confined reality of Echo Temple's underground chamber",
+     "occ": [
+      "w7120",
+      "w62",
+      "w38occ2",
+      "w9131",
+      "w9068",
+      "p117",
+      "w2146",
+      "w2662"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w7120",
+     "in_pass2": false
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "within the underground chamber",
+     "occ": [
+      "w258occ5",
+      "w20occ28",
+      "w2146occ2",
+      "w2662occ3"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w258occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 56,
+     "kind": "surroundings",
+     "words": "within the underground chamber",
+     "occ": [
+      "w258occ10",
+      "w20occ74",
+      "w2146occ6",
+      "w2662occ8"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w258occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "within the underground chamber",
+     "occ": [
+      "w258occ15",
+      "w20occ115",
+      "w2146occ9",
+      "w2662occ12"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w258occ15",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 1093,
+    "generated_tokens": 83,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n4 | surroundings | confined reality of Echo Temple's underground chamber\n16 | surroundings | within the underground chamber\n56 | surroundings | within the underground chamber\n88 | surroundings | within the underground chamber"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w340"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 4,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 6,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 24,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 68,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 132,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 192,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ7",
+     "occs": [
+      "w340occ7"
+     ],
+     "line": 194,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ8",
+     "occs": [
+      "w340occ8"
+     ],
+     "line": 198,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     192,
+     192
+    ],
+    [
+     194,
+     194
+    ],
+    [
+     198,
+     198
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "stone floor",
+   "variants": [
+    {
+     "surface": "the stone floor",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w20occ88"
+    },
+    {
+     "surface": "stone floor",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w340occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ2",
+     "occs": [
+      "w340occ2",
+      "w3710"
+     ],
+     "line": 6,
+     "text": "stone floor",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ4",
+     "occs": [
+      "w340occ4",
+      "w3710occ3"
+     ],
+     "line": 68,
+     "text": "stone floor",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     68,
+     68
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ancient chamber",
+   "variants": [
+    {
+     "surface": "the ancient chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w20occ66"
+    },
+    {
+     "surface": "ancient chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w821"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w821",
+     "occs": [
+      "w821",
+      "w2662occ2"
+     ],
+     "line": 6,
+     "text": "ancient chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w821occ5",
+     "occs": [
+      "w821occ5",
+      "w2662occ7"
+     ],
+     "line": 50,
+     "text": "ancient chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ancient chamber",
+     "status": "unresolved",
+     "facts": 0
+    },
+    {
+     "surface": "ancient chamber",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6,
+    50
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "ancient chamber",
+     "ref": "forged_identity/cosmic_teachers_arrive#w821",
+     "place": "ancient chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "stone floor",
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ2",
+     "place": "ancient chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "sphere blazing in her hands with light",
+     "ref": "forged_identity/cosmic_teachers_arrive#w8647",
+     "place": "ancient chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "flesh and stone",
+     "ref": "forged_identity/cosmic_teachers_arrive#w790",
+     "place": "ancient chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "underground",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146",
+     "place": "ancient chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "confined reality of Echo Temple's underground chamber",
+     "occ": [
+      "w7120",
+      "w62",
+      "w38occ2",
+      "w9131",
+      "w9068",
+      "p117",
+      "w2146",
+      "w2662"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w7120",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "stone floor",
+     "occ": [
+      "w340occ2",
+      "w3710"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 50,
+     "kind": "function",
+     "words": "began to respond to their presence",
+     "occ": [
+      "w577occ2",
+      "w71occ51",
+      "w1569",
+      "w71occ52",
+      "w48occ5",
+      "w863occ3"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w577occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 963,
+    "generated_tokens": 67,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\n4 | surroundings | confined reality of Echo Temple's underground chamber\n6 | surroundings | stone floor\n50 | function | began to respond to their presence"
+  },
+  {
+   "key": "sphere",
+   "variants": [
+    {
+     "surface": "the sphere",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w20occ182"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w8647",
+     "occs": [
+      "w8647"
+     ],
+     "line": 6,
+     "text": "sphere",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w8647occ2",
+     "occs": [
+      "w8647occ2"
+     ],
+     "line": 6,
+     "text": "sphere",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w8647occ3",
+     "occs": [
+      "w8647occ3"
+     ],
+     "line": 12,
+     "text": "sphere",
+     "pass1": "missing"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w8647occ4",
+     "occs": [
+      "w8647occ4"
+     ],
+     "line": 18,
+     "text": "sphere",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w8647occ5",
+     "occs": [
+      "w8647occ5"
+     ],
+     "line": 100,
+     "text": "sphere",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w8647occ6",
+     "occs": [
+      "w8647occ6"
+     ],
+     "line": 172,
+     "text": "sphere",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     172,
+     172
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w116occ2"
+    },
+    {
+     "surface": "earth",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w1717occ7"
+    },
+    {
+     "surface": "The earth",
+     "types": [
+      "material",
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w10occ29"
+    }
+   ],
+   "types": [
+    "material",
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 6,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 22,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 24,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 30,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ4",
+     "occs": [
+      "w1717occ4"
+     ],
+     "line": 38,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 70,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ5",
+     "occs": [
+      "w1717occ5"
+     ],
+     "line": 88,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ6",
+     "occs": [
+      "w1717occ6"
+     ],
+     "line": 122,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ7",
+     "occs": [
+      "w1717occ7"
+     ],
+     "line": 134,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ8",
+     "occs": [
+      "w1717occ8"
+     ],
+     "line": 136,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ9",
+     "occs": [
+      "w1717occ9"
+     ],
+     "line": 152,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ10",
+     "occs": [
+      "w1717occ10"
+     ],
+     "line": 158,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ11",
+     "occs": [
+      "w1717occ11"
+     ],
+     "line": 196,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ12",
+     "occs": [
+      "w1717occ12"
+     ],
+     "line": 198,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ13",
+     "occs": [
+      "w1717occ13"
+     ],
+     "line": 272,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ14",
+     "occs": [
+      "w1717occ14"
+     ],
+     "line": 276,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ15",
+     "occs": [
+      "w1717occ15"
+     ],
+     "line": 280,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ16",
+     "occs": [
+      "w1717occ16"
+     ],
+     "line": 280,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ17",
+     "occs": [
+      "w1717occ17"
+     ],
+     "line": 282,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     134,
+     134
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     196,
+     196
+    ],
+    [
+     198,
+     198
+    ],
+    [
+     272,
+     272
+    ],
+    [
+     276,
+     276
+    ],
+    [
+     280,
+     280
+    ],
+    [
+     282,
+     282
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    22,
+    24,
+    30,
+    38,
+    70,
+    88,
+    122,
+    134,
+    136,
+    152,
+    158,
+    196,
+    198,
+    272,
+    276,
+    280,
+    282
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "voice deep and steady as bedrock",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1472occ7",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "weight of geological ages",
+     "ref": "forged_identity/cosmic_teachers_arrive#w343occ4",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "patience of forces that measured change in terms of continental drift and mountain building",
+     "ref": "forged_identity/cosmic_teachers_arrive#w474",
+     "place": "Earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "immediate challenges facing Earth",
+     "occ": [
+      "w888occ2",
+      "w6193",
+      "w3897",
+      "w116"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w888occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "immediate circumstances",
+     "occ": [
+      "w888occ5",
+      "w3256occ3"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w888occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "temple complex",
+     "occ": [
+      "w9070",
+      "w1313"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w9070",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "human awareness",
+     "occ": [
+      "w5447occ4",
+      "w83occ8"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w5447occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "continental geology",
+     "occ": [
+      "w217occ2",
+      "w15545"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w217occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "two worlds",
+     "occ": [
+      "w212",
+      "w3155"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w212",
+     "in_pass2": false
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "underground chamber",
+     "occ": [
+      "w2146occ9",
+      "w2662occ12"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "surroundings",
+     "words": "galactic welfare",
+     "occ": [
+      "w3018occ15",
+      "w17515occ9"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w3018occ15",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "same source",
+     "occ": [
+      "w1018occ2",
+      "w1477"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w1018occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 158,
+     "kind": "surroundings",
+     "words": "celestial mechanics",
+     "occ": [
+      "w4302occ2",
+      "w134occ4"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w4302occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "crystalline surfaces",
+     "occ": [
+      "w36occ3",
+      "w1380"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w36occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 198,
+     "kind": "surroundings",
+     "words": "cosmic architecture",
+     "occ": [
+      "w58occ87",
+      "w1186occ2"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ87",
+     "in_pass2": false
+    },
+    {
+     "line": 272,
+     "kind": "surroundings",
+     "words": "cosmic education",
+     "occ": [
+      "w58occ124",
+      "w5982occ6"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ124",
+     "in_pass2": false
+    },
+    {
+     "line": 276,
+     "kind": "surroundings",
+     "words": "advanced applications",
+     "occ": [
+      "w3036occ3",
+      "w3052occ3"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w3036occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 280,
+     "kind": "surroundings",
+     "words": "cosmic development",
+     "occ": [
+      "w58occ127",
+      "w2794occ61"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ127",
+     "in_pass2": false
+    },
+    {
+     "line": 282,
+     "kind": "surroundings",
+     "words": "cosmic welfare",
+     "occ": [
+      "w58occ129",
+      "w17515occ22"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ129",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 134,
+     "kind": "place",
+     "words": "here",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.5,
+    "truncated": false,
+    "prompt_tokens": 2727,
+    "generated_tokens": 287,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative\no7 | figurative\no8 | figurative\no9 | place\no10 | figurative\no11 | figurative\no12 | figurative\no13 | figurative\no14 | figurative\no15 | figurative\no16 | figurative\no17 | figurative\no18 | figurative\no19 | figurative\nf1 | no\nf2 | no\nf3 | no\n6 | surroundings | immediate challenges facing Earth\n22 | surroundings | immediate circumstances\n24 | surroundings | temple complex\n30 | surroundings | human awareness\n38 | surroundings | continental geology\n70 | surroundings | two worlds\n88 | surroundings | underground chamber\n122 | surroundings | galactic welfare\n134 | place | here\n152 | surroundings | same source\n158 | surroundings | celestial mechanics\n196 | surroundings | crystalline surfaces\n198 | surroundings | cosmic architecture\n272 | surroundings | cosmic education\n276 | surroundings | advanced applications\n280 | surroundings | cosmic development\n282 | surroundings | cosmic welfare"
+  },
+  {
+   "key": "teacup",
+   "variants": [
+    {
+     "surface": "teacup",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w18306"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w18306",
+     "occs": [
+      "w18306"
+     ],
+     "line": 8,
+     "text": "teacup",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "teacup",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "boundaries of a teacup",
+     "ref": "forged_identity/cosmic_teachers_arrive#w432occ2",
+     "place": "teacup",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 8,
+     "kind": "figurative",
+     "words": "boundaries of a teacup",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 689,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | yes\n8 | figurative | boundaries of a teacup"
+  },
+  {
+   "key": "ruins",
+   "variants": [
+    {
+     "surface": "the ruins",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w20occ184"
+    },
+    {
+     "surface": "ruins",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w1110"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1110",
+     "occs": [
+      "w1110"
+     ],
+     "line": 22,
+     "text": "ruins",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1110occ2",
+     "occs": [
+      "w1110occ2"
+     ],
+     "line": 172,
+     "text": "ruins",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ],
+    [
+     172,
+     172
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ruins",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "ruins",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22,
+    172
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 22,
+     "kind": "former_state",
+     "words": "wild and uncontrolled since entering the ruins",
+     "occ": [
+      "w6058",
+      "w24occ22",
+      "w9615",
+      "w140",
+      "w2896",
+      "w20occ31",
+      "w1110"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w6058",
+     "in_pass2": false
+    },
+    {
+     "line": 172,
+     "kind": "surroundings",
+     "words": "dangers involved in exploring the ruins",
+     "occ": [
+      "w17276occ2",
+      "w9592occ6",
+      "w19occ54",
+      "w6721",
+      "w20occ184",
+      "w1110occ2"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w17276occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 763,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\n22 | former_state | wild and uncontrolled since entering the ruins\n172 | surroundings | dangers involved in exploring the ruins"
+  },
+  {
+   "key": "soil",
+   "variants": [
+    {
+     "surface": "soil",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w1254"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1254",
+     "occs": [
+      "w1254"
+     ],
+     "line": 24,
+     "text": "soil",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1254occ2",
+     "occs": [
+      "w1254occ2"
+     ],
+     "line": 132,
+     "text": "soil",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "temple complex",
+   "variants": [
+    {
+     "surface": "temple complex",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w9070"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w9070",
+     "occs": [
+      "w9070",
+      "w1313"
+     ],
+     "line": 24,
+     "text": "temple complex",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "temple complex",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    26
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 26,
+     "words": "walls and floor",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1114",
+     "place": "temple complex",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "underground spaces",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ3",
+     "place": "temple complex",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "physical channels",
+     "ref": "forged_identity/cosmic_teachers_arrive#w192occ5",
+     "place": "temple complex",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "artificial construction",
+     "ref": "forged_identity/cosmic_teachers_arrive#w3780",
+     "place": "temple complex",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "natural cave systems",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1888",
+     "place": "temple complex",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "bedrock",
+     "ref": "forged_identity/cosmic_teachers_arrive#w350",
+     "place": "temple complex",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "walls and floor",
+     "occ": [
+      "w1114",
+      "w24occ30",
+      "w3710occ2"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w1114",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ3",
+      "w21"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "physical channels",
+     "occ": [
+      "w192occ5",
+      "w138"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w192occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "artificial construction",
+     "occ": [
+      "w3780",
+      "w2668"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w3780",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "natural cave systems",
+     "occ": [
+      "w1888",
+      "w4922",
+      "w2649occ2"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w1888",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "bedrock",
+     "occ": [
+      "w350"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w350",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 24,
+     "kind": "place",
+     "words": "temple complex",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 850,
+    "generated_tokens": 96,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | temple complex\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n24 | place | temple complex\n26 | surroundings | walls and floor\n26 | surroundings | underground spaces\n26 | surroundings | physical channels\n26 | surroundings | artificial construction\n26 | surroundings | natural cave systems\n26 | surroundings | bedrock"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w20occ36"
+    },
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w10occ43"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 4,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 6,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 16,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 26,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 38,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ6",
+     "occs": [
+      "w2662occ6"
+     ],
+     "line": 42,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ7",
+     "occs": [
+      "w2662occ7"
+     ],
+     "line": 50,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ8",
+     "occs": [
+      "w2662occ8"
+     ],
+     "line": 56,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ9",
+     "occs": [
+      "w2662occ9"
+     ],
+     "line": 68,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ10",
+     "occs": [
+      "w2662occ10"
+     ],
+     "line": 74,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ11",
+     "occs": [
+      "w2662occ11"
+     ],
+     "line": 80,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ12",
+     "occs": [
+      "w2662occ12"
+     ],
+     "line": 88,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ13",
+     "occs": [
+      "w2662occ13"
+     ],
+     "line": 94,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ14",
+     "occs": [
+      "w2662occ14"
+     ],
+     "line": 132,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ15",
+     "occs": [
+      "w2662occ15"
+     ],
+     "line": 158,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ16",
+     "occs": [
+      "w2662occ16"
+     ],
+     "line": 192,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ17",
+     "occs": [
+      "w2662occ17"
+     ],
+     "line": 264,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ18",
+     "occs": [
+      "w2662occ18"
+     ],
+     "line": 282,
+     "text": "chamber",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     94,
+     94
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     192,
+     192
+    ],
+    [
+     264,
+     264
+    ],
+    [
+     282,
+     282
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 7
+    },
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6,
+    16,
+    26,
+    38,
+    42,
+    50,
+    56,
+    68,
+    74,
+    80,
+    88,
+    94,
+    132,
+    158,
+    192,
+    264
+   ],
+   "unread_lines": [
+    282,
+    160
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 26,
+     "words": "one small component",
+     "ref": "forged_identity/cosmic_teachers_arrive#w556",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "walls and floor",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1114",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "underground spaces",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ3",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "ancient water channels",
+     "ref": "forged_identity/cosmic_teachers_arrive#w821occ2",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "geometric patterns carved into bedrock",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1175",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "natural cave systems",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1888",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "artificial construction",
+     "ref": "forged_identity/cosmic_teachers_arrive#w3780",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 158,
+     "words": "The chamber filled with potential",
+     "ref": "forged_identity/cosmic_teachers_arrive#w10occ43",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 158,
+     "words": "earth magic",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1717occ10",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 160,
+     "words": "Red Mika's forge",
+     "ref": "forged_identity/cosmic_teachers_arrive#w3506occ5",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 160,
+     "words": "White Mika's clarity",
+     "ref": "forged_identity/cosmic_teachers_arrive#w14851occ5",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 282,
+     "words": "around them",
+     "ref": "forged_identity/cosmic_teachers_arrive#w267occ8",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 282,
+     "words": "physical reality",
+     "ref": "forged_identity/cosmic_teachers_arrive#w192occ13",
+     "place": "The chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "confined reality of Echo Temple's underground chamber",
+     "occ": [
+      "w7120",
+      "w62",
+      "w38occ2",
+      "w9131",
+      "w9068",
+      "p117",
+      "w2146",
+      "w2662"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w7120",
+     "in_pass2": false
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "stone floor of the ancient chamber",
+     "occ": [
+      "w340occ2",
+      "w3710",
+      "w38occ8",
+      "w20occ10",
+      "w821",
+      "w2662occ2"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "continental networks that connected underground spaces",
+     "occ": [
+      "w217",
+      "w37occ3",
+      "w60occ34",
+      "w1007occ4",
+      "w2146occ3",
+      "w21"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w217",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "connection to forces that encompassed continental geology",
+     "occ": [
+      "w302occ3",
+      "w71occ36",
+      "w476occ9",
+      "w60occ49",
+      "w5129occ3",
+      "w217occ2",
+      "w15545"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w302occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "systematic activation of planetary defense mechanisms",
+     "occ": [
+      "w4474occ3",
+      "w5450occ2",
+      "w38occ60",
+      "w103occ7",
+      "w2083",
+      "w3820"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w4474occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "systematic activation of consciousness networks",
+     "occ": [
+      "w4474occ4",
+      "w5450occ3",
+      "w38occ75",
+      "w30occ18",
+      "w37occ5"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w4474occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 56,
+     "kind": "surroundings",
+     "words": "convergence within the underground chamber",
+     "occ": [
+      "w949",
+      "w258occ10",
+      "w20occ74",
+      "w2146occ6",
+      "w2662occ8"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w949",
+     "in_pass2": false
+    },
+    {
+     "line": 68,
+     "kind": "surroundings",
+     "words": "entire chamber to pulse in rhythm with their heartbeat",
+     "occ": [
+      "w381occ4",
+      "w2662occ9",
+      "w71occ70",
+      "w1838",
+      "w19occ24",
+      "w2060",
+      "w88occ31",
+      "w48occ13",
+      "w1450occ4"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w381occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 74,
+     "kind": "surroundings",
+     "words": "transformed the chamber's atmosphere from cool underground calm",
+     "occ": [
+      "w483occ2",
+      "w20occ99",
+      "w2662occ10",
+      "p117occ18",
+      "w1244",
+      "w63occ10",
+      "w2144",
+      "w2146occ8",
+      "w3914"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w483occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 80,
+     "kind": "surroundings",
+     "words": "born from the chamber's shadows",
+     "occ": [
+      "w3468",
+      "w63occ11",
+      "w20occ105",
+      "w2662occ11",
+      "p117occ19",
+      "w2068"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w3468",
+     "in_pass2": false
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "decisions made within the underground chamber",
+     "occ": [
+      "w7498",
+      "w393occ4",
+      "w258occ15",
+      "w20occ115",
+      "w2146occ9",
+      "w2662occ12"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w7498",
+     "in_pass2": false
+    },
+    {
+     "line": 94,
+     "kind": "surroundings",
+     "words": "cosmic forces that were manifesting within the chamber",
+     "occ": [
+      "w58occ40",
+      "w476occ22",
+      "w60occ143",
+      "w365occ6",
+      "w111occ2",
+      "w258occ17",
+      "w20occ122",
+      "w2662occ13"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ40",
+     "in_pass2": false
+    },
+    {
+     "line": 132,
+     "kind": "surroundings",
+     "words": "previous manifestation within the chamber complex",
+     "occ": [
+      "w6268occ3",
+      "w751occ6",
+      "w258occ22",
+      "w20occ150",
+      "w2662occ14",
+      "w1313occ3"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w6268occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 158,
+     "kind": "surroundings",
+     "words": "The chamber filled with potential",
+     "occ": [
+      "w10occ43",
+      "w2662occ15",
+      "w2924",
+      "w88occ67",
+      "w40occ5"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w10occ43",
+     "in_pass2": true
+    },
+    {
+     "line": 192,
+     "kind": "surroundings",
+     "words": "the chamber began to dissolve around them",
+     "occ": [
+      "w20occ200",
+      "w2662occ16",
+      "w577occ4",
+      "w71occ164",
+      "w5096",
+      "w267occ6",
+      "w147occ12"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w20occ200",
+     "in_pass2": false
+    },
+    {
+     "line": 264,
+     "kind": "surroundings",
+     "words": "The chamber's atmosphere settled into focused intensity",
+     "occ": [
+      "w10occ56",
+      "w2662occ17",
+      "p117occ43",
+      "w1244occ2",
+      "w668occ3",
+      "w65occ17",
+      "w404occ4",
+      "w1657occ3"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w10occ56",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "immediate physical limitations of flesh and stone",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 9.4,
+    "truncated": false,
+    "prompt_tokens": 2729,
+    "generated_tokens": 383,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\no15 | place\no16 | place\no17 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | yes\nf9 | no\nf10 | no\nf11 | no\nf12 | yes\nf13 | no\n4 | surroundings | confined reality of Echo Temple's underground chamber\n6 | surroundings | stone floor of the ancient chamber\n16 | surroundings | immediate physical limitations of flesh and stone\n26 | surroundings | continental networks that connected underground spaces\n38 | surroundings | connection to forces that encompassed continental geology\n42 | surroundings | systematic activation of planetary defense mechanisms\n50 | surroundings | systematic activation of consciousness networks\n56 | surroundings | convergence within the underground chamber\n68 | surroundings | entire chamber to pulse in rhythm with their heartbeat\n74 | surroundings | transformed the chamber's atmosphere from cool underground calm\n80 | surroundings | born from the chamber's shadows\n88 | surroundings | decisions made within the underground chamber\n94 | surroundings | cosmic forces that were manifesting within the chamber\n132 | surroundings | previous manifestation within the chamber complex\n158 | surroundings | The chamber filled with potential\n192 | surroundings | the chamber began to dissolve around them\n264 | surroundings | The chamber's atmosphere settled into focused intensity"
+  },
+  {
+   "key": "continental networks",
+   "variants": [
+    {
+     "surface": "continental networks",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w217"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w217",
+     "occs": [
+      "w217",
+      "w37occ3"
+     ],
+     "line": 26,
+     "text": "continental networks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "continental networks",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    26
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "underground spaces across distances measured in hundreds of miles",
+     "occ": [
+      "w2146occ3",
+      "w21",
+      "w84occ3",
+      "w1965",
+      "w2603occ2",
+      "w19occ9",
+      "w713",
+      "w38occ39",
+      "w9385"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 707,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n26 | surroundings | underground spaces across distances measured in hundreds of miles"
+  },
+  {
+   "key": "underground spaces",
+   "variants": [
+    {
+     "surface": "underground spaces",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w2146occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ3",
+     "occs": [
+      "w2146occ3",
+      "w21"
+     ],
+     "line": 26,
+     "text": "underground spaces",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground spaces",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    26
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 26,
+     "words": "one small component",
+     "ref": "forged_identity/cosmic_teachers_arrive#w556",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "walls and floor",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1114",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "continental networks",
+     "ref": "forged_identity/cosmic_teachers_arrive#w217",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "underground spaces across distances measured in hundreds of miles",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ3",
+     "place": "underground spaces",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "physical channels",
+     "ref": "forged_identity/cosmic_teachers_arrive#w192occ5",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "natural cave systems",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1888",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "artificial construction",
+     "ref": "forged_identity/cosmic_teachers_arrive#w3780",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "bedrock",
+     "ref": "forged_identity/cosmic_teachers_arrive#w350",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "ancient water channels",
+     "ref": "forged_identity/cosmic_teachers_arrive#w821occ2",
+     "place": "underground spaces",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "continental networks that connected underground spaces across distances measured in hundreds of miles, all linked through both physical channels and consciousness networks",
+     "occ": [
+      "w217",
+      "w37occ3",
+      "w60occ34",
+      "w1007occ4",
+      "w2146occ3",
+      "w21",
+      "w84occ3",
+      "w1965",
+      "w2603occ2",
+      "w19occ9",
+      "w713",
+      "w38occ39",
+      "w9385",
+      "p26occ22",
+      "w148occ2",
+      "w4511occ3",
+      "w35occ7",
+      "w689",
+      "w192occ5",
+      "w138",
+      "w24occ31",
+      "w30occ10",
+      "w37occ4"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w217",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 803,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n26 | surroundings | continental networks that connected underground spaces across distances measured in hundreds of miles, all linked through both physical channels and consciousness networks"
+  },
+  {
+   "key": "ancient water channels",
+   "variants": [
+    {
+     "surface": "The ancient water channels",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w10occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w821occ2",
+     "occs": [
+      "w821occ2",
+      "w571",
+      "w138occ2"
+     ],
+     "line": 26,
+     "text": "ancient water channels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The ancient water channels",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    26
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 26,
+     "words": "walls and floor",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1114",
+     "place": "The ancient water channels",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "bedrock",
+     "ref": "forged_identity/cosmic_teachers_arrive#w350",
+     "place": "The ancient water channels",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "natural cave systems",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1888",
+     "place": "The ancient water channels",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "artificial construction",
+     "ref": "forged_identity/cosmic_teachers_arrive#w3780",
+     "place": "The ancient water channels",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "ancient water channels",
+     "ref": "forged_identity/cosmic_teachers_arrive#w821occ2",
+     "place": "The ancient water channels",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "geometric patterns",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1175",
+     "place": "The ancient water channels",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "continental networks that connected underground spaces across distances measured in hundreds of miles",
+     "occ": [
+      "w217",
+      "w37occ3",
+      "w60occ34",
+      "w1007occ4",
+      "w2146occ3",
+      "w21",
+      "w84occ3",
+      "w1965",
+      "w2603occ2",
+      "w19occ9",
+      "w713",
+      "w38occ39",
+      "w9385"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w217",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "geometric patterns carved into bedrock",
+     "occ": [
+      "w1175",
+      "w97",
+      "w443",
+      "w65occ2",
+      "w350"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w1175",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "careful integration of natural cave systems with artificial construction",
+     "occ": [
+      "w1580",
+      "w1817occ3",
+      "w38occ41",
+      "w1888",
+      "w4922",
+      "w2649occ2",
+      "w88occ12",
+      "w3780",
+      "w2668"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w1580",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "function",
+     "words": "preservation and transmission of knowledge across cosmic cycles",
+     "occ": [
+      "w4387",
+      "w24occ32",
+      "w6372",
+      "w38occ43",
+      "w270occ8",
+      "w84occ4",
+      "w58occ12",
+      "w2583occ3"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w4387",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 767,
+    "generated_tokens": 95,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\n26 | surroundings | continental networks that connected underground spaces across distances measured in hundreds of miles\n26 | surroundings | geometric patterns carved into bedrock\n26 | surroundings | careful integration of natural cave systems with artificial construction\n26 | function | preservation and transmission of knowledge across cosmic cycles"
+  },
+  {
+   "key": "bedrock",
+   "variants": [
+    {
+     "surface": "bedrock",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w350"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w350",
+     "occs": [
+      "w350"
+     ],
+     "line": 26,
+     "text": "bedrock",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w350occ2",
+     "occs": [
+      "w350occ2"
+     ],
+     "line": 70,
+     "text": "bedrock",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ],
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "natural cave systems",
+   "variants": [
+    {
+     "surface": "natural cave systems",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w1888"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1888",
+     "occs": [
+      "w1888",
+      "w4922",
+      "w2649occ2"
+     ],
+     "line": 26,
+     "text": "natural cave systems",
+     "pass1": "model",
+     "usage": "adjective"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "natural cave systems",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    26
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 26,
+     "words": "one small component of continental networks",
+     "ref": "forged_identity/cosmic_teachers_arrive#w556",
+     "place": "natural cave systems",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "underground spaces across distances measured in hundreds of miles",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ3",
+     "place": "natural cave systems",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "physical channels",
+     "ref": "forged_identity/cosmic_teachers_arrive#w192occ5",
+     "place": "natural cave systems",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "artificial construction",
+     "ref": "forged_identity/cosmic_teachers_arrive#w3780",
+     "place": "natural cave systems",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "continental networks that connected underground spaces across distances measured in hundreds of miles",
+     "occ": [
+      "w217",
+      "w37occ3",
+      "w60occ34",
+      "w1007occ4",
+      "w2146occ3",
+      "w21",
+      "w84occ3",
+      "w1965",
+      "w2603occ2",
+      "w19occ9",
+      "w713",
+      "w38occ39",
+      "w9385"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w217",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 752,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective | natural cave systems\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n26 | surroundings | continental networks that connected underground spaces across distances measured in hundreds of miles"
+  },
+  {
+   "key": "echo temple",
+   "variants": [
+    {
+     "surface": "Echo Temple",
+     "types": [
+      "region",
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w9131occ3"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w9131",
+     "occs": [
+      "w9131",
+      "w9068"
+     ],
+     "line": 4,
+     "text": "Echo Temple",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w9131occ2",
+     "occs": [
+      "w9131occ2",
+      "w9068occ2"
+     ],
+     "line": 32,
+     "text": "Echo Temple",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w9131occ3",
+     "occs": [
+      "w9131occ3",
+      "w9068occ3"
+     ],
+     "line": 172,
+     "text": "Echo Temple",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w9131occ4",
+     "occs": [
+      "w9131occ4",
+      "w9068occ4"
+     ],
+     "line": 260,
+     "text": "Echo Temple",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     172,
+     172
+    ],
+    [
+     260,
+     260
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Echo Temple",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    32,
+    172,
+    260
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 260,
+     "words": "portal",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2280",
+     "place": "Echo Temple",
+     "verdict": "no"
+    },
+    {
+     "line": 260,
+     "words": "behind them",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2506occ2",
+     "place": "Echo Temple",
+     "verdict": "no"
+    },
+    {
+     "line": 260,
+     "words": "chambers",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2656occ2",
+     "place": "Echo Temple",
+     "verdict": "yes"
+    },
+    {
+     "line": 260,
+     "words": "back to Echo Temple",
+     "ref": "forged_identity/cosmic_teachers_arrive#w276occ4",
+     "place": "Echo Temple",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "infinite expanse of the Akashic Records",
+     "occ": [
+      "w1203",
+      "w4799",
+      "w38",
+      "w20occ2",
+      "w259",
+      "w260"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w1203",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "confined reality of Echo Temple's underground chamber",
+     "occ": [
+      "w7120",
+      "w62",
+      "w38occ2",
+      "w9131",
+      "w9068",
+      "p117",
+      "w2146",
+      "w2662"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w7120",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Echo Temple's underground chambers",
+     "occ": [
+      "w9131occ2",
+      "w9068occ2",
+      "p117occ9",
+      "w2146occ4",
+      "w2656"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w9131occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 172,
+     "kind": "surroundings",
+     "words": "Echo Temple",
+     "occ": [
+      "w9131occ3",
+      "w9068occ3"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w9131occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 260,
+     "kind": "surroundings",
+     "words": "Echo Temple's more familiar chambers",
+     "occ": [
+      "w9131occ4",
+      "w9068occ4",
+      "p117occ42",
+      "w359",
+      "w2932occ3",
+      "w2656occ2"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w9131occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 260,
+     "kind": "surroundings",
+     "words": "portal that opened behind them",
+     "occ": [
+      "w2280",
+      "w60occ363",
+      "w1407",
+      "w2506occ2",
+      "w147occ14"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w2280",
+     "in_pass2": true
+    },
+    {
+     "line": 260,
+     "kind": "surroundings",
+     "words": "back to Echo Temple",
+     "occ": [
+      "w276occ4",
+      "w71occ221",
+      "w9131occ4",
+      "w9068occ4"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w276occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 1006,
+    "generated_tokens": 123,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\n4 | surroundings | infinite expanse of the Akashic Records\n4 | surroundings | confined reality of Echo Temple's underground chamber\n32 | surroundings | Echo Temple's underground chambers\n172 | surroundings | Echo Temple\n260 | surroundings | Echo Temple's more familiar chambers\n260 | surroundings | portal that opened behind them\n260 | surroundings | back to Echo Temple"
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w1245occ7"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 52,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1245occ2",
+     "occs": [
+      "w1245occ2"
+     ],
+     "line": 58,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1245occ3",
+     "occs": [
+      "w1245occ3"
+     ],
+     "line": 74,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1245occ4",
+     "occs": [
+      "w1245occ4"
+     ],
+     "line": 80,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1245occ5",
+     "occs": [
+      "w1245occ5"
+     ],
+     "line": 120,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1245occ6",
+     "occs": [
+      "w1245occ6"
+     ],
+     "line": 122,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1245occ7",
+     "occs": [
+      "w1245occ7"
+     ],
+     "line": 200,
+     "text": "air",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1245occ8",
+     "occs": [
+      "w1245occ8"
+     ],
+     "line": 200,
+     "text": "air",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1245occ9",
+     "occs": [
+      "w1245occ9"
+     ],
+     "line": 208,
+     "text": "air",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     200,
+     200
+    ],
+    [
+     208,
+     208
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "tidal rhythms",
+   "variants": [
+    {
+     "surface": "tidal rhythms",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w231occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w231",
+     "occs": [
+      "w231",
+      "w2096occ2"
+     ],
+     "line": 60,
+     "text": "tidal rhythms",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w231occ2",
+     "occs": [
+      "w231occ2",
+      "w2096occ3"
+     ],
+     "line": 128,
+     "text": "tidal rhythms",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     60,
+     60
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "underground complex",
+   "variants": [
+    {
+     "surface": "the underground complex",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w20occ91"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ7",
+     "occs": [
+      "w2146occ7",
+      "w1313occ2"
+     ],
+     "line": 68,
+     "text": "underground complex",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     68,
+     68
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the underground complex",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    68
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 68,
+     "words": "skin that appeared like bark yet possessed the smoothness of polished jade",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1045",
+     "place": "the underground complex",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "underground complex",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ7",
+     "place": "the underground complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 68,
+     "words": "stone floor",
+     "ref": "forged_identity/cosmic_teachers_arrive#w340occ4",
+     "place": "the underground complex",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 68,
+     "kind": "surroundings",
+     "words": "the entire chamber",
+     "occ": [
+      "w20occ90",
+      "w381occ4",
+      "w2662occ9"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w20occ90",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 719,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\n68 | surroundings | the entire chamber"
+  },
+  {
+   "key": "sky",
+   "variants": [
+    {
+     "surface": "sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w445"
+    },
+    {
+     "surface": "the sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w20occ254"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w445",
+     "occs": [
+      "w445"
+     ],
+     "line": 70,
+     "text": "sky",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w445occ2",
+     "occs": [
+      "w445occ2"
+     ],
+     "line": 82,
+     "text": "sky",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w445occ3",
+     "occs": [
+      "w445occ3"
+     ],
+     "line": 152,
+     "text": "sky",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w445occ4",
+     "occs": [
+      "w445occ4"
+     ],
+     "line": 274,
+     "text": "sky",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     274,
+     274
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "sky",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "the sky",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70,
+    82,
+    152,
+    274
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 1001,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | place\no4 | figurative"
+  },
+  {
+   "key": "violet mika",
+   "variants": [
+    {
+     "surface": "Violet Mika",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w7220occ5"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w7220",
+     "occs": [
+      "w7220",
+      "w7362occ9"
+     ],
+     "line": 86,
+     "text": "Violet Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w7220occ2",
+     "occs": [
+      "w7220occ2",
+      "w7362occ10"
+     ],
+     "line": 88,
+     "text": "Violet Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w7220occ3",
+     "occs": [
+      "w7220occ3",
+      "w7362occ15"
+     ],
+     "line": 120,
+     "text": "Violet Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w7220occ4",
+     "occs": [
+      "w7220occ4",
+      "w7362occ20"
+     ],
+     "line": 150,
+     "text": "Violet Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w7220occ5",
+     "occs": [
+      "w7220occ5",
+      "w7362occ27"
+     ],
+     "line": 180,
+     "text": "Violet Mika",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w7220occ6",
+     "occs": [
+      "w7220occ6",
+      "w7362occ31"
+     ],
+     "line": 216,
+     "text": "Violet Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w7220occ7",
+     "occs": [
+      "w7220occ7",
+      "w7362occ32"
+     ],
+     "line": 236,
+     "text": "Violet Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w7220occ8",
+     "occs": [
+      "w7220occ8",
+      "w7362occ33"
+     ],
+     "line": 240,
+     "text": "Violet Mika",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     86,
+     86
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     216,
+     216
+    ],
+    [
+     236,
+     236
+    ],
+    [
+     240,
+     240
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "bridge between worlds",
+   "variants": [
+    {
+     "surface": "The bridge between worlds",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w10occ28"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w283",
+     "occs": [
+      "w283",
+      "w22occ16",
+      "w3155occ2"
+     ],
+     "line": 88,
+     "text": "bridge between worlds",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The bridge between worlds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 680,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | The bridge between worlds"
+  },
+  {
+   "key": "chamber complex",
+   "variants": [
+    {
+     "surface": "chamber complex",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w2662occ14"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ14",
+     "occs": [
+      "w2662occ14",
+      "w1313occ3"
+     ],
+     "line": 132,
+     "text": "chamber complex",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "chamber complex",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    132
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 132,
+     "words": "chamber complex",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2662occ14",
+     "place": "chamber complex",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 132,
+     "kind": "place",
+     "words": "chamber complex",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 615,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n132 | place | chamber complex"
+  },
+  {
+   "key": "cosmic fire",
+   "variants": [
+    {
+     "surface": "cosmic fire",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w58occ58"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ58",
+     "occs": [
+      "w58occ58",
+      "w3135occ6"
+     ],
+     "line": 140,
+     "text": "cosmic fire",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ68",
+     "occs": [
+      "w58occ68",
+      "w3135occ7"
+     ],
+     "line": 160,
+     "text": "cosmic fire",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ105",
+     "occs": [
+      "w58occ105",
+      "w3135occ10"
+     ],
+     "line": 232,
+     "text": "cosmic fire",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     140,
+     140
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     232,
+     232
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "glacier ice",
+   "variants": [
+    {
+     "surface": "glacier ice",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w6029"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w6029",
+     "occs": [
+      "w6029",
+      "w1030"
+     ],
+     "line": 146,
+     "text": "glacier ice",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     146,
+     146
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "red mika's forge",
+   "variants": [
+    {
+     "surface": "Red Mika's forge",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w3506occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w3506occ5",
+     "occs": [
+      "w3506occ5",
+      "w7362occ23",
+      "p117occ26",
+      "w4376occ3"
+     ],
+     "line": 160,
+     "text": "Red Mika's forge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     160,
+     160
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Red Mika's forge",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    160
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 160,
+     "kind": "surroundings",
+     "words": "Red Mika's forge and White Mika's clarity",
+     "occ": [
+      "w3506occ5",
+      "w7362occ23",
+      "p117occ26",
+      "w4376occ3",
+      "w24occ163",
+      "w14851occ5",
+      "w7362occ24",
+      "p117occ27",
+      "w2671occ6"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w3506occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n160 | surroundings | Red Mika's forge and White Mika's clarity"
+  },
+  {
+   "key": "white mika's clarity",
+   "variants": [
+    {
+     "surface": "White Mika's clarity",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w14851occ5"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w14851occ5",
+     "occs": [
+      "w14851occ5",
+      "w7362occ24",
+      "p117occ27",
+      "w2671occ6"
+     ],
+     "line": 160,
+     "text": "White Mika's clarity",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w14851occ6",
+     "occs": [
+      "w14851occ6",
+      "w7362occ26",
+      "p117occ29",
+      "w2671occ7"
+     ],
+     "line": 160,
+     "text": "White Mika's clarity",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     160,
+     160
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "underground stone",
+   "variants": [
+    {
+     "surface": "underground stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w2146occ10"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2146occ10",
+     "occs": [
+      "w2146occ10",
+      "w340occ6"
+     ],
+     "line": 192,
+     "text": "underground stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     192,
+     192
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "vast crystalline cavern",
+   "variants": [
+    {
+     "surface": "vast crystalline cavern",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w2181occ6"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2181occ6",
+     "occs": [
+      "w2181occ6",
+      "w36occ2",
+      "w7142"
+     ],
+     "line": 192,
+     "text": "vast crystalline cavern",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     192,
+     192
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "vast crystalline cavern",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    192,
+    194
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 194,
+     "words": "familiar stone walls flowed like liquid",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2932occ2",
+     "place": "vast crystalline cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 194,
+     "words": "architecture designed according to principles that transcended normal engineering",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1186",
+     "place": "vast crystalline cavern",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 192,
+     "kind": "place",
+     "words": "vast crystalline cavern",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 738,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n192 | place | vast crystalline cavern"
+  },
+  {
+   "key": "familiar stone walls",
+   "variants": [
+    {
+     "surface": "familiar stone walls",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w2932occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2932occ2",
+     "occs": [
+      "w2932occ2",
+      "w340occ7",
+      "w1114occ2"
+     ],
+     "line": 194,
+     "text": "familiar stone walls",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     194,
+     194
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "glowing floor",
+   "variants": [
+    {
+     "surface": "glowing floor",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w1837occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w1837occ2",
+     "occs": [
+      "w1837occ2",
+      "w3710occ4"
+     ],
+     "line": 196,
+     "text": "glowing floor",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     196,
+     196
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystalline surfaces",
+   "variants": [
+    {
+     "surface": "crystalline surfaces",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w36occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w36occ3",
+     "occs": [
+      "w36occ3",
+      "w1380"
+     ],
+     "line": 196,
+     "text": "crystalline surfaces",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     196,
+     196
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "living rock",
+   "variants": [
+    {
+     "surface": "living rock",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w470occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w470occ4",
+     "occs": [
+      "w470occ4",
+      "w632"
+     ],
+     "line": 198,
+     "text": "living rock",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     198,
+     198
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "cosmic environment",
+   "variants": [
+    {
+     "surface": "cosmic environment",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w58occ98"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ89",
+     "occs": [
+      "w58occ89",
+      "w5874"
+     ],
+     "line": 200,
+     "text": "cosmic environment",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ95",
+     "occs": [
+      "w58occ95",
+      "w5874occ3"
+     ],
+     "line": 206,
+     "text": "cosmic environment",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ98",
+     "occs": [
+      "w58occ98",
+      "w5874occ4"
+     ],
+     "line": 212,
+     "text": "cosmic environment",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     200,
+     200
+    ],
+    [
+     206,
+     206
+    ],
+    [
+     212,
+     212
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cosmic environment",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    200,
+    206,
+    212
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 212,
+     "words": "resonated through the cosmic environment",
+     "ref": "forged_identity/cosmic_teachers_arrive#w1070occ5",
+     "place": "cosmic environment",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 200,
+     "kind": "surroundings",
+     "words": "air",
+     "occ": [
+      "w1245occ7"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w1245occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 206,
+     "kind": "surroundings",
+     "words": "Her skin began to tingle with sensations",
+     "occ": [
+      "w74occ9",
+      "w1045occ2",
+      "w577occ5",
+      "w71occ181",
+      "w17528",
+      "w88occ89",
+      "w10902"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w74occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 212,
+     "kind": "surroundings",
+     "words": "ancient words",
+     "occ": [
+      "w821occ10",
+      "w1130occ15"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w821occ10",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 881,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\n200 | surroundings | air\n206 | surroundings | Her skin began to tingle with sensations\n212 | surroundings | ancient words"
+  },
+  {
+   "key": "crystalline architecture",
+   "variants": [
+    {
+     "surface": "crystalline architecture",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w36occ4"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w36occ4",
+     "occs": [
+      "w36occ4",
+      "w1186occ3"
+     ],
+     "line": 200,
+     "text": "crystalline architecture",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     200,
+     200
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "crystalline architecture",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    200
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 200,
+     "words": "crystalline architecture",
+     "ref": "forged_identity/cosmic_teachers_arrive#w36occ4",
+     "place": "crystalline architecture",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 200,
+     "kind": "function",
+     "words": "response mechanisms within the crystalline architecture",
+     "occ": [
+      "w581occ11",
+      "w3820occ2",
+      "w258occ24",
+      "w20occ210",
+      "w36occ4",
+      "w1186occ3"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w581occ11",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 655,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n200 | function | response mechanisms within the crystalline architecture"
+  },
+  {
+   "key": "cosmic training environment",
+   "variants": [
+    {
+     "surface": "cosmic training environment",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w58occ92"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ92",
+     "occs": [
+      "w58occ92",
+      "w3387occ24",
+      "w5874occ2"
+     ],
+     "line": 204,
+     "text": "cosmic training environment",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ121",
+     "occs": [
+      "w58occ121",
+      "w3387occ31",
+      "w5874occ5"
+     ],
+     "line": 262,
+     "text": "cosmic training environment",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     204,
+     204
+    ],
+    [
+     262,
+     262
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cosmic training environment",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    204,
+    206,
+    262
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 204,
+     "words": "cosmic training environment",
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ92",
+     "place": "cosmic training environment",
+     "verdict": "no"
+    },
+    {
+     "line": 206,
+     "words": "cosmic environment",
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ95",
+     "place": "cosmic training environment",
+     "verdict": "no"
+    },
+    {
+     "line": 262,
+     "words": "cosmic training environment",
+     "ref": "forged_identity/cosmic_teachers_arrive#w58occ121",
+     "place": "cosmic training environment",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 204,
+     "kind": "surroundings",
+     "words": "within the cosmic training environment",
+     "occ": [
+      "w258occ26",
+      "w20occ212",
+      "w58occ92",
+      "w3387occ24",
+      "w5874occ2"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w258occ26",
+     "in_pass2": true
+    },
+    {
+     "line": 262,
+     "kind": "surroundings",
+     "words": "removing them from cosmic training environment",
+     "occ": [
+      "w6574",
+      "w147occ17",
+      "w63occ33",
+      "w58occ121",
+      "w3387occ31",
+      "w5874occ5"
+     ],
+     "ref": "forged_identity/cosmic_teachers_arrive#w6574",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 852,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\n204 | surroundings | within the cosmic training environment\n262 | surroundings | removing them from cosmic training environment"
+  },
+  {
+   "key": "obsidian scales",
+   "variants": [
+    {
+     "surface": "obsidian scales",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w4603"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w4603",
+     "occs": [
+      "w4603",
+      "w3225occ12"
+     ],
+     "line": 226,
+     "text": "obsidian scales",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     226,
+     226
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "shadowstone",
+   "variants": [
+    {
+     "surface": "shadowstone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w18338"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w18338",
+     "occs": [
+      "w18338"
+     ],
+     "line": 230,
+     "text": "shadowstone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     230,
+     230
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "halls",
+   "variants": [
+    {
+     "surface": "these halls",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w511occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w2723",
+     "occs": [
+      "w2723"
+     ],
+     "line": 240,
+     "text": "halls",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     240,
+     240
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "these halls",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    240
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 240,
+     "words": "these halls",
+     "ref": "forged_identity/cosmic_teachers_arrive#w511occ3",
+     "place": "these halls",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 240,
+     "kind": "place",
+     "words": "these halls",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 702,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n240 | place | these halls"
+  },
+  {
+   "key": "ground",
+   "variants": [
+    {
+     "surface": "the ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/cosmic_teachers_arrive#w20occ253"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/cosmic_teachers_arrive#w196",
+     "occs": [
+      "w196"
+     ],
+     "line": 274,
+     "text": "ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     274,
+     274
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ground",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    274
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 274,
+     "words": "Green",
+     "ref": "forged_identity/cosmic_teachers_arrive#w2149occ8",
+     "place": "the ground",
+     "verdict": "no"
+    },
+    {
+     "line": 274,
+     "words": "ground we stand on",
+     "ref": "forged_identity/cosmic_teachers_arrive#w196",
+     "place": "the ground",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 274,
+     "kind": "place",
+     "words": "the ground we stand on",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 658,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n274 | place | the ground we stand on"
+  }
+ ],
+ "counts": {
+  "subjects": 42,
+  "read": 24,
+  "occurrences": 125,
+  "pass1_model": 63,
+  "pass1_text match": 52,
+  "pass1_missing": 10,
+  "usage": {
+   "place": 49,
+   "figurative": 22,
+   "adjective": 1,
+   "other": 0,
+   "unclear": 0,
+   "null": 53
+  },
+  "type_conflicts": 3,
+  "pass2_judged": {
+   "yes": 24,
+   "no": 50,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 0,
+   "surroundings": 71,
+   "spatial": 0,
+   "former_state": 1,
+   "function": 3,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 0
+  },
+  "missed_descriptions": 44,
+  "unverified": 8,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 44.6
+ },
+ "seconds_this_run": 45.1
+}

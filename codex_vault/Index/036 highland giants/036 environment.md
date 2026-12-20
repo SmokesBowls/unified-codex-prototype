@@ -1,0 +1,455 @@
+---
+chapter_number: '036'
+chapter: the_ragnarok/highland_giants
+index_kind: environment inventory
+source: book_06_the_ragnarok/036_highland_giants.md
+source_sha256: b6a73f83204c0984f8b9ec0eff466477aef296d425cc01adafc4478033c8c634
+index_basis: stated in the text, chapter level
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Environment inventory · the_ragnarok/highland_giants
+
+What the chapter states about its environments, for whoever constructs them. Each detail appears once, with its occurrence id; no place owns it and nothing says where it stands. Scene grouping waits for scene boundaries. Places themselves: see the locations index.
+
+283 details (169 shorter phrases kept inside longer ones), from 953 description-pass copies.
+
+## Terrain
+
+- L4 “fractured salt” (the_ragnarok/highland_giants#w2541) · within “the fractured salt”
+- L22 “desolate courtyard” (the_ragnarok/highland_giants#w11408occ2)
+- L28 “fused glass” (the_ragnarok/highland_giants#w4842) · within “leaving the fused glass behind”
+- L28 “harsh ochre sands” (the_ragnarok/highland_giants#w6145occ2)
+- L30 “sand beneath Geralt’s boots” (the_ragnarok/highland_giants#w1312occ2) · within “the sand beneath Geralt’s boots”
+- L30 “sand” (the_ragnarok/highland_giants#w1312occ2) · within “the sand beneath Geralt’s boots”
+- L30 “the scarred depression” (the_ragnarok/highland_giants#w20occ92) · within “towards the scarred depression he’d just climbed from”
+- L34 “packed earth” (the_ragnarok/highland_giants#w2248) · within “packed earth strewn with hardy alpine grasses”
+- L34 “Snow-capped peaks” (the_ragnarok/highland_giants#w12039) · within “Snow-capped peaks loomed in the distance”
+- L34 “rocky plateaus” (the_ragnarok/highland_giants#w10361)
+- L34 “Sand yielded to gravel, then to packed earth” (the_ragnarok/highland_giants#w2218) · contains “Sand yielded to gravel” (terrain); “gravel” (terrain, material); “Sand” (terrain, material)
+- L34 “fractured stone” (the_ragnarok/highland_giants#w2541occ3) · also material
+- L34 “choking dunes” (the_ragnarok/highland_giants#w8044)
+- L58 “steep and silent” (the_ragnarok/highland_giants#w11264) · contains “steep” (terrain)
+- L58 “sheer cliffs and swirling mist” (the_ragnarok/highland_giants#w1322) · contains “swirling mist” (water, surroundings, light_atmosphere); “sheer cliffs” (terrain)
+- L58 “scree slopes and knife-edge ridges” (the_ragnarok/highland_giants#w4483) · contains “knife-edge ridges” (terrain, shape_size); “scree slopes” (terrain)
+- L62 “slick ice” (the_ragnarok/highland_giants#w11165)
+- L62 “rock face” (the_ragnarok/highland_giants#w632)
+- L62 “narrow ledge” (the_ragnarok/highland_giants#w7153) · also structure
+- L64 “ledge” (the_ragnarok/highland_giants#w11075occ3)
+- L64 “invisible platform of solidified mist” (the_ragnarok/highland_giants#w2263) · also appearance, structure · contains “invisible platform” (material, structure, surroundings); “solidified mist” (material)
+- L64 “rock” (the_ragnarok/highland_giants#w632occ2)
+- L70 “vast, impossible plaza carved from living cloud” (the_ragnarok/highland_giants#w2181occ2) · within “mist parted onto a vast, impossible plaza carved from living cloud and gleaming ice-crystal”
+- L70 “The bridge steadied” (the_ragnarok/highland_giants#w10occ94)
+- L74 “cloud plaza” (the_ragnarok/highland_giants#w7942occ6)
+- L78 “a narrow causeway of pure, transparent ice spanning a fathomless chasm” (the_ragnarok/highland_giants#w27occ97) · within “Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm”
+- L78 “spanning a fathomless chasm” (the_ragnarok/highland_giants#w5881) · within “Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm”
+- L78 “a fathomless chasm” (the_ragnarok/highland_giants#w27occ98) · within “Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm”
+- L78 “fathomless chasm” (the_ragnarok/highland_giants#w12214) · within “Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm”
+- L80 “icy floor” (the_ragnarok/highland_giants#w11965occ4) · within “embedded in the icy floor of the Heartpeak cavern”
+- L86 “obsidian stairwell” (the_ragnarok/highland_giants#w4603occ8) · also appearance · contains “obsidian” (material)
+- L88 “The stairs were impossibly smooth” (the_ragnarok/highland_giants#w10occ125) · contains “impossibly smooth” (material, appearance)
+- L98 “where spatial dimensions frayed like rotten cloth” (the_ragnarok/highland_giants#w29occ8) · within “corridor where spatial dimensions frayed like rotten cloth”
+- L138 “rough-hewn stone” (the_ragnarok/highland_giants#w1334occ5) · within “flickering torchlight on rough-hewn stone”
+
+## Vegetation
+
+- L28 “Tufts of fur” (the_ragnarok/highland_giants#w12014) · within “Tufts of fur the color of dried blood and burnt sand”
+- L34 “Scrubby trees” (the_ragnarok/highland_giants#w12041) · also material
+- L34 “packed earth strewn with hardy alpine grasses” (the_ragnarok/highland_giants#w2248) · contains “hardy alpine grasses” (vegetation, material); “alpine grasses” (vegetation); “packed earth” (terrain, material)
+
+## Water
+
+- L10 “tasting of ozone” (the_ragnarok/highland_giants#w6887) · within “tasting of ozone and regret”
+- L34 “a rushing glacial stream” (the_ragnarok/highland_giants#w27occ30) · within “Below, nestled in a sheltered valley bowl beside a rushing glacial stream”
+- L34 “rushing glacial stream” (the_ragnarok/highland_giants#w6060) · within “Below, nestled in a sheltered valley bowl beside a rushing glacial stream”
+- L34 “groundwater” (the_ragnarok/highland_giants#w12042)
+- L46 “Good water” (the_ragnarok/highland_giants#w7814)
+- L56 “mist” (the_ragnarok/highland_giants#w1363) · also light_atmosphere
+- L58 “swirling mist” (the_ragnarok/highland_giants#w6856occ3) · within “sheer cliffs and swirling mist”
+- L74 “sphere of swirling, captured storm-light” (the_ragnarok/highland_giants#w8647) · within “holding a sphere of swirling, captured storm-light”
+- L125 “corruption bleeding through water” (the_ragnarok/highland_giants#w5265)
+
+## Structures
+
+- L4 “The Tower” (the_ragnarok/highland_giants#w10occ5)
+- L6 “That place” (the_ragnarok/highland_giants#w721)
+- L8 “The Tower’s entrance” (the_ragnarok/highland_giants#w10occ8)
+- L8 “a closing door” (the_ragnarok/highland_giants#w27occ4)
+- L10 “the Tower’s dark maw” (the_ragnarok/highland_giants#w20occ19) · contains “the Tower” (structure); “dark maw” (light_atmosphere, appearance)
+- L10 “the shadowed throat of the Echo Tower” (the_ragnarok/highland_giants#w20occ22) · contains “shadowed throat of the Echo Tower” (surroundings); “shadowed throat” (light_atmosphere, appearance); “shadowed” (light_atmosphere)
+- L12 “dark entrance” (the_ragnarok/highland_giants#w1698occ2) · within “dark entrance swallowing them”
+- L12 “obsidian walls” (the_ragnarok/highland_giants#w4603occ2) · also material · contains “obsidian” (material)
+- L14 “walls curving upward” (the_ragnarok/highland_giants#w1114occ2) · within “walls curving upward into darkness”
+- L14 “walls” (the_ragnarok/highland_giants#w1114occ2) · within “walls curving upward into darkness”
+- L14 “corridor” (the_ragnarok/highland_giants#w7141)
+- L18 “Five arched doorways stood open around its perimeter” (the_ragnarok/highland_giants#w2023) · also appearance · contains “Five arched doorways” (structure); “around its perimeter” (spatial)
+- L18 “a single, immense mirror dominating the far wall” (the_ragnarok/highland_giants#w27occ11) · contains “single, immense mirror dominating the far wall” (structure); “single, immense mirror” (structure, shape_size); “far wall” (spatial)
+- L24 “biers of shimmering energy” (the_ragnarok/highland_giants#w12008) · contains “shimmering energy” (appearance)
+- L24 “five open doorways” (the_ragnarok/highland_giants#w1670occ5)
+- L28 “shovel-like claws” (the_ragnarok/highland_giants#w12020)
+- L28 “Useless, leathery wings” (the_ragnarok/highland_giants#w12021) · also appearance · contains “leathery wings” (material)
+- L28 “crushing, bony grip” (the_ragnarok/highland_giants#w1272) · also appearance · contains “bony grip” (material)
+- L28 “blade hilt” (the_ragnarok/highland_giants#w4553)
+- L28 “thick, muscular tails” (the_ragnarok/highland_giants#w6862occ3) · also appearance
+- L34 “a central fire pit” (the_ragnarok/highland_giants#w27occ32) · within “clustered around a central fire pit”
+- L34 “central fire pit” (the_ragnarok/highland_giants#w2636) · within “clustered around a central fire pit”
+- L34 “Sturdy hide tents” (the_ragnarok/highland_giants#w12047)
+- L34 “Sharpened stakes formed a defensive perimeter” (the_ragnarok/highland_giants#w12049) · contains “defensive perimeter” (spatial, structure); “Sharpened stakes” (structure)
+- L36 “outside the tents” (the_ragnarok/highland_giants#w3299) · contains “tents” (structure)
+- L46 “fire pit” (the_ragnarok/highland_giants#w3135occ4) · within “near the fire pit”
+- L46 “tents” (the_ragnarok/highland_giants#w12048occ4)
+- L46 “a hide stool” (the_ragnarok/highland_giants#w27occ40) · contains “hide stool” (material)
+- L58 “the Whispering Stone” (the_ragnarok/highland_giants#w20occ194)
+- L58 “massive, weathered monolith” (the_ragnarok/highland_giants#w420occ2)
+- L58 “etched with faint, swirling symbols” (the_ragnarok/highland_giants#w4605occ3) · also appearance · contains “faint, swirling symbols” (appearance)
+- L62 “colossal cave mouth high above – the Giant's threshold” (the_ragnarok/highland_giants#w11571) · contains “colossal cave mouth” (surroundings, structure); “high above” (spatial)
+- L64 “invisible platform” (the_ragnarok/highland_giants#w2263) · within “invisible platform of solidified mist”
+- L68 “disc of mist” (the_ragnarok/highland_giants#w12169occ2)
+- L68 “mist-platforms” (the_ragnarok/highland_giants#w1363occ9)
+- L70 “vast, impossible plaza carved from living cloud and gleaming ice-crystal” (the_ragnarok/highland_giants#w2181occ2) · within “mist parted onto a vast, impossible plaza carved from living cloud and gleaming ice-crystal”
+- L70 “more Giants” (the_ragnarok/highland_giants#w359occ3) · within “more Giants, their frost-pale eyes watching, waiting”
+- L70 “cloud-bridge” (the_ragnarok/highland_giants#w7942occ4) · within “The cloud-bridge felt like walking through solidified thought”
+- L70 “Structures shimmered into view – libraries formed from frozen lightning, archives held in suspended raindrops” (the_ragnarok/highland_giants#w5889) · contains “Structures shimmered into view – libraries formed from frozen lightning” (appearance); “libraries formed from frozen lightning” (structure, material); “archives held in suspended raindrops” (structure, surroundings); “Structures shimmered into view” (surroundings, light_atmosphere)
+- L72 “crystalline archives” (the_ragnarok/highland_giants#w36)
+- L74 “dais etched with harmonic sigils” (the_ragnarok/highland_giants#w12201) · contains “etched with harmonic sigils” (appearance)
+- L74 “plinth of flawless blue ice” (the_ragnarok/highland_giants#w12202) · also material · contains “flawless blue ice” (material); “plinth” (material)
+- L76 “towering archway carved from glacial ice” (the_ragnarok/highland_giants#w2174)
+- L78 “embedded like a splinter in the mountain’s core” (the_ragnarok/highland_giants#w4205) · within “Far below, embedded like a splinter in the mountain’s core”
+- L78 “a narrow causeway of pure, transparent ice” (the_ragnarok/highland_giants#w27occ97) · within “Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm”
+- L78 “a colossal spike of dark Annunaki metal” (the_ragnarok/highland_giants#w27occ100) · also shape_size · contains “colossal spike of dark Annunaki metal” (appearance); “dark Annunaki metal” (material); “a colossal spike” (shape_size)
+- L80 “apex” (the_ragnarok/highland_giants#w7476occ2)
+- L82 “foundational chroniton lattice” (the_ragnarok/highland_giants#w4676)
+- L82 “primary vrill collectors” (the_ragnarok/highland_giants#w948)
+- L86 “the Heartpeak spire” (the_ragnarok/highland_giants#w20occ331) · within “before the Heartpeak spire”
+- L86 “newly forged lattice” (the_ragnarok/highland_giants#w1252)
+- L100 “stair” (the_ragnarok/highland_giants#w12272) · within “obsidian stair”
+- L100 “solidified step-platform” (the_ragnarok/highland_giants#w1210occ7)
+- L100 “stairwell” (the_ragnarok/highland_giants#w12238occ2)
+- L100 “stair beneath his hands” (the_ragnarok/highland_giants#w12272occ2) · contains “beneath his hands” (spatial)
+- L100 “obsidian underfoot” (the_ragnarok/highland_giants#w4603occ10)
+- L138 “rough-hewn stone” (the_ragnarok/highland_giants#w1334occ5) · within “flickering torchlight on rough-hewn stone”
+- L138 “entrance hall of the Echo Tower” (the_ragnarok/highland_giants#w3573occ3) · contains “entrance hall” (structure)
+- L140 “archway” (the_ragnarok/highland_giants#w11597occ5)
+- L148 “The Echo Tower corridor” (the_ragnarok/highland_giants#w10occ166)
+- L152 “the corridor leading deeper into the Tower” (the_ragnarok/highland_giants#w20occ483) · contains “leading deeper into the Tower” (spatial); “corridor” (structure)
+
+## Atmosphere and light
+
+- L4 “harsh noon light” (the_ragnarok/highland_giants#w6145)
+- L10 “dark maw” (the_ragnarok/highland_giants#w1698) · within “the Tower’s dark maw”
+- L10 “shadowed throat” (the_ragnarok/highland_giants#w11727) · within “the shadowed throat of the Echo Tower”
+- L10 “shadowed” (the_ragnarok/highland_giants#w11727) · within “the shadowed throat of the Echo Tower”
+- L10 “The air shimmered faintly” (the_ragnarok/highland_giants#w10occ10) · contains “air shimmered faintly” (light_atmosphere)
+- L10 “tasting of ozone and regret” (the_ragnarok/highland_giants#w6887) · contains “tasting of ozone” (water)
+- L14 “darkness” (the_ragnarok/highland_giants#w1694) · within “walls curving upward into darkness”
+- L14 “cavernous hall” (the_ragnarok/highland_giants#w11625) · also structure
+- L14 “Phantom whispers seemed to brush past their ears” (the_ragnarok/highland_giants#w11986) · contains “Phantom whispers” (light_atmosphere)
+- L14 “air grew colder” (the_ragnarok/highland_giants#w1245occ2)
+- L14 “scent of ancient stone and something metallic” (the_ragnarok/highland_giants#w1315) · contains “scent of ancient stone” (light_atmosphere); “ancient stone” (material)
+- L16 “unnerving feedback” (the_ragnarok/highland_giants#w11391)
+- L16 “flickers – ghostly outlines” (the_ragnarok/highland_giants#w11735) · contains “flickers” (light_atmosphere)
+- L18 “bruised sky” (the_ragnarok/highland_giants#w10885) · within “desolate courtyard under a bruised sky”
+- L20 “bruised sky” (the_ragnarok/highland_giants#w10885occ2) · within “towards the bruised sky in the mirrored courtyard”
+- L20 “roiling heavens” (the_ragnarok/highland_giants#w11999) · also surroundings
+- L22 “bruised, turbulent sky” (the_ragnarok/highland_giants#w10885occ3)
+- L22 “The air crackled with latent energy” (the_ragnarok/highland_giants#w10occ21) · contains “latent energy” (light_atmosphere)
+- L22 “ambient hum” (the_ragnarok/highland_giants#w7216)
+- L24 “shadows” (the_ragnarok/highland_giants#w2068) · within “Within the shadows”
+- L28 “dust” (the_ragnarok/highland_giants#w2508)
+- L28 “perpetual shadow” (the_ragnarok/highland_giants#w4539) · also appearance
+- L28 “wind whipping” (the_ragnarok/highland_giants#w579)
+- L30 “The dragon armor hummed softly” (the_ragnarok/highland_giants#w10occ25) · contains “dragon armor” (material)
+- L30 “lingering psychic residue” (the_ragnarok/highland_giants#w1712)
+- L30 “faint” (the_ragnarok/highland_giants#w1839)
+- L30 “the Heart’s weary thrum” (the_ragnarok/highland_giants#w20occ97)
+- L30 “shared grief” (the_ragnarok/highland_giants#w509occ3)
+- L30 “acknowledged pain” (the_ragnarok/highland_giants#w5849)
+- L32 “The implication hung heavy” (the_ragnarok/highland_giants#w10occ27)
+- L32 “resonating in the sand” (the_ragnarok/highland_giants#w1442) · contains “the sand” (material)
+- L32 “shared burden Geralt had carried from the Heart” (the_ragnarok/highland_giants#w509occ5) · contains “shared burden” (light_atmosphere)
+- L32 “silence” (the_ragnarok/highland_giants#w665occ3)
+- L34 “Snow-capped peaks” (the_ragnarok/highland_giants#w12039) · within “Snow-capped peaks loomed in the distance”
+- L34 “The oppressive heat lifted” (the_ragnarok/highland_giants#w10occ31) · contains “oppressive heat lifted” (light_atmosphere); “oppressive heat” (light_atmosphere)
+- L34 “cleaner air” (the_ragnarok/highland_giants#w12044)
+- L34 “air cooling” (the_ragnarok/highland_giants#w1245occ4)
+- L34 “wind carrying the scent of pine and distant ice” (the_ragnarok/highland_giants#w579occ3)
+- L38 “thin mountain light” (the_ragnarok/highland_giants#w955)
+- L52 “crackle of the fire” (the_ragnarok/highland_giants#w10973)
+- L52 “flickering light” (the_ragnarok/highland_giants#w3548)
+- L56 “damp” (the_ragnarok/highland_giants#w11693)
+- L56 “canopy of icy stars” (the_ragnarok/highland_giants#w12120)
+- L56 “fire burned low” (the_ragnarok/highland_giants#w3135occ8)
+- L58 “swirling mist” (the_ragnarok/highland_giants#w6856occ3) · within “sheer cliffs and swirling mist”
+- L58 “The Stone hummed faintly” (the_ragnarok/highland_giants#w10occ64)
+- L58 “chilling pressure” (the_ragnarok/highland_giants#w11396)
+- L58 “predawn light painted the peaks in shades of bone and ash” (the_ragnarok/highland_giants#w12129) · contains “peaks in shades of bone and ash” (appearance); “shades of bone and ash” (appearance); “predawn light” (light_atmosphere)
+- L58 “air grew thinner, sharper” (the_ragnarok/highland_giants#w1245occ6)
+- L60 “doubt for the first time crossed his mind” (the_ragnarok/highland_giants#w9091occ2)
+- L62 “Chroniton winds screamed” (the_ragnarok/highland_giants#w11004)
+- L62 “mist” (the_ragnarok/highland_giants#w1363occ6)
+- L62 “Silence crashed back, broken only by the wind” (the_ragnarok/highland_giants#w663occ3)
+- L64 “icy cold” (the_ragnarok/highland_giants#w11965occ3)
+- L64 “pale, infinite expanse of a winter sky” (the_ragnarok/highland_giants#w4951occ2)
+- L64 “swirling vapour” (the_ragnarok/highland_giants#w6856occ4)
+- L64 “harmonics emerged directly from the vibrating air itself” (the_ragnarok/highland_giants#w998) · contains “vibrating air” (light_atmosphere)
+- L68 “swirling clouds forming a treacherous bridge deeper into the Aetherhold” (the_ragnarok/highland_giants#w6856occ5)
+- L70 “Structures shimmered into view” (the_ragnarok/highland_giants#w5889) · within “Structures shimmered into view – libraries formed from frozen lightning, archives held in suspended raindrops”
+- L70 “solidified thought” (the_ragnarok/highland_giants#w1210occ4) · within “The cloud-bridge felt like walking through solidified thought”
+- L70 “harmonics, vibrating up Geralt’s legs” (the_ragnarok/highland_giants#w998occ5)
+- L74 “storm-light” (the_ragnarok/highland_giants#w4716occ3) · within “holding a sphere of swirling, captured storm-light”
+- L74 “temporal static that stung Geralt’s skin” (the_ragnarok/highland_giants#w133occ5) · contains “temporal static” (light_atmosphere)
+- L74 “pulsed faintly with inner light” (the_ragnarok/highland_giants#w2167occ3) · contains “inner light” (light_atmosphere)
+- L74 “storm’s roar” (the_ragnarok/highland_giants#w4716occ4)
+- L74 “chaos” (the_ragnarok/highland_giants#w67)
+- L76 “calm, humming orb” (the_ragnarok/highland_giants#w3914occ3) · also appearance
+- L76 “Silence fell abruptly, heavy and profound” (the_ragnarok/highland_giants#w663occ4)
+- L78 “chroniton resonance vibrated through Geralt’s bones” (the_ragnarok/highland_giants#w10964occ4)
+- L78 “frozen air” (the_ragnarok/highland_giants#w1921occ4) · also surroundings
+- L78 “dormant power” (the_ragnarok/highland_giants#w7394)
+- L80 “shimmering strands of light” (the_ragnarok/highland_giants#w4844occ2)
+- L88 “The air hummed with the weight of all existence” (the_ragnarok/highland_giants#w10occ126)
+- L88 “pressing against Geralt’s senses” (the_ragnarok/highland_giants#w2022)
+- L88 “cold beneath their boots” (the_ragnarok/highland_giants#w2268occ6) · also material
+- L90 “the starscape pressing closer” (the_ragnarok/highland_giants#w20occ337) · contains “the starscape” (material)
+- L90 “whispering forgotten lore and futures unmade” (the_ragnarok/highland_giants#w5081)
+- L136 “faint, pulsing chroniton light” (the_ragnarok/highland_giants#w1839occ4) · within “veined with faint, pulsing chroniton light”
+- L136 “damp stone, ozone” (the_ragnarok/highland_giants#w11693occ2) · contains “damp stone” (material); “ozone” (light_atmosphere)
+- L136 “distant murmur of voices” (the_ragnarok/highland_giants#w1707occ6)
+- L138 “flickering torchlight” (the_ragnarok/highland_giants#w3548occ3) · within “flickering torchlight on rough-hewn stone”
+- L138 “muffled tread of boots, the low hum of displaced warriors” (the_ragnarok/highland_giants#w11172)
+- L138 “psychic chill” (the_ragnarok/highland_giants#w4646occ7)
+- L140 “Torchlight danced on the walls ahead” (the_ragnarok/highland_giants#w12293) · contains “Torchlight danced on the walls” (light_atmosphere)
+- L140 “sudden quiet of the corridor” (the_ragnarok/highland_giants#w2308) · contains “sudden quiet” (light_atmosphere); “corridor” (structure)
+- L142 “dust from the void swirling faintly around his boots” (the_ragnarok/highland_giants#w2508occ2) · also terrain
+- L142 “gleaming dully in the torchlight” (the_ragnarok/highland_giants#w7564occ4) · contains “torchlight” (light_atmosphere)
+- L144 “dark weight crushing Geralt’s chest” (the_ragnarok/highland_giants#w1698occ9)
+- L148 “the harsh light softening” (the_ragnarok/highland_giants#w20occ469)
+- L152 “shadowed passage” (the_ragnarok/highland_giants#w11727occ3) · also surroundings
+- L152 “obsidian depths” (the_ragnarok/highland_giants#w4603occ12) · also material
+
+## Surroundings
+
+- L4 “The flats were silent” (the_ragnarok/highland_giants#w10occ4) · contains “The flats” (surroundings)
+- L10 “shadowed throat of the Echo Tower” (the_ragnarok/highland_giants#w11727) · within “the shadowed throat of the Echo Tower”
+- L12 “dark entrance swallowing them” (the_ragnarok/highland_giants#w1698occ2) · contains “swallowing them” (shape_size); “dark entrance” (structure)
+- L18 “desolate courtyard under a bruised sky” (the_ragnarok/highland_giants#w11408) · also appearance · contains “desolate courtyard” (surroundings, appearance); “bruised sky” (light_atmosphere)
+- L18 “dark mouths leading deeper into shadow” (the_ragnarok/highland_giants#w1698occ3) · also appearance
+- L24 “Within the shadows” (the_ragnarok/highland_giants#w1543) · contains “shadows” (light_atmosphere, appearance)
+- L28 “the Scorch” (the_ragnarok/highland_giants#w20occ81) · within “splitting the Scorch”
+- L28 “The Edge of the World Chasm” (the_ragnarok/highland_giants#w10occ23) · contains “Edge of the World Chasm” (surroundings)
+- L28 “the void below” (the_ragnarok/highland_giants#w20occ84)
+- L28 “the dunes below the chasm’s lip” (the_ragnarok/highland_giants#w20occ85) · contains “below the chasm’s lip” (spatial)
+- L30 “the scarred depression” (the_ragnarok/highland_giants#w20occ92) · within “towards the scarred depression he’d just climbed from”
+- L30 “the Heart’s crater” (the_ragnarok/highland_giants#w20occ89) · contains “Heart’s crater” (surroundings)
+- L30 “the sand beneath Geralt’s boots” (the_ragnarok/highland_giants#w20occ96) · contains “sand beneath Geralt’s boots” (terrain); “sand” (terrain)
+- L34 “sheltered valley bowl” (the_ragnarok/highland_giants#w10772) · within “Below, nestled in a sheltered valley bowl beside a rushing glacial stream”
+- L46 “peaks looming above” (the_ragnarok/highland_giants#w2577occ2) · contains “looming above” (spatial)
+- L52 “The Giants guard it” (the_ragnarok/highland_giants#w10occ48)
+- L52 “The Giants watch” (the_ragnarok/highland_giants#w10occ50)
+- L52 “the mountain” (the_ragnarok/highland_giants#w20occ150)
+- L52 “worse things crawl near their peaks” (the_ragnarok/highland_giants#w5058) · contains “near their peaks” (spatial)
+- L54 “the firelight” (the_ragnarok/highland_giants#w20occ163) · within “It gleamed faintly under the firelight”
+- L54 “mountain beast” (the_ragnarok/highland_giants#w717occ4)
+- L54 “Near a place where the Giants left offerings” (the_ragnarok/highland_giants#w8576)
+- L56 “distant swamps clinging to the mountain's lower flanks” (the_ragnarok/highland_giants#w1707occ2)
+- L58 “swirling mist” (the_ragnarok/highland_giants#w6856occ3) · within “sheer cliffs and swirling mist”
+- L58 “the mountain” (the_ragnarok/highland_giants#w20occ195)
+- L58 “rocks above” (the_ragnarok/highland_giants#w2326)
+- L60 “The mountain” (the_ragnarok/highland_giants#w10occ67)
+- L60 “this land” (the_ragnarok/highland_giants#w530occ5)
+- L62 “colossal cave mouth” (the_ragnarok/highland_giants#w11571) · within “colossal cave mouth high above – the Giant's threshold”
+- L62 “higher ledge” (the_ragnarok/highland_giants#w193occ3) · also spatial
+- L62 “cliffs” (the_ragnarok/highland_giants#w9251occ2) · also terrain
+- L64 “invisible platform” (the_ragnarok/highland_giants#w2263) · within “invisible platform of solidified mist”
+- L64 “disc of cloud-stone” (the_ragnarok/highland_giants#w12169) · within “suspended on another disc of cloud-stone”
+- L64 “cloud-stone” (the_ragnarok/highland_giants#w7942) · within “suspended on another disc of cloud-stone”
+- L64 “The mountain” (the_ragnarok/highland_giants#w10occ76)
+- L64 “Tendrils of cloud wreathed his form” (the_ragnarok/highland_giants#w12172) · also structure
+- L70 “archives held in suspended raindrops” (the_ragnarok/highland_giants#w303occ2) · within “Structures shimmered into view – libraries formed from frozen lightning, archives held in suspended raindrops”
+- L70 “Structures shimmered into view” (the_ragnarok/highland_giants#w5889) · within “Structures shimmered into view – libraries formed from frozen lightning, archives held in suspended raindrops”
+- L70 “mist parted onto a vast, impossible plaza carved from living cloud and gleaming ice-crystal” (the_ragnarok/highland_giants#w1363occ11) · contains “vast, impossible plaza carved from living cloud and gleaming ice-crystal” (structure, appearance); “vast, impossible plaza carved from living cloud” (terrain); “gleaming ice-crystal” (material)
+- L70 “more Giants, their frost-pale eyes watching, waiting” (the_ragnarok/highland_giants#w359occ3) · contains “more Giants” (structure)
+- L70 “And standing sentinel were more Giants” (the_ragnarok/highland_giants#w658occ9)
+- L74 “The First Speaker” (the_ragnarok/highland_giants#w10occ99)
+- L78 “Far below, embedded like a splinter in the mountain’s core” (the_ragnarok/highland_giants#w12215) · contains “embedded like a splinter in the mountain’s core” (surroundings, spatial, structure); “Far below” (surroundings)
+- L78 “Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm” (the_ragnarok/highland_giants#w6790occ4) · contains “a narrow causeway of pure, transparent ice spanning a fathomless chasm” (terrain); “a narrow causeway of pure, transparent ice” (structure); “spanning a fathomless chasm” (spatial, terrain); “pure, transparent ice” (material); “a fathomless chasm” (terrain); “fathomless chasm” (terrain); “narrow causeway” (shape_size)
+- L80 “Heartpeak cavern” (the_ragnarok/highland_giants#w12213occ2) · within “embedded in the icy floor of the Heartpeak cavern”
+- L88 “moments frozen in time” (the_ragnarok/highland_giants#w1488occ2) · within “battles, moments frozen in time”
+- L88 “battles” (the_ragnarok/highland_giants#w9733) · within “battles, moments frozen in time”
+- L88 “the Akashic Records unfolded” (the_ragnarok/highland_giants#w20occ334) · within “Around them, the Akashic Records unfolded”
+- L88 “galaxies condensed into whispered secrets” (the_ragnarok/highland_giants#w10920) · also appearance · contains “galaxies condensed” (surroundings)
+- L88 “Nebulae swirled into equations” (the_ragnarok/highland_giants#w12240) · also appearance · contains “Nebulae swirled” (surroundings)
+- L88 “constellations shifting into faces” (the_ragnarok/highland_giants#w2933) · also appearance
+- L96 “chaos” (the_ragnarok/highland_giants#w67occ3)
+- L102 “depths” (the_ragnarok/highland_giants#w1088occ2)
+- L102 “Akashic starscape” (the_ragnarok/highland_giants#w259occ10)
+
+## Materials
+
+- L4 “the fractured salt” (the_ragnarok/highland_giants#w20occ4) · contains “fractured salt” (terrain)
+- L8 “seamless obsidian” (the_ragnarok/highland_giants#w11972)
+- L14 “ancient stone” (the_ragnarok/highland_giants#w821) · within “scent of ancient stone and something metallic”
+- L18 “Its surface was liquid obsidian” (the_ragnarok/highland_giants#w1403) · contains “liquid obsidian” (material, appearance)
+- L20 “the impossible glass” (the_ragnarok/highland_giants#w20occ52)
+- L28 “leathery wings” (the_ragnarok/highland_giants#w11076) · within “Useless, leathery wings”
+- L28 “bony grip” (the_ragnarok/highland_giants#w12028) · within “crushing, bony grip”
+- L28 “the fused glass” (the_ragnarok/highland_giants#w20occ78) · within “leaving the fused glass behind”
+- L30 “dragon armor” (the_ragnarok/highland_giants#w9129) · within “The dragon armor hummed softly”
+- L32 “the sand” (the_ragnarok/highland_giants#w20occ101) · within “resonating in the sand”
+- L34 “gravel” (the_ragnarok/highland_giants#w4875) · within “Sand yielded to gravel, then to packed earth”
+- L34 “Sand” (the_ragnarok/highland_giants#w2218) · within “Sand yielded to gravel, then to packed earth”
+- L34 “hardy alpine grasses” (the_ragnarok/highland_giants#w10635) · within “packed earth strewn with hardy alpine grasses”
+- L34 “packed earth” (the_ragnarok/highland_giants#w2248) · within “packed earth strewn with hardy alpine grasses”
+- L38 “the dragon armor” (the_ragnarok/highland_giants#w20occ124)
+- L46 “hide stool” (the_ragnarok/highland_giants#w6937occ2) · within “a hide stool”
+- L54 “thick shaft, obsidian head shaped like a leaf” (the_ragnarok/highland_giants#w6862occ7)
+- L54 “crafted from layers of horn and sinew laminated onto a core of dark, resilient wood” (the_ragnarok/highland_giants#w759)
+- L64 “invisible platform” (the_ragnarok/highland_giants#w2263) · within “invisible platform of solidified mist”
+- L64 “solidified mist” (the_ragnarok/highland_giants#w1210) · within “invisible platform of solidified mist”
+- L64 “disc of cloud-stone” (the_ragnarok/highland_giants#w12169) · within “suspended on another disc of cloud-stone”
+- L70 “libraries formed from frozen lightning” (the_ragnarok/highland_giants#w4683) · within “Structures shimmered into view – libraries formed from frozen lightning, archives held in suspended raindrops”
+- L70 “gleaming ice-crystal” (the_ragnarok/highland_giants#w7564occ3) · within “mist parted onto a vast, impossible plaza carved from living cloud and gleaming ice-crystal”
+- L70 “mist beneath their boots” (the_ragnarok/highland_giants#w1363occ10) · contains “mist” (material)
+- L70 “the mist” (the_ragnarok/highland_giants#w20occ255)
+- L74 “flawless blue ice” (the_ragnarok/highland_giants#w4732) · within “plinth of flawless blue ice”
+- L74 “plinth” (the_ragnarok/highland_giants#w12202) · within “plinth of flawless blue ice”
+- L78 “dark Annunaki metal” (the_ragnarok/highland_giants#w1698occ7) · within “a colossal spike of dark Annunaki metal”
+- L78 “pure, transparent ice” (the_ragnarok/highland_giants#w39) · within “Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm”
+- L80 “the icy floor” (the_ragnarok/highland_giants#w20occ303) · within “embedded in the icy floor of the Heartpeak cavern”
+- L80 “cold metal” (the_ragnarok/highland_giants#w2268occ5)
+- L88 “impossibly smooth” (the_ragnarok/highland_giants#w3578occ4) · within “The stairs were impossibly smooth”
+- L90 “the starscape” (the_ragnarok/highland_giants#w20occ337) · within “the starscape pressing closer”
+- L100 “obsidian stair” (the_ragnarok/highland_giants#w4603occ9) · contains “stair” (structure)
+- L125 “obsidian” (the_ragnarok/highland_giants#w4603occ11)
+- L136 “damp stone” (the_ragnarok/highland_giants#w11693occ2) · within “damp stone, ozone”
+- L136 “Obsidian” (the_ragnarok/highland_giants#w7036)
+- L138 “rough-hewn stone” (the_ragnarok/highland_giants#w1334occ5) · within “flickering torchlight on rough-hewn stone”
+- L152 “salt-crusted stone” (the_ragnarok/highland_giants#w11496occ2) · also terrain
+
+## Appearance
+
+- L10 “dark maw” (the_ragnarok/highland_giants#w1698) · within “the Tower’s dark maw”
+- L10 “shadowed throat” (the_ragnarok/highland_giants#w11727) · within “the shadowed throat of the Echo Tower”
+- L14 “walls curving upward into darkness” (the_ragnarok/highland_giants#w1114occ2) · contains “walls curving upward” (structure); “curving upward” (shape_size); “darkness” (light_atmosphere, appearance); “walls” (structure)
+- L16 “ghostly outlines of themselves moving down branching corridors” (the_ragnarok/highland_giants#w11006) · contains “ghostly outlines of themselves” (appearance); “down branching corridors” (spatial)
+- L18 “desolate courtyard” (the_ragnarok/highland_giants#w11408) · within “desolate courtyard under a bruised sky”
+- L18 “liquid obsidian” (the_ragnarok/highland_giants#w33) · within “Its surface was liquid obsidian”
+- L18 “swirling with impossible depth” (the_ragnarok/highland_giants#w6856)
+- L18 “Utterly bare. Utterly silent.” (the_ragnarok/highland_giants#w9589) · contains “Utterly silent” (appearance); “Utterly bare” (appearance)
+- L22 “sterile obsidian chamber” (the_ragnarok/highland_giants#w4494)
+- L24 “shimmering energy” (the_ragnarok/highland_giants#w4844) · within “biers of shimmering energy”
+- L24 “shadows” (the_ragnarok/highland_giants#w2068) · within “Within the shadows”
+- L28 “Tufts of fur the color of dried blood and burnt sand” (the_ragnarok/highland_giants#w12014) · also vegetation · contains “Tufts of fur” (vegetation)
+- L28 “a monstrous gash” (the_ragnarok/highland_giants#w27occ19)
+- L34 “Snow-capped peaks” (the_ragnarok/highland_giants#w12039) · within “Snow-capped peaks loomed in the distance”
+- L46 “spare but efficient” (the_ragnarok/highland_giants#w6062)
+- L54 “The craftsmanship was primal, lethal” (the_ragnarok/highland_giants#w10occ54)
+- L54 “It gleamed faintly under the firelight” (the_ragnarok/highland_giants#w291occ6) · also light_atmosphere · contains “the firelight” (surroundings)
+- L58 “faint, swirling symbols” (the_ragnarok/highland_giants#w1839occ2) · within “etched with faint, swirling symbols”
+- L58 “peaks in shades of bone and ash” (the_ragnarok/highland_giants#w2577occ5) · within “predawn light painted the peaks in shades of bone and ash”
+- L58 “shades of bone and ash” (the_ragnarok/highland_giants#w1615) · within “predawn light painted the peaks in shades of bone and ash”
+- L64 “shimmered beneath him” (the_ragnarok/highland_giants#w3284occ2) · contains “shimmered” (appearance)
+- L64 “blue-white sheen of glacial ice” (the_ragnarok/highland_giants#w449) · also light_atmosphere
+- L70 “Structures shimmered into view – libraries formed from frozen lightning” (the_ragnarok/highland_giants#w5889) · within “Structures shimmered into view – libraries formed from frozen lightning, archives held in suspended raindrops”
+- L70 “vast, impossible plaza carved from living cloud and gleaming ice-crystal” (the_ragnarok/highland_giants#w2181occ2) · within “mist parted onto a vast, impossible plaza carved from living cloud and gleaming ice-crystal”
+- L70 “The cloud-bridge felt like walking through solidified thought” (the_ragnarok/highland_giants#w10occ92) · contains “solidified thought” (light_atmosphere); “cloud-bridge” (structure)
+- L74 “etched with harmonic sigils” (the_ragnarok/highland_giants#w4605occ4) · within “dais etched with harmonic sigils”
+- L74 “jagged frequencies” (the_ragnarok/highland_giants#w11110occ2)
+- L74 “raw, chaotic chroniton energy” (the_ragnarok/highland_giants#w202occ4) · also material, light_atmosphere
+- L74 “holding a sphere of swirling, captured storm-light” (the_ragnarok/highland_giants#w2162occ4) · contains “sphere of swirling, captured storm-light” (appearance, water); “swirling, captured storm-light” (appearance); “storm-light” (light_atmosphere)
+- L76 “pulsing, contained sphere of ordered light” (the_ragnarok/highland_giants#w2803)
+- L76 “screaming frequency within the storm” (the_ragnarok/highland_giants#w4663)
+- L78 “colossal spike of dark Annunaki metal” (the_ragnarok/highland_giants#w11571occ2) · within “a colossal spike of dark Annunaki metal”
+- L86 “infinite darkness” (the_ragnarok/highland_giants#w1203occ2) · within “descending into infinite darkness”
+- L88 “impossibly smooth” (the_ragnarok/highland_giants#w3578occ4) · within “The stairs were impossibly smooth”
+- L88 “living starscapes” (the_ragnarok/highland_giants#w470occ3) · also surroundings
+- L88 “battles, moments frozen in time” (the_ragnarok/highland_giants#w9733) · contains “moments frozen in time” (surroundings); “battles” (surroundings)
+- L136 “veined with faint, pulsing chroniton light” (the_ragnarok/highland_giants#w11923) · contains “faint, pulsing chroniton light” (light_atmosphere)
+- L136 “polished black stone” (the_ragnarok/highland_giants#w2731) · also material
+- L136 “familiar, shadowed corridor” (the_ragnarok/highland_giants#w2932occ2)
+- L138 “flickering torchlight on rough-hewn stone” (the_ragnarok/highland_giants#w3548occ3) · contains “flickering torchlight” (appearance, light_atmosphere); “rough-hewn stone” (terrain, material, structure)
+
+## Shape and size
+
+- L8 “a jagged tear” (the_ragnarok/highland_giants#w27occ3) · contains “jagged tear” (shape_size)
+- L12 “swallowing them” (the_ragnarok/highland_giants#w2930) · within “dark entrance swallowing them”
+- L14 “curving upward” (the_ragnarok/highland_giants#w6996) · within “walls curving upward into darkness”
+- L14 “impossibly vast” (the_ragnarok/highland_giants#w3578)
+- L18 “single, immense mirror” (the_ragnarok/highland_giants#w1201) · within “a single, immense mirror dominating the far wall”
+- L54 “a bow taller than Jorik himself” (the_ragnarok/highland_giants#w27occ48)
+- L58 “knife-edge ridges” (the_ragnarok/highland_giants#w6921) · within “scree slopes and knife-edge ridges”
+- L74 “center rested a plinth” (the_ragnarok/highland_giants#w2070occ2)
+- L74 “vast, circular dais” (the_ragnarok/highland_giants#w2181occ3)
+- L78 “a colossal spike” (the_ragnarok/highland_giants#w27occ100) · within “a colossal spike of dark Annunaki metal”
+- L78 “narrow causeway” (the_ragnarok/highland_giants#w7153occ2) · within “Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm”
+
+## Stated spatial phrases
+
+- L4 “loomed closer” (the_ragnarok/highland_giants#w7974)
+- L12 “here” (the_ragnarok/highland_giants#w675occ3)
+- L16 “down branching corridors” (the_ragnarok/highland_giants#w402) · within “ghostly outlines of themselves moving down branching corridors”
+- L18 “around its perimeter” (the_ragnarok/highland_giants#w267) · within “Five arched doorways stood open around its perimeter”
+- L18 “far wall” (the_ragnarok/highland_giants#w2165) · within “a single, immense mirror dominating the far wall”
+- L18 “in the courtyard’s center” (the_ragnarok/highland_giants#w19occ10)
+- L18 “circular chamber” (the_ragnarok/highland_giants#w8194) · also shape_size
+- L20 “towards the bruised sky in the mirrored courtyard” (the_ragnarok/highland_giants#w10915occ2) · contains “bruised sky” (light_atmosphere)
+- L28 “below the chasm’s lip” (the_ragnarok/highland_giants#w416occ2) · within “the dunes below the chasm’s lip”
+- L28 “leaving the fused glass behind” (the_ragnarok/highland_giants#w1715) · contains “the fused glass” (material); “fused glass” (terrain)
+- L28 “the crater’s northern rim” (the_ragnarok/highland_giants#w20occ77) · contains “crater’s northern rim” (spatial); “northern rim” (spatial)
+- L28 “splitting the Scorch” (the_ragnarok/highland_giants#w7200) · contains “the Scorch” (surroundings)
+- L30 “towards the scarred depression he’d just climbed from” (the_ragnarok/highland_giants#w10915occ8) · contains “the scarred depression” (surroundings, terrain)
+- L30 “skirting the chasm’s edge” (the_ragnarok/highland_giants#w11881)
+- L32 “beneath Geralt’s feet” (the_ragnarok/highland_giants#w341occ3)
+- L34 “defensive perimeter” (the_ragnarok/highland_giants#w2081) · within “Sharpened stakes formed a defensive perimeter”
+- L34 “northward” (the_ragnarok/highland_giants#w11807)
+- L34 “Snow-capped peaks loomed in the distance” (the_ragnarok/highland_giants#w12039) · also light_atmosphere · contains “Snow-capped peaks” (terrain, light_atmosphere, appearance); “in the distance” (spatial)
+- L34 “clustered around a central fire pit” (the_ragnarok/highland_giants#w2578) · contains “a central fire pit” (structure); “central fire pit” (structure)
+- L34 “Below, nestled in a sheltered valley bowl beside a rushing glacial stream” (the_ragnarok/highland_giants#w2843) · contains “sheltered valley bowl beside a rushing glacial stream” (spatial); “Below, nestled in a sheltered valley bowl” (spatial); “nestled in a sheltered valley bowl” (spatial); “beside a rushing glacial stream” (spatial); “in a sheltered valley bowl” (spatial); “a rushing glacial stream” (water); “rushing glacial stream” (water); “sheltered valley bowl” (spatial, surroundings); “nestled in” (spatial); “beside” (spatial); “Below” (spatial)
+- L34 “remote location” (the_ragnarok/highland_giants#w4281)
+- L34 “crested a ridge” (the_ragnarok/highland_giants#w4617)
+- L34 “first fingers of the Crescent Mountains” (the_ragnarok/highland_giants#w70)
+- L34 “elevation climbed” (the_ragnarok/highland_giants#w7675)
+- L36 “By the time he reached the perimeter stakes” (the_ragnarok/highland_giants#w1668) · contains “perimeter stakes” (spatial)
+- L36 “Geralt stopped ten paces out” (the_ragnarok/highland_giants#w6822occ31) · contains “ten paces out” (spatial)
+- L36 “As Geralt descended the slope” (the_ragnarok/highland_giants#w764occ2) · contains “descended the slope” (spatial)
+- L46 “looming above” (the_ragnarok/highland_giants#w12084) · within “peaks looming above”
+- L46 “near the fire pit” (the_ragnarok/highland_giants#w1226) · contains “fire pit” (structure)
+- L46 “near the flames” (the_ragnarok/highland_giants#w1226occ2)
+- L48 “northward” (the_ragnarok/highland_giants#w11807occ2)
+- L52 “near their peaks” (the_ragnarok/highland_giants#w1226occ3) · within “worse things crawl near their peaks”
+- L52 “Whispering Stone” (the_ragnarok/highland_giants#w12101)
+- L52 “the lower slopes” (the_ragnarok/highland_giants#w20occ158) · contains “lower slopes” (spatial)
+- L52 “Beyond that” (the_ragnarok/highland_giants#w6790)
+- L58 “Beyond it” (the_ragnarok/highland_giants#w6790occ3)
+- L60 “mist-shrouded peaks” (the_ragnarok/highland_giants#w1363occ3) · also light_atmosphere
+- L60 “north” (the_ragnarok/highland_giants#w6226)
+- L62 “high above” (the_ragnarok/highland_giants#w2758) · within “colossal cave mouth high above – the Giant's threshold”
+- L64 “suspended on another disc of cloud-stone” (the_ragnarok/highland_giants#w2491) · contains “disc of cloud-stone” (surroundings, material); “cloud-stone” (surroundings)
+- L64 “thin air” (the_ragnarok/highland_giants#w955occ3) · also surroundings
+- L66 “north” (the_ragnarok/highland_giants#w6226occ2)
+- L76 “towards a towering archway” (the_ragnarok/highland_giants#w10915occ17)
+- L76 “atop the plinth” (the_ragnarok/highland_giants#w8597)
+- L78 “embedded like a splinter in the mountain’s core” (the_ragnarok/highland_giants#w4205) · within “Far below, embedded like a splinter in the mountain’s core”
+- L78 “spanning a fathomless chasm” (the_ragnarok/highland_giants#w5881) · within “Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm”
+- L78 “apex of the Needle Spire” (the_ragnarok/highland_giants#w7476) · also surroundings
+- L80 “embedded in the icy floor of the Heartpeak cavern” (the_ragnarok/highland_giants#w4205occ2) · contains “icy floor of the Heartpeak cavern” (spatial); “Heartpeak cavern” (surroundings); “the icy floor” (material); “icy floor” (terrain)
+- L86 “descending into infinite darkness” (the_ragnarok/highland_giants#w2966) · contains “infinite darkness” (appearance)
+- L86 “before the Heartpeak spire” (the_ragnarok/highland_giants#w326occ7) · contains “the Heartpeak spire” (structure)
+- L88 “Around them, the Akashic Records unfolded” (the_ragnarok/highland_giants#w1207) · contains “the Akashic Records unfolded” (surroundings)
+- L88 “into the abyss” (the_ragnarok/highland_giants#w65occ40)
+- L90 “The descent felt eternal” (the_ragnarok/highland_giants#w10occ128)
+- L90 “They twisted, branched, reformed” (the_ragnarok/highland_giants#w257occ38) · contains “twisted, branched, reformed” (spatial)
+- L90 “not carved, but *willed* into being” (the_ragnarok/highland_giants#w51occ26)
+- L98 “through a corridor” (the_ragnarok/highland_giants#w35occ24)
+- L98 “corridor where spatial dimensions frayed like rotten cloth” (the_ragnarok/highland_giants#w7141occ4) · contains “where spatial dimensions frayed like rotten cloth” (terrain)
+- L100 “beneath his hands” (the_ragnarok/highland_giants#w341occ17) · within “stair beneath his hands”
+- L115 “downward” (the_ragnarok/highland_giants#w1004occ3)
+- L136 “ahead” (the_ragnarok/highland_giants#w1807occ5)
+- L138 “towards the archway” (the_ragnarok/highland_giants#w10915occ24)
+- L138 “Below that Akashic library” (the_ragnarok/highland_giants#w2843occ2)
+- L140 “Around a bend” (the_ragnarok/highland_giants#w1207occ2)
+- L142 “framed in the archway” (the_ragnarok/highland_giants#w11455) · contains “archway” (structure)
+- L152 “leading deeper into the Tower” (the_ragnarok/highland_giants#w6523occ5) · within “the corridor leading deeper into the Tower”
+- L152 “towards the heart of the Tower” (the_ragnarok/highland_giants#w10915occ29) · contains “heart of the Tower” (spatial)

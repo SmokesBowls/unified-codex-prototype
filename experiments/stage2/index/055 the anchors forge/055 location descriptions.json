@@ -1,0 +1,5252 @@
+{
+ "chapter": "bureaucratic_debt/the_anchors_forge",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w5472",
+   "surface": "THE ANCHOR'S FORGE",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 403,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ3",
+   "surface": "the library floor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    16
+   ],
+   "context_lines": [
+    14,
+    16,
+    18
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "The Akashic truth settled into Geralt’s bones like a cold, heavy ore",
+     "occ": [
+      "w10",
+      "w259",
+      "w1598",
+      "w668",
+      "w65",
+      "w6822",
+      "p4552",
+      "w3286",
+      "w32",
+      "w27",
+      "w2268",
+      "p26occ2",
+      "w4146",
+      "w7152"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10"
+    },
+    {
+     "line": 16,
+     "aspect": "structure",
+     "words": "the library floor",
+     "occ": [
+      "w20occ3",
+      "w262",
+      "w3710"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 480,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ16",
+   "surface": "the Nexus",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    32
+   ],
+   "context_lines": [
+    30,
+    32,
+    34
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "timeless gold",
+     "occ": [
+      "w16237",
+      "w7454"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16237"
+    },
+    {
+     "line": 32,
+     "aspect": "structure",
+     "words": "the Nexus",
+     "occ": [
+      "w20occ16",
+      "w2766"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ16"
+    },
+    {
+     "line": 34,
+     "aspect": "shape_size",
+     "words": "the scale",
+     "occ": [
+      "w20occ22",
+      "w2729occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ22"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 466,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ23",
+   "surface": "the compound",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    41
+   ],
+   "context_lines": [
+    39,
+    41,
+    43
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 41,
+     "aspect": "new place",
+     "words": "the compound",
+     "occ": [
+      "w20occ23",
+      "w6541"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ23"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ26",
+   "surface": "the wall",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    41
+   ],
+   "context_lines": [
+    39,
+    41,
+    43
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 41,
+     "aspect": "structure",
+     "words": "a section of the wall",
+     "occ": [
+      "w27occ8",
+      "w4200",
+      "w38occ9",
+      "w20occ26",
+      "w1709"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ8"
+    },
+    {
+     "line": 41,
+     "aspect": "spatial",
+     "words": "on a group of newly-freed, nameless slaves hiding nearby",
+     "occ": [
+      "w605",
+      "w27occ9",
+      "w606",
+      "w38occ10",
+      "w1252",
+      "p189occ12",
+      "w8012",
+      "p26occ18",
+      "w8021",
+      "w3584",
+      "w5977",
+      "w2017"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w605"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ39",
+   "surface": "the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    49
+   ],
+   "context_lines": [
+    47,
+    49,
+    51
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 49,
+     "aspect": "light_atmosphere",
+     "words": "silent scream that echoed in the chamber of his soul",
+     "occ": [
+      "w2944",
+      "w3638",
+      "w60occ3",
+      "w2236",
+      "w19occ7",
+      "w20occ39",
+      "w2662",
+      "w38occ13",
+      "w136occ9",
+      "w4523"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2944"
+    },
+    {
+     "line": 49,
+     "aspect": "structure",
+     "words": "the chamber of his soul",
+     "occ": [
+      "w20occ39",
+      "w2662",
+      "w38occ13",
+      "w136occ9",
+      "w4523"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ39"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 532,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ51",
+   "surface": "the golden space",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    55
+   ],
+   "context_lines": [
+    53,
+    55,
+    57
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 55,
+     "aspect": "appearance",
+     "words": "golden space",
+     "occ": [
+      "w3008",
+      "w190occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w3008"
+    },
+    {
+     "line": 55,
+     "aspect": "spatial",
+     "words": "through the golden space",
+     "occ": [
+      "w35",
+      "w20occ51",
+      "w3008",
+      "w190occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w35"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 512,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ18",
+   "surface": "a cave",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    57
+   ],
+   "context_lines": [
+    55,
+    57,
+    59
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 57,
+     "aspect": "new place",
+     "words": "a cave",
+     "occ": [
+      "w27occ18",
+      "w4922"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ18"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w109occ3",
+   "surface": "her simple stone chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    69
+   ],
+   "context_lines": [
+    67,
+    69,
+    71
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 69,
+     "aspect": "structure",
+     "words": "her simple stone chamber",
+     "occ": [
+      "w109occ3",
+      "w985occ3",
+      "w340",
+      "w2662occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w109occ3"
+    },
+    {
+     "line": 69,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w340"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ253",
+   "surface": "the door",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    304
+   ],
+   "context_lines": [
+    302,
+    304,
+    306
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 304,
+     "aspect": "structure",
+     "words": "the door",
+     "occ": [
+      "w20occ253",
+      "w6984occ8"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ253"
+    },
+    {
+     "line": 304,
+     "aspect": "structure",
+     "words": "a guild wall",
+     "occ": [
+      "w27occ160",
+      "w16196",
+      "w1709occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ160"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ65",
+   "surface": "the Guild",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 79,
+     "aspect": "material",
+     "words": "solid stone",
+     "occ": [
+      "w4777",
+      "w340occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4777"
+    },
+    {
+     "line": 79,
+     "aspect": "terrain",
+     "words": "rushing geothermal waters",
+     "occ": [
+      "w6060",
+      "w14308",
+      "w2741"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w6060"
+    },
+    {
+     "line": 79,
+     "aspect": "structure",
+     "words": "material vestibule",
+     "occ": [
+      "w2725",
+      "w16249"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2725"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 481,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ12",
+   "surface": "The Orion remnant",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    81
+   ],
+   "context_lines": [
+    79,
+    81,
+    83
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 81,
+     "aspect": "appearance",
+     "words": "a ghost town",
+     "occ": [
+      "w27occ25",
+      "w10957",
+      "w14679"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ25"
+    },
+    {
+     "line": 81,
+     "aspect": "structure",
+     "words": "docks",
+     "occ": [
+      "w16253"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16253"
+    },
+    {
+     "line": 81,
+     "aspect": "structure",
+     "words": "subterranean hangars",
+     "occ": [
+      "w5430",
+      "w16256"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5430"
+    },
+    {
+     "line": 79,
+     "aspect": "material",
+     "words": "solid stone",
+     "occ": [
+      "w4777",
+      "w340occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4777"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "rushing geothermal waters",
+     "occ": [
+      "w6060",
+      "w14308",
+      "w2741"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w6060"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 81,
+     "aspect": "new place",
+     "words": "The Orion remnant",
+     "occ": [
+      "w10occ12",
+      "w16132",
+      "w16252"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ12"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 527,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w48",
+   "surface": "their docks",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    81
+   ],
+   "context_lines": [
+    79,
+    81,
+    83
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 81,
+     "aspect": "structure",
+     "words": "their docks",
+     "occ": [
+      "w48",
+      "w16253"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w48"
+    },
+    {
+     "line": 81,
+     "aspect": "spatial",
+     "words": "subterranean hangars",
+     "occ": [
+      "w5430",
+      "w16256"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5430"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 81,
+     "aspect": "new place",
+     "words": "the asteroid belt"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 81,
+     "aspect": "new place",
+     "words": "The Orion remnant",
+     "occ": [
+      "w10occ12",
+      "w16132",
+      "w16252"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ12"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 525,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ66",
+   "surface": "the subterranean hangars",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    81
+   ],
+   "context_lines": [
+    79,
+    81,
+    83
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 81,
+     "aspect": "structure",
+     "words": "subterranean hangars",
+     "occ": [
+      "w5430",
+      "w16256"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5430"
+    },
+    {
+     "line": 81,
+     "aspect": "spatial",
+     "words": "subterranean",
+     "occ": [
+      "w5430"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5430"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 81,
+     "aspect": "new place",
+     "words": "The Orion remnant",
+     "occ": [
+      "w10occ12",
+      "w16132",
+      "w16252"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ12"
+    },
+    {
+     "line": 81,
+     "aspect": "new place",
+     "words": "their docks",
+     "occ": [
+      "w48",
+      "w16253"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w48"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 529,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ69",
+   "surface": "the asteroid belt",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    83,
+    121
+   ],
+   "context_lines": [
+    81,
+    83,
+    85,
+    119,
+    121,
+    123
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 701,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ72",
+   "surface": "the Shattered Mind",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    85
+   ],
+   "context_lines": [
+    83,
+    85,
+    87
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 85,
+     "aspect": "new place",
+     "words": "the Shattered Mind",
+     "occ": [
+      "w20occ72",
+      "w10922",
+      "w15270"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ72"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 502,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ78",
+   "surface": "the lower lunar taverns",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    93
+   ],
+   "context_lines": [
+    91,
+    93,
+    95
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ81",
+   "surface": "the ship",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    93
+   ],
+   "context_lines": [
+    91,
+    93,
+    95
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 533,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ129",
+   "surface": "the shuttle",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    164
+   ],
+   "context_lines": [
+    162,
+    164,
+    166
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 164,
+     "aspect": "material",
+     "words": "shuttle’s hull",
+     "occ": [
+      "w16265occ8",
+      "p4552occ25",
+      "w3818"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ8"
+    },
+    {
+     "line": 164,
+     "aspect": "shape_size",
+     "words": "stress fractures",
+     "occ": [
+      "w1023",
+      "w4814"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1023"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 610,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ87",
+   "surface": "the lunar ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    101,
+    103,
+    105
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 103,
+     "aspect": "spatial",
+     "words": "beneath the hangar",
+     "occ": [
+      "w341",
+      "w20occ88",
+      "w16281"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w341"
+    },
+    {
+     "line": 105,
+     "aspect": "material",
+     "words": "The very rock",
+     "occ": [
+      "w10occ24",
+      "w1593",
+      "w632"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ24"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 103,
+     "aspect": "new place",
+     "words": "the lunar ground",
+     "occ": [
+      "w20occ87",
+      "w16105occ2",
+      "w196"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ87"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 500,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ88",
+   "surface": "the hangar",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    103,
+    125
+   ],
+   "context_lines": [
+    101,
+    103,
+    105,
+    123,
+    125,
+    127
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "the hangar",
+     "occ": [
+      "w20occ88",
+      "w16281"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ88"
+    },
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "The hangar door",
+     "occ": [
+      "w10occ23",
+      "w16281occ2",
+      "w6984occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ23"
+    },
+    {
+     "line": 125,
+     "aspect": "structure",
+     "words": "support column in the hangar",
+     "occ": [
+      "w2349",
+      "w7062",
+      "w19occ24",
+      "w20occ101",
+      "w16281occ4"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2349"
+    },
+    {
+     "line": 125,
+     "aspect": "material",
+     "words": "brick-ended finger",
+     "occ": [
+      "w14677occ2",
+      "p189occ26",
+      "w5375",
+      "w10199"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w14677occ2"
+    },
+    {
+     "line": 125,
+     "aspect": "material",
+     "words": "weak stone",
+     "occ": [
+      "w6147",
+      "w340occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w6147"
+    },
+    {
+     "line": 125,
+     "aspect": "surroundings",
+     "words": "This moon",
+     "occ": [
+      "w1999occ4",
+      "w269"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1999occ4"
+    },
+    {
+     "line": 127,
+     "aspect": "light_atmosphere",
+     "words": "dusty air",
+     "occ": [
+      "w7738",
+      "w1245"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7738"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 739,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ23",
+   "surface": "The hangar door",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    105
+   ],
+   "context_lines": [
+    103,
+    105,
+    107
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "The hangar door",
+     "occ": [
+      "w10occ23",
+      "w16281occ2",
+      "w6984occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ23"
+    },
+    {
+     "line": 105,
+     "aspect": "material",
+     "words": "Support struts",
+     "occ": [
+      "w14164",
+      "w9490"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w14164"
+    },
+    {
+     "line": 105,
+     "aspect": "light_atmosphere",
+     "words": "grit",
+     "occ": [
+      "w7163"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7163"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 105,
+     "aspect": "terrain",
+     "words": "lunar ground"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 508,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ39",
+   "surface": "a service shaft",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    107
+   ],
+   "context_lines": [
+    105,
+    107,
+    109
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 109,
+     "aspect": "material",
+     "words": "clay and brick",
+     "occ": [
+      "w4620",
+      "w24occ18",
+      "w14677"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4620"
+    },
+    {
+     "line": 109,
+     "aspect": "material",
+     "words": "fired earth",
+     "occ": [
+      "w6879",
+      "w1717"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w6879"
+    },
+    {
+     "line": 109,
+     "aspect": "material",
+     "words": "mortar",
+     "occ": [
+      "w5024"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5024"
+    },
+    {
+     "line": 109,
+     "aspect": "material",
+     "words": "rusted rebar",
+     "occ": [
+      "w13026",
+      "w16284"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w13026"
+    },
+    {
+     "line": 109,
+     "aspect": "material",
+     "words": "solid basalt",
+     "occ": [
+      "w4777occ2",
+      "w4604"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4777occ2"
+    },
+    {
+     "line": 109,
+     "aspect": "material",
+     "words": "mud",
+     "occ": [
+      "w10887"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10887"
+    },
+    {
+     "line": 109,
+     "aspect": "material",
+     "words": "wire",
+     "occ": [
+      "w11142"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w11142"
+    },
+    {
+     "line": 109,
+     "aspect": "shape_size",
+     "words": "asymmetical patchwork",
+     "occ": [
+      "w16283",
+      "w12481"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16283"
+    },
+    {
+     "line": 109,
+     "aspect": "shape_size",
+     "words": "One leg was solid basalt",
+     "occ": [
+      "w621occ2",
+      "w4631",
+      "w69occ28",
+      "w4777occ2",
+      "w4604"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w621occ2"
+    },
+    {
+     "line": 109,
+     "aspect": "shape_size",
+     "words": "the other a crumbling mix of mud and wire",
+     "occ": [
+      "w20occ90",
+      "w199",
+      "w27occ41",
+      "w3718",
+      "w11209",
+      "w38occ30",
+      "w10887",
+      "w24occ20",
+      "w11142"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ90"
+    },
+    {
+     "line": 109,
+     "aspect": "appearance",
+     "words": "Cracks webworked across its torso",
+     "occ": [
+      "w16285",
+      "w16286",
+      "w84",
+      "w265occ4",
+      "w1222"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16285"
+    },
+    {
+     "line": 109,
+     "aspect": "appearance",
+     "words": "shedding fine dust",
+     "occ": [
+      "w15558",
+      "w1758",
+      "w2508"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w15558"
+    },
+    {
+     "line": 109,
+     "aspect": "appearance",
+     "words": "Its face was a crude impression in clay",
+     "occ": [
+      "w1403",
+      "w625",
+      "w69occ29",
+      "w27occ42",
+      "w614occ2",
+      "w869",
+      "w19occ21",
+      "w4620occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1403"
+    },
+    {
+     "line": 109,
+     "aspect": "appearance",
+     "words": "thumb-sockets for eyes",
+     "occ": [
+      "w12337",
+      "p189occ24",
+      "w16287",
+      "w324occ9",
+      "w1180occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w12337"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 107,
+     "aspect": "new place",
+     "words": "the hangar bay",
+     "occ": [
+      "w20occ89",
+      "w16281occ3",
+      "w10468"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ89"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.6,
+    "truncated": false,
+    "prompt_tokens": 533,
+    "generated_tokens": 171,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ89",
+   "surface": "the hangar bay",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    107
+   ],
+   "context_lines": [
+    105,
+    107,
+    109
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "The hangar door",
+     "occ": [
+      "w10occ23",
+      "w16281occ2",
+      "w6984occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ23"
+    },
+    {
+     "line": 107,
+     "aspect": "structure",
+     "words": "the hangar bay",
+     "occ": [
+      "w20occ89",
+      "w16281occ3",
+      "w10468"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ89"
+    },
+    {
+     "line": 109,
+     "aspect": "material",
+     "words": "clay and brick",
+     "occ": [
+      "w4620",
+      "w24occ18",
+      "w14677"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4620"
+    },
+    {
+     "line": 109,
+     "aspect": "material",
+     "words": "fired earth, mortar, and rusted rebar",
+     "occ": [
+      "w6879",
+      "w1717",
+      "p26occ67",
+      "w5024",
+      "p26occ68",
+      "w24occ19",
+      "w13026",
+      "w16284"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w6879"
+    },
+    {
+     "line": 109,
+     "aspect": "material",
+     "words": "solid basalt",
+     "occ": [
+      "w4777occ2",
+      "w4604"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4777occ2"
+    },
+    {
+     "line": 109,
+     "aspect": "material",
+     "words": "mud and wire",
+     "occ": [
+      "w10887",
+      "w24occ20",
+      "w11142"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10887"
+    },
+    {
+     "line": 109,
+     "aspect": "appearance",
+     "words": "grotesque, asymmetical patchwork",
+     "occ": [
+      "w4528",
+      "p26occ66",
+      "w16283",
+      "w12481"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4528"
+    },
+    {
+     "line": 109,
+     "aspect": "terrain",
+     "words": "Cracks webworked across its torso",
+     "occ": [
+      "w16285",
+      "w16286",
+      "w84",
+      "w265occ4",
+      "w1222"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16285"
+    },
+    {
+     "line": 109,
+     "aspect": "appearance",
+     "words": "shedding fine dust",
+     "occ": [
+      "w15558",
+      "w1758",
+      "w2508"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w15558"
+    },
+    {
+     "line": 109,
+     "aspect": "appearance",
+     "words": "crude impression in clay",
+     "occ": [
+      "w614occ2",
+      "w869",
+      "w19occ21",
+      "w4620occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w614occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 534,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ47",
+   "surface": "a kilometer down",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    113
+   ],
+   "context_lines": [
+    111,
+    113,
+    115
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 113,
+     "aspect": "spatial",
+     "words": "a kilometer down",
+     "occ": [
+      "w27occ47",
+      "w14171",
+      "w402"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ47"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 463,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ26",
+   "surface": "The belt",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    125
+   ],
+   "context_lines": [
+    123,
+    125,
+    127
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 125,
+     "aspect": "material",
+     "words": "brick-ended",
+     "occ": [
+      "w14677occ2",
+      "p189occ26",
+      "w5375"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w14677occ2"
+    },
+    {
+     "line": 125,
+     "aspect": "terrain",
+     "words": "weak stone",
+     "occ": [
+      "w6147",
+      "w340occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w6147"
+    },
+    {
+     "line": 127,
+     "aspect": "light_atmosphere",
+     "words": "dusty air",
+     "occ": [
+      "w7738",
+      "w1245"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7738"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 125,
+     "aspect": "new place",
+     "words": "The belt",
+     "occ": [
+      "w10occ26",
+      "w7466occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ26"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 591,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ28",
+   "surface": "The shuttle",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    138
+   ],
+   "context_lines": [
+    136,
+    138,
+    140
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 138,
+     "aspect": "structure",
+     "words": "compromised hangar",
+     "occ": [
+      "w9815",
+      "w16281occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w9815"
+    },
+    {
+     "line": 138,
+     "aspect": "structure",
+     "words": "one \"honest\" column",
+     "occ": [
+      "w556occ4",
+      "p102",
+      "w8360occ2",
+      "p107",
+      "w7062occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w556occ4"
+    },
+    {
+     "line": 138,
+     "aspect": "terrain",
+     "words": "regolith",
+     "occ": [
+      "w13027"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w13027"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ111",
+   "surface": "the compromised hangar",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    138
+   ],
+   "context_lines": [
+    136,
+    138,
+    140
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 138,
+     "aspect": "structure",
+     "words": "the compromised hangar",
+     "occ": [
+      "w20occ111",
+      "w9815",
+      "w16281occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ111"
+    },
+    {
+     "line": 138,
+     "aspect": "shape_size",
+     "words": "missing its one \"honest\" column",
+     "occ": [
+      "w8683",
+      "w265occ12",
+      "w556occ4",
+      "p102",
+      "w8360occ2",
+      "p107",
+      "w7062occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w8683"
+    },
+    {
+     "line": 138,
+     "aspect": "terrain",
+     "words": "regolith",
+     "occ": [
+      "w13027"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w13027"
+    },
+    {
+     "line": 138,
+     "aspect": "light_atmosphere",
+     "words": "quietly subsided",
+     "occ": [
+      "w820",
+      "w10418"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w820"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 471,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ195",
+   "surface": "the asteroid",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    234
+   ],
+   "context_lines": [
+    232,
+    234,
+    236
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 234,
+     "aspect": "light_atmosphere",
+     "words": "silence was more deafening",
+     "occ": [
+      "w665",
+      "w69occ55",
+      "w359occ3",
+      "w10972"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w665"
+    },
+    {
+     "line": 234,
+     "aspect": "light_atmosphere",
+     "words": "klaxons blared",
+     "occ": [
+      "w10832",
+      "w11523"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10832"
+    },
+    {
+     "line": 234,
+     "aspect": "light_atmosphere",
+     "words": "wave of searching, cold wrath",
+     "occ": [
+      "w2499",
+      "w38occ73",
+      "w5824occ2",
+      "p26occ177",
+      "w2268occ3",
+      "w5035"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2499"
+    },
+    {
+     "line": 234,
+     "aspect": "structure",
+     "words": "metallic coral",
+     "occ": [
+      "w7271occ3",
+      "w1390occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271occ3"
+    },
+    {
+     "line": 234,
+     "aspect": "terrain",
+     "words": "unstable geology",
+     "occ": [
+      "w4425occ2",
+      "w15545"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4425occ2"
+    },
+    {
+     "line": 236,
+     "aspect": "terrain",
+     "words": "ground cracked",
+     "occ": [
+      "w196occ4",
+      "w2010"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w196occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w5472occ9",
+   "surface": "THE BRIDGE OF BONES",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    154
+   ],
+   "context_lines": [
+    152,
+    154,
+    156
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 154,
+     "aspect": "new place",
+     "words": "THE BRIDGE OF BONES",
+     "occ": [
+      "w5472occ9",
+      "w16303",
+      "w5239occ2",
+      "w16304"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5472occ9"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 405,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ32",
+   "surface": "The asteroid belt",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    156
+   ],
+   "context_lines": [
+    154,
+    156,
+    158
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 156,
+     "aspect": "appearance",
+     "words": "a wound",
+     "occ": [
+      "w27occ73",
+      "w3571"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ73"
+    },
+    {
+     "line": 158,
+     "aspect": "appearance",
+     "words": "a psychic scream frozen in stone",
+     "occ": [
+      "w27occ74",
+      "w4646occ2",
+      "w3638occ2",
+      "w1921",
+      "w19occ32",
+      "w340occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ74"
+    },
+    {
+     "line": 158,
+     "aspect": "appearance",
+     "words": "a grief so vast it had crystallized into gravitational eddies and recursive time-loops",
+     "occ": [
+      "w27occ75",
+      "w2333occ2",
+      "w559occ3",
+      "w2181occ3",
+      "w281occ19",
+      "w98occ13",
+      "w471",
+      "w65occ6",
+      "w4124",
+      "w11672",
+      "w24occ27",
+      "w4506",
+      "w328occ5",
+      "p189occ35",
+      "w11682"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ75"
+    },
+    {
+     "line": 158,
+     "aspect": "structure",
+     "words": "The shuttle’s sensors",
+     "occ": [
+      "w10occ33",
+      "w16265occ7",
+      "p4552occ23",
+      "w3827"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ33"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 156,
+     "aspect": "new place",
+     "words": "The asteroid belt",
+     "occ": [
+      "w10occ32",
+      "w16113occ4",
+      "w7466occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ32"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 466,
+    "generated_tokens": 69,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ198",
+   "surface": "the void",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    238
+   ],
+   "context_lines": [
+    236,
+    238,
+    240
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 238,
+     "aspect": "new place",
+     "words": "the Spire"
+    },
+    {
+     "line": 238,
+     "aspect": "new place",
+     "words": "Luminaire"
+    },
+    {
+     "line": 238,
+     "aspect": "new place",
+     "words": "the Spire Network"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ122",
+   "surface": "the largest asteroid",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    162
+   ],
+   "context_lines": [
+    160,
+    162,
+    164
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 162,
+     "aspect": "appearance",
+     "words": "pulsed with a sick, violet light",
+     "occ": [
+      "w2167",
+      "w88occ10",
+      "w27occ78",
+      "w3785",
+      "p26occ119",
+      "w7233",
+      "w1136"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2167"
+    },
+    {
+     "line": 162,
+     "aspect": "structure",
+     "words": "Organic, Anunnaki-grown support structures—like metallic coral—crawled over the surface",
+     "occ": [
+      "w9110",
+      "p26occ117",
+      "w2976occ2",
+      "p189occ36",
+      "w2871",
+      "w2349occ2",
+      "w779",
+      "p9occ14",
+      "w32occ7",
+      "w7271",
+      "w1390",
+      "p9occ15",
+      "w8038",
+      "w490",
+      "w20occ121",
+      "w398"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w9110"
+    },
+    {
+     "line": 162,
+     "aspect": "surroundings",
+     "words": "crawling across the void between it and other fragments",
+     "occ": [
+      "w2335",
+      "w84occ2",
+      "w20occ124",
+      "w1123occ2",
+      "w22occ2",
+      "w281occ21",
+      "w24occ28",
+      "w199occ2",
+      "w1950occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2335"
+    },
+    {
+     "line": 162,
+     "aspect": "spatial",
+     "words": "between it and other fragments",
+     "occ": [
+      "w22occ2",
+      "w281occ21",
+      "w24occ28",
+      "w199occ2",
+      "w1950occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w22occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 571,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ123",
+   "surface": "the Amygdala Analogue",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    162
+   ],
+   "context_lines": [
+    160,
+    162,
+    164
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 162,
+     "aspect": "appearance",
+     "words": "It was not a clean, technological facility. It was a graft. Organic, Anunnaki-grown support structures—like metallic coral—crawled over the surface of the largest asteroid, which pulsed with a sick, violet light.",
+     "occ": [
+      "w291occ21",
+      "w69occ37",
+      "w51occ15",
+      "w27occ76",
+      "w4719",
+      "p26occ116",
+      "w3007",
+      "w3446",
+      "p7occ147",
+      "w291occ22",
+      "w69occ38",
+      "w27occ77",
+      "w16305",
+      "p7occ148",
+      "w9110",
+      "p26occ117",
+      "w2976occ2",
+      "p189occ36",
+      "w2871",
+      "w2349occ2",
+      "w779",
+      "p9occ14",
+      "w32occ7",
+      "w7271",
+      "w1390",
+      "p9occ15",
+      "w8038",
+      "w490",
+      "w20occ121",
+      "w398",
+      "w38occ44",
+      "w20occ122",
+      "w1422",
+      "w16113occ5",
+      "p26occ118",
+      "w1795occ3",
+      "w2167",
+      "w88occ10",
+      "w27occ78",
+      "w3785",
+      "p26occ119",
+      "w7233",
+      "w1136",
+      "p7occ149"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w291occ21"
+    },
+    {
+     "line": 162,
+     "aspect": "shape_size",
+     "words": "the largest asteroid",
+     "occ": [
+      "w20occ122",
+      "w1422",
+      "w16113occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ122"
+    },
+    {
+     "line": 162,
+     "aspect": "material",
+     "words": "Organic, Anunnaki-grown support structures—like metallic coral",
+     "occ": [
+      "w9110",
+      "p26occ117",
+      "w2976occ2",
+      "p189occ36",
+      "w2871",
+      "w2349occ2",
+      "w779",
+      "p9occ14",
+      "w32occ7",
+      "w7271",
+      "w1390"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w9110"
+    },
+    {
+     "line": 162,
+     "aspect": "terrain",
+     "words": "the surface of the largest asteroid",
+     "occ": [
+      "w20occ121",
+      "w398",
+      "w38occ44",
+      "w20occ122",
+      "w1422",
+      "w16113occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ121"
+    },
+    {
+     "line": 162,
+     "aspect": "light_atmosphere",
+     "words": "pulsed with a sick, violet light",
+     "occ": [
+      "w2167",
+      "w88occ10",
+      "w27occ78",
+      "w3785",
+      "p26occ119",
+      "w7233",
+      "w1136"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2167"
+    },
+    {
+     "line": 162,
+     "aspect": "surroundings",
+     "words": "crawling across the void between it and other fragments",
+     "occ": [
+      "w2335",
+      "w84occ2",
+      "w20occ124",
+      "w1123occ2",
+      "w22occ2",
+      "w281occ21",
+      "w24occ28",
+      "w199occ2",
+      "w1950occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2335"
+    },
+    {
+     "line": 162,
+     "aspect": "structure",
+     "words": "Gravity tethers",
+     "occ": [
+      "w10828",
+      "w16262occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10828"
+    },
+    {
+     "line": 162,
+     "aspect": "spatial",
+     "words": "between it and other fragments",
+     "occ": [
+      "w22occ2",
+      "w281occ21",
+      "w24occ28",
+      "w199occ2",
+      "w1950occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w22occ2"
+    },
+    {
+     "line": 162,
+     "aspect": "appearance",
+     "words": "lines of living light",
+     "occ": [
+      "w1176",
+      "w38occ45",
+      "w470occ3",
+      "w1136occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1176"
+    },
+    {
+     "line": 162,
+     "aspect": "spatial",
+     "words": "across the void between it and other fragments",
+     "occ": [
+      "w84occ2",
+      "w20occ124",
+      "w1123occ2",
+      "w22occ2",
+      "w281occ21",
+      "w24occ28",
+      "w199occ2",
+      "w1950occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w84occ2"
+    },
+    {
+     "line": 162,
+     "aspect": "appearance",
+     "words": "figures. Slaves. Hundreds of them, minds broken by neural spikes, their collective telekinetic will being harvested to literally drag the god-fragments closer.",
+     "occ": [
+      "w6892",
+      "p7occ153",
+      "w4298",
+      "p7occ154",
+      "w3546",
+      "w38occ46",
+      "w147occ7",
+      "p26occ122",
+      "w3228",
+      "w2530",
+      "w618occ7",
+      "w1037",
+      "w11926",
+      "p26occ123",
+      "w48occ5",
+      "w405",
+      "w6961occ2",
+      "w872occ7",
+      "w80occ3",
+      "w3325",
+      "w71occ41",
+      "w9280",
+      "w11580",
+      "w20occ125",
+      "w8628occ4",
+      "p189occ37",
+      "w1950occ4",
+      "w1640",
+      "p7occ155"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w6892"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 164,
+     "aspect": "new place",
+     "words": "the shuttle",
+     "occ": [
+      "w20occ129",
+      "w16265occ8"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ129"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 4.8,
+    "truncated": false,
+    "prompt_tokens": 574,
+    "generated_tokens": 233,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w199occ2",
+   "surface": "other fragments",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    162
+   ],
+   "context_lines": [
+    160,
+    162,
+    164
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 162,
+     "aspect": "appearance",
+     "words": "sick, violet light",
+     "occ": [
+      "w3785",
+      "p26occ119",
+      "w7233",
+      "w1136"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w3785"
+    },
+    {
+     "line": 162,
+     "aspect": "material",
+     "words": "metallic coral",
+     "occ": [
+      "w7271",
+      "w1390"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271"
+    },
+    {
+     "line": 162,
+     "aspect": "terrain",
+     "words": "surface of the largest asteroid",
+     "occ": [
+      "w398",
+      "w38occ44",
+      "w20occ122",
+      "w1422",
+      "w16113occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w398"
+    },
+    {
+     "line": 162,
+     "aspect": "structure",
+     "words": "Gravity tethers",
+     "occ": [
+      "w10828",
+      "w16262occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10828"
+    },
+    {
+     "line": 162,
+     "aspect": "spatial",
+     "words": "between it and other fragments",
+     "occ": [
+      "w22occ2",
+      "w281occ21",
+      "w24occ28",
+      "w199occ2",
+      "w1950occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w22occ2"
+    },
+    {
+     "line": 162,
+     "aspect": "appearance",
+     "words": "crawling across the void",
+     "occ": [
+      "w2335",
+      "w84occ2",
+      "w20occ124",
+      "w1123occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2335"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 162,
+     "aspect": "new place",
+     "words": "other fragments",
+     "occ": [
+      "w199occ2",
+      "w1950occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w199occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 570,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ80",
+   "surface": "a holding dock",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    168
+   ],
+   "context_lines": [
+    166,
+    168,
+    170
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 168,
+     "aspect": "structure",
+     "words": "tethers",
+     "occ": [
+      "w16262occ4"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16262occ4"
+    },
+    {
+     "line": 170,
+     "aspect": "spatial",
+     "words": "breach the dock",
+     "occ": [
+      "w4599",
+      "w20occ143",
+      "w16313occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4599"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "the Spire"
+    },
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "the processing line"
+    },
+    {
+     "line": 168,
+     "aspect": "light_atmosphere",
+     "words": "void-suited armor (implied environment context)"
+    },
+    {
+     "line": 168,
+     "aspect": "light_atmosphere",
+     "words": "psychic backlash (implied atmospheric effect)"
+    },
+    {
+     "line": 168,
+     "aspect": "spatial",
+     "words": "center of that… growth"
+    },
+    {
+     "line": 168,
+     "aspect": "spatial",
+     "words": "center of that… growth (referring to the Spire's location relative to the network)"
+    },
+    {
+     "line": 168,
+     "aspect": "spatial",
+     "words": "from a holding dock (position of people relative to the dock)"
+    },
+    {
+     "line": 168,
+     "aspect": "spatial",
+     "words": "onto the tethers (movement relative to the dock)"
+    },
+    {
+     "line": 168,
+     "aspect": "spatial",
+     "words": "adding literal mass to the structure (relationship between ejected bodies and the structure)"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.8,
+    "truncated": false,
+    "prompt_tokens": 543,
+    "generated_tokens": 179,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ139",
+   "surface": "the tethers",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    168
+   ],
+   "context_lines": [
+    166,
+    168,
+    170
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 168,
+     "aspect": "structure",
+     "words": "the tethers",
+     "occ": [
+      "w20occ139",
+      "w16262occ4"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ139"
+    },
+    {
+     "line": 168,
+     "aspect": "structure",
+     "words": "the structure",
+     "occ": [
+      "w20occ141",
+      "w1594occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ141"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "the Spire"
+    },
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "the processing line"
+    },
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "the holding dock"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ146",
+   "surface": "the bridge",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    171
+   ],
+   "context_lines": [
+    170,
+    171,
+    173
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 171,
+     "aspect": "structure",
+     "words": "the bridge they’re building",
+     "occ": [
+      "w20occ146",
+      "w283",
+      "w139occ4",
+      "p11011",
+      "w899occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ146"
+    },
+    {
+     "line": 173,
+     "aspect": "spatial",
+     "words": "one of the active, slave-powered gravity tethers",
+     "occ": [
+      "w556occ5",
+      "w38occ52",
+      "w20occ147",
+      "w5847",
+      "p26occ131",
+      "w3274",
+      "p189occ41",
+      "w13965occ2",
+      "w1274occ2",
+      "w16262occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w556occ5"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 173,
+     "aspect": "structure",
+     "words": "the bridge of suffering"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 505,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ82",
+   "surface": "a secondary fragment",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    173
+   ],
+   "context_lines": [
+    171,
+    173,
+    175
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 173,
+     "aspect": "new place",
+     "words": "the bridge of suffering"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 173,
+     "aspect": "new place",
+     "words": "the central asteroid",
+     "occ": [
+      "w20occ149",
+      "w2636",
+      "w16113occ6"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ149"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w556occ5",
+   "surface": "one of the active, slave-powered gravity tethers",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    173
+   ],
+   "context_lines": [
+    171,
+    173,
+    175
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 173,
+     "aspect": "structure",
+     "words": "one of the active, slave-powered gravity tethers",
+     "occ": [
+      "w556occ5",
+      "w38occ52",
+      "w20occ147",
+      "w5847",
+      "p26occ131",
+      "w3274",
+      "p189occ41",
+      "w13965occ2",
+      "w1274occ2",
+      "w16262occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w556occ5"
+    },
+    {
+     "line": 173,
+     "aspect": "spatial",
+     "words": "the most direct path to the central asteroid",
+     "occ": [
+      "w20occ148",
+      "w183occ2",
+      "w647",
+      "w5188occ3",
+      "w71occ48",
+      "w20occ149",
+      "w2636",
+      "w16113occ6"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ148"
+    },
+    {
+     "line": 173,
+     "aspect": "structure",
+     "words": "the very bridge of suffering",
+     "occ": [
+      "w20occ150",
+      "w1593occ3",
+      "w283occ2",
+      "w38occ53",
+      "w3645"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ150"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 173,
+     "aspect": "new place",
+     "words": "the central asteroid",
+     "occ": [
+      "w20occ149",
+      "w2636",
+      "w16113occ6"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ149"
+    },
+    {
+     "line": 173,
+     "aspect": "new place",
+     "words": "a secondary fragment",
+     "occ": [
+      "w27occ82",
+      "w3988",
+      "w975"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ82"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 492,
+    "generated_tokens": 67,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ153",
+   "surface": "the metallic coral growth",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    181
+   ],
+   "context_lines": [
+    179,
+    181,
+    183
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 181,
+     "aspect": "appearance",
+     "words": "metallic coral growth",
+     "occ": [
+      "w7271occ2",
+      "w1390occ2",
+      "w1997occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271occ2"
+    },
+    {
+     "line": 181,
+     "aspect": "shape_size",
+     "words": "jagged, corrupted crystal",
+     "occ": [
+      "w11110",
+      "p26occ140",
+      "w4792",
+      "w1113"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w11110"
+    },
+    {
+     "line": 181,
+     "aspect": "material",
+     "words": "Anunnaki biotech",
+     "occ": [
+      "w2976occ3",
+      "w16319"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2976occ3"
+    },
+    {
+     "line": 181,
+     "aspect": "light_atmosphere",
+     "words": "warm",
+     "occ": [
+      "w2261"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2261"
+    },
+    {
+     "line": 181,
+     "aspect": "structure",
+     "words": "Asteroid Spire",
+     "occ": [
+      "w16318",
+      "w11128occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16318"
+    },
+    {
+     "line": 181,
+     "aspect": "surroundings",
+     "words": "veins of Anunnaki biotech threading through it like a parasitic vine",
+     "occ": [
+      "w1423",
+      "w38occ57",
+      "w2976occ3",
+      "w16319",
+      "w6096",
+      "w35occ7",
+      "w281occ23",
+      "w32occ10",
+      "w27occ89",
+      "w8661",
+      "w11297"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1423"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 567,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ155",
+   "surface": "the Asteroid Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    181,
+    224
+   ],
+   "context_lines": [
+    179,
+    181,
+    183,
+    222,
+    224,
+    226
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 181,
+     "aspect": "appearance",
+     "words": "metallic coral growth",
+     "occ": [
+      "w7271occ2",
+      "w1390occ2",
+      "w1997occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271occ2"
+    },
+    {
+     "line": 181,
+     "aspect": "appearance",
+     "words": "jagged, corrupted crystal",
+     "occ": [
+      "w11110",
+      "p26occ140",
+      "w4792",
+      "w1113"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w11110"
+    },
+    {
+     "line": 181,
+     "aspect": "structure",
+     "words": "veins of Anunnaki biotech threading through it",
+     "occ": [
+      "w1423",
+      "w38occ57",
+      "w2976occ3",
+      "w16319",
+      "w6096",
+      "w35occ7",
+      "w281occ23"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1423"
+    },
+    {
+     "line": 181,
+     "aspect": "light_atmosphere",
+     "words": "warm",
+     "occ": [
+      "w2261"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2261"
+    },
+    {
+     "line": 222,
+     "aspect": "light_atmosphere",
+     "words": "violet light flickered",
+     "occ": [
+      "w7233occ2",
+      "w1136occ3",
+      "w2048"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7233occ2"
+    },
+    {
+     "line": 224,
+     "aspect": "light_atmosphere",
+     "words": "went dark",
+     "occ": [
+      "w540",
+      "w1698occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w540"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 693,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ187",
+   "surface": "the Spire’s core",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    212
+   ],
+   "context_lines": [
+    210,
+    212,
+    214
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 212,
+     "aspect": "new place",
+     "words": "the Spire’s core",
+     "occ": [
+      "w20occ187",
+      "w11128occ8",
+      "p4552occ44",
+      "w104occ4"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ187"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 459,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ192",
+   "surface": "the bridges",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    224
+   ],
+   "context_lines": [
+    222,
+    224,
+    226
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 224,
+     "aspect": "structure",
+     "words": "the bridges",
+     "occ": [
+      "w20occ192",
+      "w1611occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ192"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 224,
+     "aspect": "new place",
+     "words": "the Asteroid Spire",
+     "occ": [
+      "w20occ191",
+      "w16318occ2",
+      "w11128occ10"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ191"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 477,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ62",
+   "surface": "The asteroid",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    234
+   ],
+   "context_lines": [
+    232,
+    234,
+    236
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 234,
+     "aspect": "appearance",
+     "words": "metallic coral",
+     "occ": [
+      "w7271occ3",
+      "w1390occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271occ3"
+    },
+    {
+     "line": 234,
+     "aspect": "terrain",
+     "words": "unstable geology",
+     "occ": [
+      "w4425occ2",
+      "w15545"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4425occ2"
+    },
+    {
+     "line": 234,
+     "aspect": "light_atmosphere",
+     "words": "silence",
+     "occ": [
+      "w665"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w665"
+    },
+    {
+     "line": 234,
+     "aspect": "light_atmosphere",
+     "words": "cold wrath",
+     "occ": [
+      "w2268occ3",
+      "w5035"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2268occ3"
+    },
+    {
+     "line": 236,
+     "aspect": "terrain",
+     "words": "ground cracked",
+     "occ": [
+      "w196occ4",
+      "w2010"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w196occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 234,
+     "aspect": "new place",
+     "words": "the Spire",
+     "occ": [
+      "w20occ196",
+      "w11128occ12"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ196"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ202",
+   "surface": "the dead Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    246
+   ],
+   "context_lines": [
+    244,
+    246,
+    248
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 246,
+     "aspect": "structure",
+     "words": "the dead Spire",
+     "occ": [
+      "w20occ202",
+      "w3669occ3",
+      "w11128occ15"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ202"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 246,
+     "aspect": "new place",
+     "words": "the asteroid"
+    },
+    {
+     "line": 246,
+     "aspect": "new place",
+     "words": "the Moon"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 246,
+     "aspect": "new place",
+     "words": "the Lunar Guild",
+     "occ": [
+      "w20occ204",
+      "w15279",
+      "w16135occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ204"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 479,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ204",
+   "surface": "the Lunar Guild",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    246
+   ],
+   "context_lines": [
+    244,
+    246,
+    248
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 248,
+     "aspect": "spatial",
+     "words": "connecting the asteroid to the Moon",
+     "occ": [
+      "w5092",
+      "w20occ206",
+      "w16113occ10",
+      "w71occ65",
+      "w20occ207",
+      "w16116"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5092"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 246,
+     "aspect": "new place",
+     "words": "the Lunar Guild",
+     "occ": [
+      "w20occ204",
+      "w15279",
+      "w16135occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ204"
+    },
+    {
+     "line": 246,
+     "aspect": "new place",
+     "words": "the dead Spire",
+     "occ": [
+      "w20occ202",
+      "w3669occ3",
+      "w11128occ15"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ202"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ207",
+   "surface": "the Moon",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    248
+   ],
+   "context_lines": [
+    246,
+    248,
+    250
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 248,
+     "aspect": "light_atmosphere",
+     "words": "a tunnel of coherent spacetime",
+     "occ": [
+      "w27occ125",
+      "w2838",
+      "w38occ77",
+      "w121",
+      "w13116"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ125"
+    },
+    {
+     "line": 248,
+     "aspect": "light_atmosphere",
+     "words": "A shimmering pathway of stabilized reality",
+     "occ": [
+      "w233occ17",
+      "w4844",
+      "w5136",
+      "w38occ78",
+      "w1073",
+      "w62occ4"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w233occ17"
+    },
+    {
+     "line": 248,
+     "aspect": "spatial",
+     "words": "connecting the asteroid to the Moon",
+     "occ": [
+      "w5092",
+      "w20occ206",
+      "w16113occ10",
+      "w71occ65",
+      "w20occ207",
+      "w16116"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5092"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 474,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ67",
+   "surface": "The shimmering door",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    264
+   ],
+   "context_lines": [
+    262,
+    264,
+    266
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 264,
+     "aspect": "appearance",
+     "words": "shimmering door",
+     "occ": [
+      "w4844occ3",
+      "w6984occ4"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4844occ3"
+    },
+    {
+     "line": 264,
+     "aspect": "shape_size",
+     "words": "began to fray at the edges",
+     "occ": [
+      "w577occ2",
+      "w71occ69",
+      "w11758occ2",
+      "w220occ8",
+      "w20occ223",
+      "w203"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w577occ2"
+    },
+    {
+     "line": 264,
+     "aspect": "material",
+     "words": "woven",
+     "occ": [
+      "w1812occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1812occ3"
+    },
+    {
+     "line": 266,
+     "aspect": "appearance",
+     "words": "crumbling",
+     "occ": [
+      "w3718occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w3718occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 490,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w15603occ14",
+   "surface": "Kyh’s bridge",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    268
+   ],
+   "context_lines": [
+    266,
+    268,
+    270
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 268,
+     "aspect": "new place",
+     "words": "Kyh’s bridge",
+     "occ": [
+      "w15603occ14",
+      "p4552occ56",
+      "w283occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w15603occ14"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ231",
+   "surface": "the lunar anchor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    270
+   ],
+   "context_lines": [
+    268,
+    270,
+    272
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 515,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ236",
+   "surface": "the air",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    278
+   ],
+   "context_lines": [
+    276,
+    278,
+    280
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 278,
+     "aspect": "appearance",
+     "words": "a tiny, brilliant star",
+     "occ": [
+      "w27occ149",
+      "w1294occ6",
+      "p26occ222",
+      "w7434",
+      "w3013"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ149"
+    },
+    {
+     "line": 278,
+     "aspect": "shape_size",
+     "words": "the size of a pebble",
+     "occ": [
+      "w20occ237",
+      "w1502occ2",
+      "w38occ85",
+      "w27occ150",
+      "w16359"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ237"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 487,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ242",
+   "surface": "the path",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    282
+   ],
+   "context_lines": [
+    280,
+    282,
+    284
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 282,
+     "aspect": "structure",
+     "words": "Kyh’s fading bridge",
+     "occ": [
+      "w15603occ17",
+      "p4552occ62",
+      "w1650occ2",
+      "w283occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w15603occ17"
+    },
+    {
+     "line": 282,
+     "aspect": "spatial",
+     "words": "center of the path",
+     "occ": [
+      "w2070occ2",
+      "w38occ86",
+      "w20occ242",
+      "w5188occ7"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2070occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 428,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ243",
+   "surface": "the moon",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    286
+   ],
+   "context_lines": [
+    284,
+    286,
+    288
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 286,
+     "aspect": "new place",
+     "words": "the moon",
+     "occ": [
+      "w20occ243",
+      "w269occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ243"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 396,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ246",
+   "surface": "the Mages’ Guild atrium",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    292
+   ],
+   "context_lines": [
+    290,
+    292,
+    294
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 292,
+     "aspect": "appearance",
+     "words": "smooth, silent floor",
+     "occ": [
+      "w2732",
+      "p26occ230",
+      "w2944occ4",
+      "w3710occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2732"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 292,
+     "aspect": "new place",
+     "words": "lunar regolith",
+     "occ": [
+      "w16105occ4",
+      "w13027occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16105occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 494,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w6822occ38",
+   "surface": "Geralt’s arms",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    294
+   ],
+   "context_lines": [
+    292,
+    294,
+    296
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 294,
+     "aspect": "appearance",
+     "words": "insubstantial as smoke",
+     "occ": [
+      "w13930",
+      "w52occ20",
+      "w7928"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w13930"
+    },
+    {
+     "line": 294,
+     "aspect": "spatial",
+     "words": "in Geralt’s arms",
+     "occ": [
+      "w19occ49",
+      "w6822occ38",
+      "p4552occ63",
+      "w1221occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ49"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 482,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w116",
+   "surface": "Earth",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    296
+   ],
+   "context_lines": [
+    294,
+    296,
+    298
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 298,
+     "aspect": "terrain",
+     "words": "a shattered, collapsing god-fragment",
+     "occ": [
+      "w27occ156",
+      "w307",
+      "p26occ237",
+      "w64occ3",
+      "w8628occ5",
+      "p189occ60",
+      "w975occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ156"
+    },
+    {
+     "line": 298,
+     "aspect": "light_atmosphere",
+     "words": "in the dark",
+     "occ": [
+      "w19occ52",
+      "w20occ251",
+      "w1698occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ52"
+    },
+    {
+     "line": 298,
+     "aspect": "material",
+     "words": "a seed of clay",
+     "occ": [
+      "w27occ157",
+      "w970occ8",
+      "w38occ91",
+      "w4620occ9"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ157"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 296,
+     "aspect": "new place",
+     "words": "Earth",
+     "occ": [
+      "w116"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w116"
+    },
+    {
+     "line": 296,
+     "aspect": "new place",
+     "words": "the sanctuary",
+     "occ": [
+      "w20occ249",
+      "w4884"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ249"
+    },
+    {
+     "line": 296,
+     "aspect": "new place",
+     "words": "The Lunar Spire",
+     "occ": [
+      "w10occ72",
+      "w15279occ2",
+      "w11128occ17"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ72"
+    },
+    {
+     "line": 298,
+     "aspect": "new place",
+     "words": "a shattered, collapsing god-fragment",
+     "occ": [
+      "w27occ156",
+      "w307",
+      "p26occ237",
+      "w64occ3",
+      "w8628occ5",
+      "p189occ60",
+      "w975occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ156"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 456,
+    "generated_tokens": 84,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ249",
+   "surface": "the sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    296
+   ],
+   "context_lines": [
+    294,
+    296,
+    298
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 298,
+     "aspect": "spatial",
+     "words": "in the heart of a shattered, collapsing god-fragment",
+     "occ": [
+      "w19occ51",
+      "w20occ250",
+      "w1922occ5",
+      "w38occ90",
+      "w27occ156",
+      "w307",
+      "p26occ237",
+      "w64occ3",
+      "w8628occ5",
+      "p189occ60",
+      "w975occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ51"
+    },
+    {
+     "line": 298,
+     "aspect": "light_atmosphere",
+     "words": "in the dark",
+     "occ": [
+      "w19occ52",
+      "w20occ251",
+      "w1698occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ52"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 296,
+     "aspect": "new place",
+     "words": "Earth",
+     "occ": [
+      "w116"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w116"
+    },
+    {
+     "line": 296,
+     "aspect": "new place",
+     "words": "The Lunar Spire",
+     "occ": [
+      "w10occ72",
+      "w15279occ2",
+      "w11128occ17"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ72"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 457,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ72",
+   "surface": "The Lunar Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    296
+   ],
+   "context_lines": [
+    294,
+    296,
+    298
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 298,
+     "aspect": "terrain",
+     "words": "a shattered, collapsing god-fragment",
+     "occ": [
+      "w27occ156",
+      "w307",
+      "p26occ237",
+      "w64occ3",
+      "w8628occ5",
+      "p189occ60",
+      "w975occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ156"
+    },
+    {
+     "line": 298,
+     "aspect": "light_atmosphere",
+     "words": "in the dark",
+     "occ": [
+      "w19occ52",
+      "w20occ251",
+      "w1698occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ52"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 296,
+     "aspect": "new place",
+     "words": "Earth",
+     "occ": [
+      "w116"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w116"
+    },
+    {
+     "line": 296,
+     "aspect": "new place",
+     "words": "the sanctuary",
+     "occ": [
+      "w20occ249",
+      "w4884"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ249"
+    },
+    {
+     "line": 298,
+     "aspect": "new place",
+     "words": "a shattered, collapsing god-fragment",
+     "occ": [
+      "w27occ156",
+      "w307",
+      "p26occ237",
+      "w64occ3",
+      "w8628occ5",
+      "p189occ60",
+      "w975occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ156"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 459,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ156",
+   "surface": "a shattered, collapsing god-fragment",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    298
+   ],
+   "context_lines": [
+    296,
+    298,
+    300
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 298,
+     "aspect": "appearance",
+     "words": "a shattered, collapsing god-fragment",
+     "occ": [
+      "w27occ156",
+      "w307",
+      "p26occ237",
+      "w64occ3",
+      "w8628occ5",
+      "p189occ60",
+      "w975occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ156"
+    },
+    {
+     "line": 298,
+     "aspect": "light_atmosphere",
+     "words": "in the dark",
+     "occ": [
+      "w19occ52",
+      "w20occ251",
+      "w1698occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ52"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 298,
+     "aspect": "new place",
+     "words": "a shattered, collapsing god-fragment",
+     "occ": [
+      "w27occ156",
+      "w307",
+      "p26occ237",
+      "w64occ3",
+      "w8628occ5",
+      "p189occ60",
+      "w975occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ156"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 440,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ74",
+   "surface": "The Guild",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    304
+   ],
+   "context_lines": [
+    302,
+    304,
+    306
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 304,
+     "aspect": "structure",
+     "words": "guild wall",
+     "occ": [
+      "w16196",
+      "w1709occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16196"
+    },
+    {
+     "line": 306,
+     "aspect": "structure",
+     "words": "crystalline window",
+     "occ": [
+      "w36",
+      "w2983"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w36"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ160",
+   "surface": "a guild wall",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    304
+   ],
+   "context_lines": [
+    302,
+    304,
+    306
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 304,
+     "aspect": "material",
+     "words": "mortar pilfered from a guild wall",
+     "occ": [
+      "w5024occ5",
+      "w16362",
+      "w63occ18",
+      "w27occ160",
+      "w16196",
+      "w1709occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5024occ5"
+    },
+    {
+     "line": 304,
+     "aspect": "structure",
+     "words": "a guild wall",
+     "occ": [
+      "w27occ160",
+      "w16196",
+      "w1709occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ160"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 470,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ161",
+   "surface": "a crystalline window",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    306
+   ],
+   "context_lines": [
+    304,
+    306,
+    308
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 306,
+     "aspect": "appearance",
+     "words": "crystalline window",
+     "occ": [
+      "w36",
+      "w2983"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w36"
+    },
+    {
+     "line": 306,
+     "aspect": "spatial",
+     "words": "looking out at the Earth, a blue-green gem in the black",
+     "occ": [
+      "w2281",
+      "w725occ6",
+      "w220occ10",
+      "w20occ255",
+      "w116occ2",
+      "p26occ245",
+      "w27occ162",
+      "w449",
+      "p189occ64",
+      "w1119",
+      "w16364",
+      "w19occ54",
+      "w20occ256",
+      "w2923"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2281"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 308,
+     "aspect": "new place",
+     "words": "The Asteroid Spire",
+     "occ": [
+      "w10occ75",
+      "w16318occ3",
+      "w11128occ18"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ75"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 474,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ255",
+   "surface": "the Earth",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    306
+   ],
+   "context_lines": [
+    304,
+    306,
+    308
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 306,
+     "aspect": "appearance",
+     "words": "a blue-green gem in the black",
+     "occ": [
+      "w27occ162",
+      "w449",
+      "p189occ64",
+      "w1119",
+      "w16364",
+      "w19occ54",
+      "w20occ256",
+      "w2923"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ162"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 472,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ75",
+   "surface": "The Asteroid Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    308
+   ],
+   "context_lines": [
+    306,
+    308,
+    309
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 306,
+     "aspect": "appearance",
+     "words": "a blue-green gem in the black",
+     "occ": [
+      "w27occ162",
+      "w449",
+      "p189occ64",
+      "w1119",
+      "w16364",
+      "w19occ54",
+      "w20occ256",
+      "w2923"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ162"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 308,
+     "aspect": "new place",
+     "words": "The Asteroid Spire",
+     "occ": [
+      "w10occ75",
+      "w16318occ3",
+      "w11128occ18"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ75"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 425,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ267",
+   "surface": "the room",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    318
+   ],
+   "context_lines": [
+    316,
+    318,
+    320
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 318,
+     "aspect": "light_atmosphere",
+     "words": "floating orbs of light",
+     "occ": [
+      "w5223",
+      "w13989",
+      "w38occ100",
+      "w1136occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5223"
+    },
+    {
+     "line": 318,
+     "aspect": "light_atmosphere",
+     "words": "whisper in the geothermal vent’s steam",
+     "occ": [
+      "w1232",
+      "w19occ60",
+      "w20occ269",
+      "w14308occ2",
+      "w13178",
+      "p4552occ67",
+      "w1553"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1232"
+    },
+    {
+     "line": 318,
+     "aspect": "light_atmosphere",
+     "words": "sigh in the stone",
+     "occ": [
+      "w9485",
+      "w19occ61",
+      "w20occ270",
+      "w340occ6"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w9485"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 513,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ269",
+   "surface": "the geothermal vent",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    318
+   ],
+   "context_lines": [
+    316,
+    318,
+    320
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 318,
+     "aspect": "water",
+     "words": "steam",
+     "occ": [
+      "w1553"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1553"
+    },
+    {
+     "line": 318,
+     "aspect": "light_atmosphere",
+     "words": "whisper in the geothermal vent’s steam",
+     "occ": [
+      "w1232",
+      "w19occ60",
+      "w20occ269",
+      "w14308occ2",
+      "w13178",
+      "p4552occ67",
+      "w1553"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1232"
+    },
+    {
+     "line": 318,
+     "aspect": "light_atmosphere",
+     "words": "chime in the floating orbs of light",
+     "occ": [
+      "w1441",
+      "w19occ62",
+      "w20occ271",
+      "w5223",
+      "w13989",
+      "w38occ100",
+      "w1136occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1441"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 515,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ275",
+   "surface": "the window",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    322
+   ],
+   "context_lines": [
+    320,
+    322,
+    324
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 322,
+     "aspect": "material",
+     "words": "cool crystal",
+     "occ": [
+      "w2144",
+      "w1113occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2144"
+    },
+    {
+     "line": 322,
+     "aspect": "light_atmosphere",
+     "words": "cool",
+     "occ": [
+      "w2144"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2144"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 464,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ68",
+   "surface": "the network",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w6400",
+   "surface": "Human bridges",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ112",
+   "surface": "the regolith",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w5472occ7",
+   "surface": "THE KEYSTONE AND THE DOOR",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ61",
+   "surface": "The metallic coral",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ213",
+   "surface": "the asteroid’s flesh",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w16105occ4",
+   "surface": "lunar regolith",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ268",
+   "surface": "the elements",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ270",
+   "surface": "the stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ271",
+   "surface": "the floating orbs of light",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "the compound",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w20occ23"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ23"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "a cave",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w27occ18"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w27occ18"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Orion remnant",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w10occ12",
+    "bureaucratic_debt/the_anchors_forge#w48",
+    "bureaucratic_debt/the_anchors_forge#w20occ66"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w10occ12",
+    "bureaucratic_debt/the_anchors_forge#w10occ12",
+    "bureaucratic_debt/the_anchors_forge#w10occ12"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "their docks",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w20occ66"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w48"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Shattered Mind",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w20occ72"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ72"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the lunar ground",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w20occ87"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ87"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the hangar bay",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w27occ39"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ89"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The belt",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w10occ26"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w10occ26"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "THE BRIDGE OF BONES",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w5472occ9"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w5472occ9"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The asteroid belt",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w10occ32"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w10occ32"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the shuttle",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w20occ123"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ129"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "other fragments",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w199occ2"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w199occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the central asteroid",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w27occ82",
+    "bureaucratic_debt/the_anchors_forge#w556occ5"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ149",
+    "bureaucratic_debt/the_anchors_forge#w20occ149"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a secondary fragment",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w556occ5"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w27occ82"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Spire’s core",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w20occ187"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ187"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Asteroid Spire",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w20occ192"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ191"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Spire",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w10occ62"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ196"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Lunar Guild",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w20occ202",
+    "bureaucratic_debt/the_anchors_forge#w20occ204"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ204",
+    "bureaucratic_debt/the_anchors_forge#w20occ204"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the dead Spire",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w20occ204"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ202"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Kyh’s bridge",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w15603occ14"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w15603occ14"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the moon",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w20occ243"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ243"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "lunar regolith",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w20occ246"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w16105occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Earth",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w116",
+    "bureaucratic_debt/the_anchors_forge#w20occ249",
+    "bureaucratic_debt/the_anchors_forge#w10occ72"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w116",
+    "bureaucratic_debt/the_anchors_forge#w116",
+    "bureaucratic_debt/the_anchors_forge#w116"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the sanctuary",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w116",
+    "bureaucratic_debt/the_anchors_forge#w10occ72"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w20occ249",
+    "bureaucratic_debt/the_anchors_forge#w20occ249"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Lunar Spire",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w116",
+    "bureaucratic_debt/the_anchors_forge#w20occ249"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w10occ72",
+    "bureaucratic_debt/the_anchors_forge#w10occ72"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "a shattered, collapsing god-fragment",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w116",
+    "bureaucratic_debt/the_anchors_forge#w10occ72",
+    "bureaucratic_debt/the_anchors_forge#w27occ156"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w27occ156",
+    "bureaucratic_debt/the_anchors_forge#w27occ156",
+    "bureaucratic_debt/the_anchors_forge#w27occ156"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Asteroid Spire",
+   "seen_in": [
+    "bureaucratic_debt/the_anchors_forge#w27occ161",
+    "bureaucratic_debt/the_anchors_forge#w10occ75"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_anchors_forge#w10occ75",
+    "bureaucratic_debt/the_anchors_forge#w10occ75"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 68,
+  "skipped": 10,
+  "described": 54,
+  "no description": 12,
+  "unresolved": 2,
+  "incomplete": 0,
+  "facts": 175,
+  "unverified": 21,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 2,
+  "model_seconds": 71.0
+ },
+ "seconds_total": 71.4,
+ "chapter_number": "055",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "017f51d1ba47"
+ },
+ "source": {
+  "path": "book_09_bureaucratic_debt/055_the_anchors_forge.md",
+  "sha256": "77f3b14799e41830f8de74e355d6e28e1ca9faadd2593f4b9d8e1a8e196eebe4"
+ },
+ "discovery": {
+  "file": "055 locations.json",
+  "sha256": "017f51d1ba47873bdfc8bdd42b3657e76998bde3473345e361b19690c6e2e6ce",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

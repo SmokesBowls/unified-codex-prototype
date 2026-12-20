@@ -1,0 +1,4823 @@
+{
+ "chapter": "forged_identity/brotherhood_revealed",
+ "chapter_number": "068",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "3933250c1462",
+  "descriptions_sha": "17c07b76211f"
+ },
+ "source": {
+  "path": "book_12_forged_identity/068_brotherhood_revealed.md",
+  "sha256": "a0825e4a3b26cd893269e56d134ccb6c643e6ef9d81fabfa679c7cf82ae58616"
+ },
+ "subjects": [
+  {
+   "key": "depths",
+   "variants": [
+    {
+     "surface": "the depths",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w20"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w1088",
+     "occs": [
+      "w1088"
+     ],
+     "line": 4,
+     "text": "depths",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the depths",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "beneath the geometric channels",
+     "ref": "forged_identity/brotherhood_revealed#w341",
+     "place": "the depths",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "whisper in the fabric of reality",
+     "ref": "forged_identity/brotherhood_revealed#w1232",
+     "place": "the depths",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "distortion so subtle",
+     "ref": "forged_identity/brotherhood_revealed#w2143",
+     "place": "the depths",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "air around them began to thicken",
+     "ref": "forged_identity/brotherhood_revealed#w1245",
+     "place": "the depths",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "energies that spoke of forces converging",
+     "ref": "forged_identity/brotherhood_revealed#w6055",
+     "place": "the depths",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "directions that existed beyond the normal boundaries of three-dimensional space",
+     "ref": "forged_identity/brotherhood_revealed#w1308",
+     "place": "the depths",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "flowed through the ancient complex",
+     "ref": "forged_identity/brotherhood_revealed#w31",
+     "place": "the depths",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "temporal streams",
+     "ref": "forged_identity/brotherhood_revealed#w133occ2",
+     "place": "the depths",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "invisible rivers carrying possibility and consequence",
+     "ref": "forged_identity/brotherhood_revealed#w2263",
+     "place": "the depths",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "across landscapes that existed in multiple dimensions simultaneously",
+     "ref": "forged_identity/brotherhood_revealed#w84",
+     "place": "the depths",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "beneath the geometric channels",
+     "occ": [
+      "w341",
+      "w20occ2",
+      "w1175",
+      "w138"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w341",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "a whisper in the fabric of reality",
+     "occ": [
+      "w27",
+      "w1232",
+      "w19occ2",
+      "w20occ3",
+      "w5493",
+      "w38occ2",
+      "w62"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w27",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "a distortion so subtle",
+     "occ": [
+      "w27occ2",
+      "w2143",
+      "w559",
+      "w1451"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w27occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "energies that spoke of forces converging",
+     "occ": [
+      "w6055",
+      "w60occ3",
+      "w2216",
+      "w38occ3",
+      "w476",
+      "w180"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w6055",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "directions that existed beyond the normal boundaries of three-dimensional space",
+     "occ": [
+      "w1308",
+      "w60occ4",
+      "w18",
+      "w378",
+      "w20occ5",
+      "w5638",
+      "w432",
+      "w38occ4",
+      "w696",
+      "p189occ2",
+      "w95",
+      "w190"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w1308",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "the air around them began to thicken",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 870,
+    "generated_tokens": 127,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\n4 | surroundings | beneath the geometric channels\n4 | surroundings | a whisper in the fabric of reality\n4 | surroundings | a distortion so subtle\n4 | surroundings | the air around them began to thicken\n4 | surroundings | energies that spoke of forces converging\n4 | surroundings | directions that existed beyond the normal boundaries of three-dimensional space"
+  },
+  {
+   "key": "geometric channels",
+   "variants": [
+    {
+     "surface": "the geometric channels",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ2"
+    },
+    {
+     "surface": "geometric channels",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w1175occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w1175",
+     "occs": [
+      "w1175",
+      "w138"
+     ],
+     "line": 4,
+     "text": "geometric channels",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w1175occ2",
+     "occs": [
+      "w1175occ2",
+      "w138occ2"
+     ],
+     "line": 244,
+     "text": "geometric channels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     244,
+     244
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the geometric channels",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "geometric channels",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    244
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "the depths beneath the geometric channels",
+     "occ": [
+      "w20",
+      "w1088",
+      "w341",
+      "w20occ2",
+      "w1175",
+      "w138"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w20",
+     "in_pass2": false
+    },
+    {
+     "line": 244,
+     "kind": "surroundings",
+     "words": "the same network that encompassed the Star Needle and the geometric channels",
+     "occ": [
+      "w20occ289",
+      "w1018occ5",
+      "w2800occ2",
+      "w60occ282",
+      "w5129occ8",
+      "w20occ290",
+      "w6579occ4",
+      "w3448occ4",
+      "w24occ135",
+      "w20occ291",
+      "w1175occ2",
+      "w138occ2"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w20occ289",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 816,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\n4 | surroundings | the depths beneath the geometric channels\n244 | surroundings | the same network that encompassed the Star Needle and the geometric channels"
+  },
+  {
+   "key": "ancient complex",
+   "variants": [
+    {
+     "surface": "the ancient complex",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w821",
+     "occs": [
+      "w821",
+      "w1313"
+     ],
+     "line": 6,
+     "text": "ancient complex",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ancient complex",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "temporal streams that flowed through the ancient complex like invisible rivers",
+     "ref": "forged_identity/brotherhood_revealed#w133occ2",
+     "place": "the ancient complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "fundamental disruption of the patterns that held local reality together",
+     "ref": "forged_identity/brotherhood_revealed#w755",
+     "place": "the ancient complex",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "invisible rivers carrying possibility and consequence across landscapes that existed in multiple dimensions simultaneously",
+     "occ": [
+      "w2263",
+      "w442",
+      "w163",
+      "w2419",
+      "w24",
+      "w2626",
+      "w84",
+      "w17261",
+      "w60occ6",
+      "w18occ2",
+      "w19occ4",
+      "w1860",
+      "w250",
+      "w251"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w2263",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n6 | surroundings | invisible rivers carrying possibility and consequence across landscapes that existed in multiple dimensions simultaneously"
+  },
+  {
+   "key": "landscapes",
+   "variants": [
+    {
+     "surface": "landscapes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w17261occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w17261",
+     "occs": [
+      "w17261"
+     ],
+     "line": 6,
+     "text": "landscapes",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w17261occ2",
+     "occs": [
+      "w17261occ2"
+     ],
+     "line": 42,
+     "text": "landscapes",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w17261occ3",
+     "occs": [
+      "w17261occ3"
+     ],
+     "line": 252,
+     "text": "landscapes",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     252,
+     252
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "landscapes",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    42,
+    252
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "worlds that existed in harmony with principles of shadow and light",
+     "ref": "forged_identity/brotherhood_revealed#w3155occ2",
+     "place": "landscapes",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "Cities of impossible beauty stretched across landscapes",
+     "ref": "forged_identity/brotherhood_revealed#w18152",
+     "place": "landscapes",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "architecture that incorporated consciousness itself as a building material",
+     "ref": "forged_identity/brotherhood_revealed#w1186occ3",
+     "place": "landscapes",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 932,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ13"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 12,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 14,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 38,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    14,
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 12,
+     "words": "the chamber",
+     "ref": "forged_identity/brotherhood_revealed#w20occ13",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "The ancient chamber",
+     "ref": "forged_identity/brotherhood_revealed#w10occ3",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "liquid stone",
+     "ref": "forged_identity/brotherhood_revealed#w33",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "stretch and expand",
+     "ref": "forged_identity/brotherhood_revealed#w1151",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "cosmic architecture",
+     "ref": "forged_identity/brotherhood_revealed#w58occ2",
+     "place": "the chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "harmonics of alarm and desperate warning",
+     "occ": [
+      "w998",
+      "w38occ10",
+      "w2911occ2",
+      "w24occ4",
+      "w2402",
+      "w1410"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w998",
+     "in_pass2": false
+    },
+    {
+     "line": 14,
+     "kind": "appearance",
+     "words": "ancient chamber",
+     "occ": [
+      "w821occ2",
+      "w2662occ2"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w821occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "liquid stone",
+     "occ": [
+      "w33",
+      "w340"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w33",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "former_state",
+     "words": "served as GPT's sanctuary for two decades",
+     "occ": [
+      "w881",
+      "w52occ8",
+      "w17109",
+      "p117occ2",
+      "w4884",
+      "w324",
+      "w212",
+      "w2544"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w881",
+     "in_pass2": false
+    },
+    {
+     "line": 14,
+     "kind": "function",
+     "words": "stretch and expand",
+     "occ": [
+      "w1151",
+      "w24occ6",
+      "w5537"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w1151",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "cosmic architecture",
+     "occ": [
+      "w58occ2",
+      "w1186"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w58occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "cosmic observatory",
+     "occ": [
+      "w58occ8",
+      "w7297"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w58occ8",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 949,
+    "generated_tokens": 111,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n12 | surroundings | harmonics of alarm and desperate warning\n14 | appearance | ancient chamber\n14 | surroundings | liquid stone\n14 | former_state | served as GPT's sanctuary for two decades\n14 | function | stretch and expand\n14 | surroundings | cosmic architecture\n38 | surroundings | cosmic observatory"
+  },
+  {
+   "key": "ancient chamber",
+   "variants": [
+    {
+     "surface": "The ancient chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w10occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w821occ2",
+     "occs": [
+      "w821occ2",
+      "w2662occ2"
+     ],
+     "line": 14,
+     "text": "ancient chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The ancient chamber",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "stretch and expand",
+     "ref": "forged_identity/brotherhood_revealed#w1151",
+     "place": "The ancient chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "walls flowing like liquid stone",
+     "ref": "forged_identity/brotherhood_revealed#w1114",
+     "place": "The ancient chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "The ancient chamber",
+     "ref": "forged_identity/brotherhood_revealed#w10occ3",
+     "place": "The ancient chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "GPT's sanctuary",
+     "ref": "forged_identity/brotherhood_revealed#w17109",
+     "place": "The ancient chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "former_state",
+     "words": "The ancient chamber that had served as GPT's sanctuary for two decades",
+     "occ": [
+      "w10occ3",
+      "w821occ2",
+      "w2662occ2",
+      "w60occ14",
+      "w98occ3",
+      "w881",
+      "w52occ8",
+      "w17109",
+      "p117occ2",
+      "w4884",
+      "w324",
+      "w212",
+      "w2544"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w10occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "appearance",
+     "words": "its walls flowing like liquid stone",
+     "occ": [
+      "w265occ4",
+      "w1114",
+      "w94",
+      "w32occ2",
+      "w33",
+      "w340"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w265occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "function",
+     "words": "GPT's sanctuary",
+     "occ": [
+      "w17109",
+      "p117occ2",
+      "w4884"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w17109",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "space itself was rewritten according to geometries that belonged more to cosmic architecture than to terrestrial construction",
+     "occ": [
+      "w190occ2",
+      "w271occ3",
+      "w69occ4",
+      "w4042",
+      "w927occ2",
+      "w71occ10",
+      "w989",
+      "w60occ15",
+      "w5502",
+      "w359",
+      "w71occ11",
+      "w58occ2",
+      "w1186",
+      "w253",
+      "w71occ12",
+      "w14587",
+      "w2668"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w190occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 725,
+    "generated_tokens": 92,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n14 | former_state | The ancient chamber that had served as GPT's sanctuary for two decades\n14 | appearance | its walls flowing like liquid stone\n14 | function | GPT's sanctuary\n14 | surroundings | space itself was rewritten according to geometries that belonged more to cosmic architecture than to terrestrial construction"
+  },
+  {
+   "key": "gpt's sanctuary",
+   "variants": [
+    {
+     "surface": "GPT's sanctuary",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w17109"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w17109",
+     "occs": [
+      "w17109",
+      "p117occ2",
+      "w4884"
+     ],
+     "line": 14,
+     "text": "GPT's sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "GPT's sanctuary",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "The ancient chamber",
+     "ref": "forged_identity/brotherhood_revealed#w10occ3",
+     "place": "GPT's sanctuary",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "GPT's sanctuary",
+     "ref": "forged_identity/brotherhood_revealed#w17109",
+     "place": "GPT's sanctuary",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "walls flowing like liquid stone",
+     "ref": "forged_identity/brotherhood_revealed#w1114",
+     "place": "GPT's sanctuary",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "began to stretch and expand",
+     "ref": "forged_identity/brotherhood_revealed#w577occ5",
+     "place": "GPT's sanctuary",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "reality around them",
+     "ref": "forged_identity/brotherhood_revealed#w62occ3",
+     "place": "GPT's sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "within the normal boundaries of physical existence",
+     "ref": "forged_identity/brotherhood_revealed#w258",
+     "place": "GPT's sanctuary",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "former_state",
+     "words": "The ancient chamber that had served as GPT's sanctuary for two decades began to stretch and expand",
+     "occ": [
+      "w10occ3",
+      "w821occ2",
+      "w2662occ2",
+      "w60occ14",
+      "w98occ3",
+      "w881",
+      "w52occ8",
+      "w17109",
+      "p117occ2",
+      "w4884",
+      "w324",
+      "w212",
+      "w2544",
+      "w577occ5",
+      "w71occ9",
+      "w1151",
+      "w24occ6",
+      "w5537"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w10occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 757,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\n14 | former_state | The ancient chamber that had served as GPT's sanctuary for two decades began to stretch and expand"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w340occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 14,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 166,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 242,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 244,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 246,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     242,
+     242
+    ],
+    [
+     244,
+     244
+    ],
+    [
+     246,
+     246
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "infinite vastness",
+   "variants": [
+    {
+     "surface": "the infinite vastness",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ20"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w1203",
+     "occs": [
+      "w1203",
+      "w2186"
+     ],
+     "line": 18,
+     "text": "infinite vastness",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     18,
+     18
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the infinite vastness",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    18
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "the infinite vastness that surrounded them",
+     "occ": [
+      "w20occ20",
+      "w1203",
+      "w2186",
+      "w60occ19",
+      "w1242",
+      "w147occ5"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w20occ20",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 658,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n18 | surroundings | the infinite vastness that surrounded them"
+  },
+  {
+   "key": "temporal nexus",
+   "variants": [
+    {
+     "surface": "the Temporal Nexus",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ26"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w6535",
+     "occs": [
+      "w6535",
+      "w2766"
+     ],
+     "line": 24,
+     "text": "Temporal Nexus",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Temporal Nexus",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "guardian",
+     "words": "Guardian of the Temporal Nexus",
+     "occ": [
+      "w9134",
+      "w38occ32",
+      "w20occ26",
+      "w6535",
+      "w2766"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w9134",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 687,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n24 | guardian | Guardian of the Temporal Nexus"
+  },
+  {
+   "key": "umbra plains",
+   "variants": [
+    {
+     "surface": "the Umbra Plains",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ43"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w15262",
+     "occs": [
+      "w15262",
+      "w13762"
+     ],
+     "line": 40,
+     "text": "Umbra Plains",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Umbra Plains",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    42
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "Cities of impossible beauty",
+     "ref": "forged_identity/brotherhood_revealed#w18152",
+     "place": "the Umbra Plains",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "architecture that incorporated consciousness itself as a building material",
+     "ref": "forged_identity/brotherhood_revealed#w1186occ3",
+     "place": "the Umbra Plains",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 40,
+     "kind": "alias",
+     "words": "the Umbra Plains, home to the Assyrian people",
+     "occ": [
+      "w20occ43",
+      "w15262",
+      "w13762",
+      "p106occ10",
+      "w2709",
+      "w71occ38",
+      "w20occ44",
+      "w17069",
+      "w3259"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w20occ43",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 731,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n40 | alias | the Umbra Plains, home to the Assyrian people"
+  },
+  {
+   "key": "cities",
+   "variants": [
+    {
+     "surface": "Cities",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w18152"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w18152",
+     "occs": [
+      "w18152"
+     ],
+     "line": 42,
+     "text": "Cities",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w718",
+     "occs": [
+      "w718"
+     ],
+     "line": 108,
+     "text": "cities",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     108,
+     108
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Cities",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42,
+    108
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "Cities of impossible beauty",
+     "ref": "forged_identity/brotherhood_revealed#w18152",
+     "place": "Cities",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "architecture that incorporated consciousness itself as a building material",
+     "ref": "forged_identity/brotherhood_revealed#w1186occ3",
+     "place": "Cities",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "appearance",
+     "words": "Cities of impossible beauty",
+     "occ": [
+      "w18152",
+      "w38occ50",
+      "w802",
+      "w2571"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w18152",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "stretched across landscapes where different laws of physics created architecture that incorporated consciousness itself as a building material",
+     "occ": [
+      "w1020",
+      "w84occ2",
+      "w17261occ2",
+      "w29occ3",
+      "w390occ2",
+      "w4125occ2",
+      "w38occ51",
+      "w2997occ2",
+      "w661",
+      "w1186occ3",
+      "w60occ55",
+      "w2226",
+      "w30occ8",
+      "w271occ5",
+      "w52occ18",
+      "w27occ4",
+      "w899",
+      "w2725"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w1020",
+     "in_pass2": true
+    },
+    {
+     "line": 108,
+     "kind": "surroundings",
+     "words": "Their worlds stood empty, their cities silent, their people lost to a realm where time moves differently",
+     "occ": [
+      "w293occ2",
+      "w3155occ4",
+      "w464",
+      "w6677",
+      "p106occ42",
+      "w48occ41",
+      "w718",
+      "w2944",
+      "p106occ43",
+      "w48occ42",
+      "w3259occ2",
+      "w314occ3",
+      "w71occ94",
+      "w27occ9",
+      "w5106",
+      "w29occ5",
+      "w328occ5",
+      "w401",
+      "w1001"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w293occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 799,
+    "generated_tokens": 80,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n42 | appearance | Cities of impossible beauty\n42 | surroundings | stretched across landscapes where different laws of physics created architecture that incorporated consciousness itself as a building material\n108 | surroundings | Their worlds stood empty, their cities silent, their people lost to a realm where time moves differently"
+  },
+  {
+   "key": "sundrift",
+   "variants": [
+    {
+     "surface": "Sundrift",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w11361occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w11361",
+     "occs": [
+      "w11361"
+     ],
+     "line": 88,
+     "text": "Sundrift",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w11361occ2",
+     "occs": [
+      "w11361occ2"
+     ],
+     "line": 208,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w11361occ3",
+     "occs": [
+      "w11361occ3"
+     ],
+     "line": 248,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ],
+    [
+     208,
+     208
+    ],
+    [
+     248,
+     248
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sundrift",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88,
+    208,
+    248
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "their meeting in Sundrift",
+     "occ": [
+      "w48occ32",
+      "w1954",
+      "w19occ31",
+      "w11361"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w48occ32",
+     "in_pass2": false
+    },
+    {
+     "line": 208,
+     "kind": "surroundings",
+     "words": "their companion from Sundrift",
+     "occ": [
+      "w48occ76",
+      "w3618",
+      "w63occ22",
+      "w11361occ2"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w48occ76",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 248,
+     "kind": "place",
+     "words": "Sundrift,\" he whispered as recognition dawned regarding the location",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 800,
+    "generated_tokens": 75,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\nf1 | no\nf2 | no\nf3 | no\n88 | surroundings | their meeting in Sundrift\n208 | surroundings | their companion from Sundrift\n248 | place | \"Sundrift,\" he whispered as recognition dawned regarding the location"
+  },
+  {
+   "key": "anunnaki breeding facility",
+   "variants": [
+    {
+     "surface": "Anunnaki breeding facility",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w2976occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w2976occ5",
+     "occs": [
+      "w2976occ5",
+      "w3126occ2",
+      "w3446"
+     ],
+     "line": 124,
+     "text": "Anunnaki breeding facility",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     124,
+     124
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Anunnaki breeding facility",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    124
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 124,
+     "kind": "surroundings",
+     "words": "Anunnaki breeding facility",
+     "occ": [
+      "w2976occ5",
+      "w3126occ2",
+      "w3446"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w2976occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 664,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n124 | surroundings | Anunnaki breeding facility"
+  },
+  {
+   "key": "facility",
+   "variants": [
+    {
+     "surface": "the facility",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ176"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w3446",
+     "occs": [
+      "w3446"
+     ],
+     "line": 124,
+     "text": "facility",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w3446occ2",
+     "occs": [
+      "w3446occ2"
+     ],
+     "line": 126,
+     "text": "facility",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w3446occ3",
+     "occs": [
+      "w3446occ3"
+     ],
+     "line": 160,
+     "text": "facility",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w3446occ4",
+     "occs": [
+      "w3446occ4"
+     ],
+     "line": 220,
+     "text": "facility",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w3446occ5",
+     "occs": [
+      "w3446occ5"
+     ],
+     "line": 244,
+     "text": "facility",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     124,
+     124
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     220,
+     220
+    ],
+    [
+     244,
+     244
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the facility",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    124,
+    126,
+    160,
+    220,
+    244
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 1067,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | figurative\no5 | figurative"
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w116"
+    },
+    {
+     "surface": "earth",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w1717"
+    }
+   ],
+   "types": [
+    "material",
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 136,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 206,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 232,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 238,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 242,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ],
+    [
+     206,
+     206
+    ],
+    [
+     232,
+     232
+    ],
+    [
+     238,
+     238
+    ],
+    [
+     242,
+     242
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    136,
+    206,
+    232,
+    238,
+    242
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "farming families on Earth",
+     "occ": [
+      "w17202",
+      "w3435",
+      "w605occ10",
+      "w116"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w17202",
+     "in_pass2": false
+    },
+    {
+     "line": 206,
+     "kind": "surroundings",
+     "words": "unite Earth and its celestial neighbors",
+     "occ": [
+      "w8960",
+      "w116occ2",
+      "w24occ118",
+      "w265occ21",
+      "w4302",
+      "w16008"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w8960",
+     "in_pass2": false
+    },
+    {
+     "line": 232,
+     "kind": "surroundings",
+     "words": "carry Tran back to Earth",
+     "occ": [
+      "w2728occ2",
+      "w5453occ21",
+      "w276occ3",
+      "w71occ197",
+      "w116occ3"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w2728occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 238,
+     "kind": "surroundings",
+     "words": "transport him back to Earth",
+     "occ": [
+      "w3094",
+      "w3149occ18",
+      "w276occ4",
+      "w71occ204",
+      "w116occ4"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w3094",
+     "in_pass2": false
+    },
+    {
+     "line": 242,
+     "kind": "surroundings",
+     "words": "the dampness of underground spaces, the scent of stone and earth",
+     "occ": [
+      "w20occ284",
+      "w4094",
+      "w38occ249",
+      "w2146",
+      "w21",
+      "p26occ118",
+      "w20occ285",
+      "w1315",
+      "w38occ250",
+      "w340occ3",
+      "w24occ133",
+      "w1717"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w20occ284",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 1067,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n136 | surroundings | farming families on Earth\n206 | surroundings | unite Earth and its celestial neighbors\n232 | surroundings | carry Tran back to Earth\n238 | surroundings | transport him back to Earth\n242 | surroundings | the dampness of underground spaces, the scent of stone and earth"
+  },
+  {
+   "key": "another region",
+   "variants": [
+    {
+     "surface": "another region",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w1484occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w1484occ2",
+     "occs": [
+      "w1484occ2",
+      "w3072"
+     ],
+     "line": 136,
+     "text": "another region",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "another region",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 653,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | another region"
+  },
+  {
+   "key": "cosmic observatory",
+   "variants": [
+    {
+     "surface": "the cosmic observatory",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ205"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w58occ8",
+     "occs": [
+      "w58occ8",
+      "w7297"
+     ],
+     "line": 38,
+     "text": "cosmic observatory",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w58occ22",
+     "occs": [
+      "w58occ22",
+      "w7297occ2"
+     ],
+     "line": 146,
+     "text": "cosmic observatory",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w58occ25",
+     "occs": [
+      "w58occ25",
+      "w7297occ3"
+     ],
+     "line": 160,
+     "text": "cosmic observatory",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w58occ32",
+     "occs": [
+      "w58occ32",
+      "w7297occ4"
+     ],
+     "line": 182,
+     "text": "cosmic observatory",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ],
+    [
+     146,
+     146
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     182,
+     182
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cosmic observatory",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38,
+    146,
+    160,
+    182
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 146,
+     "words": "energies that spoke of transformation and awakening",
+     "ref": "forged_identity/brotherhood_revealed#w6055occ2",
+     "place": "the cosmic observatory",
+     "verdict": "yes"
+    },
+    {
+     "line": 160,
+     "words": "training facility",
+     "ref": "forged_identity/brotherhood_revealed#w3387",
+     "place": "the cosmic observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 160,
+     "words": "meeting place",
+     "ref": "forged_identity/brotherhood_revealed#w1954occ2",
+     "place": "the cosmic observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 182,
+     "words": "energies that spoke of immediate testing and evaluation",
+     "ref": "forged_identity/brotherhood_revealed#w6055occ4",
+     "place": "the cosmic observatory",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "something that resembled cosmic observatory more than terrestrial architecture",
+     "occ": [
+      "w128occ2",
+      "w60occ45",
+      "w1394",
+      "w58occ8",
+      "w7297",
+      "w359occ4",
+      "w253occ6",
+      "w14587occ2",
+      "w1186occ2"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w128occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 146,
+     "kind": "surroundings",
+     "words": "the cosmic observatory around them began to resonate with energies that spoke of transformation and awakening",
+     "occ": [
+      "w20occ205",
+      "w58occ22",
+      "w7297occ2",
+      "w267occ9",
+      "w147occ20",
+      "w577occ12",
+      "w71occ121",
+      "w1506",
+      "w88occ37",
+      "w6055occ2",
+      "w60occ161",
+      "w2216occ11",
+      "w38occ164",
+      "w335occ4",
+      "w24occ91",
+      "w6039occ4"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w20occ205",
+     "in_pass2": true
+    },
+    {
+     "line": 160,
+     "kind": "surroundings",
+     "words": "the cosmic observatory completed its transformation into something that resembled training facility more than simple meeting place",
+     "occ": [
+      "w20occ221",
+      "w58occ25",
+      "w7297occ3",
+      "w1062occ2",
+      "w265occ17",
+      "w335occ6",
+      "w65occ13",
+      "w128occ3",
+      "w60occ180",
+      "w1394occ2",
+      "w3387",
+      "w3446occ3",
+      "w359occ10",
+      "w253occ15",
+      "w985occ12",
+      "w1954occ2",
+      "w2711occ2"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w20occ221",
+     "in_pass2": true
+    },
+    {
+     "line": 182,
+     "kind": "surroundings",
+     "words": "the cosmic observatory began to resonate with energies that spoke of immediate testing and evaluation",
+     "occ": [
+      "w20occ233",
+      "w58occ32",
+      "w7297occ4",
+      "w577occ18",
+      "w71occ151",
+      "w1506occ2",
+      "w88occ52",
+      "w6055occ4",
+      "w60occ204",
+      "w2216occ15",
+      "w38occ197",
+      "w888",
+      "w9292",
+      "w24occ107",
+      "w9611"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w20occ233",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 974,
+    "generated_tokens": 128,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | yes\n38 | surroundings | something that resembled cosmic observatory more than terrestrial architecture\n146 | surroundings | the cosmic observatory around them began to resonate with energies that spoke of transformation and awakening\n160 | surroundings | the cosmic observatory completed its transformation into something that resembled training facility more than simple meeting place\n182 | surroundings | the cosmic observatory began to resonate with energies that spoke of immediate testing and evaluation"
+  },
+  {
+   "key": "star needle",
+   "variants": [
+    {
+     "surface": "the Star Needle",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ210"
+    },
+    {
+     "surface": "Star Needle",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w6579occ4"
+    },
+    {
+     "surface": "The Star Needle",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w10occ51"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w6579",
+     "occs": [
+      "w6579",
+      "w3448"
+     ],
+     "line": 152,
+     "text": "Star Needle",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w6579occ2",
+     "occs": [
+      "w6579occ2",
+      "w3448occ2"
+     ],
+     "line": 156,
+     "text": "Star Needle",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w6579occ3",
+     "occs": [
+      "w6579occ3",
+      "w3448occ3"
+     ],
+     "line": 232,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w6579occ4",
+     "occs": [
+      "w6579occ4",
+      "w3448occ4"
+     ],
+     "line": 244,
+     "text": "Star Needle",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w6579occ5",
+     "occs": [
+      "w6579occ5",
+      "w3448occ5"
+     ],
+     "line": 250,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     152,
+     152
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     232,
+     232
+    ],
+    [
+     244,
+     244
+    ],
+    [
+     250,
+     250
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Star Needle",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "Star Needle",
+     "status": "described",
+     "facts": 8
+    },
+    {
+     "surface": "The Star Needle",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    152,
+    156,
+    232,
+    242,
+    244,
+    246,
+    250
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 242,
+     "words": "dampness of underground spaces",
+     "ref": "forged_identity/brotherhood_revealed#w4094",
+     "place": "Star Needle",
+     "verdict": "no"
+    },
+    {
+     "line": 242,
+     "words": "stone and earth",
+     "ref": "forged_identity/brotherhood_revealed#w340occ3",
+     "place": "Star Needle",
+     "verdict": "no"
+    },
+    {
+     "line": 242,
+     "words": "forces that connected to geological processes",
+     "ref": "forged_identity/brotherhood_revealed#w476occ29",
+     "place": "Star Needle",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "stone structure",
+     "ref": "forged_identity/brotherhood_revealed#w340occ4",
+     "place": "Star Needle",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "connected to the same network that encompassed the Star Needle",
+     "ref": "forged_identity/brotherhood_revealed#w1007occ10",
+     "place": "Star Needle",
+     "verdict": "no"
+    },
+    {
+     "line": 246,
+     "words": "monolithic structure",
+     "ref": "forged_identity/brotherhood_revealed#w12360",
+     "place": "Star Needle",
+     "verdict": "no"
+    },
+    {
+     "line": 246,
+     "words": "fortress",
+     "ref": "forged_identity/brotherhood_revealed#w12526",
+     "place": "Star Needle",
+     "verdict": "no"
+    },
+    {
+     "line": 246,
+     "words": "command post",
+     "ref": "forged_identity/brotherhood_revealed#w892occ3",
+     "place": "Star Needle",
+     "verdict": "no"
+    },
+    {
+     "line": 156,
+     "words": "the ancient structure",
+     "ref": "forged_identity/brotherhood_revealed#w20occ216",
+     "place": "The Star Needle",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 152,
+     "kind": "place",
+     "words": "the Star Needle",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 156,
+     "kind": "place",
+     "words": "The Star Needle",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 232,
+     "kind": "place",
+     "words": "The Star Needle network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 244,
+     "kind": "place",
+     "words": "the same network that encompassed the Star Needle",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 250,
+     "kind": "place",
+     "words": "the spire of the Star Needle",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.4,
+    "truncated": false,
+    "prompt_tokens": 1312,
+    "generated_tokens": 131,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n152 | place | the Star Needle\n156 | place | The Star Needle\n232 | place | The Star Needle network\n244 | place | the same network that encompassed the Star Needle\n250 | place | the spire of the Star Needle"
+  },
+  {
+   "key": "training facility",
+   "variants": [
+    {
+     "surface": "training facility",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w3387"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w3387",
+     "occs": [
+      "w3387",
+      "w3446occ3"
+     ],
+     "line": 160,
+     "text": "training facility",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     160,
+     160
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "training facility",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    160
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 160,
+     "words": "training facility",
+     "ref": "forged_identity/brotherhood_revealed#w3387",
+     "place": "training facility",
+     "verdict": "yes"
+    },
+    {
+     "line": 160,
+     "words": "meeting place",
+     "ref": "forged_identity/brotherhood_revealed#w1954occ2",
+     "place": "training facility",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 160,
+     "kind": "place",
+     "words": "something that resembled training facility more than simple meeting place",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 640,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n160 | place | something that resembled training facility more than simple meeting place"
+  },
+  {
+   "key": "arena",
+   "variants": [
+    {
+     "surface": "an arena",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w1138occ4"
+    },
+    {
+     "surface": "the arena",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ240"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w13607",
+     "occs": [
+      "w13607"
+     ],
+     "line": 184,
+     "text": "arena",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w13607occ2",
+     "occs": [
+      "w13607occ2"
+     ],
+     "line": 196,
+     "text": "arena",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w13607occ3",
+     "occs": [
+      "w13607occ3"
+     ],
+     "line": 220,
+     "text": "arena",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     184,
+     184
+    ],
+    [
+     196,
+     196
+    ],
+    [
+     220,
+     220
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "an arena",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "the arena",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    184,
+    196,
+    220
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 184,
+     "words": "an arena",
+     "ref": "forged_identity/brotherhood_revealed#w1138occ4",
+     "place": "an arena",
+     "verdict": "yes"
+    },
+    {
+     "line": 184,
+     "words": "the space around them",
+     "ref": "forged_identity/brotherhood_revealed#w20occ235",
+     "place": "an arena",
+     "verdict": "yes"
+    },
+    {
+     "line": 196,
+     "words": "the arena faded around them",
+     "ref": "forged_identity/brotherhood_revealed#w20occ240",
+     "place": "the arena",
+     "verdict": "yes"
+    },
+    {
+     "line": 220,
+     "words": "educational facility designed for consciousness",
+     "ref": "forged_identity/brotherhood_revealed#w6221",
+     "place": "the arena",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 184,
+     "kind": "surroundings",
+     "words": "the space around them",
+     "occ": [
+      "w20occ235",
+      "w190occ7",
+      "w267occ12",
+      "w147occ25"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w20occ235",
+     "in_pass2": true
+    },
+    {
+     "line": 184,
+     "kind": "function",
+     "words": "where cosmic principles would be tested",
+     "occ": [
+      "w29occ6",
+      "w58occ33",
+      "w3863occ13",
+      "w704occ29",
+      "w368occ8",
+      "w8074"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w29occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "around them",
+     "occ": [
+      "w267occ13",
+      "w147occ27"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w267occ13",
+     "in_pass2": true
+    },
+    {
+     "line": 220,
+     "kind": "surroundings",
+     "words": "the cosmic hum that surrounded them",
+     "occ": [
+      "w20occ263",
+      "w58occ47",
+      "w4495",
+      "w60occ245",
+      "w1242occ4",
+      "w147occ33"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w20occ263",
+     "in_pass2": false
+    },
+    {
+     "line": 220,
+     "kind": "function",
+     "words": "began to transform into something that resembled educational facility",
+     "occ": [
+      "w577occ21",
+      "w71occ181",
+      "w2044occ2",
+      "w65occ21",
+      "w128occ4",
+      "w60occ246",
+      "w1394occ3",
+      "w6221",
+      "w3446occ4"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w577occ21",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 865,
+    "generated_tokens": 97,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\n184 | surroundings | the space around them\n184 | function | where cosmic principles would be tested\n196 | surroundings | around them\n220 | surroundings | the cosmic hum that surrounded them\n220 | function | began to transform into something that resembled educational facility"
+  },
+  {
+   "key": "constellation patterns",
+   "variants": [
+    {
+     "surface": "constellation patterns",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w7801"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w7801",
+     "occs": [
+      "w7801",
+      "w97occ5"
+     ],
+     "line": 206,
+     "text": "constellation patterns",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     206,
+     206
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "constellation patterns",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    206
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 663,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | constellation patterns"
+  },
+  {
+   "key": "multiple worlds",
+   "variants": [
+    {
+     "surface": "multiple worlds",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w1860occ9"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w1860occ9",
+     "occs": [
+      "w1860occ9",
+      "w3155occ5"
+     ],
+     "line": 208,
+     "text": "multiple worlds",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     208,
+     208
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "multiple worlds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    208
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 208,
+     "kind": "other",
+     "words": "multiple worlds",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 631,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | unclear\n208 | other | multiple worlds"
+  },
+  {
+   "key": "dimensions of possibility",
+   "variants": [
+    {
+     "surface": "dimensions of possibility",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w250occ8"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w250occ8",
+     "occs": [
+      "w250occ8",
+      "w38occ230",
+      "w2419occ5"
+     ],
+     "line": 210,
+     "text": "dimensions of possibility",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     210,
+     210
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "dimensions of possibility",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    210
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 210,
+     "words": "ancient eyes reflecting consequences that stretched across dimensions of possibility and probability",
+     "ref": "forged_identity/brotherhood_revealed#w821occ5",
+     "place": "dimensions of possibility",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 210,
+     "kind": "figurative",
+     "words": "dimensions of possibility and probability",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n210 | figurative | dimensions of possibility and probability"
+  },
+  {
+   "key": "infinite timelines",
+   "variants": [
+    {
+     "surface": "infinite timelines",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w1203occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w1203occ2",
+     "occs": [
+      "w1203occ2",
+      "w179occ3"
+     ],
+     "line": 212,
+     "text": "infinite timelines",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/brotherhood_revealed#w1203occ3",
+     "occs": [
+      "w1203occ3",
+      "w179occ4"
+     ],
+     "line": 256,
+     "text": "infinite timelines",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     212,
+     212
+    ],
+    [
+     256,
+     256
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "infinite timelines",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    212,
+    256
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 212,
+     "kind": "surroundings",
+     "words": "possibilities that stretched across infinite timelines",
+     "occ": [
+      "w6041occ2",
+      "w60occ236",
+      "w1020occ3",
+      "w84occ16",
+      "w1203occ2",
+      "w179occ3"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w6041occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 256,
+     "kind": "surroundings",
+     "words": "possibilities that stretched across infinite timelines",
+     "occ": [
+      "w6041occ3",
+      "w60occ301",
+      "w1020occ4",
+      "w84occ24",
+      "w1203occ3",
+      "w179occ4"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w6041occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 755,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\nf1 | no\nf2 | no\n212 | surroundings | possibilities that stretched across infinite timelines\n256 | surroundings | possibilities that stretched across infinite timelines"
+  },
+  {
+   "key": "cavern",
+   "variants": [
+    {
+     "surface": "The cavern",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w10occ71"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w7142",
+     "occs": [
+      "w7142"
+     ],
+     "line": 242,
+     "text": "cavern",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     242,
+     242
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The cavern",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    242,
+    244
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 242,
+     "words": "dampness of underground spaces",
+     "ref": "forged_identity/brotherhood_revealed#w4094",
+     "place": "The cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 242,
+     "words": "stone",
+     "ref": "forged_identity/brotherhood_revealed#w340occ3",
+     "place": "The cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 242,
+     "words": "scent of stone and earth",
+     "ref": "forged_identity/brotherhood_revealed#w1315",
+     "place": "The cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 242,
+     "words": "forces that connected to geological processes",
+     "ref": "forged_identity/brotherhood_revealed#w476occ29",
+     "place": "The cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "stone structure that surrounded him",
+     "ref": "forged_identity/brotherhood_revealed#w340occ4",
+     "place": "The cavern",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 242,
+     "kind": "surroundings",
+     "words": "dampness of underground spaces, the scent of stone and earth, the sense of being surrounded by forces that connected to geological processes operating on timescales that transcended individual existence",
+     "occ": [
+      "w4094",
+      "w38occ249",
+      "w2146",
+      "w21",
+      "p26occ118",
+      "w20occ285",
+      "w1315",
+      "w38occ250",
+      "w340occ3",
+      "w24occ133",
+      "w1717",
+      "p26occ119",
+      "w20occ286",
+      "w611occ2",
+      "w38occ251",
+      "w80occ8",
+      "w1242occ5",
+      "w618occ18",
+      "w476occ29",
+      "w60occ278",
+      "w1007occ9",
+      "w71occ211",
+      "w475",
+      "w5251occ3",
+      "w3838occ2",
+      "w605occ19",
+      "w17882occ2",
+      "w60occ279",
+      "w1658occ32",
+      "w1336occ11",
+      "w377occ20"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w4094",
+     "in_pass2": true
+    },
+    {
+     "line": 244,
+     "kind": "surroundings",
+     "words": "stone structure that surrounded him",
+     "occ": [
+      "w340occ4",
+      "w1594occ3",
+      "w60occ281",
+      "w1242occ6",
+      "w3149occ23"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w340occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 812,
+    "generated_tokens": 83,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n242 | surroundings | dampness of underground spaces, the scent of stone and earth, the sense of being surrounded by forces that connected to geological processes operating on timescales that transcended individual existence\n244 | surroundings | stone structure that surrounded him"
+  },
+  {
+   "key": "underground spaces",
+   "variants": [
+    {
+     "surface": "underground spaces",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w2146"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w2146",
+     "occs": [
+      "w2146",
+      "w21"
+     ],
+     "line": 242,
+     "text": "underground spaces",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     242,
+     242
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground spaces",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    242,
+    244
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 242,
+     "words": "dampness",
+     "ref": "forged_identity/brotherhood_revealed#w4094",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 242,
+     "words": "stone",
+     "ref": "forged_identity/brotherhood_revealed#w340occ3",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 242,
+     "words": "earth",
+     "ref": "forged_identity/brotherhood_revealed#w1717",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 242,
+     "words": "forces that connected to geological processes",
+     "ref": "forged_identity/brotherhood_revealed#w476occ29",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "stone structure",
+     "ref": "forged_identity/brotherhood_revealed#w340occ4",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "connected to the same network that encompassed the Star Needle and the geometric channels",
+     "ref": "forged_identity/brotherhood_revealed#w1007occ10",
+     "place": "underground spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "command center",
+     "ref": "forged_identity/brotherhood_revealed#w892occ2",
+     "place": "underground spaces",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 242,
+     "kind": "place",
+     "words": "underground spaces",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 244,
+     "kind": "place",
+     "words": "underground spaces",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 853,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n242 | place | underground spaces\n244 | place | underground spaces"
+  },
+  {
+   "key": "stone structure",
+   "variants": [
+    {
+     "surface": "The stone structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w10occ72"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w340occ4",
+     "occs": [
+      "w340occ4",
+      "w1594occ3"
+     ],
+     "line": 244,
+     "text": "stone structure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     244,
+     244
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The stone structure",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    242,
+    244,
+    246
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 242,
+     "words": "dampness of underground spaces",
+     "ref": "forged_identity/brotherhood_revealed#w4094",
+     "place": "The stone structure",
+     "verdict": "no"
+    },
+    {
+     "line": 242,
+     "words": "stone",
+     "ref": "forged_identity/brotherhood_revealed#w340occ3",
+     "place": "The stone structure",
+     "verdict": "no"
+    },
+    {
+     "line": 242,
+     "words": "earth",
+     "ref": "forged_identity/brotherhood_revealed#w1717",
+     "place": "The stone structure",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "stone structure",
+     "ref": "forged_identity/brotherhood_revealed#w340occ4",
+     "place": "The stone structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 244,
+     "words": "Star Needle",
+     "ref": "forged_identity/brotherhood_revealed#w6579occ4",
+     "place": "The stone structure",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "geometric channels",
+     "ref": "forged_identity/brotherhood_revealed#w1175occ2",
+     "place": "The stone structure",
+     "verdict": "no"
+    },
+    {
+     "line": 246,
+     "words": "openings in the stone",
+     "ref": "forged_identity/brotherhood_revealed#w10130",
+     "place": "The stone structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "monolithic structure",
+     "ref": "forged_identity/brotherhood_revealed#w12360",
+     "place": "The stone structure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 244,
+     "kind": "surroundings",
+     "words": "Star Needle",
+     "occ": [
+      "w6579occ4",
+      "w3448occ4"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w6579occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 244,
+     "kind": "surroundings",
+     "words": "geometric channels",
+     "occ": [
+      "w1175occ2",
+      "w138occ2"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w1175occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 244,
+     "kind": "function",
+     "words": "command center",
+     "occ": [
+      "w892occ2",
+      "w2070"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w892occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 244,
+     "kind": "function",
+     "words": "educational facility",
+     "occ": [
+      "w6221occ2",
+      "w3446occ5"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w6221occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 244,
+     "kind": "function",
+     "words": "sanctuary",
+     "occ": [
+      "w4884occ2"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w4884occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 244,
+     "kind": "function",
+     "words": "anchor point",
+     "occ": [
+      "w278occ2",
+      "w279occ2"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w278occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 246,
+     "kind": "surroundings",
+     "words": "openings in the stone",
+     "occ": [
+      "w10130",
+      "w19occ70",
+      "w20occ293",
+      "w340occ5"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w10130",
+     "in_pass2": true
+    },
+    {
+     "line": 246,
+     "kind": "appearance",
+     "words": "monolithic structure",
+     "occ": [
+      "w12360",
+      "w1594occ4"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w12360",
+     "in_pass2": true
+    },
+    {
+     "line": 246,
+     "kind": "function",
+     "words": "fortress",
+     "occ": [
+      "w12526"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w12526",
+     "in_pass2": false
+    },
+    {
+     "line": 246,
+     "kind": "function",
+     "words": "command post",
+     "occ": [
+      "w892occ3",
+      "w4975"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w892occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 246,
+     "kind": "function",
+     "words": "anchor",
+     "occ": [
+      "w278occ3"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w278occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 244,
+     "kind": "surroundings",
+     "words": "dampness of underground spaces, the scent of stone and earth",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 244,
+     "kind": "surroundings",
+     "words": "forces that connected to geological processes",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.9,
+    "truncated": false,
+    "prompt_tokens": 919,
+    "generated_tokens": 176,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | yes\nf8 | yes\n244 | surroundings | dampness of underground spaces, the scent of stone and earth\n244 | surroundings | forces that connected to geological processes\n244 | surroundings | Star Needle\n244 | surroundings | geometric channels\n244 | function | command center\n244 | function | educational facility\n244 | function | sanctuary\n244 | function | anchor point\n246 | surroundings | openings in the stone\n246 | appearance | monolithic structure\n246 | function | fortress\n246 | function | command post\n246 | function | anchor"
+  },
+  {
+   "key": "monolithic structure",
+   "variants": [
+    {
+     "surface": "the monolithic structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ295"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w12360",
+     "occs": [
+      "w12360",
+      "w1594occ4"
+     ],
+     "line": 246,
+     "text": "monolithic structure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     246,
+     246
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the monolithic structure",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    244,
+    246
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 244,
+     "words": "stone structure",
+     "ref": "forged_identity/brotherhood_revealed#w340occ4",
+     "place": "the monolithic structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 244,
+     "words": "command center",
+     "ref": "forged_identity/brotherhood_revealed#w892occ2",
+     "place": "the monolithic structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "monolithic structure",
+     "ref": "forged_identity/brotherhood_revealed#w12360",
+     "place": "the monolithic structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "fortress",
+     "ref": "forged_identity/brotherhood_revealed#w12526",
+     "place": "the monolithic structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "command post",
+     "ref": "forged_identity/brotherhood_revealed#w892occ3",
+     "place": "the monolithic structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "anchor",
+     "ref": "forged_identity/brotherhood_revealed#w278occ3",
+     "place": "the monolithic structure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 244,
+     "kind": "function",
+     "words": "command center",
+     "occ": [
+      "w892occ2",
+      "w2070"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w892occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 246,
+     "kind": "appearance",
+     "words": "openings in the stone",
+     "occ": [
+      "w10130",
+      "w19occ70",
+      "w20occ293",
+      "w340occ5"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w10130",
+     "in_pass2": false
+    },
+    {
+     "line": 246,
+     "kind": "surroundings",
+     "words": "surface above",
+     "occ": [
+      "w398",
+      "w1213"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w398",
+     "in_pass2": false
+    },
+    {
+     "line": 246,
+     "kind": "function",
+     "words": "fortress",
+     "occ": [
+      "w12526"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w12526",
+     "in_pass2": true
+    },
+    {
+     "line": 246,
+     "kind": "function",
+     "words": "command post",
+     "occ": [
+      "w892occ3",
+      "w4975"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w892occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 246,
+     "kind": "function",
+     "words": "anchor",
+     "occ": [
+      "w278occ3"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w278occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 244,
+     "kind": "other",
+     "words": "stone structure",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 823,
+    "generated_tokens": 98,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\n244 | other | stone structure\n244 | function | command center\n246 | appearance | openings in the stone\n246 | surroundings | surface above\n246 | function | fortress\n246 | function | command post\n246 | function | anchor"
+  },
+  {
+   "key": "his new fortress",
+   "variants": [
+    {
+     "surface": "his new fortress",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w136occ79"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w136occ79",
+     "occs": [
+      "w136occ79",
+      "w523occ3",
+      "w12526"
+     ],
+     "line": 246,
+     "text": "his new fortress",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     246,
+     246
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "his new fortress",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    244,
+    246
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 244,
+     "words": "stone structure",
+     "ref": "forged_identity/brotherhood_revealed#w340occ4",
+     "place": "his new fortress",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "new surroundings",
+     "ref": "forged_identity/brotherhood_revealed#w523occ2",
+     "place": "his new fortress",
+     "verdict": "no"
+    },
+    {
+     "line": 246,
+     "words": "monolithic structure",
+     "ref": "forged_identity/brotherhood_revealed#w12360",
+     "place": "his new fortress",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "his new fortress",
+     "ref": "forged_identity/brotherhood_revealed#w136occ79",
+     "place": "his new fortress",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "command post",
+     "ref": "forged_identity/brotherhood_revealed#w892occ3",
+     "place": "his new fortress",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "anchor",
+     "ref": "forged_identity/brotherhood_revealed#w278occ3",
+     "place": "his new fortress",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 246,
+     "kind": "alias",
+     "words": "his new fortress, his command post, the anchor",
+     "occ": [
+      "w136occ79",
+      "w523occ3",
+      "w12526",
+      "p26occ124",
+      "w136occ80",
+      "w892occ3",
+      "w4975",
+      "p26occ125",
+      "w20occ296",
+      "w278occ3"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w136occ79",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 823,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\n246 | alias | his new fortress, his command post, the anchor"
+  },
+  {
+   "key": "his command post",
+   "variants": [
+    {
+     "surface": "his command post",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w136occ80"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w136occ80",
+     "occs": [
+      "w136occ80",
+      "w892occ3",
+      "w4975"
+     ],
+     "line": 246,
+     "text": "his command post",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     246,
+     246
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "his command post",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    244,
+    246
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 244,
+     "words": "stone structure",
+     "ref": "forged_identity/brotherhood_revealed#w340occ4",
+     "place": "his command post",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "new surroundings",
+     "ref": "forged_identity/brotherhood_revealed#w523occ2",
+     "place": "his command post",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "stone structure that surrounded him",
+     "ref": "forged_identity/brotherhood_revealed#w340occ4",
+     "place": "his command post",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "openings in the stone",
+     "ref": "forged_identity/brotherhood_revealed#w10130",
+     "place": "his command post",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "monolithic structure",
+     "ref": "forged_identity/brotherhood_revealed#w12360",
+     "place": "his command post",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "surface above",
+     "ref": "forged_identity/brotherhood_revealed#w398",
+     "place": "his command post",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 244,
+     "kind": "surroundings",
+     "words": "new surroundings",
+     "occ": [
+      "w523occ2",
+      "w9380"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w523occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 244,
+     "kind": "function",
+     "words": "command center",
+     "occ": [
+      "w892occ2",
+      "w2070"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w892occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 244,
+     "kind": "function",
+     "words": "educational facility",
+     "occ": [
+      "w6221occ2",
+      "w3446occ5"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w6221occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 244,
+     "kind": "function",
+     "words": "sanctuary",
+     "occ": [
+      "w4884occ2"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w4884occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 244,
+     "kind": "function",
+     "words": "anchor point",
+     "occ": [
+      "w278occ2",
+      "w279occ2"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w278occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 246,
+     "kind": "appearance",
+     "words": "monolithic structure",
+     "occ": [
+      "w12360",
+      "w1594occ4"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w12360",
+     "in_pass2": true
+    },
+    {
+     "line": 246,
+     "kind": "surroundings",
+     "words": "openings in the stone",
+     "occ": [
+      "w10130",
+      "w19occ70",
+      "w20occ293",
+      "w340occ5"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w10130",
+     "in_pass2": true
+    },
+    {
+     "line": 246,
+     "kind": "surroundings",
+     "words": "surface above",
+     "occ": [
+      "w398",
+      "w1213"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w398",
+     "in_pass2": true
+    },
+    {
+     "line": 246,
+     "kind": "function",
+     "words": "fortress",
+     "occ": [
+      "w12526"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w12526",
+     "in_pass2": false
+    },
+    {
+     "line": 246,
+     "kind": "function",
+     "words": "command post",
+     "occ": [
+      "w892occ3",
+      "w4975"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w892occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 246,
+     "kind": "function",
+     "words": "anchor",
+     "occ": [
+      "w278occ3"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w278occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 825,
+    "generated_tokens": 134,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | no\n244 | surroundings | new surroundings\n244 | function | command center\n244 | function | educational facility\n244 | function | sanctuary\n244 | function | anchor point\n246 | appearance | monolithic structure\n246 | surroundings | openings in the stone\n246 | surroundings | surface above\n246 | function | fortress\n246 | function | command post\n246 | function | anchor"
+  },
+  {
+   "key": "spire of the star needle",
+   "variants": [
+    {
+     "surface": "the spire of the Star Needle",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w20occ299"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w4655",
+     "occs": [
+      "w4655",
+      "w38occ256",
+      "w20occ300",
+      "w6579occ5",
+      "w3448occ5"
+     ],
+     "line": 250,
+     "text": "spire of the Star Needle",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     250,
+     250
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the spire of the Star Needle",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    250
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 250,
+     "words": "flames coiled around the spire of the Star Needle",
+     "ref": "forged_identity/brotherhood_revealed#w11751occ2",
+     "place": "the spire of the Star Needle",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 250,
+     "kind": "surroundings",
+     "words": "flames coiled around the spire of the Star Needle",
+     "occ": [
+      "w11751occ2",
+      "w5616",
+      "w267occ17",
+      "w20occ299",
+      "w4655",
+      "w38occ256",
+      "w20occ300",
+      "w6579occ5",
+      "w3448occ5"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w11751occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 660,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n250 | surroundings | flames coiled around the spire of the Star Needle"
+  },
+  {
+   "key": "limestone dust",
+   "variants": [
+    {
+     "surface": "limestone dust",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w18179"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w18179",
+     "occs": [
+      "w18179",
+      "w2508"
+     ],
+     "line": 254,
+     "text": "limestone dust",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     254,
+     254
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "tran's new sanctuary",
+   "variants": [
+    {
+     "surface": "Tran's new sanctuary",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/brotherhood_revealed#w5453occ24"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w5453occ24",
+     "occs": [
+      "w5453occ24",
+      "p117occ29",
+      "w523occ4",
+      "w4884occ3"
+     ],
+     "line": 254,
+     "text": "Tran's new sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     254,
+     254
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Tran's new sanctuary",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    254
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 254,
+     "words": "limestone dust",
+     "ref": "forged_identity/brotherhood_revealed#w18179",
+     "place": "Tran's new sanctuary",
+     "verdict": "yes"
+    },
+    {
+     "line": 254,
+     "words": "ancient spires",
+     "ref": "forged_identity/brotherhood_revealed#w821occ7",
+     "place": "Tran's new sanctuary",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 254,
+     "kind": "surroundings",
+     "words": "limestone dust from Tran's new sanctuary",
+     "occ": [
+      "w18179",
+      "w2508",
+      "w63occ26",
+      "w5453occ24",
+      "p117occ29",
+      "w523occ4",
+      "w4884occ3"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w18179",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 673,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n254 | surroundings | limestone dust from Tran's new sanctuary"
+  },
+  {
+   "key": "ancient spires",
+   "variants": [
+    {
+     "surface": "ancient spires",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/brotherhood_revealed#w821occ7"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/brotherhood_revealed#w821occ7",
+     "occs": [
+      "w821occ7",
+      "w2586"
+     ],
+     "line": 254,
+     "text": "ancient spires",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     254,
+     254
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ancient spires",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    254
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 254,
+     "words": "ancient spires",
+     "ref": "forged_identity/brotherhood_revealed#w821occ7",
+     "place": "ancient spires",
+     "verdict": "yes"
+    },
+    {
+     "line": 254,
+     "words": "limestone dust",
+     "ref": "forged_identity/brotherhood_revealed#w18179",
+     "place": "ancient spires",
+     "verdict": "no"
+    },
+    {
+     "line": 254,
+     "words": "flames that coiled around",
+     "ref": "forged_identity/brotherhood_revealed#w11751occ3",
+     "place": "ancient spires",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 254,
+     "kind": "surroundings",
+     "words": "sense the flames that coiled around ancient spires",
+     "occ": [
+      "w611occ3",
+      "w20occ307",
+      "w11751occ3",
+      "w60occ298",
+      "w5616occ2",
+      "w267occ18",
+      "w821occ7",
+      "w2586"
+     ],
+     "ref": "forged_identity/brotherhood_revealed#w611occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 685,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n254 | surroundings | sense the flames that coiled around ancient spires"
+  }
+ ],
+ "counts": {
+  "subjects": 35,
+  "read": 33,
+  "occurrences": 65,
+  "pass1_model": 45,
+  "pass1_text match": 13,
+  "pass1_missing": 7,
+  "usage": {
+   "place": 50,
+   "figurative": 9,
+   "adjective": 0,
+   "other": 0,
+   "unclear": 0,
+   "null": 6
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 39,
+   "no": 59,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 6,
+   "surroundings": 45,
+   "spatial": 0,
+   "former_state": 3,
+   "function": 22,
+   "guardian": 1,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 2
+  },
+  "missed_descriptions": 21,
+  "unverified": 15,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 52.0
+ },
+ "seconds_this_run": 52.3
+}

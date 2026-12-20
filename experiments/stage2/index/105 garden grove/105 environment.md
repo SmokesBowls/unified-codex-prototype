@@ -1,0 +1,540 @@
+---
+chapter_number: '105'
+chapter: the_discordant_pulse_south/garden_grove
+index_kind: environment inventory
+source: book_20_the_discordant_pulse_south/105_garden_grove.md
+source_sha256: 32b61a7f76cfc34c3fadfc51d3ab741e170e5eb818b22181e642ef8e6aa503ef
+index_basis: stated in the text, chapter level
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Environment inventory · the_discordant_pulse_south/garden_grove
+
+What the chapter states about its environments, for whoever constructs them. Each detail appears once, with its occurrence id; no place owns it and nothing says where it stands. Scene grouping waits for scene boundaries. Places themselves: see the locations index.
+
+417 details (197 shorter phrases kept inside longer ones), from 751 description-pass copies.
+
+## Terrain
+
+- L24 “edge of the marsh” (the_discordant_pulse_south/garden_grove#w561)
+- L60 “swamp growth” (the_discordant_pulse_south/garden_grove#w12831occ6) · within “hides streaked with swamp growth and old scars”
+- L68 “edge of the marsh” (the_discordant_pulse_south/garden_grove#w561occ3)
+- L148 “swamp” (the_discordant_pulse_south/garden_grove#w12831occ15)
+- L172 “paths carved into its slopes” (the_discordant_pulse_south/garden_grove#w917) · within “Stones were added, crystals set into its sides, paths carved into its slopes”
+- L236 “the ground” (the_discordant_pulse_south/garden_grove#w20occ248) · also appearance
+- L246 “the passage was dry” (the_discordant_pulse_south/garden_grove#w20occ252) · within “Now the passage was dry”
+- L246 “The fissure had been sealed since winter” (the_discordant_pulse_south/garden_grove#w10occ78)
+- L312 “the stone” (the_discordant_pulse_south/garden_grove#w20occ328) · within “a line of light traced itself into the stone”
+- L324 “battlefield” (the_discordant_pulse_south/garden_grove#w5457) · within “The plaza was a battlefield – stones shattered, shelters crushed, the walls breached in three places”
+- L358 “marsh” (the_discordant_pulse_south/garden_grove#w19147occ14)
+- L372 “the fields planted” (the_discordant_pulse_south/garden_grove#w20occ395)
+- L432 “terraced” (the_discordant_pulse_south/garden_grove#w14685) · within “its sides terraced”
+- L454 “waist‑deep water” (the_discordant_pulse_south/garden_grove#w10607) · also water, shape_size
+- L460 “fields” (the_discordant_pulse_south/garden_grove#w3303occ4) · within “to the fields”
+- L462 “fields” (the_discordant_pulse_south/garden_grove#w3303occ5) · within “when the fields were submerged”
+- L476 “above the marsh” (the_discordant_pulse_south/garden_grove#w1213occ3) · within “its towers rising above the marsh”
+- L498 “slopes carved with passages” (the_discordant_pulse_south/garden_grove#w438occ4) · within “its slopes carved with passages”
+- L564 “barren” (the_discordant_pulse_south/garden_grove#w11130) · within “the eastern ones are barren”
+- L572 “the slopes still” (the_discordant_pulse_south/garden_grove#w20occ666)
+- L640 “marsh” (the_discordant_pulse_south/garden_grove#w19147occ27)
+- L678 “frozen reeds” (the_discordant_pulse_south/garden_grove#w1921occ3)
+- L680 “the freezing mist” (the_discordant_pulse_south/garden_grove#w20occ810)
+- L746 “ice” (the_discordant_pulse_south/garden_grove#w1030) · within “the ice”
+- L770 “boundary stones” (the_discordant_pulse_south/garden_grove#w1047occ33) · within “The ice on the boundary stones had expanded, fracturing the ancient vrill-conduits embedded in the rock. The light flickered and died along a section of the wall.”
+- L774 “the broken line” (the_discordant_pulse_south/garden_grove#w20occ902)
+
+## Vegetation
+
+- L562 “fields” (the_discordant_pulse_south/garden_grove#w3303occ6) · within “The fields that had fed Garden Grove for a century began to fail”
+
+## Water
+
+- L208 “the marsh lay silver” (the_discordant_pulse_south/garden_grove#w20occ210)
+- L246 “the surge of water that had flooded the chamber had receded months ago” (the_discordant_pulse_south/garden_grove#w20occ250) · contains “the surge of water that had flooded the chamber” (water)
+- L248 “the pool” (the_discordant_pulse_south/garden_grove#w20occ254) · also surroundings
+- L252 “The pool was still, the water dark” (the_discordant_pulse_south/garden_grove#w10occ79)
+- L310 “marsh” (the_discordant_pulse_south/garden_grove#w19147occ10)
+- L372 “the channels running clear” (the_discordant_pulse_south/garden_grove#w20occ394)
+- L452 “the melt from the highlands” (the_discordant_pulse_south/garden_grove#w20occ482) · contains “the highlands” (spatial)
+- L452 “the water crept up the walls” (the_discordant_pulse_south/garden_grove#w20occ484) · contains “the walls” (structure); “the water” (water, material)
+- L454 “The fissure that led to the Keeper’s chamber had poured water into the lower levels” (the_discordant_pulse_south/garden_grove#w10occ141) · contains “poured water into the lower levels” (water); “water into the lower levels” (water); “the Keeper’s chamber” (structure); “the lower levels” (structure, spatial); “water” (water)
+- L454 “the flood” (the_discordant_pulse_south/garden_grove#w20occ496)
+- L456 “the water finds a way” (the_discordant_pulse_south/garden_grove#w20occ498)
+- L460 “runoff” (the_discordant_pulse_south/garden_grove#w19976)
+- L460 “carried the water” (the_discordant_pulse_south/garden_grove#w331occ7) · contains “water” (water)
+- L462 “floods” (the_discordant_pulse_south/garden_grove#w13556occ2)
+- L464 “the water rose and fell” (the_discordant_pulse_south/garden_grove#w20occ515)
+- L562 “channels” (the_discordant_pulse_south/garden_grove#w138occ5) · within “The channels that had drained the marsh ran slower, the water darker, the fish fewer”
+- L562 “water” (the_discordant_pulse_south/garden_grove#w571occ16) · within “The channels that had drained the marsh ran slower, the water darker, the fish fewer”
+- L562 “fish” (the_discordant_pulse_south/garden_grove#w18424) · within “The channels that had drained the marsh ran slower, the water darker, the fish fewer”
+- L562 “snow that came earlier and stayed longer” (the_discordant_pulse_south/garden_grove#w2130occ2) · also light_atmosphere
+- L668 “marsh mist” (the_discordant_pulse_south/garden_grove#w19147occ28)
+- L668 “frost began to web across” (the_discordant_pulse_south/garden_grove#w2137)
+- L668 “moisture in the air crystallized” (the_discordant_pulse_south/garden_grove#w3950)
+- L694 “the pool lay still” (the_discordant_pulse_south/garden_grove#w20occ821) · contains “the pool” (water)
+- L752 “marsh” (the_discordant_pulse_south/garden_grove#w19147occ29)
+- L770 “ice on the boundary stones” (the_discordant_pulse_south/garden_grove#w1030occ3) · within “The ice on the boundary stones had expanded, fracturing the ancient vrill-conduits embedded in the rock. The light flickered and died along a section of the wall.”
+- L826 “the water began to rise” (the_discordant_pulse_south/garden_grove#w20occ952) · contains “the water” (material)
+
+## Structures
+
+- L10 “plaza” (the_discordant_pulse_south/garden_grove#w11686) · within “massive forms filling the plaza”
+- L10 “the gate” (the_discordant_pulse_south/garden_grove#w20occ2) · contains “gate” (structure)
+- L10 “the walls” (the_discordant_pulse_south/garden_grove#w20occ4) · contains “walls” (structure)
+- L14 “Stone” (the_discordant_pulse_south/garden_grove#w2395)
+- L18 “the shelters” (the_discordant_pulse_south/garden_grove#w20occ14)
+- L18 “the walls” (the_discordant_pulse_south/garden_grove#w20occ15)
+- L32 “the walls” (the_discordant_pulse_south/garden_grove#w20occ32)
+- L32 “old workshops” (the_discordant_pulse_south/garden_grove#w2286)
+- L38 “Every wall we build” (the_discordant_pulse_south/garden_grove#w1797occ2)
+- L60 “needle” (the_discordant_pulse_south/garden_grove#w3481occ5)
+- L74 “needle” (the_discordant_pulse_south/garden_grove#w3481occ7)
+- L86 “the walls” (the_discordant_pulse_south/garden_grove#w20occ86)
+- L86 “the needle” (the_discordant_pulse_south/garden_grove#w20occ88)
+- L110 “The wall” (the_discordant_pulse_south/garden_grove#w10occ27)
+- L114 “needle” (the_discordant_pulse_south/garden_grove#w3481occ12)
+- L148 “needle” (the_discordant_pulse_south/garden_grove#w3481occ14)
+- L156 “eastern wall” (the_discordant_pulse_south/garden_grove#w8015occ4)
+- L158 “stone” (the_discordant_pulse_south/garden_grove#w340occ8) · within “stone beneath her feet”
+- L160 “Ma'at” (the_discordant_pulse_south/garden_grove#w19963occ7)
+- L170 “adding their own geometries to the walls” (the_discordant_pulse_south/garden_grove#w2534) · contains “the walls” (structure)
+- L172 “Stones were added, crystals set into its sides, paths carved into its slopes” (the_discordant_pulse_south/garden_grove#w11091occ2) · contains “Stones were added, crystals set into its sides” (material); “paths carved into its slopes” (terrain); “crystals set into its sides” (material); “Stones were added” (structure)
+- L172 “becoming something more than a watchtower – a fortress, perhaps, or a temple” (the_discordant_pulse_south/garden_grove#w1204) · contains “a fortress, perhaps, or a temple” (structure); “a watchtower” (structure); “a fortress” (structure); “watchtower” (structure); “a temple” (structure); “fortress” (structure); “temple” (structure)
+- L174 “the wall” (the_discordant_pulse_south/garden_grove#w20occ171)
+- L178 “needle” (the_discordant_pulse_south/garden_grove#w3481occ17)
+- L190 “the wall” (the_discordant_pulse_south/garden_grove#w20occ191)
+- L210 “the wall” (the_discordant_pulse_south/garden_grove#w20occ213)
+- L234 “the walls” (the_discordant_pulse_south/garden_grove#w20occ242)
+- L236 “the wall” (the_discordant_pulse_south/garden_grove#w20occ244)
+- L246 “crystal veins that lined it” (the_discordant_pulse_south/garden_grove#w1113occ8) · within “the crystal veins that lined it were dark”
+- L248 “the door” (the_discordant_pulse_south/garden_grove#w20occ257)
+- L252 “the door” (the_discordant_pulse_south/garden_grove#w20occ259)
+- L288 “the stone” (the_discordant_pulse_south/garden_grove#w20occ301)
+- L296 “crystal veins” (the_discordant_pulse_south/garden_grove#w1113occ10) · within “the crystal veins that had been dark”
+- L298 “needle” (the_discordant_pulse_south/garden_grove#w3481occ25)
+- L310 “crystal veins blaze” (the_discordant_pulse_south/garden_grove#w1113occ11)
+- L310 “shook the walls” (the_discordant_pulse_south/garden_grove#w1329occ5) · contains “the walls” (structure)
+- L310 “the crystal veins” (the_discordant_pulse_south/garden_grove#w20occ321) · also material
+- L312 “a line of light traced itself into the stone” (the_discordant_pulse_south/garden_grove#w27occ79) · contains “the stone” (terrain, material); “stone” (material, structure)
+- L324 “stones shattered” (the_discordant_pulse_south/garden_grove#w1886occ5) · within “The plaza was a battlefield – stones shattered, shelters crushed, the walls breached in three places”
+- L324 “shelters crushed” (the_discordant_pulse_south/garden_grove#w5666occ6) · within “The plaza was a battlefield – stones shattered, shelters crushed, the walls breached in three places”
+- L324 “the needle stood” (the_discordant_pulse_south/garden_grove#w20occ335) · contains “the needle” (spatial, structure); “needle” (structure)
+- L324 “the grove giants” (the_discordant_pulse_south/garden_grove#w20occ336) · contains “the grove” (spatial)
+- L326 “the spire” (the_discordant_pulse_south/garden_grove#w20occ338)
+- L344 “a boundary” (the_discordant_pulse_south/garden_grove#w27occ87)
+- L346 “the walls” (the_discordant_pulse_south/garden_grove#w20occ346) · contains “walls” (structure)
+- L358 “needle” (the_discordant_pulse_south/garden_grove#w3481occ31)
+- L364 “a small chamber near the needle’s base” (the_discordant_pulse_south/garden_grove#w27occ92)
+- L370 “a presence in the stone” (the_discordant_pulse_south/garden_grove#w27occ95) · contains “the stone” (material)
+- L372 “the outer complex” (the_discordant_pulse_south/garden_grove#w20occ397) · within “in the outer complex”
+- L372 “the wall” (the_discordant_pulse_south/garden_grove#w20occ391)
+- L372 “the needle pulsed with steady light” (the_discordant_pulse_south/garden_grove#w20occ396) · also light_atmosphere · contains “needle pulsed with steady light” (light_atmosphere)
+- L372 “the grove giants worked alongside her people” (the_discordant_pulse_south/garden_grove#w20occ398)
+- L432 “flat platform” (the_discordant_pulse_south/garden_grove#w2507occ3) · within “its top a flat platform”
+- L432 “mountain” (the_discordant_pulse_south/garden_grove#w717occ2) · within “rose from the marsh like a mountain”
+- L432 “stone by stone, crystal by crystal” (the_discordant_pulse_south/garden_grove#w340occ23) · contains “crystal” (structure)
+- L434 “the wall” (the_discordant_pulse_south/garden_grove#w20occ460)
+- L440 “walls” (the_discordant_pulse_south/garden_grove#w1114occ12)
+- L440 “crude temple” (the_discordant_pulse_south/garden_grove#w614occ4)
+- L440 “platforms” (the_discordant_pulse_south/garden_grove#w7470)
+- L452 “the foundations” (the_discordant_pulse_south/garden_grove#w20occ486)
+- L452 “the lower shelters” (the_discordant_pulse_south/garden_grove#w20occ487)
+- L454 “the Keeper’s chamber” (the_discordant_pulse_south/garden_grove#w20occ490) · within “The fissure that led to the Keeper’s chamber had poured water into the lower levels”
+- L454 “the lower levels” (the_discordant_pulse_south/garden_grove#w20occ491) · within “The fissure that led to the Keeper’s chamber had poured water into the lower levels”
+- L454 “The grove giants” (the_discordant_pulse_south/garden_grove#w10occ142)
+- L454 “the settlement” (the_discordant_pulse_south/garden_grove#w20occ492) · also terrain
+- L460 “the old complex” (the_discordant_pulse_south/garden_grove#w20occ502) · within “stone of the old complex”
+- L460 “walls” (the_discordant_pulse_south/garden_grove#w1114occ14)
+- L460 “aqueducts, channels” (the_discordant_pulse_south/garden_grove#w19977)
+- L460 “terraces” (the_discordant_pulse_south/garden_grove#w2654)
+- L462 “settlement” (the_discordant_pulse_south/garden_grove#w10750occ5)
+- L464 “the door that no longer opened” (the_discordant_pulse_south/garden_grove#w20occ516) · contains “the door” (structure)
+- L474 “city” (the_discordant_pulse_south/garden_grove#w2632)
+- L476 “their walls” (the_discordant_pulse_south/garden_grove#w48occ89) · within “their walls carved with the history of the settlement”
+- L476 “their roofs” (the_discordant_pulse_south/garden_grove#w48occ90) · within “their roofs thatched with reeds from the delta”
+- L476 “roofs” (the_discordant_pulse_south/garden_grove#w14675) · within “their roofs thatched with reeds from the delta”
+- L476 “delta” (the_discordant_pulse_south/garden_grove#w17538) · within “their roofs thatched with reeds from the delta”
+- L476 “The wall that had been a crude barrier became a fortification” (the_discordant_pulse_south/garden_grove#w10occ147) · contains “a fortification” (structure); “fortification” (structure); “The wall” (structure); “wall” (structure)
+- L476 “The shelters became houses” (the_discordant_pulse_south/garden_grove#w10occ148) · contains “The shelters” (structure); “shelters” (structure); “houses” (structure)
+- L476 “The outer complex became a district of its own” (the_discordant_pulse_south/garden_grove#w10occ149) · contains “The outer complex” (structure, surroundings); “outer complex” (structure); “district” (structure)
+- L476 “its towers rising above the marsh” (the_discordant_pulse_south/garden_grove#w265occ58) · contains “above the marsh” (terrain); “its towers” (structure); “towers” (structure); “marsh” (structure, terrain, surroundings)
+- L476 “its wide streets and high ceilings built for giants and Nephoretti alike” (the_discordant_pulse_south/garden_grove#w265occ60) · contains “its wide streets” (structure); “high ceilings” (structure); “wide streets” (structure); “ceilings” (structure); “streets” (structure)
+- L476 “its plazas” (the_discordant_pulse_south/garden_grove#w265occ61) · contains “plazas” (structure, surroundings)
+- L484 “The door in the chamber remained closed” (the_discordant_pulse_south/garden_grove#w10occ152) · contains “The door in the chamber” (structure)
+- L484 “the stone” (the_discordant_pulse_south/garden_grove#w20occ555)
+- L498 “crystal” (the_discordant_pulse_south/garden_grove#w1113occ22) · within “The swamp giants had learned to shape crystal”
+- L498 “stone” (the_discordant_pulse_south/garden_grove#w340occ30) · within “to build with stone”
+- L498 “Its terraces were lined with walls” (the_discordant_pulse_south/garden_grove#w1403occ4) · contains “terraces” (structure); “walls” (structure)
+- L498 “its slopes carved with passages” (the_discordant_pulse_south/garden_grove#w265occ70) · also terrain · contains “slopes carved with passages” (terrain); “passages” (structure)
+- L498 “its summit crowned with a structure” (the_discordant_pulse_south/garden_grove#w265occ71) · contains “summit” (structure)
+- L498 “a fortress” (the_discordant_pulse_south/garden_grove#w27occ139)
+- L498 “a structure that caught the sun and threw it back in patterns that shifted with the seasons” (the_discordant_pulse_south/garden_grove#w27occ140) · contains “that caught the sun and threw it back in patterns” (light_atmosphere); “patterns that shifted with the seasons” (light_atmosphere); “that shifted with the seasons” (light_atmosphere); “structure” (structure); “seasons” (light_atmosphere); “sun” (light_atmosphere)
+- L498 “into something that was almost a civilization” (the_discordant_pulse_south/garden_grove#w65occ24)
+- L502 “a structure, perhaps, or a cave” (the_discordant_pulse_south/garden_grove#w27occ142) · contains “a structure” (structure)
+- L524 “needle” (the_discordant_pulse_south/garden_grove#w3481occ45)
+- L530 “the crystal veins” (the_discordant_pulse_south/garden_grove#w20occ596)
+- L540 “outer complex” (the_discordant_pulse_south/garden_grove#w12468occ14)
+- L552 “the tower” (the_discordant_pulse_south/garden_grove#w20occ638) · contains “tower” (structure)
+- L552 “eastern wall” (the_discordant_pulse_south/garden_grove#w8015occ10)
+- L580 “the outer complex” (the_discordant_pulse_south/garden_grove#w20occ683) · within “laid Stone‑Jaw in the outer complex”
+- L580 “The crystal of its jaw was cut and shaped into a marker” (the_discordant_pulse_south/garden_grove#w10occ182)
+- L580 “head of the grave” (the_discordant_pulse_south/garden_grove#w1224occ9)
+- L580 “the fallen columns of the old workshops” (the_discordant_pulse_south/garden_grove#w20occ684) · contains “fallen columns of the old workshops” (structure); “fallen columns” (structure); “old workshops” (structure)
+- L580 “where the grove giants had first built their shelters” (the_discordant_pulse_south/garden_grove#w29occ11)
+- L594 “the wall” (the_discordant_pulse_south/garden_grove#w20occ704)
+- L602 “the outer complex” (the_discordant_pulse_south/garden_grove#w20occ719) · within “The giants moved through the outer complex”
+- L616 “Ma'at” (the_discordant_pulse_south/garden_grove#w19963occ40)
+- L616 “its terraces” (the_discordant_pulse_south/garden_grove#w265occ87) · contains “terraces” (structure)
+- L634 “the door” (the_discordant_pulse_south/garden_grove#w20occ746)
+- L636 “the wall” (the_discordant_pulse_south/garden_grove#w20occ753)
+- L640 “The Ma'at” (the_discordant_pulse_south/garden_grove#w10occ212)
+- L648 “the eastern tower” (the_discordant_pulse_south/garden_grove#w20occ764)
+- L670 “ancient stones” (the_discordant_pulse_south/garden_grove#w821occ6) · also appearance
+- L672 “outer wall” (the_discordant_pulse_south/garden_grove#w12468occ18)
+- L674 “wall” (the_discordant_pulse_south/garden_grove#w1709occ28)
+- L680 “the outer complex” (the_discordant_pulse_south/garden_grove#w20occ809) · within “emerged from the outer complex”
+- L694 “the door” (the_discordant_pulse_south/garden_grove#w20occ822)
+- L696 “The crystals lining the walls” (the_discordant_pulse_south/garden_grove#w10occ232) · within “The crystals lining the walls, which had sung with the Keeper’s voice”
+- L696 “the stone” (the_discordant_pulse_south/garden_grove#w20occ826) · also material
+- L702 “main crystal vein” (the_discordant_pulse_south/garden_grove#w7435)
+- L704 “vrill currents are freezing in the conduits” (the_discordant_pulse_south/garden_grove#w92occ3)
+- L732 “Above ground” (the_discordant_pulse_south/garden_grove#w8001occ3)
+- L734 “the walls” (the_discordant_pulse_south/garden_grove#w20occ862)
+- L734 “the wall” (the_discordant_pulse_south/garden_grove#w20occ865)
+- L738 “the wall-lights” (the_discordant_pulse_south/garden_grove#w20occ871)
+- L770 “ancient vrill-conduits embedded in the rock” (the_discordant_pulse_south/garden_grove#w821occ7) · within “The ice on the boundary stones had expanded, fracturing the ancient vrill-conduits embedded in the rock. The light flickered and died along a section of the wall.”
+- L770 “a section of the wall” (the_discordant_pulse_south/garden_grove#w27occ209) · within “The ice on the boundary stones had expanded, fracturing the ancient vrill-conduits embedded in the rock. The light flickered and died along a section of the wall.”
+- L784 “the gate” (the_discordant_pulse_south/garden_grove#w20occ916)
+- L786 “the wall” (the_discordant_pulse_south/garden_grove#w20occ917)
+- L790 “the walls” (the_discordant_pulse_south/garden_grove#w20occ921)
+- L798 “the inner ring” (the_discordant_pulse_south/garden_grove#w20occ931)
+- L816 “the chamber” (the_discordant_pulse_south/garden_grove#w20occ940)
+- L816 “the stone” (the_discordant_pulse_south/garden_grove#w20occ942) · also material
+- L820 “the door” (the_discordant_pulse_south/garden_grove#w20occ949)
+
+## Atmosphere and light
+
+- L8 “sunset” (the_discordant_pulse_south/garden_grove#w1654)
+- L24 “burning highlands” (the_discordant_pulse_south/garden_grove#w4858)
+- L60 “morning sun” (the_discordant_pulse_south/garden_grove#w1671occ3) · within “massive forms blotting out the morning sun”
+- L74 “light pulsing in its broken core” (the_discordant_pulse_south/garden_grove#w1136occ2)
+- L80 “mist lay thick over the marsh” (the_discordant_pulse_south/garden_grove#w1363)
+- L140 “caught the morning light” (the_discordant_pulse_south/garden_grove#w1652)
+- L158 “stone beneath her feet” (the_discordant_pulse_south/garden_grove#w340occ8) · also material · contains “stone” (structure)
+- L170 “figures dark against the snow” (the_discordant_pulse_south/garden_grove#w6892occ3)
+- L178 “light pulsing in its broken core” (the_discordant_pulse_south/garden_grove#w1136occ4)
+- L190 “marsh” (the_discordant_pulse_south/garden_grove#w19147occ7)
+- L208 “marsh lay silver under the stars” (the_discordant_pulse_south/garden_grove#w19147occ8) · contains “under the stars” (light_atmosphere); “silver” (light_atmosphere, appearance)
+- L208 “the moon was full” (the_discordant_pulse_south/garden_grove#w20occ209) · contains “the moon” (material)
+- L210 “crystal veins in the needle” (the_discordant_pulse_south/garden_grove#w1113occ7) · contains “needle” (structure)
+- L210 “light that had glowed from its core” (the_discordant_pulse_south/garden_grove#w1136occ5)
+- L210 “marsh, utterly quiet” (the_discordant_pulse_south/garden_grove#w19147occ9) · contains “marsh” (water)
+- L232 “like mountains colliding” (the_discordant_pulse_south/garden_grove#w32occ17)
+- L246 “the crystal veins that lined it were dark” (the_discordant_pulse_south/garden_grove#w20occ253) · contains “crystal veins that lined it were dark” (appearance); “crystal veins that lined it” (structure)
+- L246 “Now the passage was dry” (the_discordant_pulse_south/garden_grove#w729occ2) · contains “the passage was dry” (terrain)
+- L248 “her voice a desperate thread of melody” (the_discordant_pulse_south/garden_grove#w109occ25)
+- L252 “the silence that filled the chamber” (the_discordant_pulse_south/garden_grove#w20occ262)
+- L252 “its surface rippling with faint light” (the_discordant_pulse_south/garden_grove#w265occ34)
+- L272 “the light that had been absent began to seep from the door” (the_discordant_pulse_south/garden_grove#w20occ282)
+- L288 “filling the chamber with a radiance” (the_discordant_pulse_south/garden_grove#w1008occ3)
+- L288 “the light that composed it flowing outward like water” (the_discordant_pulse_south/garden_grove#w20occ298)
+- L296 “the crystal veins that had been dark” (the_discordant_pulse_south/garden_grove#w20occ306) · contains “the crystal veins” (structure, material); “crystal veins” (structure); “dark” (light_atmosphere)
+- L296 “their voices filling the chamber” (the_discordant_pulse_south/garden_grove#w48occ54)
+- L310 “pushed back the darkness” (the_discordant_pulse_south/garden_grove#w1328)
+- L310 “the ground itself hum” (the_discordant_pulse_south/garden_grove#w20occ319)
+- L322 “painting the marsh in shades of pink and gold” (the_discordant_pulse_south/garden_grove#w1614)
+- L358 “sleeping one” (the_discordant_pulse_south/garden_grove#w1125)
+- L358 “waking world” (the_discordant_pulse_south/garden_grove#w3561occ5)
+- L364 “pulsed with the Keeper’s rhythm” (the_discordant_pulse_south/garden_grove#w2167occ2)
+- L370 “sent light through the crystal veins” (the_discordant_pulse_south/garden_grove#w1778) · contains “the crystal veins” (material)
+- L372 “needle pulsed with steady light” (the_discordant_pulse_south/garden_grove#w3481occ34) · within “the needle pulsed with steady light”
+- L372 “the sun set behind the mountains” (the_discordant_pulse_south/garden_grove#w20occ392) · contains “sun set behind the mountains” (light_atmosphere); “behind the mountains” (spatial)
+- L432 “Keeper’s light” (the_discordant_pulse_south/garden_grove#w1052occ26)
+- L464 “singing with a voice” (the_discordant_pulse_south/garden_grove#w2588occ7)
+- L476 “the sound of work‑songs and the deep harmonies of the grove” (the_discordant_pulse_south/garden_grove#w20occ528) · contains “sound of work‑songs” (light_atmosphere); “deep harmonies” (light_atmosphere)
+- L484 “its surface rippling with light” (the_discordant_pulse_south/garden_grove#w265occ68) · also appearance
+- L498 “that caught the sun and threw it back in patterns” (the_discordant_pulse_south/garden_grove#w60occ140) · within “a structure that caught the sun and threw it back in patterns that shifted with the seasons”
+- L498 “patterns that shifted with the seasons” (the_discordant_pulse_south/garden_grove#w97occ6) · within “a structure that caught the sun and threw it back in patterns that shifted with the seasons”
+- L498 “that shifted with the seasons” (the_discordant_pulse_south/garden_grove#w60occ141) · within “a structure that caught the sun and threw it back in patterns that shifted with the seasons”
+- L498 “seasons” (the_discordant_pulse_south/garden_grove#w5828occ2) · within “a structure that caught the sun and threw it back in patterns that shifted with the seasons”
+- L498 “sun” (the_discordant_pulse_south/garden_grove#w797occ6) · within “a structure that caught the sun and threw it back in patterns that shifted with the seasons”
+- L510 “The Ma'at glowed at night – a pale, pulsing light” (the_discordant_pulse_south/garden_grove#w10occ158) · contains “The Ma'at glowed at night” (light_atmosphere); “a pale, pulsing light” (light_atmosphere); “pale, pulsing light” (light_atmosphere); “night” (light_atmosphere)
+- L510 “that echoed the needle’s rhythm” (the_discordant_pulse_south/garden_grove#w60occ149) · contains “rhythm” (light_atmosphere)
+- L510 “that seemed to reach toward the boundary” (the_discordant_pulse_south/garden_grove#w60occ150) · contains “boundary” (spatial)
+- L510 “that made the grove giants restless” (the_discordant_pulse_south/garden_grove#w60occ151)
+- L522 “Dawn” (the_discordant_pulse_south/garden_grove#w6949occ2)
+- L532 “The song rose through the spire” (the_discordant_pulse_south/garden_grove#w10occ163) · contains “the spire” (structure)
+- L544 “marsh’s edge” (the_discordant_pulse_south/garden_grove#w19147occ24) · within “to the marsh’s edge”
+- L544 “mist” (the_discordant_pulse_south/garden_grove#w1363occ2)
+- L544 “the Ma'at’s glow” (the_discordant_pulse_south/garden_grove#w20occ621) · contains “Ma'at’s glow” (light_atmosphere)
+- L562 “winds that carried a cold” (the_discordant_pulse_south/garden_grove#w5557)
+- L592 “The light grew thinner” (the_discordant_pulse_south/garden_grove#w10occ186)
+- L592 “snow that did not melt” (the_discordant_pulse_south/garden_grove#w2130occ3)
+- L592 “a cold that settled into the bones and did not leave” (the_discordant_pulse_south/garden_grove#w27occ169)
+- L594 “The sun is the same, but the light that reaches us – it’s less” (the_discordant_pulse_south/garden_grove#w10occ190) · contains “the light that reaches us – it’s less” (light_atmosphere); “The sun is the same” (light_atmosphere)
+- L594 “Something is wrong with the sky” (the_discordant_pulse_south/garden_grove#w392occ6)
+- L594 “As if something is standing between us and it” (the_discordant_pulse_south/garden_grove#w764)
+- L596 “The sky was the same sky it had always been – grey in winter, blue in summer, the stars bright and cold at night” (the_discordant_pulse_south/garden_grove#w10occ191) · contains “The sky was the same sky it had always been” (light_atmosphere); “the stars bright and cold at night” (light_atmosphere); “grey in winter” (light_atmosphere); “blue in summer” (light_atmosphere)
+- L596 “But there was a quality to the light now that she did not remember from her youth. A thinness. A distance.” (the_discordant_pulse_south/garden_grove#w285occ42) · contains “A thinness” (light_atmosphere); “A distance” (light_atmosphere)
+- L602 “the long dimming” (the_discordant_pulse_south/garden_grove#w20occ717)
+- L614 “light dimmer” (the_discordant_pulse_south/garden_grove#w1136occ34) · contains “light” (light_atmosphere)
+- L614 “the stars” (the_discordant_pulse_south/garden_grove#w20occ728) · contains “stars” (light_atmosphere)
+- L634 “the dark” (the_discordant_pulse_south/garden_grove#w20occ745)
+- L634 “the needle’s light, the first grey of morning” (the_discordant_pulse_south/garden_grove#w20occ751)
+- L634 “Only black” (the_discordant_pulse_south/garden_grove#w2239)
+- L640 “line of light” (the_discordant_pulse_south/garden_grove#w1372occ11)
+- L640 “darkness” (the_discordant_pulse_south/garden_grove#w1694occ7)
+- L666 “The cold did not settle; it struck.” (the_discordant_pulse_south/garden_grove#w10occ218)
+- L668 “stung the eyes and lungs” (the_discordant_pulse_south/garden_grove#w12205)
+- L668 “diamond dust” (the_discordant_pulse_south/garden_grove#w19996)
+- L670 “going dormant” (the_discordant_pulse_south/garden_grove#w1993occ2)
+- L670 “icing over” (the_discordant_pulse_south/garden_grove#w19997) · also appearance
+- L670 “vrill currents within them” (the_discordant_pulse_south/garden_grove#w92)
+- L670 “usually warm to the touch” (the_discordant_pulse_south/garden_grove#w9688) · contains “warm to the touch” (light_atmosphere)
+- L672 “vrill is asleep” (the_discordant_pulse_south/garden_grove#w92occ2)
+- L680 “The white crystal markings on their hides began to glow – a faint, bioluminescent phosphorescence” (the_discordant_pulse_south/garden_grove#w10occ228)
+- L680 “that cut through the dark better than the Nephoretti’s light” (the_discordant_pulse_south/garden_grove#w60occ197)
+- L696 “The light that usually radiated from the fissure was dim” (the_discordant_pulse_south/garden_grove#w10occ231) · contains “The light that usually radiated from the fissure” (light_atmosphere)
+- L696 “The crystals lining the walls, which had sung with the Keeper’s voice” (the_discordant_pulse_south/garden_grove#w10occ232) · contains “The crystals lining the walls” (structure, material)
+- L696 “were dark” (the_discordant_pulse_south/garden_grove#w365occ59)
+- L698 “There was only a slow, labored thud” (the_discordant_pulse_south/garden_grove#w4648occ3)
+- L704 “The cold” (the_discordant_pulse_south/garden_grove#w10occ234)
+- L732 “fortress of light” (the_discordant_pulse_south/garden_grove#w12526occ5)
+- L734 “chain of living fire” (the_discordant_pulse_south/garden_grove#w5029occ5)
+- L734 “moving net of light” (the_discordant_pulse_south/garden_grove#w789occ6)
+- L736 “a wall of shadow against the shadow of the sky” (the_discordant_pulse_south/garden_grove#w27occ203)
+- L738 “the dark” (the_discordant_pulse_south/garden_grove#w20occ872)
+- L760 “The sky offered no hint of dawn” (the_discordant_pulse_south/garden_grove#w10occ248)
+- L760 “and the cold” (the_discordant_pulse_south/garden_grove#w24occ107)
+- L760 “There was only the black” (the_discordant_pulse_south/garden_grove#w4648occ5)
+- L784 “dark of the marsh” (the_discordant_pulse_south/garden_grove#w1698occ18)
+- L808 “the sky remained a solid, unbroken black” (the_discordant_pulse_south/garden_grove#w20occ938)
+- L808 “There was no star, no moon, no hope of dawn” (the_discordant_pulse_south/garden_grove#w4648occ6)
+- L820 “The light within it” (the_discordant_pulse_south/garden_grove#w10occ266)
+
+## Surroundings
+
+- L32 “the needle” (the_discordant_pulse_south/garden_grove#w20occ35)
+- L36 “the southern horizon where the smoke still rose” (the_discordant_pulse_south/garden_grove#w20occ40)
+- L110 “outer complex” (the_discordant_pulse_south/garden_grove#w12468occ3) · within “outer complex now housed both Nephoretti workshops and giant shelters”
+- L110 “eastern marsh” (the_discordant_pulse_south/garden_grove#w8015occ2)
+- L146 “outer complex” (the_discordant_pulse_south/garden_grove#w12468occ4) · within “Below, in the outer complex”
+- L170 “the swamp” (the_discordant_pulse_south/garden_grove#w20occ167)
+- L206 “The swamp giants still watched from their fortress” (the_discordant_pulse_south/garden_grove#w10occ64)
+- L248 “stone” (the_discordant_pulse_south/garden_grove#w340occ13)
+- L312 “the marsh” (the_discordant_pulse_south/garden_grove#w20occ323) · contains “marsh” (water)
+- L372 “The marsh was green with spring growth” (the_discordant_pulse_south/garden_grove#w10occ118) · also appearance · contains “green with spring growth” (appearance)
+- L452 “the marsh” (the_discordant_pulse_south/garden_grove#w20occ481) · also terrain · contains “marsh” (water, terrain)
+- L476 “The outer complex” (the_discordant_pulse_south/garden_grove#w10occ149) · within “The outer complex became a district of its own”
+- L476 “marsh” (the_discordant_pulse_south/garden_grove#w19147occ21) · within “its towers rising above the marsh”
+- L476 “plazas” (the_discordant_pulse_south/garden_grove#w19981) · within “its plazas”
+- L484 “what lay beneath” (the_discordant_pulse_south/garden_grove#w205occ13)
+- L544 “the marsh’s edge” (the_discordant_pulse_south/garden_grove#w20occ616) · within “to the marsh’s edge”
+- L552 “east” (the_discordant_pulse_south/garden_grove#w8963occ7)
+- L562 “The channels that had drained the marsh ran slower, the water darker, the fish fewer” (the_discordant_pulse_south/garden_grove#w10occ174) · contains “channels” (water); “marsh” (water); “water” (water); “fish” (water)
+- L616 “the marsh” (the_discordant_pulse_south/garden_grove#w20occ734) · contains “marsh” (water, terrain)
+- L670 “boundary line” (the_discordant_pulse_south/garden_grove#w1047occ28)
+- L670 “needle’s territory” (the_discordant_pulse_south/garden_grove#w3481occ51)
+- L734 “the ground” (the_discordant_pulse_south/garden_grove#w20occ864) · also light_atmosphere
+- L760 “the eyes watching from the marsh” (the_discordant_pulse_south/garden_grove#w20occ895)
+
+## Materials
+
+- L14 “the stone” (the_discordant_pulse_south/garden_grove#w20occ12)
+- L32 “crystal fragments set into walls” (the_discordant_pulse_south/garden_grove#w1113occ2) · contains “crystal fragments” (material)
+- L32 “the ancient stones” (the_discordant_pulse_south/garden_grove#w20occ31) · contains “ancient stones” (material, appearance)
+- L68 “the line of ancient stones” (the_discordant_pulse_south/garden_grove#w20occ64)
+- L140 “sides layered with stone and crystal” (the_discordant_pulse_south/garden_grove#w3671)
+- L144 “the wall” (the_discordant_pulse_south/garden_grove#w20occ137)
+- L146 “the stone of the old workshops” (the_discordant_pulse_south/garden_grove#w20occ143) · within “weapons they had begun to shape from the stone of the old workshops”
+- L158 “the stone” (the_discordant_pulse_south/garden_grove#w20occ151)
+- L168 “Winter” (the_discordant_pulse_south/garden_grove#w19924)
+- L170 “stone‑shaping techniques” (the_discordant_pulse_south/garden_grove#w340occ9)
+- L172 “Stones were added, crystals set into its sides” (the_discordant_pulse_south/garden_grove#w11091occ2) · within “Stones were added, crystals set into its sides, paths carved into its slopes”
+- L172 “crystals set into its sides” (the_discordant_pulse_south/garden_grove#w6263) · within “Stones were added, crystals set into its sides, paths carved into its slopes”
+- L184 “the crystal veins” (the_discordant_pulse_south/garden_grove#w20occ185)
+- L186 “Spring” (the_discordant_pulse_south/garden_grove#w19943)
+- L194 “the stone” (the_discordant_pulse_south/garden_grove#w20occ199)
+- L208 “the moon” (the_discordant_pulse_south/garden_grove#w20occ209) · within “the moon was full”
+- L210 “The crystal veins” (the_discordant_pulse_south/garden_grove#w10occ65)
+- L216 “the stone” (the_discordant_pulse_south/garden_grove#w20occ225)
+- L216 “the stars” (the_discordant_pulse_south/garden_grove#w20occ226)
+- L236 “stone axes, obsidian spears” (the_discordant_pulse_south/garden_grove#w340occ12)
+- L272 “the stone” (the_discordant_pulse_south/garden_grove#w20occ280)
+- L312 “the water” (the_discordant_pulse_south/garden_grove#w20occ324)
+- L332 “The stone” (the_discordant_pulse_south/garden_grove#w10occ99)
+- L344 “The line of light” (the_discordant_pulse_south/garden_grove#w10occ103)
+- L364 “lined with crystal veins” (the_discordant_pulse_south/garden_grove#w3183occ2)
+- L392 “stones” (the_discordant_pulse_south/garden_grove#w1886occ6)
+- L422 “a fire” (the_discordant_pulse_south/garden_grove#w27occ116)
+- L460 “stone of the old complex” (the_discordant_pulse_south/garden_grove#w340occ26) · contains “the old complex” (structure)
+- L476 “stones shaped by generations of geomancy” (the_discordant_pulse_south/garden_grove#w1886occ7)
+- L476 “their walls carved with the history of the settlement” (the_discordant_pulse_south/garden_grove#w48occ89) · contains “walls carved with the history of the settlement” (material); “their walls” (structure)
+- L476 “their roofs thatched with reeds from the delta” (the_discordant_pulse_south/garden_grove#w48occ90) · contains “roofs thatched with reeds from the delta” (material); “their roofs” (structure); “roofs” (structure); “delta” (structure)
+- L478 “the stone that marked the boundary” (the_discordant_pulse_south/garden_grove#w20occ535) · contains “stone that marked the boundary” (material)
+- L498 “The swamp giants had learned to shape crystal” (the_discordant_pulse_south/garden_grove#w10occ155) · contains “crystal” (structure)
+- L498 “to build with stone” (the_discordant_pulse_south/garden_grove#w71occ118) · contains “stone” (structure)
+- L502 “the dark of the moon” (the_discordant_pulse_south/garden_grove#w20occ567)
+- L524 “stone” (the_discordant_pulse_south/garden_grove#w340occ31)
+- L634 “the cold stone of the wall” (the_discordant_pulse_south/garden_grove#w20occ748)
+- L672 “stone” (the_discordant_pulse_south/garden_grove#w340occ36)
+- L696 “The crystals lining the walls” (the_discordant_pulse_south/garden_grove#w10occ232) · within “The crystals lining the walls, which had sung with the Keeper’s voice”
+- L698 “frozen veins” (the_discordant_pulse_south/garden_grove#w1921occ4)
+- L710 “The darkness” (the_discordant_pulse_south/garden_grove#w10occ237)
+- L746 “the ice” (the_discordant_pulse_south/garden_grove#w20occ880) · contains “ice” (terrain)
+- L770 “ancient vrill-conduits embedded in the rock” (the_discordant_pulse_south/garden_grove#w821occ7) · within “The ice on the boundary stones had expanded, fracturing the ancient vrill-conduits embedded in the rock. The light flickered and died along a section of the wall.”
+- L770 “the rock” (the_discordant_pulse_south/garden_grove#w20occ900) · within “The ice on the boundary stones had expanded, fracturing the ancient vrill-conduits embedded in the rock. The light flickered and died along a section of the wall.”
+- L786 “The stone” (the_discordant_pulse_south/garden_grove#w10occ256)
+- L792 “the stone hide” (the_discordant_pulse_south/garden_grove#w20occ923)
+- L794 “the snow” (the_discordant_pulse_south/garden_grove#w20occ926)
+
+## Appearance
+
+- L10 “massive forms filling the plaza” (the_discordant_pulse_south/garden_grove#w420) · contains “plaza” (structure)
+- L32 “ancient stones” (the_discordant_pulse_south/garden_grove#w821) · within “the ancient stones”
+- L60 “ancient road” (the_discordant_pulse_south/garden_grove#w821occ2) · within “at the ancient road”
+- L60 “hides streaked with swamp growth and old scars” (the_discordant_pulse_south/garden_grove#w12106) · contains “swamp growth” (terrain)
+- L60 “swamp giants” (the_discordant_pulse_south/garden_grove#w12831occ5)
+- L60 “massive forms blotting out the morning sun” (the_discordant_pulse_south/garden_grove#w420occ5) · contains “massive forms” (appearance); “morning sun” (light_atmosphere)
+- L82 “crystal formations that traced patterns like vines along its arms” (the_discordant_pulse_south/garden_grove#w1113occ4)
+- L98 “stone” (the_discordant_pulse_south/garden_grove#w340occ4)
+- L110 “The fields had yielded their first harvest” (the_discordant_pulse_south/garden_grove#w10occ26)
+- L140 “rose from the eastern marsh like a small mountain” (the_discordant_pulse_south/garden_grove#w422occ4) · contains “a small mountain” (shape_size); “eastern marsh” (surroundings)
+- L146 “grove giants were gathering” (the_discordant_pulse_south/garden_grove#w18738occ13)
+- L146 “weapons they had begun to shape from the stone of the old workshops” (the_discordant_pulse_south/garden_grove#w3042) · contains “the stone of the old workshops” (material); “old workshops” (structure)
+- L170 “The fields had been harvested” (the_discordant_pulse_south/garden_grove#w10occ47)
+- L208 “silver” (the_discordant_pulse_south/garden_grove#w7438) · within “marsh lay silver under the stars”
+- L226 “hide mottled green‑black” (the_discordant_pulse_south/garden_grove#w6937)
+- L236 “bodies filling the plaza” (the_discordant_pulse_south/garden_grove#w316occ5)
+- L246 “crystal veins that lined it were dark” (the_discordant_pulse_south/garden_grove#w1113occ8) · within “the crystal veins that lined it were dark”
+- L272 “Ripples spread across its surface” (the_discordant_pulse_south/garden_grove#w19932)
+- L286 “The door began to open” (the_discordant_pulse_south/garden_grove#w10occ89)
+- L310 “a pulse of radiance” (the_discordant_pulse_south/garden_grove#w27occ76)
+- L324 “The plaza was a battlefield – stones shattered, shelters crushed, the walls breached in three places” (the_discordant_pulse_south/garden_grove#w10occ98) · contains “stones shattered” (structure); “shelters crushed” (structure); “battlefield” (terrain); “the walls” (structure); “The plaza” (spatial)
+- L350 “shapes” (the_discordant_pulse_south/garden_grove#w2934occ3)
+- L350 “figures” (the_discordant_pulse_south/garden_grove#w6892occ4)
+- L372 “green with spring growth” (the_discordant_pulse_south/garden_grove#w1119occ2) · within “The marsh was green with spring growth”
+- L444 “a line of light” (the_discordant_pulse_south/garden_grove#w27occ121)
+- L540 “patterns of crystal and light” (the_discordant_pulse_south/garden_grove#w97occ9)
+- L562 “The fields that had fed Garden Grove for a century began to fail” (the_discordant_pulse_south/garden_grove#w10occ173) · contains “fields” (vegetation)
+- L572 “The terraces were empty” (the_discordant_pulse_south/garden_grove#w10occ179)
+- L572 “still” (the_discordant_pulse_south/garden_grove#w428occ17)
+- L602 “the city was quiet” (the_discordant_pulse_south/garden_grove#w20occ713)
+- L672 “didn’t want to move” (the_discordant_pulse_south/garden_grove#w695occ42)
+- L676 “a hard barrier of light and heat” (the_discordant_pulse_south/garden_grove#w27occ188)
+- L770 “The ice on the boundary stones had expanded, fracturing the ancient vrill-conduits embedded in the rock. The light flickered and died along a section of the wall.” (the_discordant_pulse_south/garden_grove#w10occ250) · contains “ancient vrill-conduits embedded in the rock” (structure, material); “ice on the boundary stones” (water); “a section of the wall” (structure); “boundary stones” (terrain); “the rock” (material)
+
+## Shape and size
+
+- L32 “high ceilings and wide doorways” (the_discordant_pulse_south/garden_grove#w2758)
+- L82 “perhaps fifteen feet” (the_discordant_pulse_south/garden_grove#w839)
+- L110 “extended a third time” (the_discordant_pulse_south/garden_grove#w135)
+- L110 “enough to supplement the stored food, not enough to feel secure” (the_discordant_pulse_south/garden_grove#w370occ2)
+- L140 “a small mountain” (the_discordant_pulse_south/garden_grove#w27occ36) · within “rose from the eastern marsh like a small mountain”
+- L140 “its top a flat platform” (the_discordant_pulse_south/garden_grove#w265occ18) · contains “top a flat platform” (shape_size)
+- L170 “the stores filled” (the_discordant_pulse_south/garden_grove#w20occ161)
+- L172 “growing” (the_discordant_pulse_south/garden_grove#w1032)
+- L432 “its sides terraced” (the_discordant_pulse_south/garden_grove#w265occ52) · contains “terraced” (terrain)
+- L432 “its top a flat platform” (the_discordant_pulse_south/garden_grove#w265occ53) · contains “flat platform” (structure)
+- L432 “rose from the marsh like a mountain” (the_discordant_pulse_south/garden_grove#w422occ10) · contains “mountain” (structure); “marsh” (terrain)
+- L592 “began to shrink” (the_discordant_pulse_south/garden_grove#w577occ16)
+- L676 “flickering” (the_discordant_pulse_south/garden_grove#w3548)
+
+## Stated spatial phrases
+
+- L10 “one by one” (the_discordant_pulse_south/garden_grove#w556)
+- L14 “base of the needle” (the_discordant_pulse_south/garden_grove#w2480)
+- L24 “in the mountains” (the_discordant_pulse_south/garden_grove#w19)
+- L44 “needle’s base” (the_discordant_pulse_south/garden_grove#w3481occ4)
+- L60 “at the ancient road” (the_discordant_pulse_south/garden_grove#w220occ7) · contains “ancient road” (appearance)
+- L82 “at the edge of the plaza” (the_discordant_pulse_south/garden_grove#w220occ12) · contains “edge of the plaza” (spatial)
+- L86 “between the shelters” (the_discordant_pulse_south/garden_grove#w22)
+- L98 “back to the outer complex” (the_discordant_pulse_south/garden_grove#w276occ3)
+- L110 “outer complex now housed both Nephoretti workshops and giant shelters” (the_discordant_pulse_south/garden_grove#w12468occ3) · contains “outer complex” (surroundings)
+- L146 “Below, in the outer complex” (the_discordant_pulse_south/garden_grove#w2843occ2) · contains “outer complex” (spatial, surroundings)
+- L148 “beside Teryn” (the_discordant_pulse_south/garden_grove#w2217occ2)
+- L158 “guard the needle” (the_discordant_pulse_south/garden_grove#w3614)
+- L160 “on its heights” (the_discordant_pulse_south/garden_grove#w605occ13)
+- L170 “The grove giants built their own structures in the outer complex” (the_discordant_pulse_south/garden_grove#w10occ48) · contains “outer complex” (spatial)
+- L170 “needle” (the_discordant_pulse_south/garden_grove#w3481occ16)
+- L184 “The grove giants patrolled the outer complex” (the_discordant_pulse_south/garden_grove#w10occ54) · contains “outer complex” (spatial)
+- L188 “at its edge” (the_discordant_pulse_south/garden_grove#w220occ21)
+- L188 “lining the ancient road” (the_discordant_pulse_south/garden_grove#w8147)
+- L190 “the grove giants gathered at the outer complex” (the_discordant_pulse_south/garden_grove#w20occ192) · contains “outer complex” (spatial)
+- L206 “beneath the plaza” (the_discordant_pulse_south/garden_grove#w341occ5)
+- L206 “moved through the outer complex” (the_discordant_pulse_south/garden_grove#w457occ5) · contains “outer complex” (structure, spatial)
+- L226 “crossed the ancient road” (the_discordant_pulse_south/garden_grove#w2051occ2)
+- L226 “behind it came others” (the_discordant_pulse_south/garden_grove#w2506occ2)
+- L230 “emerged from the outer complex” (the_discordant_pulse_south/garden_grove#w1236)
+- L258 “needle’s base” (the_discordant_pulse_south/garden_grove#w3481occ22)
+- L264 “through the plaza” (the_discordant_pulse_south/garden_grove#w35occ10)
+- L264 “through the fissure” (the_discordant_pulse_south/garden_grove#w35occ8)
+- L264 “through the needle” (the_discordant_pulse_south/garden_grove#w35occ9)
+- L282 “guard the needle” (the_discordant_pulse_south/garden_grove#w3614occ2)
+- L288 “a space that was not a chamber” (the_discordant_pulse_south/garden_grove#w27occ70)
+- L296 “rising through the fissure” (the_discordant_pulse_south/garden_grove#w1124occ2)
+- L304 “needle’s base” (the_discordant_pulse_south/garden_grove#w3481occ26)
+- L306 “plaza” (the_discordant_pulse_south/garden_grove#w11686occ8)
+- L312 “edge of the plaza” (the_discordant_pulse_south/garden_grove#w561occ8)
+- L314 “needle” (the_discordant_pulse_south/garden_grove#w3481occ29)
+- L324 “the needle” (the_discordant_pulse_south/garden_grove#w20occ335) · within “the needle stood”
+- L324 “the grove” (the_discordant_pulse_south/garden_grove#w20occ336) · within “the grove giants”
+- L324 “The plaza” (the_discordant_pulse_south/garden_grove#w10occ98) · within “The plaza was a battlefield – stones shattered, shelters crushed, the walls breached in three places”
+- L324 “from the fissure” (the_discordant_pulse_south/garden_grove#w63occ19)
+- L346 “at the boundary” (the_discordant_pulse_south/garden_grove#w220occ31)
+- L346 “on the east” (the_discordant_pulse_south/garden_grove#w605occ23)
+- L350 “at the edge of sleep” (the_discordant_pulse_south/garden_grove#w220occ32)
+- L372 “behind the mountains” (the_discordant_pulse_south/garden_grove#w2506occ3) · within “the sun set behind the mountains”
+- L372 “in the outer complex” (the_discordant_pulse_south/garden_grove#w19occ44) · contains “the outer complex” (structure)
+- L394 “defending the needle” (the_discordant_pulse_south/garden_grove#w2946)
+- L408 “at the needle’s base” (the_discordant_pulse_south/garden_grove#w220occ36)
+- L432 “watch the needle” (the_discordant_pulse_south/garden_grove#w3642occ3) · contains “needle” (structure)
+- L444 “drawn across the marsh” (the_discordant_pulse_south/garden_grove#w1414occ3) · contains “the marsh” (surroundings)
+- L444 “on its slopes” (the_discordant_pulse_south/garden_grove#w605occ31)
+- L444 “with the needle on one side and the Ma'at on the other” (the_discordant_pulse_south/garden_grove#w88occ46) · contains “on one side” (spatial)
+- L452 “the highlands” (the_discordant_pulse_south/garden_grove#w20occ483) · within “the melt from the highlands”
+- L454 “the lower levels” (the_discordant_pulse_south/garden_grove#w20occ491) · within “The fissure that led to the Keeper’s chamber had poured water into the lower levels”
+- L454 “the higher ground” (the_discordant_pulse_south/garden_grove#w20occ495)
+- L460 “away from the needle” (the_discordant_pulse_south/garden_grove#w1264occ2)
+- L460 “to the fields” (the_discordant_pulse_south/garden_grove#w71occ112) · contains “fields” (terrain)
+- L462 “on the eastern wall” (the_discordant_pulse_south/garden_grove#w605occ34) · contains “eastern wall” (structure)
+- L462 “when the fields were submerged” (the_discordant_pulse_south/garden_grove#w722occ18) · contains “fields” (terrain)
+- L464 “the chamber beneath the needle” (the_discordant_pulse_south/garden_grove#w20occ513) · contains “beneath the needle” (spatial)
+- L478 “on the wall” (the_discordant_pulse_south/garden_grove#w605occ35) · contains “the wall” (structure)
+- L478 “eastern Ma'at” (the_discordant_pulse_south/garden_grove#w8015occ8)
+- L480 “needle’s base” (the_discordant_pulse_south/garden_grove#w3481occ43)
+- L504 “in the marsh” (the_discordant_pulse_south/garden_grove#w19occ71)
+- L510 “boundary” (the_discordant_pulse_south/garden_grove#w1047occ24) · within “that seemed to reach toward the boundary”
+- L528 “Stone‑Jaw had grown too old to make the walk from the outer complex” (the_discordant_pulse_south/garden_grove#w2395occ17)
+- L532 “the chamber beneath the pool” (the_discordant_pulse_south/garden_grove#w20occ600) · contains “beneath the pool” (spatial)
+- L540 “at the summit” (the_discordant_pulse_south/garden_grove#w220occ48)
+- L540 “descending into darkness” (the_discordant_pulse_south/garden_grove#w2966)
+- L540 “along the terraces” (the_discordant_pulse_south/garden_grove#w430occ3)
+- L544 “in the distance” (the_discordant_pulse_south/garden_grove#w19occ82)
+- L544 “at the summit” (the_discordant_pulse_south/garden_grove#w220occ49)
+- L544 “upper terraces” (the_discordant_pulse_south/garden_grove#w2535)
+- L544 “on the eastern tower” (the_discordant_pulse_south/garden_grove#w605occ40) · contains “the eastern tower” (structure)
+- L544 “to the marsh’s edge” (the_discordant_pulse_south/garden_grove#w71occ129) · contains “the marsh’s edge” (surroundings); “marsh’s edge” (light_atmosphere); “marsh” (light_atmosphere)
+- L562 “deeper into the mountains” (the_discordant_pulse_south/garden_grove#w847occ3)
+- L564 “The southern fields are still giving” (the_discordant_pulse_south/garden_grove#w10occ176) · contains “southern fields” (spatial)
+- L564 “the eastern ones are barren” (the_discordant_pulse_south/garden_grove#w20occ653) · contains “eastern ones” (spatial); “barren” (terrain)
+- L564 “we will need to expand west, into the hills” (the_discordant_pulse_south/garden_grove#w309occ17) · contains “into the hills” (spatial); “hills” (spatial); “west” (spatial)
+- L572 “on the wall” (the_discordant_pulse_south/garden_grove#w605occ41)
+- L576 “against the eastern tower” (the_discordant_pulse_south/garden_grove#w197occ19) · contains “the eastern tower” (structure)
+- L580 “laid Stone‑Jaw in the outer complex” (the_discordant_pulse_south/garden_grove#w3691occ2) · contains “the outer complex” (structure); “outer complex” (spatial, structure)
+- L580 “facing east” (the_discordant_pulse_south/garden_grove#w3897)
+- L592 “that had fed the city” (the_discordant_pulse_south/garden_grove#w60occ175)
+- L602 “The giants moved through the outer complex” (the_discordant_pulse_south/garden_grove#w10occ196) · contains “the outer complex” (structure)
+- L602 “through the plaza” (the_discordant_pulse_south/garden_grove#w35occ19)
+- L614 “on the eastern tower” (the_discordant_pulse_south/garden_grove#w605occ46) · contains “the eastern tower” (structure); “eastern tower” (spatial)
+- L640 “east” (the_discordant_pulse_south/garden_grove#w8963occ14)
+- L680 “emerged from the outer complex” (the_discordant_pulse_south/garden_grove#w1236occ3) · contains “the outer complex” (structure); “outer complex” (spatial)
+- L694 “in the chamber” (the_discordant_pulse_south/garden_grove#w19occ112) · contains “the chamber” (structure)
+- L694 “Deep beneath the plaza” (the_discordant_pulse_south/garden_grove#w4156) · contains “beneath the plaza” (spatial)
+- L696 “the region” (the_discordant_pulse_south/garden_grove#w20occ829)
+- L702 “up through the needle’s core” (the_discordant_pulse_south/garden_grove#w1006occ8)
+- L746 “down at the plaza” (the_discordant_pulse_south/garden_grove#w402occ3)
+- L798 “To the needle!” (the_discordant_pulse_south/garden_grove#w684occ3) · contains “To the needle” (spatial)
+- L804 “up at the needle” (the_discordant_pulse_south/garden_grove#w1006occ13)

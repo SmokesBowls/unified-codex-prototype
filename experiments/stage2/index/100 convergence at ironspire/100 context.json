@@ -1,0 +1,4351 @@
+{
+ "chapter": "worthy_opponents_north/convergence_at_ironspire",
+ "chapter_number": "100",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "d89b7aa25fa6",
+  "descriptions_sha": "22176efb235b"
+ },
+ "source": {
+  "path": "book_19_worthy_opponents_north/100_convergence_at_ironspire.md",
+  "sha256": "d5e57feea7a06a751e07c8505292fc9d5fc0770775cd0a5e429c3000c834442d"
+ },
+ "subjects": [
+  {
+   "key": "ironspire",
+   "variants": [
+    {
+     "surface": "Ironspire",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w2635"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w19662",
+     "occs": [
+      "w19662"
+     ],
+     "line": 2,
+     "text": "ironspire",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635",
+     "occs": [
+      "w2635"
+     ],
+     "line": 4,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ2",
+     "occs": [
+      "w2635occ2"
+     ],
+     "line": 9,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ3",
+     "occs": [
+      "w2635occ3"
+     ],
+     "line": 23,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ4",
+     "occs": [
+      "w2635occ4"
+     ],
+     "line": 35,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ5",
+     "occs": [
+      "w2635occ5"
+     ],
+     "line": 41,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ6",
+     "occs": [
+      "w2635occ6"
+     ],
+     "line": 43,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ7",
+     "occs": [
+      "w2635occ7"
+     ],
+     "line": 57,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ8",
+     "occs": [
+      "w2635occ8"
+     ],
+     "line": 135,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ9",
+     "occs": [
+      "w2635occ9"
+     ],
+     "line": 165,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ10",
+     "occs": [
+      "w2635occ10"
+     ],
+     "line": 173,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ11",
+     "occs": [
+      "w2635occ11"
+     ],
+     "line": 179,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ12",
+     "occs": [
+      "w2635occ12"
+     ],
+     "line": 183,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w19662occ2",
+     "occs": [
+      "w19662occ2"
+     ],
+     "line": 185,
+     "text": "ironspire",
+     "pass1": "missing",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     7
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     23,
+     23
+    ],
+    [
+     35,
+     35
+    ],
+    [
+     41,
+     41
+    ],
+    [
+     43,
+     43
+    ],
+    [
+     57,
+     57
+    ],
+    [
+     135,
+     135
+    ],
+    [
+     165,
+     165
+    ],
+    [
+     173,
+     173
+    ],
+    [
+     179,
+     179
+    ],
+    [
+     183,
+     185
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    9,
+    23,
+    35,
+    41,
+    43,
+    57,
+    135,
+    165,
+    173,
+    177,
+    179,
+    183,
+    185
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 165,
+     "words": "illuminated a city transforming",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w9927",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 165,
+     "words": "The Grand Spire pulsed with steady light",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ51",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 177,
+     "words": "The sun climbed higher, its light reflecting off the Grand Spire",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ54",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 179,
+     "words": "Somewhere in the void between worlds",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1832",
+     "place": "Ironspire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 19,
+     "kind": "other",
+     "words": "chapter 100-convergence at ironspire",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 41,
+     "kind": "other",
+     "words": "~~~Chapter 41: Convergence at Ironspire~~~~",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 9,
+     "kind": "place",
+     "words": "Ironspire rose before them like a dagger thrust into the heart of the world",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 23,
+     "kind": "adjective",
+     "words": "Ulric Ironspire's daughter",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 35,
+     "kind": "other",
+     "words": "corruption beneath Ironspire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 41,
+     "kind": "other",
+     "words": "predated Ironspire itself",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 43,
+     "kind": "other",
+     "words": "from beneath Ironspire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 57,
+     "kind": "other",
+     "words": "woven into Ironspire's very foundations",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 135,
+     "kind": "other",
+     "words": "stretched beyond Ironspire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 165,
+     "kind": "place",
+     "words": "As dawn broke over Ironspire, it illuminated a city transforming",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 173,
+     "kind": "other",
+     "words": "healed Ironspire's divisions",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 179,
+     "kind": "other",
+     "words": "beacon Ironspire had become",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 183,
+     "kind": "other",
+     "words": "The convergence at Ironspire had ended",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 185,
+     "kind": "other",
+     "words": "end of chapter 100-convergence at ironspire",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.3,
+    "truncated": false,
+    "prompt_tokens": 1912,
+    "generated_tokens": 307,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | other\no3 | place\no4 | adjective\no5 | other\no6 | other\no7 | other\no8 | other\no9 | other\no10 | place\no11 | other\no12 | other\no13 | other\no14 | other\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n19 | other | chapter 100-convergence at ironspire\n41 | other | ~~~Chapter 41: Convergence at Ironspire~~~~\n9 | place | Ironspire rose before them like a dagger thrust into the heart of the world\n23 | adjective | Ulric Ironspire's daughter\n35 | other | corruption beneath Ironspire\n41 | other | predated Ironspire itself\n43 | other | from beneath Ironspire\n57 | other | woven into Ironspire's very foundations\n135 | other | stretched beyond Ironspire\n165 | place | As dawn broke over Ironspire, it illuminated a city transforming\n173 | other | healed Ironspire's divisions\n179 | other | beacon Ironspire had become\n183 | other | The convergence at Ironspire had ended\n185 | other | end of chapter 100-convergence at ironspire"
+  },
+  {
+   "key": "city",
+   "variants": [
+    {
+     "surface": "The city",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10"
+    },
+    {
+     "surface": "the city",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ8"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632",
+     "occs": [
+      "w2632"
+     ],
+     "line": 9,
+     "text": "city",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ2",
+     "occs": [
+      "w2632occ2"
+     ],
+     "line": 9,
+     "text": "city",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ3",
+     "occs": [
+      "w2632occ3"
+     ],
+     "line": 11,
+     "text": "city",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ4",
+     "occs": [
+      "w2632occ4"
+     ],
+     "line": 13,
+     "text": "city",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ5",
+     "occs": [
+      "w2632occ5"
+     ],
+     "line": 33,
+     "text": "city",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ6",
+     "occs": [
+      "w2632occ6"
+     ],
+     "line": 35,
+     "text": "city",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ7",
+     "occs": [
+      "w2632occ7"
+     ],
+     "line": 55,
+     "text": "city",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ8",
+     "occs": [
+      "w2632occ8"
+     ],
+     "line": 57,
+     "text": "city",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ9",
+     "occs": [
+      "w2632occ9"
+     ],
+     "line": 111,
+     "text": "city",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ10",
+     "occs": [
+      "w2632occ10"
+     ],
+     "line": 115,
+     "text": "city",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ11",
+     "occs": [
+      "w2632occ11"
+     ],
+     "line": 149,
+     "text": "city",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ12",
+     "occs": [
+      "w2632occ12"
+     ],
+     "line": 165,
+     "text": "city",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ],
+    [
+     11,
+     11
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     35,
+     35
+    ],
+    [
+     55,
+     55
+    ],
+    [
+     57,
+     57
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     115,
+     115
+    ],
+    [
+     149,
+     149
+    ],
+    [
+     165,
+     165
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The city",
+     "status": "described",
+     "facts": 10
+    },
+    {
+     "surface": "the city",
+     "status": "described",
+     "facts": 13
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9,
+    11,
+    13,
+    33,
+    35,
+    55,
+    57,
+    111,
+    115,
+    149,
+    165
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 9,
+     "words": "Ironspire rose before them like a dagger thrust into the heart of the world",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ2",
+     "place": "the city",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "The city had changed since their last visit",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10",
+     "place": "the city",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "the rigid order that once defined it now showed cracks",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ4",
+     "place": "the city",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "as if the foundations themselves were shifting",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w52",
+     "place": "the city",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "Smoke still rose from the industrial quarters",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w11687",
+     "place": "the city",
+     "verdict": "no"
+    },
+    {
+     "line": 9,
+     "words": "the patterns were erratic, uncertain",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ7",
+     "place": "the city",
+     "verdict": "no"
+    },
+    {
+     "line": 9,
+     "words": "The Grand Spire at the city's heart",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ2",
+     "place": "the city",
+     "verdict": "no"
+    },
+    {
+     "line": 9,
+     "words": "its light flickering between colors that didn't exist in nature",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w265",
+     "place": "the city",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "stellar energy flickering beneath his skin",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w3071",
+     "place": "the city",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "The essences they carried—five fragments of cosmic power—resonated with increasing intensity",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ4",
+     "place": "The city",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "in response to the Spire's emanations",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w19occ2",
+     "place": "the city",
+     "verdict": "no"
+    },
+    {
+     "line": 111,
+     "words": "The corruption beneath the city",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ30",
+     "place": "the city",
+     "verdict": "no"
+    },
+    {
+     "line": 149,
+     "words": "the transformed Spire",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ131",
+     "place": "the city",
+     "verdict": "no"
+    },
+    {
+     "line": 149,
+     "words": "the city's grandest structures",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ132",
+     "place": "the city",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 9,
+     "kind": "appearance",
+     "words": "Ironspire rose before them like a dagger thrust into the heart of the world",
+     "occ": [
+      "w2635occ2",
+      "w422",
+      "w326",
+      "w147",
+      "w32",
+      "w27",
+      "w11916",
+      "w6867",
+      "w65",
+      "w20occ2",
+      "w1922",
+      "w38occ3",
+      "w20occ3",
+      "w510"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2635occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 9,
+     "kind": "surroundings",
+     "words": "The city had changed since their last visit—the rigid order that once defined it now showed cracks, as if the foundations themselves were shifting",
+     "occ": [
+      "w10",
+      "w2632",
+      "w98",
+      "w99",
+      "w140",
+      "w48",
+      "w1234",
+      "w7535",
+      "p9",
+      "w20occ4",
+      "w5155",
+      "w3229",
+      "w60",
+      "w351",
+      "w4344",
+      "w281",
+      "w362",
+      "w5518",
+      "w629",
+      "p26occ3",
+      "w52",
+      "w75",
+      "w20occ5",
+      "w2611",
+      "w705",
+      "w365",
+      "w173"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10",
+     "in_pass2": true
+    },
+    {
+     "line": 9,
+     "kind": "surroundings",
+     "words": "Smoke still rose from the industrial quarters, but the patterns were erratic, uncertain",
+     "occ": [
+      "w11687",
+      "w428",
+      "w422occ2",
+      "w63",
+      "w20occ6",
+      "w15678",
+      "w8584",
+      "p26occ4",
+      "w55",
+      "w20occ7",
+      "w97",
+      "w365occ2",
+      "w11519",
+      "p26occ5",
+      "w2420"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w11687",
+     "in_pass2": true
+    },
+    {
+     "line": 9,
+     "kind": "surroundings",
+     "words": "The Grand Spire at the city's heart pulsed with unstable energy, its light flickering between colors that didn't exist in nature",
+     "occ": [
+      "w10occ2",
+      "w4896",
+      "w11128",
+      "w220occ3",
+      "w20occ8",
+      "w2632occ2",
+      "p117",
+      "w1922occ2",
+      "w2167",
+      "w88",
+      "w4425",
+      "w375",
+      "p26occ6",
+      "w265",
+      "w1136",
+      "w3548",
+      "w22",
+      "w1382",
+      "w60occ2",
+      "w695",
+      "p395",
+      "w660",
+      "w19",
+      "w922"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 11,
+     "kind": "surroundings",
+     "words": "The essences they carried—five fragments of cosmic power—resonated with increasing intensity as they approached the city gates",
+     "occ": [
+      "w10occ4",
+      "w19063",
+      "w139",
+      "w331",
+      "p9occ2",
+      "w1670",
+      "w1950",
+      "w38occ5",
+      "w58",
+      "w2566",
+      "p9occ3",
+      "w1070",
+      "w88occ2",
+      "w2292",
+      "w1657",
+      "w52occ2",
+      "w139occ2",
+      "w1579",
+      "w20occ10",
+      "w2632occ3",
+      "w8396"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 13,
+     "kind": "surroundings",
+     "words": "The corruption we cleansed from beneath the city... it's different now. Not gone, but changed. Evolving.",
+     "occ": [
+      "w10occ5",
+      "w5265",
+      "w309",
+      "w11960",
+      "w63occ2",
+      "w341occ2",
+      "w20occ11",
+      "w2632occ4",
+      "p123",
+      "p123occ2",
+      "p123occ3",
+      "w281occ2",
+      "p117occ3",
+      "w390",
+      "w362occ2",
+      "p123occ4",
+      "w1028",
+      "w4321",
+      "p106occ2",
+      "w55occ2",
+      "w99occ2",
+      "p123occ5",
+      "w19663",
+      "p123occ6"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 33,
+     "kind": "surroundings",
+     "words": "The inner city was in chaos. Not the chaos of destruction, but of transformation.",
+     "occ": [
+      "w10occ9",
+      "w5954",
+      "w2632occ5",
+      "w69",
+      "w19occ3",
+      "w67",
+      "p7occ23",
+      "w1028occ2",
+      "w20occ25",
+      "w67occ2",
+      "w38occ8",
+      "w553",
+      "p26occ25",
+      "w55occ3",
+      "w38occ9",
+      "w335",
+      "p7occ24"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 35,
+     "kind": "surroundings",
+     "words": "The city fractures",
+     "occ": [
+      "w10occ10",
+      "w2632occ6",
+      "w4814"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ10",
+     "in_pass2": false
+    },
+    {
+     "line": 55,
+     "kind": "surroundings",
+     "words": "The city tears itself apart while you exchange pleasantries.",
+     "occ": [
+      "w10occ15",
+      "w2632occ7",
+      "w6463",
+      "w271occ3",
+      "w1022",
+      "w312occ3",
+      "w1279occ7",
+      "w2291",
+      "w19680",
+      "p123occ16"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ15",
+     "in_pass2": false
+    },
+    {
+     "line": 57,
+     "kind": "surroundings",
+     "words": "The city tears itself apart because you built it on lies",
+     "occ": [
+      "w10occ16",
+      "w2632occ8",
+      "w6463occ2",
+      "w271occ4",
+      "w1022occ2",
+      "w1686",
+      "w1279occ8",
+      "w772",
+      "w281occ5",
+      "w605occ2",
+      "w3889"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ16",
+     "in_pass2": false
+    },
+    {
+     "line": 111,
+     "kind": "surroundings",
+     "words": "The corruption beneath the city",
+     "occ": [
+      "w10occ30",
+      "w5265occ7",
+      "w341occ5",
+      "w20occ87",
+      "w2632occ9"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ30",
+     "in_pass2": true
+    },
+    {
+     "line": 115,
+     "kind": "surroundings",
+     "words": "Your city will need to evacuate the lower levels. The transformation will be... intense.",
+     "occ": [
+      "w3882occ2",
+      "w2632occ10",
+      "w872occ3",
+      "w537occ3",
+      "w71occ18",
+      "w7826",
+      "w20occ91",
+      "w194",
+      "w4055",
+      "p123occ44",
+      "w10occ31",
+      "w335occ3",
+      "w872occ4",
+      "w368occ3",
+      "p123occ45",
+      "p123occ46",
+      "p123occ47",
+      "w5236",
+      "p123occ48"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w3882occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 149,
+     "kind": "surroundings",
+     "words": "their massive forms dwarfing even the city's grandest structures",
+     "occ": [
+      "w48occ21",
+      "w420",
+      "w456occ3",
+      "w11581",
+      "w413occ2",
+      "w20occ132",
+      "w2632occ11",
+      "p117occ27",
+      "w19701",
+      "w779"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w48occ21",
+     "in_pass2": true
+    },
+    {
+     "line": 165,
+     "kind": "surroundings",
+     "words": "As dawn broke over Ironspire, it illuminated a city transforming. Not through conquest or collapse, but through understanding.",
+     "occ": [
+      "w764occ5",
+      "w1674",
+      "w5404",
+      "w490occ2",
+      "w2635occ9",
+      "p26occ118",
+      "w281occ16",
+      "w9927",
+      "w27occ28",
+      "w2632occ12",
+      "w1968",
+      "p7occ140",
+      "w1028occ7",
+      "w35occ6",
+      "w3270",
+      "w386occ2",
+      "w2479",
+      "p26occ119",
+      "w55occ16",
+      "w35occ7",
+      "w638",
+      "p7occ141"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w764occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 10.0,
+    "truncated": false,
+    "prompt_tokens": 1834,
+    "generated_tokens": 455,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\n9 | appearance | Ironspire rose before them like a dagger thrust into the heart of the world\n9 | surroundings | The city had changed since their last visit—the rigid order that once defined it now showed cracks, as if the foundations themselves were shifting\n9 | surroundings | Smoke still rose from the industrial quarters, but the patterns were erratic, uncertain\n9 | surroundings | The Grand Spire at the city's heart pulsed with unstable energy, its light flickering between colors that didn't exist in nature\n11 | surroundings | The essences they carried—five fragments of cosmic power—resonated with increasing intensity as they approached the city gates\n13 | surroundings | The corruption we cleansed from beneath the city... it's different now. Not gone, but changed. Evolving.\n33 | surroundings | The inner city was in chaos. Not the chaos of destruction, but of transformation.\n35 | surroundings | The city fractures\n55 | surroundings | The city tears itself apart while you exchange pleasantries.\n57 | surroundings | The city tears itself apart because you built it on lies\n111 | surroundings | The corruption beneath the city\n115 | surroundings | Your city will need to evacuate the lower levels. The transformation will be... intense.\n149 | surroundings | their massive forms dwarfing even the city's grandest structures\n165 | surroundings | As dawn broke over Ironspire, it illuminated a city transforming. Not through conquest or collapse, but through understanding."
+  },
+  {
+   "key": "grand spire",
+   "variants": [
+    {
+     "surface": "The Grand Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10occ2"
+    },
+    {
+     "surface": "the Grand Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ57"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4896",
+     "occs": [
+      "w4896",
+      "w11128"
+     ],
+     "line": 9,
+     "text": "Grand Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4896occ2",
+     "occs": [
+      "w4896occ2",
+      "w11128occ3"
+     ],
+     "line": 71,
+     "text": "Grand Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4896occ3",
+     "occs": [
+      "w4896occ3",
+      "w11128occ4"
+     ],
+     "line": 109,
+     "text": "Grand Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4896occ5",
+     "occs": [
+      "w4896occ5",
+      "w11128occ6"
+     ],
+     "line": 123,
+     "text": "Grand Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4896occ6",
+     "occs": [
+      "w4896occ6",
+      "w11128occ7"
+     ],
+     "line": 127,
+     "text": "Grand Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4896occ7",
+     "occs": [
+      "w4896occ7",
+      "w11128occ8"
+     ],
+     "line": 139,
+     "text": "Grand Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4896occ8",
+     "occs": [
+      "w4896occ8",
+      "w11128occ9"
+     ],
+     "line": 145,
+     "text": "Grand Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4896occ9",
+     "occs": [
+      "w4896occ9",
+      "w11128occ11"
+     ],
+     "line": 165,
+     "text": "Grand Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4896occ10",
+     "occs": [
+      "w4896occ10",
+      "w11128occ12"
+     ],
+     "line": 177,
+     "text": "Grand Spire",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     123,
+     123
+    ],
+    [
+     127,
+     127
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     145,
+     145
+    ],
+    [
+     165,
+     165
+    ],
+    [
+     177,
+     177
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Grand Spire",
+     "status": "described",
+     "facts": 10
+    },
+    {
+     "surface": "the Grand Spire",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9,
+    71,
+    109,
+    123,
+    127,
+    139,
+    145,
+    165,
+    177
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 9,
+     "words": "like a dagger thrust into the heart of the world",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w32",
+     "place": "The Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "The Grand Spire",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ2",
+     "place": "The Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "its light flickering between colors that didn't exist in nature",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w265",
+     "place": "The Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "at the city's heart",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w220occ3",
+     "place": "The Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "unstable energy",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4425",
+     "place": "The Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 145,
+     "words": "The Grand Spire",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ46",
+     "place": "The Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 145,
+     "words": "no longer a monument to corrupted power but a beacon of unified purpose",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w828occ2",
+     "place": "The Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 145,
+     "words": "Its light reached across dimensions",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1403",
+     "place": "The Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 165,
+     "words": "The Grand Spire pulsed with steady light",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ51",
+     "place": "The Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 165,
+     "words": "As dawn broke over Ironspire",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w764occ5",
+     "place": "The Grand Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 71,
+     "words": "the Grand Spire",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ57",
+     "place": "the Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "chaotic pulsing",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1911",
+     "place": "the Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 123,
+     "words": "the Grand Spire's foundation",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ97",
+     "place": "the Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 127,
+     "words": "the entire structure",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ104",
+     "place": "the Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 127,
+     "words": "chaotic pulsing stabilized, synchronized, became something greater",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1911occ2",
+     "place": "the Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 127,
+     "words": "Light erupted from its apex",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w6849",
+     "place": "the Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 139,
+     "words": "the Grand Spire itself",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ117",
+     "place": "the Grand Spire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 9,
+     "kind": "place",
+     "words": "The Grand Spire at the city's heart",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 71,
+     "kind": "place",
+     "words": "the Grand Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "place",
+     "words": "The Grand Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 123,
+     "kind": "place",
+     "words": "the Grand Spire's foundation",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 127,
+     "kind": "place",
+     "words": "the entire structure",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 139,
+     "kind": "place",
+     "words": "the Grand Spire itself",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 145,
+     "kind": "place",
+     "words": "The Grand Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 165,
+     "kind": "place",
+     "words": "The Grand Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 177,
+     "kind": "place",
+     "words": "the Grand Spire",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.7,
+    "truncated": false,
+    "prompt_tokens": 1640,
+    "generated_tokens": 241,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | no\nf11 | yes\nf12 | yes\nf13 | yes\nf14 | yes\nf15 | yes\nf16 | yes\nf17 | yes\n9 | place | The Grand Spire at the city's heart\n71 | place | the Grand Spire\n109 | place | The Grand Spire\n123 | place | the Grand Spire's foundation\n127 | place | the entire structure\n139 | place | the Grand Spire itself\n145 | place | The Grand Spire\n165 | place | The Grand Spire\n177 | place | the Grand Spire"
+  },
+  {
+   "key": "city gates",
+   "variants": [
+    {
+     "surface": "the city gates",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2632occ3",
+     "occs": [
+      "w2632occ3",
+      "w8396"
+     ],
+     "line": 11,
+     "text": "city gates",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     11,
+     11
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the city gates",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    11
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 11,
+     "words": "stellar energy flickering beneath his skin",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w3071",
+     "place": "the city gates",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "Spire's emanations",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w11128occ2",
+     "place": "the city gates",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "as they approached the city gates",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w52occ2",
+     "place": "the city gates",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 11,
+     "kind": "surroundings",
+     "words": "The Circle of Progress",
+     "occ": [
+      "w10occ3",
+      "w12499",
+      "w38occ4",
+      "w8517"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 672,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\n11 | surroundings | The Circle of Progress"
+  },
+  {
+   "key": "corruption",
+   "variants": [
+    {
+     "surface": "The corruption",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10occ30"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w5265",
+     "occs": [
+      "w5265"
+     ],
+     "line": 13,
+     "text": "corruption",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w5265occ2",
+     "occs": [
+      "w5265occ2"
+     ],
+     "line": 35,
+     "text": "corruption",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w5265occ3",
+     "occs": [
+      "w5265occ3"
+     ],
+     "line": 37,
+     "text": "corruption",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w5265occ4",
+     "occs": [
+      "w5265occ4"
+     ],
+     "line": 59,
+     "text": "corruption",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w5265occ5",
+     "occs": [
+      "w5265occ5"
+     ],
+     "line": 75,
+     "text": "corruption",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w5265occ6",
+     "occs": [
+      "w5265occ6"
+     ],
+     "line": 89,
+     "text": "corruption",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w5265occ7",
+     "occs": [
+      "w5265occ7"
+     ],
+     "line": 111,
+     "text": "corruption",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w5265occ8",
+     "occs": [
+      "w5265occ8"
+     ],
+     "line": 123,
+     "text": "corruption",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     13,
+     13
+    ],
+    [
+     35,
+     39
+    ],
+    [
+     59,
+     59
+    ],
+    [
+     75,
+     75
+    ],
+    [
+     89,
+     89
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     123,
+     123
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "voice of air",
+   "variants": [
+    {
+     "surface": "The Voice of Air",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10occ34"
+    },
+    {
+     "surface": "Voice of Air",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w8690occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w8690",
+     "occs": [
+      "w8690",
+      "w38occ6",
+      "w6845"
+     ],
+     "line": 15,
+     "text": "Voice of Air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w8690occ2",
+     "occs": [
+      "w8690occ2",
+      "w38occ20",
+      "w6845occ2"
+     ],
+     "line": 71,
+     "text": "Voice of Air",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w8690occ3",
+     "occs": [
+      "w8690occ3",
+      "w38occ34",
+      "w6845occ3"
+     ],
+     "line": 125,
+     "text": "Voice of Air",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     15,
+     15
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     125,
+     125
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "buildings",
+   "variants": [
+    {
+     "surface": "buildings",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w9890"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w9890",
+     "occs": [
+      "w9890"
+     ],
+     "line": 23,
+     "text": "buildings",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     23,
+     23
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "buildings",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    23
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 23,
+     "words": "buildings",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w9890",
+     "place": "buildings",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 23,
+     "kind": "surroundings",
+     "words": "shadows between buildings",
+     "occ": [
+      "w2068",
+      "w22occ2",
+      "w9890"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2068",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 672,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n23 | surroundings | shadows between buildings"
+  },
+  {
+   "key": "palace",
+   "variants": [
+    {
+     "surface": "the palace",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ31"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w17335",
+     "occs": [
+      "w17335"
+     ],
+     "line": 41,
+     "text": "palace",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the palace",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    41
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 646,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the palace"
+  },
+  {
+   "key": "guild halls",
+   "variants": [
+    {
+     "surface": "the guild halls",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ32"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w16196",
+     "occs": [
+      "w16196",
+      "w2723"
+     ],
+     "line": 41,
+     "text": "guild halls",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the guild halls",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    41
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 651,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the guild halls"
+  },
+  {
+   "key": "neutral ground",
+   "variants": [
+    {
+     "surface": "a neutral ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w27occ7"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w5282",
+     "occs": [
+      "w5282",
+      "w196"
+     ],
+     "line": 41,
+     "text": "neutral ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a neutral ground",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    41
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 41,
+     "words": "an ancient amphitheater",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1138",
+     "place": "a neutral ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 41,
+     "words": "Stone seats rose in concentric circles",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395",
+     "place": "a neutral ground",
+     "verdict": "no"
+    },
+    {
+     "line": 41,
+     "words": "around a central platform",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w267",
+     "place": "a neutral ground",
+     "verdict": "no"
+    },
+    {
+     "line": 41,
+     "words": "a central platform",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w27occ8",
+     "place": "a neutral ground",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 41,
+     "kind": "appearance",
+     "words": "an ancient amphitheater",
+     "occ": [
+      "w1138",
+      "w821",
+      "w16006"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1138",
+     "in_pass2": true
+    },
+    {
+     "line": 41,
+     "kind": "surroundings",
+     "words": "Stone seats rose in concentric circles",
+     "occ": [
+      "w2395",
+      "w17521",
+      "w422occ3",
+      "w19occ5",
+      "w1257",
+      "w1258"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395",
+     "in_pass2": true
+    },
+    {
+     "line": 41,
+     "kind": "spatial",
+     "words": "around a central platform",
+     "occ": [
+      "w267",
+      "w27occ8",
+      "w2636",
+      "w2842"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w267",
+     "in_pass2": true
+    },
+    {
+     "line": 41,
+     "kind": "spatial",
+     "words": "a central platform",
+     "occ": [
+      "w27occ8",
+      "w2636",
+      "w2842"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w27occ8",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n41 | appearance | an ancient amphitheater\n41 | surroundings | Stone seats rose in concentric circles\n41 | spatial | around a central platform\n41 | spatial | a central platform"
+  },
+  {
+   "key": "ancient amphitheater",
+   "variants": [
+    {
+     "surface": "an ancient amphitheater",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w1138"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w821",
+     "occs": [
+      "w821",
+      "w16006"
+     ],
+     "line": 41,
+     "text": "ancient amphitheater",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "an ancient amphitheater",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    41
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 41,
+     "words": "Stone seats rose in concentric circles around a central platform",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395",
+     "place": "an ancient amphitheater",
+     "verdict": "yes"
+    },
+    {
+     "line": 41,
+     "words": "concentric circles",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1257",
+     "place": "an ancient amphitheater",
+     "verdict": "yes"
+    },
+    {
+     "line": 41,
+     "words": "central platform",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2636",
+     "place": "an ancient amphitheater",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 41,
+     "kind": "surroundings",
+     "words": "Stone seats rose in concentric circles around a central platform",
+     "occ": [
+      "w2395",
+      "w17521",
+      "w422occ3",
+      "w19occ5",
+      "w1257",
+      "w1258",
+      "w267",
+      "w27occ8",
+      "w2636",
+      "w2842"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 698,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n41 | surroundings | Stone seats rose in concentric circles around a central platform"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "Stone",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w2395occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395",
+     "occs": [
+      "w2395"
+     ],
+     "line": 41,
+     "text": "Stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395occ2",
+     "occs": [
+      "w2395occ2"
+     ],
+     "line": 71,
+     "text": "Stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 123,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395occ3",
+     "occs": [
+      "w2395occ3"
+     ],
+     "line": 125,
+     "text": "Stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395occ4",
+     "occs": [
+      "w2395occ4"
+     ],
+     "line": 141,
+     "text": "Stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395occ5",
+     "occs": [
+      "w2395occ5"
+     ],
+     "line": 147,
+     "text": "Stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 153,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 159,
+     "text": "stone",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     123,
+     123
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     141,
+     141
+    ],
+    [
+     147,
+     147
+    ],
+    [
+     153,
+     153
+    ],
+    [
+     157,
+     161
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "amphitheater",
+   "variants": [
+    {
+     "surface": "the amphitheater",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ64"
+    },
+    {
+     "surface": "The amphitheater",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10occ41"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w16006",
+     "occs": [
+      "w16006"
+     ],
+     "line": 41,
+     "text": "amphitheater",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w16006occ2",
+     "occs": [
+      "w16006occ2"
+     ],
+     "line": 55,
+     "text": "amphitheater",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w16006occ3",
+     "occs": [
+      "w16006occ3"
+     ],
+     "line": 63,
+     "text": "amphitheater",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w16006occ4",
+     "occs": [
+      "w16006occ4"
+     ],
+     "line": 83,
+     "text": "amphitheater",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w16006occ5",
+     "occs": [
+      "w16006occ5"
+     ],
+     "line": 97,
+     "text": "amphitheater",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w16006occ6",
+     "occs": [
+      "w16006occ6"
+     ],
+     "line": 135,
+     "text": "amphitheater",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w16006occ7",
+     "occs": [
+      "w16006occ7"
+     ],
+     "line": 143,
+     "text": "amphitheater",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ],
+    [
+     55,
+     55
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     83,
+     83
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     135,
+     135
+    ],
+    [
+     143,
+     143
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the amphitheater",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "The amphitheater",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    41,
+    55,
+    63,
+    83,
+    97,
+    135,
+    143
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 83,
+     "words": "the amphitheater's entrances",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ64",
+     "place": "the amphitheater",
+     "verdict": "yes"
+    },
+    {
+     "line": 83,
+     "words": "figures in armor that absorbed light",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w6892",
+     "place": "the amphitheater",
+     "verdict": "no"
+    },
+    {
+     "line": 97,
+     "words": "the amphitheater",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ72",
+     "place": "the amphitheater",
+     "verdict": "yes"
+    },
+    {
+     "line": 143,
+     "words": "the gathered crowd",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ124",
+     "place": "the amphitheater",
+     "verdict": "no"
+    },
+    {
+     "line": 135,
+     "words": "mandala",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w17804",
+     "place": "The amphitheater",
+     "verdict": "no"
+    },
+    {
+     "line": 135,
+     "words": "beyond Ironspire",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w378",
+     "place": "The amphitheater",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 41,
+     "kind": "appearance",
+     "words": "an ancient amphitheater",
+     "occ": [
+      "w1138",
+      "w821",
+      "w16006"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1138",
+     "in_pass2": false
+    },
+    {
+     "line": 41,
+     "kind": "surroundings",
+     "words": "Stone seats rose in concentric circles around a central platform",
+     "occ": [
+      "w2395",
+      "w17521",
+      "w422occ3",
+      "w19occ5",
+      "w1257",
+      "w1258",
+      "w267",
+      "w27occ8",
+      "w2636",
+      "w2842"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395",
+     "in_pass2": false
+    },
+    {
+     "line": 55,
+     "kind": "surroundings",
+     "words": "He stood on a raised platform",
+     "occ": [
+      "w3138occ2",
+      "w464occ2",
+      "w605",
+      "w27occ10",
+      "w2304",
+      "w2842occ2"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w3138occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 83,
+     "kind": "surroundings",
+     "words": "Through the amphitheater's entrances",
+     "occ": [
+      "w1117",
+      "w20occ64",
+      "w16006occ4",
+      "p117occ15",
+      "w10243"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1117",
+     "in_pass2": true
+    },
+    {
+     "line": 97,
+     "kind": "surroundings",
+     "words": "across the amphitheater",
+     "occ": [
+      "w84",
+      "w20occ72",
+      "w16006occ5"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w84",
+     "in_pass2": true
+    },
+    {
+     "line": 143,
+     "kind": "surroundings",
+     "words": "In the amphitheater, transformations cascaded through the gathered crowd",
+     "occ": [
+      "w379occ2",
+      "w20occ123",
+      "w16006occ7",
+      "p26occ101",
+      "w6133",
+      "w2138",
+      "w35occ5",
+      "w20occ124",
+      "w866occ2",
+      "w8376occ2"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w379occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 63,
+     "kind": "figurative",
+     "words": "The amphitheater erupted into arguments",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 135,
+     "kind": "figurative",
+     "words": "The amphitheater became a mandala of power",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.2,
+    "truncated": false,
+    "prompt_tokens": 1257,
+    "generated_tokens": 183,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | place\no5 | place\no6 | figurative\no7 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\n41 | appearance | an ancient amphitheater\n41 | surroundings | Stone seats rose in concentric circles around a central platform\n55 | surroundings | He stood on a raised platform\n63 | figurative | The amphitheater erupted into arguments\n83 | surroundings | Through the amphitheater's entrances\n97 | surroundings | across the amphitheater\n135 | figurative | The amphitheater became a mandala of power\n143 | surroundings | In the amphitheater, transformations cascaded through the gathered crowd"
+  },
+  {
+   "key": "silver flame section",
+   "variants": [
+    {
+     "surface": "the Silver Flame section",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ47"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w13011occ2",
+     "occs": [
+      "w13011occ2",
+      "w5263occ2",
+      "w4200"
+     ],
+     "line": 57,
+     "text": "Silver Flame section",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     57,
+     57
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Silver Flame section",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    57
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 57,
+     "kind": "place",
+     "words": "the Silver Flame section",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 665,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n57 | place | the Silver Flame section"
+  },
+  {
+   "key": "veins of green",
+   "variants": [
+    {
+     "surface": "Veins of Green",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w19064"
+    },
+    {
+     "surface": "The Veins of Green",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10occ35"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w19064",
+     "occs": [
+      "w19064",
+      "w38occ21",
+      "w2149"
+     ],
+     "line": 71,
+     "text": "Veins of Green",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w19064occ2",
+     "occs": [
+      "w19064occ2",
+      "w38occ35",
+      "w2149occ2"
+     ],
+     "line": 125,
+     "text": "Veins of Green",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ],
+    [
+     125,
+     125
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "heart of flame",
+   "variants": [
+    {
+     "surface": "Heart of Flame",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w11917"
+    },
+    {
+     "surface": "The Heart of Flame",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10occ36"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w11917",
+     "occs": [
+      "w11917",
+      "w38occ22",
+      "w5263occ3"
+     ],
+     "line": 71,
+     "text": "Heart of Flame",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w11917occ2",
+     "occs": [
+      "w11917occ2",
+      "w38occ36",
+      "w5263occ5"
+     ],
+     "line": 125,
+     "text": "Heart of Flame",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ],
+    [
+     125,
+     125
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "bones of stone",
+   "variants": [
+    {
+     "surface": "Bones of Stone",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w5218"
+    },
+    {
+     "surface": "The Bones of Stone",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10occ37"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w5218",
+     "occs": [
+      "w5218",
+      "w38occ23",
+      "w2395occ2"
+     ],
+     "line": 71,
+     "text": "Bones of Stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w5218occ2",
+     "occs": [
+      "w5218occ2",
+      "w38occ37",
+      "w2395occ3"
+     ],
+     "line": 125,
+     "text": "Bones of Stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ],
+    [
+     125,
+     125
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "breath of the deep",
+   "variants": [
+    {
+     "surface": "Breath of the Deep",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w6874"
+    },
+    {
+     "surface": "the Breath of the Deep",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ99"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w6874",
+     "occs": [
+      "w6874",
+      "w38occ24",
+      "w20occ56",
+      "w4156"
+     ],
+     "line": 71,
+     "text": "Breath of the Deep",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w6874occ2",
+     "occs": [
+      "w6874occ2",
+      "w38occ38",
+      "w20occ100",
+      "w4156occ2"
+     ],
+     "line": 125,
+     "text": "Breath of the Deep",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ],
+    [
+     125,
+     125
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "center circle",
+   "variants": [
+    {
+     "surface": "the center circle",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ59"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2070occ2",
+     "occs": [
+      "w2070occ2",
+      "w5052"
+     ],
+     "line": 75,
+     "text": "center circle",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     75,
+     75
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the center circle",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    75
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 75,
+     "kind": "place",
+     "words": "the center circle",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 664,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n75 | place | the center circle"
+  },
+  {
+   "key": "sundering",
+   "variants": [
+    {
+     "surface": "The Sundering",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10occ22"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w3810",
+     "occs": [
+      "w3810"
+     ],
+     "line": 75,
+     "text": "Sundering",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w3810occ2",
+     "occs": [
+      "w3810occ2"
+     ],
+     "line": 139,
+     "text": "Sundering",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w3810occ3",
+     "occs": [
+      "w3810occ3"
+     ],
+     "line": 151,
+     "text": "Sundering",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     75,
+     75
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     149,
+     153
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ground",
+   "variants": [
+    {
+     "surface": "the ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ62"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w196",
+     "occs": [
+      "w196"
+     ],
+     "line": 41,
+     "text": "ground",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w196occ2",
+     "occs": [
+      "w196occ2"
+     ],
+     "line": 83,
+     "text": "ground",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w196occ3",
+     "occs": [
+      "w196occ3"
+     ],
+     "line": 123,
+     "text": "ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ],
+    [
+     83,
+     83
+    ],
+    [
+     123,
+     123
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ground",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    41,
+    83,
+    123
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 83,
+     "words": "the ground trembled",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ62",
+     "place": "the ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 83,
+     "words": "Through the amphitheater's entrances",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1117",
+     "place": "the ground",
+     "verdict": "no"
+    },
+    {
+     "line": 123,
+     "words": "the stone began to crack",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ95",
+     "place": "the ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 123,
+     "words": "seeking the Grand Spire's foundation",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4815",
+     "place": "the ground",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 41,
+     "kind": "surroundings",
+     "words": "a neutral ground—an ancient amphitheater",
+     "occ": [
+      "w27occ7",
+      "w5282",
+      "w196",
+      "p9occ6",
+      "w1138",
+      "w821",
+      "w16006"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w27occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 41,
+     "kind": "surroundings",
+     "words": "Stone seats rose in concentric circles around a central platform",
+     "occ": [
+      "w2395",
+      "w17521",
+      "w422occ3",
+      "w19occ5",
+      "w1257",
+      "w1258",
+      "w267",
+      "w27occ8",
+      "w2636",
+      "w2842"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395",
+     "in_pass2": false
+    },
+    {
+     "line": 83,
+     "kind": "surroundings",
+     "words": "Through the amphitheater's entrances",
+     "occ": [
+      "w1117",
+      "w20occ64",
+      "w16006occ4",
+      "p117occ15",
+      "w10243"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1117",
+     "in_pass2": true
+    },
+    {
+     "line": 123,
+     "kind": "appearance",
+     "words": "the stone began to crack",
+     "occ": [
+      "w20occ95",
+      "w340",
+      "w577occ2",
+      "w71occ19",
+      "w2416"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ95",
+     "in_pass2": true
+    },
+    {
+     "line": 123,
+     "kind": "function",
+     "words": "seeking the Grand Spire's foundation",
+     "occ": [
+      "w4815",
+      "w20occ97",
+      "w4896occ5",
+      "w11128occ6",
+      "p117occ24",
+      "w1992"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4815",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 889,
+    "generated_tokens": 105,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | no\n41 | surroundings | a neutral ground—an ancient amphitheater\n41 | surroundings | Stone seats rose in concentric circles around a central platform\n83 | surroundings | Through the amphitheater's entrances\n123 | appearance | the stone began to crack\n123 | function | seeking the Grand Spire's foundation"
+  },
+  {
+   "key": "concentration of power",
+   "variants": [
+    {
+     "surface": "The concentration of power",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10occ23"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w864",
+     "occs": [
+      "w864",
+      "w38occ28",
+      "w2566occ5"
+     ],
+     "line": 85,
+     "text": "concentration of power",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     85,
+     85
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "lower levels",
+   "variants": [
+    {
+     "surface": "the lower levels",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ91"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w194",
+     "occs": [
+      "w194",
+      "w4055"
+     ],
+     "line": 115,
+     "text": "lower levels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     115,
+     115
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lower levels",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    115
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 115,
+     "kind": "surroundings",
+     "words": "Your city will need to evacuate the lower levels",
+     "occ": [
+      "w3882occ2",
+      "w2632occ10",
+      "w872occ3",
+      "w537occ3",
+      "w71occ18",
+      "w7826",
+      "w20occ91",
+      "w194",
+      "w4055"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w3882occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 635,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n115 | surroundings | Your city will need to evacuate the lower levels"
+  },
+  {
+   "key": "planet",
+   "variants": [
+    {
+     "surface": "the planet",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ145"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w268",
+     "occs": [
+      "w268"
+     ],
+     "line": 125,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w268occ2",
+     "occs": [
+      "w268occ2"
+     ],
+     "line": 173,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     125,
+     125
+    ],
+    [
+     173,
+     173
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the planet",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    125,
+    173
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 125,
+     "kind": "function",
+     "words": "resonated with the planet's own heartbeat",
+     "occ": [
+      "w1070occ2",
+      "w88occ32",
+      "w20occ98",
+      "w268",
+      "p117occ25",
+      "w928occ5",
+      "w1450"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1070occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 173,
+     "kind": "surroundings",
+     "words": "spanned the planet",
+     "occ": [
+      "w2816",
+      "w20occ145",
+      "w268occ2"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2816",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 765,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n125 | function | resonated with the planet's own heartbeat\n173 | surroundings | spanned the planet"
+  },
+  {
+   "key": "entire structure",
+   "variants": [
+    {
+     "surface": "the entire structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ104"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w381",
+     "occs": [
+      "w381",
+      "w1594"
+     ],
+     "line": 127,
+     "text": "entire structure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     127,
+     127
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the entire structure",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    127
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 127,
+     "words": "the entire structure",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ104",
+     "place": "the entire structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 127,
+     "words": "Grand Spire",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4896occ6",
+     "place": "the entire structure",
+     "verdict": "no"
+    },
+    {
+     "line": 127,
+     "words": "Light erupted from its apex",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w6849",
+     "place": "the entire structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 127,
+     "words": "not the harsh glare of corrupted Anunnaki technology",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w51occ4",
+     "place": "the entire structure",
+     "verdict": "no"
+    },
+    {
+     "line": 127,
+     "words": "but something organic, alive",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w55occ12",
+     "place": "the entire structure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 127,
+     "kind": "appearance",
+     "words": "Light erupted from its apex",
+     "occ": [
+      "w6849",
+      "w3694occ3",
+      "w63occ18",
+      "w265occ6",
+      "w7476"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w6849",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | no\nf5 | yes\n127 | appearance | Light erupted from its apex"
+  },
+  {
+   "key": "highland peaks",
+   "variants": [
+    {
+     "surface": "The Highland peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10occ44"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4023",
+     "occs": [
+      "w4023",
+      "w2577"
+     ],
+     "line": 141,
+     "text": "Highland peaks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     141,
+     141
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Highland peaks",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    141
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 141,
+     "kind": "surroundings",
+     "words": "the world",
+     "occ": [
+      "w20occ119",
+      "w510occ2"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w20occ119",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 661,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n141 | surroundings | the world"
+  },
+  {
+   "key": "forest",
+   "variants": [
+    {
+     "surface": "the Forest",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ121"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2444",
+     "occs": [
+      "w2444"
+     ],
+     "line": 141,
+     "text": "Forest",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2444occ2",
+     "occs": [
+      "w2444occ2"
+     ],
+     "line": 147,
+     "text": "Forest",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     141,
+     141
+    ],
+    [
+     147,
+     147
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Forest",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    141,
+    147
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 141,
+     "kind": "surroundings",
+     "words": "The Highland peaks sang with the Forest depths",
+     "occ": [
+      "w10occ44",
+      "w4023",
+      "w2577",
+      "w2560occ2",
+      "w88occ36",
+      "w20occ121",
+      "w2444",
+      "w1088"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ44",
+     "in_pass2": false
+    },
+    {
+     "line": 147,
+     "kind": "inhabitant",
+     "words": "Verdant Patriarch Oakenheart of the Forest Giants",
+     "occ": [
+      "w12402",
+      "w19425",
+      "w19426",
+      "w38occ50",
+      "w20occ127",
+      "w2444occ2",
+      "w1378occ3"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w12402",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 781,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n141 | surroundings | The Highland peaks sang with the Forest depths\n147 | inhabitant | Verdant Patriarch Oakenheart of the Forest Giants"
+  },
+  {
+   "key": "ash forges",
+   "variants": [
+    {
+     "surface": "The Ash forges",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w10occ45"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4450",
+     "occs": [
+      "w4450",
+      "w3998"
+     ],
+     "line": 141,
+     "text": "Ash forges",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     141,
+     141
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Ash forges",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    141
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 141,
+     "kind": "place",
+     "words": "The Ash forges",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 662,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n141 | place | The Ash forges"
+  },
+  {
+   "key": "tidal songs",
+   "variants": [
+    {
+     "surface": "Tidal songs",
+     "types": [
+      "ambiguous"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w4164"
+    }
+   ],
+   "types": [
+    "ambiguous"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w4164",
+     "occs": [
+      "w4164",
+      "w6189"
+     ],
+     "line": 141,
+     "text": "Tidal songs",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     141,
+     141
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Tidal songs",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    141
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 141,
+     "kind": "place",
+     "words": "Tidal songs",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 657,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\n141 | place | Tidal songs"
+  },
+  {
+   "key": "deep beneath the earth",
+   "variants": [
+    {
+     "surface": "deep beneath the earth",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w494"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w494",
+     "occs": [
+      "w494",
+      "w341occ6",
+      "w20occ122",
+      "w1717occ2"
+     ],
+     "line": 141,
+     "text": "deep beneath the earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     141,
+     141
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "deep beneath the earth",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    141
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 141,
+     "words": "deep beneath the earth",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w494",
+     "place": "deep beneath the earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 141,
+     "words": "Stone",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w2395occ4",
+     "place": "deep beneath the earth",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 141,
+     "kind": "place",
+     "words": "deep beneath the earth",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 674,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n141 | place | deep beneath the earth"
+  },
+  {
+   "key": "sky",
+   "variants": [
+    {
+     "surface": "Sky",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w6307"
+    },
+    {
+     "surface": "the sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ148"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w445",
+     "occs": [
+      "w445"
+     ],
+     "line": 75,
+     "text": "sky",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w6307",
+     "occs": [
+      "w6307"
+     ],
+     "line": 141,
+     "text": "Sky",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w445occ2",
+     "occs": [
+      "w445occ2"
+     ],
+     "line": 157,
+     "text": "sky",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w445occ3",
+     "occs": [
+      "w445occ3"
+     ],
+     "line": 177,
+     "text": "sky",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     75,
+     75
+    ],
+    [
+     141,
+     141
+    ],
+    [
+     155,
+     159
+    ],
+    [
+     177,
+     177
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sky",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "the sky",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    75,
+    141,
+    155,
+    157,
+    159,
+    177
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 177,
+     "words": "The sun climbed higher, its light reflecting off the Grand Spire in patterns that seemed to write messages across the sky",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w10occ54",
+     "place": "the sky",
+     "verdict": "no"
+    },
+    {
+     "line": 177,
+     "words": "Messages of warning to those who would conquer. Messages of hope to those who would resist.",
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w19706",
+     "place": "the sky",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 985,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | no"
+  },
+  {
+   "key": "void between worlds",
+   "variants": [
+    {
+     "surface": "the void between worlds",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/convergence_at_ironspire#w20occ149"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1123",
+     "occs": [
+      "w1123",
+      "w22occ7",
+      "w3155occ2"
+     ],
+     "line": 179,
+     "text": "void between worlds",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     179,
+     179
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the void between worlds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    179
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 179,
+     "kind": "surroundings",
+     "words": "Somewhere in the void between worlds",
+     "occ": [
+      "w1832",
+      "w19occ31",
+      "w20occ149",
+      "w1123",
+      "w22occ7",
+      "w3155occ2"
+     ],
+     "ref": "worthy_opponents_north/convergence_at_ironspire#w1832",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 620,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\n179 | surroundings | Somewhere in the void between worlds"
+  }
+ ],
+ "counts": {
+  "subjects": 32,
+  "read": 23,
+  "occurrences": 99,
+  "pass1_model": 56,
+  "pass1_text match": 24,
+  "pass1_missing": 19,
+  "usage": {
+   "place": 53,
+   "figurative": 2,
+   "adjective": 2,
+   "other": 11,
+   "unclear": 0,
+   "null": 31
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 36,
+   "no": 29,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 5,
+   "surroundings": 30,
+   "spatial": 2,
+   "former_state": 0,
+   "function": 2,
+   "guardian": 0,
+   "inhabitant": 1,
+   "rule": 0,
+   "alias": 0
+  },
+  "missed_descriptions": 18,
+  "unverified": 30,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 43.0
+ },
+ "seconds_this_run": 43.1
+}

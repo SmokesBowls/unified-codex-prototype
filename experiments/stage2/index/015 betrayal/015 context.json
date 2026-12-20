@@ -1,0 +1,3036 @@
+{
+ "chapter": "the_reckoning/betrayal",
+ "chapter_number": "015",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "3c42c336c678",
+  "descriptions_sha": "5f7ca7d1d3f0"
+ },
+ "source": {
+  "path": "book_03_the_reckoning/015_betrayal.md",
+  "sha256": "ef6dd47d4a5e1459d242446c9bf214760945c7d269c6abd6c9dba994de2e6ac7"
+ },
+ "subjects": [
+  {
+   "key": "northern mountains",
+   "variants": [
+    {
+     "surface": "northern mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w958"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w958",
+     "occs": [
+      "w958",
+      "w2184occ4"
+     ],
+     "line": 168,
+     "text": "northern mountains",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     168,
+     168
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "northern mountains",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    168
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 168,
+     "kind": "surroundings",
+     "words": "Ash Giants were accepting Anunnaki healing treatments",
+     "occ": [
+      "w4450occ17",
+      "w1378occ14",
+      "w365occ7",
+      "w4358",
+      "w2976occ7",
+      "w417occ4",
+      "w5428"
+     ],
+     "ref": "the_reckoning/betrayal#w4450occ17",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 612,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n168 | surroundings | Ash Giants were accepting Anunnaki healing treatments"
+  },
+  {
+   "key": "northern mountain range",
+   "variants": [
+    {
+     "surface": "Northern Mountain Range",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Northern Mountain Range",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "ash giant territory",
+   "variants": [
+    {
+     "surface": "Ash Giant Territory",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Ash Giant Territory",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "mountains",
+   "variants": [
+    {
+     "surface": "the mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w20occ132"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w2184",
+     "occs": [
+      "w2184"
+     ],
+     "line": 25,
+     "text": "mountains",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w2184occ2",
+     "occs": [
+      "w2184occ2"
+     ],
+     "line": 94,
+     "text": "mountains",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w2184occ3",
+     "occs": [
+      "w2184occ3"
+     ],
+     "line": 154,
+     "text": "mountains",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w2184occ4",
+     "occs": [
+      "w2184occ4"
+     ],
+     "line": 168,
+     "text": "mountains",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w2184occ5",
+     "occs": [
+      "w2184occ5"
+     ],
+     "line": 247,
+     "text": "mountains",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     25,
+     25
+    ],
+    [
+     94,
+     94
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     247,
+     247
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountains",
+     "status": "incomplete",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    25,
+    94,
+    154,
+    168,
+    247
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 987,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | figurative\no4 | place\no5 | place"
+  },
+  {
+   "key": "ash giants",
+   "variants": [
+    {
+     "surface": "The Ash Giants",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/betrayal#w10occ17"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w4450",
+     "occs": [
+      "w4450",
+      "w1378"
+     ],
+     "line": 15,
+     "text": "Ash Giants",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ3",
+     "occs": [
+      "w4450occ3",
+      "w1378occ3"
+     ],
+     "line": 21,
+     "text": "Ash Giants",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ5",
+     "occs": [
+      "w4450occ5",
+      "w1378occ4"
+     ],
+     "line": 33,
+     "text": "Ash Giants",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ6",
+     "occs": [
+      "w4450occ6",
+      "w1378occ5"
+     ],
+     "line": 64,
+     "text": "Ash Giants",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ7",
+     "occs": [
+      "w4450occ7",
+      "w1378occ6"
+     ],
+     "line": 70,
+     "text": "Ash Giants",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ8",
+     "occs": [
+      "w4450occ8",
+      "w1378occ7"
+     ],
+     "line": 76,
+     "text": "Ash Giants",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ9",
+     "occs": [
+      "w4450occ9",
+      "w1378occ8"
+     ],
+     "line": 86,
+     "text": "Ash Giants",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ10",
+     "occs": [
+      "w4450occ10",
+      "w1378occ9"
+     ],
+     "line": 88,
+     "text": "Ash Giants",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ13",
+     "occs": [
+      "w4450occ13",
+      "w1378occ10"
+     ],
+     "line": 129,
+     "text": "Ash Giants",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ16",
+     "occs": [
+      "w4450occ16",
+      "w1378occ12"
+     ],
+     "line": 166,
+     "text": "Ash Giants",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ17",
+     "occs": [
+      "w4450occ17",
+      "w1378occ14"
+     ],
+     "line": 168,
+     "text": "Ash Giants",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ18",
+     "occs": [
+      "w4450occ18",
+      "w1378occ15"
+     ],
+     "line": 172,
+     "text": "Ash Giants",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ21",
+     "occs": [
+      "w4450occ21",
+      "w1378occ18"
+     ],
+     "line": 239,
+     "text": "Ash Giants",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ22",
+     "occs": [
+      "w4450occ22",
+      "w1378occ20"
+     ],
+     "line": 247,
+     "text": "Ash Giants",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ],
+    [
+     19,
+     23
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     127,
+     131
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     172,
+     172
+    ],
+    [
+     239,
+     239
+    ],
+    [
+     247,
+     247
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Ash Giants",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    19,
+    21,
+    23,
+    33,
+    64,
+    70,
+    76,
+    86,
+    88,
+    127,
+    129,
+    131,
+    166,
+    168,
+    172,
+    239,
+    247
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "geographically isolated",
+     "ref": "the_reckoning/betrayal#w5368",
+     "place": "The Ash Giants",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "culturally distinct",
+     "ref": "the_reckoning/betrayal#w5369",
+     "place": "The Ash Giants",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "just suspicious enough of other tribes",
+     "ref": "the_reckoning/betrayal#w1079",
+     "place": "The Ash Giants",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 2183,
+    "generated_tokens": 98,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | place\no5 | place\no6 | figurative\no7 | figurative\no8 | figurative\no9 | place\no10 | figurative\no11 | place\no12 | figurative\no13 | figurative\no14 | place\nf1 | no\nf2 | no\nf3 | no"
+  },
+  {
+   "key": "mountain refuge",
+   "variants": [
+    {
+     "surface": "mountain refuge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w717occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w717",
+     "occs": [
+      "w717",
+      "w5321"
+     ],
+     "line": 15,
+     "text": "mountain refuge",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w717occ3",
+     "occs": [
+      "w717occ3",
+      "w5321occ2"
+     ],
+     "line": 56,
+     "text": "mountain refuge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ],
+    [
+     56,
+     56
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain refuge",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    56
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 829,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w340occ7"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 17,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 23,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 56,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 111,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 115,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 115,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w340occ7",
+     "occs": [
+      "w340occ7"
+     ],
+     "line": 233,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w340occ8",
+     "occs": [
+      "w340occ8"
+     ],
+     "line": 247,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ],
+    [
+     23,
+     23
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     115,
+     115
+    ],
+    [
+     233,
+     233
+    ],
+    [
+     247,
+     247
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ash giant territories",
+   "variants": [
+    {
+     "surface": "Ash Giant territories",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/betrayal#w4450occ15"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w4450occ4",
+     "occs": [
+      "w4450occ4",
+      "w1399occ2",
+      "w2438"
+     ],
+     "line": 27,
+     "text": "Ash Giant territories",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w4450occ15",
+     "occs": [
+      "w4450occ15",
+      "w1399occ9",
+      "w2438occ5"
+     ],
+     "line": 148,
+     "text": "Ash Giant territories",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     27,
+     27
+    ],
+    [
+     148,
+     148
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ash Giant territories",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    27,
+    148
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 722,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no"
+  },
+  {
+   "key": "crimson citadel",
+   "variants": [
+    {
+     "surface": "Crimson Citadel",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    },
+    {
+     "surface": "The Crimson Citadel",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/betrayal#w10occ42"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w2984",
+     "occs": [
+      "w2984",
+      "w2985"
+     ],
+     "line": 54,
+     "text": "Crimson Citadel",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w2984occ2",
+     "occs": [
+      "w2984occ2",
+      "w2985occ2"
+     ],
+     "line": 191,
+     "text": "Crimson Citadel",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w2984occ3",
+     "occs": [
+      "w2984occ3",
+      "w2985occ3"
+     ],
+     "line": 210,
+     "text": "Crimson Citadel",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ],
+    [
+     184,
+     191
+    ],
+    [
+     210,
+     210
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Crimson Citadel",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "The Crimson Citadel",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    54,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    210
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 210,
+     "words": "slow ascent",
+     "ref": "the_reckoning/betrayal#w473",
+     "place": "The Crimson Citadel",
+     "verdict": "yes"
+    },
+    {
+     "line": 210,
+     "words": "blue and green",
+     "ref": "the_reckoning/betrayal#w449",
+     "place": "The Crimson Citadel",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 949,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | no"
+  },
+  {
+   "key": "landing site",
+   "variants": [
+    {
+     "surface": "landing site",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w1251occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w1251occ2",
+     "occs": [
+      "w1251occ2",
+      "w1260"
+     ],
+     "line": 56,
+     "text": "landing site",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     56
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "landing site",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    56
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 56,
+     "words": "mountain refuge",
+     "ref": "the_reckoning/betrayal#w717occ3",
+     "place": "landing site",
+     "verdict": "no"
+    },
+    {
+     "line": 56,
+     "words": "landing site",
+     "ref": "the_reckoning/betrayal#w1251occ2",
+     "place": "landing site",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 56,
+     "kind": "surroundings",
+     "words": "mountain refuge",
+     "occ": [
+      "w717occ3",
+      "w5321occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w717occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 636,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n56 | surroundings | mountain refuge"
+  },
+  {
+   "key": "first coming",
+   "variants": [
+    {
+     "surface": "the First Coming",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/betrayal#w20occ25"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w1678",
+     "occs": [
+      "w1678",
+      "w2887"
+     ],
+     "line": 58,
+     "text": "First Coming",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w1678occ2",
+     "occs": [
+      "w1678occ2",
+      "w2887occ2"
+     ],
+     "line": 70,
+     "text": "First Coming",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w1678occ3",
+     "occs": [
+      "w1678occ3",
+      "w2887occ3"
+     ],
+     "line": 76,
+     "text": "First Coming",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w1678occ4",
+     "occs": [
+      "w1678occ4",
+      "w2887occ6"
+     ],
+     "line": 152,
+     "text": "First Coming",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w1678occ5",
+     "occs": [
+      "w1678occ5",
+      "w2887occ7"
+     ],
+     "line": 162,
+     "text": "First Coming",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the First Coming",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58,
+    70,
+    76,
+    152,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "geographically isolated",
+     "ref": "the_reckoning/betrayal#w5368",
+     "place": "the First Coming",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "culturally distinct",
+     "ref": "the_reckoning/betrayal#w5369",
+     "place": "the First Coming",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1131,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | no"
+  },
+  {
+   "key": "mountain territories",
+   "variants": [
+    {
+     "surface": "mountain territories",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w717occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w717occ4",
+     "occs": [
+      "w717occ4",
+      "w2438occ3"
+     ],
+     "line": 62,
+     "text": "mountain territories",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w717occ5",
+     "occs": [
+      "w717occ5",
+      "w2438occ8"
+     ],
+     "line": 200,
+     "text": "mountain territories",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ],
+    [
+     197,
+     201
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain territories",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62,
+    197,
+    198,
+    199,
+    200,
+    201
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 62,
+     "words": "mountain territories",
+     "ref": "the_reckoning/betrayal#w717occ4",
+     "place": "mountain territories",
+     "verdict": "yes"
+    },
+    {
+     "line": 200,
+     "words": "mountain territories",
+     "ref": "the_reckoning/betrayal#w717occ5",
+     "place": "mountain territories",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 62,
+     "kind": "function",
+     "words": "access to mountain territories for monitoring operations",
+     "occ": [
+      "w2032",
+      "w71occ12",
+      "w717occ4",
+      "w2438occ3",
+      "w324occ8",
+      "w383",
+      "w2993"
+     ],
+     "ref": "the_reckoning/betrayal#w2032",
+     "in_pass2": true
+    },
+    {
+     "line": 200,
+     "kind": "spatial",
+     "words": "23% of mountain territories now under cooperative administration",
+     "occ": [
+      "w5439",
+      "p4134",
+      "w38occ34",
+      "w717occ5",
+      "w2438occ8",
+      "w362occ3",
+      "w976",
+      "w5411occ2",
+      "w5440"
+     ],
+     "ref": "the_reckoning/betrayal#w5439",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 829,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n62 | function | access to mountain territories for monitoring operations\n200 | spatial | 23% of mountain territories now under cooperative administration"
+  },
+  {
+   "key": "aeon keepers",
+   "variants": [
+    {
+     "surface": "the Aeon Keepers",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/betrayal#w20occ32"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w45",
+     "occs": [
+      "w45",
+      "w46"
+     ],
+     "line": 76,
+     "text": "Aeon Keepers",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w45occ2",
+     "occs": [
+      "w45occ2",
+      "w46occ2"
+     ],
+     "line": 195,
+     "text": "Aeon Keepers",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ],
+    [
+     195,
+     195
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Aeon Keepers",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    76,
+    195
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 76,
+     "kind": "function",
+     "words": "through the Aeon Keepers' own requirements",
+     "occ": [
+      "w35occ2",
+      "w20occ32",
+      "w45",
+      "w46",
+      "p763occ4",
+      "w928",
+      "w3164"
+     ],
+     "ref": "the_reckoning/betrayal#w35occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 195,
+     "kind": "guardian",
+     "words": "evidence that the Aeon Keepers maintained more influence",
+     "occ": [
+      "w5434",
+      "w60occ40",
+      "w20occ104",
+      "w45occ2",
+      "w46occ2",
+      "w47occ2",
+      "w359occ6",
+      "w5435"
+     ],
+     "ref": "the_reckoning/betrayal#w5434",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 773,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n76 | function | through the Aeon Keepers' own requirements\n195 | guardian | evidence that the Aeon Keepers maintained more influence"
+  },
+  {
+   "key": "garden",
+   "variants": [
+    {
+     "surface": "the Garden",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/betrayal#w20occ34"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w1677",
+     "occs": [
+      "w1677"
+     ],
+     "line": 78,
+     "text": "Garden",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w1677occ2",
+     "occs": [
+      "w1677occ2"
+     ],
+     "line": 113,
+     "text": "Garden",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w1677occ3",
+     "occs": [
+      "w1677occ3"
+     ],
+     "line": 152,
+     "text": "Garden",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     78,
+     78
+    ],
+    [
+     113,
+     113
+    ],
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Garden",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    78,
+    113,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 78,
+     "words": "the Garden",
+     "ref": "the_reckoning/betrayal#w20occ34",
+     "place": "the Garden",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 826,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\nf1 | no"
+  },
+  {
+   "key": "damaged mountains",
+   "variants": [
+    {
+     "surface": "damaged mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w4366occ5"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w4366occ5",
+     "occs": [
+      "w4366occ5",
+      "w2184occ2"
+     ],
+     "line": 94,
+     "text": "damaged mountains",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     94,
+     94
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "damaged mountains",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    94
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 94,
+     "words": "damaged mountains",
+     "ref": "the_reckoning/betrayal#w4366occ5",
+     "place": "damaged mountains",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 94,
+     "kind": "appearance",
+     "words": "damaged mountains",
+     "occ": [
+      "w4366occ5",
+      "w2184occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w4366occ5",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 604,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n94 | appearance | damaged mountains"
+  },
+  {
+   "key": "ash giant main mountain chamber",
+   "variants": [
+    {
+     "surface": "Ash Giant Main Mountain Chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Ash Giant Main Mountain Chamber",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "their largest chamber",
+   "variants": [
+    {
+     "surface": "their largest chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w48occ11"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w48occ11",
+     "occs": [
+      "w48occ11",
+      "w1422",
+      "w2662"
+     ],
+     "line": 111,
+     "text": "their largest chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     111,
+     111
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their largest chamber",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    111
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 111,
+     "words": "largest chamber",
+     "ref": "the_reckoning/betrayal#w1422",
+     "place": "their largest chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 111,
+     "words": "stone-flesh",
+     "ref": "the_reckoning/betrayal#w340occ4",
+     "place": "their largest chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 111,
+     "words": "The Ash Giant tribe gathered in their largest chamber",
+     "ref": "the_reckoning/betrayal#w10occ24",
+     "place": "their largest chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 111,
+     "kind": "surroundings",
+     "words": "twenty-nine conscious survivors, their damaged stone-flesh bearing witness to the ritual's cost",
+     "occ": [
+      "w465",
+      "p189occ22",
+      "w2057occ2",
+      "w2317occ2",
+      "w903occ2",
+      "p26occ28",
+      "w48occ12",
+      "w4366occ6",
+      "w340occ4",
+      "p189occ23",
+      "w790occ4",
+      "w5053",
+      "w5386",
+      "w71occ26",
+      "w20occ44",
+      "w4089occ10",
+      "p117occ13",
+      "w3911occ3"
+     ],
+     "ref": "the_reckoning/betrayal#w465",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 669,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | yes\n111 | surroundings | twenty-nine conscious survivors, their damaged stone-flesh bearing witness to the ritual's cost"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w10occ25"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 111,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 115,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     111,
+     111
+    ],
+    [
+     115,
+     115
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    111,
+    115
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 115,
+     "words": "silent",
+     "ref": "the_reckoning/betrayal#w2944",
+     "place": "The chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 111,
+     "kind": "surroundings",
+     "words": "The Ash Giant tribe gathered in their largest chamber—twenty-nine conscious survivors, their damaged stone-flesh bearing witness to the ritual's cost.",
+     "occ": [
+      "w10occ24",
+      "w4450occ12",
+      "w1399occ6",
+      "w4926occ5",
+      "w866",
+      "w19occ6",
+      "w48occ11",
+      "w1422",
+      "w2662",
+      "p9occ12",
+      "w465",
+      "p189occ22",
+      "w2057occ2",
+      "w2317occ2",
+      "w903occ2",
+      "p26occ28",
+      "w48occ12",
+      "w4366occ6",
+      "w340occ4",
+      "p189occ23",
+      "w790occ4",
+      "w5053",
+      "w5386",
+      "w71occ26",
+      "w20occ44",
+      "w4089occ10",
+      "p117occ13",
+      "w3911occ3",
+      "p7occ49"
+     ],
+     "ref": "the_reckoning/betrayal#w10occ24",
+     "in_pass2": false
+    },
+    {
+     "line": 115,
+     "kind": "surroundings",
+     "words": "The chamber was silent except for the soft grinding of stone-on-stone as damaged bodies shifted.",
+     "occ": [
+      "w10occ25",
+      "w2662occ2",
+      "w69occ8",
+      "w2944",
+      "w3715",
+      "w324occ14",
+      "w20occ47",
+      "w1723",
+      "w966",
+      "w38occ17",
+      "w340occ5",
+      "p189occ24",
+      "w605occ2",
+      "p189occ25",
+      "w340occ6",
+      "w52occ5",
+      "w4366occ7",
+      "w316occ2",
+      "w1572",
+      "p7occ51"
+     ],
+     "ref": "the_reckoning/betrayal#w10occ25",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 688,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n111 | surroundings | The Ash Giant tribe gathered in their largest chamber—twenty-nine conscious survivors, their damaged stone-flesh bearing witness to the ritual's cost.\n115 | surroundings | The chamber was silent except for the soft grinding of stone-on-stone as damaged bodies shifted."
+  },
+  {
+   "key": "tidecaller sanctuary",
+   "variants": [
+    {
+     "surface": "Tidecaller Sanctuary",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Tidecaller Sanctuary",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "regional giant territories",
+   "variants": [
+    {
+     "surface": "Regional Giant Territories",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Regional Giant Territories",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "their mountains",
+   "variants": [
+    {
+     "surface": "their mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w48occ15"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w48occ15",
+     "occs": [
+      "w48occ15",
+      "w2184occ3"
+     ],
+     "line": 154,
+     "text": "their mountains",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their mountains",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    154
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 154,
+     "kind": "adjective",
+     "words": "their mountains",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n154 | adjective | their mountains"
+  },
+  {
+   "key": "southern deserts",
+   "variants": [
+    {
+     "surface": "southern deserts",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w3499"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w3499",
+     "occs": [
+      "w3499",
+      "w5021"
+     ],
+     "line": 170,
+     "text": "southern deserts",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "southern deserts",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 170,
+     "kind": "surroundings",
+     "words": "In the southern deserts",
+     "occ": [
+      "w379occ3",
+      "w20occ92",
+      "w3499",
+      "w5021"
+     ],
+     "ref": "the_reckoning/betrayal#w379occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 609,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n170 | surroundings | In the southern deserts"
+  },
+  {
+   "key": "deepest chambers",
+   "variants": [
+    {
+     "surface": "deepest chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w301"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w301",
+     "occs": [
+      "w301",
+      "w2656"
+     ],
+     "line": 170,
+     "text": "deepest chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "deepest chambers",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 170,
+     "kind": "place",
+     "words": "the deepest chambers",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 616,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\n170 | place | the deepest chambers"
+  },
+  {
+   "key": "highlands",
+   "variants": [
+    {
+     "surface": "highlands",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w5429"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w5429",
+     "occs": [
+      "w5429"
+     ],
+     "line": 172,
+     "text": "highlands",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     172,
+     172
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "highlands",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    172
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 172,
+     "words": "forests and highlands",
+     "ref": "the_reckoning/betrayal#w2401",
+     "place": "highlands",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 172,
+     "kind": "surroundings",
+     "words": "In the forests and highlands and subterranean depths",
+     "occ": [
+      "w379occ4",
+      "w20occ95",
+      "w2401",
+      "w24occ17",
+      "w5429",
+      "w24occ18",
+      "w5430",
+      "w1088"
+     ],
+     "ref": "the_reckoning/betrayal#w379occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 642,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n172 | surroundings | In the forests and highlands and subterranean depths"
+  },
+  {
+   "key": "subterranean depths",
+   "variants": [
+    {
+     "surface": "subterranean depths",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w5430"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w5430",
+     "occs": [
+      "w5430",
+      "w1088"
+     ],
+     "line": 172,
+     "text": "subterranean depths",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     172,
+     172
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "subterranean depths",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    172
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 172,
+     "kind": "place",
+     "words": "subterranean depths",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 638,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\n172 | place | subterranean depths"
+  },
+  {
+   "key": "orbital observation aperture",
+   "variants": [
+    {
+     "surface": "Orbital Observation Aperture",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Orbital Observation Aperture",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "planet",
+   "variants": [
+    {
+     "surface": "the planet",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w20occ106"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w268",
+     "occs": [
+      "w268"
+     ],
+     "line": 210,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     210,
+     210
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the planet",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    210
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 210,
+     "words": "blue and green and beautiful",
+     "ref": "the_reckoning/betrayal#w449",
+     "place": "the planet",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 210,
+     "kind": "appearance",
+     "words": "blue and green and beautiful",
+     "occ": [
+      "w449",
+      "w24occ21",
+      "w1119",
+      "w24occ22",
+      "w1056"
+     ],
+     "ref": "the_reckoning/betrayal#w449",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 653,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n210 | appearance | blue and green and beautiful"
+  },
+  {
+   "key": "central valley ruins",
+   "variants": [
+    {
+     "surface": "Central Valley Ruins",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Central Valley Ruins",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "valley",
+   "variants": [
+    {
+     "surface": "the valley",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w20occ110"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w2643",
+     "occs": [
+      "w2643"
+     ],
+     "line": 231,
+     "text": "valley",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w2643occ2",
+     "occs": [
+      "w2643occ2"
+     ],
+     "line": 233,
+     "text": "valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     224,
+     231
+    ],
+    [
+     233,
+     233
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the valley",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    233
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 233,
+     "words": "the valley still scarred by convergence forces",
+     "ref": "the_reckoning/betrayal#w20occ110",
+     "place": "the valley",
+     "verdict": "yes"
+    },
+    {
+     "line": 233,
+     "words": "terrain at fundamental levels",
+     "ref": "the_reckoning/betrayal#w3128",
+     "place": "the valley",
+     "verdict": "no"
+    },
+    {
+     "line": 233,
+     "words": "stone fused into glass",
+     "ref": "the_reckoning/betrayal#w340occ7",
+     "place": "the valley",
+     "verdict": "no"
+    },
+    {
+     "line": 233,
+     "words": "water channels frozen then shattered",
+     "ref": "the_reckoning/betrayal#w571",
+     "place": "the valley",
+     "verdict": "no"
+    },
+    {
+     "line": 233,
+     "words": "atmospheric disturbances that made the air itself taste wrong",
+     "ref": "the_reckoning/betrayal#w3117",
+     "place": "the valley",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 231,
+     "kind": "surroundings",
+     "words": "scarred valley",
+     "occ": [
+      "w4618occ2",
+      "w2643"
+     ],
+     "ref": "the_reckoning/betrayal#w4618occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 233,
+     "kind": "appearance",
+     "words": "the valley still scarred by convergence forces",
+     "occ": [
+      "w20occ110",
+      "w2643occ2",
+      "w428",
+      "w4618occ3",
+      "w618occ7",
+      "w949occ7",
+      "w476occ4"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ110",
+     "in_pass2": true
+    },
+    {
+     "line": 233,
+     "kind": "surroundings",
+     "words": "evidence of what had been sacrificed: stone fused into glass, water channels frozen then shattered, atmospheric disturbances that made the air itself taste wrong",
+     "occ": [
+      "w5434occ2",
+      "w38occ38",
+      "w205occ10",
+      "w98occ26",
+      "w244occ14",
+      "w5099",
+      "p4occ26",
+      "w340occ7",
+      "w4842",
+      "w65occ5",
+      "w1227",
+      "p26occ75",
+      "w571",
+      "w138occ3",
+      "w1921",
+      "w235occ2",
+      "w307occ2",
+      "p26occ76",
+      "w3117",
+      "w5462",
+      "w60occ43",
+      "w393occ8",
+      "w20occ111",
+      "w1245",
+      "w271occ3",
+      "w4347",
+      "w1248"
+     ],
+     "ref": "the_reckoning/betrayal#w5434occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 943,
+    "generated_tokens": 94,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n231 | surroundings | scarred valley\n233 | appearance | the valley still scarred by convergence forces\n233 | surroundings | evidence of what had been sacrificed: stone fused into glass, water channels frozen then shattered, atmospheric disturbances that made the air itself taste wrong"
+  },
+  {
+   "key": "water channels",
+   "variants": [
+    {
+     "surface": "water channels",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w571"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w571",
+     "occs": [
+      "w571",
+      "w138occ3"
+     ],
+     "line": 233,
+     "text": "water channels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     233,
+     233
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "water channels",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    233
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 233,
+     "words": "terrain at fundamental levels",
+     "ref": "the_reckoning/betrayal#w3128",
+     "place": "water channels",
+     "verdict": "no"
+    },
+    {
+     "line": 233,
+     "words": "stone fused into glass",
+     "ref": "the_reckoning/betrayal#w340occ7",
+     "place": "water channels",
+     "verdict": "no"
+    },
+    {
+     "line": 233,
+     "words": "water channels frozen then shattered",
+     "ref": "the_reckoning/betrayal#w571",
+     "place": "water channels",
+     "verdict": "yes"
+    },
+    {
+     "line": 233,
+     "words": "atmospheric disturbances that made the air itself taste wrong",
+     "ref": "the_reckoning/betrayal#w3117",
+     "place": "water channels",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 233,
+     "kind": "surroundings",
+     "words": "stone fused into glass, water channels frozen then shattered, atmospheric disturbances that made the air itself taste wrong",
+     "occ": [
+      "w340occ7",
+      "w4842",
+      "w65occ5",
+      "w1227",
+      "p26occ75",
+      "w571",
+      "w138occ3",
+      "w1921",
+      "w235occ2",
+      "w307occ2",
+      "p26occ76",
+      "w3117",
+      "w5462",
+      "w60occ43",
+      "w393occ8",
+      "w20occ111",
+      "w1245",
+      "w271occ3",
+      "w4347",
+      "w1248"
+     ],
+     "ref": "the_reckoning/betrayal#w340occ7",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\n233 | surroundings | stone fused into glass, water channels frozen then shattered, atmospheric disturbances that made the air itself taste wrong"
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "the air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w20occ111"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 233,
+     "text": "air",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     233,
+     233
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ocean",
+   "variants": [
+    {
+     "surface": "the ocean",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/betrayal#w20occ131"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/betrayal#w1255",
+     "occs": [
+      "w1255"
+     ],
+     "line": 160,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/betrayal#w1255occ2",
+     "occs": [
+      "w1255occ2"
+     ],
+     "line": 247,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     160,
+     160
+    ],
+    [
+     247,
+     247
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ocean",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    160,
+    247
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 778,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective\no2 | place\nf1 | no"
+  }
+ ],
+ "counts": {
+  "subjects": 32,
+  "read": 23,
+  "occurrences": 64,
+  "pass1_model": 27,
+  "pass1_text match": 22,
+  "pass1_missing": 15,
+  "usage": {
+   "place": 41,
+   "figurative": 13,
+   "adjective": 1,
+   "other": 0,
+   "unclear": 0,
+   "null": 9
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 12,
+   "no": 16,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 3,
+   "surroundings": 10,
+   "spatial": 1,
+   "former_state": 0,
+   "function": 2,
+   "guardian": 1,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 0
+  },
+  "missed_descriptions": 4,
+  "unverified": 3,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 7,
+  "model_seconds": 23.4
+ },
+ "seconds_this_run": 23.4
+}

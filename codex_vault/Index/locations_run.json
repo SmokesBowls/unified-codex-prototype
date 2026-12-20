@@ -1,0 +1,55 @@
+{
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "chunk": 6000,
+  "think": false,
+  "prompt_sha": "edabc38771f6"
+ },
+ "ledger_chapters": 103,
+ "processed": [
+  {
+   "chapter": "the_ragnarok/highland_giants",
+   "entries": 128,
+   "mentions": 233,
+   "model_mentions": 151,
+   "text_match_mentions": 82,
+   "unsure_entries": 0,
+   "unverified": 18,
+   "unparsed_lines": 0,
+   "calls": 11,
+   "truncated_calls": 1,
+   "rejected": 1,
+   "incomplete_lines": 1,
+   "named_entries": 36,
+   "type_structure": 55,
+   "type_terrain": 44,
+   "type_region": 8,
+   "type_material": 18,
+   "type_not_place": 3,
+   "type_ambiguous": 1,
+   "type_untyped": 0,
+   "seconds": 277.4
+  }
+ ],
+ "resumed": [],
+ "failed": [],
+ "totals": {
+  "entries": 128,
+  "mentions": 233,
+  "unsure_entries": 0,
+  "unverified": 18,
+  "unparsed_lines": 0,
+  "calls": 11,
+  "truncated_calls": 1,
+  "seconds": 277.4
+ },
+ "wall_seconds_this_run": 277.5
+}

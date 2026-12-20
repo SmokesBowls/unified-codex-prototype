@@ -1,0 +1,5488 @@
+{
+ "chapter": "the_reckoning/shadow_returns_second_coming",
+ "chapter_number": "010",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "92f04b7664c3",
+  "descriptions_sha": "226fe89a66b6"
+ },
+ "source": {
+  "path": "book_03_the_reckoning/010_shadow_returns_second_coming.md",
+  "sha256": "97200bd1696ff4b675c962fcc9a84c8b69bbddf5fd453da47e8cc9ae18ac7c1c"
+ },
+ "subjects": [
+  {
+   "key": "crimson citadel",
+   "variants": [
+    {
+     "surface": "Crimson Citadel",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Crimson Citadel",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "high orbital position",
+   "variants": [
+    {
+     "surface": "High Orbital Position",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "High Orbital Position",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "observation aperture",
+   "variants": [
+    {
+     "surface": "observation aperture",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w137"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w137",
+     "occs": [
+      "w137",
+      "w2982"
+     ],
+     "line": 20,
+     "text": "observation aperture",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w137occ2",
+     "occs": [
+      "w137occ2",
+      "w2982occ2"
+     ],
+     "line": 52,
+     "text": "observation aperture",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "observation aperture",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "observation aperture",
+     "ref": "the_reckoning/shadow_returns_second_coming#w137",
+     "place": "observation aperture",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "before the observation aperture",
+     "occ": [
+      "w326",
+      "w20occ4",
+      "w137",
+      "w2982"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w326",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "from the observation aperture",
+     "occ": [
+      "w63occ5",
+      "w20occ17",
+      "w137occ2",
+      "w2982occ2"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w63occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 673,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n20 | surroundings | before the observation aperture\n52 | surroundings | from the observation aperture"
+  },
+  {
+   "key": "planet",
+   "variants": [
+    {
+     "surface": "planet",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w268"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w268",
+     "occs": [
+      "w268"
+     ],
+     "line": 24,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w268occ2",
+     "occs": [
+      "w268occ2"
+     ],
+     "line": 79,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w268occ3",
+     "occs": [
+      "w268occ3"
+     ],
+     "line": 101,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     101,
+     101
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "planet",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    79,
+    101
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 24,
+     "words": "blue and green and beautiful",
+     "ref": "the_reckoning/shadow_returns_second_coming#w449",
+     "place": "planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "beneath her vessel",
+     "ref": "the_reckoning/shadow_returns_second_coming#w341",
+     "place": "planet",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "appearance",
+     "words": "blue and green and beautiful",
+     "occ": [
+      "w449",
+      "w24occ3",
+      "w1119",
+      "w24occ4",
+      "w1056"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w449",
+     "in_pass2": true
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "beneath her vessel",
+     "occ": [
+      "w341",
+      "w109",
+      "w2960"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w341",
+     "in_pass2": true
+    },
+    {
+     "line": 79,
+     "kind": "function",
+     "words": "planet-linked consciousness",
+     "occ": [
+      "w268occ2",
+      "p189occ11",
+      "w4511",
+      "w30occ6"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w268occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 101,
+     "kind": "spatial",
+     "words": "on the planet's surface",
+     "occ": [
+      "w605occ6",
+      "w20occ62",
+      "w268occ3",
+      "p117occ7",
+      "w398"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w605occ6",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 857,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | adjective\no3 | place\nf1 | yes\nf2 | yes\n24 | appearance | blue and green and beautiful\n24 | surroundings | beneath her vessel\n79 | function | planet-linked consciousness\n101 | spatial | on the planet's surface"
+  },
+  {
+   "key": "vessel",
+   "variants": [
+    {
+     "surface": "vessel",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w2960"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2960",
+     "occs": [
+      "w2960"
+     ],
+     "line": 24,
+     "text": "vessel",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "vessel",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 24,
+     "words": "blue and green and beautiful",
+     "ref": "the_reckoning/shadow_returns_second_coming#w449",
+     "place": "vessel",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "beneath her vessel",
+     "ref": "the_reckoning/shadow_returns_second_coming#w341",
+     "place": "vessel",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "blue and green and beautiful",
+     "occ": [
+      "w449",
+      "w24occ3",
+      "w1119",
+      "w24occ4",
+      "w1056"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w449",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 671,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n24 | surroundings | blue and green and beautiful"
+  },
+  {
+   "key": "needle structures",
+   "variants": [
+    {
+     "surface": "Needle structures",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w3448occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w3448occ2",
+     "occs": [
+      "w3448occ2",
+      "w779"
+     ],
+     "line": 28,
+     "text": "Needle structures",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Needle structures",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "Needle structures",
+     "ref": "the_reckoning/shadow_returns_second_coming#w3448occ2",
+     "place": "Needle structures",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "Remote sensors embedded in the Needle structures",
+     "ref": "the_reckoning/shadow_returns_second_coming#w4430",
+     "place": "Needle structures",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "Remote sensors embedded in the Needle structures",
+     "occ": [
+      "w4430",
+      "w3827",
+      "w4205",
+      "w19occ5",
+      "w20occ10",
+      "w3448occ2",
+      "w779"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w4430",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 643,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n28 | surroundings | Remote sensors embedded in the Needle structures"
+  },
+  {
+   "key": "sundering",
+   "variants": [
+    {
+     "surface": "The Sundering",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w10occ20"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w3810",
+     "occs": [
+      "w3810"
+     ],
+     "line": 18,
+     "text": "Sundering",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w3810occ2",
+     "occs": [
+      "w3810occ2"
+     ],
+     "line": 30,
+     "text": "Sundering",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w3810occ3",
+     "occs": [
+      "w3810occ3"
+     ],
+     "line": 103,
+     "text": "Sundering",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     11,
+     18
+    ],
+    [
+     28,
+     32
+    ],
+    [
+     103,
+     103
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Sundering",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    28,
+    30,
+    32,
+    103
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 938,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative"
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w1245"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 34,
+     "text": "air",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w1245occ2",
+     "occs": [
+      "w1245occ2"
+     ],
+     "line": 77,
+     "text": "air",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ],
+    [
+     77,
+     77
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w571"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 36,
+     "text": "water",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     36,
+     36
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mountain",
+   "variants": [
+    {
+     "surface": "Mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w2439"
+    },
+    {
+     "surface": "mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w717occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2439",
+     "occs": [
+      "w2439"
+     ],
+     "line": 38,
+     "text": "Mountain",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w717",
+     "occs": [
+      "w717"
+     ],
+     "line": 50,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w717occ2",
+     "occs": [
+      "w717occ2"
+     ],
+     "line": 95,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w717occ3",
+     "occs": [
+      "w717occ3"
+     ],
+     "line": 120,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w717occ4",
+     "occs": [
+      "w717occ4"
+     ],
+     "line": 122,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w717occ5",
+     "occs": [
+      "w717occ5"
+     ],
+     "line": 122,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2439occ2",
+     "occs": [
+      "w2439occ2"
+     ],
+     "line": 126,
+     "text": "Mountain",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w717occ6",
+     "occs": [
+      "w717occ6"
+     ],
+     "line": 132,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w717occ7",
+     "occs": [
+      "w717occ7"
+     ],
+     "line": 132,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2439occ3",
+     "occs": [
+      "w2439occ3"
+     ],
+     "line": 148,
+     "text": "Mountain",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w717occ8",
+     "occs": [
+      "w717occ8"
+     ],
+     "line": 154,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     95,
+     95
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     148,
+     148
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mountain",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "mountain",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38,
+    50,
+    95,
+    120,
+    122,
+    126,
+    132,
+    148,
+    154
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 120,
+     "words": "burnt-red stone-flesh",
+     "ref": "the_reckoning/shadow_returns_second_coming#w1385",
+     "place": "mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 120,
+     "words": "ancient lava flows and mineral veins",
+     "ref": "the_reckoning/shadow_returns_second_coming#w821occ2",
+     "place": "mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 122,
+     "words": "cold silence above",
+     "ref": "the_reckoning/shadow_returns_second_coming#w2268occ2",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 132,
+     "words": "the very landscape was coming alive",
+     "ref": "the_reckoning/shadow_returns_second_coming#w20occ90",
+     "place": "mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 132,
+     "words": "All around them",
+     "ref": "the_reckoning/shadow_returns_second_coming#w1071",
+     "place": "mountain",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 1694,
+    "generated_tokens": 87,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | place\no3 | place\no4 | figurative\no5 | figurative\no6 | figurative\no7 | adjective\no8 | figurative\no9 | place\no10 | adjective\no11 | figurative\nf1 | yes\nf2 | yes\nf3 | no\nf4 | yes\nf5 | yes"
+  },
+  {
+   "key": "forest",
+   "variants": [
+    {
+     "surface": "Forest",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w2444"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2444",
+     "occs": [
+      "w2444"
+     ],
+     "line": 38,
+     "text": "Forest",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2444occ2",
+     "occs": [
+      "w2444occ2"
+     ],
+     "line": 126,
+     "text": "Forest",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2444occ3",
+     "occs": [
+      "w2444occ3"
+     ],
+     "line": 148,
+     "text": "Forest",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2444occ4",
+     "occs": [
+      "w2444occ4"
+     ],
+     "line": 154,
+     "text": "Forest",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     148,
+     148
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "lowland",
+   "variants": [
+    {
+     "surface": "lowland",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w4446"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4446",
+     "occs": [
+      "w4446"
+     ],
+     "line": 38,
+     "text": "lowland",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "lowland",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "lowland territorial claims",
+     "ref": "the_reckoning/shadow_returns_second_coming#w4446",
+     "place": "lowland",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "elevated altitude vs. lowland territorial claims",
+     "occ": [
+      "w4443",
+      "w4444",
+      "w4445",
+      "p7occ22",
+      "w4446",
+      "w505occ2",
+      "w4447"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w4443",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 615,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n38 | surroundings | elevated altitude vs. lowland territorial claims"
+  },
+  {
+   "key": "highland",
+   "variants": [
+    {
+     "surface": "Highland",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w4023"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4023",
+     "occs": [
+      "w4023"
+     ],
+     "line": 40,
+     "text": "Highland",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Highland",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 605,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other | Highland/Subterranean cooperation"
+  },
+  {
+   "key": "subterranean",
+   "variants": [
+    {
+     "surface": "Subterranean",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w4155"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4155",
+     "occs": [
+      "w4155"
+     ],
+     "line": 40,
+     "text": "Subterranean",
+     "pass1": "model",
+     "usage": "adjective"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Subterranean",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 610,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective | Subterranean"
+  },
+  {
+   "key": "ash giant integration",
+   "variants": [
+    {
+     "surface": "Ash Giant integration",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w4450"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4450",
+     "occs": [
+      "w4450",
+      "w1399occ3",
+      "w1817"
+     ],
+     "line": 42,
+     "text": "Ash Giant integration",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "stone-flesh",
+   "variants": [
+    {
+     "surface": "Stone-flesh",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w2395"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2395",
+     "occs": [
+      "w2395",
+      "p176",
+      "w790"
+     ],
+     "line": 48,
+     "text": "Stone-flesh",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ2",
+     "occs": [
+      "w340occ2",
+      "p189occ8",
+      "w790occ2"
+     ],
+     "line": 73,
+     "text": "stone-flesh",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ4",
+     "occs": [
+      "w340occ4",
+      "p189occ14",
+      "w790occ4"
+     ],
+     "line": 87,
+     "text": "stone-flesh",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ5",
+     "occs": [
+      "w340occ5",
+      "p189occ15",
+      "w790occ5"
+     ],
+     "line": 97,
+     "text": "stone-flesh",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ6",
+     "occs": [
+      "w340occ6",
+      "p189occ22",
+      "w790occ6"
+     ],
+     "line": 120,
+     "text": "stone-flesh",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ],
+    [
+     73,
+     73
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mountain regions",
+   "variants": [
+    {
+     "surface": "mountain regions",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w717"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w717",
+     "occs": [
+      "w717",
+      "w459occ2"
+     ],
+     "line": 50,
+     "text": "mountain regions",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain regions",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    50
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 50,
+     "kind": "alias",
+     "words": "Gruulith for mountain regions",
+     "occ": [
+      "w4465",
+      "w324occ4",
+      "w717",
+      "w459occ2"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 640,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n50 | alias | Gruulith for mountain regions"
+  },
+  {
+   "key": "desert territories",
+   "variants": [
+    {
+     "surface": "desert territories",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w1508"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w1508",
+     "occs": [
+      "w1508",
+      "w2438"
+     ],
+     "line": 50,
+     "text": "desert territories",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert territories",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    50
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 50,
+     "kind": "place",
+     "words": "desert territories",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 640,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n50 | place | desert territories"
+  },
+  {
+   "key": "coastal zones",
+   "variants": [
+    {
+     "surface": "coastal zones",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w458"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w458",
+     "occs": [
+      "w458",
+      "w3507"
+     ],
+     "line": 50,
+     "text": "coastal zones",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "coastal zones",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    50
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 50,
+     "kind": "alias",
+     "words": "Brajor",
+     "occ": [
+      "w4467"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w4467",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 634,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n50 | alias | Brajor"
+  },
+  {
+   "key": "genesis chambers",
+   "variants": [
+    {
+     "surface": "Genesis Chambers",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w3096",
+     "occs": [
+      "w3096",
+      "w2656"
+     ],
+     "line": 69,
+     "text": "genesis chambers",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     69
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Genesis Chambers",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 766,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Genesis Chambers"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w340occ8"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2395",
+     "occs": [
+      "w2395"
+     ],
+     "line": 48,
+     "text": "Stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 73,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 73,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 79,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 87,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 97,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 120,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ7",
+     "occs": [
+      "w340occ7"
+     ],
+     "line": 124,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ8",
+     "occs": [
+      "w340occ8"
+     ],
+     "line": 126,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ9",
+     "occs": [
+      "w340occ9"
+     ],
+     "line": 128,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ10",
+     "occs": [
+      "w340occ10"
+     ],
+     "line": 130,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ11",
+     "occs": [
+      "w340occ11"
+     ],
+     "line": 136,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ12",
+     "occs": [
+      "w340occ12"
+     ],
+     "line": 138,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ13",
+     "occs": [
+      "w340occ13"
+     ],
+     "line": 144,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ14",
+     "occs": [
+      "w340occ14"
+     ],
+     "line": 144,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ],
+    [
+     73,
+     73
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     144,
+     144
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ash giants",
+   "variants": [
+    {
+     "surface": "the Ash Giants",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ63"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4450occ2",
+     "occs": [
+      "w4450occ2",
+      "w1378occ4"
+     ],
+     "line": 69,
+     "text": "Ash Giants",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4450occ4",
+     "occs": [
+      "w4450occ4",
+      "w1378occ10"
+     ],
+     "line": 101,
+     "text": "Ash Giants",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4450occ5",
+     "occs": [
+      "w4450occ5",
+      "w1378occ15"
+     ],
+     "line": 136,
+     "text": "Ash Giants",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     69
+    ],
+    [
+     101,
+     101
+    ],
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "gruulith",
+   "variants": [
+    {
+     "surface": "the Gruulith",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ26"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465",
+     "occs": [
+      "w4465"
+     ],
+     "line": 50,
+     "text": "Gruulith",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ2",
+     "occs": [
+      "w4465occ2"
+     ],
+     "line": 69,
+     "text": "Gruulith",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ3",
+     "occs": [
+      "w4465occ3"
+     ],
+     "line": 71,
+     "text": "Gruulith",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ4",
+     "occs": [
+      "w4465occ4"
+     ],
+     "line": 73,
+     "text": "Gruulith",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ5",
+     "occs": [
+      "w4465occ5"
+     ],
+     "line": 79,
+     "text": "Gruulith",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ6",
+     "occs": [
+      "w4465occ6"
+     ],
+     "line": 83,
+     "text": "Gruulith",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ7",
+     "occs": [
+      "w4465occ7"
+     ],
+     "line": 85,
+     "text": "Gruulith",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ8",
+     "occs": [
+      "w4465occ8"
+     ],
+     "line": 93,
+     "text": "Gruulith",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ9",
+     "occs": [
+      "w4465occ9"
+     ],
+     "line": 95,
+     "text": "Gruulith",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ10",
+     "occs": [
+      "w4465occ10"
+     ],
+     "line": 97,
+     "text": "Gruulith",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ11",
+     "occs": [
+      "w4465occ11"
+     ],
+     "line": 118,
+     "text": "Gruulith",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ12",
+     "occs": [
+      "w4465occ12"
+     ],
+     "line": 128,
+     "text": "Gruulith",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ13",
+     "occs": [
+      "w4465occ13"
+     ],
+     "line": 130,
+     "text": "Gruulith",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ14",
+     "occs": [
+      "w4465occ14"
+     ],
+     "line": 130,
+     "text": "Gruulith",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ15",
+     "occs": [
+      "w4465occ15"
+     ],
+     "line": 132,
+     "text": "Gruulith",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ16",
+     "occs": [
+      "w4465occ16"
+     ],
+     "line": 136,
+     "text": "Gruulith",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4465occ17",
+     "occs": [
+      "w4465occ17"
+     ],
+     "line": 154,
+     "text": "Gruulith",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ],
+    [
+     62,
+     69
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     73,
+     73
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     83,
+     83
+    ],
+    [
+     85,
+     85
+    ],
+    [
+     93,
+     93
+    ],
+    [
+     95,
+     95
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     111,
+     118
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystalline wombs",
+   "variants": [
+    {
+     "surface": "crystalline wombs",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w36"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w36",
+     "occs": [
+      "w36",
+      "w3120"
+     ],
+     "line": 71,
+     "text": "crystalline wombs",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "crystalline wombs",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    71,
+    73
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 71,
+     "words": "crystalline wombs",
+     "ref": "the_reckoning/shadow_returns_second_coming#w36",
+     "place": "crystalline wombs",
+     "verdict": "yes"
+    },
+    {
+     "line": 73,
+     "words": "living stone",
+     "ref": "the_reckoning/shadow_returns_second_coming#w470",
+     "place": "crystalline wombs",
+     "verdict": "no"
+    },
+    {
+     "line": 73,
+     "words": "uniform twelve feet tall",
+     "ref": "the_reckoning/shadow_returns_second_coming#w1291",
+     "place": "crystalline wombs",
+     "verdict": "no"
+    },
+    {
+     "line": 73,
+     "words": "granite",
+     "ref": "the_reckoning/shadow_returns_second_coming#w2554",
+     "place": "crystalline wombs",
+     "verdict": "no"
+    },
+    {
+     "line": 73,
+     "words": "magma",
+     "ref": "the_reckoning/shadow_returns_second_coming#w4489",
+     "place": "crystalline wombs",
+     "verdict": "no"
+    },
+    {
+     "line": 73,
+     "words": "scree-slope",
+     "ref": "the_reckoning/shadow_returns_second_coming#w4483",
+     "place": "crystalline wombs",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 73,
+     "kind": "appearance",
+     "words": "uniform twelve feet tall",
+     "occ": [
+      "w1291",
+      "w3037",
+      "w342",
+      "w468"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w1291",
+     "in_pass2": true
+    },
+    {
+     "line": 73,
+     "kind": "appearance",
+     "words": "granite",
+     "occ": [
+      "w2554"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w2554",
+     "in_pass2": true
+    },
+    {
+     "line": 73,
+     "kind": "appearance",
+     "words": "magma",
+     "occ": [
+      "w4489"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w4489",
+     "in_pass2": true
+    },
+    {
+     "line": 73,
+     "kind": "appearance",
+     "words": "scree-slope",
+     "occ": [
+      "w4483",
+      "p189occ9",
+      "w2551"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w4483",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 71,
+     "kind": "place",
+     "words": "their crystalline wombs",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 73,
+     "kind": "adjective",
+     "words": "living stone",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 842,
+    "generated_tokens": 88,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n71 | place | their crystalline wombs\n73 | adjective | living stone\n73 | appearance | uniform twelve feet tall\n73 | appearance | granite\n73 | appearance | magma\n73 | appearance | scree-slope"
+  },
+  {
+   "key": "continental drift",
+   "variants": [
+    {
+     "surface": "continental drift",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w217"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w217",
+     "occs": [
+      "w217",
+      "w4470"
+     ],
+     "line": 71,
+     "text": "continental drift",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "anunnaki collective",
+   "variants": [
+    {
+     "surface": "the Anunnaki collective",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ23"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2976occ2",
+     "occs": [
+      "w2976occ2",
+      "w405"
+     ],
+     "line": 73,
+     "text": "Anunnaki collective",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     73,
+     73
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Anunnaki collective",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    73
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 73,
+     "words": "Each unit stood a uniform twelve feet tall",
+     "ref": "the_reckoning/shadow_returns_second_coming#w1051",
+     "place": "the Anunnaki collective",
+     "verdict": "no"
+    },
+    {
+     "line": 73,
+     "words": "their bodies a brutalist architecture of living stone",
+     "ref": "the_reckoning/shadow_returns_second_coming#w48occ4",
+     "place": "the Anunnaki collective",
+     "verdict": "yes"
+    },
+    {
+     "line": 73,
+     "words": "a scree-slope",
+     "ref": "the_reckoning/shadow_returns_second_coming#w27occ7",
+     "place": "the Anunnaki collective",
+     "verdict": "no"
+    },
+    {
+     "line": 73,
+     "words": "Their surfaces shifted between the unyielding hardness of granite and the viscous, adaptive flow of magma",
+     "ref": "the_reckoning/shadow_returns_second_coming#w293",
+     "place": "the Anunnaki collective",
+     "verdict": "yes"
+    },
+    {
+     "line": 73,
+     "words": "His consciousness, a flickering star within the vast nebula of the Anunnaki collective",
+     "ref": "the_reckoning/shadow_returns_second_coming#w3129",
+     "place": "the Anunnaki collective",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 73,
+     "kind": "appearance",
+     "words": "a flickering star within the vast nebula of the Anunnaki collective",
+     "occ": [
+      "w27occ2",
+      "w3548",
+      "w3013",
+      "w258",
+      "w20occ22",
+      "w2181",
+      "w4477",
+      "w38occ10",
+      "w20occ23",
+      "w2976occ2",
+      "w405"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w27occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 73,
+     "kind": "appearance",
+     "words": "a brutalist architecture of living stone",
+     "occ": [
+      "w27occ4",
+      "w4479",
+      "w1186",
+      "w38occ11",
+      "w470",
+      "w340"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w27occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 73,
+     "kind": "appearance",
+     "words": "a scree-slope",
+     "occ": [
+      "w27occ7",
+      "w4483",
+      "p189occ9",
+      "w2551"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w27occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 73,
+     "kind": "appearance",
+     "words": "the unyielding hardness of granite and the viscous, adaptive flow of magma",
+     "occ": [
+      "w20occ27",
+      "w4485",
+      "w4486",
+      "w38occ14",
+      "w2554",
+      "w24occ9",
+      "w20occ28",
+      "w4487",
+      "p26occ29",
+      "w4488",
+      "w287",
+      "w38occ15",
+      "w4489"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w20occ27",
+     "in_pass2": true
+    },
+    {
+     "line": 73,
+     "kind": "inhabitant",
+     "words": "His consciousness",
+     "occ": [
+      "w3129",
+      "w30occ4"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w3129",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 854,
+    "generated_tokens": 106,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | yes\nf5 | yes\n73 | appearance | a flickering star within the vast nebula of the Anunnaki collective\n73 | appearance | a brutalist architecture of living stone\n73 | appearance | a scree-slope\n73 | appearance | the unyielding hardness of granite and the viscous, adaptive flow of magma\n73 | inhabitant | His consciousness"
+  },
+  {
+   "key": "scree-slope",
+   "variants": [
+    {
+     "surface": "a scree-slope",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w27occ7"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4483",
+     "occs": [
+      "w4483",
+      "p189occ9",
+      "w2551"
+     ],
+     "line": 73,
+     "text": "scree-slope",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     73,
+     73
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a scree-slope",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    73
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 73,
+     "words": "a scree-slope",
+     "ref": "the_reckoning/shadow_returns_second_coming#w27occ7",
+     "place": "a scree-slope",
+     "verdict": "no"
+    },
+    {
+     "line": 73,
+     "words": "a crude aggregate",
+     "ref": "the_reckoning/shadow_returns_second_coming#w27occ8",
+     "place": "a scree-slope",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 73,
+     "kind": "figurative",
+     "words": "a scree-slope, a crude aggregate",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 777,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\n73 | figurative | a scree-slope, a crude aggregate"
+  },
+  {
+   "key": "granite",
+   "variants": [
+    {
+     "surface": "granite",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w2554"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2554",
+     "occs": [
+      "w2554"
+     ],
+     "line": 73,
+     "text": "granite",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2554occ2",
+     "occs": [
+      "w2554occ2"
+     ],
+     "line": 128,
+     "text": "granite",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     73,
+     73
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "magma",
+   "variants": [
+    {
+     "surface": "magma",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w4489"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4489",
+     "occs": [
+      "w4489"
+     ],
+     "line": 73,
+     "text": "magma",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4489occ2",
+     "occs": [
+      "w4489occ2"
+     ],
+     "line": 122,
+     "text": "magma",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     73,
+     73
+    ],
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ29"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 75,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 97,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     75,
+     75
+    ],
+    [
+     97,
+     97
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    75,
+    97
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 75,
+     "words": "the chamber",
+     "ref": "the_reckoning/shadow_returns_second_coming#w20occ29",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 75,
+     "words": "the chamber's tactical consciousness",
+     "ref": "the_reckoning/shadow_returns_second_coming#w20occ29",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 97,
+     "words": "the chamber's systems",
+     "ref": "the_reckoning/shadow_returns_second_coming#w20occ56",
+     "place": "the chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 75,
+     "kind": "other",
+     "words": "the chamber's tactical consciousness",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 97,
+     "kind": "other",
+     "words": "the chamber's systems",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 765,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | yes\n75 | other | the chamber's tactical consciousness\n97 | other | the chamber's systems"
+  },
+  {
+   "key": "first coming pacification",
+   "variants": [
+    {
+     "surface": "the First Coming pacification",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ37"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w1678occ3",
+     "occs": [
+      "w1678occ3",
+      "w2887occ6",
+      "w4517"
+     ],
+     "line": 83,
+     "text": "First Coming pacification",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     83,
+     83
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the First Coming pacification",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    83
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 83,
+     "kind": "other",
+     "words": "Derived from Giants captured during the First Coming pacification",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 657,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n83 | other | Derived from Giants captured during the First Coming pacification"
+  },
+  {
+   "key": "adjacent chambers",
+   "variants": [
+    {
+     "surface": "adjacent chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w3254"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w3254",
+     "occs": [
+      "w3254",
+      "w2656occ2"
+     ],
+     "line": 87,
+     "text": "adjacent chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "adjacent chambers",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    87
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 87,
+     "words": "adjacent chambers",
+     "ref": "the_reckoning/shadow_returns_second_coming#w3254",
+     "place": "adjacent chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 87,
+     "words": "too massive for its vestigial wings",
+     "ref": "the_reckoning/shadow_returns_second_coming#w2041occ3",
+     "place": "adjacent chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "stone-flesh",
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ4",
+     "place": "adjacent chambers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 87,
+     "kind": "surroundings",
+     "words": "the second generation was already coalescing—the Dregans",
+     "occ": [
+      "w20occ42",
+      "w1449occ2",
+      "w3217occ2",
+      "w69occ9",
+      "w858",
+      "w4533",
+      "p9occ11",
+      "w20occ43",
+      "w4466occ2"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w20occ42",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 696,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n87 | surroundings | the second generation was already coalescing—the Dregans"
+  },
+  {
+   "key": "dregans",
+   "variants": [
+    {
+     "surface": "the Dregans",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ43"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4466",
+     "occs": [
+      "w4466"
+     ],
+     "line": 50,
+     "text": "Dregans",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4466occ2",
+     "occs": [
+      "w4466occ2"
+     ],
+     "line": 87,
+     "text": "Dregans",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4466occ3",
+     "occs": [
+      "w4466occ3"
+     ],
+     "line": 93,
+     "text": "Dregans",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     93,
+     93
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "luminous aquatic tanks",
+   "variants": [
+    {
+     "surface": "luminous aquatic tanks",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w4545"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4545",
+     "occs": [
+      "w4545",
+      "w515",
+      "w4546"
+     ],
+     "line": 89,
+     "text": "luminous aquatic tanks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     89,
+     89
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "luminous aquatic tanks",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    89
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 89,
+     "words": "luminous aquatic tanks",
+     "ref": "the_reckoning/shadow_returns_second_coming#w4545",
+     "place": "luminous aquatic tanks",
+     "verdict": "yes"
+    },
+    {
+     "line": 89,
+     "words": "suspended in luminous aquatic tanks",
+     "ref": "the_reckoning/shadow_returns_second_coming#w2491",
+     "place": "luminous aquatic tanks",
+     "verdict": "yes"
+    },
+    {
+     "line": 89,
+     "words": "drifted in silent neutrality",
+     "ref": "the_reckoning/shadow_returns_second_coming#w2899",
+     "place": "luminous aquatic tanks",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 89,
+     "kind": "surroundings",
+     "words": "Further on, suspended in luminous aquatic tanks",
+     "occ": [
+      "w4544",
+      "w605occ5",
+      "p26occ53",
+      "w2491",
+      "w19occ9",
+      "w4545",
+      "w515",
+      "w4546"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w4544",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 717,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\n89 | surroundings | Further on, suspended in luminous aquatic tanks"
+  },
+  {
+   "key": "brajor",
+   "variants": [
+    {
+     "surface": "the Brajor",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ45"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4467",
+     "occs": [
+      "w4467"
+     ],
+     "line": 50,
+     "text": "Brajor",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4467occ2",
+     "occs": [
+      "w4467occ2"
+     ],
+     "line": 89,
+     "text": "Brajor",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4467occ3",
+     "occs": [
+      "w4467occ3"
+     ],
+     "line": 93,
+     "text": "Brajor",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ],
+    [
+     89,
+     89
+    ],
+    [
+     93,
+     93
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "highest peak",
+   "variants": [
+    {
+     "surface": "the highest peak",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ50"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2778",
+     "occs": [
+      "w2778",
+      "w2025"
+     ],
+     "line": 89,
+     "text": "highest peak",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     89,
+     89
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the highest peak",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    89
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 89,
+     "words": "from the highest peak to the deepest trench",
+     "ref": "the_reckoning/shadow_returns_second_coming#w63occ9",
+     "place": "the highest peak",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 89,
+     "kind": "surroundings",
+     "words": "from the highest peak to the deepest trench",
+     "occ": [
+      "w63occ9",
+      "w20occ50",
+      "w2778",
+      "w2025",
+      "w71occ14",
+      "w20occ51",
+      "w301",
+      "w4551"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w63occ9",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 697,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n89 | surroundings | from the highest peak to the deepest trench"
+  },
+  {
+   "key": "deepest trench",
+   "variants": [
+    {
+     "surface": "the deepest trench",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ51"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w301",
+     "occs": [
+      "w301",
+      "w4551"
+     ],
+     "line": 89,
+     "text": "deepest trench",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     89,
+     89
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the deepest trench",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    89
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 89,
+     "words": "from the highest peak to the deepest trench",
+     "ref": "the_reckoning/shadow_returns_second_coming#w63occ9",
+     "place": "the deepest trench",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 89,
+     "kind": "surroundings",
+     "words": "from the highest peak to the deepest trench",
+     "occ": [
+      "w63occ9",
+      "w20occ50",
+      "w2778",
+      "w2025",
+      "w71occ14",
+      "w20occ51",
+      "w301",
+      "w4551"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w63occ9",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 693,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n89 | surroundings | from the highest peak to the deepest trench"
+  },
+  {
+   "key": "northern mountain ranges",
+   "variants": [
+    {
+     "surface": "the northern mountain ranges",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ54"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w958",
+     "occs": [
+      "w958",
+      "w717occ2",
+      "w4558"
+     ],
+     "line": 95,
+     "text": "northern mountain ranges",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     95,
+     95
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the northern mountain ranges",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    95
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 95,
+     "words": "northern mountain ranges",
+     "ref": "the_reckoning/shadow_returns_second_coming#w958",
+     "place": "the northern mountain ranges",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 95,
+     "kind": "surroundings",
+     "words": "the Ash Giant territories",
+     "occ": [
+      "w20occ55",
+      "w4450occ3",
+      "w1399occ7",
+      "w2438occ2"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w20occ55",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 642,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n95 | surroundings | the Ash Giant territories"
+  },
+  {
+   "key": "ash giant territories",
+   "variants": [
+    {
+     "surface": "the Ash Giant territories",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ55"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4450occ3",
+     "occs": [
+      "w4450occ3",
+      "w1399occ7",
+      "w2438occ2"
+     ],
+     "line": 95,
+     "text": "Ash Giant territories",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     95,
+     95
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Ash Giant territories",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    95
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 95,
+     "words": "northern mountain ranges",
+     "ref": "the_reckoning/shadow_returns_second_coming#w958",
+     "place": "the Ash Giant territories",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "Ash Giant territories",
+     "ref": "the_reckoning/shadow_returns_second_coming#w4450occ3",
+     "place": "the Ash Giant territories",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 95,
+     "kind": "place",
+     "words": "the Ash Giant territories",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 661,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n95 | place | the Ash Giant territories"
+  },
+  {
+   "key": "transport vessels",
+   "variants": [
+    {
+     "surface": "transport vessels",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w3094"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w3094",
+     "occs": [
+      "w3094",
+      "w2948"
+     ],
+     "line": 97,
+     "text": "transport vessels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     97,
+     97
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "transport vessels",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    97
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 97,
+     "kind": "surroundings",
+     "words": "the transport vessels",
+     "occ": [
+      "w20occ58",
+      "w3094",
+      "w2948"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w20occ58",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 678,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n97 | surroundings | the transport vessels"
+  },
+  {
+   "key": "planet's surface",
+   "variants": [
+    {
+     "surface": "the planet's surface",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w20occ62"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w268occ3",
+     "occs": [
+      "w268occ3",
+      "p117occ7",
+      "w398"
+     ],
+     "line": 101,
+     "text": "planet's surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     101,
+     101
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the planet's surface",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    101
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 101,
+     "words": "far below",
+     "ref": "the_reckoning/shadow_returns_second_coming#w2165",
+     "place": "the planet's surface",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 101,
+     "kind": "surroundings",
+     "words": "Somewhere far below",
+     "occ": [
+      "w1832",
+      "w2165",
+      "w416"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w1832",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 634,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n101 | surroundings | Somewhere far below"
+  },
+  {
+   "key": "cracks in the mountain",
+   "variants": [
+    {
+     "surface": "the cracks in the mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "the cracks in the mountain",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "singing peaks",
+   "variants": [
+    {
+     "surface": "the singing peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": null
+    },
+    {
+     "surface": "the Singing Peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4585",
+     "occs": [
+      "w4585",
+      "w4586"
+     ],
+     "line": 118,
+     "text": "Singing Peaks",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4585occ2",
+     "occs": [
+      "w4585occ2",
+      "w4586occ2"
+     ],
+     "line": 122,
+     "text": "Singing Peaks",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     111,
+     118
+    ],
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the singing peaks",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "the Singing Peaks",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    122
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 118,
+     "kind": "surroundings",
+     "words": "the Aerie of the Singing Peaks",
+     "occ": [
+      "w20occ65",
+      "w4584",
+      "w38occ30",
+      "w20occ66",
+      "w4585",
+      "w4586"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w20occ65",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "appearance",
+     "words": "a constant, low-frequency harmonic born of wind through specific crystalline formations",
+     "occ": [
+      "w27occ32",
+      "w1316occ2",
+      "p26occ74",
+      "w1365",
+      "p189occ24",
+      "w1015",
+      "w112",
+      "w3468",
+      "w38occ34",
+      "w579",
+      "w35occ5",
+      "w1206",
+      "w36occ3",
+      "w1389"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w27occ32",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "guardian",
+     "words": "The mountain's consciousness",
+     "occ": [
+      "w10occ23",
+      "w717occ4",
+      "p117occ11",
+      "w30occ11"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w10occ23",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 947,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\n118 | surroundings | The Aerie of the Singing Peaks\n122 | appearance | a constant, low-frequency harmonic born of wind through specific crystalline formations\n122 | guardian | the mountain's consciousness"
+  },
+  {
+   "key": "aerie of the singing peaks",
+   "variants": [
+    {
+     "surface": "The Aerie of the Singing Peaks",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4584",
+     "occs": [
+      "w4584",
+      "w38occ30",
+      "w20occ66",
+      "w4585",
+      "w4586"
+     ],
+     "line": 118,
+     "text": "Aerie of the Singing Peaks",
+     "pass1": "missing",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     111,
+     118
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Aerie of the Singing Peaks",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 813,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other | The Gruulith assault on the Aerie of the Singing Peaks and Korrhan's desperate distress call across the kha to other tribes"
+  },
+  {
+   "key": "ash giant territory",
+   "variants": [
+    {
+     "surface": "Ash Giant Territory",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Ash Giant Territory",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "kha",
+   "variants": [
+    {
+     "surface": "the kha",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4588",
+     "occs": [
+      "w4588"
+     ],
+     "line": 118,
+     "text": "kha",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4588occ2",
+     "occs": [
+      "w4588occ2"
+     ],
+     "line": 120,
+     "text": "kha",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4588occ3",
+     "occs": [
+      "w4588occ3"
+     ],
+     "line": 122,
+     "text": "kha",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4588occ4",
+     "occs": [
+      "w4588occ4"
+     ],
+     "line": 134,
+     "text": "kha",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4588occ5",
+     "occs": [
+      "w4588occ5"
+     ],
+     "line": 136,
+     "text": "kha",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4588occ6",
+     "occs": [
+      "w4588occ6"
+     ],
+     "line": 138,
+     "text": "kha",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4588occ7",
+     "occs": [
+      "w4588occ7"
+     ],
+     "line": 154,
+     "text": "kha",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     111,
+     118
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     134,
+     134
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the kha",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    120,
+    122,
+    134,
+    136,
+    138,
+    154
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 118,
+     "kind": "function",
+     "words": "a distress call across the kha",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 120,
+     "kind": "place",
+     "words": "the deep-earth consciousness that all Giants shared",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 122,
+     "kind": "adjective",
+     "words": "kha-signatures",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 134,
+     "kind": "place",
+     "words": "his kha flaring",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 136,
+     "kind": "adjective",
+     "words": "sophisticated kha",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 138,
+     "kind": "place",
+     "words": "consolidate our kha",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 154,
+     "kind": "place",
+     "words": "pushing his kha further than it had ever gone",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.0,
+    "truncated": false,
+    "prompt_tokens": 1513,
+    "generated_tokens": 160,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | adjective\no4 | place\no5 | adjective\no6 | place\no7 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n118 | function | a distress call across the kha\n120 | place | the deep-earth consciousness that all Giants shared\n122 | adjective | kha-signatures\n134 | place | his kha flaring\n136 | adjective | sophisticated kha\n138 | place | consolidate our kha\n154 | place | pushing his kha further than it had ever gone"
+  },
+  {
+   "key": "burnt-red stone-flesh",
+   "variants": [
+    {
+     "surface": "burnt-red stone-flesh",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w1385"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w1385",
+     "occs": [
+      "w1385",
+      "p189occ21",
+      "w794",
+      "w340occ6",
+      "p189occ22",
+      "w790occ6"
+     ],
+     "line": 120,
+     "text": "burnt-red stone-flesh",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     120,
+     120
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystalline formations",
+   "variants": [
+    {
+     "surface": "crystalline formations",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w36occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w36occ3",
+     "occs": [
+      "w36occ3",
+      "w1389"
+     ],
+     "line": 122,
+     "text": "crystalline formations",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "dwellings",
+   "variants": [
+    {
+     "surface": "dwellings",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w2633"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2633",
+     "occs": [
+      "w2633"
+     ],
+     "line": 126,
+     "text": "dwellings",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "dwellings",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 126,
+     "words": "great halls carved not with tools, but with patient, centuries-long persuasion of the living stone",
+     "ref": "the_reckoning/shadow_returns_second_coming#w261",
+     "place": "dwellings",
+     "verdict": "yes"
+    },
+    {
+     "line": 126,
+     "words": "living stone",
+     "ref": "the_reckoning/shadow_returns_second_coming#w470occ3",
+     "place": "dwellings",
+     "verdict": "yes"
+    },
+    {
+     "line": 126,
+     "words": "scattered across seven peaks",
+     "ref": "the_reckoning/shadow_returns_second_coming#w783",
+     "place": "dwellings",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 126,
+     "kind": "appearance",
+     "words": "great halls carved not with tools, but with patient, centuries-long persuasion of the living stone",
+     "occ": [
+      "w261",
+      "w2723",
+      "w443",
+      "w51occ7",
+      "w88occ10",
+      "w2862occ2",
+      "p26occ86",
+      "w55occ6",
+      "w88occ11",
+      "w145occ3",
+      "p26occ87",
+      "w2340",
+      "p189occ27",
+      "w2024",
+      "w4601",
+      "w38occ37",
+      "w20occ79",
+      "w470occ3",
+      "w340occ8"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w261",
+     "in_pass2": true
+    },
+    {
+     "line": 126,
+     "kind": "surroundings",
+     "words": "scattered across seven peaks",
+     "occ": [
+      "w783",
+      "w84occ7",
+      "w2006occ2",
+      "w2577"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w783",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 745,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n126 | appearance | great halls carved not with tools, but with patient, centuries-long persuasion of the living stone\n126 | surroundings | scattered across seven peaks"
+  },
+  {
+   "key": "halls",
+   "variants": [
+    {
+     "surface": "halls",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w2723"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2723",
+     "occs": [
+      "w2723"
+     ],
+     "line": 126,
+     "text": "halls",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "halls",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    126,
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 126,
+     "words": "great halls carved not with tools, but with patient, centuries-long persuasion of the living stone",
+     "ref": "the_reckoning/shadow_returns_second_coming#w261",
+     "place": "halls",
+     "verdict": "yes"
+    },
+    {
+     "line": 126,
+     "words": "living stone",
+     "ref": "the_reckoning/shadow_returns_second_coming#w470occ3",
+     "place": "halls",
+     "verdict": "yes"
+    },
+    {
+     "line": 128,
+     "words": "weather-scarred granite",
+     "ref": "the_reckoning/shadow_returns_second_coming#w3963",
+     "place": "halls",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 126,
+     "kind": "appearance",
+     "words": "great halls carved not with tools, but with patient, centuries-long persuasion of the living stone",
+     "occ": [
+      "w261",
+      "w2723",
+      "w443",
+      "w51occ7",
+      "w88occ10",
+      "w2862occ2",
+      "p26occ86",
+      "w55occ6",
+      "w88occ11",
+      "w145occ3",
+      "p26occ87",
+      "w2340",
+      "p189occ27",
+      "w2024",
+      "w4601",
+      "w38occ37",
+      "w20occ79",
+      "w470occ3",
+      "w340occ8"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w261",
+     "in_pass2": true
+    },
+    {
+     "line": 126,
+     "kind": "surroundings",
+     "words": "dwellings",
+     "occ": [
+      "w2633"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w2633",
+     "in_pass2": false
+    },
+    {
+     "line": 126,
+     "kind": "former_state",
+     "words": "living stone",
+     "occ": [
+      "w470occ3",
+      "w340occ8"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w470occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 838,
+    "generated_tokens": 64,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\n126 | appearance | great halls carved not with tools, but with patient, centuries-long persuasion of the living stone\n126 | surroundings | dwellings\n126 | former_state | living stone"
+  },
+  {
+   "key": "obsidian",
+   "variants": [
+    {
+     "surface": "obsidian",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w4603"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4603",
+     "occs": [
+      "w4603"
+     ],
+     "line": 126,
+     "text": "obsidian",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "basalt",
+   "variants": [
+    {
+     "surface": "basalt",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w4604"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4604",
+     "occs": [
+      "w4604"
+     ],
+     "line": 126,
+     "text": "basalt",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "seven peaks",
+   "variants": [
+    {
+     "surface": "seven peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w2006occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2006occ2",
+     "occs": [
+      "w2006occ2",
+      "w2577"
+     ],
+     "line": 126,
+     "text": "seven peaks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "seven peaks",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    126,
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 126,
+     "words": "great halls carved not with tools, but with patient, centuries-long persuasion of the living stone",
+     "ref": "the_reckoning/shadow_returns_second_coming#w261",
+     "place": "seven peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 126,
+     "words": "seven peaks",
+     "ref": "the_reckoning/shadow_returns_second_coming#w2006occ2",
+     "place": "seven peaks",
+     "verdict": "yes"
+    },
+    {
+     "line": 128,
+     "words": "ridge",
+     "ref": "the_reckoning/shadow_returns_second_coming#w3342",
+     "place": "seven peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "weather-scarred granite",
+     "ref": "the_reckoning/shadow_returns_second_coming#w3963",
+     "place": "seven peaks",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 126,
+     "kind": "surroundings",
+     "words": "great halls carved not with tools, but with patient, centuries-long persuasion of the living stone",
+     "occ": [
+      "w261",
+      "w2723",
+      "w443",
+      "w51occ7",
+      "w88occ10",
+      "w2862occ2",
+      "p26occ86",
+      "w55occ6",
+      "w88occ11",
+      "w145occ3",
+      "p26occ87",
+      "w2340",
+      "p189occ27",
+      "w2024",
+      "w4601",
+      "w38occ37",
+      "w20occ79",
+      "w470occ3",
+      "w340occ8"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w261",
+     "in_pass2": true
+    },
+    {
+     "line": 126,
+     "kind": "spatial",
+     "words": "scattered across seven peaks",
+     "occ": [
+      "w783",
+      "w84occ7",
+      "w2006occ2",
+      "w2577"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w783",
+     "in_pass2": true
+    },
+    {
+     "line": 126,
+     "kind": "rule",
+     "words": "Isolation was purity. Isolation was safety.",
+     "occ": [
+      "w4615",
+      "w69occ17",
+      "w4616",
+      "p7occ91",
+      "w4615occ2",
+      "w69occ18",
+      "w1065",
+      "p7occ92"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w4615",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 862,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\n126 | surroundings | great halls carved not with tools, but with patient, centuries-long persuasion of the living stone\n126 | spatial | scattered across seven peaks\n126 | rule | Isolation was purity. Isolation was safety."
+  },
+  {
+   "key": "ridge",
+   "variants": [
+    {
+     "surface": "ridge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w3342"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w3342",
+     "occs": [
+      "w3342"
+     ],
+     "line": 128,
+     "text": "ridge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ridge",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 128,
+     "words": "weather-scarred granite",
+     "ref": "the_reckoning/shadow_returns_second_coming#w3963",
+     "place": "ridge",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "ridge",
+     "ref": "the_reckoning/shadow_returns_second_coming#w3342",
+     "place": "ridge",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 128,
+     "kind": "surroundings",
+     "words": "weather-scarred granite",
+     "occ": [
+      "w3963",
+      "p189occ30",
+      "w4618",
+      "w2554occ2"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w3963",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n128 | surroundings | weather-scarred granite"
+  },
+  {
+   "key": "stone barriers",
+   "variants": [
+    {
+     "surface": "stone barriers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w340occ11"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ11",
+     "occs": [
+      "w340occ11",
+      "w3608"
+     ],
+     "line": 136,
+     "text": "stone barriers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "stone barriers",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 136,
+     "words": "stone barriers",
+     "ref": "the_reckoning/shadow_returns_second_coming#w340occ11",
+     "place": "stone barriers",
+     "verdict": "yes"
+    },
+    {
+     "line": 136,
+     "words": "ground itself",
+     "ref": "the_reckoning/shadow_returns_second_coming#w196",
+     "place": "stone barriers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 136,
+     "kind": "place",
+     "words": "stone barriers",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 678,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n136 | place | stone barriers"
+  },
+  {
+   "key": "rockfalls",
+   "variants": [
+    {
+     "surface": "rockfalls",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w4652"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w4652",
+     "occs": [
+      "w4652"
+     ],
+     "line": 136,
+     "text": "rockfalls",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "rockfalls",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 136,
+     "kind": "other",
+     "words": "triggered localized rockfalls",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 664,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n136 | other | triggered localized rockfalls"
+  },
+  {
+   "key": "ground",
+   "variants": [
+    {
+     "surface": "ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w196"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w196",
+     "occs": [
+      "w196"
+     ],
+     "line": 136,
+     "text": "ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ground",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 136,
+     "words": "ground itself",
+     "ref": "the_reckoning/shadow_returns_second_coming#w196",
+     "place": "ground",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 136,
+     "kind": "place",
+     "words": "ground itself",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 672,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n136 | place | ground itself"
+  },
+  {
+   "key": "central spire",
+   "variants": [
+    {
+     "surface": "central spire",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w2636"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w2636",
+     "occs": [
+      "w2636",
+      "w4655"
+     ],
+     "line": 138,
+     "text": "central spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     138,
+     138
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "central spire",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    138
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 138,
+     "words": "central spire",
+     "ref": "the_reckoning/shadow_returns_second_coming#w2636",
+     "place": "central spire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 138,
+     "kind": "place",
+     "words": "To the central spire",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 629,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n138 | place | To the central spire"
+  },
+  {
+   "key": "northern range",
+   "variants": [
+    {
+     "surface": "northern range",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w958occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w958occ2",
+     "occs": [
+      "w958occ2",
+      "w2779"
+     ],
+     "line": 140,
+     "text": "northern range",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     140,
+     140
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "northern range",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    140
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 140,
+     "kind": "surroundings",
+     "words": "the entire northern range",
+     "occ": [
+      "w20occ102",
+      "w381",
+      "w958occ2",
+      "w2779"
+     ],
+     "ref": "the_reckoning/shadow_returns_second_coming#w20occ102",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 641,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n140 | surroundings | the entire northern range"
+  },
+  {
+   "key": "land",
+   "variants": [
+    {
+     "surface": "land",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/shadow_returns_second_coming#w460"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/shadow_returns_second_coming#w460",
+     "occs": [
+      "w460"
+     ],
+     "line": 142,
+     "text": "land",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "land",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 626,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Our land"
+  }
+ ],
+ "counts": {
+  "subjects": 60,
+  "read": 39,
+  "occurrences": 125,
+  "pass1_model": 62,
+  "pass1_text match": 32,
+  "pass1_missing": 31,
+  "usage": {
+   "place": 44,
+   "figurative": 9,
+   "adjective": 6,
+   "other": 3,
+   "unclear": 0,
+   "null": 63
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 35,
+   "no": 22,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 12,
+   "surroundings": 19,
+   "spatial": 2,
+   "former_state": 1,
+   "function": 1,
+   "guardian": 1,
+   "inhabitant": 1,
+   "rule": 1,
+   "alias": 2
+  },
+  "missed_descriptions": 9,
+  "unverified": 19,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 4,
+  "model_seconds": 39.6
+ },
+ "seconds_this_run": 39.9
+}

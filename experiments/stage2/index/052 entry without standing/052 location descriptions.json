@@ -1,0 +1,4799 @@
+{
+ "chapter": "bureaucratic_debt/entry_without_standing",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w12993",
+   "surface": "null-space",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    4
+   ],
+   "context_lines": [
+    4,
+    6
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 4,
+     "aspect": "new place",
+     "words": "the new world",
+     "occ": [
+      "w20",
+      "w523",
+      "w510"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 392,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ257",
+   "surface": "the Ghost Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    394
+   ],
+   "context_lines": [
+    392,
+    394,
+    396
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 394,
+     "aspect": "light_atmosphere",
+     "words": "silent void",
+     "occ": [
+      "w2944occ4",
+      "w1123occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2944occ4"
+    },
+    {
+     "line": 394,
+     "aspect": "structure",
+     "words": "Ghost Spire’s retrieval tether",
+     "occ": [
+      "w11719occ2",
+      "w11128occ8",
+      "p4552occ63",
+      "w11562",
+      "w13987"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w11719occ2"
+    },
+    {
+     "line": 394,
+     "aspect": "spatial",
+     "words": "holding them in a bubble of temporary safety",
+     "occ": [
+      "w2162occ3",
+      "w147occ14",
+      "w19occ56",
+      "w27occ177",
+      "w10584",
+      "w38occ110",
+      "w2437occ2",
+      "w1065"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2162occ3"
+    },
+    {
+     "line": 394,
+     "aspect": "surroundings",
+     "words": "Behind them",
+     "occ": [
+      "w1578",
+      "w147occ15"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1578"
+    },
+    {
+     "line": 394,
+     "aspect": "light_atmosphere",
+     "words": "faint, dark silhouette against the starfield",
+     "occ": [
+      "w1839",
+      "p26occ302",
+      "w1698occ2",
+      "w2584",
+      "w197occ9",
+      "w20occ258",
+      "w12244"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1839"
+    },
+    {
+     "line": 396,
+     "aspect": "light_atmosphere",
+     "words": "cancerous, sickly yellow node",
+     "occ": [
+      "w15970",
+      "p26occ304",
+      "w11127",
+      "w15260occ3",
+      "w6219occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15970"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 394,
+     "aspect": "new place",
+     "words": "Zar’Vokh",
+     "occ": [
+      "w15257occ6",
+      "p15258occ6"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15257occ6"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 487,
+    "generated_tokens": 97,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w11719",
+   "surface": "Ghost Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "cold, blue data-light",
+     "occ": [
+      "w2268",
+      "p26occ6",
+      "w449",
+      "w1804",
+      "p189occ4",
+      "w1136"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2268"
+    },
+    {
+     "line": 8,
+     "aspect": "surroundings",
+     "words": "void",
+     "occ": [
+      "w1123"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1123"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "crackling",
+     "occ": [
+      "w5605"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5605"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "dying lightning",
+     "occ": [
+      "w1620",
+      "w6078"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1620"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "Zar'vokh"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 447,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w1123",
+   "surface": "void",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "cold, blue data-light",
+     "occ": [
+      "w2268",
+      "p26occ6",
+      "w449",
+      "w1804",
+      "p189occ4",
+      "w1136"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2268"
+    },
+    {
+     "line": 8,
+     "aspect": "surroundings",
+     "words": "the void",
+     "occ": [
+      "w20occ4",
+      "w1123"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ4"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "JURISDICTION QUERY: STATE ARRIVAL AUTHORITY FOR ZAR'VOKH (SPIRE-9)"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the Ghost Spire",
+     "occ": [
+      "w20occ3",
+      "w11719",
+      "w11128"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 445,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w15712",
+   "surface": "ZAR'VOKH",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 10,
+     "aspect": "new place",
+     "words": "SPIRE-9",
+     "occ": [
+      "w15131",
+      "p189occ5",
+      "w3646occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15131"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 470,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w15131",
+   "surface": "SPIRE-9",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "cold, blue data-light",
+     "occ": [
+      "w2268",
+      "p26occ6",
+      "w449",
+      "w1804",
+      "p189occ4",
+      "w1136"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2268"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "crackling around them like dying lightning",
+     "occ": [
+      "w5605",
+      "w267",
+      "w147",
+      "w32",
+      "w1620",
+      "w6078"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5605"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "void",
+     "occ": [
+      "w1123"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1123"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 10,
+     "aspect": "new place",
+     "words": "ZAR'VOKH",
+     "occ": [
+      "w15712",
+      "p15713"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15712"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 468,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w15257",
+   "surface": "Zar’Vokh",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    14,
+    40
+   ],
+   "context_lines": [
+    12,
+    14,
+    16,
+    38,
+    40,
+    42
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "shape_size",
+     "words": "wasn’t a planet",
+     "occ": [
+      "w69occ6",
+      "p10997occ9",
+      "w27occ20",
+      "w268"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w69occ6"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "filing cabinet for reality",
+     "occ": [
+      "w7127occ2",
+      "w15722",
+      "w324occ2",
+      "w62occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w7127occ2"
+    },
+    {
+     "line": 42,
+     "aspect": "shape_size",
+     "words": "vast, hollow planetary shell",
+     "occ": [
+      "w2181",
+      "p26occ20",
+      "w7604",
+      "w103",
+      "w4737"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2181"
+    },
+    {
+     "line": 42,
+     "aspect": "terrain",
+     "words": "smooth, metallic alloy",
+     "occ": [
+      "w2732",
+      "p26occ21",
+      "w7271",
+      "w4567"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2732"
+    },
+    {
+     "line": 42,
+     "aspect": "terrain",
+     "words": "etched with endlessly scrolling fine print",
+     "occ": [
+      "w4605occ2",
+      "w88",
+      "w10356",
+      "w14991",
+      "w1758",
+      "w14840"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w4605occ2"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "glowing blue clauses",
+     "occ": [
+      "w1837occ2",
+      "w449occ2",
+      "w15723"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1837occ2"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "override protocols",
+     "occ": [
+      "w1829",
+      "w3057"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1829"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "sub-jurisdictions",
+     "occ": [
+      "w11463",
+      "p189occ9",
+      "w15724"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w11463"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "The air hummed",
+     "occ": [
+      "w10occ6",
+      "w1245",
+      "w2680"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ6"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "The “sky” was a vaulted lattice",
+     "occ": [
+      "w10occ5",
+      "p6739occ13",
+      "w445",
+      "p6740occ13",
+      "w69occ9",
+      "w27occ24",
+      "w6851",
+      "w406"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 601,
+    "generated_tokens": 123,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w6984",
+   "surface": "door",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    20,
+    72
+   ],
+   "context_lines": [
+    18,
+    20,
+    22,
+    70,
+    72,
+    74
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 20,
+     "aspect": "structure",
+     "words": "the door",
+     "occ": [
+      "w20occ11",
+      "w6984"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ11"
+    },
+    {
+     "line": 20,
+     "aspect": "spatial",
+     "words": "between the glowing legal text",
+     "occ": [
+      "w22",
+      "w20occ8",
+      "w1837",
+      "w7758",
+      "w2093"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w22"
+    },
+    {
+     "line": 20,
+     "aspect": "spatial",
+     "words": "the space between the glowing legal text",
+     "occ": [
+      "w20occ7",
+      "w190occ2",
+      "w22",
+      "w20occ8",
+      "w1837",
+      "w7758",
+      "w2093"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ7"
+    },
+    {
+     "line": 20,
+     "aspect": "spatial",
+     "words": "the gap where the door forgot to meet the wall",
+     "occ": [
+      "w20occ12",
+      "w834",
+      "w29",
+      "w20occ13",
+      "w6984occ2",
+      "w9155",
+      "w71occ3",
+      "w3198",
+      "w20occ14",
+      "w1709"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ12"
+    },
+    {
+     "line": 72,
+     "aspect": "structure",
+     "words": "A door",
+     "occ": [
+      "w233occ5",
+      "w6984occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w233occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 649,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w7141",
+   "surface": "corridor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    28,
+    72,
+    76
+   ],
+   "context_lines": [
+    26,
+    28,
+    30,
+    70,
+    72,
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 28,
+     "aspect": "appearance",
+     "words": "A corridor of unregistered potential",
+     "occ": [
+      "w233occ2",
+      "w7141",
+      "w38occ7",
+      "w15719",
+      "w40"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w233occ2"
+    },
+    {
+     "line": 72,
+     "aspect": "shape_size",
+     "words": "Every corridor",
+     "occ": [
+      "w1797",
+      "w7141occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1797"
+    },
+    {
+     "line": 72,
+     "aspect": "structure",
+     "words": "A door",
+     "occ": [
+      "w233occ5",
+      "w6984occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w233occ5"
+    },
+    {
+     "line": 72,
+     "aspect": "structure",
+     "words": "A floor-panel",
+     "occ": [
+      "w233occ6",
+      "w3710occ2",
+      "p189occ13",
+      "w12992"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w233occ6"
+    },
+    {
+     "line": 76,
+     "aspect": "spatial",
+     "words": "a fork in the corridor",
+     "occ": [
+      "w27occ39",
+      "w13425",
+      "w19occ15",
+      "w20occ38",
+      "w7141occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ39"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "architectural shadow",
+     "occ": [
+      "w9104",
+      "w799occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w9104"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "glowing glyphs",
+     "occ": [
+      "w1837occ4",
+      "w9137occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1837occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 741,
+    "generated_tokens": 65,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w103",
+   "surface": "planetary shell",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    42
+   ],
+   "context_lines": [
+    40,
+    42,
+    44
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 42,
+     "aspect": "appearance",
+     "words": "vast, hollow planetary shell",
+     "occ": [
+      "w2181",
+      "p26occ20",
+      "w7604",
+      "w103",
+      "w4737"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2181"
+    },
+    {
+     "line": 42,
+     "aspect": "terrain",
+     "words": "smooth, metallic alloy",
+     "occ": [
+      "w2732",
+      "p26occ21",
+      "w7271",
+      "w4567"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2732"
+    },
+    {
+     "line": 42,
+     "aspect": "terrain",
+     "words": "etched with endlessly scrolling fine print",
+     "occ": [
+      "w4605occ2",
+      "w88",
+      "w10356",
+      "w14991",
+      "w1758",
+      "w14840"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w4605occ2"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "vaulted lattice of glowing blue clauses",
+     "occ": [
+      "w6851",
+      "w406",
+      "w38occ11",
+      "w1837occ2",
+      "w449occ2",
+      "w15723"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w6851"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "override protocols",
+     "occ": [
+      "w1829",
+      "w3057"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1829"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "sub-jurisdictions",
+     "occ": [
+      "w11463",
+      "p189occ9",
+      "w15724"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w11463"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "The air hummed",
+     "occ": [
+      "w10occ6",
+      "w1245",
+      "w2680"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ6"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "the hum had weight",
+     "occ": [
+      "w20occ25",
+      "w4495occ2",
+      "w98",
+      "w343"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ25"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "it pressed against their eardrums with the density of precedent",
+     "occ": [
+      "w281occ4",
+      "w952occ2",
+      "w197occ3",
+      "w48",
+      "w13149",
+      "w88occ2",
+      "w20occ26",
+      "w2247",
+      "w38occ12",
+      "w5618"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w281occ4"
+    },
+    {
+     "line": 44,
+     "aspect": "light_atmosphere",
+     "words": "Sound behaved strangely",
+     "occ": [
+      "w1297",
+      "w15725",
+      "w2659"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1297"
+    },
+    {
+     "line": 44,
+     "aspect": "structure",
+     "words": "nearby glyph",
+     "occ": [
+      "w2017",
+      "w7043"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2017"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 505,
+    "generated_tokens": 142,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w445",
+   "surface": "sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    42
+   ],
+   "context_lines": [
+    40,
+    42,
+    44
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 42,
+     "aspect": "appearance",
+     "words": "The “sky” was a vaulted lattice of glowing blue clauses, override protocols, and sub-jurisdictions.",
+     "occ": [
+      "w10occ5",
+      "p6739occ13",
+      "w445",
+      "p6740occ13",
+      "w69occ9",
+      "w27occ24",
+      "w6851",
+      "w406",
+      "w38occ11",
+      "w1837occ2",
+      "w449occ2",
+      "w15723",
+      "p26occ22",
+      "w1829",
+      "w3057",
+      "p26occ23",
+      "w24occ3",
+      "w11463",
+      "p189occ9",
+      "w15724",
+      "p7occ34"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ5"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "glowing blue clauses, override protocols, and sub-jurisdictions",
+     "occ": [
+      "w1837occ2",
+      "w449occ2",
+      "w15723",
+      "p26occ22",
+      "w1829",
+      "w3057",
+      "p26occ23",
+      "w24occ3",
+      "w11463",
+      "p189occ9",
+      "w15724"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1837occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 504,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w3710",
+   "surface": "floor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    44
+   ],
+   "context_lines": [
+    42,
+    44,
+    46
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 42,
+     "aspect": "terrain",
+     "words": "smooth, metallic alloy",
+     "occ": [
+      "w2732",
+      "p26occ21",
+      "w7271",
+      "w4567"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2732"
+    },
+    {
+     "line": 42,
+     "aspect": "terrain",
+     "words": "etched with endlessly scrolling fine print",
+     "occ": [
+      "w4605occ2",
+      "w88",
+      "w10356",
+      "w14991",
+      "w1758",
+      "w14840"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w4605occ2"
+    },
+    {
+     "line": 44,
+     "aspect": "structure",
+     "words": "floor",
+     "occ": [
+      "w3710"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w3710"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 505,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w15729",
+   "surface": "JURISDICTIONAL LAYER",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    52
+   ],
+   "context_lines": [
+    50,
+    52,
+    54
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 52,
+     "aspect": "new place",
+     "words": "JURISDICTIONAL LAYER",
+     "occ": [
+      "w15729",
+      "w15730"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15729"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 437,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w3710occ2",
+   "surface": "floor-panel",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    72
+   ],
+   "context_lines": [
+    70,
+    72,
+    74
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 72,
+     "aspect": "structure",
+     "words": "A floor-panel",
+     "occ": [
+      "w233occ6",
+      "w3710occ2",
+      "p189occ13",
+      "w12992"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w233occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 522,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w13425",
+   "surface": "fork",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "corridor",
+     "occ": [
+      "w7141occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w7141occ3"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "architectural shadow",
+     "occ": [
+      "w9104",
+      "w799occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w9104"
+    },
+    {
+     "line": 76,
+     "aspect": "spatial",
+     "words": "fork in the corridor",
+     "occ": [
+      "w13425",
+      "w19occ15",
+      "w20occ38",
+      "w7141occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w13425"
+    },
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "bridge",
+     "occ": [
+      "w283"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w283"
+    },
+    {
+     "line": 78,
+     "aspect": "terrain",
+     "words": "chasm",
+     "occ": [
+      "w11882"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w11882"
+    },
+    {
+     "line": 78,
+     "aspect": "water",
+     "words": "data-streams",
+     "occ": [
+      "w1804occ3",
+      "p189occ16",
+      "w528"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1804occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 549,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w2662",
+   "surface": "chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    78
+   ],
+   "context_lines": [
+    76,
+    78,
+    80
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 78,
+     "aspect": "shape_size",
+     "words": "vast chamber",
+     "occ": [
+      "w2181occ2",
+      "w2662"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2181occ2"
+    },
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "A bridge",
+     "occ": [
+      "w233occ8",
+      "w283"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w233occ8"
+    },
+    {
+     "line": 78,
+     "aspect": "water",
+     "words": "chasm of blinking data-streams",
+     "occ": [
+      "w11882",
+      "w38occ18",
+      "w11400",
+      "w1804occ3",
+      "p189occ16",
+      "w528"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w11882"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 498,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w283",
+   "surface": "bridge",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    78,
+    84
+   ],
+   "context_lines": [
+    76,
+    78,
+    80,
+    82,
+    84,
+    86
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "A bridge",
+     "occ": [
+      "w233occ8",
+      "w283"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w233occ8"
+    },
+    {
+     "line": 78,
+     "aspect": "terrain",
+     "words": "a chasm",
+     "occ": [
+      "w27occ45",
+      "w11882"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ45"
+    },
+    {
+     "line": 78,
+     "aspect": "water",
+     "words": "data-streams",
+     "occ": [
+      "w1804occ3",
+      "p189occ16",
+      "w528"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1804occ3"
+    },
+    {
+     "line": 84,
+     "aspect": "spatial",
+     "words": "vertical pillar",
+     "occ": [
+      "w2486",
+      "w2559"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2486"
+    },
+    {
+     "line": 84,
+     "aspect": "spatial",
+     "words": "beside them",
+     "occ": [
+      "w2217occ2",
+      "w147occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2217occ2"
+    },
+    {
+     "line": 86,
+     "aspect": "spatial",
+     "words": "horizontal",
+     "occ": [
+      "w15756"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15756"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 633,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w11882",
+   "surface": "chasm",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    78,
+    84
+   ],
+   "context_lines": [
+    76,
+    78,
+    80,
+    82,
+    84,
+    86
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "A bridge",
+     "occ": [
+      "w233occ8",
+      "w283"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w233occ8"
+    },
+    {
+     "line": 78,
+     "aspect": "water",
+     "words": "chasm of blinking data-streams",
+     "occ": [
+      "w11882",
+      "w38occ18",
+      "w11400",
+      "w1804occ3",
+      "p189occ16",
+      "w528"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w11882"
+    },
+    {
+     "line": 84,
+     "aspect": "shape_size",
+     "words": "The chasm yawned",
+     "occ": [
+      "w10occ16",
+      "w11882occ2",
+      "w11971"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ16"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 634,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w15750",
+   "surface": "CROSSING",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    78
+   ],
+   "context_lines": [
+    76,
+    78,
+    80
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "A bridge",
+     "occ": [
+      "w233occ8",
+      "w283"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w233occ8"
+    },
+    {
+     "line": 78,
+     "aspect": "terrain",
+     "words": "a chasm of blinking data-streams",
+     "occ": [
+      "w27occ45",
+      "w11882",
+      "w38occ18",
+      "w11400",
+      "w1804occ3",
+      "p189occ16",
+      "w528"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ45"
+    },
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "The sign at its head",
+     "occ": [
+      "w10occ12",
+      "w9125",
+      "w220occ3",
+      "w265occ6",
+      "w1224"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ12"
+    },
+    {
+     "line": 78,
+     "aspect": "spatial",
+     "words": "A bridge crossed a chasm",
+     "occ": [
+      "w233occ8",
+      "w283",
+      "w2051",
+      "w27occ45",
+      "w11882"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w233occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 499,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ254",
+   "surface": "the world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    390
+   ],
+   "context_lines": [
+    388,
+    390,
+    392
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 390,
+     "aspect": "new place",
+     "words": "the world behind them",
+     "occ": [
+      "w20occ254",
+      "w510occ11",
+      "w2506occ2",
+      "w147occ13"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ254"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 446,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w7153",
+   "surface": "narrow passage",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    92
+   ],
+   "context_lines": [
+    90,
+    92,
+    94
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 92,
+     "aspect": "shape_size",
+     "words": "narrow passage",
+     "occ": [
+      "w7153",
+      "w1718"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w7153"
+    },
+    {
+     "line": 92,
+     "aspect": "structure",
+     "words": "inner strata",
+     "occ": [
+      "w5954",
+      "w96"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5954"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w5954",
+   "surface": "inner strata",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    92
+   ],
+   "context_lines": [
+    90,
+    92,
+    94
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 92,
+     "aspect": "structure",
+     "words": "inner strata",
+     "occ": [
+      "w5954",
+      "w96"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5954"
+    },
+    {
+     "line": 92,
+     "aspect": "spatial",
+     "words": "inner strata",
+     "occ": [
+      "w5954",
+      "w96"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5954"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w1046",
+   "surface": "final door",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    116
+   ],
+   "context_lines": [
+    114,
+    116,
+    118
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 116,
+     "aspect": "structure",
+     "words": "the final door",
+     "occ": [
+      "w20occ53",
+      "w1046",
+      "w6984occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ53"
+    },
+    {
+     "line": 116,
+     "aspect": "material",
+     "words": "a curtain of solid sound",
+     "occ": [
+      "w27occ55",
+      "w13161",
+      "w38occ25",
+      "w4777occ2",
+      "w567"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ55"
+    },
+    {
+     "line": 116,
+     "aspect": "material",
+     "words": "the layered echoes of every verdict ever passed here",
+     "occ": [
+      "w20occ55",
+      "w2140",
+      "w2400",
+      "w38occ26",
+      "w1116occ2",
+      "w15786",
+      "w1685occ2",
+      "w664occ2",
+      "w675occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ55"
+    },
+    {
+     "line": 116,
+     "aspect": "structure",
+     "words": "a sonic wall",
+     "occ": [
+      "w27occ56",
+      "w4541",
+      "w1709occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ56"
+    },
+    {
+     "line": 118,
+     "aspect": "light_atmosphere",
+     "words": "the walls",
+     "occ": [
+      "w20occ56",
+      "w1114occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ56"
+    },
+    {
+     "line": 118,
+     "aspect": "light_atmosphere",
+     "words": "the floor",
+     "occ": [
+      "w20occ57",
+      "w3710occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ57"
+    },
+    {
+     "line": 118,
+     "aspect": "light_atmosphere",
+     "words": "the air itself",
+     "occ": [
+      "w20occ58",
+      "w1245occ4",
+      "w271occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ58"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 116,
+     "aspect": "new place",
+     "words": "the Core Adjudication Layer",
+     "occ": [
+      "w20occ54",
+      "w13941",
+      "w15784",
+      "w15785"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ54"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 471,
+    "generated_tokens": 99,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w13941",
+   "surface": "Core Adjudication Layer",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    116
+   ],
+   "context_lines": [
+    114,
+    116,
+    118
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 116,
+     "aspect": "structure",
+     "words": "the final door",
+     "occ": [
+      "w20occ53",
+      "w1046",
+      "w6984occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ53"
+    },
+    {
+     "line": 116,
+     "aspect": "material",
+     "words": "a curtain of solid sound",
+     "occ": [
+      "w27occ55",
+      "w13161",
+      "w38occ25",
+      "w4777occ2",
+      "w567"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ55"
+    },
+    {
+     "line": 116,
+     "aspect": "material",
+     "words": "the layered echoes of every verdict ever passed here",
+     "occ": [
+      "w20occ55",
+      "w2140",
+      "w2400",
+      "w38occ26",
+      "w1116occ2",
+      "w15786",
+      "w1685occ2",
+      "w664occ2",
+      "w675occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ55"
+    },
+    {
+     "line": 116,
+     "aspect": "structure",
+     "words": "a sonic wall",
+     "occ": [
+      "w27occ56",
+      "w4541",
+      "w1709occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ56"
+    },
+    {
+     "line": 118,
+     "aspect": "light_atmosphere",
+     "words": "the walls",
+     "occ": [
+      "w20occ56",
+      "w1114occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ56"
+    },
+    {
+     "line": 118,
+     "aspect": "light_atmosphere",
+     "words": "the floor",
+     "occ": [
+      "w20occ57",
+      "w3710occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ57"
+    },
+    {
+     "line": 118,
+     "aspect": "light_atmosphere",
+     "words": "the air itself",
+     "occ": [
+      "w20occ58",
+      "w1245occ4",
+      "w271occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ58"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 116,
+     "aspect": "new place",
+     "words": "the Core Adjudication Layer",
+     "occ": [
+      "w20occ54",
+      "w13941",
+      "w15784",
+      "w15785"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ54"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 474,
+    "generated_tokens": 99,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w1922",
+   "surface": "heart of the machine",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    130
+   ],
+   "context_lines": [
+    128,
+    130,
+    132
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 130,
+     "aspect": "spatial",
+     "words": "heart of the machine",
+     "occ": [
+      "w1922",
+      "w38occ28",
+      "w20occ60",
+      "w5758"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1922"
+    },
+    {
+     "line": 132,
+     "aspect": "shape_size",
+     "words": "sphere",
+     "occ": [
+      "w8647"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w8647"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "profound, ordered silence",
+     "occ": [
+      "w3705occ2",
+      "p26occ81",
+      "w6829",
+      "w665occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w3705occ2"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "solidified data",
+     "occ": [
+      "w1210",
+      "w1804occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1210"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "legal code",
+     "occ": [
+      "w7758occ2",
+      "w3186"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w7758occ2"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "precedent files",
+     "occ": [
+      "w5618occ3",
+      "w15797"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5618occ3"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "judgment transcripts",
+     "occ": [
+      "w5341",
+      "w15798"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5341"
+    },
+    {
+     "line": 132,
+     "aspect": "appearance",
+     "words": "glowing blue text",
+     "occ": [
+      "w1837occ5",
+      "w449occ3",
+      "w2093occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1837occ5"
+    },
+    {
+     "line": 132,
+     "aspect": "appearance",
+     "words": "honeycomb",
+     "occ": [
+      "w15799"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15799"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "pulsed like a slow, reasoning heart",
+     "occ": [
+      "w2167occ2",
+      "w32occ3",
+      "w27occ62",
+      "w473",
+      "p26occ85",
+      "w4500",
+      "w1922occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2167occ2"
+    },
+    {
+     "line": 132,
+     "aspect": "structure",
+     "words": "lattice of pure white logic-rays",
+     "occ": [
+      "w406occ2",
+      "w38occ32",
+      "w39occ2",
+      "w2131",
+      "w929occ3",
+      "p189occ24",
+      "w15800"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w406occ2"
+    },
+    {
+     "line": 132,
+     "aspect": "spatial",
+     "words": "center",
+     "occ": [
+      "w2070"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2070"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 494,
+    "generated_tokens": 129,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w13941occ2",
+   "surface": "Core Adjudication Chamber",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    132
+   ],
+   "context_lines": [
+    130,
+    132,
+    134
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 130,
+     "aspect": "surroundings",
+     "words": "The curtain of woven verdicts",
+     "occ": [
+      "w10occ25",
+      "w13161occ2",
+      "w38occ27",
+      "w1812occ4",
+      "w15716occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ25"
+    },
+    {
+     "line": 132,
+     "aspect": "shape_size",
+     "words": "sphere",
+     "occ": [
+      "w8647"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w8647"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "profound, ordered silence",
+     "occ": [
+      "w3705occ2",
+      "p26occ81",
+      "w6829",
+      "w665occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w3705occ2"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "solidified data",
+     "occ": [
+      "w1210",
+      "w1804occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1210"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "legal code",
+     "occ": [
+      "w7758occ2",
+      "w3186"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w7758occ2"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "precedent files",
+     "occ": [
+      "w5618occ3",
+      "w15797"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5618occ3"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "judgment transcripts",
+     "occ": [
+      "w5341",
+      "w15798"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5341"
+    },
+    {
+     "line": 132,
+     "aspect": "appearance",
+     "words": "glowing blue text",
+     "occ": [
+      "w1837occ5",
+      "w449occ3",
+      "w2093occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1837occ5"
+    },
+    {
+     "line": 132,
+     "aspect": "structure",
+     "words": "honeycomb",
+     "occ": [
+      "w15799"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15799"
+    },
+    {
+     "line": 132,
+     "aspect": "structure",
+     "words": "lattice of pure white logic-rays",
+     "occ": [
+      "w406occ2",
+      "w38occ32",
+      "w39occ2",
+      "w2131",
+      "w929occ3",
+      "p189occ24",
+      "w15800"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w406occ2"
+    },
+    {
+     "line": 134,
+     "aspect": "appearance",
+     "words": "geometric fusion",
+     "occ": [
+      "w1175",
+      "w7914"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1175"
+    },
+    {
+     "line": 134,
+     "aspect": "material",
+     "words": "crystalline biocomputers",
+     "occ": [
+      "w36",
+      "w15802"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w36"
+    },
+    {
+     "line": 134,
+     "aspect": "material",
+     "words": "preserved neural tissue",
+     "occ": [
+      "w4390",
+      "w1037",
+      "w3347"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w4390"
+    },
+    {
+     "line": 134,
+     "aspect": "material",
+     "words": "Nephoretti brain matter",
+     "occ": [
+      "w688",
+      "w7988",
+      "w1042"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w688"
+    },
+    {
+     "line": 134,
+     "aspect": "material",
+     "words": "Anunnaki synaptic latticework",
+     "occ": [
+      "w2976",
+      "w15804",
+      "w12273"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2976"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 134,
+     "aspect": "material",
+     "words": "draconic brain matter"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 132,
+     "aspect": "new place",
+     "words": "Core Adjudication Cortex",
+     "occ": [
+      "w13941occ3",
+      "w15784occ3",
+      "w15801"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w13941occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 4.0,
+    "truncated": false,
+    "prompt_tokens": 553,
+    "generated_tokens": 188,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w8647",
+   "surface": "sphere",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    132
+   ],
+   "context_lines": [
+    130,
+    132,
+    134
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 132,
+     "aspect": "shape_size",
+     "words": "sphere",
+     "occ": [
+      "w8647"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w8647"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "solidified data",
+     "occ": [
+      "w1210",
+      "w1804occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1210"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "legal code",
+     "occ": [
+      "w7758occ2",
+      "w3186"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w7758occ2"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "precedent files",
+     "occ": [
+      "w5618occ3",
+      "w15797"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5618occ3"
+    },
+    {
+     "line": 132,
+     "aspect": "material",
+     "words": "judgment transcripts",
+     "occ": [
+      "w5341",
+      "w15798"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5341"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "glowing blue text",
+     "occ": [
+      "w1837occ5",
+      "w449occ3",
+      "w2093occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1837occ5"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "pulsed like a slow, reasoning heart",
+     "occ": [
+      "w2167occ2",
+      "w32occ3",
+      "w27occ62",
+      "w473",
+      "p26occ85",
+      "w4500",
+      "w1922occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2167occ2"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "profound, ordered silence",
+     "occ": [
+      "w3705occ2",
+      "p26occ81",
+      "w6829",
+      "w665occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w3705occ2"
+    },
+    {
+     "line": 132,
+     "aspect": "structure",
+     "words": "honeycomb",
+     "occ": [
+      "w15799"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15799"
+    },
+    {
+     "line": 132,
+     "aspect": "structure",
+     "words": "lattice of pure white logic-rays",
+     "occ": [
+      "w406occ2",
+      "w38occ32",
+      "w39occ2",
+      "w2131",
+      "w929occ3",
+      "p189occ24",
+      "w15800"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w406occ2"
+    },
+    {
+     "line": 132,
+     "aspect": "spatial",
+     "words": "center",
+     "occ": [
+      "w2070"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2070"
+    },
+    {
+     "line": 134,
+     "aspect": "material",
+     "words": "crystalline biocomputers",
+     "occ": [
+      "w36",
+      "w15802"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w36"
+    },
+    {
+     "line": 134,
+     "aspect": "material",
+     "words": "preserved neural tissue",
+     "occ": [
+      "w4390",
+      "w1037",
+      "w3347"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w4390"
+    },
+    {
+     "line": 134,
+     "aspect": "material",
+     "words": "Nephoretti brain matter",
+     "occ": [
+      "w688",
+      "w7988",
+      "w1042"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w688"
+    },
+    {
+     "line": 134,
+     "aspect": "material",
+     "words": "Anunnaki synaptic latticework",
+     "occ": [
+      "w2976",
+      "w15804",
+      "w12273"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2976"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 134,
+     "aspect": "material",
+     "words": "draconic brain matter"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.9,
+    "truncated": false,
+    "prompt_tokens": 549,
+    "generated_tokens": 182,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ126",
+   "surface": "the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    218
+   ],
+   "context_lines": [
+    216,
+    218,
+    220
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 218,
+     "aspect": "light_atmosphere",
+     "words": "echoing in the chamber",
+     "occ": [
+      "w5486",
+      "w19occ26",
+      "w20occ126",
+      "w2662occ6"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w5486"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 218,
+     "aspect": "light_atmosphere",
+     "words": "white-hot and pure"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w6281",
+   "surface": "Nodes",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    164
+   ],
+   "context_lines": [
+    162,
+    164,
+    166
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 164,
+     "aspect": "appearance",
+     "words": "Nodes glowed green (stable), yellow (managed), or red (critical)",
+     "occ": [
+      "w6281",
+      "w1722",
+      "w1119",
+      "p2276occ4",
+      "w159",
+      "p2277occ4",
+      "p26occ107",
+      "w15260",
+      "p2276occ5",
+      "w1331",
+      "p2277occ5",
+      "p26occ108",
+      "w386occ3",
+      "w794occ2",
+      "p2276occ6",
+      "w3491",
+      "p2277occ6"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w6281"
+    },
+    {
+     "line": 164,
+     "aspect": "structure",
+     "words": "spire network",
+     "occ": [
+      "w4655",
+      "w2800occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w4655"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 534,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w10occ35",
+   "surface": "The chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    174,
+    304,
+    378
+   ],
+   "context_lines": [
+    172,
+    174,
+    176,
+    302,
+    304,
+    306,
+    376,
+    378,
+    380
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 174,
+     "aspect": "light_atmosphere",
+     "words": "The chamber darkened",
+     "occ": [
+      "w10occ35",
+      "w2662occ5",
+      "w7537"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ35"
+    },
+    {
+     "line": 304,
+     "aspect": "structure",
+     "words": "The floor beneath Kyh’s feet",
+     "occ": [
+      "w10occ71",
+      "w3710occ5",
+      "w341",
+      "w15603occ16",
+      "p4552occ50",
+      "w342occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ71"
+    },
+    {
+     "line": 304,
+     "aspect": "structure",
+     "words": "re-forming as a wall ten feet to his left",
+     "occ": [
+      "w10128",
+      "p189occ38",
+      "w120occ3",
+      "w52occ16",
+      "w27occ134",
+      "w1709occ4",
+      "w1951",
+      "w342occ3",
+      "w71occ54",
+      "w136occ44",
+      "w1064"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10128"
+    },
+    {
+     "line": 304,
+     "aspect": "spatial",
+     "words": "ten feet to his left",
+     "occ": [
+      "w1951",
+      "w342occ3",
+      "w71occ54",
+      "w136occ44",
+      "w1064"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1951"
+    },
+    {
+     "line": 378,
+     "aspect": "structure",
+     "words": "The chamber began to dissolve at the edges",
+     "occ": [
+      "w10occ97",
+      "w2662occ11",
+      "w577occ2",
+      "w71occ83",
+      "w5096",
+      "w220occ20",
+      "w20occ240",
+      "w203occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ97"
+    },
+    {
+     "line": 378,
+     "aspect": "structure",
+     "words": "The glowing legal code on the walls",
+     "occ": [
+      "w10occ98",
+      "w1837occ10",
+      "w7758occ9",
+      "w3186occ5",
+      "w605occ31",
+      "w20occ241",
+      "w1114occ8"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ98"
+    },
+    {
+     "line": 378,
+     "aspect": "light_atmosphere",
+     "words": "evaporating into static",
+     "occ": [
+      "w1262",
+      "w65occ17",
+      "w4647occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1262"
+    },
+    {
+     "line": 378,
+     "aspect": "structure",
+     "words": "becoming a dead circuit in the network",
+     "occ": [
+      "w1204",
+      "w27occ169",
+      "w3669occ2",
+      "w13433",
+      "w19occ51",
+      "w20occ242",
+      "w2800occ8"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1204"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 304,
+     "aspect": "light_atmosphere",
+     "words": "Gravity... became a weapon"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 834,
+    "generated_tokens": 130,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ89",
+   "surface": "the Cortex",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    174,
+    204,
+    208,
+    350
+   ],
+   "context_lines": [
+    172,
+    174,
+    176,
+    202,
+    204,
+    206,
+    208,
+    210,
+    348,
+    350,
+    352
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 174,
+     "aspect": "light_atmosphere",
+     "words": "The chamber darkened",
+     "occ": [
+      "w10occ35",
+      "w2662occ5",
+      "w7537"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ35"
+    },
+    {
+     "line": 174,
+     "aspect": "spatial",
+     "words": "Between them and the Cortex",
+     "occ": [
+      "w6001",
+      "w147occ9",
+      "w24occ20",
+      "w20occ89",
+      "w15801occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w6001"
+    },
+    {
+     "line": 174,
+     "aspect": "light_atmosphere",
+     "words": "a cold, tactical display",
+     "occ": [
+      "w27occ83",
+      "w2268occ5",
+      "p26occ114",
+      "w2992",
+      "w5595"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ83"
+    },
+    {
+     "line": 174,
+     "aspect": "structure",
+     "words": "The Anunnaki entropy beam",
+     "occ": [
+      "w10occ37",
+      "w2976occ2",
+      "w5515",
+      "w10457occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ37"
+    },
+    {
+     "line": 174,
+     "aspect": "structure",
+     "words": "The 250’s defensive formation",
+     "occ": [
+      "w10occ38",
+      "w11511occ2",
+      "p4552occ23",
+      "w2081",
+      "w152"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ38"
+    },
+    {
+     "line": 174,
+     "aspect": "structure",
+     "words": "Alternative formations",
+     "occ": [
+      "w4183",
+      "w1389"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w4183"
+    },
+    {
+     "line": 204,
+     "aspect": "structure",
+     "words": "the Cortex",
+     "occ": [
+      "w20occ114",
+      "w15801occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ114"
+    },
+    {
+     "line": 208,
+     "aspect": "light_atmosphere",
+     "words": "the hum of the Cortex",
+     "occ": [
+      "w20occ117",
+      "w4495occ3",
+      "w38occ64",
+      "w20occ118",
+      "w15801occ5"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ117"
+    },
+    {
+     "line": 348,
+     "aspect": "structure",
+     "words": "The Core Adjudication Cortex",
+     "occ": [
+      "w10occ87",
+      "w13941occ7",
+      "w15784occ5",
+      "w15801occ15"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ87"
+    },
+    {
+     "line": 348,
+     "aspect": "light_atmosphere",
+     "words": "The lattice of light around it",
+     "occ": [
+      "w10occ89",
+      "w406occ9",
+      "w38occ101",
+      "w1136occ14",
+      "w267occ8",
+      "w281occ37"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ89"
+    },
+    {
+     "line": 348,
+     "aspect": "light_atmosphere",
+     "words": "a soft, passive glow",
+     "occ": [
+      "w27occ154",
+      "w1723",
+      "p26occ257",
+      "w6624",
+      "w1791"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ154"
+    },
+    {
+     "line": 350,
+     "aspect": "spatial",
+     "words": "the Cortex itself",
+     "occ": [
+      "w20occ222",
+      "w15801occ16",
+      "w271occ6"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ222"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.6,
+    "truncated": false,
+    "prompt_tokens": 903,
+    "generated_tokens": 156,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w27occ84",
+   "surface": "a legal-argument construct",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    182
+   ],
+   "context_lines": [
+    180,
+    182,
+    184
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 182,
+     "aspect": "new place",
+     "words": "legal-argument construct",
+     "occ": [
+      "w7758occ4",
+      "p189occ30",
+      "w4515",
+      "w8978occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w7758occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 558,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ140",
+   "surface": "the chamber walls",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    230,
+    252
+   ],
+   "context_lines": [
+    228,
+    230,
+    232,
+    250,
+    252,
+    254
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 230,
+     "aspect": "appearance",
+     "words": "burning golden against the cold blue",
+     "occ": [
+      "w4858occ2",
+      "w3008",
+      "w197occ6",
+      "w20occ141",
+      "w2268occ6",
+      "w449occ5"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w4858occ2"
+    },
+    {
+     "line": 230,
+     "aspect": "structure",
+     "words": "chamber walls",
+     "occ": [
+      "w2662occ7",
+      "w1114occ5"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2662occ7"
+    },
+    {
+     "line": 252,
+     "aspect": "appearance",
+     "words": "glowing blue glyphs across the chamber walls",
+     "occ": [
+      "w1837occ8",
+      "w449occ6",
+      "w9137occ3",
+      "w84occ3",
+      "w20occ149",
+      "w2662occ8",
+      "w1114occ6"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1837occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 565,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ212",
+   "surface": "the Core Cortex",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    330
+   ],
+   "context_lines": [
+    328,
+    330,
+    332
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 330,
+     "aspect": "structure",
+     "words": "the Core Cortex",
+     "occ": [
+      "w20occ212",
+      "w13941occ6",
+      "w15801occ13"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ212"
+    },
+    {
+     "line": 330,
+     "aspect": "light_atmosphere",
+     "words": "pulsing lattice of light",
+     "occ": [
+      "w2803occ3",
+      "w406occ7",
+      "w38occ96",
+      "w1136occ12"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2803occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ239",
+   "surface": "the spire",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    374
+   ],
+   "context_lines": [
+    372,
+    374,
+    376
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 374,
+     "aspect": "appearance",
+     "words": "A low groan vibrated through the spire",
+     "occ": [
+      "w233occ25",
+      "w1365",
+      "w7160",
+      "w1408",
+      "w35occ14",
+      "w20occ239",
+      "w4655occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w233occ25"
+    },
+    {
+     "line": 374,
+     "aspect": "structure",
+     "words": "the spire",
+     "occ": [
+      "w20occ239",
+      "w4655occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ239"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 480,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w10occ57",
+   "surface": "The Core Adjudication Cortex",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    254,
+    348
+   ],
+   "context_lines": [
+    252,
+    254,
+    256,
+    346,
+    348,
+    350
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 254,
+     "aspect": "shape_size",
+     "words": "floated in its lattice",
+     "occ": [
+      "w8893occ3",
+      "w19occ32",
+      "w265occ19",
+      "w406occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w8893occ3"
+    },
+    {
+     "line": 254,
+     "aspect": "appearance",
+     "words": "preserved tissue within seeming to pulse with a slower, more uncertain rhythm",
+     "occ": [
+      "w4390occ2",
+      "w3347occ2",
+      "w258occ5",
+      "w4112",
+      "w71occ44",
+      "w1838",
+      "w88occ19",
+      "w27occ106",
+      "w8748",
+      "p26occ167",
+      "w359",
+      "w2420",
+      "w2060"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w4390occ2"
+    },
+    {
+     "line": 348,
+     "aspect": "light_atmosphere",
+     "words": "The Core Adjudication Cortex dimmed",
+     "occ": [
+      "w10occ87",
+      "w13941occ7",
+      "w15784occ5",
+      "w15801occ15",
+      "w1822"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ87"
+    },
+    {
+     "line": 348,
+     "aspect": "light_atmosphere",
+     "words": "The lattice of light around it faded to a soft, passive glow",
+     "occ": [
+      "w10occ89",
+      "w406occ9",
+      "w38occ101",
+      "w1136occ14",
+      "w267occ8",
+      "w281occ37",
+      "w7650",
+      "w71occ75",
+      "w27occ154",
+      "w1723",
+      "p26occ257",
+      "w6624",
+      "w1791"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ89"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 657,
+    "generated_tokens": 73,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ167",
+   "surface": "the network",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    274
+   ],
+   "context_lines": [
+    272,
+    274,
+    276
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 274,
+     "aspect": "spatial",
+     "words": "at its center",
+     "occ": [
+      "w220occ12",
+      "w265occ23",
+      "w2070occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w220occ12"
+    },
+    {
+     "line": 274,
+     "aspect": "structure",
+     "words": "The Pyramid of Order remained",
+     "occ": [
+      "w10occ63",
+      "w12829",
+      "w38occ77",
+      "w15842occ2",
+      "w286"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ63"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 548,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ158",
+   "surface": "the lattice",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    268
+   ],
+   "context_lines": [
+    266,
+    268,
+    270
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 268,
+     "aspect": "structure",
+     "words": "the lattice around the Cortex",
+     "occ": [
+      "w20occ158",
+      "w406occ5",
+      "w267occ6",
+      "w20occ159",
+      "w15801occ8"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ158"
+    },
+    {
+     "line": 268,
+     "aspect": "light_atmosphere",
+     "words": "beams of light focusing",
+     "occ": [
+      "w6855",
+      "w38occ75",
+      "w1136occ10",
+      "w5123"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w6855"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w10occ63",
+   "surface": "The Pyramid of Order",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    274
+   ],
+   "context_lines": [
+    272,
+    274,
+    276
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 274,
+     "aspect": "structure",
+     "words": "The Pyramid of Order",
+     "occ": [
+      "w10occ63",
+      "w12829",
+      "w38occ77",
+      "w15842occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ63"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 550,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w2635",
+   "surface": "Ironspire",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    278
+   ],
+   "context_lines": [
+    276,
+    278,
+    280
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 573,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w27occ123",
+   "surface": "a canyon",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    286
+   ],
+   "context_lines": [
+    284,
+    286,
+    288
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 286,
+     "aspect": "new place",
+     "words": "a canyon",
+     "occ": [
+      "w27occ123",
+      "w10662"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ123"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 528,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w27occ134",
+   "surface": "a wall",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    304
+   ],
+   "context_lines": [
+    302,
+    304,
+    306
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 304,
+     "aspect": "shape_size",
+     "words": "ten feet to his left",
+     "occ": [
+      "w1951",
+      "w342occ3",
+      "w71occ54",
+      "w136occ44",
+      "w1064"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1951"
+    },
+    {
+     "line": 304,
+     "aspect": "structure",
+     "words": "a wall",
+     "occ": [
+      "w27occ134",
+      "w1709occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ134"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ190",
+   "surface": "the room",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    304
+   ],
+   "context_lines": [
+    302,
+    304,
+    306
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 304,
+     "aspect": "appearance",
+     "words": "The chamber moved. Not a quake, but a deliberate, horrific reconfiguration.",
+     "occ": [
+      "w10occ70",
+      "w2662occ9",
+      "w457occ4",
+      "p7occ279",
+      "w1028occ9",
+      "w27occ132",
+      "w15913",
+      "p26occ203",
+      "w55occ35",
+      "w27occ133",
+      "w1852",
+      "p26occ204",
+      "w12783",
+      "w13951",
+      "p7occ280"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ70"
+    },
+    {
+     "line": 304,
+     "aspect": "structure",
+     "words": "The floor beneath Kyh’s feet became transparent, then vanished, re-forming as a wall ten feet to his left.",
+     "occ": [
+      "w10occ71",
+      "w3710occ5",
+      "w341",
+      "w15603occ16",
+      "p4552occ50",
+      "w342occ2",
+      "w329occ3",
+      "w7298",
+      "p26occ205",
+      "w235occ4",
+      "w5599occ3",
+      "p26occ206",
+      "w10128",
+      "p189occ38",
+      "w120occ3",
+      "w52occ16",
+      "w27occ134",
+      "w1709occ4",
+      "w1951",
+      "w342occ3",
+      "w71occ54",
+      "w136occ44",
+      "w1064",
+      "p7occ281"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ71"
+    },
+    {
+     "line": 304,
+     "aspect": "light_atmosphere",
+     "words": "Gravity, a polite suggestion seconds before, became a weapon.",
+     "occ": [
+      "w10828",
+      "p26occ207",
+      "w27occ135",
+      "w15914",
+      "w1934",
+      "w8417",
+      "w326occ6",
+      "p26occ208",
+      "w329occ4",
+      "w27occ136",
+      "w3144occ2",
+      "p7occ282"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10828"
+    },
+    {
+     "line": 304,
+     "aspect": "shape_size",
+     "words": "In one sector of the room, it multiplied, slamming Oreck to his knees with crushing force.",
+     "occ": [
+      "w379occ2",
+      "w556occ6",
+      "w5522",
+      "w38occ86",
+      "w20occ190",
+      "w8229",
+      "p26occ209",
+      "w281occ27",
+      "w2494",
+      "p26occ210",
+      "w9859",
+      "w8879occ23",
+      "w71occ55",
+      "w136occ45",
+      "w1742",
+      "w88occ25",
+      "w1272",
+      "w620",
+      "p7occ283"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w379occ2"
+    },
+    {
+     "line": 304,
+     "aspect": "shape_size",
+     "words": "In another, it inverted, and Geralt felt his stomach lurch as he was flung towards the now-distant ceiling.",
+     "occ": [
+      "w379occ3",
+      "w1484",
+      "p26occ211",
+      "w281occ28",
+      "w9144",
+      "p26occ212",
+      "w24occ33",
+      "w6822occ30",
+      "w1077occ6",
+      "w136occ46",
+      "w8032",
+      "w14402",
+      "w52occ17",
+      "w161occ15",
+      "w69occ54",
+      "w11780",
+      "w10915",
+      "w20occ191",
+      "w362occ3",
+      "p189occ39",
+      "w1707",
+      "w4928",
+      "p7occ284"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w379occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 139,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w10occ74",
+   "surface": "The Cortex",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    316
+   ],
+   "context_lines": [
+    314,
+    316,
+    318
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 318,
+     "aspect": "structure",
+     "words": "The Cortex was the judge’s bench",
+     "occ": [
+      "w10occ76",
+      "w15801occ11",
+      "w69occ61",
+      "w20occ202",
+      "w5371",
+      "p4552occ54",
+      "w15926"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ76"
+    },
+    {
+     "line": 318,
+     "aspect": "structure",
+     "words": "The source",
+     "occ": [
+      "w10occ77",
+      "w1477"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ77"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 316,
+     "aspect": "new place",
+     "words": "The Cortex itself",
+     "occ": [
+      "w10occ74",
+      "w15801occ10",
+      "w271occ5"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ74"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ200",
+   "surface": "the shifting rooms",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    318
+   ],
+   "context_lines": [
+    316,
+    318,
+    320
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 318,
+     "aspect": "new place",
+     "words": "The Cortex",
+     "occ": [
+      "w10occ76",
+      "w15801occ11"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ76"
+    },
+    {
+     "line": 318,
+     "aspect": "new place",
+     "words": "The constructs",
+     "occ": [
+      "w10occ75",
+      "w3399occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w10occ75"
+    },
+    {
+     "line": 318,
+     "aspect": "new place",
+     "words": "the weaponized gravity",
+     "occ": [
+      "w20occ201",
+      "w13157",
+      "w1274occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ201"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 538,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w10occ85",
+   "surface": "The shifting chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    346
+   ],
+   "context_lines": [
+    344,
+    346,
+    348
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 346,
+     "aspect": "appearance",
+     "words": "showers of fading glyphs",
+     "occ": [
+      "w15576",
+      "w38occ99",
+      "w1650",
+      "w9137occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15576"
+    },
+    {
+     "line": 346,
+     "aspect": "appearance",
+     "words": "oppressive, weaponized gravity",
+     "occ": [
+      "w6853",
+      "p26occ255",
+      "w13157occ2",
+      "w1274occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w6853"
+    },
+    {
+     "line": 348,
+     "aspect": "light_atmosphere",
+     "words": "lattice of light",
+     "occ": [
+      "w406occ9",
+      "w38occ101",
+      "w1136occ14"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w406occ9"
+    },
+    {
+     "line": 348,
+     "aspect": "light_atmosphere",
+     "words": "soft, passive glow",
+     "occ": [
+      "w1723",
+      "p26occ257",
+      "w6624",
+      "w1791"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1723"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 346,
+     "aspect": "sound",
+     "words": "sound like a hundred law books slamming shut",
+     "occ": [
+      "w567occ6",
+      "w32occ13",
+      "w27occ152",
+      "w297",
+      "w3020occ8",
+      "w8899",
+      "w9859occ2",
+      "w7566occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w567occ6"
+    }
+   ],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 467,
+    "generated_tokens": 65,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ247",
+   "surface": "the crumbling architecture of the decoupling spire",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    386
+   ],
+   "context_lines": [
+    384,
+    386,
+    388
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 386,
+     "aspect": "light_atmosphere",
+     "words": "harsh, unforgiving light",
+     "occ": [
+      "w6145",
+      "p26occ293",
+      "w6988",
+      "w1136occ18"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w6145"
+    },
+    {
+     "line": 386,
+     "aspect": "appearance",
+     "words": "crumbling architecture",
+     "occ": [
+      "w3718",
+      "w1186occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w3718"
+    },
+    {
+     "line": 386,
+     "aspect": "appearance",
+     "words": "fractures",
+     "occ": [
+      "w4814"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w4814"
+    },
+    {
+     "line": 386,
+     "aspect": "structure",
+     "words": "structure",
+     "occ": [
+      "w1594"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1594"
+    },
+    {
+     "line": 386,
+     "aspect": "spatial",
+     "words": "not as shadows, but as glaring flaws in the structure",
+     "occ": [
+      "w51occ52",
+      "w52occ20",
+      "w2068occ4",
+      "p26occ295",
+      "w55occ47",
+      "w52occ21",
+      "w7278",
+      "w11045occ2",
+      "w19occ53",
+      "w20occ249",
+      "w1594"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w51occ52"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 552,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ249",
+   "surface": "the structure",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    386
+   ],
+   "context_lines": [
+    384,
+    386,
+    388
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 386,
+     "aspect": "light_atmosphere",
+     "words": "harsh, unforgiving light",
+     "occ": [
+      "w6145",
+      "p26occ293",
+      "w6988",
+      "w1136occ18"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w6145"
+    },
+    {
+     "line": 386,
+     "aspect": "structure",
+     "words": "crumbling architecture",
+     "occ": [
+      "w3718",
+      "w1186occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w3718"
+    },
+    {
+     "line": 386,
+     "aspect": "structure",
+     "words": "decoupling spire",
+     "occ": [
+      "w15968",
+      "w4655occ4"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15968"
+    },
+    {
+     "line": 386,
+     "aspect": "structure",
+     "words": "fractures",
+     "occ": [
+      "w4814"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w4814"
+    },
+    {
+     "line": 386,
+     "aspect": "structure",
+     "words": "glaring flaws in the structure",
+     "occ": [
+      "w7278",
+      "w11045occ2",
+      "w19occ53",
+      "w20occ249",
+      "w1594"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w7278"
+    },
+    {
+     "line": 386,
+     "aspect": "structure",
+     "words": "weak points",
+     "occ": [
+      "w6147",
+      "w950"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w6147"
+    },
+    {
+     "line": 386,
+     "aspect": "structure",
+     "words": "tremulous connections",
+     "occ": [
+      "w15969",
+      "w7968occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15969"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ256",
+   "surface": "the silent void",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    394
+   ],
+   "context_lines": [
+    392,
+    394,
+    396
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 394,
+     "aspect": "appearance",
+     "words": "silent void",
+     "occ": [
+      "w2944occ4",
+      "w1123occ2"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w2944occ4"
+    },
+    {
+     "line": 394,
+     "aspect": "spatial",
+     "words": "Behind them",
+     "occ": [
+      "w1578",
+      "w147occ15"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1578"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ258",
+   "surface": "the starfield",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    394
+   ],
+   "context_lines": [
+    392,
+    394,
+    396
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 394,
+     "aspect": "appearance",
+     "words": "faint, dark silhouette",
+     "occ": [
+      "w1839",
+      "p26occ302",
+      "w1698occ2",
+      "w2584"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1839"
+    },
+    {
+     "line": 394,
+     "aspect": "surroundings",
+     "words": "the starfield",
+     "occ": [
+      "w20occ258",
+      "w12244"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w20occ258"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w27occ184",
+   "surface": "a citadel",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    406
+   ],
+   "context_lines": [
+    404,
+    406,
+    408
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 406,
+     "aspect": "light_atmosphere",
+     "words": "a citadel of quiet, calculated power",
+     "occ": [
+      "w27occ184",
+      "w10931",
+      "w38occ112",
+      "w1783occ3",
+      "p26occ314",
+      "w748occ2",
+      "w2566occ6"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w27occ184"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 406,
+     "aspect": "new place",
+     "words": "SPIRE-9",
+     "occ": [
+      "w15131occ4",
+      "p189occ51",
+      "w3646occ6"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w15131occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 483,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ269",
+   "surface": "the infinite dark",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    414
+   ],
+   "context_lines": [
+    412,
+    414,
+    416
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 414,
+     "aspect": "appearance",
+     "words": "infinite dark",
+     "occ": [
+      "w1203",
+      "w1698occ3"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1203"
+    },
+    {
+     "line": 414,
+     "aspect": "spatial",
+     "words": "ahead",
+     "occ": [
+      "w1807"
+     ],
+     "ref": "bureaucratic_debt/entry_without_standing#w1807"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 505,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w1850",
+   "surface": "non-place",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w1709",
+   "surface": "wall",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w4417",
+   "surface": "Shadow Null Ingress",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w1694occ2",
+   "surface": "darkness",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w6064",
+   "surface": "nowhere",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w196",
+   "surface": "ground",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w406occ2",
+   "surface": "lattice",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w1245occ3",
+   "surface": "air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ205",
+   "surface": "the floor",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w136occ58",
+   "surface": "his shadow",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w9104",
+   "surface": "architectural shadow",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w1804occ3",
+   "surface": "data-streams",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ110",
+   "surface": "the walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w1114",
+   "surface": "walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w4541",
+   "surface": "sonic wall",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w136occ38",
+   "surface": "his body",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w10occ41",
+   "surface": "The Shadow Weaver",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w10occ96",
+   "surface": "The crystallized scars",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ131",
+   "surface": "the Anchor",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ180",
+   "surface": "the dust",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w10occ71",
+   "surface": "The floor",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w10occ89",
+   "surface": "The lattice",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/entry_without_standing#w20occ230",
+   "surface": "the dark",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "the new world",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w12993"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w20"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Zar’Vokh",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w20occ257"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w15257occ6"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Ghost Spire",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w1123"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w20occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "SPIRE-9",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w15712",
+    "bureaucratic_debt/entry_without_standing#w27occ184"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w15131",
+    "bureaucratic_debt/entry_without_standing#w15131occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "ZAR'VOKH",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w15131"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w15712"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "JURISDICTIONAL LAYER",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w15729"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w15729"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the world behind them",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w20occ254"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w20occ254"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Core Adjudication Layer",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w1046",
+    "bureaucratic_debt/entry_without_standing#w13941"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w20occ54",
+    "bureaucratic_debt/entry_without_standing#w20occ54"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Core Adjudication Cortex",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w13941occ2"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w13941occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "legal-argument construct",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w27occ84"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w7758occ4"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a canyon",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w27occ123"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w27occ123"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Cortex itself",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w10occ74"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w10occ74"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Cortex",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w20occ200"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w10occ76"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The constructs",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w20occ200"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w10occ75"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the weaponized gravity",
+   "seen_in": [
+    "bureaucratic_debt/entry_without_standing#w20occ200"
+   ],
+   "refs": [
+    "bureaucratic_debt/entry_without_standing#w20occ201"
+   ],
+   "already_discovered": false
+  }
+ ],
+ "counts": {
+  "places": 52,
+  "skipped": 23,
+  "described": 44,
+  "no description": 8,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 207,
+  "unverified": 6,
+  "unauthorized": 1,
+  "unparsed_lines": 0,
+  "new_candidates": 8,
+  "model_seconds": 71.5
+ },
+ "seconds_total": 71.7,
+ "chapter_number": "052",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "e845e8957e1d"
+ },
+ "source": {
+  "path": "book_09_bureaucratic_debt/052_entry_without_standing.md",
+  "sha256": "deb425ce913b5fe6c5d9962d2aa34e684cdb0f6adeb0672495065264468734f1"
+ },
+ "discovery": {
+  "file": "052 locations.json",
+  "sha256": "e845e8957e1dbcf05658fcc2242d66766bf5d0e7cf014e2b877dae1d7464b90e",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

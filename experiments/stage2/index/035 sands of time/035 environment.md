@@ -1,0 +1,564 @@
+---
+chapter_number: '035'
+chapter: the_ragnarok/sands_of_time
+index_kind: environment inventory
+source: book_06_the_ragnarok/035_sands_of_time.md
+source_sha256: 6e073686ff7f500a74733a84472332f45dff5d4ea7c5c784dbf9a166717f26c5
+index_basis: stated in the text, chapter level
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Environment inventory · the_ragnarok/sands_of_time
+
+What the chapter states about its environments, for whoever constructs them. Each detail appears once, with its occurrence id; no place owns it and nothing says where it stands. Scene grouping waits for scene boundaries. Places themselves: see the locations index.
+
+362 details (222 shorter phrases kept inside longer ones), from 1307 description-pass copies.
+
+## Terrain
+
+- L4 “frozen waterfall” (the_ragnarok/sands_of_time#w1921occ2) · within “frozen waterfall plunged into a deep, dark pool”
+- L4 “frozen stone” (the_ragnarok/sands_of_time#w1921) · within “vast, filled with the groan of shifting ice and the scent of frozen stone”
+- L8 “ice wall” (the_ragnarok/sands_of_time#w1030occ2) · also structure
+- L18 “ice tunnel” (the_ragnarok/sands_of_time#w1030occ5) · within “narrow ice tunnel”
+- L22 “ruins of a forgotten city” (the_ragnarok/sands_of_time#w1110) · also appearance
+- L22 “sheer drop” (the_ragnarok/sands_of_time#w1322occ2)
+- L24 “frozen tar” (the_ragnarok/sands_of_time#w1921occ4)
+- L30 “path” (the_ragnarok/sands_of_time#w5188occ3)
+- L34 “base obscured by rubble” (the_ragnarok/sands_of_time#w2480) · contains “rubble” (terrain); “base” (structure)
+- L36 “frozen stone” (the_ragnarok/sands_of_time#w1921occ6) · within “frozen stone beneath their boots”
+- L36 “rubble pile” (the_ragnarok/sands_of_time#w2514occ3) · also structure, appearance
+- L42 “obsidian platform” (the_ragnarok/sands_of_time#w4603) · within “slick, obsidian platform encircling the pulsating core”
+- L42 “bedrock” (the_ragnarok/sands_of_time#w350occ2) · within “Three nexus points – bedrock, Spire housing, *and the corruption itself”
+- L42 “temporal tar” (the_ragnarok/sands_of_time#w133occ9) · also material
+- L44 “Stone” (the_ragnarok/sands_of_time#w2395) · within “Stone cracked overhead”
+- L46 “frigid, knee-deep water flowing through a narrow, pitch-black tunnel carved in ancient ice” (the_ragnarok/sands_of_time#w7618) · contains “frigid, knee-deep water flowing through a narrow, pitch-black tunnel” (water); “knee-deep water flowing through a narrow, pitch-black tunnel” (terrain); “narrow, pitch-black tunnel carved in ancient ice” (terrain); “narrow, pitch-black tunnel” (terrain); “frigid, knee-deep water” (water); “pitch-black tunnel” (light_atmosphere); “ancient ice” (material, terrain); “pitch-black” (light_atmosphere)
+- L48 “slick floor” (the_ragnarok/sands_of_time#w11165occ3)
+- L50 “jagged ice spire” (the_ragnarok/sands_of_time#w11110occ6) · within “atop a jagged ice spire overlooking it”
+- L58 “sheer cliff face” (the_ragnarok/sands_of_time#w1322occ4) · within “Below, nestled against a sheer cliff face”
+- L58 “windswept plateau overlooking a valley choked with dense, alien forest” (the_ragnarok/sands_of_time#w11683) · also appearance · contains “overlooking a valley choked with dense, alien forest” (terrain); “valley choked with dense, alien forest” (surroundings, terrain); “overlooking a valley” (spatial); “dense, alien forest” (vegetation, material); “windswept plateau” (surroundings, terrain, appearance); “valley” (surroundings, terrain)
+- L62 “dust” (the_ragnarok/sands_of_time#w2508occ3) · within “dust on her cheek”
+- L72 “jagged peaks” (the_ragnarok/sands_of_time#w11110occ8)
+- L74 “a vast, impossible basin” (the_ragnarok/sands_of_time#w27occ116) · within “Below sprawled a vast, impossible basin – the Fracture Nexus”
+- L74 “vast, impossible basin” (the_ragnarok/sands_of_time#w2181occ3) · within “Below sprawled a vast, impossible basin – the Fracture Nexus”
+- L74 “Jagged shards of frozen moments jutted from the basin floor” (the_ragnarok/sands_of_time#w11340) · also surroundings · contains “basin floor” (terrain)
+- L74 “razorback ridge” (the_ragnarok/sands_of_time#w11743)
+- L76 “deck beneath him” (the_ragnarok/sands_of_time#w10953occ2)
+- L76 “temporal shard – the warship deck” (the_ragnarok/sands_of_time#w133occ20) · contains “the warship deck” (terrain, structure); “temporal shard” (material); “warship deck” (terrain)
+- L76 “the petrified forest” (the_ragnarok/sands_of_time#w20occ312) · also vegetation · contains “petrified forest” (terrain)
+- L88 “destabilized Nexus” (the_ragnarok/sands_of_time#w2523)
+- L92 “churning basin” (the_ragnarok/sands_of_time#w11799) · within “the churning basin of fractured moments”
+- L100 “Solid ground” (the_ragnarok/sands_of_time#w11180)
+- L102 “jagged peaks clawing at a perpetually overcast sky” (the_ragnarok/sands_of_time#w11110occ10) · contains “perpetually overcast sky” (light_atmosphere); “jagged peaks” (terrain)
+- L102 “raw rock face” (the_ragnarok/sands_of_time#w202occ10)
+- L102 “its edges raw and sharp” (the_ragnarok/sands_of_time#w265occ39)
+- L102 “slopes strewn with treacherous scree fields” (the_ragnarok/sands_of_time#w438)
+- L102 “patches of stubborn snow nestled beside hardy alpine blooms” (the_ragnarok/sands_of_time#w7377) · contains “patches of stubborn snow” (terrain, water); “hardy alpine blooms” (vegetation)
+- L118 “Stable ground” (the_ragnarok/sands_of_time#w10348occ3)
+- L150 “scrubland” (the_ragnarok/sands_of_time#w10596) · also surroundings
+- L152 “rocky slopes” (the_ragnarok/sands_of_time#w10361) · within “sparse grass clung stubbornly to rocky slopes”
+- L152 “Shifting sands” (the_ragnarok/sands_of_time#w11901) · also surroundings
+- L152 “Razor-edged salt crusts” (the_ragnarok/sands_of_time#w11903) · also structure, material
+- L152 “world dropped away into an ochre sea of dunes and cracked salt flats” (the_ragnarok/sands_of_time#w510occ4) · contains “ochre sea of dunes and cracked salt flats” (terrain); “cracked salt flats” (terrain); “ochre sea of dunes” (appearance); “ochre sea” (light_atmosphere); “dunes” (terrain)
+- L152 “ridges” (the_ragnarok/sands_of_time#w5196)
+- L154 “half-buried in the dunes” (the_ragnarok/sands_of_time#w1208occ2) · within “cyclopean stone blocks half-buried in the dunes”
+- L154 “dunes” (the_ragnarok/sands_of_time#w2229occ2) · within “cyclopean stone blocks half-buried in the dunes”
+- L156 “abyss” (the_ragnarok/sands_of_time#w10632occ3) · also surroundings
+- L156 “edges smoothed by millennia of wind” (the_ragnarok/sands_of_time#w203occ4)
+- L160 “desert” (the_ragnarok/sands_of_time#w1508occ3) · within “the desert”
+- L160 “crater floor” (the_ragnarok/sands_of_time#w1256occ3)
+- L160 “fused glass” (the_ragnarok/sands_of_time#w4842occ3) · also material
+- L170 “obsidian plain” (the_ragnarok/sands_of_time#w4603occ6) · also appearance
+
+## Vegetation
+
+- L22 “thick ice vines” (the_ragnarok/sands_of_time#w6862) · within “draped in thick ice vines”
+- L22 “colossal fungi” (the_ragnarok/sands_of_time#w11571) · also appearance, material
+- L26 “vine-choked” (the_ragnarok/sands_of_time#w11297) · within “a colossal, vine-choked structure”
+- L34 “glowing ice-vines” (the_ragnarok/sands_of_time#w1837) · within “collapsed archway choked with glowing ice-vines”
+- L48 “frost-coated fur” (the_ragnarok/sands_of_time#w2137) · also light_atmosphere
+- L58 “dense, alien forest” (the_ragnarok/sands_of_time#w3098) · within “windswept plateau overlooking a valley choked with dense, alien forest”
+- L74 “a forest petrified by lightning” (the_ragnarok/sands_of_time#w27occ118) · contains “forest” (vegetation)
+- L76 “rain-locked street” (the_ragnarok/sands_of_time#w2740occ3) · within “the rain-locked street”
+- L94 “petrified forest” (the_ragnarok/sands_of_time#w11746occ4) · within “the warship frozen mid-explosion, the petrified forest, the rain-locked street”
+- L100 “shattered trees” (the_ragnarok/sands_of_time#w307occ4) · within “harsh, grey daylight filtering through shattered trees”
+- L100 “pine sap” (the_ragnarok/sands_of_time#w11691occ2)
+- L102 “hardy alpine blooms” (the_ragnarok/sands_of_time#w10635) · within “patches of stubborn snow nestled beside hardy alpine blooms”
+- L152 “sparse grass clung stubbornly to rocky slopes” (the_ragnarok/sands_of_time#w11896) · contains “rocky slopes” (terrain); “sparse grass” (vegetation)
+
+## Water
+
+- L4 “frozen waterfall” (the_ragnarok/sands_of_time#w1921occ2) · within “frozen waterfall plunged into a deep, dark pool”
+- L4 “deep, dark pool” (the_ragnarok/sands_of_time#w494) · within “frozen waterfall plunged into a deep, dark pool”
+- L24 “distant drip of meltwater” (the_ragnarok/sands_of_time#w1707occ2) · also light_atmosphere
+- L30 “drip of water” (the_ragnarok/sands_of_time#w7417occ2)
+- L34 “glowing ice-vines” (the_ragnarok/sands_of_time#w1837) · within “collapsed archway choked with glowing ice-vines”
+- L46 “frigid, knee-deep water flowing through a narrow, pitch-black tunnel” (the_ragnarok/sands_of_time#w7618) · within “frigid, knee-deep water flowing through a narrow, pitch-black tunnel carved in ancient ice”
+- L46 “frigid, knee-deep water” (the_ragnarok/sands_of_time#w7618) · within “frigid, knee-deep water flowing through a narrow, pitch-black tunnel carved in ancient ice”
+- L50 “rain-lashed” (the_ragnarok/sands_of_time#w2740) · within “rain-lashed city street”
+- L50 “dripping water” (the_ragnarok/sands_of_time#w1170) · also light_atmosphere
+- L50 “frozen grivet kit” (the_ragnarok/sands_of_time#w1921occ11)
+- L74 “chaotic chroniton streams, twisting like liquid mercury” (the_ragnarok/sands_of_time#w1911occ7) · also appearance · contains “chaotic chroniton streams” (water); “chroniton streams” (water)
+- L74 “a city street frozen in rain” (the_ragnarok/sands_of_time#w27occ119) · also structure · contains “rain” (water)
+- L76 “chroniton streams below” (the_ragnarok/sands_of_time#w10964occ15) · also surroundings, appearance · contains “chroniton streams” (water); “below” (spatial)
+- L76 “frozen city street” (the_ragnarok/sands_of_time#w1921occ17) · also terrain
+- L76 “Water hung suspended mid-air” (the_ragnarok/sands_of_time#w208) · also appearance
+- L76 “a stream surged” (the_ragnarok/sands_of_time#w27occ123) · contains “stream surged” (water)
+- L88 “The chroniton streams churned violently” (the_ragnarok/sands_of_time#w10occ150) · contains “chroniton streams churned violently” (water)
+- L90 “chaotic streams” (the_ragnarok/sands_of_time#w1911occ8)
+- L94 “rain-locked street” (the_ragnarok/sands_of_time#w2740occ6) · within “the warship frozen mid-explosion, the petrified forest, the rain-locked street”
+- L100 “Cold, damp air” (the_ragnarok/sands_of_time#w5153occ2)
+- L102 “patches of stubborn snow” (the_ragnarok/sands_of_time#w7377) · within “patches of stubborn snow nestled beside hardy alpine blooms”
+- L146 “it drinks men whole” (the_ragnarok/sands_of_time#w281occ61)
+- L160 “veined with streaks of sickly, phosphorescent green” (the_ragnarok/sands_of_time#w11923) · contains “streaks of sickly, phosphorescent green” (appearance); “phosphorescent green” (light_atmosphere)
+
+## Structures
+
+- L4 “The applicator” (the_ragnarok/sands_of_time#w10occ2)
+- L4 “The armor vibrated with wary interest” (the_ragnarok/sands_of_time#w10occ3)
+- L6 “applicator-structure” (the_ragnarok/sands_of_time#w10896occ3)
+- L6 “armor-power” (the_ragnarok/sands_of_time#w7457occ3)
+- L8 “armor” (the_ragnarok/sands_of_time#w7457occ4)
+- L10 “frozen waterfall” (the_ragnarok/sands_of_time#w1921occ3)
+- L16 “pulsing crystals” (the_ragnarok/sands_of_time#w2803occ2) · also appearance
+- L18 “ice wall” (the_ragnarok/sands_of_time#w1030occ4) · also terrain, material
+- L22 “Crumbling towers” (the_ragnarok/sands_of_time#w11572) · within “Crumbling towers clawed towards the cavern roof”
+- L22 “cavern roof” (the_ragnarok/sands_of_time#w7142occ5) · within “Crumbling towers clawed towards the cavern roof”
+- L26 “corrupted Spire” (the_ragnarok/sands_of_time#w4792occ2) · within “another corrupted Spire”
+- L26 “a colossal, vine-choked structure” (the_ragnarok/sands_of_time#w27occ22) · contains “colossal, vine-choked structure” (structure); “vine-choked” (vegetation); “colossal” (shape_size)
+- L26 “crumbling buttress” (the_ragnarok/sands_of_time#w3718)
+- L34 “base” (the_ragnarok/sands_of_time#w2480) · within “base obscured by rubble”
+- L34 “collapsed archway” (the_ragnarok/sands_of_time#w1910) · within “collapsed archway choked with glowing ice-vines”
+- L34 “applicator structure” (the_ragnarok/sands_of_time#w10896occ13)
+- L34 “tripartite core” (the_ragnarok/sands_of_time#w10934occ4)
+- L34 “armor” (the_ragnarok/sands_of_time#w7457occ12)
+- L36 “applicator” (the_ragnarok/sands_of_time#w10896occ14)
+- L36 “tripartite signature” (the_ragnarok/sands_of_time#w10934occ5)
+- L36 “ruins” (the_ragnarok/sands_of_time#w1110occ2) · also surroundings, appearance
+- L36 “armor” (the_ragnarok/sands_of_time#w7457occ13)
+- L38 “ancient stone” (the_ragnarok/sands_of_time#w821) · within “the ancient stone”
+- L42 “Spire’s core” (the_ragnarok/sands_of_time#w11128occ12) · within “Spire’s core pulsed – a monstrous, corrupted chroniton engine”
+- L42 “pulsating core” (the_ragnarok/sands_of_time#w11613) · within “slick, obsidian platform encircling the pulsating core”
+- L42 “Spire housing” (the_ragnarok/sands_of_time#w11128occ14) · within “Three nexus points – bedrock, Spire housing, *and the corruption itself”
+- L42 “nexus points” (the_ragnarok/sands_of_time#w3496) · within “Three nexus points – bedrock, Spire housing, *and the corruption itself”
+- L42 “anchor points” (the_ragnarok/sands_of_time#w278occ9)
+- L44 “crumbling Spire” (the_ragnarok/sands_of_time#w3718occ2) · within “abyss below the crumbling Spire”
+- L44 “Spire” (the_ragnarok/sands_of_time#w11128occ16)
+- L48 “A crude archway” (the_ragnarok/sands_of_time#w233occ8) · contains “crude archway” (structure)
+- L50 “jagged ice spire” (the_ragnarok/sands_of_time#w11110occ6) · within “atop a jagged ice spire overlooking it”
+- L54 “closing jaw” (the_ragnarok/sands_of_time#w7250)
+- L58 “chimneys” (the_ragnarok/sands_of_time#w11689) · within “Smoke curled lazily from chimneys”
+- L58 “a massive, weathered stone carving” (the_ragnarok/sands_of_time#w27occ94) · within “Embedded high in the rock was a massive, weathered stone carving”
+- L58 “massive, weathered stone carving” (the_ragnarok/sands_of_time#w420) · within “Embedded high in the rock was a massive, weathered stone carving”
+- L58 “cliff face” (the_ragnarok/sands_of_time#w624) · within “Below, nestled against a sheer cliff face”
+- L58 “crude stone huts clustered around a central plaza” (the_ragnarok/sands_of_time#w614occ3) · also appearance · contains “crude stone huts” (structure); “central plaza” (surroundings, structure)
+- L60 “grivet carving” (the_ragnarok/sands_of_time#w11645occ6)
+- L68 “a collapsed obsidian archway” (the_ragnarok/sands_of_time#w27occ105) · within “near a collapsed obsidian archway”
+- L68 “collapsed obsidian archway” (the_ragnarok/sands_of_time#w1910occ4) · within “near a collapsed obsidian archway”
+- L74 “the gateway” (the_ragnarok/sands_of_time#w20occ299)
+- L74 “a warship mid-explosion” (the_ragnarok/sands_of_time#w27occ117) · contains “warship” (structure)
+- L76 “the warship deck” (the_ragnarok/sands_of_time#w20occ308) · within “temporal shard – the warship deck”
+- L80 “a jagged wound in reality” (the_ragnarok/sands_of_time#w27occ126) · contains “jagged wound in reality” (structure, spatial, appearance)
+- L80 “shimmering edges” (the_ragnarok/sands_of_time#w4844occ4) · also light_atmosphere, appearance
+- L90 “spire’s fractured chroniton code” (the_ragnarok/sands_of_time#w4655occ3)
+- L90 “Star Needle spire” (the_ragnarok/sands_of_time#w6579)
+- L92 “The Star Needle spire” (the_ragnarok/sands_of_time#w10occ156) · contains “Star Needle spire” (structure)
+- L92 “The spire” (the_ragnarok/sands_of_time#w10occ157)
+- L92 “its chroniton core” (the_ragnarok/sands_of_time#w265occ37)
+- L92 “a stable platform” (the_ragnarok/sands_of_time#w27occ143) · contains “stable platform” (structure)
+- L94 “warship” (the_ragnarok/sands_of_time#w11745occ3) · within “the warship frozen mid-explosion, the petrified forest, the rain-locked street”
+- L96 “the spire’s reactivation” (the_ragnarok/sands_of_time#w20occ394)
+- L100 “The Star Needle spire” (the_ragnarok/sands_of_time#w10occ165)
+- L100 “the spire’s silent hum” (the_ragnarok/sands_of_time#w20occ409)
+- L100 “wreckage of his airship” (the_ragnarok/sands_of_time#w2529)
+- L102 “Rough-hewn stone walls rose seamlessly from the mountain” (the_ragnarok/sands_of_time#w11823) · contains “Rough-hewn stone walls” (structure)
+- L102 “timber scaffolding” (the_ragnarok/sands_of_time#w11825) · also surroundings
+- L102 “a deep, unnatural crevice cleaving the mountainside” (the_ragnarok/sands_of_time#w27occ157) · contains “deep, unnatural crevice cleaving the mountainside” (spatial); “a deep, unnatural crevice” (structure)
+- L102 “a structure” (the_ragnarok/sands_of_time#w27occ158)
+- L116 “sturdy, half-built dwelling integrated into the mountain scar” (the_ragnarok/sands_of_time#w11846) · contains “integrated into the mountain scar” (spatial)
+- L116 “the sturdy, half-built dwelling” (the_ragnarok/sands_of_time#w20occ431)
+- L142 “the Edge of the World Chasm” (the_ragnarok/sands_of_time#w20occ458) · contains “Edge of the World Chasm” (surroundings)
+- L154 “cyclopean stone blocks” (the_ragnarok/sands_of_time#w11909) · within “cyclopean stone blocks half-buried in the dunes”
+- L156 “Star Needle” (the_ragnarok/sands_of_time#w6579occ9)
+- L162 “fused glass” (the_ragnarok/sands_of_time#w4842occ4) · within “the fused glass”
+- L162 “colossal, shattered spine of the city-ship” (the_ragnarok/sands_of_time#w11571occ3) · contains “colossal, shattered spine” (shape_size); “city-ship” (structure); “colossal” (shape_size)
+- L170 “fused glass” (the_ragnarok/sands_of_time#w4842occ6) · within “the fused glass”
+
+## Atmosphere and light
+
+- L4 “deep, dark pool” (the_ragnarok/sands_of_time#w494) · within “frozen waterfall plunged into a deep, dark pool”
+- L4 “deep, dark” (the_ragnarok/sands_of_time#w494) · within “frozen waterfall plunged into a deep, dark pool”
+- L4 “groan of shifting ice” (the_ragnarok/sands_of_time#w7160) · within “vast, filled with the groan of shifting ice and the scent of frozen stone”
+- L4 “scent of frozen stone” (the_ragnarok/sands_of_time#w1315) · within “vast, filled with the groan of shifting ice and the scent of frozen stone”
+- L4 “humming with unstable energy” (the_ragnarok/sands_of_time#w6827)
+- L6 “casting jagged shadows” (the_ragnarok/sands_of_time#w798) · within “pulsed erratically, casting jagged shadows”
+- L6 “jagged shadows” (the_ragnarok/sands_of_time#w11110) · within “pulsed erratically, casting jagged shadows”
+- L6 “erratic pulsing” (the_ragnarok/sands_of_time#w11519)
+- L6 “Its light softened from jagged green to a steadier amber” (the_ragnarok/sands_of_time#w1403) · contains “light softened from jagged green to a steadier amber” (light_atmosphere); “steadier amber” (light_atmosphere); “jagged green” (light_atmosphere)
+- L8 “echoing sharply” (the_ragnarok/sands_of_time#w5486occ2)
+- L16 “steady amber glow” (the_ragnarok/sands_of_time#w348)
+- L18 “echoing” (the_ragnarok/sands_of_time#w5486occ3)
+- L20 “cold dark” (the_ragnarok/sands_of_time#w2268)
+- L22 “The air tasted metallic, thick with millennia of dust” (the_ragnarok/sands_of_time#w10occ27) · contains “thick with millennia of dust” (light_atmosphere); “millennia of dust” (light_atmosphere)
+- L22 “Ambient temperature dropping rapidly” (the_ragnarok/sands_of_time#w11568)
+- L22 “bathed in an eerie bio-luminescent glow” (the_ragnarok/sands_of_time#w11569) · contains “eerie bio-luminescent glow” (light_atmosphere, appearance)
+- L22 “Ice structure unstable” (the_ragnarok/sands_of_time#w5820)
+- L24 “Slow” (the_ragnarok/sands_of_time#w11578)
+- L24 “deep, sluggish pulse” (the_ragnarok/sands_of_time#w494occ3)
+- L24 “thick” (the_ragnarok/sands_of_time#w6862occ3)
+- L26 “a faint, sickly green light” (the_ragnarok/sands_of_time#w27occ23) · contains “faint, sickly green light” (light_atmosphere)
+- L30 “thick air” (the_ragnarok/sands_of_time#w6862occ5)
+- L36 “bone-jarring vibration” (the_ragnarok/sands_of_time#w1282)
+- L36 “suffocating blanket of absolute stillness” (the_ragnarok/sands_of_time#w4672) · contains “absolute stillness” (light_atmosphere)
+- L38 “utter darkness pulsed with the Spire’s sickly green light” (the_ragnarok/sands_of_time#w4693) · contains “sickly green light” (light_atmosphere); “utter darkness” (light_atmosphere, appearance)
+- L42 “pulsating core” (the_ragnarok/sands_of_time#w11613) · within “slick, obsidian platform encircling the pulsating core”
+- L42 “waves of decay” (the_ragnarok/sands_of_time#w1350) · within “monstrous, corrupted chroniton engine radiating waves of decay”
+- L42 “sickly light” (the_ragnarok/sands_of_time#w11127occ4) · within “writhing mass of sickly light”
+- L42 “The air tasted metallic and rotten” (the_ragnarok/sands_of_time#w10occ50) · contains “metallic and rotten” (light_atmosphere)
+- L42 “Spire’s deafening thrum” (the_ragnarok/sands_of_time#w11128occ13)
+- L42 “flicker of clean, golden light” (the_ragnarok/sands_of_time#w2252occ2) · contains “clean, golden light” (light_atmosphere); “golden light” (light_atmosphere)
+- L46 “pitch-black tunnel” (the_ragnarok/sands_of_time#w8042) · within “frigid, knee-deep water flowing through a narrow, pitch-black tunnel carved in ancient ice”
+- L46 “pitch-black” (the_ragnarok/sands_of_time#w8042) · within “frigid, knee-deep water flowing through a narrow, pitch-black tunnel carved in ancient ice”
+- L46 “The roar of the collapsing sinkhole faded above them” (the_ragnarok/sands_of_time#w10occ63) · also surroundings · contains “roar of the collapsing sinkhole” (surroundings)
+- L46 “darkness ahead” (the_ragnarok/sands_of_time#w1694occ2) · contains “darkness” (light_atmosphere)
+- L46 “soft rush of water” (the_ragnarok/sands_of_time#w1723) · also surroundings
+- L46 “pale temporal light” (the_ragnarok/sands_of_time#w4951)
+- L48 “shifting shadows” (the_ragnarok/sands_of_time#w173occ2)
+- L48 “unstable light” (the_ragnarok/sands_of_time#w4425occ3)
+- L50 “sun-drenched” (the_ragnarok/sands_of_time#w797) · within “sun-drenched savannah”
+- L50 “chaotic sensory overload” (the_ragnarok/sands_of_time#w1911occ4)
+- L50 “fractured air” (the_ragnarok/sands_of_time#w2541occ6)
+- L52 “swirling void-light” (the_ragnarok/sands_of_time#w6856occ3)
+- L54 “shimmering edge” (the_ragnarok/sands_of_time#w4844)
+- L56 “faint, stable gold light” (the_ragnarok/sands_of_time#w1839occ3)
+- L58 “Smoke curled lazily” (the_ragnarok/sands_of_time#w11687) · within “Smoke curled lazily from chimneys”
+- L58 “The air smelled of pine resin and damp earth” (the_ragnarok/sands_of_time#w10occ85) · contains “air smelled of pine resin and damp earth” (light_atmosphere)
+- L58 “The settlement pulsed with a faint, shimmering bubble” (the_ragnarok/sands_of_time#w10occ86) · contains “faint, shimmering bubble” (light_atmosphere, appearance); “shimmering bubble” (light_atmosphere)
+- L58 “faint ghost-images overlapping the scene” (the_ragnarok/sands_of_time#w1839occ5) · contains “ghost-images overlapping the scene” (surroundings); “ghost-images” (surroundings)
+- L60 “The world shifted subtly – sounds sharpened, colors deepened” (the_ragnarok/sands_of_time#w10occ93) · also surroundings
+- L62 “The air around the carving seemed to shimmer” (the_ragnarok/sands_of_time#w10occ99) · contains “shimmer” (light_atmosphere)
+- L62 “Its light pulsed faintly” (the_ragnarok/sands_of_time#w1403occ4)
+- L62 “sun-warmed rocks” (the_ragnarok/sands_of_time#w797occ2) · also surroundings
+- L64 “The oppressive weight lifted” (the_ragnarok/sands_of_time#w10occ104)
+- L64 “Katherine's favorite sun-warmth” (the_ragnarok/sands_of_time#w11648occ9)
+- L64 “A faint, golden light” (the_ragnarok/sands_of_time#w233occ14) · contains “faint, golden light” (light_atmosphere)
+- L66 “shadowed heart” (the_ragnarok/sands_of_time#w11727) · within “deeper in the valley’s shadowed heart”
+- L66 “air shimmered” (the_ragnarok/sands_of_time#w1245occ9)
+- L66 “colder dissonance” (the_ragnarok/sands_of_time#w6962)
+- L70 “air grew thick” (the_ragnarok/sands_of_time#w1245occ10)
+- L70 “A faint, discordant hum vibrated in his bones” (the_ragnarok/sands_of_time#w233occ16)
+- L70 “valley gloom” (the_ragnarok/sands_of_time#w2643occ4)
+- L70 “silent pressure” (the_ragnarok/sands_of_time#w2944occ4)
+- L70 “reality seemed thin, frayed” (the_ragnarok/sands_of_time#w62occ3)
+- L74 “Chroniton winds screamed” (the_ragnarok/sands_of_time#w11004occ3) · within “Chroniton winds screamed off the peaks”
+- L74 “Time didn't flow here; it shattered” (the_ragnarok/sands_of_time#w15occ4)
+- L74 “a raw, swirling vortex of fractured light” (the_ragnarok/sands_of_time#w27occ120) · contains “raw, swirling vortex of fractured light” (light_atmosphere); “fractured light” (light_atmosphere)
+- L76 “The vortex loomed, its fractured light humming with terrifying power” (the_ragnarok/sands_of_time#w10occ123) · contains “fractured light humming with terrifying power” (light_atmosphere); “fractured light” (light_atmosphere)
+- L76 “Instantly, the roar of battle assaulted him, phantom flames licking at his armor” (the_ragnarok/sands_of_time#w11749) · contains “roar of battle assaulted him, phantom flames licking at his armor” (appearance)
+- L76 “Silence pressed in, thick and suffocating” (the_ragnarok/sands_of_time#w663)
+- L76 “stillness” (the_ragnarok/sands_of_time#w6647occ7)
+- L78 “The vortex leads to the unmaking point” (the_ragnarok/sands_of_time#w10occ125)
+- L78 “Light swallowed him” (the_ragnarok/sands_of_time#w6849)
+- L78 “swirling chaos” (the_ragnarok/sands_of_time#w6856occ6)
+- L80 “Not empty space, but negation” (the_ragnarok/sands_of_time#w1028occ10) · contains “negation” (light_atmosphere)
+- L80 “The air hummed with absence” (the_ragnarok/sands_of_time#w10occ132) · contains “absence” (light_atmosphere)
+- L80 “anti-presence” (the_ragnarok/sands_of_time#w11760)
+- L80 “devouring light and sound” (the_ragnarok/sands_of_time#w11761)
+- L80 “Silently” (the_ragnarok/sands_of_time#w11762)
+- L80 “thick with unmade potential” (the_ragnarok/sands_of_time#w6862occ10) · contains “unmade potential” (light_atmosphere)
+- L80 “absolute darkness” (the_ragnarok/sands_of_time#w972occ4)
+- L82 “bleeding stolen time” (the_ragnarok/sands_of_time#w1145) · within “The scar pulsed weakly, bleeding stolen time”
+- L82 “rippling outward” (the_ragnarok/sands_of_time#w1946)
+- L82 “A shockwave of golden light erupted” (the_ragnarok/sands_of_time#w233occ18) · contains “A shockwave of golden light” (light_atmosphere); “shockwave of golden light” (light_atmosphere)
+- L82 “shrieking in silent agony” (the_ragnarok/sands_of_time#w9849)
+- L84 “fingers plunging into the anti-light” (the_ragnarok/sands_of_time#w1757occ3)
+- L88 “The hunt had changed” (the_ragnarok/sands_of_time#w10occ152)
+- L88 “pulsing sickly violet” (the_ragnarok/sands_of_time#w2803occ3)
+- L88 “New fracture points shimmered into existence” (the_ragnarok/sands_of_time#w5887)
+- L90 “days stretched into subjective years” (the_ragnarok/sands_of_time#w2003occ4)
+- L90 “shimmering strand of corrupted light” (the_ragnarok/sands_of_time#w4844occ5)
+- L92 “vortex-light” (the_ragnarok/sands_of_time#w1942occ12)
+- L92 “shimmering” (the_ragnarok/sands_of_time#w4844occ6)
+- L94 “shattered light” (the_ragnarok/sands_of_time#w307occ3)
+- L98 “Nexus’s chaotic energy” (the_ragnarok/sands_of_time#w2766occ11)
+- L98 “calibrated field” (the_ragnarok/sands_of_time#w5213occ2)
+- L100 “The spire’s light” (the_ragnarok/sands_of_time#w10occ161)
+- L100 “clear, resonant beacon” (the_ragnarok/sands_of_time#w1867occ3)
+- L100 “harsh, grey daylight filtering through shattered trees” (the_ragnarok/sands_of_time#w6145) · contains “harsh, grey daylight” (light_atmosphere); “shattered trees” (vegetation)
+- L102 “perpetually overcast sky” (the_ragnarok/sands_of_time#w1826) · within “jagged peaks clawing at a perpetually overcast sky”
+- L150 “sudden heat” (the_ragnarok/sands_of_time#w2308)
+- L150 “harsh sun” (the_ragnarok/sands_of_time#w6145occ2)
+- L152 “ochre sea” (the_ragnarok/sands_of_time#w11444occ2) · within “world dropped away into an ochre sea of dunes and cracked salt flats”
+- L152 “The air itself tasted of ash and ancient dust” (the_ragnarok/sands_of_time#w10occ185) · contains “air itself tasted of ash and ancient dust” (light_atmosphere); “ash and ancient dust” (light_atmosphere)
+- L152 “Heat shimmered like a living thing, distorting the horizon” (the_ragnarok/sands_of_time#w5150) · contains “Heat shimmered like a living thing” (light_atmosphere); “distorting the horizon” (light_atmosphere); “Heat” (light_atmosphere)
+- L152 “squinting against the glare” (the_ragnarok/sands_of_time#w7703) · contains “glare” (light_atmosphere)
+- L152 “sun’s hammer blows” (the_ragnarok/sands_of_time#w797occ6) · contains “sun” (light_atmosphere)
+- L156 “dusk” (the_ragnarok/sands_of_time#w5256occ2) · within “gathering dusk”
+- L156 “shadow” (the_ragnarok/sands_of_time#w799occ3) · within “crater’s shadow”
+- L160 “phosphorescent green” (the_ragnarok/sands_of_time#w11925) · within “veined with streaks of sickly, phosphorescent green”
+- L160 “air hung thick” (the_ragnarok/sands_of_time#w1245occ19)
+- L160 “lingering chroniton decay” (the_ragnarok/sands_of_time#w1712occ2)
+- L160 “tasting of ozone and something older, metallic and sour” (the_ragnarok/sands_of_time#w6887)
+- L162 “sickly green light” (the_ragnarok/sands_of_time#w11127occ8) · also appearance
+- L162 “oppressive gloom” (the_ragnarok/sands_of_time#w6853occ6)
+- L164 “green light” (the_ragnarok/sands_of_time#w1119occ8)
+- L164 “deep, resonant empathy” (the_ragnarok/sands_of_time#w494occ15)
+- L170 “sickly green veins dimmed” (the_ragnarok/sands_of_time#w11127occ10) · contains “sickly green veins” (light_atmosphere, appearance)
+- L170 “faint, steady silver luminescence” (the_ragnarok/sands_of_time#w1839occ11)
+- L170 “profound silence” (the_ragnarok/sands_of_time#w3705occ5)
+
+## Surroundings
+
+- L18 “narrow ice tunnel” (the_ragnarok/sands_of_time#w7153) · also shape_size · contains “ice tunnel” (terrain)
+- L20 “Chronohounds” (the_ragnarok/sands_of_time#w11148occ5)
+- L22 “cavern roof” (the_ragnarok/sands_of_time#w7142occ5) · within “Crumbling towers clawed towards the cavern roof”
+- L26 “another corrupted Spire” (the_ragnarok/sands_of_time#w1484) · contains “corrupted Spire” (structure); “Spire” (structure)
+- L26 “city’s center” (the_ragnarok/sands_of_time#w2632occ3)
+- L34 “corrupted Spire” (the_ragnarok/sands_of_time#w4792occ3) · within “corrupted Spire pulsed sickly green light”
+- L38 “ancient stone” (the_ragnarok/sands_of_time#w821) · within “the ancient stone”
+- L42 “Spire’s core” (the_ragnarok/sands_of_time#w11128occ12) · within “Spire’s core pulsed – a monstrous, corrupted chroniton engine”
+- L42 “Spire” (the_ragnarok/sands_of_time#w11128occ12) · within “Spire’s core pulsed – a monstrous, corrupted chroniton engine”
+- L46 “roar of the collapsing sinkhole” (the_ragnarok/sands_of_time#w4626) · within “The roar of the collapsing sinkhole faded above them”
+- L46 “ice walls glittered like fractured stars” (the_ragnarok/sands_of_time#w1030occ14)
+- L50 “jagged ice spire” (the_ragnarok/sands_of_time#w11110occ6) · within “atop a jagged ice spire overlooking it”
+- L58 “valley choked with dense, alien forest” (the_ragnarok/sands_of_time#w2643) · within “windswept plateau overlooking a valley choked with dense, alien forest”
+- L58 “windswept plateau” (the_ragnarok/sands_of_time#w11683) · within “windswept plateau overlooking a valley choked with dense, alien forest”
+- L58 “valley” (the_ragnarok/sands_of_time#w2643) · within “windswept plateau overlooking a valley choked with dense, alien forest”
+- L58 “central plaza” (the_ragnarok/sands_of_time#w2636occ2) · within “crude stone huts clustered around a central plaza”
+- L58 “ghost-images overlapping the scene” (the_ragnarok/sands_of_time#w10957) · within “faint ghost-images overlapping the scene”
+- L58 “ghost-images” (the_ragnarok/sands_of_time#w10957) · within “faint ghost-images overlapping the scene”
+- L58 “stylized grivet mother protecting her kits” (the_ragnarok/sands_of_time#w10760) · within “a stylized grivet mother protecting her kits”
+- L58 “sheer cliff face” (the_ragnarok/sands_of_time#w1322occ4) · within “Below, nestled against a sheer cliff face”
+- L58 “cliff face” (the_ragnarok/sands_of_time#w624) · within “Below, nestled against a sheer cliff face”
+- L58 “Smoke curled lazily from chimneys” (the_ragnarok/sands_of_time#w11687) · also appearance · contains “Smoke curled lazily” (light_atmosphere); “chimneys” (structure, surroundings); “Smoke” (surroundings)
+- L58 “cliff face behind the settlement” (the_ragnarok/sands_of_time#w624occ2) · also spatial · contains “behind the settlement” (spatial)
+- L58 “Embedded high in the rock was a massive, weathered stone carving” (the_ragnarok/sands_of_time#w8144occ2) · also structure · contains “a massive, weathered stone carving” (structure); “massive, weathered stone carving” (structure); “Embedded high in the rock” (spatial, material, surroundings); “stone carving” (material)
+- L60 “plaza” (the_ragnarok/sands_of_time#w11686occ2)
+- L62 “mist” (the_ragnarok/sands_of_time#w1363)
+- L62 “dust on her cheek” (the_ragnarok/sands_of_time#w2508occ3) · contains “dust” (terrain)
+- L64 “as if seeing the settlement for the first time” (the_ragnarok/sands_of_time#w52occ10)
+- L68 “the valley below” (the_ragnarok/sands_of_time#w20occ269) · contains “valley below” (spatial); “below” (spatial)
+- L72 “mist” (the_ragnarok/sands_of_time#w1363occ2)
+- L74 “vast, impossible basin” (the_ragnarok/sands_of_time#w2181occ3) · within “Below sprawled a vast, impossible basin – the Fracture Nexus”
+- L74 “Chroniton winds screamed off the peaks” (the_ragnarok/sands_of_time#w11004occ3) · also water · contains “Chroniton winds screamed” (light_atmosphere)
+- L76 “rain-locked street” (the_ragnarok/sands_of_time#w2740occ3) · within “the rain-locked street”
+- L80 “250 ghosts trapped mid-scream” (the_ragnarok/sands_of_time#w11511occ9) · also appearance
+- L88 “petrified forest shard” (the_ragnarok/sands_of_time#w11746occ3) · within “near the petrified forest shard”
+- L92 “the churning basin of fractured moments” (the_ragnarok/sands_of_time#w20occ381) · contains “churning basin of fractured moments” (surroundings); “churning basin” (terrain)
+- L94 “the warship frozen mid-explosion” (the_ragnarok/sands_of_time#w20occ387) · within “the warship frozen mid-explosion, the petrified forest, the rain-locked street”
+- L94 “warship frozen mid-explosion” (the_ragnarok/sands_of_time#w11745occ3) · within “the warship frozen mid-explosion, the petrified forest, the rain-locked street”
+- L94 “the rain-locked street” (the_ragnarok/sands_of_time#w20occ389) · within “the warship frozen mid-explosion, the petrified forest, the rain-locked street”
+- L94 “the petrified forest” (the_ragnarok/sands_of_time#w20occ388) · within “the warship frozen mid-explosion, the petrified forest, the rain-locked street”
+- L94 “rain-locked street” (the_ragnarok/sands_of_time#w2740occ6) · within “the warship frozen mid-explosion, the petrified forest, the rain-locked street”
+- L94 “petrified forest” (the_ragnarok/sands_of_time#w11746occ4) · within “the warship frozen mid-explosion, the petrified forest, the rain-locked street”
+- L100 “mountain wind” (the_ragnarok/sands_of_time#w717)
+- L140 “wreck” (the_ragnarok/sands_of_time#w11057)
+- L142 “Edge of the World Chasm” (the_ragnarok/sands_of_time#w11875) · within “the Edge of the World Chasm”
+- L142 “Highlands” (the_ragnarok/sands_of_time#w11809occ2) · within “The Highlands sprawled across its top corner”
+- L142 “Ironspire foothills” (the_ragnarok/sands_of_time#w2635occ3) · within “North, through the Ironspire foothills, across that furnace-blasted wasteland, skirting the chasm’s lip, and up into the Giants’ domain”
+- L142 “Crescent Mountains” (the_ragnarok/sands_of_time#w11861occ2)
+- L142 “Lowland Desert” (the_ragnarok/sands_of_time#w11873) · also terrain
+- L142 “the Scorch” (the_ragnarok/sands_of_time#w20occ457)
+- L150 “vast, argus-eyed desert” (the_ragnarok/sands_of_time#w2181occ6)
+- L154 “skeletal remains of long-dead settlements” (the_ragnarok/sands_of_time#w1033occ2) · also structure
+- L154 “cyclopean stone blocks half-buried in the dunes” (the_ragnarok/sands_of_time#w11909) · also structure · contains “half-buried in the dunes” (spatial, terrain); “cyclopean stone blocks” (structure); “dunes” (terrain)
+- L156 “gathering dusk” (the_ragnarok/sands_of_time#w1084) · also light_atmosphere · contains “dusk” (light_atmosphere)
+- L156 “graveyard” (the_ragnarok/sands_of_time#w11368)
+- L156 “dune overlooking” (the_ragnarok/sands_of_time#w4851)
+- L160 “the desert” (the_ragnarok/sands_of_time#w20occ521) · contains “desert” (terrain)
+- L162 “obsidian plain” (the_ragnarok/sands_of_time#w4603occ5) · within “partially buried in the obsidian plain”
+- L168 “desert” (the_ragnarok/sands_of_time#w1508occ7)
+- L170 “The desert” (the_ragnarok/sands_of_time#w10occ215) · contains “desert” (surroundings)
+
+## Materials
+
+- L4 “frozen stone” (the_ragnarok/sands_of_time#w1921) · within “vast, filled with the groan of shifting ice and the scent of frozen stone”
+- L4 “Embedded within the icefall pulsed a cluster of fist-sized crystals” (the_ragnarok/sands_of_time#w8144) · contains “cluster of fist-sized crystals” (appearance); “the icefall” (material)
+- L6 “applicator” (the_ragnarok/sands_of_time#w10896occ2)
+- L6 “armor” (the_ragnarok/sands_of_time#w7457occ2)
+- L10 “the ice” (the_ragnarok/sands_of_time#w20occ23)
+- L16 “bedrock” (the_ragnarok/sands_of_time#w350)
+- L20 “ice” (the_ragnarok/sands_of_time#w1030occ6)
+- L22 “ice vines” (the_ragnarok/sands_of_time#w1030occ9) · within “draped in thick ice vines”
+- L34 “glowing ice-vines” (the_ragnarok/sands_of_time#w1837) · within “collapsed archway choked with glowing ice-vines”
+- L36 “frozen stone beneath their boots” (the_ragnarok/sands_of_time#w1921occ6) · contains “frozen stone” (terrain, material)
+- L38 “the ancient stone” (the_ragnarok/sands_of_time#w20occ137) · contains “ancient stone” (structure, surroundings)
+- L42 “obsidian platform” (the_ragnarok/sands_of_time#w4603) · within “slick, obsidian platform encircling the pulsating core”
+- L46 “ancient ice” (the_ragnarok/sands_of_time#w821occ2) · within “frigid, knee-deep water flowing through a narrow, pitch-black tunnel carved in ancient ice”
+- L56 “ice tunnel” (the_ragnarok/sands_of_time#w1030occ18)
+- L56 “frozen cubs” (the_ragnarok/sands_of_time#w1921occ14)
+- L58 “dense, alien forest” (the_ragnarok/sands_of_time#w3098) · within “windswept plateau overlooking a valley choked with dense, alien forest”
+- L58 “Embedded high in the rock” (the_ragnarok/sands_of_time#w8144occ2) · within “Embedded high in the rock was a massive, weathered stone carving”
+- L58 “stone carving” (the_ragnarok/sands_of_time#w340occ5) · within “Embedded high in the rock was a massive, weathered stone carving”
+- L62 “stone mother” (the_ragnarok/sands_of_time#w340occ8) · also surroundings
+- L62 “carved grivet kit” (the_ragnarok/sands_of_time#w443occ2)
+- L72 “ancient stone” (the_ragnarok/sands_of_time#w821occ3)
+- L76 “temporal shard” (the_ragnarok/sands_of_time#w133occ20) · within “temporal shard – the warship deck”
+- L98 “cool, resonant surface of the Star Needle spire” (the_ragnarok/sands_of_time#w2144) · contains “cool, resonant surface” (material); “Star Needle spire” (structure)
+- L100 “twisted metal” (the_ragnarok/sands_of_time#w4034occ2)
+- L104 “the rugged, homespun clothes” (the_ragnarok/sands_of_time#w20occ421)
+- L162 “the fused glass” (the_ragnarok/sands_of_time#w20occ534) · contains “fused glass” (structure)
+- L162 “alloy ribcage” (the_ragnarok/sands_of_time#w4567) · also structure
+- L170 “the fused glass” (the_ragnarok/sands_of_time#w20occ583) · contains “fused glass” (material, terrain, structure)
+
+## Appearance
+
+- L4 “cluster of fist-sized crystals” (the_ragnarok/sands_of_time#w2013) · within “Embedded within the icefall pulsed a cluster of fist-sized crystals”
+- L4 “frozen waterfall plunged into a deep, dark pool” (the_ragnarok/sands_of_time#w1921occ2) · also water, terrain · contains “frozen waterfall” (water, terrain); “deep, dark pool” (water, appearance, light_atmosphere); “deep, dark” (light_atmosphere)
+- L4 “vast, filled with the groan of shifting ice and the scent of frozen stone” (the_ragnarok/sands_of_time#w2181) · contains “groan of shifting ice” (light_atmosphere); “scent of frozen stone” (light_atmosphere); “frozen stone” (terrain, material); “vast” (shape_size)
+- L6 “pulsed erratically, casting jagged shadows” (the_ragnarok/sands_of_time#w2167occ2) · contains “casting jagged shadows” (appearance, light_atmosphere); “jagged shadows” (light_atmosphere)
+- L22 “eerie bio-luminescent glow” (the_ragnarok/sands_of_time#w11570) · within “bathed in an eerie bio-luminescent glow”
+- L22 “Crumbling towers clawed towards the cavern roof” (the_ragnarok/sands_of_time#w11572) · contains “Crumbling towers” (structure, appearance); “cavern roof” (surroundings, structure)
+- L22 “draped in thick ice vines” (the_ragnarok/sands_of_time#w11573) · contains “thick ice vines” (vegetation, appearance); “ice vines” (material)
+- L22 “vast, subterranean canyon” (the_ragnarok/sands_of_time#w2181occ2)
+- L34 “collapsed archway choked with glowing ice-vines” (the_ragnarok/sands_of_time#w1910) · contains “collapsed archway” (structure, shape_size); “glowing ice-vines” (vegetation, water, appearance, material)
+- L34 “corrupted Spire pulsed sickly green light” (the_ragnarok/sands_of_time#w4792occ3) · contains “sickly green light” (light_atmosphere, appearance); “corrupted Spire” (surroundings, appearance)
+- L36 “Glowing ice-vines snapped like whips” (the_ragnarok/sands_of_time#w11603) · contains “Glowing ice-vines” (appearance)
+- L38 “utter darkness” (the_ragnarok/sands_of_time#w4693) · within “utter darkness pulsed with the Spire’s sickly green light”
+- L38 “Spire's corrupted heart” (the_ragnarok/sands_of_time#w11128occ10)
+- L42 “Spire’s core pulsed – a monstrous, corrupted chroniton engine” (the_ragnarok/sands_of_time#w11128occ12) · contains “a monstrous, corrupted chroniton engine” (appearance); “Spire’s core” (structure, surroundings); “Spire” (surroundings)
+- L42 “slick, obsidian platform encircling the pulsating core” (the_ragnarok/sands_of_time#w11165occ2) · contains “encircling the pulsating core” (spatial); “obsidian platform” (material, terrain); “pulsating core” (light_atmosphere, structure, appearance)
+- L42 “monstrous, corrupted chroniton engine radiating waves of decay” (the_ragnarok/sands_of_time#w11610) · contains “waves of decay” (light_atmosphere)
+- L42 “Three nexus points – bedrock, Spire housing, *and the corruption itself” (the_ragnarok/sands_of_time#w142) · contains “corruption itself” (spatial); “Spire housing” (spatial, structure); “nexus points” (structure); “bedrock” (spatial, terrain)
+- L42 “writhing mass of sickly light” (the_ragnarok/sands_of_time#w5603) · contains “sickly light” (light_atmosphere)
+- L44 “crumbling Spire” (the_ragnarok/sands_of_time#w3718occ2) · within “abyss below the crumbling Spire”
+- L44 “sickly green” (the_ragnarok/sands_of_time#w11127occ5)
+- L44 “Stone cracked overhead” (the_ragnarok/sands_of_time#w2395) · also structure · contains “Stone” (terrain)
+- L44 “widening fissure beneath the core” (the_ragnarok/sands_of_time#w7240) · also terrain · contains “beneath the core” (spatial)
+- L50 “a jagged ice spire” (the_ragnarok/sands_of_time#w27occ62) · within “atop a jagged ice spire overlooking it”
+- L50 “a raw wound in reality” (the_ragnarok/sands_of_time#w27occ61)
+- L58 “windswept plateau” (the_ragnarok/sands_of_time#w11683) · within “windswept plateau overlooking a valley choked with dense, alien forest”
+- L58 “faint, shimmering bubble” (the_ragnarok/sands_of_time#w1839occ4) · within “The settlement pulsed with a faint, shimmering bubble”
+- L58 “a stylized grivet mother protecting her kits” (the_ragnarok/sands_of_time#w27occ95) · also structure · contains “stylized grivet mother protecting her kits” (surroundings)
+- L60 “glowing shard pinned to Geralt's overshirt” (the_ragnarok/sands_of_time#w1837occ3)
+- L60 “shimmering boundary” (the_ragnarok/sands_of_time#w4844occ3) · also light_atmosphere
+- L62 “sacred stone” (the_ragnarok/sands_of_time#w2875) · also material
+- L64 “The plaza flickered” (the_ragnarok/sands_of_time#w10occ100)
+- L72 “obsidian arch” (the_ragnarok/sands_of_time#w4603occ4)
+- L76 “roar of battle assaulted him, phantom flames licking at his armor” (the_ragnarok/sands_of_time#w4626occ4) · within “Instantly, the roar of battle assaulted him, phantom flames licking at his armor”
+- L76 “droplets” (the_ragnarok/sands_of_time#w6410) · also light_atmosphere
+- L80 “jagged wound in reality” (the_ragnarok/sands_of_time#w11110occ9) · within “a jagged wound in reality”
+- L82 “The scar recoiled” (the_ragnarok/sands_of_time#w10occ134) · also structure
+- L82 “The scar pulsed weakly, bleeding stolen time” (the_ragnarok/sands_of_time#w10occ137) · contains “bleeding stolen time” (light_atmosphere)
+- L84 “Xal'Zirith’s stain” (the_ragnarok/sands_of_time#w10250occ8)
+- L84 “The scar convulsed, thrashing like a speared eel” (the_ragnarok/sands_of_time#w10occ141) · contains “The scar convulsed” (appearance)
+- L84 “the scar still pulsed before him” (the_ragnarok/sands_of_time#w20occ340)
+- L84 “the conceptual stain shattered” (the_ragnarok/sands_of_time#w20occ348)
+- L86 “rain-locked street shard” (the_ragnarok/sands_of_time#w2740occ5)
+- L94 “the petrified forest” (the_ragnarok/sands_of_time#w20occ388) · within “the warship frozen mid-explosion, the petrified forest, the rain-locked street”
+- L94 “frozen mid-explosion” (the_ragnarok/sands_of_time#w1921occ18) · within “the warship frozen mid-explosion, the petrified forest, the rain-locked street”
+- L118 “this cleft” (the_ragnarok/sands_of_time#w530occ11) · within “After the crash... survivors scattered. We found this cleft.”
+- L142 “ochre stain” (the_ragnarok/sands_of_time#w11444) · within “a vast, ochre stain”
+- L142 “jaggedly” (the_ragnarok/sands_of_time#w11878)
+- L152 “ochre sea of dunes” (the_ragnarok/sands_of_time#w11444occ2) · within “world dropped away into an ochre sea of dunes and cracked salt flats”
+- L160 “streaks of sickly, phosphorescent green” (the_ragnarok/sands_of_time#w11924) · within “veined with streaks of sickly, phosphorescent green”
+- L160 “black and jagged” (the_ragnarok/sands_of_time#w2923occ2)
+- L162 “twisted and blackened” (the_ragnarok/sands_of_time#w4034occ3)
+- L162 “thick tendrils of viscous, shimmering darkness” (the_ragnarok/sands_of_time#w6862occ14)
+- L164 “trapped moments” (the_ragnarok/sands_of_time#w3800occ6)
+- L168 “sickly green light flickering wildly” (the_ragnarok/sands_of_time#w11127occ9) · also light_atmosphere
+- L170 “sickly green veins” (the_ragnarok/sands_of_time#w11127occ10) · within “sickly green veins dimmed”
+
+## Shape and size
+
+- L4 “vast” (the_ragnarok/sands_of_time#w2181) · within “vast, filled with the groan of shifting ice and the scent of frozen stone”
+- L26 “colossal” (the_ragnarok/sands_of_time#w11571occ2) · within “a colossal, vine-choked structure”
+- L34 “collapsed archway” (the_ragnarok/sands_of_time#w1910) · within “collapsed archway choked with glowing ice-vines”
+- L34 “jagged fissure barely visible beneath the rubble” (the_ragnarok/sands_of_time#w11110occ4) · also appearance · contains “beneath the rubble” (spatial); “jagged fissure” (shape_size); “barely visible” (shape_size)
+- L48 “cavernous ice chamber” (the_ragnarok/sands_of_time#w11625) · contains “cavernous” (shape_size); “ice” (material)
+- L74 “vast, impossible basin” (the_ragnarok/sands_of_time#w2181occ3) · within “Below sprawled a vast, impossible basin – the Fracture Nexus”
+- L76 “first temporal shard” (the_ragnarok/sands_of_time#w70occ3)
+- L142 “The Highlands sprawled across its top corner” (the_ragnarok/sands_of_time#w10occ178) · contains “Highlands” (surroundings)
+- L142 “curling like a scar around its southern edge” (the_ragnarok/sands_of_time#w11356) · also spatial
+- L142 “a vast, ochre stain” (the_ragnarok/sands_of_time#w27occ178) · contains “ochre stain” (appearance); “vast” (shape_size)
+- L156 “miles wide” (the_ragnarok/sands_of_time#w9385) · within “overlooking a vast, unnatural depression – a crater miles wide”
+- L156 “depth still profound” (the_ragnarok/sands_of_time#w3160) · within “its depth still profound”
+- L162 “colossal, shattered spine” (the_ragnarok/sands_of_time#w11571occ3) · within “colossal, shattered spine of the city-ship”
+- L162 “colossal” (the_ragnarok/sands_of_time#w11571occ3) · within “colossal, shattered spine of the city-ship”
+- L162 “the size of a house” (the_ragnarok/sands_of_time#w20occ540)
+
+## Stated spatial phrases
+
+- L18 “cavern’s rear” (the_ragnarok/sands_of_time#w7142occ4) · also surroundings, terrain
+- L26 “far below” (the_ragnarok/sands_of_time#w2165)
+- L26 “beneath it” (the_ragnarok/sands_of_time#w341occ3)
+- L28 “off the ledge” (the_ragnarok/sands_of_time#w4222occ4)
+- L30 “towards the central Spire” (the_ragnarok/sands_of_time#w10915occ8)
+- L30 “beside Kaelen” (the_ragnarok/sands_of_time#w2217)
+- L30 “deeper into the sinkhole” (the_ragnarok/sands_of_time#w847)
+- L34 “beneath the rubble” (the_ragnarok/sands_of_time#w341occ5) · within “jagged fissure barely visible beneath the rubble”
+- L34 “near the Spire's core” (the_ragnarok/sands_of_time#w1226occ2)
+- L34 “directly ahead” (the_ragnarok/sands_of_time#w2272)
+- L36 “From the fissure” (the_ragnarok/sands_of_time#w6812) · contains “fissure” (spatial)
+- L38 “fissure” (the_ragnarok/sands_of_time#w11114occ4)
+- L38 “dark abyss” (the_ragnarok/sands_of_time#w1698occ3)
+- L38 “Below” (the_ragnarok/sands_of_time#w2843occ2)
+- L42 “encircling the pulsating core” (the_ragnarok/sands_of_time#w11612) · within “slick, obsidian platform encircling the pulsating core”
+- L42 “corruption itself” (the_ragnarok/sands_of_time#w5265occ3) · within “Three nexus points – bedrock, Spire housing, *and the corruption itself”
+- L42 “Spire housing” (the_ragnarok/sands_of_time#w11128occ14) · within “Three nexus points – bedrock, Spire housing, *and the corruption itself”
+- L42 “bedrock” (the_ragnarok/sands_of_time#w350occ2) · within “Three nexus points – bedrock, Spire housing, *and the corruption itself”
+- L44 “beneath the core” (the_ragnarok/sands_of_time#w341occ7) · within “widening fissure beneath the core”
+- L44 “abyss below the crumbling Spire” (the_ragnarok/sands_of_time#w10632occ2) · contains “below the crumbling Spire” (spatial); “crumbling Spire” (appearance, structure)
+- L44 “deeper – towards the fracture locus” (the_ragnarok/sands_of_time#w847occ2) · contains “towards the fracture locus” (spatial); “fracture locus” (spatial); “deeper” (spatial)
+- L46 “towards the locus fracture” (the_ragnarok/sands_of_time#w10915occ14)
+- L48 “chamber’s far end” (the_ragnarok/sands_of_time#w2662occ2)
+- L50 “chamber's chaotic center” (the_ragnarok/sands_of_time#w2662occ3)
+- L50 “rain-lashed city street” (the_ragnarok/sands_of_time#w2740) · contains “rain-lashed” (water)
+- L50 “sun-drenched savannah” (the_ragnarok/sands_of_time#w797) · also light_atmosphere · contains “sun-drenched” (light_atmosphere)
+- L50 “atop a jagged ice spire overlooking it” (the_ragnarok/sands_of_time#w8597) · contains “atop a jagged ice spire” (spatial); “a jagged ice spire” (appearance); “jagged ice spire” (structure, surroundings, terrain); “overlooking it” (spatial)
+- L54 “fracture's edge” (the_ragnarok/sands_of_time#w4355occ13)
+- L58 “overlooking a valley” (the_ragnarok/sands_of_time#w2552occ2) · within “windswept plateau overlooking a valley choked with dense, alien forest”
+- L58 “behind the settlement” (the_ragnarok/sands_of_time#w2506occ2) · within “cliff face behind the settlement”
+- L58 “Embedded high in the rock” (the_ragnarok/sands_of_time#w8144occ2) · within “Embedded high in the rock was a massive, weathered stone carving”
+- L58 “Below, nestled against a sheer cliff face” (the_ragnarok/sands_of_time#w2843occ4) · contains “sheer cliff face” (surroundings, terrain); “cliff face” (surroundings, structure)
+- L60 “settlement's edge” (the_ragnarok/sands_of_time#w10750occ9)
+- L60 “parting like cold water” (the_ragnarok/sands_of_time#w6014)
+- L62 “beside her” (the_ragnarok/sands_of_time#w2217occ5)
+- L66 “High above” (the_ragnarok/sands_of_time#w11187occ2)
+- L66 “cliff path” (the_ragnarok/sands_of_time#w624occ3)
+- L66 “deeper in the valley’s shadowed heart” (the_ragnarok/sands_of_time#w847occ4) · contains “shadowed heart” (light_atmosphere)
+- L68 “valley below” (the_ragnarok/sands_of_time#w2643occ3) · within “the valley below”
+- L68 “below” (the_ragnarok/sands_of_time#w416occ3) · within “the valley below”
+- L68 “near a collapsed obsidian archway” (the_ragnarok/sands_of_time#w1226occ4) · contains “a collapsed obsidian archway” (structure); “collapsed obsidian archway” (structure)
+- L68 “on the plateau” (the_ragnarok/sands_of_time#w605occ19) · contains “plateau” (spatial)
+- L70 “Near the obsidian arch” (the_ragnarok/sands_of_time#w8576)
+- L72 “Beyond those peaks” (the_ragnarok/sands_of_time#w6790)
+- L72 “deeper into the valley” (the_ragnarok/sands_of_time#w847occ6) · also surroundings
+- L74 “At the basin's heart” (the_ragnarok/sands_of_time#w2094occ2)
+- L74 “Below sprawled a vast, impossible basin – the Fracture Nexus” (the_ragnarok/sands_of_time#w2843occ5) · contains “Below sprawled a vast, impossible basin” (spatial); “a vast, impossible basin” (terrain); “vast, impossible basin” (surroundings, terrain, shape_size)
+- L74 “Between them” (the_ragnarok/sands_of_time#w6001)
+- L76 “below” (the_ragnarok/sands_of_time#w416occ4) · within “chroniton streams below”
+- L76 “Halfway across” (the_ragnarok/sands_of_time#w11113)
+- L76 “the final shard before the vortex” (the_ragnarok/sands_of_time#w20occ315) · contains “before the vortex” (spatial)
+- L76 “the rain-locked street” (the_ragnarok/sands_of_time#w20occ317) · also structure · contains “rain-locked street” (surroundings, vegetation)
+- L78 “beside him” (the_ragnarok/sands_of_time#w2217occ6)
+- L78 “leads to the unmaking point – Xal'Zirith’s scar” (the_ragnarok/sands_of_time#w6669occ3) · contains “the unmaking point – Xal'Zirith’s scar” (spatial); “leads to the unmaking point” (spatial); “the unmaking point” (spatial); “Xal'Zirith’s scar” (spatial)
+- L80 “jagged wound in reality” (the_ragnarok/sands_of_time#w11110occ9) · within “a jagged wound in reality”
+- L82 “backward through layers of compressed time” (the_ragnarok/sands_of_time#w1402)
+- L82 “impact point” (the_ragnarok/sands_of_time#w534occ2)
+- L84 “Beyond the fading scar” (the_ragnarok/sands_of_time#w6790occ2)
+- L86 “behind him” (the_ragnarok/sands_of_time#w2506occ3)
+- L88 “near the petrified forest shard” (the_ragnarok/sands_of_time#w1226occ5) · contains “petrified forest shard” (surroundings)
+- L88 “A chroniton cascade” (the_ragnarok/sands_of_time#w233occ19)
+- L90 “deeper eddies” (the_ragnarok/sands_of_time#w847occ8)
+- L94 “the warship frozen mid-explosion, the petrified forest, the rain-locked street” (the_ragnarok/sands_of_time#w20occ387) · contains “the warship frozen mid-explosion” (surroundings); “warship frozen mid-explosion” (surroundings); “the rain-locked street” (surroundings); “the petrified forest” (appearance, surroundings); “frozen mid-explosion” (appearance); “rain-locked street” (water, surroundings); “petrified forest” (vegetation, surroundings); “warship” (structure)
+- L102 “deep, unnatural crevice cleaving the mountainside” (the_ragnarok/sands_of_time#w494occ12) · within “a deep, unnatural crevice cleaving the mountainside”
+- L102 “Northward” (the_ragnarok/sands_of_time#w11808)
+- L102 “deepening bite of altitude” (the_ragnarok/sands_of_time#w6085)
+- L116 “integrated into the mountain scar” (the_ragnarok/sands_of_time#w3547occ2) · within “sturdy, half-built dwelling integrated into the mountain scar”
+- L118 “After the crash... survivors scattered. We found this cleft.” (the_ragnarok/sands_of_time#w3467) · contains “We found this cleft” (spatial); “this cleft” (appearance)
+- L140 “towards the Crescent Mountains” (the_ragnarok/sands_of_time#w10915occ33)
+- L140 “Back north” (the_ragnarok/sands_of_time#w2360)
+- L142 “North, through the Ironspire foothills, across that furnace-blasted wasteland, skirting the chasm’s lip, and up into the Giants’ domain” (the_ragnarok/sands_of_time#w5647) · contains “North, through the Ironspire foothills” (spatial); “skirting the chasm’s lip” (spatial); “Ironspire foothills” (surroundings)
+- L144 “Chasm edge” (the_ragnarok/sands_of_time#w11877occ2)
+- L150 “northward, towards the foothills” (the_ragnarok/sands_of_time#w11807occ2) · contains “towards the foothills” (spatial)
+- L152 “transition from foothills to the Scorch’s embrace” (the_ragnarok/sands_of_time#w1063occ3)
+- L154 “half-buried in the dunes” (the_ragnarok/sands_of_time#w1208occ2) · within “cyclopean stone blocks half-buried in the dunes”
+- L156 “crater’s shadow” (the_ragnarok/sands_of_time#w1256occ2) · contains “shadow” (light_atmosphere)
+- L156 “overlooking a vast, unnatural depression – a crater miles wide” (the_ragnarok/sands_of_time#w2552occ4) · contains “miles wide” (shape_size)
+- L156 “its depth still profound” (the_ragnarok/sands_of_time#w265occ43) · contains “depth still profound” (shape_size)
+- L156 “edge of his own history” (the_ragnarok/sands_of_time#w561occ8)
+- L162 “partially buried in the obsidian plain” (the_ragnarok/sands_of_time#w2548occ2) · contains “obsidian plain” (terrain, surroundings)
+- L170 “chasm’s edge” (the_ragnarok/sands_of_time#w11882occ2)
+- L170 “north” (the_ragnarok/sands_of_time#w6226occ3)

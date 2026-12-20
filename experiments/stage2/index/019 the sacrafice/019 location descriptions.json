@@ -1,0 +1,1857 @@
+{
+ "chapter": "sage_saga/the_sacrafice",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": null,
+   "surface": "Torrhen's Ice Cave",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9
+   ],
+   "context_lines": [
+    8,
+    9,
+    10
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 409,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Mountain Peak",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9
+   ],
+   "context_lines": [
+    8,
+    9,
+    10
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 406,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w4922",
+   "surface": "cave entrance",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    21,
+    24
+   ],
+   "context_lines": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 21,
+     "aspect": "appearance",
+     "words": "silhouetted against skies that had begun to writhe with unnatural aurora",
+     "occ": [
+      "w5963",
+      "w197",
+      "w3554",
+      "w60occ4",
+      "w98occ2",
+      "w434",
+      "w71occ5",
+      "w6026",
+      "w88occ2",
+      "w6027",
+      "w5961"
+     ],
+     "ref": "sage_saga/the_sacrafice#w5963"
+    },
+    {
+     "line": 21,
+     "aspect": "surroundings",
+     "words": "skies that had begun to writhe with unnatural aurora",
+     "occ": [
+      "w3554",
+      "w60occ4",
+      "w98occ2",
+      "w434",
+      "w71occ5",
+      "w6026",
+      "w88occ2",
+      "w6027",
+      "w5961"
+     ],
+     "ref": "sage_saga/the_sacrafice#w3554"
+    },
+    {
+     "line": 24,
+     "aspect": "appearance",
+     "words": "The aurora writhed overhead like living things",
+     "occ": [
+      "w10occ6",
+      "w5961occ2",
+      "w6037",
+      "w6038",
+      "w32occ2",
+      "w470",
+      "w1112"
+     ],
+     "ref": "sage_saga/the_sacrafice#w10occ6"
+    },
+    {
+     "line": 24,
+     "aspect": "surroundings",
+     "words": "the first sounds of geological awakening rumbled through the mountain ranges",
+     "occ": [
+      "w20occ17",
+      "w70occ2",
+      "w1704",
+      "w38occ9",
+      "w475",
+      "w6039",
+      "w2202",
+      "w35occ4",
+      "w20occ18",
+      "w717occ3",
+      "w4558"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ17"
+    },
+    {
+     "line": 24,
+     "aspect": "water",
+     "words": "ice cracking",
+     "occ": [
+      "w1030occ3",
+      "w2580"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1030occ3"
+    },
+    {
+     "line": 24,
+     "aspect": "structure",
+     "words": "stone groaning",
+     "occ": [
+      "w340",
+      "w6040"
+     ],
+     "ref": "sage_saga/the_sacrafice#w340"
+    },
+    {
+     "line": 24,
+     "aspect": "surroundings",
+     "words": "the planet itself stretching",
+     "occ": [
+      "w20occ19",
+      "w268occ2",
+      "w271",
+      "w1691"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ19"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 759,
+    "generated_tokens": 100,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w3554",
+   "surface": "skies",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    21
+   ],
+   "context_lines": [
+    20,
+    21,
+    22
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 21,
+     "aspect": "light_atmosphere",
+     "words": "skies that had begun to writhe with unnatural aurora",
+     "occ": [
+      "w3554",
+      "w60occ4",
+      "w98occ2",
+      "w434",
+      "w71occ5",
+      "w6026",
+      "w88occ2",
+      "w6027",
+      "w5961"
+     ],
+     "ref": "sage_saga/the_sacrafice#w3554"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 563,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w717",
+   "surface": "mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    22,
+    30
+   ],
+   "context_lines": [
+    21,
+    22,
+    23,
+    29,
+    30,
+    31
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 30,
+     "aspect": "structure",
+     "words": "mountain",
+     "occ": [
+      "w717occ4"
+     ],
+     "ref": "sage_saga/the_sacrafice#w717occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 22,
+     "aspect": "new place",
+     "words": "Nibiru",
+     "occ": [
+      "w4120occ4"
+     ],
+     "ref": "sage_saga/the_sacrafice#w4120occ4"
+    },
+    {
+     "line": 22,
+     "aspect": "new place",
+     "words": "glacier",
+     "occ": [
+      "w6029"
+     ],
+     "ref": "sage_saga/the_sacrafice#w6029"
+    },
+    {
+     "line": 22,
+     "aspect": "new place",
+     "words": "frozen ocean",
+     "occ": [
+      "w1921",
+      "w1255"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1921"
+    },
+    {
+     "line": 22,
+     "aspect": "new place",
+     "words": "mountain of ice",
+     "occ": [
+      "w717occ2",
+      "w38occ6",
+      "w1030occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w717occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 674,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w6029",
+   "surface": "glacier",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    22
+   ],
+   "context_lines": [
+    21,
+    22,
+    23
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 22,
+     "aspect": "water",
+     "words": "Every glacier, every frozen ocean, every mountain of ice",
+     "occ": [
+      "w1797",
+      "w6029",
+      "p106occ6",
+      "w1116",
+      "w1921",
+      "w1255",
+      "p106occ7",
+      "w1116occ2",
+      "w717occ2",
+      "w38occ6",
+      "w1030occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1797"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 549,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w1921",
+   "surface": "frozen ocean",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    22
+   ],
+   "context_lines": [
+    21,
+    22,
+    23
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 22,
+     "aspect": "new place",
+     "words": "Nibiru",
+     "occ": [
+      "w4120occ4"
+     ],
+     "ref": "sage_saga/the_sacrafice#w4120occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 550,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w217",
+   "surface": "continental structures",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    22,
+    23,
+    24
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 23,
+     "aspect": "new place",
+     "words": "continental structures",
+     "occ": [
+      "w217",
+      "w779"
+     ],
+     "ref": "sage_saga/the_sacrafice#w217"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 582,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w717occ3",
+   "surface": "mountain ranges",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    24,
+    53
+   ],
+   "context_lines": [
+    23,
+    24,
+    25,
+    52,
+    53,
+    54
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 24,
+     "aspect": "light_atmosphere",
+     "words": "aurora writhed overhead",
+     "occ": [
+      "w5961occ2",
+      "w6037",
+      "w6038"
+     ],
+     "ref": "sage_saga/the_sacrafice#w5961occ2"
+    },
+    {
+     "line": 24,
+     "aspect": "water",
+     "words": "ice cracking",
+     "occ": [
+      "w1030occ3",
+      "w2580"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1030occ3"
+    },
+    {
+     "line": 24,
+     "aspect": "structure",
+     "words": "stone groaning",
+     "occ": [
+      "w340",
+      "w6040"
+     ],
+     "ref": "sage_saga/the_sacrafice#w340"
+    },
+    {
+     "line": 24,
+     "aspect": "spatial",
+     "words": "in the distance",
+     "occ": [
+      "w19occ4",
+      "w20occ16",
+      "w1516"
+     ],
+     "ref": "sage_saga/the_sacrafice#w19occ4"
+    },
+    {
+     "line": 53,
+     "aspect": "structure",
+     "words": "stone singing",
+     "occ": [
+      "w340occ4",
+      "w2588"
+     ],
+     "ref": "sage_saga/the_sacrafice#w340occ4"
+    },
+    {
+     "line": 53,
+     "aspect": "light_atmosphere",
+     "words": "deep music",
+     "occ": [
+      "w494occ3",
+      "w2562"
+     ],
+     "ref": "sage_saga/the_sacrafice#w494occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 24,
+     "aspect": "new place",
+     "words": "mountain ranges",
+     "occ": [
+      "w717occ3",
+      "w4558"
+     ],
+     "ref": "sage_saga/the_sacrafice#w717occ3"
+    },
+    {
+     "line": 53,
+     "aspect": "new place",
+     "words": "mountain ranges",
+     "occ": [
+      "w717occ5",
+      "w4558occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w717occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 713,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w5321",
+   "surface": "refuge",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    25
+   ],
+   "context_lines": [
+    24,
+    25,
+    26
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "Our refuge",
+     "occ": [
+      "w1760",
+      "w5321"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1760"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 501,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w1734",
+   "surface": "shelter",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    26
+   ],
+   "context_lines": [
+    25,
+    26,
+    27
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 26,
+     "aspect": "new place",
+     "words": "different kinds of shelter",
+     "occ": [
+      "w390occ2",
+      "w3875",
+      "w38occ11",
+      "w1734"
+     ],
+     "ref": "sage_saga/the_sacrafice#w390occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 502,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w431",
+   "surface": "tectonic plates",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    30
+   ],
+   "context_lines": [
+    29,
+    30,
+    31
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 30,
+     "aspect": "light_atmosphere",
+     "words": "deep harmonic vibration",
+     "occ": [
+      "w494",
+      "w112",
+      "w1473"
+     ],
+     "ref": "sage_saga/the_sacrafice#w494"
+    },
+    {
+     "line": 30,
+     "aspect": "water",
+     "words": "frozen water",
+     "occ": [
+      "w1921occ3",
+      "w571"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1921occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 30,
+     "aspect": "sound",
+     "words": "sound of ice beginning to sing",
+     "occ": [
+      "w567",
+      "w38occ16",
+      "w1030occ4",
+      "w859occ3",
+      "w71occ11",
+      "w2738"
+     ],
+     "ref": "sage_saga/the_sacrafice#w567"
+    }
+   ],
+   "discovery_candidates": [
+    {
+     "line": 30,
+     "aspect": "new place",
+     "words": "the mountain",
+     "occ": [
+      "w20occ28",
+      "w717occ4"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ28"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 479,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w48occ3",
+   "surface": "their cave",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    35
+   ],
+   "context_lines": [
+    34,
+    35,
+    36
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 35,
+     "aspect": "appearance",
+     "words": "ice formations throughout their cave",
+     "occ": [
+      "w1030occ5",
+      "w1389",
+      "w946",
+      "w48occ3",
+      "w4922occ3"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1030occ5"
+    },
+    {
+     "line": 35,
+     "aspect": "structure",
+     "words": "magical structures they had created together",
+     "occ": [
+      "w374occ4",
+      "w779occ3",
+      "w139occ6",
+      "w98occ8",
+      "w661occ3",
+      "w1230occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w374occ4"
+    },
+    {
+     "line": 35,
+     "aspect": "material",
+     "words": "part mathematical precision, part mystical intuition",
+     "occ": [
+      "w1825occ2",
+      "w590occ9",
+      "w153occ2",
+      "p26occ30",
+      "w1825occ3",
+      "w5912occ2",
+      "w992occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1825occ2"
+    },
+    {
+     "line": 35,
+     "aspect": "shape_size",
+     "words": "between solid and liquid states",
+     "occ": [
+      "w22occ2",
+      "w4777",
+      "w24occ5",
+      "w33occ3",
+      "w965"
+     ],
+     "ref": "sage_saga/the_sacrafice#w22occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 35,
+     "aspect": "sound",
+     "words": "sound of ice formations throughout their cave beginning to crack and reform",
+     "occ": [
+      "w567occ2",
+      "w38occ20",
+      "w1030occ5",
+      "w1389",
+      "w946",
+      "w48occ3",
+      "w4922occ3",
+      "w859occ4",
+      "w71occ15",
+      "w2416",
+      "w24occ4",
+      "w6047"
+     ],
+     "ref": "sage_saga/the_sacrafice#w567occ2"
+    }
+   ],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w20occ51",
+   "surface": "the cave ceiling",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    44
+   ],
+   "context_lines": [
+    43,
+    44,
+    45
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 44,
+     "aspect": "water",
+     "words": "ice from the cave ceiling",
+     "occ": [
+      "w1030occ6",
+      "w63occ6",
+      "w20occ51",
+      "w4922occ5",
+      "w4928"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1030occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 44,
+     "aspect": "sound",
+     "words": "distant thunder",
+     "occ": [
+      "w1707",
+      "w1231"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1707"
+    }
+   ],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w568occ2",
+   "surface": "continents",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    85
+   ],
+   "context_lines": [
+    84,
+    85,
+    86
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 85,
+     "aspect": "new place",
+     "words": "continents",
+     "occ": [
+      "w568occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w568occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 547,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Transformed Sol-3 Surface",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    69,
+    70,
+    71
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "Transformed Sol-3 Surface",
+     "occ": [],
+     "ref": null
+    },
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "Planetary Matrix",
+     "occ": [],
+     "ref": null
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 406,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Planetary Matrix",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    69,
+    70,
+    71
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "Transformed Sol-3 Surface",
+     "occ": [],
+     "ref": null
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 403,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w20occ95",
+   "surface": "the mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    81
+   ],
+   "context_lines": [
+    80,
+    81,
+    82
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 81,
+     "aspect": "water",
+     "words": "Water—vast, impossible quantities of water",
+     "occ": [
+      "w208",
+      "p9occ12",
+      "w2181occ3",
+      "p26occ69",
+      "w802",
+      "w6074",
+      "w38occ45",
+      "w571occ8"
+     ],
+     "ref": "sage_saga/the_sacrafice#w208"
+    },
+    {
+     "line": 81,
+     "aspect": "water",
+     "words": "millennia of accumulated ice",
+     "occ": [
+      "w491",
+      "w38occ46",
+      "w2043",
+      "w1030occ9"
+     ],
+     "ref": "sage_saga/the_sacrafice#w491"
+    },
+    {
+     "line": 81,
+     "aspect": "spatial",
+     "words": "down from the mountains",
+     "occ": [
+      "w402",
+      "w63occ15",
+      "w20occ95",
+      "w2184"
+     ],
+     "ref": "sage_saga/the_sacrafice#w402"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 493,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w523occ3",
+   "surface": "new ones",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    85
+   ],
+   "context_lines": [
+    84,
+    85,
+    86
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 85,
+     "aspect": "new place",
+     "words": "new ones",
+     "occ": [
+      "w523occ3",
+      "w1377occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w523occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 548,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w20occ111",
+   "surface": "the entire biosphere",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    85
+   ],
+   "context_lines": [
+    84,
+    85,
+    86
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 85,
+     "aspect": "new place",
+     "words": "continents",
+     "occ": [
+      "w568occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w568occ2"
+    },
+    {
+     "line": 85,
+     "aspect": "new place",
+     "words": "new ones",
+     "occ": [
+      "w523occ3",
+      "w1377occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w523occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 550,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Island Mountain Peak",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    98
+   ],
+   "context_lines": [
+    97,
+    98,
+    99
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 388,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w1138",
+   "surface": "an island",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    108
+   ],
+   "context_lines": [
+    106,
+    108,
+    109
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 108,
+     "aspect": "appearance",
+     "words": "an island",
+     "occ": [
+      "w1138",
+      "w2063"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1138"
+    },
+    {
+     "line": 108,
+     "aspect": "shape_size",
+     "words": "an island",
+     "occ": [
+      "w1138",
+      "w2063"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1138"
+    },
+    {
+     "line": 108,
+     "aspect": "terrain",
+     "words": "an island",
+     "occ": [
+      "w1138",
+      "w2063"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1138"
+    },
+    {
+     "line": 108,
+     "aspect": "water",
+     "words": "a sea that stretched to every horizon",
+     "occ": [
+      "w27occ8",
+      "w462",
+      "w60occ53",
+      "w1020",
+      "w71occ55",
+      "w1116occ7",
+      "w1613"
+     ],
+     "ref": "sage_saga/the_sacrafice#w27occ8"
+    },
+    {
+     "line": 108,
+     "aspect": "spatial",
+     "words": "on what had once been a mountaintop",
+     "occ": [
+      "w605occ4",
+      "w205occ10",
+      "w98occ18",
+      "w351occ2",
+      "w244occ2",
+      "w27occ7",
+      "w6089"
+     ],
+     "ref": "sage_saga/the_sacrafice#w605occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 495,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Hidden Sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    127
+   ],
+   "context_lines": [
+    126,
+    127,
+    128
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 396,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Transformed World",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    127
+   ],
+   "context_lines": [
+    126,
+    127,
+    128
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 397,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w2715",
+   "surface": "hidden sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    153
+   ],
+   "context_lines": [
+    151,
+    153,
+    155
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 153,
+     "aspect": "appearance",
+     "words": "crystalline formations that danced to mathematical equations while following patterns of beauty that transcended calculation",
+     "occ": [
+      "w36occ4",
+      "w1389occ2",
+      "w60occ70",
+      "w5920occ2",
+      "w71occ76",
+      "w590occ29",
+      "w3454occ3",
+      "w312occ2",
+      "w2362",
+      "w97occ6",
+      "w38occ82",
+      "w2571occ2",
+      "w60occ71",
+      "w1658occ4",
+      "w3464occ4"
+     ],
+     "ref": "sage_saga/the_sacrafice#w36occ4"
+    },
+    {
+     "line": 153,
+     "aspect": "surroundings",
+     "words": "hidden sanctuary",
+     "occ": [
+      "w2715",
+      "w4884"
+     ],
+     "ref": "sage_saga/the_sacrafice#w2715"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w4884occ2",
+   "surface": "sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    163
+   ],
+   "context_lines": [
+    161,
+    163,
+    165
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 163,
+     "aspect": "surroundings",
+     "words": "wind that moved through his sanctuary",
+     "occ": [
+      "w579occ3",
+      "w60occ74",
+      "w457",
+      "w35occ20",
+      "w136occ42",
+      "w4884occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w579occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 436,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w523occ8",
+   "surface": "new continents",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    139
+   ],
+   "context_lines": [
+    137,
+    139,
+    141
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 139,
+     "aspect": "new place",
+     "words": "new continents",
+     "occ": [
+      "w523occ8",
+      "w568occ3"
+     ],
+     "ref": "sage_saga/the_sacrafice#w523occ8"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 445,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": null,
+   "surface": "Ice",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w5961",
+   "surface": "aurora",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w340occ4",
+   "surface": "stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w571occ8",
+   "surface": "water",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w1030occ5",
+   "surface": "ice formations",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w20occ40",
+   "surface": "the cave walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w6060",
+   "surface": "rushing water",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w20occ103",
+   "surface": "the stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w20occ102",
+   "surface": "the water",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w20occ85",
+   "surface": "the stones",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w20occ86",
+   "surface": "the ice",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w20occ87",
+   "surface": "the approaching waters",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w821occ4",
+   "surface": "ancient stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w208",
+   "surface": "Water",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w4716occ6",
+   "surface": "storm wind",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w579occ3",
+   "surface": "wind",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w6078",
+   "surface": "lightning",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w150occ6",
+   "surface": "quantum foam",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w571occ10",
+   "surface": "water molecules",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w27occ8",
+   "surface": "a sea",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_sacrafice#w36occ4",
+   "surface": "crystalline formations",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Nibiru",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w717",
+    "sage_saga/the_sacrafice#w1921"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w4120occ4",
+    "sage_saga/the_sacrafice#w4120occ4"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "glacier",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w717"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w6029"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "frozen ocean",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w717"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w1921"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "mountain of ice",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w717"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w717occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "continental structures",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w217"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w217"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "mountain ranges",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w717occ3",
+    "sage_saga/the_sacrafice#w717occ3"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w717occ3",
+    "sage_saga/the_sacrafice#w717occ5"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Our refuge",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w5321"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w1760"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "different kinds of shelter",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w1734"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w390occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the mountain",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w431"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w20occ28"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "continents",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w568occ2",
+    "sage_saga/the_sacrafice#w20occ111"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w568occ2",
+    "sage_saga/the_sacrafice#w568occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Transformed Sol-3 Surface",
+   "seen_in": [
+    null,
+    null
+   ],
+   "refs": [
+    null,
+    null
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Planetary Matrix",
+   "seen_in": [
+    null
+   ],
+   "refs": [
+    null
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "new ones",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w523occ3",
+    "sage_saga/the_sacrafice#w20occ111"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w523occ3",
+    "sage_saga/the_sacrafice#w523occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "new continents",
+   "seen_in": [
+    "sage_saga/the_sacrafice#w523occ8"
+   ],
+   "refs": [
+    "sage_saga/the_sacrafice#w523occ8"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 27,
+  "skipped": 21,
+  "described": 12,
+  "no description": 15,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 34,
+  "unverified": 0,
+  "unauthorized": 3,
+  "unparsed_lines": 0,
+  "new_candidates": 5,
+  "model_seconds": 19.5
+ },
+ "seconds_total": 19.6,
+ "chapter_number": "019",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "2e35ef09631b"
+ },
+ "source": {
+  "path": "book_04_sage_saga/019_the_sacrafice.md",
+  "sha256": "7bf24c97531a67ee6c97d2eac93d5eb9f356a089bfd61a94a015a96c8fa2a9d2"
+ },
+ "discovery": {
+  "file": "019 locations.json",
+  "sha256": "2e35ef09631bc6869985553cfbc348229d4c572a3da7d000e2c9ff203f7b05df",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

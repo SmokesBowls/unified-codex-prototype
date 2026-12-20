@@ -1,0 +1,2564 @@
+{
+ "chapter": "sage_saga/the_collapse",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "sage_saga/the_collapse#w4131",
+   "surface": "Northern Crystalline Wasteland",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9
+   ],
+   "context_lines": [
+    8,
+    9,
+    10
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 411,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w6116",
+   "surface": "Avalanche Site",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9
+   ],
+   "context_lines": [
+    8,
+    9,
+    10
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 9,
+     "aspect": "new place",
+     "words": "Northern Crystalline Wasteland",
+     "occ": [
+      "w4131",
+      "w6114",
+      "w6115"
+     ],
+     "ref": "sage_saga/the_collapse#w4131"
+    },
+    {
+     "line": 9,
+     "aspect": "new place",
+     "words": "Avalanche Site",
+     "occ": [
+      "w6116",
+      "w4132"
+     ],
+     "ref": "sage_saga/the_collapse#w6116"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 405,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w958",
+   "surface": "northern ice shelf",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    18
+   ],
+   "context_lines": [
+    17,
+    18,
+    19
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 18,
+     "aspect": "appearance",
+     "words": "crystalline wasteland of impossible beauty",
+     "occ": [
+      "w36occ2",
+      "w5721",
+      "w38occ5",
+      "w802",
+      "w2571"
+     ],
+     "ref": "sage_saga/the_collapse#w36occ2"
+    },
+    {
+     "line": 18,
+     "aspect": "spatial",
+     "words": "edge of what had once been the northern ice shelf",
+     "occ": [
+      "w561",
+      "w38occ4",
+      "w205",
+      "w98occ3",
+      "w351",
+      "w244",
+      "w20occ14",
+      "w958",
+      "w1030",
+      "w6127"
+     ],
+     "ref": "sage_saga/the_collapse#w561"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 459,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w36occ2",
+   "surface": "crystalline wasteland",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    18
+   ],
+   "context_lines": [
+    17,
+    18,
+    19
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 18,
+     "aspect": "appearance",
+     "words": "crystalline wasteland of impossible beauty",
+     "occ": [
+      "w36occ2",
+      "w5721",
+      "w38occ5",
+      "w802",
+      "w2571"
+     ],
+     "ref": "sage_saga/the_collapse#w36occ2"
+    },
+    {
+     "line": 18,
+     "aspect": "spatial",
+     "words": "edge of what had once been the northern ice shelf",
+     "occ": [
+      "w561",
+      "w38occ4",
+      "w205",
+      "w98occ3",
+      "w351",
+      "w244",
+      "w20occ14",
+      "w958",
+      "w1030",
+      "w6127"
+     ],
+     "ref": "sage_saga/the_collapse#w561"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 460,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w6121occ3",
+   "surface": "avalanche of crystalline ice",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    27
+   ],
+   "context_lines": [
+    26,
+    27,
+    28
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 27,
+     "aspect": "shape_size",
+     "words": "approximately forty kilometers",
+     "occ": [
+      "w210occ2",
+      "w467",
+      "w3165"
+     ],
+     "ref": "sage_saga/the_collapse#w210occ2"
+    },
+    {
+     "line": 27,
+     "aspect": "material",
+     "words": "crystalline ice",
+     "occ": [
+      "w36occ3",
+      "w1030occ2"
+     ],
+     "ref": "sage_saga/the_collapse#w36occ3"
+    },
+    {
+     "line": 27,
+     "aspect": "terrain",
+     "words": "avalanche",
+     "occ": [
+      "w6121occ3"
+     ],
+     "ref": "sage_saga/the_collapse#w6121occ3"
+    },
+    {
+     "line": 27,
+     "aspect": "spatial",
+     "words": "southeast",
+     "occ": [
+      "w6136"
+     ],
+     "ref": "sage_saga/the_collapse#w6136"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 482,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w1030occ3",
+   "surface": "ice field",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    32
+   ],
+   "context_lines": [
+    31,
+    32,
+    33
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 32,
+     "aspect": "appearance",
+     "words": "chaos written in crystalline mathematics",
+     "occ": [
+      "w67",
+      "w2322",
+      "w19occ4",
+      "w36occ4",
+      "w2474"
+     ],
+     "ref": "sage_saga/the_collapse#w67"
+    },
+    {
+     "line": 32,
+     "aspect": "terrain",
+     "words": "ice field",
+     "occ": [
+      "w1030occ3",
+      "w125"
+     ],
+     "ref": "sage_saga/the_collapse#w1030occ3"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "crystalline mathematics",
+     "occ": [
+      "w36occ4",
+      "w2474"
+     ],
+     "ref": "sage_saga/the_collapse#w36occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 498,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w717",
+   "surface": "mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    33
+   ],
+   "context_lines": [
+    32,
+    33,
+    34
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 33,
+     "aspect": "shape_size",
+     "words": "half a mountain",
+     "occ": [
+      "w1208",
+      "w27occ12",
+      "w717"
+     ],
+     "ref": "sage_saga/the_collapse#w1208"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 33,
+     "aspect": "terrain",
+     "words": "ice field"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w1245",
+   "surface": "air pocket",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    37
+   ],
+   "context_lines": [
+    36,
+    37,
+    38
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 37,
+     "aspect": "spatial",
+     "words": "Thirty meters down",
+     "occ": [
+      "w6138",
+      "w3161",
+      "w402occ2"
+     ],
+     "ref": "sage_saga/the_collapse#w6138"
+    },
+    {
+     "line": 37,
+     "aspect": "structure",
+     "words": "an air pocket",
+     "occ": [
+      "w1138occ3",
+      "w1245",
+      "w6139"
+     ],
+     "ref": "sage_saga/the_collapse#w1138occ3"
+    },
+    {
+     "line": 37,
+     "aspect": "light_atmosphere",
+     "words": "physics said shouldn't exist",
+     "occ": [
+      "w2997",
+      "w299",
+      "w818",
+      "p395occ2",
+      "w660"
+     ],
+     "ref": "sage_saga/the_collapse#w2997"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 508,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w483occ6",
+   "surface": "transformed world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    182
+   ],
+   "context_lines": [
+    181,
+    182,
+    183
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 182,
+     "aspect": "new place",
+     "words": "transformed world",
+     "occ": [
+      "w483occ6",
+      "w510occ3"
+     ],
+     "ref": "sage_saga/the_collapse#w483occ6"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 560,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w10occ18",
+   "surface": "The mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    48
+   ],
+   "context_lines": [
+    47,
+    48,
+    49
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 521,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w20occ73",
+   "surface": "the sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    48
+   ],
+   "context_lines": [
+    47,
+    48,
+    49
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 48,
+     "aspect": "light_atmosphere",
+     "words": "sky-devourers",
+     "occ": [
+      "w445",
+      "p176occ3",
+      "w6154"
+     ],
+     "ref": "sage_saga/the_collapse#w445"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 521,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w20occ87",
+   "surface": "the Deep Waters",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    54,
+    352
+   ],
+   "context_lines": [
+    53,
+    54,
+    55,
+    350,
+    352,
+    354
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 352,
+     "aspect": "water",
+     "words": "the Deep Waters that connected all existence",
+     "occ": [
+      "w20occ338",
+      "w4156occ17",
+      "w6160occ13",
+      "w60occ266",
+      "w1007occ6",
+      "w148occ17",
+      "w377occ16"
+     ],
+     "ref": "sage_saga/the_collapse#w20occ338"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 54,
+     "aspect": "new place",
+     "words": "the Deep Waters",
+     "occ": [
+      "w20occ87",
+      "w4156occ4",
+      "w6160"
+     ],
+     "ref": "sage_saga/the_collapse#w20occ87"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 682,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w4156occ9",
+   "surface": "Deep Waters",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    134,
+    226,
+    243,
+    289,
+    352,
+    356
+   ],
+   "context_lines": [
+    133,
+    134,
+    135,
+    225,
+    226,
+    227,
+    242,
+    243,
+    244,
+    287,
+    289,
+    291,
+    350,
+    352,
+    354,
+    356,
+    358
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 134,
+     "aspect": "new place",
+     "words": "dimensional channels beneath their sanctuary",
+     "occ": [
+      "w95",
+      "w138occ2",
+      "w341occ3",
+      "w48occ20",
+      "w4884occ4"
+     ],
+     "ref": "sage_saga/the_collapse#w95"
+    },
+    {
+     "line": 226,
+     "aspect": "new place",
+     "words": "all existence",
+     "occ": [
+      "w148occ7",
+      "w377occ10"
+     ],
+     "ref": "sage_saga/the_collapse#w148occ7"
+    },
+    {
+     "line": 243,
+     "aspect": "new place",
+     "words": "the sky-devourers",
+     "occ": [
+      "w20occ282",
+      "w445occ4",
+      "p176occ40",
+      "w6154occ5"
+     ],
+     "ref": "sage_saga/the_collapse#w20occ282"
+    },
+    {
+     "line": 289,
+     "aspect": "new place",
+     "words": "galactic distances",
+     "occ": [
+      "w3018occ4",
+      "w1965occ3"
+     ],
+     "ref": "sage_saga/the_collapse#w3018occ4"
+    },
+    {
+     "line": 352,
+     "aspect": "new place",
+     "words": "planetary consciousness",
+     "occ": [
+      "w103occ11",
+      "w30occ174"
+     ],
+     "ref": "sage_saga/the_collapse#w103occ11"
+    },
+    {
+     "line": 352,
+     "aspect": "new place",
+     "words": "galactic awareness",
+     "occ": [
+      "w3018occ8",
+      "w83occ52"
+     ],
+     "ref": "sage_saga/the_collapse#w3018occ8"
+    },
+    {
+     "line": 352,
+     "aspect": "new place",
+     "words": "stellar regions",
+     "occ": [
+      "w3071occ2",
+      "w459occ4"
+     ],
+     "ref": "sage_saga/the_collapse#w3071occ2"
+    },
+    {
+     "line": 356,
+     "aspect": "new place",
+     "words": "quantum foam itself",
+     "occ": [
+      "w150occ21",
+      "w1013occ7",
+      "w271occ30"
+     ],
+     "ref": "sage_saga/the_collapse#w150occ21"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 1469,
+    "generated_tokens": 89,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w85occ12",
+   "surface": "probability space",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    146
+   ],
+   "context_lines": [
+    145,
+    146,
+    147
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 146,
+     "aspect": "new place",
+     "words": "probability space",
+     "occ": [
+      "w85occ12",
+      "w190occ6"
+     ],
+     "ref": "sage_saga/the_collapse#w85occ12"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 491,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w6114occ2",
+   "surface": "Crystalline Sanctuary Shelter",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    72
+   ],
+   "context_lines": [
+    71,
+    72,
+    73
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 411,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w4884occ4",
+   "surface": "sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    134,
+    148,
+    206
+   ],
+   "context_lines": [
+    133,
+    134,
+    135,
+    147,
+    148,
+    149,
+    205,
+    206,
+    207
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 134,
+     "aspect": "structure",
+     "words": "Deep Waters that flowed through dimensional channels beneath their sanctuary",
+     "occ": [
+      "w4156occ9",
+      "w6160occ5",
+      "w60occ99",
+      "w31occ3",
+      "w35occ24",
+      "w95",
+      "w138occ2",
+      "w341occ3",
+      "w48occ20",
+      "w4884occ4"
+     ],
+     "ref": "sage_saga/the_collapse#w4156occ9"
+    },
+    {
+     "line": 148,
+     "aspect": "structure",
+     "words": "sanctuary's central chamber",
+     "occ": [
+      "w4884occ5",
+      "p117occ33",
+      "w2636occ2",
+      "w2662occ2"
+     ],
+     "ref": "sage_saga/the_collapse#w4884occ5"
+    },
+    {
+     "line": 206,
+     "aspect": "surroundings",
+     "words": "Outside their sanctuary",
+     "occ": [
+      "w3475occ2",
+      "w48occ43",
+      "w4884occ10"
+     ],
+     "ref": "sage_saga/the_collapse#w3475occ2"
+    },
+    {
+     "line": 206,
+     "aspect": "spatial",
+     "words": "Outside their sanctuary",
+     "occ": [
+      "w3475occ2",
+      "w48occ43",
+      "w4884occ10"
+     ],
+     "ref": "sage_saga/the_collapse#w3475occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 862,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w27occ22",
+   "surface": "a shelter",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    81
+   ],
+   "context_lines": [
+    80,
+    81,
+    82
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 81,
+     "aspect": "structure",
+     "words": "shelter the Sage had crafted from mathematical-mystical synthesis",
+     "occ": [
+      "w1734",
+      "w20occ113",
+      "w5627occ27",
+      "w98occ34",
+      "w759",
+      "w63occ8",
+      "w590occ14",
+      "p189occ28",
+      "w5912occ5",
+      "w5749occ8"
+     ],
+     "ref": "sage_saga/the_collapse#w1734"
+    },
+    {
+     "line": 81,
+     "aspect": "structure",
+     "words": "part calculated architecture",
+     "occ": [
+      "w1825",
+      "w748occ3",
+      "w1186"
+     ],
+     "ref": "sage_saga/the_collapse#w1825"
+    },
+    {
+     "line": 81,
+     "aspect": "material",
+     "words": "part crystalline growth",
+     "occ": [
+      "w1825occ2",
+      "w36occ7",
+      "w1997"
+     ],
+     "ref": "sage_saga/the_collapse#w1825occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 81,
+     "aspect": "spatial",
+     "words": "two beings ... sat in conversation"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 492,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w10occ26",
+   "surface": "The Deep Waters",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    92
+   ],
+   "context_lines": [
+    91,
+    92,
+    93
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w1361",
+   "surface": "river",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    83
+   ],
+   "context_lines": [
+    82,
+    83,
+    84
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 83,
+     "aspect": "water",
+     "words": "The Deep Waters",
+     "occ": [
+      "w10occ23",
+      "w4156occ6",
+      "w6160occ2"
+     ],
+     "ref": "sage_saga/the_collapse#w10occ23"
+    },
+    {
+     "line": 83,
+     "aspect": "water",
+     "words": "Every droplet that ever fell as rain",
+     "occ": [
+      "w1797",
+      "w5880",
+      "w60occ55",
+      "w1685",
+      "w584occ2",
+      "w52occ11",
+      "w2740occ2"
+     ],
+     "ref": "sage_saga/the_collapse#w1797"
+    },
+    {
+     "line": 83,
+     "aspect": "water",
+     "words": "every molecule that ever flowed in river or ocean",
+     "occ": [
+      "w1116",
+      "w5921",
+      "w60occ56",
+      "w1685occ2",
+      "w31occ2",
+      "w19occ24",
+      "w1361",
+      "w386occ2",
+      "w1255"
+     ],
+     "ref": "sage_saga/the_collapse#w1116"
+    },
+    {
+     "line": 83,
+     "aspect": "water",
+     "words": "every crystal that ever formed in winter storm",
+     "occ": [
+      "w1116occ2",
+      "w1113",
+      "w60occ57",
+      "w1685occ3",
+      "w419",
+      "w19occ25",
+      "w5333",
+      "w4716occ2"
+     ],
+     "ref": "sage_saga/the_collapse#w1116occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 575,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w1255",
+   "surface": "ocean",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    83
+   ],
+   "context_lines": [
+    82,
+    83,
+    84
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 83,
+     "aspect": "water",
+     "words": "The Deep Waters",
+     "occ": [
+      "w10occ23",
+      "w4156occ6",
+      "w6160occ2"
+     ],
+     "ref": "sage_saga/the_collapse#w10occ23"
+    },
+    {
+     "line": 83,
+     "aspect": "water",
+     "words": "Every droplet that ever fell as rain",
+     "occ": [
+      "w1797",
+      "w5880",
+      "w60occ55",
+      "w1685",
+      "w584occ2",
+      "w52occ11",
+      "w2740occ2"
+     ],
+     "ref": "sage_saga/the_collapse#w1797"
+    },
+    {
+     "line": 83,
+     "aspect": "water",
+     "words": "every molecule that ever flowed in river or ocean",
+     "occ": [
+      "w1116",
+      "w5921",
+      "w60occ56",
+      "w1685occ2",
+      "w31occ2",
+      "w19occ24",
+      "w1361",
+      "w386occ2",
+      "w1255"
+     ],
+     "ref": "sage_saga/the_collapse#w1116"
+    },
+    {
+     "line": 83,
+     "aspect": "water",
+     "words": "every crystal that ever formed in winter storm",
+     "occ": [
+      "w1116occ2",
+      "w1113",
+      "w60occ57",
+      "w1685occ3",
+      "w419",
+      "w19occ25",
+      "w5333",
+      "w4716occ2"
+     ],
+     "ref": "sage_saga/the_collapse#w1116occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 575,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w2699occ6",
+   "surface": "Tidecaller cities",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    89
+   ],
+   "context_lines": [
+    88,
+    89,
+    90
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 90,
+     "aspect": "new place",
+     "words": "the Culling",
+     "occ": [
+      "w20occ128",
+      "w6175occ4"
+     ],
+     "ref": "sage_saga/the_collapse#w20occ128"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 504,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w717occ3",
+   "surface": "mountain-songs",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    92
+   ],
+   "context_lines": [
+    91,
+    92,
+    93
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w48occ11",
+   "surface": "their shared shelter",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    98
+   ],
+   "context_lines": [
+    97,
+    98,
+    99
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 98,
+     "aspect": "structure",
+     "words": "their shared shelter",
+     "occ": [
+      "w48occ11",
+      "w509occ4",
+      "w1734occ3"
+     ],
+     "ref": "sage_saga/the_collapse#w48occ11"
+    },
+    {
+     "line": 98,
+     "aspect": "surroundings",
+     "words": "the magical-mathematical synthesis that surrounded them",
+     "occ": [
+      "w20occ145",
+      "w374occ8",
+      "p189occ32",
+      "w590occ18",
+      "w5749occ12",
+      "w60occ75",
+      "w1242",
+      "w147occ5"
+     ],
+     "ref": "sage_saga/the_collapse#w20occ145"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 554,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w3475",
+   "surface": "Outside their shelter",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    108
+   ],
+   "context_lines": [
+    107,
+    108,
+    109
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 108,
+     "aspect": "appearance",
+     "words": "aurora danced across skies",
+     "occ": [
+      "w5961",
+      "w5920occ2",
+      "w84occ5",
+      "w3554"
+     ],
+     "ref": "sage_saga/the_collapse#w5961"
+    },
+    {
+     "line": 108,
+     "aspect": "light_atmosphere",
+     "words": "The night itself was beautiful",
+     "occ": [
+      "w10occ42",
+      "w1683",
+      "w271occ7",
+      "w69occ30",
+      "w1056"
+     ],
+     "ref": "sage_saga/the_collapse#w10occ42"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 487,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w3554",
+   "surface": "skies",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    108
+   ],
+   "context_lines": [
+    107,
+    108,
+    109
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 108,
+     "aspect": "appearance",
+     "words": "aurora danced across skies",
+     "occ": [
+      "w5961",
+      "w5920occ2",
+      "w84occ5",
+      "w3554"
+     ],
+     "ref": "sage_saga/the_collapse#w5961"
+    },
+    {
+     "line": 108,
+     "aspect": "light_atmosphere",
+     "words": "reflected the transformed world's new magnetic patterns",
+     "occ": [
+      "w1653occ2",
+      "w20occ164",
+      "w483occ5",
+      "w510occ2",
+      "p117occ24",
+      "w523occ3",
+      "w6028",
+      "w97occ8"
+     ],
+     "ref": "sage_saga/the_collapse#w1653occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w10occ46",
+   "surface": "The sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    132
+   ],
+   "context_lines": [
+    131,
+    132,
+    133
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 132,
+     "aspect": "appearance",
+     "words": "impossible by any conventional standard—part architecture, part organism, part mathematical equation made manifest in crystalline form",
+     "occ": [
+      "w802occ6",
+      "w618occ7",
+      "w254occ3",
+      "w5174",
+      "w3058",
+      "p9occ25",
+      "w1825occ3",
+      "w1186occ2",
+      "p26occ146",
+      "w1825occ4",
+      "w5908",
+      "p26occ147",
+      "w1825occ5",
+      "w590occ25",
+      "w4241occ2",
+      "w393occ9",
+      "w692",
+      "w19occ40",
+      "w36occ8",
+      "w25occ7"
+     ],
+     "ref": "sage_saga/the_collapse#w802occ6"
+    },
+    {
+     "line": 132,
+     "aspect": "spatial",
+     "words": "existed simultaneously in physical space and probability dimensions",
+     "occ": [
+      "w18occ5",
+      "w251",
+      "w19occ41",
+      "w192occ5",
+      "w190occ5",
+      "w24occ27",
+      "w85occ11",
+      "w250"
+     ],
+     "ref": "sage_saga/the_collapse#w18occ5"
+    },
+    {
+     "line": 132,
+     "aspect": "surroundings",
+     "words": "accessible to consciousness-forms seeking instruction while remaining hidden from those who might use such knowledge for purposes antithetical to synthesis and growth",
+     "occ": [
+      "w2775",
+      "w71occ50",
+      "w30occ55",
+      "p189occ41",
+      "w456occ5",
+      "w4815occ4",
+      "w1933occ8",
+      "w312occ3",
+      "w2683occ2",
+      "w2715",
+      "w63occ10",
+      "w407",
+      "w81occ10",
+      "w242",
+      "w654occ2",
+      "w76occ3",
+      "w270occ8",
+      "w324occ15",
+      "w1193",
+      "w6225",
+      "w71occ51",
+      "w5749occ19",
+      "w24occ28",
+      "w1997occ4"
+     ],
+     "ref": "sage_saga/the_collapse#w2775"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 512,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w2636",
+   "surface": "central chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    133,
+    148
+   ],
+   "context_lines": [
+    132,
+    133,
+    134,
+    147,
+    148,
+    149
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 133,
+     "aspect": "spatial",
+     "words": "two hundred kilometers north",
+     "occ": [
+      "w212occ3",
+      "w297",
+      "w3165occ2",
+      "w6226"
+     ],
+     "ref": "sage_saga/the_collapse#w212occ3"
+    },
+    {
+     "line": 133,
+     "aspect": "structure",
+     "words": "central chamber",
+     "occ": [
+      "w2636",
+      "w2662"
+     ],
+     "ref": "sage_saga/the_collapse#w2636"
+    },
+    {
+     "line": 148,
+     "aspect": "structure",
+     "words": "sanctuary's central chamber",
+     "occ": [
+      "w4884occ5",
+      "p117occ33",
+      "w2636occ2",
+      "w2662occ2"
+     ],
+     "ref": "sage_saga/the_collapse#w4884occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 711,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w95",
+   "surface": "dimensional channels",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    134
+   ],
+   "context_lines": [
+    133,
+    134,
+    135
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 134,
+     "aspect": "structure",
+     "words": "Deep Waters that flowed through dimensional channels beneath their sanctuary",
+     "occ": [
+      "w4156occ9",
+      "w6160occ5",
+      "w60occ99",
+      "w31occ3",
+      "w35occ24",
+      "w95",
+      "w138occ2",
+      "w341occ3",
+      "w48occ20",
+      "w4884occ4"
+     ],
+     "ref": "sage_saga/the_collapse#w4156occ9"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 560,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w112occ7",
+   "surface": "harmonic channels",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    145
+   ],
+   "context_lines": [
+    144,
+    145,
+    146
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 145,
+     "aspect": "structure",
+     "words": "harmonic channels",
+     "occ": [
+      "w112occ7",
+      "w138occ3"
+     ],
+     "ref": "sage_saga/the_collapse#w112occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 497,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w95occ2",
+   "surface": "dimensional barriers",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    146
+   ],
+   "context_lines": [
+    145,
+    146,
+    147
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 146,
+     "aspect": "new place",
+     "words": "dimensional barriers",
+     "occ": [
+      "w95occ2",
+      "w3608"
+     ],
+     "ref": "sage_saga/the_collapse#w95occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 491,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w20occ337",
+   "surface": "the sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    350
+   ],
+   "context_lines": [
+    348,
+    350,
+    352
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 350,
+     "aspect": "appearance",
+     "words": "transcended physical location entirely",
+     "occ": [
+      "w1658occ4",
+      "w192occ8",
+      "w5048occ10",
+      "w525occ4"
+     ],
+     "ref": "sage_saga/the_collapse#w1658occ4"
+    },
+    {
+     "line": 350,
+     "aspect": "spatial",
+     "words": "wherever consciousness-forms gathered",
+     "occ": [
+      "w5271",
+      "w30occ173",
+      "p189occ169",
+      "w456occ31",
+      "w866"
+     ],
+     "ref": "sage_saga/the_collapse#w5271"
+    },
+    {
+     "line": 350,
+     "aspect": "spatial",
+     "words": "manifesting whenever awareness chose transcendence over limitation",
+     "occ": [
+      "w111occ2",
+      "w6434",
+      "w83occ51",
+      "w1733",
+      "w5926occ25",
+      "w490occ8",
+      "w345occ12"
+     ],
+     "ref": "sage_saga/the_collapse#w111occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 522,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w6298",
+   "surface": "cartographic chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    182,
+    285
+   ],
+   "context_lines": [
+    181,
+    182,
+    183,
+    283,
+    285,
+    287
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 735,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w3475occ2",
+   "surface": "Outside their sanctuary",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    206
+   ],
+   "context_lines": [
+    205,
+    206,
+    207
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 206,
+     "aspect": "appearance",
+     "words": "beautiful beyond calculation",
+     "occ": [
+      "w1056occ2",
+      "w378occ14",
+      "w3464occ5"
+     ],
+     "ref": "sage_saga/the_collapse#w1056occ2"
+    },
+    {
+     "line": 206,
+     "aspect": "shape_size",
+     "words": "dozens of awareness-forms",
+     "occ": [
+      "w1560",
+      "w38occ165",
+      "w83occ26",
+      "p189occ75",
+      "w456occ16"
+     ],
+     "ref": "sage_saga/the_collapse#w1560"
+    },
+    {
+     "line": 206,
+     "aspect": "spatial",
+     "words": "Outside their sanctuary",
+     "occ": [
+      "w3475occ2",
+      "w48occ43",
+      "w4884occ10"
+     ],
+     "ref": "sage_saga/the_collapse#w3475occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 206,
+     "aspect": "new place",
+     "words": "their sanctuary",
+     "occ": [
+      "w48occ43",
+      "w4884occ10"
+     ],
+     "ref": "sage_saga/the_collapse#w48occ43"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 506,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w1860",
+   "surface": "multiple continents",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    226
+   ],
+   "context_lines": [
+    225,
+    226,
+    227
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 226,
+     "aspect": "new place",
+     "words": "Deep Waters",
+     "occ": [
+      "w4156occ12",
+      "w6160occ8"
+     ],
+     "ref": "sage_saga/the_collapse#w4156occ12"
+    },
+    {
+     "line": 226,
+     "aspect": "new place",
+     "words": "multiple continents",
+     "occ": [
+      "w1860",
+      "w568occ2"
+     ],
+     "ref": "sage_saga/the_collapse#w1860"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 499,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w4884occ11",
+   "surface": "sanctuary's central chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    227
+   ],
+   "context_lines": [
+    226,
+    227,
+    228
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 227,
+     "aspect": "structure",
+     "words": "sanctuary's central chamber",
+     "occ": [
+      "w4884occ11",
+      "p117occ37",
+      "w2636occ4",
+      "w2662occ4"
+     ],
+     "ref": "sage_saga/the_collapse#w4884occ11"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 524,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w10occ83",
+   "surface": "The sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    229
+   ],
+   "context_lines": [
+    228,
+    229,
+    230
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 229,
+     "aspect": "new place",
+     "words": "The sky-devourers",
+     "occ": [
+      "w10occ83",
+      "w445occ3",
+      "p176occ30",
+      "w6154occ4"
+     ],
+     "ref": "sage_saga/the_collapse#w10occ83"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w6382",
+   "surface": "Dimensional Sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    269
+   ],
+   "context_lines": [
+    268,
+    269,
+    270
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 409,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w6383",
+   "surface": "Inter-Species Network",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    269,
+    338
+   ],
+   "context_lines": [
+    268,
+    269,
+    270,
+    337,
+    338,
+    339
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w6426",
+   "surface": "Multidimensional Sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    338
+   ],
+   "context_lines": [
+    337,
+    338,
+    339
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 338,
+     "aspect": "new place",
+     "words": "Multidimensional Sanctuary",
+     "occ": [
+      "w6426",
+      "w6173occ5"
+     ],
+     "ref": "sage_saga/the_collapse#w6426"
+    },
+    {
+     "line": 338,
+     "aspect": "new place",
+     "words": "Inter-Species Network",
+     "occ": [
+      "w6383occ2",
+      "p189occ164",
+      "w6384occ2",
+      "w3171occ4"
+     ],
+     "ref": "sage_saga/the_collapse#w6383occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 417,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "sage_saga/the_collapse#w10occ15",
+   "surface": "The Deep Tongue",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w150occ6",
+   "surface": "quantum foam",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w20occ63",
+   "surface": "the ice",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w5235",
+   "surface": "extreme cold",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w340",
+   "surface": "stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w4716",
+   "surface": "storm",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w2395",
+   "surface": "Stone-dreams",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w20occ88",
+   "surface": "the Tidecaller line",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w36occ7",
+   "surface": "crystalline growth",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w1030occ10",
+   "surface": "ice formations",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w5333",
+   "surface": "winter storm",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w340occ2",
+   "surface": "stone-dreams",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w5961",
+   "surface": "aurora",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w36occ8",
+   "surface": "crystalline form",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_collapse#w20occ282",
+   "surface": "the sky-devourers",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Northern Crystalline Wasteland",
+   "seen_in": [
+    "sage_saga/the_collapse#w6116"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w4131"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Avalanche Site",
+   "seen_in": [
+    "sage_saga/the_collapse#w6116"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w6116"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "transformed world",
+   "seen_in": [
+    "sage_saga/the_collapse#w483occ6"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w483occ6"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Deep Waters",
+   "seen_in": [
+    "sage_saga/the_collapse#w20occ87"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w20occ87"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "dimensional channels beneath their sanctuary",
+   "seen_in": [
+    "sage_saga/the_collapse#w4156occ9"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w95"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "all existence",
+   "seen_in": [
+    "sage_saga/the_collapse#w4156occ9"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w148occ7"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the sky-devourers",
+   "seen_in": [
+    "sage_saga/the_collapse#w4156occ9"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w20occ282"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "galactic distances",
+   "seen_in": [
+    "sage_saga/the_collapse#w4156occ9"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w3018occ4"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "planetary consciousness",
+   "seen_in": [
+    "sage_saga/the_collapse#w4156occ9"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w103occ11"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "galactic awareness",
+   "seen_in": [
+    "sage_saga/the_collapse#w4156occ9"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w3018occ8"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "stellar regions",
+   "seen_in": [
+    "sage_saga/the_collapse#w4156occ9"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w3071occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "quantum foam itself",
+   "seen_in": [
+    "sage_saga/the_collapse#w4156occ9"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w150occ21"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "probability space",
+   "seen_in": [
+    "sage_saga/the_collapse#w85occ12"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w85occ12"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Culling",
+   "seen_in": [
+    "sage_saga/the_collapse#w2699occ6"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w20occ128"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "dimensional barriers",
+   "seen_in": [
+    "sage_saga/the_collapse#w95occ2"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w95occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "their sanctuary",
+   "seen_in": [
+    "sage_saga/the_collapse#w3475occ2"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w48occ43"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Deep Waters",
+   "seen_in": [
+    "sage_saga/the_collapse#w1860"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w4156occ12"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "multiple continents",
+   "seen_in": [
+    "sage_saga/the_collapse#w1860"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w1860"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The sky-devourers",
+   "seen_in": [
+    "sage_saga/the_collapse#w10occ83"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w10occ83"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Multidimensional Sanctuary",
+   "seen_in": [
+    "sage_saga/the_collapse#w6426"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w6426"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Inter-Species Network",
+   "seen_in": [
+    "sage_saga/the_collapse#w6426"
+   ],
+   "refs": [
+    "sage_saga/the_collapse#w6383occ2"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 39,
+  "skipped": 15,
+  "described": 22,
+  "no description": 17,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 53,
+  "unverified": 2,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 9,
+  "model_seconds": 33.8
+ },
+ "seconds_total": 34.3,
+ "chapter_number": "020",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "d6f4b8b1fc88"
+ },
+ "source": {
+  "path": "book_04_sage_saga/020_the_collapse.md",
+  "sha256": "16fef214c142439d8e4599ff8d296bf0f414c65ba3ceb2aa8acfe6c4e42b203e"
+ },
+ "discovery": {
+  "file": "020 locations.json",
+  "sha256": "d6f4b8b1fc880165973a09af51f18f58d8281def34b10da386360c5ab69ea4d9",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

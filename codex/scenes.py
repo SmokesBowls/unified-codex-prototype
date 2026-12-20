@@ -132,8 +132,10 @@ def cast_scene(label: str, refs: list[str], R: dict, player_id: str, player: dic
 
 
 def emit_scenes(export: dict, player_ref: str, kit: str, out_dir: str, casts: list[dict] | None = None,
-                cast_ground_from: str | None = None) -> dict:
-    """casts: [{"label": "036", "cast": [{"record_ref": ...}, ...]}] (chapter_run.py cast.json files)."""
+                cast_ground_from: str | None = None, discovery_dir: str | None = None) -> dict:
+    """casts: [{"label": "036", "cast": [{"record_ref": ...}, ...]}] (chapter_run.py cast.json files).
+    discovery_dir: <scene_id>.discovery.json packets (tools/experiments/scene_discovery.py) embedded as
+    codex.discovery, unreviewed material for Dragon; a scene without a packet gets none."""
     packs = export.get("asset_packs") or {}
     temporary = set(export.get("temporary_asset_packs") or ())
     R = {r["record_ref"]: r for r in export["records"]}
@@ -219,6 +221,16 @@ def emit_scenes(export: dict, player_ref: str, kit: str, out_dir: str, casts: li
         doc["codex"]["export_sha256"] = export.get("content_sha256")
         scenes.append(doc)
 
+    discovered = []
+    for doc in scenes if discovery_dir else ():
+        path = os.path.join(discovery_dir, doc["scene_id"] + ".discovery.json")
+        if os.path.exists(path):
+            disc = json.load(open(path, encoding="utf-8"))
+            if disc.get("scene_id") != doc["scene_id"]:
+                errors.append(f"{path}: packet is for {disc.get('scene_id')!r}")
+                continue
+            doc["codex"]["discovery"] = disc
+            discovered.append(doc["scene_id"])
     if errors:
         return {"ok": False, "errors": errors, "skipped": skipped}
     os.makedirs(os.path.join(out_dir, "scenes"), exist_ok=True)
@@ -245,4 +257,4 @@ def emit_scenes(export: dict, player_ref: str, kit: str, out_dir: str, casts: li
         with open(os.path.join(out_dir, name), "w", encoding="utf-8") as fh:
             json.dump(body, fh, indent=1, ensure_ascii=False, sort_keys=True)
     return {"ok": True, "scenes": [d["scene_id"] for d in scenes], "entities": len(entities), "skipped": skipped,
-            "out_dir": out}
+            "discovery": discovered, "out_dir": out}

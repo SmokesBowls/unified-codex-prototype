@@ -1,0 +1,6266 @@
+{
+ "chapter": "lessons_of_inheritance/flow_between_moments",
+ "chapter_number": "072",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "c9b0baad397d",
+  "descriptions_sha": "7390e62f4d6b"
+ },
+ "source": {
+  "path": "book_14_lessons_of_inheritance/072_flow_between_moments.md",
+  "sha256": "d31acde29809bdf188b0d795988fcdd9b4ad69c7e757991a9b31c900d7c8c481"
+ },
+ "subjects": [
+  {
+   "key": "temporal nexus",
+   "variants": [
+    {
+     "surface": "The Temporal Nexus",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w10"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w6535",
+     "occs": [
+      "w6535",
+      "w2766"
+     ],
+     "line": 4,
+     "text": "Temporal Nexus",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Temporal Nexus",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "crystalline sanctuary",
+     "ref": "lessons_of_inheritance/flow_between_moments#w36",
+     "place": "The Temporal Nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "time folded into itself like origami made of starlight",
+     "ref": "lessons_of_inheritance/flow_between_moments#w328",
+     "place": "The Temporal Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "existed in the space between heartbeats",
+     "ref": "lessons_of_inheritance/flow_between_moments#w18",
+     "place": "The Temporal Nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "reality fragment around him like broken mirrors reflecting infinite possibilities",
+     "ref": "lessons_of_inheritance/flow_between_moments#w62",
+     "place": "The Temporal Nexus",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "appearance",
+     "words": "a crystalline sanctuary",
+     "occ": [
+      "w27",
+      "w36",
+      "w4884"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w27",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "existed in the space between heartbeats",
+     "occ": [
+      "w18",
+      "w19",
+      "w20",
+      "w190",
+      "w22occ2",
+      "w1266"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w18",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "function",
+     "words": "where time folded into itself like origami made of starlight",
+     "occ": [
+      "w29",
+      "w328",
+      "w6890",
+      "w65",
+      "w271",
+      "w32",
+      "w15916",
+      "w393",
+      "w38",
+      "w2749"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w29",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "reality fragment around him like broken mirrors reflecting infinite possibilities",
+     "occ": [
+      "w62",
+      "w975",
+      "w267",
+      "w3149",
+      "w32occ2",
+      "w2530",
+      "w4760",
+      "w4307",
+      "w1203",
+      "w6041"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w62",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 694,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | no\n4 | appearance | a crystalline sanctuary\n4 | surroundings | existed in the space between heartbeats\n4 | function | where time folded into itself like origami made of starlight\n4 | surroundings | reality fragment around him like broken mirrors reflecting infinite possibilities"
+  },
+  {
+   "key": "space between heartbeats",
+   "variants": [
+    {
+     "surface": "the space between heartbeats",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w190",
+     "occs": [
+      "w190",
+      "w22occ2",
+      "w1266"
+     ],
+     "line": 4,
+     "text": "space between heartbeats",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the space between heartbeats",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "crystalline sanctuary",
+     "ref": "lessons_of_inheritance/flow_between_moments#w36",
+     "place": "the space between heartbeats",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "time folded into itself like origami made of starlight",
+     "ref": "lessons_of_inheritance/flow_between_moments#w328",
+     "place": "the space between heartbeats",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "starlight",
+     "ref": "lessons_of_inheritance/flow_between_moments#w2749",
+     "place": "the space between heartbeats",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "broken mirrors reflecting infinite possibilities",
+     "ref": "lessons_of_inheritance/flow_between_moments#w2530",
+     "place": "the space between heartbeats",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "a crystalline sanctuary where time folded into itself like origami made of starlight",
+     "occ": [
+      "w27",
+      "w36",
+      "w4884",
+      "w29",
+      "w328",
+      "w6890",
+      "w65",
+      "w271",
+      "w32",
+      "w15916",
+      "w393",
+      "w38",
+      "w2749"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w27",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "broken mirrors reflecting infinite possibilities",
+     "occ": [
+      "w2530",
+      "w4760",
+      "w4307",
+      "w1203",
+      "w6041"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w2530",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n4 | surroundings | a crystalline sanctuary where time folded into itself like origami made of starlight\n4 | surroundings | broken mirrors reflecting infinite possibilities"
+  },
+  {
+   "key": "crystalline sanctuary",
+   "variants": [
+    {
+     "surface": "a crystalline sanctuary",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w27"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w36",
+     "occs": [
+      "w36",
+      "w4884"
+     ],
+     "line": 4,
+     "text": "crystalline sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a crystalline sanctuary",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "a crystalline sanctuary",
+     "ref": "lessons_of_inheritance/flow_between_moments#w27",
+     "place": "a crystalline sanctuary",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "folded into itself like origami",
+     "ref": "lessons_of_inheritance/flow_between_moments#w6890",
+     "place": "a crystalline sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "made of starlight",
+     "ref": "lessons_of_inheritance/flow_between_moments#w393",
+     "place": "a crystalline sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "space between heartbeats",
+     "ref": "lessons_of_inheritance/flow_between_moments#w190",
+     "place": "a crystalline sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "broken mirrors reflecting infinite possibilities",
+     "ref": "lessons_of_inheritance/flow_between_moments#w2530",
+     "place": "a crystalline sanctuary",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "appearance",
+     "words": "a crystalline sanctuary where time folded into itself like origami made of starlight",
+     "occ": [
+      "w27",
+      "w36",
+      "w4884",
+      "w29",
+      "w328",
+      "w6890",
+      "w65",
+      "w271",
+      "w32",
+      "w15916",
+      "w393",
+      "w38",
+      "w2749"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w27",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 706,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n4 | appearance | a crystalline sanctuary where time folded into itself like origami made of starlight"
+  },
+  {
+   "key": "same caverns",
+   "variants": [
+    {
+     "surface": "those same caverns",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w407"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1018",
+     "occs": [
+      "w1018",
+      "w532"
+     ],
+     "line": 8,
+     "text": "same caverns",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "those same caverns",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "weight of stone and soil pressing down from above",
+     "ref": "lessons_of_inheritance/flow_between_moments#w343",
+     "place": "those same caverns",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "earth beneath his feet",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1717",
+     "place": "those same caverns",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "scent of damp limestone",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1315",
+     "place": "those same caverns",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "echo of dripping water",
+     "ref": "lessons_of_inheritance/flow_between_moments#w3708",
+     "place": "those same caverns",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "damp limestone, echo of dripping water, weight of stone and soil pressing down from above, earth beneath his feet",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 696,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\n8 | surroundings | damp limestone, echo of dripping water, weight of stone and soil pressing down from above, earth beneath his feet"
+  },
+  {
+   "key": "weight of stone and soil",
+   "variants": [
+    {
+     "surface": "the weight of stone and soil",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w343",
+     "occs": [
+      "w343",
+      "w38occ3",
+      "w340",
+      "w24occ3",
+      "w1254"
+     ],
+     "line": 8,
+     "text": "weight of stone and soil",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "earth",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w1717"
+    },
+    {
+     "surface": "the earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ96"
+    }
+   ],
+   "types": [
+    "material",
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 8,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 82,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 100,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1717occ4",
+     "occs": [
+      "w1717occ4"
+     ],
+     "line": 114,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 120,
+     "text": "Earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1717occ5",
+     "occs": [
+      "w1717occ5"
+     ],
+     "line": 130,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1717occ6",
+     "occs": [
+      "w1717occ6"
+     ],
+     "line": 196,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     196,
+     196
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    82,
+    100,
+    114,
+    120,
+    130,
+    196
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 1161,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative\no7 | figurative"
+  },
+  {
+   "key": "damp limestone",
+   "variants": [
+    {
+     "surface": "damp limestone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w11693"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w11693",
+     "occs": [
+      "w11693",
+      "w18179"
+     ],
+     "line": 8,
+     "text": "damp limestone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w571occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 8,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ2",
+     "occs": [
+      "w571occ2"
+     ],
+     "line": 32,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ3",
+     "occs": [
+      "w571occ3"
+     ],
+     "line": 34,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ4",
+     "occs": [
+      "w571occ4"
+     ],
+     "line": 38,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ5",
+     "occs": [
+      "w571occ5"
+     ],
+     "line": 38,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ6",
+     "occs": [
+      "w571occ6"
+     ],
+     "line": 40,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ7",
+     "occs": [
+      "w571occ7"
+     ],
+     "line": 44,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ8",
+     "occs": [
+      "w571occ8"
+     ],
+     "line": 46,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ9",
+     "occs": [
+      "w571occ9"
+     ],
+     "line": 48,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ10",
+     "occs": [
+      "w571occ10"
+     ],
+     "line": 54,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ11",
+     "occs": [
+      "w571occ11"
+     ],
+     "line": 56,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ12",
+     "occs": [
+      "w571occ12"
+     ],
+     "line": 58,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ13",
+     "occs": [
+      "w571occ13"
+     ],
+     "line": 60,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ14",
+     "occs": [
+      "w571occ14"
+     ],
+     "line": 80,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ15",
+     "occs": [
+      "w571occ15"
+     ],
+     "line": 92,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ16",
+     "occs": [
+      "w571occ16"
+     ],
+     "line": 136,
+     "text": "water",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nexus",
+   "variants": [
+    {
+     "surface": "the Nexus",
+     "types": [
+      "region",
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ9"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2766",
+     "occs": [
+      "w2766"
+     ],
+     "line": 4,
+     "text": "Nexus",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2766occ2",
+     "occs": [
+      "w2766occ2"
+     ],
+     "line": 10,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2766occ3",
+     "occs": [
+      "w2766occ3"
+     ],
+     "line": 16,
+     "text": "Nexus",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2766occ4",
+     "occs": [
+      "w2766occ4"
+     ],
+     "line": 30,
+     "text": "Nexus",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2766occ5",
+     "occs": [
+      "w2766occ5"
+     ],
+     "line": 38,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2766occ6",
+     "occs": [
+      "w2766occ6"
+     ],
+     "line": 44,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2766occ7",
+     "occs": [
+      "w2766occ7"
+     ],
+     "line": 212,
+     "text": "Nexus",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     212,
+     212
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Nexus",
+     "status": "described",
+     "facts": 13
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    10,
+    16,
+    30,
+    38,
+    44,
+    212
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "crystalline air",
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ2",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "sparked and crackled",
+     "ref": "lessons_of_inheritance/flow_between_moments#w10822",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "scent of rain",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1315occ2",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "sound of rivers",
+     "ref": "lessons_of_inheritance/flow_between_moments#w567",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "sterile crystalline space",
+     "ref": "lessons_of_inheritance/flow_between_moments#w4494",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "alive, breathing",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1304",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "connected to every drop of water",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1007",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "crystalline space",
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ6",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "vast ocean",
+     "ref": "lessons_of_inheritance/flow_between_moments#w2181occ2",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "impossible currents moved in three-dimensional spirals",
+     "ref": "lessons_of_inheritance/flow_between_moments#w802",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "each stream carrying different temporal frequencies",
+     "ref": "lessons_of_inheritance/flow_between_moments#w198occ2",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "The water itself was conscious",
+     "ref": "lessons_of_inheritance/flow_between_moments#w10occ10",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "underwater symphony",
+     "ref": "lessons_of_inheritance/flow_between_moments#w4998",
+     "place": "the Nexus",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "appearance",
+     "words": "a crystalline sanctuary",
+     "occ": [
+      "w27",
+      "w36",
+      "w4884"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w27",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "existed in the space between heartbeats",
+     "occ": [
+      "w18",
+      "w19",
+      "w20",
+      "w190",
+      "w22occ2",
+      "w1266"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w18",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "folded into itself like origami made of starlight",
+     "occ": [
+      "w6890",
+      "w65",
+      "w271",
+      "w32",
+      "w15916",
+      "w393",
+      "w38",
+      "w2749"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w6890",
+     "in_pass2": false
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "Draco essence churning with frustrated energy",
+     "occ": [
+      "w16017",
+      "w497",
+      "w11799",
+      "w88occ2",
+      "w5850",
+      "w375"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w16017",
+     "in_pass2": false
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "sparked and crackled through the crystalline air",
+     "occ": [
+      "w10822",
+      "w24occ5",
+      "w12003",
+      "w35",
+      "w20occ10",
+      "w36occ2",
+      "w1245"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w10822",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "crystalline walls",
+     "occ": [
+      "w36occ3",
+      "w1114"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "shifting from clear to opaque",
+     "occ": [
+      "w173",
+      "w63occ3",
+      "w1867",
+      "w71occ4",
+      "w12977"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w173",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "Zephyr's ancient voice echoed through the Nexus",
+     "occ": [
+      "w5480",
+      "p117occ5",
+      "w821",
+      "w1472occ2",
+      "w2236",
+      "w35occ2",
+      "w20occ25",
+      "w2766occ4"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w5480",
+     "in_pass2": false
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "filled the Nexus with the scent of rain and the sound of rivers",
+     "occ": [
+      "w2924",
+      "w20occ36",
+      "w2766occ5",
+      "w88occ10",
+      "w20occ37",
+      "w1315occ2",
+      "w38occ26",
+      "w2740",
+      "w24occ15",
+      "w20occ38",
+      "w567",
+      "w38occ27",
+      "w442"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w2924",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "transforming the sterile crystalline space",
+     "occ": [
+      "w1968",
+      "w20occ39",
+      "w4494",
+      "w36occ5",
+      "w190occ4"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w1968",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "felt alive, breathing",
+     "occ": [
+      "w1077occ3",
+      "w1304",
+      "p26occ35",
+      "w587"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w1077occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "connected to every drop of water that had ever fallen or ever would fall",
+     "occ": [
+      "w1007",
+      "w71occ21",
+      "w1116occ2",
+      "w8419",
+      "w38occ28",
+      "w571occ4",
+      "w60occ17",
+      "w98occ5",
+      "w1685",
+      "w1374",
+      "w386",
+      "w1685occ2",
+      "w704occ2",
+      "w1174"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w1007",
+     "in_pass2": true
+    },
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "Blue Mika transformed the Nexus around them",
+     "occ": [
+      "w7953occ4",
+      "w7362occ4",
+      "w483",
+      "w20occ45",
+      "w2766occ6",
+      "w267occ4",
+      "w147occ5"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "The crystalline space became a vast ocean",
+     "occ": [
+      "w10occ9",
+      "w36occ6",
+      "w190occ5",
+      "w329",
+      "w27occ11",
+      "w2181occ2",
+      "w1255occ3"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w10occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "impossible currents moved in three-dimensional spirals",
+     "occ": [
+      "w802",
+      "w93",
+      "w457",
+      "w19occ14",
+      "w696occ3",
+      "p189occ12",
+      "w95",
+      "w591"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w802",
+     "in_pass2": true
+    },
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "each stream carrying different temporal frequencies",
+     "occ": [
+      "w198occ2",
+      "w4816occ3",
+      "w163occ3",
+      "w390occ2",
+      "w133occ7",
+      "w113"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w198occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "The water itself was conscious",
+     "occ": [
+      "w10occ10",
+      "w571occ7",
+      "w271occ5",
+      "w69occ8",
+      "w2317"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w10occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "underwater symphony",
+     "occ": [
+      "w4998",
+      "w4481"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w4998",
+     "in_pass2": true
+    },
+    {
+     "line": 212,
+     "kind": "surroundings",
+     "words": "three Nexus guardians in the crystalline space between moments",
+     "occ": [
+      "w696occ14",
+      "w2766occ7",
+      "w57occ2",
+      "w19occ52",
+      "w20occ185",
+      "w36occ7",
+      "w190occ15",
+      "w22occ18",
+      "w1488occ9"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w696occ14",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.8,
+    "truncated": false,
+    "prompt_tokens": 1387,
+    "generated_tokens": 356,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\n4 | appearance | a crystalline sanctuary\n4 | surroundings | existed in the space between heartbeats\n4 | surroundings | folded into itself like origami made of starlight\n10 | surroundings | Draco essence churning with frustrated energy\n10 | surroundings | sparked and crackled through the crystalline air\n16 | surroundings | crystalline walls\n16 | surroundings | shifting from clear to opaque\n30 | surroundings | Zephyr's ancient voice echoed through the Nexus\n38 | surroundings | filled the Nexus with the scent of rain and the sound of rivers\n38 | surroundings | transforming the sterile crystalline space\n38 | surroundings | felt alive, breathing\n38 | surroundings | connected to every drop of water that had ever fallen or ever would fall\n44 | surroundings | Blue Mika transformed the Nexus around them\n44 | surroundings | The crystalline space became a vast ocean\n44 | surroundings | impossible currents moved in three-dimensional spirals\n44 | surroundings | each stream carrying different temporal frequencies\n44 | surroundings | The water itself was conscious\n44 | surroundings | underwater symphony\n212 | surroundings | three Nexus guardians in the crystalline space between moments"
+  },
+  {
+   "key": "crystalline air",
+   "variants": [
+    {
+     "surface": "crystalline air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w36occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ2",
+     "occs": [
+      "w36occ2",
+      "w1245"
+     ],
+     "line": 10,
+     "text": "crystalline air",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystalline walls",
+   "variants": [
+    {
+     "surface": "crystalline walls",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w36occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ3",
+     "occs": [
+      "w36occ3",
+      "w1114"
+     ],
+     "line": 16,
+     "text": "crystalline walls",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ4",
+     "occs": [
+      "w36occ4",
+      "w1114occ2"
+     ],
+     "line": 32,
+     "text": "crystalline walls",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ],
+    [
+     32,
+     32
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "crystalline walls",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16,
+    32
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "crystalline walls",
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ3",
+     "place": "crystalline walls",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "surfaces shifting from clear to opaque",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1380",
+     "place": "crystalline walls",
+     "verdict": "yes"
+    },
+    {
+     "line": 32,
+     "words": "crystalline walls flowing like water",
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ4",
+     "place": "crystalline walls",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "Patterns of light traced themselves through the air",
+     "ref": "lessons_of_inheritance/flow_between_moments#w17670",
+     "place": "crystalline walls",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "not the harsh illumination of stars but something softer, more organic, like bioluminescence from deep ocean creatures that had never known the touch of sunlight",
+     "ref": "lessons_of_inheritance/flow_between_moments#w51occ2",
+     "place": "crystalline walls",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "appearance",
+     "words": "crystalline walls",
+     "occ": [
+      "w36occ3",
+      "w1114"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "their surfaces shifting from clear to opaque",
+     "occ": [
+      "w48occ2",
+      "w1380",
+      "w173",
+      "w63occ3",
+      "w1867",
+      "w71occ4",
+      "w12977"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w48occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "function",
+     "words": "responded to his distress",
+     "occ": [
+      "w347",
+      "w71occ3",
+      "w136occ4",
+      "w3619"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w347",
+     "in_pass2": false
+    },
+    {
+     "line": 16,
+     "kind": "rule",
+     "words": "as if trying to contain something too vast for any single moment to hold",
+     "occ": [
+      "w52occ6",
+      "w75occ2",
+      "w1016",
+      "w71occ5",
+      "w1656",
+      "w128",
+      "w2041",
+      "w2181",
+      "w324occ2",
+      "w254occ2",
+      "w1201",
+      "w573",
+      "w71occ6",
+      "w4685"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w52occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "crystalline walls flowing like water",
+     "occ": [
+      "w36occ4",
+      "w1114occ2",
+      "w94",
+      "w32occ5",
+      "w571occ2"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "reality reshaped itself to accommodate something that existed beyond the normal constraints of form and dimension",
+     "occ": [
+      "w62occ2",
+      "w3653",
+      "w271occ3",
+      "w71occ19",
+      "w2531",
+      "w128occ2",
+      "w60occ13",
+      "w18occ2",
+      "w378occ2",
+      "w20occ27",
+      "w5638",
+      "w357occ2",
+      "w38occ18",
+      "w25occ3",
+      "w24occ13",
+      "w28"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w62occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Patterns of light traced themselves through the air",
+     "occ": [
+      "w17670",
+      "w38occ19",
+      "w1136occ3",
+      "w5636",
+      "w705",
+      "w35occ3",
+      "w20occ28",
+      "w1245occ2"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w17670",
+     "in_pass2": true
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "not the harsh illumination of stars but something softer, more organic, like bioluminescence from deep ocean creatures that had never known the touch of sunlight",
+     "occ": [
+      "w51occ2",
+      "w20occ29",
+      "w6145",
+      "w5909",
+      "w38occ20",
+      "w1133",
+      "w55occ4",
+      "w128occ3",
+      "w10906",
+      "p26occ27",
+      "w359",
+      "w1036",
+      "p26occ28",
+      "w32occ6",
+      "w1655",
+      "w63occ5",
+      "w494",
+      "w1255",
+      "w1436",
+      "w60occ14",
+      "w98occ4",
+      "w1129",
+      "w2772",
+      "w20occ30",
+      "w597",
+      "w38occ21",
+      "w1400"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w51occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.7,
+    "truncated": false,
+    "prompt_tokens": 850,
+    "generated_tokens": 172,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n16 | appearance | crystalline walls\n16 | surroundings | their surfaces shifting from clear to opaque\n16 | function | responded to his distress\n16 | rule | as if trying to contain something too vast for any single moment to hold\n32 | surroundings | crystalline walls flowing like water\n32 | surroundings | reality reshaped itself to accommodate something that existed beyond the normal constraints of form and dimension\n32 | surroundings | Patterns of light traced themselves through the air\n32 | surroundings | not the harsh illumination of stars but something softer, more organic, like bioluminescence from deep ocean creatures that had never known the touch of sunlight"
+  },
+  {
+   "key": "temporal streams",
+   "variants": [
+    {
+     "surface": "temporal streams",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w133occ15"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w133occ2",
+     "occs": [
+      "w133occ2",
+      "w528"
+     ],
+     "line": 18,
+     "text": "temporal streams",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w133occ10",
+     "occs": [
+      "w133occ10",
+      "w528occ3"
+     ],
+     "line": 68,
+     "text": "temporal streams",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w133occ15",
+     "occs": [
+      "w133occ15",
+      "w528occ5"
+     ],
+     "line": 92,
+     "text": "temporal streams",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     18,
+     18
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     92,
+     92
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "temporal streams",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    18,
+    68,
+    92
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 92,
+     "words": "made the water around them sparkle with approving luminescence",
+     "ref": "lessons_of_inheritance/flow_between_moments#w393occ10",
+     "place": "temporal streams",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 873,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\nf1 | no"
+  },
+  {
+   "key": "galaxy",
+   "variants": [
+    {
+     "surface": "the galaxy",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ78"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w5508",
+     "occs": [
+      "w5508"
+     ],
+     "line": 20,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w5508occ2",
+     "occs": [
+      "w5508occ2"
+     ],
+     "line": 90,
+     "text": "galaxy",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w5508occ3",
+     "occs": [
+      "w5508occ3"
+     ],
+     "line": 108,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w5508occ4",
+     "occs": [
+      "w5508occ4"
+     ],
+     "line": 210,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w5508occ5",
+     "occs": [
+      "w5508occ5"
+     ],
+     "line": 218,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     210,
+     210
+    ],
+    [
+     218,
+     218
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the galaxy",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    90,
+    108,
+    210,
+    218
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 90,
+     "words": "thousands of variables, millions of potential consequences",
+     "ref": "lessons_of_inheritance/flow_between_moments#w2890",
+     "place": "the galaxy",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "ripples that would reshape the galaxy",
+     "ref": "lessons_of_inheritance/flow_between_moments#w2387",
+     "place": "the galaxy",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 20,
+     "kind": "place",
+     "words": "the timeline where they saved the galaxy",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 20,
+     "kind": "place",
+     "words": "the one where they watched it burn",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 90,
+     "kind": "figurative",
+     "words": "reshape the galaxy",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 108,
+     "kind": "figurative",
+     "words": "when the galaxy needed it most",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 210,
+     "kind": "figurative",
+     "words": "reshape the galaxy",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 218,
+     "kind": "figurative",
+     "words": "the fate of the galaxy",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 1010,
+    "generated_tokens": 113,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\nf1 | no\nf2 | no\n20 | place | the timeline where they saved the galaxy\n20 | place | the one where they watched it burn\n90 | figurative | reshape the galaxy\n108 | figurative | when the galaxy needed it most\n210 | figurative | reshape the galaxy\n218 | figurative | the fate of the galaxy"
+  },
+  {
+   "key": "awakening",
+   "variants": [
+    {
+     "surface": "awakening",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w6039occ8"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w6039",
+     "occs": [
+      "w6039"
+     ],
+     "line": 22,
+     "text": "awakening",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w6039occ2",
+     "occs": [
+      "w6039occ2"
+     ],
+     "line": 24,
+     "text": "awakening",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w6039occ3",
+     "occs": [
+      "w6039occ3"
+     ],
+     "line": 150,
+     "text": "awakening",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w6039occ4",
+     "occs": [
+      "w6039occ4"
+     ],
+     "line": 150,
+     "text": "awakening",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w6039occ5",
+     "occs": [
+      "w6039occ5"
+     ],
+     "line": 158,
+     "text": "awakening",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w6039occ6",
+     "occs": [
+      "w6039occ6"
+     ],
+     "line": 208,
+     "text": "awakening",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w6039occ7",
+     "occs": [
+      "w6039occ7"
+     ],
+     "line": 220,
+     "text": "awakening",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w6039occ8",
+     "occs": [
+      "w6039occ8"
+     ],
+     "line": 225,
+     "text": "awakening",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     208,
+     208
+    ],
+    [
+     220,
+     220
+    ],
+    [
+     222,
+     225
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "the air",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ28"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 10,
+     "text": "air",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1245occ2",
+     "occs": [
+      "w1245occ2"
+     ],
+     "line": 32,
+     "text": "air",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     32,
+     32
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the air",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    32
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 32,
+     "words": "Patterns of light traced themselves through the air—not the harsh illumination of stars but something softer, more organic, like bioluminescence from deep ocean creatures that had never known the touch of sunlight",
+     "ref": "lessons_of_inheritance/flow_between_moments#w17670",
+     "place": "the air",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 10,
+     "kind": "place",
+     "words": "crystalline air",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 32,
+     "kind": "place",
+     "words": "the air",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 788,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n10 | place | crystalline air\n32 | place | the air"
+  },
+  {
+   "key": "blue mika",
+   "variants": [
+    {
+     "surface": "Blue Mika",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w7953"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953",
+     "occs": [
+      "w7953",
+      "w7362"
+     ],
+     "line": 34,
+     "text": "Blue Mika",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ2",
+     "occs": [
+      "w7953occ2",
+      "w7362occ2"
+     ],
+     "line": 36,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ3",
+     "occs": [
+      "w7953occ3",
+      "w7362occ3"
+     ],
+     "line": 40,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ4",
+     "occs": [
+      "w7953occ4",
+      "w7362occ4"
+     ],
+     "line": 44,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ5",
+     "occs": [
+      "w7953occ5",
+      "w7362occ5"
+     ],
+     "line": 46,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ6",
+     "occs": [
+      "w7953occ6",
+      "w7362occ6"
+     ],
+     "line": 56,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ7",
+     "occs": [
+      "w7953occ7",
+      "w7362occ7"
+     ],
+     "line": 58,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ8",
+     "occs": [
+      "w7953occ8",
+      "w7362occ8"
+     ],
+     "line": 60,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ9",
+     "occs": [
+      "w7953occ9",
+      "w7362occ9"
+     ],
+     "line": 62,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ10",
+     "occs": [
+      "w7953occ10",
+      "w7362occ10"
+     ],
+     "line": 66,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ11",
+     "occs": [
+      "w7953occ11",
+      "w7362occ11"
+     ],
+     "line": 80,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ12",
+     "occs": [
+      "w7953occ12",
+      "w7362occ13"
+     ],
+     "line": 82,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ13",
+     "occs": [
+      "w7953occ13",
+      "w7362occ14"
+     ],
+     "line": 84,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ14",
+     "occs": [
+      "w7953occ14",
+      "w7362occ15"
+     ],
+     "line": 88,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ15",
+     "occs": [
+      "w7953occ15",
+      "w7362occ16"
+     ],
+     "line": 92,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ16",
+     "occs": [
+      "w7953occ16",
+      "w7362occ17"
+     ],
+     "line": 96,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ17",
+     "occs": [
+      "w7953occ17",
+      "w7362occ18"
+     ],
+     "line": 100,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ18",
+     "occs": [
+      "w7953occ18",
+      "w7362occ19"
+     ],
+     "line": 110,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ19",
+     "occs": [
+      "w7953occ19",
+      "w7362occ20"
+     ],
+     "line": 122,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ20",
+     "occs": [
+      "w7953occ20",
+      "w7362occ21"
+     ],
+     "line": 128,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ21",
+     "occs": [
+      "w7953occ21",
+      "w7362occ22"
+     ],
+     "line": 134,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ22",
+     "occs": [
+      "w7953occ22",
+      "w7362occ23"
+     ],
+     "line": 138,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ23",
+     "occs": [
+      "w7953occ23",
+      "w7362occ24"
+     ],
+     "line": 164,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ24",
+     "occs": [
+      "w7953occ24",
+      "w7362occ25"
+     ],
+     "line": 168,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ25",
+     "occs": [
+      "w7953occ25",
+      "w7362occ26"
+     ],
+     "line": 170,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ26",
+     "occs": [
+      "w7953occ26",
+      "w7362occ27"
+     ],
+     "line": 172,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ27",
+     "occs": [
+      "w7953occ27",
+      "w7362occ28"
+     ],
+     "line": 180,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ28",
+     "occs": [
+      "w7953occ28",
+      "w7362occ32"
+     ],
+     "line": 188,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w7953occ29",
+     "occs": [
+      "w7953occ29",
+      "w7362occ36"
+     ],
+     "line": 212,
+     "text": "Blue Mika",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     108,
+     112
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     134,
+     134
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     164,
+     164
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     170,
+     170
+    ],
+    [
+     172,
+     172
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     188,
+     188
+    ],
+    [
+     212,
+     212
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "portal",
+   "variants": [
+    {
+     "surface": "the portal",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ100"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280",
+     "occs": [
+      "w2280"
+     ],
+     "line": 34,
+     "text": "portal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ2",
+     "occs": [
+      "w2280occ2"
+     ],
+     "line": 80,
+     "text": "portal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ3",
+     "occs": [
+      "w2280occ3"
+     ],
+     "line": 86,
+     "text": "portal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ4",
+     "occs": [
+      "w2280occ4"
+     ],
+     "line": 88,
+     "text": "portal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ5",
+     "occs": [
+      "w2280occ5"
+     ],
+     "line": 100,
+     "text": "portal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ6",
+     "occs": [
+      "w2280occ6"
+     ],
+     "line": 118,
+     "text": "portal",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ7",
+     "occs": [
+      "w2280occ7"
+     ],
+     "line": 126,
+     "text": "portal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ8",
+     "occs": [
+      "w2280occ8"
+     ],
+     "line": 130,
+     "text": "portal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ9",
+     "occs": [
+      "w2280occ9"
+     ],
+     "line": 172,
+     "text": "portal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ10",
+     "occs": [
+      "w2280occ10"
+     ],
+     "line": 186,
+     "text": "portal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ11",
+     "occs": [
+      "w2280occ11"
+     ],
+     "line": 188,
+     "text": "portal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ12",
+     "occs": [
+      "w2280occ12"
+     ],
+     "line": 196,
+     "text": "portal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ13",
+     "occs": [
+      "w2280occ13"
+     ],
+     "line": 214,
+     "text": "portal",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     172,
+     172
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     188,
+     188
+    ],
+    [
+     196,
+     196
+    ],
+    [
+     214,
+     214
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the portal",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34,
+    80,
+    86,
+    88,
+    100,
+    118,
+    126,
+    130,
+    172,
+    186,
+    188,
+    196,
+    214
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 118,
+     "words": "the chamber's central stone",
+     "ref": "lessons_of_inheritance/flow_between_moments#w20occ101",
+     "place": "the portal",
+     "verdict": "no"
+    },
+    {
+     "line": 118,
+     "words": "In the portal",
+     "ref": "lessons_of_inheritance/flow_between_moments#w379occ3",
+     "place": "the portal",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 34,
+     "kind": "appearance",
+     "words": "their form rippling between liquid and vapor",
+     "occ": [
+      "w48occ3",
+      "w25occ4",
+      "w1946",
+      "w22occ5",
+      "w33",
+      "w24occ14",
+      "w5879"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w48occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 80,
+     "kind": "surroundings",
+     "words": "a viewing portal that had opened in the water-space around them",
+     "occ": [
+      "w27occ20",
+      "w408",
+      "w2280occ2",
+      "w60occ31",
+      "w98occ12",
+      "w1407",
+      "w19occ24",
+      "w20occ68",
+      "w571occ14",
+      "p189occ21",
+      "w190occ8",
+      "w267occ7",
+      "w147occ14"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w27occ20",
+     "in_pass2": false
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "an ancient root system that spanned half a continent",
+     "occ": [
+      "w1138occ2",
+      "w821occ2",
+      "w2648occ2",
+      "w382",
+      "w60occ36",
+      "w2816",
+      "w1208",
+      "w27occ21",
+      "w3498"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w1138occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "a complex puzzle in her trial—a chamber where touching the wrong stone would trigger cascading collapses",
+     "occ": [
+      "w27occ22",
+      "w1313",
+      "w10770",
+      "w19occ26",
+      "w109occ9",
+      "w2601",
+      "p9occ8",
+      "w27occ23",
+      "w2662",
+      "w29occ7",
+      "w1054",
+      "w20occ76",
+      "w1248",
+      "w340occ2",
+      "w704occ10",
+      "w4051",
+      "w5676",
+      "w2595"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w27occ22",
+     "in_pass2": false
+    },
+    {
+     "line": 100,
+     "kind": "surroundings",
+     "words": "a communion with the planet's own consciousness that would determine whether she truly understood earth magic's deeper purpose",
+     "occ": [
+      "w27occ26",
+      "w248",
+      "w88occ30",
+      "w20occ90",
+      "w268occ3",
+      "p117occ17",
+      "w928occ5",
+      "w30occ9",
+      "w60occ41",
+      "w704occ13",
+      "w5985",
+      "w1762occ2",
+      "w90occ5",
+      "w730",
+      "w1102",
+      "w1717occ3",
+      "w288occ2",
+      "p117occ18",
+      "w847occ4",
+      "w292occ4"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w27occ26",
+     "in_pass2": false
+    },
+    {
+     "line": 118,
+     "kind": "surroundings",
+     "words": "the chamber's central stone",
+     "occ": [
+      "w20occ101",
+      "w2662occ2",
+      "p117occ21",
+      "w2636",
+      "w340occ3"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w20occ101",
+     "in_pass2": true
+    },
+    {
+     "line": 126,
+     "kind": "appearance",
+     "words": "Golden light exploded through the viewing portal",
+     "occ": [
+      "w6917",
+      "w1136occ4",
+      "w2498",
+      "w35occ13",
+      "w20occ107",
+      "w408occ3",
+      "w2280occ7"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w6917",
+     "in_pass2": false
+    },
+    {
+     "line": 130,
+     "kind": "surroundings",
+     "words": "a resting chamber carved from living crystal",
+     "occ": [
+      "w27occ35",
+      "w12317occ2",
+      "w2662occ4",
+      "w443",
+      "w63occ12",
+      "w470occ6",
+      "w1113"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w27occ35",
+     "in_pass2": false
+    },
+    {
+     "line": 172,
+     "kind": "surroundings",
+     "words": "the portal's depths",
+     "occ": [
+      "w20occ147",
+      "w2280occ9",
+      "p117occ29",
+      "w1088occ2"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w20occ147",
+     "in_pass2": false
+    },
+    {
+     "line": 186,
+     "kind": "surroundings",
+     "words": "the viewing portal expanded to show Keen beginning her descent toward her second trial",
+     "occ": [
+      "w20occ159",
+      "w408occ4",
+      "w2280occ10",
+      "w2483occ3",
+      "w71occ119",
+      "w1604occ2",
+      "w6613occ19",
+      "w859occ2",
+      "w109occ31",
+      "w1682",
+      "w174occ9",
+      "w109occ32",
+      "w1449",
+      "w2601occ5"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w20occ159",
+     "in_pass2": false
+    },
+    {
+     "line": 188,
+     "kind": "surroundings",
+     "words": "the earthen depths",
+     "occ": [
+      "w20occ161",
+      "w4857occ2",
+      "w1088occ3"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w20occ161",
+     "in_pass2": false
+    },
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "underground passages that pulsed with the slow heartbeat of the living earth",
+     "occ": [
+      "w2146occ2",
+      "w2737",
+      "w60occ72",
+      "w2167occ3",
+      "w88occ40",
+      "w20occ166",
+      "w473occ2",
+      "w1450occ2",
+      "w38occ70",
+      "w20occ167",
+      "w470occ7",
+      "w1717occ6"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w2146occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 214,
+     "kind": "surroundings",
+     "words": "root systems that spanned continents",
+     "occ": [
+      "w2648occ4",
+      "w2649occ2",
+      "w60occ83",
+      "w2816occ2",
+      "w568occ2"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w2648occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.8,
+    "truncated": false,
+    "prompt_tokens": 1724,
+    "generated_tokens": 295,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\nf1 | no\nf2 | yes\n34 | appearance | their form rippling between liquid and vapor\n80 | surroundings | a viewing portal that had opened in the water-space around them\n86 | surroundings | an ancient root system that spanned half a continent\n88 | surroundings | a complex puzzle in her trial—a chamber where touching the wrong stone would trigger cascading collapses\n100 | surroundings | a communion with the planet's own consciousness that would determine whether she truly understood earth magic's deeper purpose\n118 | surroundings | the chamber's central stone\n126 | appearance | Golden light exploded through the viewing portal\n130 | surroundings | a resting chamber carved from living crystal\n172 | surroundings | the portal's depths\n186 | surroundings | the viewing portal expanded to show Keen beginning her descent toward her second trial\n188 | surroundings | the earthen depths\n196 | surroundings | underground passages that pulsed with the slow heartbeat of the living earth\n214 | surroundings | root systems that spanned continents"
+  },
+  {
+   "key": "sundrift's pond",
+   "variants": [
+    {
+     "surface": "Sundrift's pond",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w11361"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w11361",
+     "occs": [
+      "w11361",
+      "p117occ6",
+      "w8804"
+     ],
+     "line": 38,
+     "text": "Sundrift's pond",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w11361occ2",
+     "occs": [
+      "w11361occ2",
+      "p117occ9",
+      "w8804occ2"
+     ],
+     "line": 48,
+     "text": "Sundrift's pond",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ],
+    [
+     48,
+     48
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sundrift's pond",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38,
+    40,
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "scent of rain",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1315occ2",
+     "place": "Sundrift's pond",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "sound of rivers",
+     "ref": "lessons_of_inheritance/flow_between_moments#w567",
+     "place": "Sundrift's pond",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "every drop of water",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1116occ2",
+     "place": "Sundrift's pond",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "felt alive, breathing",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1077occ3",
+     "place": "Sundrift's pond",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "sunlight dancing on water's surface",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1400occ2",
+     "place": "Sundrift's pond",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "water",
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ9",
+     "place": "Sundrift's pond",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 38,
+     "kind": "place",
+     "words": "Sundrift's pond",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 48,
+     "kind": "place",
+     "words": "Sundrift's pond",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 844,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n38 | place | Sundrift's pond\n48 | place | Sundrift's pond"
+  },
+  {
+   "key": "vast ocean",
+   "variants": [
+    {
+     "surface": "a vast ocean",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w27occ11"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2181occ2",
+     "occs": [
+      "w2181occ2",
+      "w1255occ3"
+     ],
+     "line": 44,
+     "text": "vast ocean",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     44,
+     44
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a vast ocean",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    44
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 44,
+     "words": "crystalline space became a vast ocean",
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ6",
+     "place": "a vast ocean",
+     "verdict": "yes"
+    },
+    {
+     "line": 44,
+     "words": "impossible currents moved in three-dimensional spirals",
+     "ref": "lessons_of_inheritance/flow_between_moments#w802",
+     "place": "a vast ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "each stream carrying different temporal frequencies",
+     "ref": "lessons_of_inheritance/flow_between_moments#w198occ2",
+     "place": "a vast ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "like songs in an underwater symphony",
+     "ref": "lessons_of_inheritance/flow_between_moments#w32occ8",
+     "place": "a vast ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "The water itself was conscious, aware, responsive to thought and intention",
+     "ref": "lessons_of_inheritance/flow_between_moments#w10occ10",
+     "place": "a vast ocean",
+     "verdict": "yes"
+    },
+    {
+     "line": 44,
+     "words": "in ways that made conventional physics seem like children's drawings compared to the true architecture of reality",
+     "ref": "lessons_of_inheritance/flow_between_moments#w19occ16",
+     "place": "a vast ocean",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "crystalline space became a vast ocean",
+     "occ": [
+      "w36occ6",
+      "w190occ5",
+      "w329",
+      "w27occ11",
+      "w2181occ2",
+      "w1255occ3"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "impossible currents moved in three-dimensional spirals",
+     "occ": [
+      "w802",
+      "w93",
+      "w457",
+      "w19occ14",
+      "w696occ3",
+      "p189occ12",
+      "w95",
+      "w591"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w802",
+     "in_pass2": true
+    },
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "each stream carrying different temporal frequencies",
+     "occ": [
+      "w198occ2",
+      "w4816occ3",
+      "w163occ3",
+      "w390occ2",
+      "w133occ7",
+      "w113"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w198occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "like songs in an underwater symphony",
+     "occ": [
+      "w32occ8",
+      "w6189",
+      "w19occ15",
+      "w1138",
+      "w4998",
+      "w4481"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w32occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 44,
+     "kind": "inhabitant",
+     "words": "The water itself was conscious, aware, responsive to thought and intention",
+     "occ": [
+      "w10occ10",
+      "w571occ7",
+      "w271occ5",
+      "w69occ8",
+      "w2317",
+      "p26occ41",
+      "w1827",
+      "p26occ42",
+      "w2563",
+      "w71occ23",
+      "w23",
+      "w24occ16",
+      "w582occ2"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w10occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 44,
+     "kind": "rule",
+     "words": "in ways that made conventional physics seem like children's drawings compared to the true architecture of reality",
+     "occ": [
+      "w19occ16",
+      "w1196",
+      "w60occ20",
+      "w393occ7",
+      "w5174",
+      "w2997",
+      "w1705",
+      "w32occ9",
+      "w640",
+      "p117occ8",
+      "w18359",
+      "w1433",
+      "w71occ24",
+      "w20occ46",
+      "w923occ2",
+      "w1186",
+      "w38occ29",
+      "w62occ3"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w19occ16",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 775,
+    "generated_tokens": 131,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\n44 | surroundings | crystalline space became a vast ocean\n44 | surroundings | impossible currents moved in three-dimensional spirals\n44 | surroundings | each stream carrying different temporal frequencies\n44 | surroundings | like songs in an underwater symphony\n44 | inhabitant | The water itself was conscious, aware, responsive to thought and intention\n44 | rule | in ways that made conventional physics seem like children's drawings compared to the true architecture of reality"
+  },
+  {
+   "key": "viewing portal",
+   "variants": [
+    {
+     "surface": "a viewing portal",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w27occ20"
+    },
+    {
+     "surface": "the viewing portal",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ89"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w408",
+     "occs": [
+      "w408",
+      "w2280occ2"
+     ],
+     "line": 80,
+     "text": "viewing portal",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w408occ2",
+     "occs": [
+      "w408occ2",
+      "w2280occ5"
+     ],
+     "line": 100,
+     "text": "viewing portal",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w408occ3",
+     "occs": [
+      "w408occ3",
+      "w2280occ7"
+     ],
+     "line": 126,
+     "text": "viewing portal",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w408occ4",
+     "occs": [
+      "w408occ4",
+      "w2280occ10"
+     ],
+     "line": 186,
+     "text": "viewing portal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w408occ5",
+     "occs": [
+      "w408occ5",
+      "w2280occ12"
+     ],
+     "line": 196,
+     "text": "viewing portal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w408occ6",
+     "occs": [
+      "w408occ6",
+      "w2280occ13"
+     ],
+     "line": 214,
+     "text": "viewing portal",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     80,
+     80
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     196,
+     196
+    ],
+    [
+     214,
+     214
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a viewing portal",
+     "status": "described",
+     "facts": 5
+    },
+    {
+     "surface": "the viewing portal",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    80,
+    100,
+    126,
+    186,
+    196,
+    214
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 80,
+     "words": "viewing portal",
+     "ref": "lessons_of_inheritance/flow_between_moments#w408",
+     "place": "a viewing portal",
+     "verdict": "yes"
+    },
+    {
+     "line": 80,
+     "words": "in the water-space around them",
+     "ref": "lessons_of_inheritance/flow_between_moments#w19occ24",
+     "place": "a viewing portal",
+     "verdict": "no"
+    },
+    {
+     "line": 80,
+     "words": "water-space",
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ14",
+     "place": "a viewing portal",
+     "verdict": "no"
+    },
+    {
+     "line": 80,
+     "words": "Green Mika's earthen domain",
+     "ref": "lessons_of_inheritance/flow_between_moments#w2149",
+     "place": "a viewing portal",
+     "verdict": "no"
+    },
+    {
+     "line": 80,
+     "words": "Root systems that spread across continents, connecting all growing things",
+     "ref": "lessons_of_inheritance/flow_between_moments#w18363",
+     "place": "a viewing portal",
+     "verdict": "no"
+    },
+    {
+     "line": 100,
+     "words": "viewing portal",
+     "ref": "lessons_of_inheritance/flow_between_moments#w408occ2",
+     "place": "the viewing portal",
+     "verdict": "yes"
+    },
+    {
+     "line": 126,
+     "words": "Golden light exploded through the viewing portal",
+     "ref": "lessons_of_inheritance/flow_between_moments#w6917",
+     "place": "the viewing portal",
+     "verdict": "yes"
+    },
+    {
+     "line": 126,
+     "words": "viewing portal",
+     "ref": "lessons_of_inheritance/flow_between_moments#w408occ3",
+     "place": "the viewing portal",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 80,
+     "kind": "surroundings",
+     "words": "water-space around them",
+     "occ": [
+      "w571occ14",
+      "p189occ21",
+      "w190occ8",
+      "w267occ7",
+      "w147occ14"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ14",
+     "in_pass2": true
+    },
+    {
+     "line": 100,
+     "kind": "surroundings",
+     "words": "where Keen was now facing her trial's climax—a communion with the planet's own consciousness",
+     "occ": [
+      "w29occ8",
+      "w6613occ10",
+      "w69occ22",
+      "w362occ3",
+      "w3897",
+      "w109occ13",
+      "w2601occ2",
+      "p117occ16",
+      "w8558",
+      "p9occ12",
+      "w27occ26",
+      "w248",
+      "w88occ30",
+      "w20occ90",
+      "w268occ3",
+      "p117occ17",
+      "w928occ5",
+      "w30occ9"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w29occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 126,
+     "kind": "appearance",
+     "words": "Golden light exploded through",
+     "occ": [
+      "w6917",
+      "w1136occ4",
+      "w2498",
+      "w35occ13"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w6917",
+     "in_pass2": true
+    },
+    {
+     "line": 186,
+     "kind": "function",
+     "words": "expanded to show Keen beginning her descent toward her second trial",
+     "occ": [
+      "w2483occ3",
+      "w71occ119",
+      "w1604occ2",
+      "w6613occ19",
+      "w859occ2",
+      "w109occ31",
+      "w1682",
+      "w174occ9",
+      "w109occ32",
+      "w1449",
+      "w2601occ5"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w2483occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "her moving through underground passages that pulsed with the slow heartbeat of the living earth",
+     "occ": [
+      "w109occ36",
+      "w789occ2",
+      "w35occ23",
+      "w2146occ2",
+      "w2737",
+      "w60occ72",
+      "w2167occ3",
+      "w88occ40",
+      "w20occ166",
+      "w473occ2",
+      "w1450occ2",
+      "w38occ70",
+      "w20occ167",
+      "w470occ7",
+      "w1717occ6"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w109occ36",
+     "in_pass2": false
+    },
+    {
+     "line": 214,
+     "kind": "surroundings",
+     "words": "he watched Keen commune with root systems that spanned continents",
+     "occ": [
+      "w161occ32",
+      "w555occ4",
+      "w6613occ25",
+      "w4645occ2",
+      "w88occ45",
+      "w2648occ4",
+      "w2649occ2",
+      "w60occ83",
+      "w2816occ2",
+      "w568occ2"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w161occ32",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.1,
+    "truncated": false,
+    "prompt_tokens": 1215,
+    "generated_tokens": 177,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | yes\nf7 | yes\nf8 | yes\n80 | surroundings | water-space around them\n100 | surroundings | where Keen was now facing her trial's climax—a communion with the planet's own consciousness\n126 | appearance | Golden light exploded through\n186 | function | expanded to show Keen beginning her descent toward her second trial\n196 | surroundings | her moving through underground passages that pulsed with the slow heartbeat of the living earth\n214 | surroundings | he watched Keen commune with root systems that spanned continents"
+  },
+  {
+   "key": "green mika's earthen domain",
+   "variants": [
+    {
+     "surface": "Green Mika's earthen domain",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w2149"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2149",
+     "occs": [
+      "w2149",
+      "w7362occ12",
+      "p117occ10",
+      "w4857",
+      "w11884"
+     ],
+     "line": 80,
+     "text": "Green Mika's earthen domain",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     80,
+     80
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Green Mika's earthen domain",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    80,
+    82
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 80,
+     "words": "water-space",
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ14",
+     "place": "Green Mika's earthen domain",
+     "verdict": "no"
+    },
+    {
+     "line": 80,
+     "words": "Through its depths",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1117",
+     "place": "Green Mika's earthen domain",
+     "verdict": "yes"
+    },
+    {
+     "line": 80,
+     "words": "Root systems that spread across continents, connecting all growing things",
+     "ref": "lessons_of_inheritance/flow_between_moments#w18363",
+     "place": "Green Mika's earthen domain",
+     "verdict": "yes"
+    },
+    {
+     "line": 82,
+     "words": "underground caverns",
+     "ref": "lessons_of_inheritance/flow_between_moments#w2146",
+     "place": "Green Mika's earthen domain",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 80,
+     "kind": "surroundings",
+     "words": "water-space around them",
+     "occ": [
+      "w571occ14",
+      "p189occ21",
+      "w190occ8",
+      "w267occ7",
+      "w147occ14"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ14",
+     "in_pass2": true
+    },
+    {
+     "line": 80,
+     "kind": "surroundings",
+     "words": "Through its depths",
+     "occ": [
+      "w1117",
+      "w265occ5",
+      "w1088"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w1117",
+     "in_pass2": true
+    },
+    {
+     "line": 80,
+     "kind": "function",
+     "words": "Keen delving deeper into Green Mika's earthen domain",
+     "occ": [
+      "w6613occ6",
+      "w18362",
+      "w847occ2",
+      "w65occ10",
+      "w2149",
+      "w7362occ12",
+      "p117occ10",
+      "w4857",
+      "w11884"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w6613occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 80,
+     "kind": "function",
+     "words": "learning to feel the planet's living pulse through her fingertips",
+     "occ": [
+      "w1581occ3",
+      "w71occ52",
+      "w642",
+      "w20occ69",
+      "w268",
+      "p117occ11",
+      "w470occ2",
+      "w1838",
+      "w35occ9",
+      "w109occ6",
+      "w16377"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w1581occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 80,
+     "kind": "function",
+     "words": "Root systems that spread across continents, connecting all growing things",
+     "occ": [
+      "w18363",
+      "w2649",
+      "w60occ32",
+      "w440",
+      "w84occ3",
+      "w568",
+      "p106occ18",
+      "w5092",
+      "w148occ8",
+      "w1032occ2",
+      "w1112occ3"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w18363",
+     "in_pass2": true
+    },
+    {
+     "line": 80,
+     "kind": "function",
+     "words": "She masters the network that anchors power",
+     "occ": [
+      "w771",
+      "w4649",
+      "w20occ70",
+      "w2800",
+      "w60occ33",
+      "w5124",
+      "w2566occ4"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w771",
+     "in_pass2": false
+    },
+    {
+     "line": 82,
+     "kind": "surroundings",
+     "words": "underground caverns",
+     "occ": [
+      "w2146",
+      "w532occ2"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w2146",
+     "in_pass2": true
+    },
+    {
+     "line": 82,
+     "kind": "function",
+     "words": "Keen move through underground caverns with growing confidence",
+     "occ": [
+      "w6613occ7",
+      "w578occ3",
+      "w35occ10",
+      "w2146",
+      "w532occ2",
+      "w88occ23",
+      "w1032occ3",
+      "w2108"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w6613occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 82,
+     "kind": "function",
+     "words": "her earth magic responding to challenges that would have seemed impossible just days ago",
+     "occ": [
+      "w109occ7",
+      "w1717occ2",
+      "w288",
+      "w1952",
+      "w71occ53",
+      "w6193",
+      "w60occ34",
+      "w704occ9",
+      "w243occ2",
+      "w780occ3",
+      "w802occ3",
+      "w1079occ2",
+      "w2003occ2",
+      "w275"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w109occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 82,
+     "kind": "function",
+     "words": "She was becoming something more than human, something that could commune with the planet itself",
+     "occ": [
+      "w771occ2",
+      "w69occ16",
+      "w1204occ2",
+      "w128occ11",
+      "w359occ3",
+      "w253occ2",
+      "w5447",
+      "p26occ74",
+      "w128occ12",
+      "w60occ35",
+      "w78occ6",
+      "w4645",
+      "w88occ24",
+      "w20occ71",
+      "w268occ2",
+      "w271occ11"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w771occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.8,
+    "truncated": false,
+    "prompt_tokens": 786,
+    "generated_tokens": 176,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | no\n80 | surroundings | water-space around them\n80 | surroundings | Through its depths\n80 | function | Keen delving deeper into Green Mika's earthen domain\n80 | function | learning to feel the planet's living pulse through her fingertips\n80 | function | Root systems that spread across continents, connecting all growing things\n80 | function | She masters the network that anchors power\n82 | surroundings | underground caverns\n82 | function | Keen move through underground caverns with growing confidence\n82 | function | her earth magic responding to challenges that would have seemed impossible just days ago\n82 | function | She was becoming something more than human, something that could commune with the planet itself"
+  },
+  {
+   "key": "planet",
+   "variants": [
+    {
+     "surface": "the planet",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ90"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w268",
+     "occs": [
+      "w268"
+     ],
+     "line": 80,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w268occ2",
+     "occs": [
+      "w268occ2"
+     ],
+     "line": 82,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w268occ3",
+     "occs": [
+      "w268occ3"
+     ],
+     "line": 100,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w268occ4",
+     "occs": [
+      "w268occ4"
+     ],
+     "line": 114,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w268occ5",
+     "occs": [
+      "w268occ5"
+     ],
+     "line": 118,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w268occ6",
+     "occs": [
+      "w268occ6"
+     ],
+     "line": 122,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w268occ7",
+     "occs": [
+      "w268occ7"
+     ],
+     "line": 124,
+     "text": "planet",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w268occ8",
+     "occs": [
+      "w268occ8"
+     ],
+     "line": 196,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     80,
+     80
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     196,
+     196
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the planet",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    80,
+    82,
+    100,
+    114,
+    118,
+    122,
+    124,
+    196
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 118,
+     "words": "beneath the planet's surface",
+     "ref": "lessons_of_inheritance/flow_between_moments#w341occ3",
+     "place": "the planet",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 1269,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative\no7 | figurative\no8 | figurative\nf1 | no"
+  },
+  {
+   "key": "continents",
+   "variants": [
+    {
+     "surface": "continents",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w568occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w568",
+     "occs": [
+      "w568"
+     ],
+     "line": 80,
+     "text": "continents",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w568occ2",
+     "occs": [
+      "w568occ2"
+     ],
+     "line": 214,
+     "text": "continents",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     80,
+     80
+    ],
+    [
+     214,
+     214
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "continents",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    80,
+    214
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 762,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no"
+  },
+  {
+   "key": "underground caverns",
+   "variants": [
+    {
+     "surface": "underground caverns",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w2146"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2146",
+     "occs": [
+      "w2146",
+      "w532occ2"
+     ],
+     "line": 82,
+     "text": "underground caverns",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     82
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground caverns",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    82
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 82,
+     "words": "underground caverns",
+     "ref": "lessons_of_inheritance/flow_between_moments#w2146",
+     "place": "underground caverns",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 82,
+     "kind": "surroundings",
+     "words": "underground caverns",
+     "occ": [
+      "w2146",
+      "w532occ2"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w2146",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 651,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n82 | surroundings | underground caverns"
+  },
+  {
+   "key": "complex puzzle",
+   "variants": [
+    {
+     "surface": "a complex puzzle",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w27occ22"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1313",
+     "occs": [
+      "w1313",
+      "w10770"
+     ],
+     "line": 88,
+     "text": "complex puzzle",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a complex puzzle",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "a chamber",
+     "ref": "lessons_of_inheritance/flow_between_moments#w27occ23",
+     "place": "a complex puzzle",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "touching the wrong stone",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1054",
+     "place": "a complex puzzle",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "cascading collapses",
+     "ref": "lessons_of_inheritance/flow_between_moments#w5676",
+     "place": "a complex puzzle",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 88,
+     "kind": "other",
+     "words": "a complex puzzle",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 655,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n88 | other | a complex puzzle"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "a chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w27occ23"
+    },
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ101"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 88,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 118,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 128,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 130,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     130,
+     130
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a chamber",
+     "status": "described",
+     "facts": 1
+    },
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88,
+    118,
+    128,
+    130
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "a chamber",
+     "ref": "lessons_of_inheritance/flow_between_moments#w27occ23",
+     "place": "a chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 118,
+     "words": "the chamber's central stone",
+     "ref": "lessons_of_inheritance/flow_between_moments#w20occ101",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 118,
+     "words": "stone",
+     "ref": "lessons_of_inheritance/flow_between_moments#w340occ3",
+     "place": "the chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 918,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | no"
+  },
+  {
+   "key": "dimensional barriers",
+   "variants": [
+    {
+     "surface": "dimensional barriers",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w95occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w95occ2",
+     "occs": [
+      "w95occ2",
+      "w3608"
+     ],
+     "line": 92,
+     "text": "dimensional barriers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     92,
+     92
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "dimensional barriers",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    92
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 92,
+     "words": "the water around them sparkle with approving luminescence",
+     "ref": "lessons_of_inheritance/flow_between_moments#w20occ80",
+     "place": "dimensional barriers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 92,
+     "kind": "place",
+     "words": "dimensional barriers",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 699,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n92 | place | dimensional barriers"
+  },
+  {
+   "key": "resting chamber",
+   "variants": [
+    {
+     "surface": "a resting chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w27occ35"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w12317",
+     "occs": [
+      "w12317",
+      "w2662occ3"
+     ],
+     "line": 128,
+     "text": "resting chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w12317occ2",
+     "occs": [
+      "w12317occ2",
+      "w2662occ4"
+     ],
+     "line": 130,
+     "text": "resting chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     128,
+     128
+    ],
+    [
+     130,
+     130
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a resting chamber",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    128,
+    130
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 130,
+     "words": "carved from living crystal",
+     "ref": "lessons_of_inheritance/flow_between_moments#w443",
+     "place": "a resting chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 130,
+     "kind": "appearance",
+     "words": "a resting chamber carved from living crystal",
+     "occ": [
+      "w27occ35",
+      "w12317occ2",
+      "w2662occ4",
+      "w443",
+      "w63occ12",
+      "w470occ6",
+      "w1113"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w27occ35",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 128,
+     "kind": "place",
+     "words": "a resting chamber",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 741,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n128 | place | a resting chamber\n130 | appearance | a resting chamber carved from living crystal"
+  },
+  {
+   "key": "ocean-space",
+   "variants": [
+    {
+     "surface": "the ocean-space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ119"
+    },
+    {
+     "surface": "The ocean-space",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w10occ33"
+    }
+   ],
+   "types": [
+    "material",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1255occ4",
+     "occs": [
+      "w1255occ4",
+      "p189occ23",
+      "w190occ10"
+     ],
+     "line": 134,
+     "text": "ocean-space",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1255occ6",
+     "occs": [
+      "w1255occ6",
+      "p189occ33",
+      "w190occ12"
+     ],
+     "line": 168,
+     "text": "ocean-space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     134,
+     134
+    ],
+    [
+     168,
+     168
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ocean-space",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    134,
+    136,
+    168
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 134,
+     "words": "the ocean-space around them",
+     "ref": "lessons_of_inheritance/flow_between_moments#w20occ119",
+     "place": "the ocean-space",
+     "verdict": "yes"
+    },
+    {
+     "line": 136,
+     "words": "The water-space shifted, currents reorganizing themselves into patterns that defied three-dimensional geometry. Pathways opened and closed according to rules that existed only in the mathematics of possibility. Streams flowed upward, downward, and through dimensions that had no names.",
+     "ref": "lessons_of_inheritance/flow_between_moments#w10occ24",
+     "place": "the ocean-space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "the ocean-space around them",
+     "occ": [
+      "w20occ119",
+      "w1255occ4",
+      "p189occ23",
+      "w190occ10",
+      "w267occ10",
+      "w147occ17"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w20occ119",
+     "in_pass2": true
+    },
+    {
+     "line": 168,
+     "kind": "former_state",
+     "words": "began to fade",
+     "occ": [
+      "w577occ8",
+      "w71occ102",
+      "w7993"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w577occ8",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 823,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\n134 | surroundings | the ocean-space around them\n168 | former_state | began to fade"
+  },
+  {
+   "key": "water-space",
+   "variants": [
+    {
+     "surface": "The water-space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w10occ24"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ8",
+     "occs": [
+      "w571occ8",
+      "p189occ13",
+      "w190occ6"
+     ],
+     "line": 46,
+     "text": "water-space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ11",
+     "occs": [
+      "w571occ11",
+      "p189occ17",
+      "w190occ7"
+     ],
+     "line": 56,
+     "text": "water-space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ14",
+     "occs": [
+      "w571occ14",
+      "p189occ21",
+      "w190occ8"
+     ],
+     "line": 80,
+     "text": "water-space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w571occ16",
+     "occs": [
+      "w571occ16",
+      "p189occ24",
+      "w190occ11"
+     ],
+     "line": 136,
+     "text": "water-space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The water-space",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    56,
+    80,
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 136,
+     "words": "currents reorganizing themselves into patterns that defied three-dimensional geometry",
+     "ref": "lessons_of_inheritance/flow_between_moments#w93occ7",
+     "place": "The water-space",
+     "verdict": "yes"
+    },
+    {
+     "line": 136,
+     "words": "Streams flowed upward, downward, and through dimensions that had no names",
+     "ref": "lessons_of_inheritance/flow_between_moments#w16817",
+     "place": "The water-space",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "chaos within him",
+     "occ": [
+      "w67occ2",
+      "w258",
+      "w3149occ7"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w67occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 56,
+     "kind": "surroundings",
+     "words": "effortless grace",
+     "occ": [
+      "w10155",
+      "w778"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w10155",
+     "in_pass2": false
+    },
+    {
+     "line": 80,
+     "kind": "surroundings",
+     "words": "viewing portal",
+     "occ": [
+      "w408",
+      "w2280occ2"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w408",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "appearance",
+     "words": "currents reorganizing themselves into patterns that defied three-dimensional geometry",
+     "occ": [
+      "w93occ7",
+      "w6209",
+      "w705occ2",
+      "w65occ14",
+      "w97occ4",
+      "w60occ51",
+      "w5763occ2",
+      "w696occ8",
+      "p189occ25",
+      "w95occ3",
+      "w34"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w93occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "Streams flowed upward, downward, and through dimensions that had no names",
+     "occ": [
+      "w16817",
+      "w31occ3",
+      "w1135",
+      "p26occ106",
+      "w1004",
+      "p26occ107",
+      "w24occ35",
+      "w35occ15",
+      "w250occ3",
+      "w60occ53",
+      "w98occ16",
+      "w828occ4",
+      "w3016occ2"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w16817",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 1010,
+    "generated_tokens": 95,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\n46 | surroundings | chaos within him\n56 | surroundings | effortless grace\n80 | surroundings | viewing portal\n136 | appearance | currents reorganizing themselves into patterns that defied three-dimensional geometry\n136 | surroundings | Streams flowed upward, downward, and through dimensions that had no names"
+  },
+  {
+   "key": "temporal web",
+   "variants": [
+    {
+     "surface": "The Temporal Web",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w10occ28"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w6535occ4",
+     "occs": [
+      "w6535occ4",
+      "w18370"
+     ],
+     "line": 148,
+     "text": "Temporal Web",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     148,
+     148
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Temporal Web",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    148
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 653,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | The Temporal Web"
+  },
+  {
+   "key": "portal's depths",
+   "variants": [
+    {
+     "surface": "the portal's depths",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ147"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2280occ9",
+     "occs": [
+      "w2280occ9",
+      "p117occ29",
+      "w1088occ2"
+     ],
+     "line": 172,
+     "text": "portal's depths",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     172,
+     172
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the portal's depths",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    172
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 172,
+     "kind": "place",
+     "words": "the portal's depths",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 635,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n172 | place | the portal's depths"
+  },
+  {
+   "key": "earthen depths",
+   "variants": [
+    {
+     "surface": "the earthen depths",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ161"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w4857occ2",
+     "occs": [
+      "w4857occ2",
+      "w1088occ3"
+     ],
+     "line": 188,
+     "text": "earthen depths",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the earthen depths",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 188,
+     "words": "bark-smooth skin pulsing with the slow patience of growing things",
+     "ref": "lessons_of_inheritance/flow_between_moments#w1395",
+     "place": "the earthen depths",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "stability and endurance",
+     "ref": "lessons_of_inheritance/flow_between_moments#w2646occ3",
+     "place": "the earthen depths",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "roots that could split mountains and bridges that could span chasms",
+     "ref": "lessons_of_inheritance/flow_between_moments#w7780",
+     "place": "the earthen depths",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 188,
+     "kind": "appearance",
+     "words": "bark-smooth skin pulsing with the slow patience of growing things",
+     "occ": [
+      "w1395",
+      "p189occ34",
+      "w2732",
+      "w1045occ2",
+      "w2803occ3",
+      "w88occ38",
+      "w20occ162",
+      "w473",
+      "w474",
+      "w38occ65",
+      "w1032occ8",
+      "w1112occ4"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w1395",
+     "in_pass2": true
+    },
+    {
+     "line": 188,
+     "kind": "function",
+     "words": "stability and endurance",
+     "occ": [
+      "w2646occ3",
+      "w24occ48",
+      "w6191"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w2646occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 188,
+     "kind": "function",
+     "words": "roots that could split mountains and bridges that could span chasms",
+     "occ": [
+      "w7780",
+      "w60occ66",
+      "w78occ18",
+      "w7115",
+      "w2184",
+      "w24occ49",
+      "w1611",
+      "w60occ67",
+      "w78occ19",
+      "w1544",
+      "w9695"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w7780",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n188 | appearance | bark-smooth skin pulsing with the slow patience of growing things\n188 | function | stability and endurance\n188 | function | roots that could split mountains and bridges that could span chasms"
+  },
+  {
+   "key": "bridges",
+   "variants": [
+    {
+     "surface": "bridges",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w1611"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1611",
+     "occs": [
+      "w1611"
+     ],
+     "line": 188,
+     "text": "bridges",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "bridges",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 188,
+     "kind": "other",
+     "words": "bridges that could span chasms",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 641,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\n188 | other | bridges that could span chasms"
+  },
+  {
+   "key": "chasms",
+   "variants": [
+    {
+     "surface": "chasms",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w9695"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w9695",
+     "occs": [
+      "w9695"
+     ],
+     "line": 188,
+     "text": "chasms",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "chasms",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 188,
+     "words": "chasms",
+     "ref": "lessons_of_inheritance/flow_between_moments#w9695",
+     "place": "chasms",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 188,
+     "kind": "figurative",
+     "words": "span chasms",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n188 | figurative | span chasms"
+  },
+  {
+   "key": "underground passages",
+   "variants": [
+    {
+     "surface": "underground passages",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w2146occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2146occ2",
+     "occs": [
+      "w2146occ2",
+      "w2737"
+     ],
+     "line": 196,
+     "text": "underground passages",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     196,
+     196
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground passages",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    196
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 196,
+     "words": "underground passages that pulsed with the slow heartbeat of the living earth",
+     "ref": "lessons_of_inheritance/flow_between_moments#w2146occ2",
+     "place": "underground passages",
+     "verdict": "yes"
+    },
+    {
+     "line": 196,
+     "words": "the vast network of life that connected every growing thing",
+     "ref": "lessons_of_inheritance/flow_between_moments#w20occ169",
+     "place": "underground passages",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [
+    "underground passages that pulsed with the slow heartbeat of the living earth"
+   ],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 698,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nunderground passages that pulsed with the slow heartbeat of the living earth"
+  },
+  {
+   "key": "crystalline space",
+   "variants": [
+    {
+     "surface": "the crystalline space",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w20occ185"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ5",
+     "occs": [
+      "w36occ5",
+      "w190occ4"
+     ],
+     "line": 38,
+     "text": "crystalline space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ6",
+     "occs": [
+      "w36occ6",
+      "w190occ5"
+     ],
+     "line": 44,
+     "text": "crystalline space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ7",
+     "occs": [
+      "w36occ7",
+      "w190occ15"
+     ],
+     "line": 212,
+     "text": "crystalline space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     212,
+     212
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the crystalline space",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38,
+    44,
+    212
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "appearance",
+     "words": "sterile crystalline space",
+     "occ": [
+      "w4494",
+      "w36occ5",
+      "w190occ4"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w4494",
+     "in_pass2": false
+    },
+    {
+     "line": 44,
+     "kind": "appearance",
+     "words": "vast ocean",
+     "occ": [
+      "w2181occ2",
+      "w1255occ3"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w2181occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 212,
+     "kind": "spatial",
+     "words": "crystalline space between moments",
+     "occ": [
+      "w36occ7",
+      "w190occ15",
+      "w22occ18",
+      "w1488occ9"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w36occ7",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 906,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\n38 | appearance | sterile crystalline space\n44 | appearance | vast ocean\n212 | spatial | crystalline space between moments"
+  },
+  {
+   "key": "root systems",
+   "variants": [
+    {
+     "surface": "root systems",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w2648occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w18363",
+     "occs": [
+      "w18363",
+      "w2649"
+     ],
+     "line": 80,
+     "text": "Root systems",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w2648occ4",
+     "occs": [
+      "w2648occ4",
+      "w2649occ2"
+     ],
+     "line": 214,
+     "text": "root systems",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     80,
+     80
+    ],
+    [
+     214,
+     214
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "root systems",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    80,
+    214
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 214,
+     "words": "networks of consciousness that existed far beyond human understanding",
+     "ref": "lessons_of_inheritance/flow_between_moments#w37",
+     "place": "root systems",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 80,
+     "kind": "function",
+     "words": "Root systems that spread across continents, connecting all growing things",
+     "occ": [
+      "w18363",
+      "w2649",
+      "w60occ32",
+      "w440",
+      "w84occ3",
+      "w568",
+      "p106occ18",
+      "w5092",
+      "w148occ8",
+      "w1032occ2",
+      "w1112occ3"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w18363",
+     "in_pass2": false
+    },
+    {
+     "line": 214,
+     "kind": "function",
+     "words": "root systems that spanned continents",
+     "occ": [
+      "w2648occ4",
+      "w2649occ2",
+      "w60occ83",
+      "w2816occ2",
+      "w568occ2"
+     ],
+     "ref": "lessons_of_inheritance/flow_between_moments#w2648occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 776,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\n80 | function | Root systems that spread across continents, connecting all growing things\n214 | function | root systems that spanned continents"
+  },
+  {
+   "key": "end of chapter 072-flow between moments",
+   "variants": [
+    {
+     "surface": "end of chapter 072-flow between moments",
+     "types": [
+      "ambiguous"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/flow_between_moments#w1091"
+    }
+   ],
+   "types": [
+    "ambiguous"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/flow_between_moments#w1091",
+     "occs": [
+      "w1091",
+      "w38occ85",
+      "w1092occ2",
+      "w18350occ2",
+      "p189occ36",
+      "w287occ24",
+      "w22occ20",
+      "w1488occ10"
+     ],
+     "line": 227,
+     "text": "end of chapter 072-flow between moments",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     222,
+     227
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "end of chapter 072-flow between moments",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    222,
+    223,
+    224,
+    225,
+    227
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 667,
+    "generated_tokens": 5,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other"
+  }
+ ],
+ "counts": {
+  "subjects": 39,
+  "read": 33,
+  "occurrences": 146,
+  "pass1_model": 50,
+  "pass1_text match": 75,
+  "pass1_missing": 21,
+  "usage": {
+   "place": 69,
+   "figurative": 20,
+   "adjective": 0,
+   "other": 1,
+   "unclear": 0,
+   "null": 56
+  },
+  "type_conflicts": 3,
+  "pass2_judged": {
+   "yes": 26,
+   "no": 60,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 12,
+   "surroundings": 55,
+   "spatial": 1,
+   "former_state": 1,
+   "function": 14,
+   "guardian": 0,
+   "inhabitant": 1,
+   "rule": 2,
+   "alias": 0
+  },
+  "missed_descriptions": 31,
+  "unverified": 17,
+  "unparsed": 1,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 59.3
+ },
+ "seconds_this_run": 59.5
+}

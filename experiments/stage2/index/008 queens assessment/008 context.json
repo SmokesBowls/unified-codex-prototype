@@ -1,0 +1,4486 @@
+{
+ "chapter": "age_of_servitude/queens_assessment",
+ "chapter_number": "008",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "d84bad8c5116",
+  "descriptions_sha": "c2275a0507d4"
+ },
+ "source": {
+  "path": "book_02_age_of_servitude/008_queens_assessment.md",
+  "sha256": "44a5a76828486f7a5bb77cc5c38da579faf7c10ecddedadac0f5bf5095ceeb08"
+ },
+ "subjects": [
+  {
+   "key": "northern nexus site",
+   "variants": [
+    {
+     "surface": "Northern Nexus Site",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Northern Nexus Site",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "tidecaller mountain clearing",
+   "variants": [
+    {
+     "surface": "Tidecaller Mountain clearing",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Tidecaller Mountain clearing",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "clearing",
+   "variants": [
+    {
+     "surface": "clearing",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w2539"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w2539",
+     "occs": [
+      "w2539"
+     ],
+     "line": 51,
+     "text": "clearing",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     51,
+     51
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "clearing",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    51,
+    53
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 51,
+     "words": "between the construction site and the mountain caves",
+     "ref": "age_of_servitude/queens_assessment#w22",
+     "place": "clearing",
+     "verdict": "yes"
+    },
+    {
+     "line": 51,
+     "words": "the construction site",
+     "ref": "age_of_servitude/queens_assessment#w20occ19",
+     "place": "clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 51,
+     "words": "the mountain caves",
+     "ref": "age_of_servitude/queens_assessment#w20occ20",
+     "place": "clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 51,
+     "words": "Reptilian guards",
+     "ref": "age_of_servitude/queens_assessment#w3095occ3",
+     "place": "clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 51,
+     "words": "Igigi workers",
+     "ref": "age_of_servitude/queens_assessment#w3093occ3",
+     "place": "clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 53,
+     "words": "forty feet of living jade-colored stone",
+     "ref": "age_of_servitude/queens_assessment#w467",
+     "place": "clearing",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 51,
+     "kind": "surroundings",
+     "words": "between the construction site and the mountain caves",
+     "occ": [
+      "w22",
+      "w20occ19",
+      "w2668occ3",
+      "w1260occ2",
+      "w24occ6",
+      "w20occ20",
+      "w717occ4",
+      "w548occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w22",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 789,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n51 | surroundings | between the construction site and the mountain caves"
+  },
+  {
+   "key": "needle",
+   "variants": [
+    {
+     "surface": "Needle",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/queens_assessment#w3448occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w3448",
+     "occs": [
+      "w3448"
+     ],
+     "line": 33,
+     "text": "Needle",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w3448occ2",
+     "occs": [
+      "w3448occ2"
+     ],
+     "line": 227,
+     "text": "Needle",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     33,
+     33
+    ],
+    [
+     227,
+     227
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Needle",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    33,
+    227
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 227,
+     "words": "late afternoon light",
+     "ref": "age_of_servitude/queens_assessment#w4077",
+     "place": "Needle",
+     "verdict": "no"
+    },
+    {
+     "line": 227,
+     "words": "Needle's foundation",
+     "ref": "age_of_servitude/queens_assessment#w3448occ2",
+     "place": "Needle",
+     "verdict": "yes"
+    },
+    {
+     "line": 227,
+     "words": "stone",
+     "ref": "age_of_servitude/queens_assessment#w340occ6",
+     "place": "Needle",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 33,
+     "kind": "appearance",
+     "words": "a crystalline tower",
+     "occ": [
+      "w27occ2",
+      "w36",
+      "w3501"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w27occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 33,
+     "kind": "surroundings",
+     "words": "mountain bedrock",
+     "occ": [
+      "w717occ2",
+      "w350occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 33,
+     "kind": "appearance",
+     "words": "geometric patterns",
+     "occ": [
+      "w1175",
+      "w97"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1175",
+     "in_pass2": false
+    },
+    {
+     "line": 33,
+     "kind": "function",
+     "words": "vrill-channeling systems",
+     "occ": [
+      "w92occ2",
+      "p189occ5",
+      "w3837",
+      "w2649occ3"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w92occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 33,
+     "kind": "inhabitant",
+     "words": "Reptilian guards",
+     "occ": [
+      "w3095occ2",
+      "w3476"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3095occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 33,
+     "kind": "inhabitant",
+     "words": "Igigi workers",
+     "occ": [
+      "w3093occ2",
+      "w3305"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3093occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 227,
+     "kind": "surroundings",
+     "words": "late afternoon light",
+     "occ": [
+      "w4077",
+      "w1738",
+      "w1136"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w4077",
+     "in_pass2": true
+    },
+    {
+     "line": 227,
+     "kind": "function",
+     "words": "foundation",
+     "occ": [
+      "w1992"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1992",
+     "in_pass2": true
+    },
+    {
+     "line": 227,
+     "kind": "appearance",
+     "words": "stone",
+     "occ": [
+      "w340occ6"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w340occ6",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 760,
+    "generated_tokens": 110,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\nf3 | no\n33 | appearance | a crystalline tower\n33 | surroundings | mountain bedrock\n33 | appearance | geometric patterns\n33 | function | vrill-channeling systems\n33 | inhabitant | Reptilian guards\n33 | inhabitant | Igigi workers\n227 | surroundings | late afternoon light\n227 | function | foundation\n227 | appearance | stone"
+  },
+  {
+   "key": "atmosphere",
+   "variants": [
+    {
+     "surface": "atmosphere",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w1244"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w1244",
+     "occs": [
+      "w1244"
+     ],
+     "line": 17,
+     "text": "atmosphere",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1244occ2",
+     "occs": [
+      "w1244occ2"
+     ],
+     "line": 21,
+     "text": "atmosphere",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ],
+    [
+     21,
+     21
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mountain",
+   "variants": [
+    {
+     "surface": "mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w717"
+    },
+    {
+     "surface": "the mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w20occ52"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w717",
+     "occs": [
+      "w717"
+     ],
+     "line": 17,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ2",
+     "occs": [
+      "w717occ2"
+     ],
+     "line": 33,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ3",
+     "occs": [
+      "w717occ3"
+     ],
+     "line": 35,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ4",
+     "occs": [
+      "w717occ4"
+     ],
+     "line": 51,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ5",
+     "occs": [
+      "w717occ5"
+     ],
+     "line": 99,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ6",
+     "occs": [
+      "w717occ6"
+     ],
+     "line": 109,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ7",
+     "occs": [
+      "w717occ7"
+     ],
+     "line": 117,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ8",
+     "occs": [
+      "w717occ8"
+     ],
+     "line": 131,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ9",
+     "occs": [
+      "w717occ9"
+     ],
+     "line": 168,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ10",
+     "occs": [
+      "w717occ10"
+     ],
+     "line": 168,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ11",
+     "occs": [
+      "w717occ11"
+     ],
+     "line": 190,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     35,
+     35
+    ],
+    [
+     51,
+     51
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     117,
+     117
+    ],
+    [
+     131,
+     131
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     190,
+     190
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain",
+     "status": "described",
+     "facts": 11
+    },
+    {
+     "surface": "the mountain",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    17,
+    33,
+    35,
+    51,
+    99,
+    109,
+    115,
+    117,
+    131,
+    168,
+    190
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 17,
+     "words": "atmosphere",
+     "ref": "age_of_servitude/queens_assessment#w1244",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 17,
+     "words": "bedrock",
+     "ref": "age_of_servitude/queens_assessment#w350",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "mountain-climbers",
+     "ref": "age_of_servitude/queens_assessment#w717occ6",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 115,
+     "words": "moisture",
+     "ref": "age_of_servitude/queens_assessment#w3950",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 115,
+     "words": "cool temperatures",
+     "ref": "age_of_servitude/queens_assessment#w2144",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 115,
+     "words": "deep water",
+     "ref": "age_of_servitude/queens_assessment#w494occ2",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 115,
+     "words": "heat",
+     "ref": "age_of_servitude/queens_assessment#w536",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 115,
+     "words": "aridity",
+     "ref": "age_of_servitude/queens_assessment#w3952",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 115,
+     "words": "vegetation",
+     "ref": "age_of_servitude/queens_assessment#w433occ2",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 115,
+     "words": "rainfall",
+     "ref": "age_of_servitude/queens_assessment#w3953",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 117,
+     "words": "mountain ones",
+     "ref": "age_of_servitude/queens_assessment#w717occ7",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 131,
+     "words": "jade-green Giant",
+     "ref": "age_of_servitude/queens_assessment#w1384occ4",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 131,
+     "words": "where the jade-green Giant had retreated",
+     "ref": "age_of_servitude/queens_assessment#w29occ2",
+     "place": "the mountain",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 17,
+     "kind": "figurative",
+     "words": "mountain settling into bedrock",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 33,
+     "kind": "place",
+     "words": "mountain bedrock",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 35,
+     "kind": "place",
+     "words": "mountain caves",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 51,
+     "kind": "place",
+     "words": "mountain caves",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 99,
+     "kind": "place",
+     "words": "mountain caves",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "adjective",
+     "words": "mountain-climbers",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 117,
+     "kind": "adjective",
+     "words": "mountain ones",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 131,
+     "kind": "place",
+     "words": "the mountain",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 168,
+     "kind": "place",
+     "words": "mountain territories",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 168,
+     "kind": "place",
+     "words": "mountain Giant habitat",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 190,
+     "kind": "place",
+     "words": "mountain site",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.6,
+    "truncated": false,
+    "prompt_tokens": 1776,
+    "generated_tokens": 229,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | place\no4 | place\no5 | place\no6 | adjective\no7 | adjective\no8 | place\no9 | place\no10 | place\no11 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\n17 | figurative | mountain settling into bedrock\n33 | place | mountain bedrock\n35 | place | mountain caves\n51 | place | mountain caves\n99 | place | mountain caves\n109 | adjective | mountain-climbers\n117 | adjective | mountain ones\n131 | place | the mountain\n168 | place | mountain territories\n168 | place | mountain Giant habitat\n190 | place | mountain site"
+  },
+  {
+   "key": "vessel",
+   "variants": [
+    {
+     "surface": "The vessel",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w10occ24"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w2960",
+     "occs": [
+      "w2960"
+     ],
+     "line": 17,
+     "text": "vessel",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w2960occ2",
+     "occs": [
+      "w2960occ2"
+     ],
+     "line": 21,
+     "text": "vessel",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w2960occ3",
+     "occs": [
+      "w2960occ3"
+     ],
+     "line": 125,
+     "text": "vessel",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w2960occ4",
+     "occs": [
+      "w2960occ4"
+     ],
+     "line": 131,
+     "text": "vessel",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w2960occ5",
+     "occs": [
+      "w2960occ5"
+     ],
+     "line": 133,
+     "text": "vessel",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     131,
+     131
+    ],
+    [
+     133,
+     133
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The vessel",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    17,
+    21,
+    125,
+    131,
+    133
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 133,
+     "words": "lifted toward orbital position",
+     "ref": "age_of_servitude/queens_assessment#w2259",
+     "place": "The vessel",
+     "verdict": "yes"
+    },
+    {
+     "line": 133,
+     "words": "vessel",
+     "ref": "age_of_servitude/queens_assessment#w2960occ5",
+     "place": "The vessel",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 17,
+     "kind": "surroundings",
+     "words": "atmosphere",
+     "occ": [
+      "w1244"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1244",
+     "in_pass2": false
+    },
+    {
+     "line": 21,
+     "kind": "surroundings",
+     "words": "Earth's atmosphere",
+     "occ": [
+      "w116",
+      "p117occ3",
+      "w1244occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w116",
+     "in_pass2": false
+    },
+    {
+     "line": 125,
+     "kind": "surroundings",
+     "words": "construction",
+     "occ": [
+      "w2668occ8"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w2668occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 131,
+     "kind": "surroundings",
+     "words": "entrance",
+     "occ": [
+      "w3573"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3573",
+     "in_pass2": false
+    },
+    {
+     "line": 133,
+     "kind": "function",
+     "words": "carrying the Queen",
+     "occ": [
+      "w163occ6",
+      "w20occ57",
+      "w2978occ6"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w163occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 133,
+     "kind": "function",
+     "words": "conceived a genocide",
+     "occ": [
+      "w3999",
+      "w27occ13",
+      "w4000"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3999",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 997,
+    "generated_tokens": 87,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | yes\nf2 | yes\n17 | surroundings | atmosphere\n21 | surroundings | Earth's atmosphere\n125 | surroundings | construction\n131 | surroundings | entrance\n133 | function | carrying the Queen\n133 | function | conceived a genocide"
+  },
+  {
+   "key": "ground",
+   "variants": [
+    {
+     "surface": "ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w196"
+    },
+    {
+     "surface": "the ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w20occ58"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w196",
+     "occs": [
+      "w196"
+     ],
+     "line": 21,
+     "text": "ground",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w196occ2",
+     "occs": [
+      "w196occ2"
+     ],
+     "line": 135,
+     "text": "ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     21,
+     21
+    ],
+    [
+     135,
+     135
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ground",
+     "status": "described",
+     "facts": 5
+    },
+    {
+     "surface": "the ground",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    21,
+    23,
+    135
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 21,
+     "words": "terrain",
+     "ref": "age_of_servitude/queens_assessment#w3128",
+     "place": "ground",
+     "verdict": "no"
+    },
+    {
+     "line": 21,
+     "words": "hull",
+     "ref": "age_of_servitude/queens_assessment#w3818",
+     "place": "ground",
+     "verdict": "no"
+    },
+    {
+     "line": 21,
+     "words": "Earth's atmosphere",
+     "ref": "age_of_servitude/queens_assessment#w116",
+     "place": "ground",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "vegetation decomposition",
+     "ref": "age_of_servitude/queens_assessment#w433",
+     "place": "ground",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "water evaporation",
+     "ref": "age_of_servitude/queens_assessment#w571",
+     "place": "ground",
+     "verdict": "no"
+    },
+    {
+     "line": 135,
+     "words": "the ground below",
+     "ref": "age_of_servitude/queens_assessment#w20occ58",
+     "place": "the ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 135,
+     "words": "the Giants continued their resistance",
+     "ref": "age_of_servitude/queens_assessment#w20occ59",
+     "place": "the ground",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 21,
+     "kind": "surroundings",
+     "words": "Earth's atmosphere",
+     "occ": [
+      "w116",
+      "p117occ3",
+      "w1244occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w116",
+     "in_pass2": true
+    },
+    {
+     "line": 23,
+     "kind": "surroundings",
+     "words": "vegetation decomposition, mineral erosion, water evaporation",
+     "occ": [
+      "w433",
+      "w3825",
+      "p26occ7",
+      "w436",
+      "w2185",
+      "p26occ8",
+      "w571",
+      "w3826"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w433",
+     "in_pass2": true
+    },
+    {
+     "line": 135,
+     "kind": "surroundings",
+     "words": "the Giants continued their resistance",
+     "occ": [
+      "w20occ59",
+      "w1378occ8",
+      "w659occ2",
+      "w48occ13",
+      "w1246occ7"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w20occ59",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 819,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | yes\nf7 | no\n21 | surroundings | Earth's atmosphere\n23 | surroundings | vegetation decomposition, mineral erosion, water evaporation\n135 | surroundings | the Giants continued their resistance"
+  },
+  {
+   "key": "earth's atmosphere",
+   "variants": [
+    {
+     "surface": "Earth's atmosphere",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/queens_assessment#w116"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w116",
+     "occs": [
+      "w116",
+      "p117occ3",
+      "w1244occ2"
+     ],
+     "line": 21,
+     "text": "Earth's atmosphere",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     21,
+     21
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "needle construction site",
+   "variants": [
+    {
+     "surface": "Needle construction site",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/queens_assessment#w3448"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w3448",
+     "occs": [
+      "w3448",
+      "w2668occ2",
+      "w1260"
+     ],
+     "line": 33,
+     "text": "Needle construction site",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     33,
+     33
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Needle construction site",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    33,
+    35
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 33,
+     "words": "crystalline tower",
+     "ref": "age_of_servitude/queens_assessment#w36",
+     "place": "Needle construction site",
+     "verdict": "yes"
+    },
+    {
+     "line": 33,
+     "words": "rising perhaps a hundred twenty feet",
+     "ref": "age_of_servitude/queens_assessment#w1124",
+     "place": "Needle construction site",
+     "verdict": "yes"
+    },
+    {
+     "line": 33,
+     "words": "mountain bedrock",
+     "ref": "age_of_servitude/queens_assessment#w717occ2",
+     "place": "Needle construction site",
+     "verdict": "yes"
+    },
+    {
+     "line": 33,
+     "words": "geometric patterns incomplete",
+     "ref": "age_of_servitude/queens_assessment#w1175",
+     "place": "Needle construction site",
+     "verdict": "yes"
+    },
+    {
+     "line": 33,
+     "words": "vrill-channeling systems",
+     "ref": "age_of_servitude/queens_assessment#w92occ2",
+     "place": "Needle construction site",
+     "verdict": "yes"
+    },
+    {
+     "line": 33,
+     "words": "Reptilian guards maintained defensive positions",
+     "ref": "age_of_servitude/queens_assessment#w3095occ2",
+     "place": "Needle construction site",
+     "verdict": "no"
+    },
+    {
+     "line": 33,
+     "words": "excavation zones",
+     "ref": "age_of_servitude/queens_assessment#w3551",
+     "place": "Needle construction site",
+     "verdict": "yes"
+    },
+    {
+     "line": 33,
+     "words": "Igigi workers manipulated stone",
+     "ref": "age_of_servitude/queens_assessment#w3093occ2",
+     "place": "Needle construction site",
+     "verdict": "no"
+    },
+    {
+     "line": 35,
+     "words": "ancient forests",
+     "ref": "age_of_servitude/queens_assessment#w821",
+     "place": "Needle construction site",
+     "verdict": "no"
+    },
+    {
+     "line": 35,
+     "words": "mountain caves",
+     "ref": "age_of_servitude/queens_assessment#w717occ3",
+     "place": "Needle construction site",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 33,
+     "kind": "appearance",
+     "words": "a crystalline tower rising perhaps a hundred twenty feet from mountain bedrock",
+     "occ": [
+      "w27occ2",
+      "w36",
+      "w3501",
+      "w1124",
+      "w839",
+      "w27occ3",
+      "w297",
+      "w465",
+      "w342",
+      "w63",
+      "w717occ2",
+      "w350occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w27occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 33,
+     "kind": "surroundings",
+     "words": "its geometric patterns incomplete, its vrill-channeling systems operating at suboptimal capacity",
+     "occ": [
+      "w265occ2",
+      "w1175",
+      "w97",
+      "w3836",
+      "p26occ15",
+      "w265occ3",
+      "w92occ2",
+      "p189occ5",
+      "w3837",
+      "w2649occ3",
+      "w3838",
+      "w220",
+      "w3518",
+      "w995"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w265occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 33,
+     "kind": "guardian",
+     "words": "Reptilian guards maintained defensive positions",
+     "occ": [
+      "w3095occ2",
+      "w3476",
+      "w47",
+      "w2081",
+      "w2082"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3095occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 33,
+     "kind": "inhabitant",
+     "words": "Igigi workers manipulated stone",
+     "occ": [
+      "w3093occ2",
+      "w3305",
+      "w1953",
+      "w340occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3093occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 33,
+     "kind": "function",
+     "words": "excavation zones",
+     "occ": [
+      "w3551",
+      "w3507"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3551",
+     "in_pass2": true
+    },
+    {
+     "line": 35,
+     "kind": "surroundings",
+     "words": "ancient forests and mountain caves",
+     "occ": [
+      "w821",
+      "w2401",
+      "w24occ4",
+      "w717occ3",
+      "w548"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w821",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 802,
+    "generated_tokens": 143,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | no\nf7 | yes\nf8 | no\nf9 | no\nf10 | no\n33 | appearance | a crystalline tower rising perhaps a hundred twenty feet from mountain bedrock\n33 | surroundings | its geometric patterns incomplete, its vrill-channeling systems operating at suboptimal capacity\n33 | guardian | Reptilian guards maintained defensive positions\n33 | inhabitant | Igigi workers manipulated stone\n33 | function | excavation zones\n35 | surroundings | ancient forests and mountain caves"
+  },
+  {
+   "key": "crystalline tower",
+   "variants": [
+    {
+     "surface": "crystalline tower",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w36"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w36",
+     "occs": [
+      "w36",
+      "w3501"
+     ],
+     "line": 33,
+     "text": "crystalline tower",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     33,
+     33
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "crystalline tower",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    33,
+    35
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 33,
+     "words": "rising perhaps a hundred twenty feet",
+     "ref": "age_of_servitude/queens_assessment#w1124",
+     "place": "crystalline tower",
+     "verdict": "yes"
+    },
+    {
+     "line": 33,
+     "words": "crystalline",
+     "ref": "age_of_servitude/queens_assessment#w36",
+     "place": "crystalline tower",
+     "verdict": "yes"
+    },
+    {
+     "line": 33,
+     "words": "geometric patterns incomplete",
+     "ref": "age_of_servitude/queens_assessment#w1175",
+     "place": "crystalline tower",
+     "verdict": "yes"
+    },
+    {
+     "line": 33,
+     "words": "vrill-channeling systems",
+     "ref": "age_of_servitude/queens_assessment#w92occ2",
+     "place": "crystalline tower",
+     "verdict": "yes"
+    },
+    {
+     "line": 33,
+     "words": "mountain bedrock",
+     "ref": "age_of_servitude/queens_assessment#w717occ2",
+     "place": "crystalline tower",
+     "verdict": "yes"
+    },
+    {
+     "line": 35,
+     "words": "ancient forests",
+     "ref": "age_of_servitude/queens_assessment#w821",
+     "place": "crystalline tower",
+     "verdict": "no"
+    },
+    {
+     "line": 35,
+     "words": "mountain caves",
+     "ref": "age_of_servitude/queens_assessment#w717occ3",
+     "place": "crystalline tower",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 33,
+     "kind": "appearance",
+     "words": "a crystalline tower rising perhaps a hundred twenty feet from mountain bedrock, its geometric patterns incomplete, its vrill-channeling systems operating at suboptimal capacity",
+     "occ": [
+      "w27occ2",
+      "w36",
+      "w3501",
+      "w1124",
+      "w839",
+      "w27occ3",
+      "w297",
+      "w465",
+      "w342",
+      "w63",
+      "w717occ2",
+      "w350occ2",
+      "p26occ14",
+      "w265occ2",
+      "w1175",
+      "w97",
+      "w3836",
+      "p26occ15",
+      "w265occ3",
+      "w92occ2",
+      "p189occ5",
+      "w3837",
+      "w2649occ3",
+      "w3838",
+      "w220",
+      "w3518",
+      "w995"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w27occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 33,
+     "kind": "surroundings",
+     "words": "Reptilian guards maintained defensive positions. In the excavation zones, Igigi workers manipulated stone through consciousness-touch that looked crude compared to what Eduhauana knew these sites required.",
+     "occ": [
+      "w3095occ2",
+      "w3476",
+      "w47",
+      "w2081",
+      "w2082",
+      "p7occ17",
+      "w379",
+      "w20occ9",
+      "w3551",
+      "w3507",
+      "p26occ17",
+      "w3093occ2",
+      "w3305",
+      "w1953",
+      "w340occ2",
+      "w35occ2",
+      "w30occ3",
+      "p189occ6",
+      "w597",
+      "w60occ2",
+      "w1132",
+      "w614",
+      "w1433",
+      "w71occ4",
+      "w205",
+      "w2979occ4",
+      "w2776",
+      "w511",
+      "w1359occ2",
+      "w376",
+      "p7occ18"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3095occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 35,
+     "kind": "surroundings",
+     "words": "And beyond the perimeter, watching from the shadows of ancient forests and mountain caves, the indigenous biologicals gathered.",
+     "occ": [
+      "w658",
+      "w378",
+      "w20occ10",
+      "w3536occ2",
+      "p26occ18",
+      "w1453",
+      "w63occ2",
+      "w20occ11",
+      "w2068",
+      "w38occ3",
+      "w821",
+      "w2401",
+      "w24occ4",
+      "w717occ3",
+      "w548",
+      "p26occ19",
+      "w20occ12",
+      "w3065",
+      "w3099",
+      "w866",
+      "p7occ19"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w658",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 767,
+    "generated_tokens": 148,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | no\nf7 | no\n33 | appearance | a crystalline tower rising perhaps a hundred twenty feet from mountain bedrock, its geometric patterns incomplete, its vrill-channeling systems operating at suboptimal capacity\n33 | surroundings | Reptilian guards maintained defensive positions. In the excavation zones, Igigi workers manipulated stone through consciousness-touch that looked crude compared to what Eduhauana knew these sites required.\n35 | surroundings | And beyond the perimeter, watching from the shadows of ancient forests and mountain caves, the indigenous biologicals gathered."
+  },
+  {
+   "key": "mountain bedrock",
+   "variants": [
+    {
+     "surface": "mountain bedrock",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w717occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ2",
+     "occs": [
+      "w717occ2",
+      "w350occ2"
+     ],
+     "line": 33,
+     "text": "mountain bedrock",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     33,
+     33
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain bedrock",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    33,
+    35
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 33,
+     "words": "Needle construction site",
+     "ref": "age_of_servitude/queens_assessment#w3448",
+     "place": "mountain bedrock",
+     "verdict": "no"
+    },
+    {
+     "line": 33,
+     "words": "crystalline tower",
+     "ref": "age_of_servitude/queens_assessment#w36",
+     "place": "mountain bedrock",
+     "verdict": "no"
+    },
+    {
+     "line": 33,
+     "words": "rising perhaps a hundred twenty feet",
+     "ref": "age_of_servitude/queens_assessment#w1124",
+     "place": "mountain bedrock",
+     "verdict": "no"
+    },
+    {
+     "line": 33,
+     "words": "mountain bedrock",
+     "ref": "age_of_servitude/queens_assessment#w717occ2",
+     "place": "mountain bedrock",
+     "verdict": "yes"
+    },
+    {
+     "line": 33,
+     "words": "geometric patterns incomplete",
+     "ref": "age_of_servitude/queens_assessment#w1175",
+     "place": "mountain bedrock",
+     "verdict": "no"
+    },
+    {
+     "line": 33,
+     "words": "vrill-channeling systems",
+     "ref": "age_of_servitude/queens_assessment#w92occ2",
+     "place": "mountain bedrock",
+     "verdict": "no"
+    },
+    {
+     "line": 35,
+     "words": "ancient forests",
+     "ref": "age_of_servitude/queens_assessment#w821",
+     "place": "mountain bedrock",
+     "verdict": "no"
+    },
+    {
+     "line": 35,
+     "words": "mountain caves",
+     "ref": "age_of_servitude/queens_assessment#w717occ3",
+     "place": "mountain bedrock",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 33,
+     "kind": "surroundings",
+     "words": "a crystalline tower rising perhaps a hundred twenty feet from mountain bedrock",
+     "occ": [
+      "w27occ2",
+      "w36",
+      "w3501",
+      "w1124",
+      "w839",
+      "w27occ3",
+      "w297",
+      "w465",
+      "w342",
+      "w63",
+      "w717occ2",
+      "w350occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w27occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 784,
+    "generated_tokens": 65,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n33 | surroundings | a crystalline tower rising perhaps a hundred twenty feet from mountain bedrock"
+  },
+  {
+   "key": "ancient forests",
+   "variants": [
+    {
+     "surface": "ancient forests",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w821"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w821",
+     "occs": [
+      "w821",
+      "w2401"
+     ],
+     "line": 35,
+     "text": "ancient forests",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     35,
+     35
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mountain caves",
+   "variants": [
+    {
+     "surface": "mountain caves",
+     "types": [
+      "structure",
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w717occ3"
+    }
+   ],
+   "types": [
+    "structure",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ3",
+     "occs": [
+      "w717occ3",
+      "w548"
+     ],
+     "line": 35,
+     "text": "mountain caves",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ4",
+     "occs": [
+      "w717occ4",
+      "w548occ2"
+     ],
+     "line": 51,
+     "text": "mountain caves",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ5",
+     "occs": [
+      "w717occ5",
+      "w548occ3"
+     ],
+     "line": 99,
+     "text": "mountain caves",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     35,
+     35
+    ],
+    [
+     51,
+     51
+    ],
+    [
+     99,
+     99
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain caves",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    35,
+    51,
+    99
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 35,
+     "words": "ancient forests",
+     "ref": "age_of_servitude/queens_assessment#w821",
+     "place": "mountain caves",
+     "verdict": "no"
+    },
+    {
+     "line": 35,
+     "words": "mountain caves",
+     "ref": "age_of_servitude/queens_assessment#w717occ3",
+     "place": "mountain caves",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "mountain caves",
+     "ref": "age_of_servitude/queens_assessment#w717occ5",
+     "place": "mountain caves",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 35,
+     "kind": "surroundings",
+     "words": "shadows of ancient forests and mountain caves",
+     "occ": [
+      "w2068",
+      "w38occ3",
+      "w821",
+      "w2401",
+      "w24occ4",
+      "w717occ3",
+      "w548"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w2068",
+     "in_pass2": true
+    },
+    {
+     "line": 51,
+     "kind": "surroundings",
+     "words": "clearing between the construction site and the mountain caves",
+     "occ": [
+      "w2539",
+      "w22",
+      "w20occ19",
+      "w2668occ3",
+      "w1260occ2",
+      "w24occ6",
+      "w20occ20",
+      "w717occ4",
+      "w548occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w2539",
+     "in_pass2": false
+    },
+    {
+     "line": 51,
+     "kind": "inhabitant",
+     "words": "where the jade-green Giants made their home",
+     "occ": [
+      "w29",
+      "w20occ21",
+      "w1384occ2",
+      "p189occ10",
+      "w1119occ2",
+      "w1378",
+      "w393occ3",
+      "w48occ2",
+      "w2709"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w29",
+     "in_pass2": false
+    },
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "retreated toward the mountain caves",
+     "occ": [
+      "w546",
+      "w174occ2",
+      "w20occ35",
+      "w717occ5",
+      "w548occ3"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w546",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 832,
+    "generated_tokens": 84,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | yes\nf3 | yes\n35 | surroundings | shadows of ancient forests and mountain caves\n51 | surroundings | clearing between the construction site and the mountain caves\n51 | inhabitant | where the jade-green Giants made their home\n99 | surroundings | retreated toward the mountain caves"
+  },
+  {
+   "key": "living jade-colored stone",
+   "variants": [
+    {
+     "surface": "living jade-colored stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w470"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w470",
+     "occs": [
+      "w470",
+      "w1384occ3",
+      "p189occ11",
+      "w1885",
+      "w340occ4"
+     ],
+     "line": 53,
+     "text": "living jade-colored stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     53,
+     53
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ocean",
+   "variants": [
+    {
+     "surface": "ocean",
+     "types": [
+      "material",
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w1255occ3"
+    },
+    {
+     "surface": "Ocean",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w3937"
+    }
+   ],
+   "types": [
+    "material",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w1255",
+     "occs": [
+      "w1255"
+     ],
+     "line": 53,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1255occ2",
+     "occs": [
+      "w1255occ2"
+     ],
+     "line": 85,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w3937",
+     "occs": [
+      "w3937"
+     ],
+     "line": 109,
+     "text": "Ocean",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1255occ3",
+     "occs": [
+      "w1255occ3"
+     ],
+     "line": 115,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1255occ4",
+     "occs": [
+      "w1255occ4"
+     ],
+     "line": 117,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1255occ5",
+     "occs": [
+      "w1255occ5"
+     ],
+     "line": 194,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1255occ6",
+     "occs": [
+      "w1255occ6"
+     ],
+     "line": 231,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1255occ7",
+     "occs": [
+      "w1255occ7"
+     ],
+     "line": 235,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1255occ8",
+     "occs": [
+      "w1255occ8"
+     ],
+     "line": 243,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     53,
+     53
+    ],
+    [
+     85,
+     85
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     115,
+     115
+    ],
+    [
+     117,
+     117
+    ],
+    [
+     194,
+     194
+    ],
+    [
+     231,
+     231
+    ],
+    [
+     235,
+     235
+    ],
+    [
+     243,
+     243
+    ]
+   ],
+   "pass2": [],
+   "read": true,
+   "shown_lines": [
+    53,
+    85,
+    109,
+    115,
+    117,
+    194,
+    231,
+    235,
+    243
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 1432,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | other\no4 | other\no5 | other\no6 | other\no7 | other\no8 | other\no9 | other"
+  },
+  {
+   "key": "desert",
+   "variants": [
+    {
+     "surface": "desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w1508"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508",
+     "occs": [
+      "w1508"
+     ],
+     "line": 109,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ2",
+     "occs": [
+      "w1508occ2"
+     ],
+     "line": 115,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ3",
+     "occs": [
+      "w1508occ3"
+     ],
+     "line": 117,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ4",
+     "occs": [
+      "w1508occ4"
+     ],
+     "line": 166,
+     "text": "desert",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ5",
+     "occs": [
+      "w1508occ5"
+     ],
+     "line": 166,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ6",
+     "occs": [
+      "w1508occ6"
+     ],
+     "line": 190,
+     "text": "desert",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ7",
+     "occs": [
+      "w1508occ7"
+     ],
+     "line": 192,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ8",
+     "occs": [
+      "w1508occ8"
+     ],
+     "line": 194,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ9",
+     "occs": [
+      "w1508occ9"
+     ],
+     "line": 231,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ10",
+     "occs": [
+      "w1508occ10"
+     ],
+     "line": 235,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ11",
+     "occs": [
+      "w1508occ11"
+     ],
+     "line": 237,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ12",
+     "occs": [
+      "w1508occ12"
+     ],
+     "line": 241,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ13",
+     "occs": [
+      "w1508occ13"
+     ],
+     "line": 243,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     109,
+     109
+    ],
+    [
+     115,
+     115
+    ],
+    [
+     117,
+     117
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     190,
+     190
+    ],
+    [
+     192,
+     192
+    ],
+    [
+     194,
+     194
+    ],
+    [
+     231,
+     231
+    ],
+    [
+     235,
+     235
+    ],
+    [
+     237,
+     237
+    ],
+    [
+     241,
+     241
+    ],
+    [
+     243,
+     243
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    109,
+    115,
+    117,
+    166,
+    190,
+    192,
+    194,
+    231,
+    235,
+    237,
+    241,
+    243
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 115,
+     "words": "heat and aridity",
+     "ref": "age_of_servitude/queens_assessment#w536",
+     "place": "desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 235,
+     "words": "moisture levels",
+     "ref": "age_of_servitude/queens_assessment#w3950occ2",
+     "place": "desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 235,
+     "words": "weather has become more humid",
+     "ref": "age_of_servitude/queens_assessment#w3963occ4",
+     "place": "desert",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 109,
+     "kind": "place",
+     "words": "desert-dwellers",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 115,
+     "kind": "place",
+     "words": "desert-adapted ones",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 117,
+     "kind": "place",
+     "words": "desert populations",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 166,
+     "kind": "place",
+     "words": "desert populations",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 166,
+     "kind": "place",
+     "words": "desert Giants",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 190,
+     "kind": "place",
+     "words": "desert construction zones",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 192,
+     "kind": "place",
+     "words": "desert Giants",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 194,
+     "kind": "place",
+     "words": "desert cousins",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 231,
+     "kind": "place",
+     "words": "desert-dwellers",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 235,
+     "kind": "place",
+     "words": "desert ones",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 237,
+     "kind": "place",
+     "words": "desert populations",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 241,
+     "kind": "place",
+     "words": "desert Giants",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 243,
+     "kind": "place",
+     "words": "desert Giants",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.2,
+    "truncated": false,
+    "prompt_tokens": 1709,
+    "generated_tokens": 209,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\nf1 | yes\nf2 | yes\nf3 | yes\n109 | place | desert-dwellers\n115 | place | desert-adapted ones\n117 | place | desert populations\n166 | place | desert populations\n166 | place | desert Giants\n190 | place | desert construction zones\n192 | place | desert Giants\n194 | place | desert cousins\n231 | place | desert-dwellers\n235 | place | desert ones\n237 | place | desert populations\n241 | place | desert Giants\n243 | place | desert Giants"
+  },
+  {
+   "key": "forest",
+   "variants": [
+    {
+     "surface": "forest",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w1413"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w1413",
+     "occs": [
+      "w1413"
+     ],
+     "line": 109,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1413occ2",
+     "occs": [
+      "w1413occ2"
+     ],
+     "line": 115,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1413occ3",
+     "occs": [
+      "w1413occ3"
+     ],
+     "line": 117,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w2444",
+     "occs": [
+      "w2444"
+     ],
+     "line": 168,
+     "text": "Forest",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     109,
+     109
+    ],
+    [
+     115,
+     115
+    ],
+    [
+     117,
+     117
+    ],
+    [
+     168,
+     168
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "forest",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    109,
+    115,
+    117,
+    168
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 115,
+     "words": "vegetation",
+     "ref": "age_of_servitude/queens_assessment#w433occ2",
+     "place": "forest",
+     "verdict": "yes"
+    },
+    {
+     "line": 115,
+     "words": "rainfall",
+     "ref": "age_of_servitude/queens_assessment#w3953",
+     "place": "forest",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 109,
+     "kind": "alias",
+     "words": "forest-integrators",
+     "occ": [
+      "w1413",
+      "p176occ8",
+      "w3939"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1413",
+     "in_pass2": false
+    },
+    {
+     "line": 115,
+     "kind": "surroundings",
+     "words": "vegetation and rainfall",
+     "occ": [
+      "w433occ2",
+      "w24occ13",
+      "w3953"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w433occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 117,
+     "kind": "function",
+     "words": "plan territorial expansion",
+     "occ": [
+      "w1849",
+      "w505",
+      "w2532"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1849",
+     "in_pass2": false
+    },
+    {
+     "line": 168,
+     "kind": "function",
+     "words": "plan expansion into mountain territories",
+     "occ": [
+      "w1849occ2",
+      "w2532occ2",
+      "w65occ5",
+      "w717occ9",
+      "w2438"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1849occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 970,
+    "generated_tokens": 90,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective | forest-integrators\no2 | adjective | forest-dwellers\no3 | adjective | forest ones\no4 | place | The Forest Giants\nf1 | yes\nf2 | yes\n109 | alias | forest-integrators\n115 | surroundings | vegetation and rainfall\n117 | function | plan territorial expansion\n168 | function | plan expansion into mountain territories"
+  },
+  {
+   "key": "vessel's entrance",
+   "variants": [
+    {
+     "surface": "the vessel's entrance",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w20occ51"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w2960occ4",
+     "occs": [
+      "w2960occ4",
+      "p117occ14",
+      "w3573"
+     ],
+     "line": 131,
+     "text": "vessel's entrance",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     131,
+     131
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the vessel's entrance",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    131
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 131,
+     "words": "looking back at the mountain where the jade-green Giant had retreated",
+     "ref": "age_of_servitude/queens_assessment#w2281",
+     "place": "the vessel's entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 131,
+     "words": "She paused at the vessel's entrance",
+     "ref": "age_of_servitude/queens_assessment#w771occ3",
+     "place": "the vessel's entrance",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 131,
+     "kind": "place",
+     "words": "the vessel's entrance",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 690,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n131 | place | the vessel's entrance"
+  },
+  {
+   "key": "manufacturing complex (consciousness-programming chamber)",
+   "variants": [
+    {
+     "surface": "Manufacturing Complex (Consciousness-Programming Chamber)",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Manufacturing Complex (Consciousness-Programming Chamber)",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "consciousness-programming chamber",
+   "variants": [
+    {
+     "surface": "the consciousness-programming chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w20occ62"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w30occ19",
+     "occs": [
+      "w30occ19",
+      "p189occ28",
+      "w3587",
+      "w2662"
+     ],
+     "line": 152,
+     "text": "consciousness-programming chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the consciousness-programming chamber",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 152,
+     "words": "consciousness-programming chamber",
+     "ref": "age_of_servitude/queens_assessment#w30occ19",
+     "place": "the consciousness-programming chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 152,
+     "kind": "place",
+     "words": "the consciousness-programming chamber",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 629,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n152 | place | the consciousness-programming chamber"
+  },
+  {
+   "key": "construction sites",
+   "variants": [
+    {
+     "surface": "construction sites",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w2668occ12"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w2668occ9",
+     "occs": [
+      "w2668occ9",
+      "w1359occ4"
+     ],
+     "line": 156,
+     "text": "construction sites",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w2668occ12",
+     "occs": [
+      "w2668occ12",
+      "w1359occ5"
+     ],
+     "line": 200,
+     "text": "construction sites",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     156,
+     156
+    ],
+    [
+     200,
+     200
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "construction sites",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    156,
+    200
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 732,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | unclear"
+  },
+  {
+   "key": "desert populations",
+   "variants": [
+    {
+     "surface": "desert populations",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w1508occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ3",
+     "occs": [
+      "w1508occ3",
+      "w3066"
+     ],
+     "line": 117,
+     "text": "desert populations",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ4",
+     "occs": [
+      "w1508occ4",
+      "w3066occ2"
+     ],
+     "line": 166,
+     "text": "desert populations",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ11",
+     "occs": [
+      "w1508occ11",
+      "w3066occ3"
+     ],
+     "line": 237,
+     "text": "desert populations",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     117,
+     117
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     237,
+     237
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert populations",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    117,
+    166,
+    237
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 117,
+     "kind": "surroundings",
+     "words": "The ocean ones are making weather too humid for desert populations.",
+     "occ": [
+      "w10occ19",
+      "w1255occ4",
+      "w1377occ5",
+      "w119occ8",
+      "w1666",
+      "w3963",
+      "w2041occ2",
+      "w3964",
+      "w324occ12",
+      "w1508occ3",
+      "w3066",
+      "p123occ65"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w10occ19",
+     "in_pass2": false
+    },
+    {
+     "line": 166,
+     "kind": "surroundings",
+     "words": "The Tidecaller Giants are creating weather patterns that threaten desert populations.",
+     "occ": [
+      "w10occ28",
+      "w2699",
+      "w1378occ10",
+      "w119occ10",
+      "w588",
+      "w3963occ2",
+      "w97occ4",
+      "w60occ30",
+      "w1914occ2",
+      "w1508occ4",
+      "w3066occ2",
+      "p7occ99"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w10occ28",
+     "in_pass2": false
+    },
+    {
+     "line": 237,
+     "kind": "surroundings",
+     "words": "coordinating timing with desert populations to minimize impact?",
+     "occ": [
+      "w3811occ2",
+      "w750",
+      "w88occ28",
+      "w1508occ11",
+      "w3066occ3",
+      "w71occ38",
+      "w4098",
+      "w534",
+      "p877occ13"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3811occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 804,
+    "generated_tokens": 85,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | unclear\nf2 | unclear\nf3 | unclear\n117 | surroundings | The ocean ones are making weather too humid for desert populations.\n166 | surroundings | The Tidecaller Giants are creating weather patterns that threaten desert populations.\n237 | surroundings | coordinating timing with desert populations to minimize impact?"
+  },
+  {
+   "key": "coastal visits",
+   "variants": [
+    {
+     "surface": "coastal visits",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w458"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w458",
+     "occs": [
+      "w458",
+      "w4021"
+     ],
+     "line": 166,
+     "text": "coastal visits",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     166,
+     166
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "coastal visits",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    166
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 166,
+     "kind": "other",
+     "words": "coastal visits",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 625,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n166 | other | coastal visits"
+  },
+  {
+   "key": "mountain territories",
+   "variants": [
+    {
+     "surface": "mountain territories",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w717occ9"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ9",
+     "occs": [
+      "w717occ9",
+      "w2438"
+     ],
+     "line": 168,
+     "text": "mountain territories",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     168,
+     168
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain territories",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    168
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 630,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | mountain territories"
+  },
+  {
+   "key": "territories",
+   "variants": [
+    {
+     "surface": "territories",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w2438occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w2438",
+     "occs": [
+      "w2438"
+     ],
+     "line": 168,
+     "text": "territories",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w2438occ2",
+     "occs": [
+      "w2438occ2"
+     ],
+     "line": 202,
+     "text": "territories",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w2438occ3",
+     "occs": [
+      "w2438occ3"
+     ],
+     "line": 243,
+     "text": "territories",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     168,
+     168
+    ],
+    [
+     202,
+     202
+    ],
+    [
+     243,
+     243
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "territories",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    168,
+    202,
+    243
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 827,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place"
+  },
+  {
+   "key": "high peaks",
+   "variants": [
+    {
+     "surface": "high peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w2758"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w2758",
+     "occs": [
+      "w2758",
+      "w2577"
+     ],
+     "line": 168,
+     "text": "high peaks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     168,
+     168
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "high peaks",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    168
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 639,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | high peaks"
+  },
+  {
+   "key": "mountain giant habitat",
+   "variants": [
+    {
+     "surface": "mountain Giant habitat",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/queens_assessment#w717occ10"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ10",
+     "occs": [
+      "w717occ10",
+      "w1399occ13",
+      "w3942occ2"
+     ],
+     "line": 168,
+     "text": "mountain Giant habitat",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     168,
+     168
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain Giant habitat",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    168
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 168,
+     "kind": "former_state",
+     "words": "mountain Giant habitat",
+     "occ": [
+      "w717occ10",
+      "w1399occ13",
+      "w3942occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ10",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 626,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n168 | former_state | mountain Giant habitat"
+  },
+  {
+   "key": "aerial meditations",
+   "variants": [
+    {
+     "surface": "aerial meditations",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w4024"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w4024",
+     "occs": [
+      "w4024",
+      "w4025"
+     ],
+     "line": 170,
+     "text": "aerial meditations",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "aerial meditations",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 170,
+     "kind": "other",
+     "words": "aerial meditations",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 638,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n170 | other | aerial meditations"
+  },
+  {
+   "key": "programming chamber",
+   "variants": [
+    {
+     "surface": "the programming chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w20occ71"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w3587",
+     "occs": [
+      "w3587",
+      "w2662"
+     ],
+     "line": 152,
+     "text": "programming chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w3587occ4",
+     "occs": [
+      "w3587occ4",
+      "w2662occ2"
+     ],
+     "line": 180,
+     "text": "programming chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     152,
+     152
+    ],
+    [
+     180,
+     180
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the programming chamber",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    152,
+    180
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 180,
+     "words": "the programming chamber",
+     "ref": "age_of_servitude/queens_assessment#w20occ71",
+     "place": "the programming chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 180,
+     "words": "bioluminescent patterns flickering with distress",
+     "ref": "age_of_servitude/queens_assessment#w1720",
+     "place": "the programming chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "consciousness-programming chamber",
+     "occ": [
+      "w30occ19",
+      "p189occ28",
+      "w3587",
+      "w2662"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w30occ19",
+     "in_pass2": false
+    },
+    {
+     "line": 180,
+     "kind": "surroundings",
+     "words": "programming chamber",
+     "occ": [
+      "w3587occ4",
+      "w2662occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3587occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 728,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\n152 | surroundings | consciousness-programming chamber\n180 | surroundings | programming chamber"
+  },
+  {
+   "key": "mountain site",
+   "variants": [
+    {
+     "surface": "mountain site",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w717occ11"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w717occ11",
+     "occs": [
+      "w717occ11",
+      "w1260occ4"
+     ],
+     "line": 190,
+     "text": "mountain site",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     190,
+     190
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain site",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    190
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 190,
+     "words": "mountain site",
+     "ref": "age_of_servitude/queens_assessment#w717occ11",
+     "place": "mountain site",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 190,
+     "kind": "place",
+     "words": "their mountain site",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 653,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n190 | place | their mountain site"
+  },
+  {
+   "key": "desert construction zones",
+   "variants": [
+    {
+     "surface": "desert construction zones",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w1508occ6"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w1508occ6",
+     "occs": [
+      "w1508occ6",
+      "w2668occ11",
+      "w3507occ2"
+     ],
+     "line": 190,
+     "text": "desert construction zones",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     190,
+     190
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert construction zones",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    190
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 190,
+     "kind": "surroundings",
+     "words": "desert construction zones",
+     "occ": [
+      "w1508occ6",
+      "w2668occ11",
+      "w3507occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ6",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 634,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n190 | surroundings | desert construction zones"
+  },
+  {
+   "key": "soil",
+   "variants": [
+    {
+     "surface": "soil",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w1254"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w1254",
+     "occs": [
+      "w1254"
+     ],
+     "line": 200,
+     "text": "soil",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     200,
+     200
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "tidecaller mountain",
+   "variants": [
+    {
+     "surface": "Tidecaller Mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Tidecaller Mountain",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "tribal gatherings",
+   "variants": [
+    {
+     "surface": "tribal gatherings",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w4085"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w4085",
+     "occs": [
+      "w4085",
+      "w4086"
+     ],
+     "line": 231,
+     "text": "tribal gatherings",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     231,
+     231
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "tribal gatherings",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    231
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 231,
+     "kind": "other",
+     "words": "tribal gatherings",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 626,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n231 | other | tribal gatherings"
+  },
+  {
+   "key": "coastal weather patterns",
+   "variants": [
+    {
+     "surface": "coastal weather patterns",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w458occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w458occ2",
+     "occs": [
+      "w458occ2",
+      "w3963occ5",
+      "w97occ8"
+     ],
+     "line": 243,
+     "text": "coastal weather patterns",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     243,
+     243
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "coastal weather patterns",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    243
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 243,
+     "kind": "other",
+     "words": "coastal weather patterns",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 640,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n243 | other | coastal weather patterns"
+  },
+  {
+   "key": "garden",
+   "variants": [
+    {
+     "surface": "The Garden",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/queens_assessment#w10occ42"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w1677",
+     "occs": [
+      "w1677"
+     ],
+     "line": 71,
+     "text": "Garden",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/queens_assessment#w1677occ2",
+     "occs": [
+      "w1677occ2"
+     ],
+     "line": 253,
+     "text": "Garden",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ],
+    [
+     253,
+     253
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Garden",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    71,
+    253
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 253,
+     "words": "carefully built",
+     "ref": "age_of_servitude/queens_assessment#w486occ3",
+     "place": "The Garden",
+     "verdict": "yes"
+    },
+    {
+     "line": 253,
+     "words": "five hundred years",
+     "ref": "age_of_servitude/queens_assessment#w1670occ2",
+     "place": "The Garden",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 253,
+     "kind": "surroundings",
+     "words": "The Garden's unity—carefully built across five hundred years of hard-won trust",
+     "occ": [
+      "w10occ42",
+      "w1677occ2",
+      "p117occ28",
+      "w2431occ2",
+      "p9occ24",
+      "w486occ3",
+      "w772occ3",
+      "w84occ8",
+      "w1670occ2",
+      "w297occ4",
+      "w144occ4",
+      "w38occ31",
+      "w2305",
+      "p189occ42",
+      "w2411occ3",
+      "w1582occ5"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w10occ42",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 71,
+     "kind": "appearance",
+     "words": "a Garden grown from survivors' trauma",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 693,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n71 | appearance | a Garden grown from survivors' trauma\n253 | surroundings | The Garden's unity—carefully built across five hundred years of hard-won trust"
+  },
+  {
+   "key": "cold mathematics",
+   "variants": [
+    {
+     "surface": "cold mathematics",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w2268"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w2268",
+     "occs": [
+      "w2268",
+      "w2474occ6"
+     ],
+     "line": 255,
+     "text": "cold mathematics",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     253,
+     257
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "end of chapter 008-queens assessment",
+   "variants": [
+    {
+     "surface": "end of chapter 008-queens assessment",
+     "types": [
+      "ambiguous"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/queens_assessment#w1091occ2"
+    }
+   ],
+   "types": [
+    "ambiguous"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/queens_assessment#w1091occ2",
+     "occs": [
+      "w1091occ2",
+      "w38occ33",
+      "w1092occ2",
+      "w3805occ2",
+      "p189occ43",
+      "w3806occ2",
+      "w1556occ4"
+     ],
+     "line": 257,
+     "text": "end of chapter 008-queens assessment",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     255,
+     257
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "end of chapter 008-queens assessment",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    255,
+    257
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 614,
+    "generated_tokens": 5,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other"
+  }
+ ],
+ "counts": {
+  "subjects": 39,
+  "read": 29,
+  "occurrences": 84,
+  "pass1_model": 48,
+  "pass1_text match": 19,
+  "pass1_missing": 17,
+  "usage": {
+   "place": 59,
+   "figurative": 5,
+   "adjective": 5,
+   "other": 8,
+   "unclear": 0,
+   "null": 7
+  },
+  "type_conflicts": 2,
+  "pass2_judged": {
+   "yes": 29,
+   "no": 43,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 5,
+   "surroundings": 26,
+   "spatial": 0,
+   "former_state": 1,
+   "function": 7,
+   "guardian": 1,
+   "inhabitant": 4,
+   "rule": 0,
+   "alias": 1
+  },
+  "missed_descriptions": 14,
+  "unverified": 32,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 4,
+  "model_seconds": 43.8
+ },
+ "seconds_this_run": 44.1
+}

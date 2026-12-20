@@ -1,0 +1,6457 @@
+{
+ "chapter": "the_reckoning/escalation_and_desperation",
+ "chapter_number": "011",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "817b2ed0cd5c",
+  "descriptions_sha": "114602156fd7"
+ },
+ "source": {
+  "path": "book_03_the_reckoning/011_escalation_and_desperation.md",
+  "sha256": "332664c4b6c2f8c38833f53f42518fffa970c77e904654645d74b59a01b22bd3"
+ },
+ "subjects": [
+  {
+   "key": "genesis chambers",
+   "variants": [
+    {
+     "surface": "Genesis Chambers",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    },
+    {
+     "surface": "genesis chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w3096occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w3096",
+     "occs": [
+      "w3096",
+      "w2656"
+     ],
+     "line": 17,
+     "text": "genesis chambers",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w3096occ2",
+     "occs": [
+      "w3096occ2",
+      "w2656occ3"
+     ],
+     "line": 39,
+     "text": "genesis chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     17
+    ],
+    [
+     39,
+     39
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Genesis Chambers",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "genesis chambers",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    39
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 39,
+     "words": "hissed open",
+     "ref": "the_reckoning/escalation_and_desperation#w4803",
+     "place": "genesis chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "heavy angles",
+     "ref": "the_reckoning/escalation_and_desperation#w4146occ2",
+     "place": "genesis chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "chamber walls",
+     "ref": "the_reckoning/escalation_and_desperation#w2662",
+     "place": "genesis chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "reinforced Adamantine supports",
+     "ref": "the_reckoning/escalation_and_desperation#w4810",
+     "place": "genesis chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "sound wave",
+     "ref": "the_reckoning/escalation_and_desperation#w567",
+     "place": "genesis chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "spider-webbed with fractures",
+     "ref": "the_reckoning/escalation_and_desperation#w630",
+     "place": "genesis chambers",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 17,
+     "kind": "function",
+     "words": "Reveal of the Dregan genesis chambers",
+     "occ": [
+      "w2975",
+      "w38",
+      "w20",
+      "w4701",
+      "w3096",
+      "w2656"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2975",
+     "in_pass2": false
+    },
+    {
+     "line": 39,
+     "kind": "appearance",
+     "words": "The genesis chambers hissed open",
+     "occ": [
+      "w10occ11",
+      "w3096occ2",
+      "w2656occ3",
+      "w4803",
+      "w4455"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ11",
+     "in_pass2": true
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "chamber walls",
+     "occ": [
+      "w2662",
+      "w1114"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2662",
+     "in_pass2": true
+    },
+    {
+     "line": 39,
+     "kind": "appearance",
+     "words": "reinforced Adamantine supports",
+     "occ": [
+      "w4810",
+      "w4811",
+      "w4812"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4810",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 1003,
+    "generated_tokens": 85,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | yes\n17 | function | Reveal of the Dregan genesis chambers\n39 | appearance | The genesis chambers hissed open\n39 | surroundings | chamber walls\n39 | appearance | reinforced Adamantine supports"
+  },
+  {
+   "key": "crimson citadel",
+   "variants": [
+    {
+     "surface": "Crimson Citadel",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Crimson Citadel",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "desert",
+   "variants": [
+    {
+     "surface": "the desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ34"
+    },
+    {
+     "surface": "The desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w10occ19"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1508",
+     "occs": [
+      "w1508"
+     ],
+     "line": 17,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ2",
+     "occs": [
+      "w1508occ2"
+     ],
+     "line": 31,
+     "text": "desert",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ3",
+     "occs": [
+      "w1508occ3"
+     ],
+     "line": 35,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ4",
+     "occs": [
+      "w1508occ4"
+     ],
+     "line": 37,
+     "text": "desert",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ5",
+     "occs": [
+      "w1508occ5"
+     ],
+     "line": 43,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ6",
+     "occs": [
+      "w1508occ6"
+     ],
+     "line": 64,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w2441",
+     "occs": [
+      "w2441"
+     ],
+     "line": 68,
+     "text": "Desert",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ7",
+     "occs": [
+      "w1508occ7"
+     ],
+     "line": 74,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ8",
+     "occs": [
+      "w1508occ8"
+     ],
+     "line": 113,
+     "text": "desert",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ9",
+     "occs": [
+      "w1508occ9"
+     ],
+     "line": 137,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     17
+    ],
+    [
+     29,
+     33
+    ],
+    [
+     35,
+     35
+    ],
+    [
+     37,
+     37
+    ],
+    [
+     43,
+     43
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     113,
+     113
+    ],
+    [
+     137,
+     137
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the desert",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "The desert",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    29,
+    31,
+    33,
+    35,
+    37,
+    43,
+    64,
+    68,
+    74,
+    113,
+    137
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 64,
+     "words": "sand fused and melted",
+     "ref": "the_reckoning/escalation_and_desperation#w1312occ2",
+     "place": "The desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 64,
+     "words": "air shimmering",
+     "ref": "the_reckoning/escalation_and_desperation#w1245occ4",
+     "place": "The desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 64,
+     "words": "glass shards",
+     "ref": "the_reckoning/escalation_and_desperation#w1227occ2",
+     "place": "The desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 64,
+     "words": "sun into blinding, painful needles of light",
+     "ref": "the_reckoning/escalation_and_desperation#w797",
+     "place": "The desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 64,
+     "words": "desert",
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ6",
+     "place": "The desert",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 64,
+     "kind": "surroundings",
+     "words": "The desert around it began to change; the sand fused and melted, the air shimmering with a billion microscopic glass shards that refracted the sun into blinding, painful needles of light.",
+     "occ": [
+      "w10occ19",
+      "w1508occ6",
+      "w267occ2",
+      "w281occ8",
+      "w577",
+      "w71occ22",
+      "w2352",
+      "p3141occ2",
+      "w20occ47",
+      "w1312occ2",
+      "w4842",
+      "w24occ27",
+      "w4843",
+      "p26occ52",
+      "w20occ48",
+      "w1245occ4",
+      "w4844",
+      "w88occ6",
+      "w27occ37",
+      "w4845",
+      "w2561",
+      "w1227occ2",
+      "w4846",
+      "w60occ12",
+      "w4847",
+      "w20occ49",
+      "w797",
+      "w65occ3",
+      "w4848",
+      "p26occ53",
+      "w1290",
+      "w4849",
+      "w38occ32",
+      "w1136",
+      "p7occ48"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ19",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "surroundings",
+     "words": "It saw a hatred so profound, so personal, that it felt like a physical blow.",
+     "occ": [
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w291occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 137,
+     "kind": "surroundings",
+     "words": "The Ash Giants are being pounded into gravel by their own corrupted kin. The desert clans are being systematically shattered into glass.",
+     "occ": [
+      "w10occ48",
+      "w4450occ2",
+      "w1378occ9",
+      "w119occ14",
+      "w80occ4",
+      "w1924",
+      "w65occ9",
+      "w4875occ2",
+      "w618occ5",
+      "w48occ31",
+      "w928occ7",
+      "w4792occ3",
+      "w902",
+      "p123occ58",
+      "w10occ49",
+      "w1508occ9",
+      "w5015",
+      "w119occ15",
+      "w80occ5",
+      "w4878occ2",
+      "w307",
+      "w65occ10",
+      "w1227occ5",
+      "p123occ59"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ48",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.8,
+    "truncated": false,
+    "prompt_tokens": 2102,
+    "generated_tokens": 175,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\n64 | surroundings | The desert around it began to change; the sand fused and melted, the air shimmering with a billion microscopic glass shards that refracted the sun into blinding, painful needles of light.\n68 | surroundings | It saw a hatred so profound, so personal, that it felt like a physical blow.\n137 | surroundings | The Ash Giants are being pounded into gravel by their own corrupted kin. The desert clans are being systematically shattered into glass."
+  },
+  {
+   "key": "desert oasis clans",
+   "variants": [
+    {
+     "surface": "desert Oasis Clans",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1508",
+     "occs": [
+      "w1508",
+      "w4702",
+      "w4703"
+     ],
+     "line": 17,
+     "text": "desert Oasis Clans",
+     "pass1": "text match",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     17
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert Oasis Clans",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 17,
+     "kind": "other",
+     "words": "desert Oasis Clans",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 780,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\nf1 | unclear\n17 | other | desert Oasis Clans"
+  },
+  {
+   "key": "singing peaks",
+   "variants": [
+    {
+     "surface": "Singing Peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Singing Peaks",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "anunnaki archives",
+   "variants": [
+    {
+     "surface": "Anunnaki archives",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/escalation_and_desperation#w2976"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w2976",
+     "occs": [
+      "w2976",
+      "w303"
+     ],
+     "line": 23,
+     "text": "Anunnaki archives",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     23,
+     23
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Anunnaki archives",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    23
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 23,
+     "kind": "place",
+     "words": "Anunnaki archives",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 748,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n23 | place | Anunnaki archives"
+  },
+  {
+   "key": "desert giant defenses",
+   "variants": [
+    {
+     "surface": "desert Giant defenses",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/escalation_and_desperation#w1508occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ2",
+     "occs": [
+      "w1508occ2",
+      "w1399",
+      "w3707"
+     ],
+     "line": 31,
+     "text": "desert Giant defenses",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     29,
+     33
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert Giant defenses",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    29,
+    31,
+    33
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 31,
+     "kind": "alias",
+     "words": "desert Giant defenses",
+     "occ": [
+      "w1508occ2",
+      "w1399",
+      "w3707"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 790,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n31 | alias | desert Giant defenses"
+  },
+  {
+   "key": "southern expanse",
+   "variants": [
+    {
+     "surface": "southern expanse",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w3499"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w3499",
+     "occs": [
+      "w3499",
+      "w4799"
+     ],
+     "line": 37,
+     "text": "southern expanse",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     37,
+     37
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "southern expanse",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    37
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 37,
+     "words": "southern expanse",
+     "ref": "the_reckoning/escalation_and_desperation#w3499",
+     "place": "southern expanse",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 37,
+     "kind": "place",
+     "words": "southern expanse",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 668,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n37 | place | southern expanse"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ84"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 39,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4897",
+     "occs": [
+      "w4897"
+     ],
+     "line": 78,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 78,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 88,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 90,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     39,
+     39
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     90,
+     90
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    39,
+    78,
+    88,
+    90,
+    92
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 90,
+     "words": "a large crystal formation near the ceiling",
+     "ref": "the_reckoning/escalation_and_desperation#w27occ60",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "large",
+     "ref": "the_reckoning/escalation_and_desperation#w2123",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "crystal",
+     "ref": "the_reckoning/escalation_and_desperation#w1113",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "in the dark",
+     "ref": "the_reckoning/escalation_and_desperation#w19occ22",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 92,
+     "words": "glass",
+     "ref": "the_reckoning/escalation_and_desperation#w1227occ4",
+     "place": "the chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "reinforced Adamantine supports spider-webbed with fractures",
+     "occ": [
+      "w4810",
+      "w4811",
+      "w4812",
+      "w630",
+      "p189occ6",
+      "w4813",
+      "w88occ5",
+      "w4814"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4810",
+     "in_pass2": false
+    },
+    {
+     "line": 78,
+     "kind": "surroundings",
+     "words": "a vast, hidden geode-city that had been a safe haven for millennia",
+     "occ": [
+      "w27occ49",
+      "w2181occ3",
+      "p26occ81",
+      "w2715",
+      "w4898",
+      "p189occ16",
+      "w2632",
+      "w60occ17",
+      "w98occ6",
+      "w244occ3",
+      "w27occ50",
+      "w2408occ2",
+      "w4899",
+      "w324occ10",
+      "w491"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w27occ49",
+     "in_pass2": false
+    },
+    {
+     "line": 78,
+     "kind": "surroundings",
+     "words": "beautiful, crystalline structures",
+     "occ": [
+      "w1056occ2",
+      "p26occ83",
+      "w36occ3",
+      "w779occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1056occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 90,
+     "kind": "surroundings",
+     "words": "a large crystal formation near the ceiling",
+     "occ": [
+      "w27occ60",
+      "w2123",
+      "w1113",
+      "w152",
+      "w1226",
+      "w20occ85",
+      "w4928"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w27occ60",
+     "in_pass2": true
+    },
+    {
+     "line": 90,
+     "kind": "surroundings",
+     "words": "in the dark",
+     "occ": [
+      "w19occ22",
+      "w20occ86",
+      "w1698occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w19occ22",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 88,
+     "kind": "figurative",
+     "words": "as heavy and inescapable as a cave-in",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 92,
+     "kind": "figurative",
+     "words": "Alone, they were already glass, beginning to crack",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.6,
+    "truncated": false,
+    "prompt_tokens": 1164,
+    "generated_tokens": 155,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | figurative\no5 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n39 | surroundings | reinforced Adamantine supports spider-webbed with fractures\n78 | surroundings | a vast, hidden geode-city that had been a safe haven for millennia\n78 | surroundings | beautiful, crystalline structures\n88 | figurative | as heavy and inescapable as a cave-in\n90 | surroundings | a large crystal formation near the ceiling\n90 | surroundings | in the dark\n92 | figurative | Alone, they were already glass, beginning to crack"
+  },
+  {
+   "key": "crumbling foundation",
+   "variants": [
+    {
+     "surface": "the crumbling foundation",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ36"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w3718",
+     "occs": [
+      "w3718",
+      "w1992"
+     ],
+     "line": 43,
+     "text": "crumbling foundation",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     43,
+     43
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the crumbling foundation",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    43
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 43,
+     "words": "the crumbling foundation",
+     "ref": "the_reckoning/escalation_and_desperation#w20occ36",
+     "place": "the crumbling foundation",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 43,
+     "kind": "figurative",
+     "words": "the crumbling foundation of Giant unity",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 621,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n43 | figurative | the crumbling foundation of Giant unity"
+  },
+  {
+   "key": "scream that shatters stone",
+   "variants": [
+    {
+     "surface": "The Scream That Shatters Stone",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/escalation_and_desperation#w10occ16"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4825",
+     "occs": [
+      "w4825",
+      "w721",
+      "w4826",
+      "w2395"
+     ],
+     "line": 47,
+     "text": "Scream That Shatters Stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     45,
+     49
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sun-scorched dunes",
+   "variants": [
+    {
+     "surface": "Sun-Scorched Dunes",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Sun-Scorched Dunes",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "grand oasis chamber",
+   "variants": [
+    {
+     "surface": "Grand Oasis Chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    },
+    {
+     "surface": "the Grand Oasis Chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ70"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4896",
+     "occs": [
+      "w4896",
+      "w4702occ5",
+      "w4897"
+     ],
+     "line": 78,
+     "text": "Grand Oasis Chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     78,
+     78
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Grand Oasis Chamber",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "the Grand Oasis Chamber",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    78
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 78,
+     "words": "a vast, hidden geode-city",
+     "ref": "the_reckoning/escalation_and_desperation#w27occ49",
+     "place": "the Grand Oasis Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 78,
+     "words": "beautiful, crystalline structures",
+     "ref": "the_reckoning/escalation_and_desperation#w1056occ2",
+     "place": "the Grand Oasis Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 78,
+     "words": "singing a discordant, deadly song",
+     "ref": "the_reckoning/escalation_and_desperation#w2588",
+     "place": "the Grand Oasis Chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 78,
+     "kind": "surroundings",
+     "words": "a vast, hidden geode-city",
+     "occ": [
+      "w27occ49",
+      "w2181occ3",
+      "p26occ81",
+      "w2715",
+      "w4898",
+      "p189occ16",
+      "w2632"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w27occ49",
+     "in_pass2": true
+    },
+    {
+     "line": 78,
+     "kind": "appearance",
+     "words": "beautiful, crystalline structures",
+     "occ": [
+      "w1056occ2",
+      "p26occ83",
+      "w36occ3",
+      "w779occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1056occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 78,
+     "kind": "function",
+     "words": "a safe haven",
+     "occ": [
+      "w27occ50",
+      "w2408occ2",
+      "w4899"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w27occ50",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n78 | surroundings | a vast, hidden geode-city\n78 | appearance | beautiful, crystalline structures\n78 | function | a safe haven"
+  },
+  {
+   "key": "desert pyramid complex",
+   "variants": [
+    {
+     "surface": "Desert Pyramid Complex",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Desert Pyramid Complex",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "dune",
+   "variants": [
+    {
+     "surface": "the dune",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ52"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4851",
+     "occs": [
+      "w4851"
+     ],
+     "line": 68,
+     "text": "dune",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     68,
+     68
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the dune",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    68,
+    70
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 68,
+     "words": "magnificent and horrifying",
+     "ref": "the_reckoning/escalation_and_desperation#w1379occ2",
+     "place": "the dune",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "powerful, leonine build",
+     "ref": "the_reckoning/escalation_and_desperation#w3341",
+     "place": "the dune",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "vast, intricate wings",
+     "ref": "the_reckoning/escalation_and_desperation#w2181occ2",
+     "place": "the dune",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "dense, earthen body",
+     "ref": "the_reckoning/escalation_and_desperation#w3098occ3",
+     "place": "the dune",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "cold, ancient light",
+     "ref": "the_reckoning/escalation_and_desperation#w2268occ3",
+     "place": "the dune",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "the Desert Giant",
+     "ref": "the_reckoning/escalation_and_desperation#w20occ53",
+     "place": "the dune",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "sandstone monolith",
+     "ref": "the_reckoning/escalation_and_desperation#w2142",
+     "place": "the dune",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 68,
+     "kind": "appearance",
+     "words": "a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body",
+     "occ": [
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w27occ38",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "surroundings",
+     "words": "The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w10occ20",
+      "w563",
+      "w4617",
+      "w20occ52",
+      "w4851",
+      "p7occ50",
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "guardian",
+     "words": "the Desert Giant",
+     "occ": [
+      "w20occ53",
+      "w2441",
+      "w1399occ4"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ53",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "inhabitant",
+     "words": "The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w10occ20",
+      "w563",
+      "w4617",
+      "w20occ52",
+      "w4851",
+      "p7occ50",
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "rule",
+     "words": "It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w291occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "former_state",
+     "words": "It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w291occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "function",
+     "words": "It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w291occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "alias",
+     "words": "the Desert Giant",
+     "occ": [
+      "w20occ53",
+      "w2441",
+      "w1399occ4"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ53",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "appearance",
+     "words": "Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1403",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "surroundings",
+     "words": "The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w10occ20",
+      "w563",
+      "w4617",
+      "w20occ52",
+      "w4851",
+      "p7occ50",
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "spatial",
+     "words": "The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w10occ20",
+      "w563",
+      "w4617",
+      "w20occ52",
+      "w4851",
+      "p7occ50",
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "inhabitant",
+     "words": "The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w10occ20",
+      "w563",
+      "w4617",
+      "w20occ52",
+      "w4851",
+      "p7occ50",
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "guardian",
+     "words": "the Desert Giant",
+     "occ": [
+      "w20occ53",
+      "w2441",
+      "w1399occ4"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ53",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "rule",
+     "words": "It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w291occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "former_state",
+     "words": "It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w291occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "function",
+     "words": "It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w291occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "alias",
+     "words": "the Desert Giant",
+     "occ": [
+      "w20occ53",
+      "w2441",
+      "w1399occ4"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ53",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "appearance",
+     "words": "Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1403",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "surroundings",
+     "words": "The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w10occ20",
+      "w563",
+      "w4617",
+      "w20occ52",
+      "w4851",
+      "p7occ50",
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "spatial",
+     "words": "The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w10occ20",
+      "w563",
+      "w4617",
+      "w20occ52",
+      "w4851",
+      "p7occ50",
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "inhabitant",
+     "words": "The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w10occ20",
+      "w563",
+      "w4617",
+      "w20occ52",
+      "w4851",
+      "p7occ50",
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "guardian",
+     "words": "the Desert Giant",
+     "occ": [
+      "w20occ53",
+      "w2441",
+      "w1399occ4"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ53",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "rule",
+     "words": "It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w291occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "former_state",
+     "words": "It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w291occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "function",
+     "words": "It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w291occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "alias",
+     "words": "the Desert Giant",
+     "occ": [
+      "w20occ53",
+      "w2441",
+      "w1399occ4"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ53",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "appearance",
+     "words": "Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1403",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "surroundings",
+     "words": "The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w10occ20",
+      "w563",
+      "w4617",
+      "w20occ52",
+      "w4851",
+      "p7occ50",
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "spatial",
+     "words": "The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.",
+     "occ": [
+      "w10occ20",
+      "w563",
+      "w4617",
+      "w20occ52",
+      "w4851",
+      "p7occ50",
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852",
+      "w19occ12",
+      "w2050",
+      "w2042occ2",
+      "p9occ7",
+      "w27occ38",
+      "w1271",
+      "w38occ34",
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706",
+      "w24occ29",
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537",
+      "w60occ13",
+      "w365occ15",
+      "w27occ39",
+      "w4854",
+      "w4855",
+      "p26occ56",
+      "w4856",
+      "w3277",
+      "w71occ23",
+      "w2391",
+      "w265occ5",
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2",
+      "p7occ51",
+      "w1403",
+      "w1180",
+      "p26occ58",
+      "w4858",
+      "w88occ7",
+      "w27occ40",
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2",
+      "p26occ60",
+      "w4568",
+      "w503",
+      "w4829occ5",
+      "p7occ52",
+      "w658occ2",
+      "w19occ13",
+      "w60occ14",
+      "w1648",
+      "p26occ61",
+      "w20occ53",
+      "w2441",
+      "w1399occ4",
+      "w695",
+      "w51occ9",
+      "w1118occ2",
+      "w4859",
+      "w3913occ2",
+      "p7occ53",
+      "w291occ7",
+      "w412",
+      "w27occ41",
+      "w4720occ2",
+      "w559",
+      "w3705",
+      "p26occ62",
+      "w559occ2",
+      "w2107",
+      "p26occ63",
+      "w60occ15",
+      "w281occ9",
+      "w1077occ3",
+      "w32",
+      "w27occ42",
+      "w192occ4",
+      "w4860",
+      "p7occ54",
+      "w1999occ2",
+      "w1271occ2",
+      "w4787occ2",
+      "w4829occ6",
+      "w51occ10",
+      "w324occ8",
+      "w205occ2",
+      "w281occ10",
+      "w98occ3",
+      "w710",
+      "p26occ64",
+      "w55occ8",
+      "w837",
+      "w324occ9",
+      "w205occ3",
+      "w281occ11",
+      "w69occ23",
+      "p4occ9",
+      "w2524",
+      "p26occ65",
+      "w870",
+      "p26occ66",
+      "w24occ30",
+      "w1529",
+      "w2814occ2",
+      "w20occ54",
+      "w1717occ3",
+      "w356",
+      "w20occ55",
+      "w4861",
+      "w38occ35",
+      "w80",
+      "w27occ43",
+      "w470",
+      "w4862",
+      "p7occ55"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "inhabitant",
+     "words": "The creature crested the dune. It was magnificent and horrifying",
+     "occ": [
+      "w10occ20",
+      "w563",
+      "w4617",
+      "w20occ52",
+      "w4851",
+      "p7occ50",
+      "w291occ6",
+      "w69occ22",
+      "w1379occ2",
+      "w24occ28",
+      "w4852"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ20",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 59.4,
+    "truncated": true,
+    "prompt_tokens": 871,
+    "generated_tokens": 3000,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n68 | appearance | a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body\n68 | surroundings | The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | guardian | the Desert Giant\n68 | inhabitant | The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | rule | It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | former_state | It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | function | It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | alias | the Desert Giant\n68 | appearance | Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | surroundings | The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | spatial | The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | inhabitant | The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | guardian | the Desert Giant\n68 | rule | It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | former_state | It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | function | It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | alias | the Desert Giant\n68 | appearance | Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | surroundings | The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | spatial | The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | inhabitant | The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | guardian | the Desert Giant\n68 | rule | It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | former_state | It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | function | It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | alias | the Desert Giant\n68 | appearance | Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | surroundings | The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | spatial | The creature crested the dune. It was magnificent and horrifying in equal measure—a thing of powerful, leonine build and vast, intricate wings that were a cruel joke, forever unable to lift its dense, earthen body. Its eyes, burning with a cold, ancient light, locked onto Saresh. And in that gaze, the Desert Giant did not see mindless aggression. It saw a hatred so profound, so personal, that it felt like a physical blow. This thing hated Saresh not for what it had done, but simply for what it was: whole, unified, and standing upon the earth without the burden of being a living mistake.\n68 | inhabitant | The creature crested the dune. It was magnificent and horrifying"
+  },
+  {
+   "key": "sandstone monolith",
+   "variants": [
+    {
+     "surface": "a sandstone monolith",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w27occ45"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w2142",
+     "occs": [
+      "w2142",
+      "w4866"
+     ],
+     "line": 70,
+     "text": "sandstone monolith",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a sandstone monolith",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "multi-ton",
+     "ref": "the_reckoning/escalation_and_desperation#w4830occ2",
+     "place": "a sandstone monolith",
+     "verdict": "yes"
+    },
+    {
+     "line": 70,
+     "words": "sandstone",
+     "ref": "the_reckoning/escalation_and_desperation#w2142",
+     "place": "a sandstone monolith",
+     "verdict": "yes"
+    },
+    {
+     "line": 70,
+     "words": "monolith",
+     "ref": "the_reckoning/escalation_and_desperation#w4866",
+     "place": "a sandstone monolith",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "a whip of segmented stone and muscle",
+     "occ": [
+      "w27occ44",
+      "w4863",
+      "w38occ36",
+      "w4864",
+      "w340occ6",
+      "w24occ31",
+      "w1191"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w27occ44",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 695,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n70 | surroundings | a whip of segmented stone and muscle"
+  },
+  {
+   "key": "deep chambers",
+   "variants": [
+    {
+     "surface": "the deep chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ57"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w494occ3",
+     "occs": [
+      "w494occ3",
+      "w2656occ4"
+     ],
+     "line": 72,
+     "text": "deep chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the deep chambers",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    72,
+    74
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 72,
+     "words": "To the deep chambers",
+     "ref": "the_reckoning/escalation_and_desperation#w684",
+     "place": "the deep chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 74,
+     "words": "underground sanctuary",
+     "ref": "the_reckoning/escalation_and_desperation#w2146",
+     "place": "the deep chambers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "To the deep chambers",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 706,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n72 | place | To the deep chambers"
+  },
+  {
+   "key": "dark",
+   "variants": [
+    {
+     "surface": "the dark",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ86"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1698",
+     "occs": [
+      "w1698"
+     ],
+     "line": 76,
+     "text": "dark",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1698occ2",
+     "occs": [
+      "w1698occ2"
+     ],
+     "line": 90,
+     "text": "dark",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w1698occ3",
+     "occs": [
+      "w1698occ3"
+     ],
+     "line": 127,
+     "text": "dark",
+     "pass1": "missing",
+     "usage": "adjective"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     127,
+     127
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the dark",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    76,
+    90,
+    127
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 90,
+     "words": "in the dark",
+     "ref": "the_reckoning/escalation_and_desperation#w19occ22",
+     "place": "the dark",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 76,
+     "kind": "surroundings",
+     "words": "the tunnels",
+     "occ": [
+      "w20occ67",
+      "w4893"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ67",
+     "in_pass2": false
+    },
+    {
+     "line": 90,
+     "kind": "surroundings",
+     "words": "a solitary, meaningless death",
+     "occ": [
+      "w27occ61",
+      "w4687",
+      "p26occ93",
+      "w2374",
+      "w2988"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w27occ61",
+     "in_pass2": false
+    },
+    {
+     "line": 127,
+     "kind": "appearance",
+     "words": "large, dark eyes",
+     "occ": [
+      "w2123occ2",
+      "p26occ129",
+      "w1698occ3",
+      "w1180occ3"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2123occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 896,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | adjective\nf1 | yes\n76 | surroundings | the tunnels\n90 | surroundings | a solitary, meaningless death\n127 | appearance | large, dark eyes"
+  },
+  {
+   "key": "tunnels",
+   "variants": [
+    {
+     "surface": "the tunnels",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ67"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4893",
+     "occs": [
+      "w4893"
+     ],
+     "line": 76,
+     "text": "tunnels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the tunnels",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    76,
+    78
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 76,
+     "words": "the dark",
+     "ref": "the_reckoning/escalation_and_desperation#w20occ65",
+     "place": "the tunnels",
+     "verdict": "no"
+    },
+    {
+     "line": 76,
+     "words": "the earth",
+     "ref": "the_reckoning/escalation_and_desperation#w20occ63",
+     "place": "the tunnels",
+     "verdict": "no"
+    },
+    {
+     "line": 76,
+     "words": "supports and barriers",
+     "ref": "the_reckoning/escalation_and_desperation#w4812occ2",
+     "place": "the tunnels",
+     "verdict": "no"
+    },
+    {
+     "line": 76,
+     "words": "dust",
+     "ref": "the_reckoning/escalation_and_desperation#w2508occ3",
+     "place": "the tunnels",
+     "verdict": "no"
+    },
+    {
+     "line": 76,
+     "words": "resonance",
+     "ref": "the_reckoning/escalation_and_desperation#w496occ3",
+     "place": "the tunnels",
+     "verdict": "no"
+    },
+    {
+     "line": 78,
+     "words": "a vast, hidden geode-city",
+     "ref": "the_reckoning/escalation_and_desperation#w27occ49",
+     "place": "the tunnels",
+     "verdict": "no"
+    },
+    {
+     "line": 78,
+     "words": "crystalline structures",
+     "ref": "the_reckoning/escalation_and_desperation#w36occ3",
+     "place": "the tunnels",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 76,
+     "kind": "surroundings",
+     "words": "down into the dark",
+     "occ": [
+      "w402",
+      "w65occ6",
+      "w20occ65",
+      "w1698"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w402",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 817,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n76 | surroundings | down into the dark"
+  },
+  {
+   "key": "deep oceans",
+   "variants": [
+    {
+     "surface": "the deep oceans",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ82"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w494occ4",
+     "occs": [
+      "w494occ4",
+      "w423"
+     ],
+     "line": 86,
+     "text": "deep oceans",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     86,
+     86
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the deep oceans",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    86
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 86,
+     "words": "deep oceans",
+     "ref": "the_reckoning/escalation_and_desperation#w494occ4",
+     "place": "the deep oceans",
+     "verdict": "yes"
+    },
+    {
+     "line": 86,
+     "words": "something moves in the deep oceans",
+     "ref": "the_reckoning/escalation_and_desperation#w128occ2",
+     "place": "the deep oceans",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 86,
+     "kind": "place",
+     "words": "the deep oceans",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 700,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n86 | place | the deep oceans"
+  },
+  {
+   "key": "large crystal formation",
+   "variants": [
+    {
+     "surface": "a large crystal formation",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w27occ60"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w2123",
+     "occs": [
+      "w2123",
+      "w1113",
+      "w152"
+     ],
+     "line": 90,
+     "text": "large crystal formation",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     90,
+     90
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "cradle of tides",
+   "variants": [
+    {
+     "surface": "The Cradle of Tides",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w5032",
+     "occs": [
+      "w5032",
+      "w38occ76",
+      "w5033"
+     ],
+     "line": 149,
+     "text": "Cradle of Tides",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     149,
+     149
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Cradle of Tides",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    149
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 149,
+     "kind": "other",
+     "words": "the unpredictable Cradle of Tides",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 616,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n149 | other | the unpredictable Cradle of Tides"
+  },
+  {
+   "key": "ison reef",
+   "variants": [
+    {
+     "surface": "Ison Reef",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    },
+    {
+     "surface": "the Ison Reef",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ174"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4940",
+     "occs": [
+      "w4940",
+      "w4941"
+     ],
+     "line": 111,
+     "text": "Ison Reef",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4940occ2",
+     "occs": [
+      "w4940occ2",
+      "w4941occ2"
+     ],
+     "line": 145,
+     "text": "Ison Reef",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     111,
+     111
+    ],
+    [
+     145,
+     145
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ison Reef",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "the Ison Reef",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    111,
+    145,
+    147
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 145,
+     "words": "aquatic network",
+     "ref": "the_reckoning/escalation_and_desperation#w515",
+     "place": "the Ison Reef",
+     "verdict": "no"
+    },
+    {
+     "line": 145,
+     "words": "flowing from the Ison Reef to the Hallowmist mists",
+     "ref": "the_reckoning/escalation_and_desperation#w94occ2",
+     "place": "the Ison Reef",
+     "verdict": "yes"
+    },
+    {
+     "line": 147,
+     "words": "The stone-kin offer shelter",
+     "ref": "the_reckoning/escalation_and_desperation#w10occ53",
+     "place": "the Ison Reef",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 111,
+     "kind": "surroundings",
+     "words": "deep channels of the Ison Reef",
+     "occ": [
+      "w494occ5",
+      "w138",
+      "w38occ47",
+      "w20occ96",
+      "w4940",
+      "w4941"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w494occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 145,
+     "kind": "surroundings",
+     "words": "flowing from the Ison Reef to the Hallowmist mists",
+     "occ": [
+      "w94occ2",
+      "w63occ13",
+      "w20occ174",
+      "w4940occ2",
+      "w4941occ2",
+      "w71occ56",
+      "w20occ175",
+      "w5026",
+      "w4679"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w94occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 874,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\nf3 | no\n111 | surroundings | deep channels of the Ison Reef\n145 | surroundings | flowing from the Ison Reef to the Hallowmist mists"
+  },
+  {
+   "key": "abyssal grotto",
+   "variants": [
+    {
+     "surface": "Abyssal Grotto",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    },
+    {
+     "surface": "the Abyssal Grotto",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ143"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4967",
+     "occs": [
+      "w4967",
+      "w4968"
+     ],
+     "line": 121,
+     "text": "Abyssal Grotto",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4967occ2",
+     "occs": [
+      "w4967occ2",
+      "w4968occ2"
+     ],
+     "line": 129,
+     "text": "Abyssal Grotto",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     121,
+     121
+    ],
+    [
+     129,
+     129
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Abyssal Grotto",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "the Abyssal Grotto",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    121,
+    129
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 129,
+     "words": "comforting darkness",
+     "ref": "the_reckoning/escalation_and_desperation#w4997",
+     "place": "the Abyssal Grotto",
+     "verdict": "no"
+    },
+    {
+     "line": 129,
+     "words": "underwater caves",
+     "ref": "the_reckoning/escalation_and_desperation#w4998",
+     "place": "the Abyssal Grotto",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 121,
+     "kind": "appearance",
+     "words": "the coolness of the deep Abyssal Grotto",
+     "occ": [
+      "w20occ121",
+      "w4966",
+      "w38occ58",
+      "w20occ122",
+      "w494occ6",
+      "w4967",
+      "w4968"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ121",
+     "in_pass2": false
+    },
+    {
+     "line": 129,
+     "kind": "surroundings",
+     "words": "the comforting darkness of the underwater caves they called home",
+     "occ": [
+      "w20occ140",
+      "w4997",
+      "w1694",
+      "w38occ66",
+      "w20occ141",
+      "w4998",
+      "w548",
+      "w139occ16",
+      "w245",
+      "w2709occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ140",
+     "in_pass2": true
+    },
+    {
+     "line": 129,
+     "kind": "function",
+     "words": "the sacred silence of the Abyssal Grotto they were tasked to guard",
+     "occ": [
+      "w20occ142",
+      "w2875",
+      "w665occ2",
+      "w38occ67",
+      "w20occ143",
+      "w4967occ2",
+      "w4968occ2",
+      "w139occ17",
+      "w365occ24",
+      "w4999",
+      "w71occ47",
+      "w3614"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ142",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 900,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\n121 | appearance | the coolness of the deep Abyssal Grotto\n129 | surroundings | the comforting darkness of the underwater caves they called home\n129 | function | the sacred silence of the Abyssal Grotto they were tasked to guard"
+  },
+  {
+   "key": "mountain",
+   "variants": [
+    {
+     "surface": "the mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ102"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w2439",
+     "occs": [
+      "w2439"
+     ],
+     "line": 84,
+     "text": "Mountain",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w717",
+     "occs": [
+      "w717"
+     ],
+     "line": 113,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     84,
+     84
+    ],
+    [
+     113,
+     113
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountain",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    84,
+    113
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 113,
+     "words": "dappled light filtering through the reef",
+     "ref": "the_reckoning/escalation_and_desperation#w4952",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 113,
+     "words": "mountain and desert fronts",
+     "ref": "the_reckoning/escalation_and_desperation#w717",
+     "place": "the mountain",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 113,
+     "kind": "surroundings",
+     "words": "dappled light filtering through the reef",
+     "occ": [
+      "w4952",
+      "w1136occ3",
+      "w3540",
+      "w35occ5",
+      "w20occ104",
+      "w4953"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4952",
+     "in_pass2": true
+    },
+    {
+     "line": 113,
+     "kind": "surroundings",
+     "words": "mountain and desert fronts",
+     "occ": [
+      "w717",
+      "w24occ48",
+      "w1508occ8",
+      "w4948"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w717",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 856,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective | Mountain Giants\no2 | place | the mountain\nf1 | no\nf2 | yes\n113 | surroundings | dappled light filtering through the reef\n113 | surroundings | mountain and desert fronts"
+  },
+  {
+   "key": "reef",
+   "variants": [
+    {
+     "surface": "the reef",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ180"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4941",
+     "occs": [
+      "w4941"
+     ],
+     "line": 111,
+     "text": "Reef",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4953",
+     "occs": [
+      "w4953"
+     ],
+     "line": 113,
+     "text": "reef",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4941occ2",
+     "occs": [
+      "w4941occ2"
+     ],
+     "line": 145,
+     "text": "Reef",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4953occ2",
+     "occs": [
+      "w4953occ2"
+     ],
+     "line": 149,
+     "text": "reef",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     111,
+     111
+    ],
+    [
+     113,
+     113
+    ],
+    [
+     145,
+     145
+    ],
+    [
+     149,
+     149
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the reef",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    111,
+    113,
+    145,
+    149
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 149,
+     "words": "the reef",
+     "ref": "the_reckoning/escalation_and_desperation#w20occ180",
+     "place": "the reef",
+     "verdict": "yes"
+    },
+    {
+     "line": 149,
+     "words": "hidden paths of the reef",
+     "ref": "the_reckoning/escalation_and_desperation#w2715occ2",
+     "place": "the reef",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 111,
+     "kind": "surroundings",
+     "words": "deep channels of the Ison Reef",
+     "occ": [
+      "w494occ5",
+      "w138",
+      "w38occ47",
+      "w20occ96",
+      "w4940",
+      "w4941"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w494occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 113,
+     "kind": "surroundings",
+     "words": "filtering through the reef",
+     "occ": [
+      "w3540",
+      "w35occ5",
+      "w20occ104",
+      "w4953"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w3540",
+     "in_pass2": false
+    },
+    {
+     "line": 145,
+     "kind": "surroundings",
+     "words": "flowing from the Ison Reef",
+     "occ": [
+      "w94occ2",
+      "w63occ13",
+      "w20occ174",
+      "w4940occ2",
+      "w4941occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w94occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 149,
+     "kind": "surroundings",
+     "words": "hidden paths of the reef",
+     "occ": [
+      "w2715occ2",
+      "w917",
+      "w38occ74",
+      "w20occ180",
+      "w4953occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2715occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 1063,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | place\nf1 | yes\nf2 | yes\n111 | surroundings | deep channels of the Ison Reef\n113 | surroundings | filtering through the reef\n145 | surroundings | flowing from the Ison Reef\n149 | surroundings | hidden paths of the reef"
+  },
+  {
+   "key": "deep abyssal grotto",
+   "variants": [
+    {
+     "surface": "the deep Abyssal Grotto",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ122"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w494occ6",
+     "occs": [
+      "w494occ6",
+      "w4967",
+      "w4968"
+     ],
+     "line": 121,
+     "text": "deep Abyssal Grotto",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     121,
+     121
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the deep Abyssal Grotto",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    121
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 121,
+     "words": "the coolness of the deep Abyssal Grotto",
+     "ref": "the_reckoning/escalation_and_desperation#w20occ121",
+     "place": "the deep Abyssal Grotto",
+     "verdict": "no"
+    },
+    {
+     "line": 121,
+     "words": "the taste of plankton-rich water",
+     "ref": "the_reckoning/escalation_and_desperation#w20occ123",
+     "place": "the deep Abyssal Grotto",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 121,
+     "kind": "adjective",
+     "words": "the deep Abyssal Grotto",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 740,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n121 | adjective | the deep Abyssal Grotto"
+  },
+  {
+   "key": "underwater caves",
+   "variants": [
+    {
+     "surface": "the underwater caves",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ141"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w4998",
+     "occs": [
+      "w4998",
+      "w548"
+     ],
+     "line": 129,
+     "text": "underwater caves",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     129,
+     129
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the underwater caves",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    129
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 129,
+     "words": "the comforting darkness",
+     "ref": "the_reckoning/escalation_and_desperation#w20occ140",
+     "place": "the underwater caves",
+     "verdict": "yes"
+    },
+    {
+     "line": 129,
+     "words": "sacred silence",
+     "ref": "the_reckoning/escalation_and_desperation#w2875",
+     "place": "the underwater caves",
+     "verdict": "yes"
+    },
+    {
+     "line": 129,
+     "words": "their waters",
+     "ref": "the_reckoning/escalation_and_desperation#w48occ28",
+     "place": "the underwater caves",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 129,
+     "kind": "place",
+     "words": "the underwater caves they called home",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 749,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n129 | place | the underwater caves they called home"
+  },
+  {
+   "key": "saltspire lighthouse",
+   "variants": [
+    {
+     "surface": "Saltspire Lighthouse",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/escalation_and_desperation#w5000"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w5000",
+     "occs": [
+      "w5000",
+      "w5001"
+     ],
+     "line": 129,
+     "text": "Saltspire Lighthouse",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     129,
+     129
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Saltspire Lighthouse",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    129
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 129,
+     "words": "comforting darkness",
+     "ref": "the_reckoning/escalation_and_desperation#w4997",
+     "place": "Saltspire Lighthouse",
+     "verdict": "no"
+    },
+    {
+     "line": 129,
+     "words": "Saltspire Lighthouse",
+     "ref": "the_reckoning/escalation_and_desperation#w5000",
+     "place": "Saltspire Lighthouse",
+     "verdict": "yes"
+    },
+    {
+     "line": 129,
+     "words": "strange lights",
+     "ref": "the_reckoning/escalation_and_desperation#w1546",
+     "place": "Saltspire Lighthouse",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 129,
+     "kind": "place",
+     "words": "Saltspire Lighthouse",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 759,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\n129 | place | Saltspire Lighthouse"
+  },
+  {
+   "key": "bedrock of the world",
+   "variants": [
+    {
+     "surface": "the bedrock of the world",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ153"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w350",
+     "occs": [
+      "w350",
+      "w38occ70",
+      "w20occ154",
+      "w510"
+     ],
+     "line": 135,
+     "text": "bedrock of the world",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     135,
+     135
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crucible of the anunnaki",
+   "variants": [
+    {
+     "surface": "the Crucible of the Anunnaki",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ157"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w5018",
+     "occs": [
+      "w5018",
+      "w38occ71",
+      "w20occ158",
+      "w2976occ9"
+     ],
+     "line": 139,
+     "text": "Crucible of the Anunnaki",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     139,
+     139
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Crucible of the Anunnaki",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    139
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 139,
+     "kind": "place",
+     "words": "the Crucible of the Anunnaki",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 686,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n139 | place | the Crucible of the Anunnaki"
+  },
+  {
+   "key": "mountains",
+   "variants": [
+    {
+     "surface": "the mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ159"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w2184",
+     "occs": [
+      "w2184"
+     ],
+     "line": 139,
+     "text": "mountains",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     139,
+     139
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountains",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    139
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 139,
+     "words": "the mountains",
+     "ref": "the_reckoning/escalation_and_desperation#w20occ159",
+     "place": "the mountains",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 139,
+     "kind": "place",
+     "words": "the mountains",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n139 | place | the mountains"
+  },
+  {
+   "key": "deserts",
+   "variants": [
+    {
+     "surface": "the deserts",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ160"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w5021",
+     "occs": [
+      "w5021"
+     ],
+     "line": 139,
+     "text": "deserts",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     139,
+     139
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the deserts",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    139
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 139,
+     "words": "the deserts",
+     "ref": "the_reckoning/escalation_and_desperation#w20occ160",
+     "place": "the deserts",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 139,
+     "kind": "place",
+     "words": "the deserts",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 681,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n139 | place | the deserts"
+  },
+  {
+   "key": "hallowmist mists",
+   "variants": [
+    {
+     "surface": "the Hallowmist mists",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/escalation_and_desperation#w20occ175"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/escalation_and_desperation#w5026",
+     "occs": [
+      "w5026",
+      "w4679"
+     ],
+     "line": 145,
+     "text": "Hallowmist mists",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     145,
+     145
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  }
+ ],
+ "counts": {
+  "subjects": 34,
+  "read": 26,
+  "occurrences": 52,
+  "pass1_model": 29,
+  "pass1_text match": 13,
+  "pass1_missing": 10,
+  "usage": {
+   "place": 42,
+   "figurative": 3,
+   "adjective": 2,
+   "other": 1,
+   "unclear": 0,
+   "null": 4
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 32,
+   "no": 30,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 9,
+   "surroundings": 27,
+   "spatial": 3,
+   "former_state": 3,
+   "function": 6,
+   "guardian": 3,
+   "inhabitant": 4,
+   "rule": 3,
+   "alias": 4
+  },
+  "missed_descriptions": 14,
+  "unverified": 15,
+  "unparsed": 0,
+  "truncated": 1,
+  "failures": 4,
+  "model_seconds": 91.4
+ },
+ "seconds_this_run": 91.5
+}

@@ -1,0 +1,1788 @@
+{
+ "chapter": "age_of_servitude/queens_assessment",
+ "think": false,
+ "basis": "identification only: no owner, value, rank or approval",
+ "entries": [
+  {
+   "surface": "Northern Nexus Site",
+   "count": 2,
+   "lines": [
+    9,
+    219
+   ],
+   "mentions": [
+    {
+     "line": 9,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "region",
+     "type_given": "region",
+     "named": true
+    },
+    {
+     "line": 219,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "region",
+     "type_given": "region",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [
+    "capitalised mid-sentence"
+   ],
+   "variants": [],
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "model_count": 2,
+   "text_match_count": 0,
+   "location_ref": null
+  },
+  {
+   "surface": "Tidecaller Mountain clearing",
+   "count": 1,
+   "lines": [
+    9
+   ],
+   "mentions": [
+    {
+     "line": 9,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": null
+  },
+  {
+   "surface": "clearing",
+   "count": 2,
+   "lines": [
+    9,
+    51
+   ],
+   "mentions": [
+    {
+     "line": 9,
+     "occ": [],
+     "ref": null,
+     "source": "text match"
+    },
+    {
+     "line": 51,
+     "occ": [
+      "w2539"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w2539",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "age_of_servitude/queens_assessment#w2539"
+  },
+  {
+   "surface": "Needle",
+   "count": 2,
+   "lines": [
+    12,
+    227
+   ],
+   "mentions": [
+    {
+     "line": 12,
+     "occ": [],
+     "ref": null,
+     "source": "text match"
+    },
+    {
+     "line": 227,
+     "occ": [
+      "w3448occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3448occ2",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [
+    "capitalised mid-sentence"
+   ],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "age_of_servitude/queens_assessment#w3448occ2"
+  },
+  {
+   "surface": "atmosphere",
+   "count": 2,
+   "lines": [
+    17,
+    21
+   ],
+   "mentions": [
+    {
+     "line": 17,
+     "occ": [
+      "w1244"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1244",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    },
+    {
+     "line": 21,
+     "occ": [
+      "w1244occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1244occ2",
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "age_of_servitude/queens_assessment#w1244"
+  },
+  {
+   "surface": "mountain",
+   "count": 5,
+   "lines": [
+    17,
+    51,
+    109,
+    117,
+    131
+   ],
+   "mentions": [
+    {
+     "line": 17,
+     "occ": [
+      "w717"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 51,
+     "occ": [
+      "w717occ4"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ4",
+     "source": "text match"
+    },
+    {
+     "line": 109,
+     "occ": [
+      "w717occ6"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ6",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 117,
+     "occ": [
+      "w717occ7"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ7",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 131,
+     "occ": [
+      "w717occ8"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ8",
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 3,
+   "text_match_count": 2,
+   "location_ref": "age_of_servitude/queens_assessment#w717"
+  },
+  {
+   "surface": "The vessel",
+   "count": 2,
+   "lines": [
+    21,
+    133
+   ],
+   "mentions": [
+    {
+     "line": 21,
+     "occ": [
+      "w10",
+      "w2960occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w10",
+     "source": "text match"
+    },
+    {
+     "line": 133,
+     "occ": [
+      "w10occ24",
+      "w2960occ5"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w10occ24",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "age_of_servitude/queens_assessment#w10occ24"
+  },
+  {
+   "surface": "ground",
+   "count": 2,
+   "lines": [
+    21,
+    135
+   ],
+   "mentions": [
+    {
+     "line": 21,
+     "occ": [
+      "w196"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w196",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 135,
+     "occ": [
+      "w196occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w196occ2",
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "age_of_servitude/queens_assessment#w196"
+  },
+  {
+   "surface": "Earth's atmosphere",
+   "count": 1,
+   "lines": [
+    21
+   ],
+   "mentions": [
+    {
+     "line": 21,
+     "occ": [
+      "w116",
+      "p117occ3",
+      "w1244occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w116",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w116"
+  },
+  {
+   "surface": "Needle construction site",
+   "count": 1,
+   "lines": [
+    33
+   ],
+   "mentions": [
+    {
+     "line": 33,
+     "occ": [
+      "w3448",
+      "w2668occ2",
+      "w1260"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3448",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w3448"
+  },
+  {
+   "surface": "crystalline tower",
+   "count": 1,
+   "lines": [
+    33
+   ],
+   "mentions": [
+    {
+     "line": 33,
+     "occ": [
+      "w36",
+      "w3501"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w36",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w36"
+  },
+  {
+   "surface": "mountain bedrock",
+   "count": 1,
+   "lines": [
+    33
+   ],
+   "mentions": [
+    {
+     "line": 33,
+     "occ": [
+      "w717occ2",
+      "w350occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ2",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w717occ2"
+  },
+  {
+   "surface": "ancient forests",
+   "count": 1,
+   "lines": [
+    35
+   ],
+   "mentions": [
+    {
+     "line": 35,
+     "occ": [
+      "w821",
+      "w2401"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w821",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w821"
+  },
+  {
+   "surface": "mountain caves",
+   "count": 2,
+   "lines": [
+    35,
+    99
+   ],
+   "mentions": [
+    {
+     "line": 35,
+     "occ": [
+      "w717occ3",
+      "w548"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ3",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 99,
+     "occ": [
+      "w717occ5",
+      "w548occ3"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ5",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure",
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 2,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w717occ3"
+  },
+  {
+   "surface": "the mountain",
+   "count": 3,
+   "lines": [
+    51,
+    99,
+    131
+   ],
+   "mentions": [
+    {
+     "line": 51,
+     "occ": [
+      "w20occ20",
+      "w717occ4"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w20occ20",
+     "source": "text match"
+    },
+    {
+     "line": 99,
+     "occ": [
+      "w20occ35",
+      "w717occ5"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w20occ35",
+     "source": "text match"
+    },
+    {
+     "line": 131,
+     "occ": [
+      "w20occ52",
+      "w717occ8"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w20occ52",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 2,
+   "location_ref": "age_of_servitude/queens_assessment#w20occ52"
+  },
+  {
+   "surface": "living jade-colored stone",
+   "count": 1,
+   "lines": [
+    53
+   ],
+   "mentions": [
+    {
+     "line": 53,
+     "occ": [
+      "w470",
+      "w1384occ3",
+      "p189occ11",
+      "w1885",
+      "w340occ4"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w470",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w470"
+  },
+  {
+   "surface": "ocean",
+   "count": 9,
+   "lines": [
+    53,
+    85,
+    115,
+    117,
+    194,
+    222,
+    231,
+    235,
+    243
+   ],
+   "mentions": [
+    {
+     "line": 53,
+     "occ": [
+      "w1255"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1255",
+     "source": "text match"
+    },
+    {
+     "line": 85,
+     "occ": [
+      "w1255occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1255occ2",
+     "source": "text match"
+    },
+    {
+     "line": 115,
+     "occ": [
+      "w1255occ3"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1255occ3",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    },
+    {
+     "line": 117,
+     "occ": [
+      "w1255occ4"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1255occ4",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    },
+    {
+     "line": 194,
+     "occ": [
+      "w1255occ5"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1255occ5",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 222,
+     "occ": [],
+     "ref": null,
+     "source": "text match"
+    },
+    {
+     "line": 231,
+     "occ": [
+      "w1255occ6"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1255occ6",
+     "source": "text match"
+    },
+    {
+     "line": 235,
+     "occ": [
+      "w1255occ7"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1255occ7",
+     "source": "text match"
+    },
+    {
+     "line": 243,
+     "occ": [
+      "w1255occ8"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1255occ8",
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [
+    "Ocean"
+   ],
+   "types": [
+    "material",
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 3,
+   "text_match_count": 6,
+   "location_ref": "age_of_servitude/queens_assessment#w1255occ3"
+  },
+  {
+   "surface": "Ocean",
+   "count": 1,
+   "lines": [
+    109
+   ],
+   "mentions": [
+    {
+     "line": 109,
+     "occ": [
+      "w3937"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w3937",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [
+    "ocean"
+   ],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w3937"
+  },
+  {
+   "surface": "desert",
+   "count": 11,
+   "lines": [
+    109,
+    115,
+    117,
+    166,
+    192,
+    194,
+    231,
+    235,
+    237,
+    241,
+    243
+   ],
+   "mentions": [
+    {
+     "line": 109,
+     "occ": [
+      "w1508"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 115,
+     "occ": [
+      "w1508occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ2",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 117,
+     "occ": [
+      "w1508occ3"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ3",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 166,
+     "occ": [
+      "w1508occ5"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ5",
+     "source": "text match"
+    },
+    {
+     "line": 192,
+     "occ": [
+      "w1508occ7"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ7",
+     "source": "text match"
+    },
+    {
+     "line": 194,
+     "occ": [
+      "w1508occ8"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ8",
+     "source": "text match"
+    },
+    {
+     "line": 231,
+     "occ": [
+      "w1508occ9"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ9",
+     "source": "text match"
+    },
+    {
+     "line": 235,
+     "occ": [
+      "w1508occ10"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ10",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 237,
+     "occ": [
+      "w1508occ11"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ11",
+     "source": "text match"
+    },
+    {
+     "line": 241,
+     "occ": [
+      "w1508occ12"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ12",
+     "source": "text match"
+    },
+    {
+     "line": 243,
+     "occ": [
+      "w1508occ13"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ13",
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 4,
+   "text_match_count": 7,
+   "location_ref": "age_of_servitude/queens_assessment#w1508"
+  },
+  {
+   "surface": "forest",
+   "count": 3,
+   "lines": [
+    109,
+    115,
+    117
+   ],
+   "mentions": [
+    {
+     "line": 109,
+     "occ": [
+      "w1413"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1413",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 115,
+     "occ": [
+      "w1413occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1413occ2",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 117,
+     "occ": [
+      "w1413occ3"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1413occ3",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 3,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w1413"
+  },
+  {
+   "surface": "the vessel's entrance",
+   "count": 1,
+   "lines": [
+    131
+   ],
+   "mentions": [
+    {
+     "line": 131,
+     "occ": [
+      "w20occ51",
+      "w2960occ4",
+      "p117occ14",
+      "w3573"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w20occ51",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w20occ51"
+  },
+  {
+   "surface": "the ground",
+   "count": 1,
+   "lines": [
+    135
+   ],
+   "mentions": [
+    {
+     "line": 135,
+     "occ": [
+      "w20occ58",
+      "w196occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w20occ58",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w20occ58"
+  },
+  {
+   "surface": "Manufacturing Complex (Consciousness-Programming Chamber)",
+   "count": 1,
+   "lines": [
+    144
+   ],
+   "mentions": [
+    {
+     "line": 144,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [
+    "capitalised mid-sentence"
+   ],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": null
+  },
+  {
+   "surface": "the consciousness-programming chamber",
+   "count": 1,
+   "lines": [
+    152
+   ],
+   "mentions": [
+    {
+     "line": 152,
+     "occ": [
+      "w20occ62",
+      "w30occ19",
+      "p189occ28",
+      "w3587",
+      "w2662"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w20occ62",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w20occ62"
+  },
+  {
+   "surface": "construction sites",
+   "count": 2,
+   "lines": [
+    156,
+    200
+   ],
+   "mentions": [
+    {
+     "line": 156,
+     "occ": [
+      "w2668occ9",
+      "w1359occ4"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w2668occ9",
+     "source": "text match"
+    },
+    {
+     "line": 200,
+     "occ": [
+      "w2668occ12",
+      "w1359occ5"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w2668occ12",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "age_of_servitude/queens_assessment#w2668occ12"
+  },
+  {
+   "surface": "desert populations",
+   "count": 1,
+   "lines": [
+    166
+   ],
+   "mentions": [
+    {
+     "line": 166,
+     "occ": [
+      "w1508occ4",
+      "w3066occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ4",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w1508occ4"
+  },
+  {
+   "surface": "coastal visits",
+   "count": 1,
+   "lines": [
+    166
+   ],
+   "mentions": [
+    {
+     "line": 166,
+     "occ": [
+      "w458",
+      "w4021"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w458",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w458"
+  },
+  {
+   "surface": "mountain territories",
+   "count": 1,
+   "lines": [
+    168
+   ],
+   "mentions": [
+    {
+     "line": 168,
+     "occ": [
+      "w717occ9",
+      "w2438"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ9",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w717occ9"
+  },
+  {
+   "surface": "territories",
+   "count": 3,
+   "lines": [
+    168,
+    202,
+    243
+   ],
+   "mentions": [
+    {
+     "line": 168,
+     "occ": [
+      "w2438"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w2438",
+     "source": "text match"
+    },
+    {
+     "line": 202,
+     "occ": [
+      "w2438occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w2438occ2",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 243,
+     "occ": [
+      "w2438occ3"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w2438occ3",
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 2,
+   "location_ref": "age_of_servitude/queens_assessment#w2438occ2"
+  },
+  {
+   "surface": "high peaks",
+   "count": 1,
+   "lines": [
+    168
+   ],
+   "mentions": [
+    {
+     "line": 168,
+     "occ": [
+      "w2758",
+      "w2577"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w2758",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w2758"
+  },
+  {
+   "surface": "mountain Giant habitat",
+   "count": 1,
+   "lines": [
+    168
+   ],
+   "mentions": [
+    {
+     "line": 168,
+     "occ": [
+      "w717occ10",
+      "w1399occ13",
+      "w3942occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ10",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w717occ10"
+  },
+  {
+   "surface": "aerial meditations",
+   "count": 1,
+   "lines": [
+    170
+   ],
+   "mentions": [
+    {
+     "line": 170,
+     "occ": [
+      "w4024",
+      "w4025"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w4024",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w4024"
+  },
+  {
+   "surface": "the programming chamber",
+   "count": 1,
+   "lines": [
+    180
+   ],
+   "mentions": [
+    {
+     "line": 180,
+     "occ": [
+      "w20occ71",
+      "w3587occ4",
+      "w2662occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w20occ71",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w20occ71"
+  },
+  {
+   "surface": "mountain site",
+   "count": 1,
+   "lines": [
+    190
+   ],
+   "mentions": [
+    {
+     "line": 190,
+     "occ": [
+      "w717occ11",
+      "w1260occ4"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w717occ11",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w717occ11"
+  },
+  {
+   "surface": "desert construction zones",
+   "count": 1,
+   "lines": [
+    190
+   ],
+   "mentions": [
+    {
+     "line": 190,
+     "occ": [
+      "w1508occ6",
+      "w2668occ11",
+      "w3507occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1508occ6",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w1508occ6"
+  },
+  {
+   "surface": "soil",
+   "count": 1,
+   "lines": [
+    200
+   ],
+   "mentions": [
+    {
+     "line": 200,
+     "occ": [
+      "w1254"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1254",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w1254"
+  },
+  {
+   "surface": "Tidecaller Mountain",
+   "count": 1,
+   "lines": [
+    219
+   ],
+   "mentions": [
+    {
+     "line": 219,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [
+    "capitalised mid-sentence"
+   ],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": null
+  },
+  {
+   "surface": "tribal gatherings",
+   "count": 1,
+   "lines": [
+    231
+   ],
+   "mentions": [
+    {
+     "line": 231,
+     "occ": [
+      "w4085",
+      "w4086"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w4085",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w4085"
+  },
+  {
+   "surface": "coastal weather patterns",
+   "count": 1,
+   "lines": [
+    243
+   ],
+   "mentions": [
+    {
+     "line": 243,
+     "occ": [
+      "w458occ2",
+      "w3963occ5",
+      "w97occ8"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w458occ2",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w458occ2"
+  },
+  {
+   "surface": "The Garden",
+   "count": 1,
+   "lines": [
+    253
+   ],
+   "mentions": [
+    {
+     "line": 253,
+     "occ": [
+      "w10occ42",
+      "w1677occ2"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w10occ42",
+     "source": "model",
+     "type": "region",
+     "type_given": "region",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w10occ42"
+  },
+  {
+   "surface": "cold mathematics",
+   "count": 1,
+   "lines": [
+    255
+   ],
+   "mentions": [
+    {
+     "line": 255,
+     "occ": [
+      "w2268",
+      "w2474occ6"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w2268",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w2268"
+  },
+  {
+   "surface": "end of chapter 008-queens assessment",
+   "count": 1,
+   "lines": [
+    257
+   ],
+   "mentions": [
+    {
+     "line": 257,
+     "occ": [
+      "w1091occ2",
+      "w38occ33",
+      "w1092occ2",
+      "w3805occ2",
+      "p189occ43",
+      "w3806occ2",
+      "w1556occ4"
+     ],
+     "ref": "age_of_servitude/queens_assessment#w1091occ2",
+     "source": "model",
+     "type": "ambiguous",
+     "type_given": "ambiguous",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "ambiguous"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "age_of_servitude/queens_assessment#w1091occ2"
+  }
+ ],
+ "unverified": [
+  {
+   "line": 53,
+   "words": "mountain caves",
+   "unsure": false,
+   "type": "terrain"
+  },
+  {
+   "line": 115,
+   "words": "mountain",
+   "unsure": false,
+   "type": "terrain"
+  }
+ ],
+ "unparsed": [],
+ "calls": [
+  {
+   "seconds": 3.4,
+   "truncated": false,
+   "prompt_tokens": 1583,
+   "generated_tokens": 115,
+   "thinking_chars": 0,
+   "lines": [
+    4,
+    65
+   ]
+  },
+  {
+   "seconds": 3.3,
+   "truncated": false,
+   "prompt_tokens": 1559,
+   "generated_tokens": 112,
+   "thinking_chars": 0,
+   "lines": [
+    67,
+    121
+   ]
+  },
+  {
+   "seconds": 3.7,
+   "truncated": false,
+   "prompt_tokens": 1638,
+   "generated_tokens": 133,
+   "thinking_chars": 0,
+   "lines": [
+    123,
+    188
+   ]
+  },
+  {
+   "seconds": 3.8,
+   "truncated": false,
+   "prompt_tokens": 1652,
+   "generated_tokens": 132,
+   "thinking_chars": 0,
+   "lines": [
+    190,
+    253
+   ]
+  },
+  {
+   "seconds": 0.7,
+   "truncated": false,
+   "prompt_tokens": 385,
+   "generated_tokens": 27,
+   "thinking_chars": 0,
+   "lines": [
+    255,
+    257
+   ]
+  }
+ ],
+ "counts": {
+  "entries": 42,
+  "mentions": 78,
+  "model_mentions": 53,
+  "text_match_mentions": 25,
+  "unsure_entries": 0,
+  "unverified": 2,
+  "unparsed_lines": 0,
+  "calls": 5,
+  "truncated_calls": 0,
+  "rejected": 0,
+  "incomplete_lines": 0,
+  "named_entries": 9,
+  "type_structure": 11,
+  "type_terrain": 22,
+  "type_region": 2,
+  "type_material": 8,
+  "type_not_place": 0,
+  "type_ambiguous": 1,
+  "type_untyped": 0
+ },
+ "rejected": [],
+ "incomplete": [],
+ "seconds_total": 14.9,
+ "chapter_number": "008",
+ "source": {
+  "path": "book_02_age_of_servitude/008_queens_assessment.md",
+  "sha256": "44a5a76828486f7a5bb77cc5c38da579faf7c10ecddedadac0f5bf5095ceeb08"
+ },
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "chunk": 6000,
+  "think": false,
+  "prompt_sha": "edabc38771f6"
+ }
+}

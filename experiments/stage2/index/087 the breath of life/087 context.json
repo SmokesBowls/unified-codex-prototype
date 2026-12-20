@@ -1,0 +1,10863 @@
+{
+ "chapter": "fragmented_beginning/the_breath_of_life",
+ "chapter_number": "087",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "6222894317b8",
+  "descriptions_sha": "c05681de8997"
+ },
+ "source": {
+  "path": "book_16_fragmented_beginning/087_the_breath_of_life.md",
+  "sha256": "618e8f00753f7bc38e2491caae5f6d1dc9d15973af8cc1c12f6bb6fa04e24af9"
+ },
+ "subjects": [
+  {
+   "key": "sodden ground",
+   "variants": [
+    {
+     "surface": "the sodden ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w19131",
+     "occs": [
+      "w19131",
+      "w196"
+     ],
+     "line": 4,
+     "text": "sodden ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the sodden ground",
+     "status": "described",
+     "facts": 13
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "sodden ground",
+     "ref": "fragmented_beginning/the_breath_of_life#w19131",
+     "place": "the sodden ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "marshlands",
+     "ref": "fragmented_beginning/the_breath_of_life#w18960",
+     "place": "the sodden ground",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "solid earth",
+     "ref": "fragmented_beginning/the_breath_of_life#w4777",
+     "place": "the sodden ground",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "soggy soil",
+     "ref": "fragmented_beginning/the_breath_of_life#w19132",
+     "place": "the sodden ground",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "sparse trees",
+     "ref": "fragmented_beginning/the_breath_of_life#w11896",
+     "place": "the sodden ground",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "dense canopy",
+     "ref": "fragmented_beginning/the_breath_of_life#w3098",
+     "place": "the sodden ground",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "filtered the sunlight into emerald shafts",
+     "ref": "fragmented_beginning/the_breath_of_life#w6852",
+     "place": "the sodden ground",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "Mist rose",
+     "ref": "fragmented_beginning/the_breath_of_life#w12961",
+     "place": "the sodden ground",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "sunlight",
+     "ref": "fragmented_beginning/the_breath_of_life#w1400",
+     "place": "the sodden ground",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "emerald shafts",
+     "ref": "fragmented_beginning/the_breath_of_life#w12340",
+     "place": "the sodden ground",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "air grew thick with moisture",
+     "ref": "fragmented_beginning/the_breath_of_life#w1245",
+     "place": "the sodden ground",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "sweet-pungent scent of decaying vegetation",
+     "ref": "fragmented_beginning/the_breath_of_life#w11346",
+     "place": "the sodden ground",
+     "verdict": "no"
+    },
+    {
+     "line": 5,
+     "words": "where the water and earth can no longer be distinguished from one another",
+     "ref": "fragmented_beginning/the_breath_of_life#w29",
+     "place": "the sodden ground",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "Mist rose from the sodden ground as Tran, Thang, and Caelum approached the marshlands. The terrain had been gradually transforming for the past day—solid earth giving way to increasingly soggy soil, sparse trees thickening into a dense canopy that filtered the sunlight into emerald shafts. The air grew thick with moisture and the sweet-pungent scent of decaying vegetation.",
+     "occ": [
+      "w12961",
+      "w422",
+      "w63",
+      "w20occ2",
+      "w19131",
+      "w196",
+      "w52",
+      "w5453",
+      "p26",
+      "w17125",
+      "p26occ2",
+      "w24",
+      "w18671",
+      "w1579",
+      "w20occ3",
+      "w18960",
+      "p7",
+      "w10",
+      "w3128",
+      "w98",
+      "w244",
+      "w1238",
+      "w1968",
+      "w324",
+      "w20occ4",
+      "w2282",
+      "w792",
+      "p9",
+      "w4777",
+      "w1717",
+      "w1141",
+      "w1104",
+      "w71",
+      "w2014",
+      "w19132",
+      "w1254",
+      "p26occ3",
+      "w11896",
+      "w1714",
+      "w16686",
+      "w65",
+      "w27",
+      "w3098",
+      "w12120",
+      "w60",
+      "w6852",
+      "w20occ5",
+      "w1400",
+      "w65occ2",
+      "w12340",
+      "w12054",
+      "p7occ2",
+      "w10occ2",
+      "w1245",
+      "w954",
+      "w6862",
+      "w88",
+      "w3950",
+      "w24occ2",
+      "w20occ6",
+      "w11346",
+      "p189occ2",
+      "w19133",
+      "w1315",
+      "w38occ2",
+      "w11131",
+      "w433",
+      "p7occ3"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w12961",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.0,
+    "truncated": false,
+    "prompt_tokens": 2788,
+    "generated_tokens": 158,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\n4 | surroundings | Mist rose from the sodden ground as Tran, Thang, and Caelum approached the marshlands. The terrain had been gradually transforming for the past day—solid earth giving way to increasingly soggy soil, sparse trees thickening into a dense canopy that filtered the sunlight into emerald shafts. The air grew thick with moisture and the sweet-pungent scent of decaying vegetation."
+  },
+  {
+   "key": "marshlands",
+   "variants": [
+    {
+     "surface": "the marshlands",
+     "types": [
+      "region",
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ3"
+    },
+    {
+     "surface": "The marshlands",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w10occ7"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w18960",
+     "occs": [
+      "w18960"
+     ],
+     "line": 4,
+     "text": "marshlands",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w18960occ2",
+     "occs": [
+      "w18960occ2"
+     ],
+     "line": 8,
+     "text": "marshlands",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w18960occ3",
+     "occs": [
+      "w18960occ3"
+     ],
+     "line": 12,
+     "text": "marshlands",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w18960occ4",
+     "occs": [
+      "w18960occ4"
+     ],
+     "line": 22,
+     "text": "marshlands",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w18960occ5",
+     "occs": [
+      "w18960occ5"
+     ],
+     "line": 103,
+     "text": "marshlands",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w18960occ6",
+     "occs": [
+      "w18960occ6"
+     ],
+     "line": 110,
+     "text": "marshlands",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the marshlands",
+     "status": "described",
+     "facts": 17
+    },
+    {
+     "surface": "The marshlands",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 2,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "Mist rose from the sodden ground",
+     "ref": "fragmented_beginning/the_breath_of_life#w12961",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "sodden ground",
+     "ref": "fragmented_beginning/the_breath_of_life#w19131",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "sparse trees",
+     "ref": "fragmented_beginning/the_breath_of_life#w11896",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "filtered the sunlight into emerald shafts",
+     "ref": "fragmented_beginning/the_breath_of_life#w6852",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "sunlight",
+     "ref": "fragmented_beginning/the_breath_of_life#w1400",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "emerald shafts",
+     "ref": "fragmented_beginning/the_breath_of_life#w12340",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "Mist",
+     "ref": "fragmented_beginning/the_breath_of_life#w12961",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "moisture",
+     "ref": "fragmented_beginning/the_breath_of_life#w3950",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "sweet-pungent scent of decaying vegetation",
+     "ref": "fragmented_beginning/the_breath_of_life#w11346",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 5,
+     "words": "water and earth",
+     "ref": "fragmented_beginning/the_breath_of_life#w571",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "pools",
+     "ref": "fragmented_beginning/the_breath_of_life#w232",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "Massive fungi rose from the water",
+     "ref": "fragmented_beginning/the_breath_of_life#w455",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "their caps glowing with bioluminescent patterns",
+     "ref": "fragmented_beginning/the_breath_of_life#w48occ5",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "Plants",
+     "ref": "fragmented_beginning/the_breath_of_life#w19143",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "desert cacti",
+     "ref": "fragmented_beginning/the_breath_of_life#w1508occ2",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "deep-sea kelp",
+     "ref": "fragmented_beginning/the_breath_of_life#w494",
+     "place": "the marshlands",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "murky water",
+     "ref": "fragmented_beginning/the_breath_of_life#w18962",
+     "place": "the marshlands",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.4,
+    "truncated": false,
+    "prompt_tokens": 2954,
+    "generated_tokens": 113,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no"
+  },
+  {
+   "key": "nephoretti territory",
+   "variants": [
+    {
+     "surface": "The Nephoretti territory",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w10occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w688",
+     "occs": [
+      "w688",
+      "w2710"
+     ],
+     "line": 5,
+     "text": "Nephoretti territory",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Nephoretti territory",
+     "status": "described",
+     "facts": 14
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "sodden ground",
+     "ref": "fragmented_beginning/the_breath_of_life#w19131",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "marshlands",
+     "ref": "fragmented_beginning/the_breath_of_life#w18960",
+     "place": "The Nephoretti territory",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "solid earth",
+     "ref": "fragmented_beginning/the_breath_of_life#w4777",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "soggy soil",
+     "ref": "fragmented_beginning/the_breath_of_life#w19132",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "sparse trees",
+     "ref": "fragmented_beginning/the_breath_of_life#w11896",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "dense canopy",
+     "ref": "fragmented_beginning/the_breath_of_life#w3098",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "filtered the sunlight into emerald shafts",
+     "ref": "fragmented_beginning/the_breath_of_life#w6852",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "emerald shafts",
+     "ref": "fragmented_beginning/the_breath_of_life#w12340",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "sunlight",
+     "ref": "fragmented_beginning/the_breath_of_life#w1400",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "Mist rose",
+     "ref": "fragmented_beginning/the_breath_of_life#w12961",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "moisture",
+     "ref": "fragmented_beginning/the_breath_of_life#w3950",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "sweet-pungent scent of decaying vegetation",
+     "ref": "fragmented_beginning/the_breath_of_life#w11346",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 5,
+     "words": "water",
+     "ref": "fragmented_beginning/the_breath_of_life#w571",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    },
+    {
+     "line": 5,
+     "words": "earth",
+     "ref": "fragmented_beginning/the_breath_of_life#w1717occ2",
+     "place": "The Nephoretti territory",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 5,
+     "kind": "surroundings",
+     "words": "where the water and earth can no longer be distinguished from one another",
+     "occ": [
+      "w29",
+      "w20occ7",
+      "w571",
+      "w24occ3",
+      "w1717occ2",
+      "w641",
+      "w828",
+      "w1216",
+      "w368",
+      "w8401",
+      "w63occ2",
+      "w556",
+      "w1484"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w29",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.9,
+    "truncated": false,
+    "prompt_tokens": 2792,
+    "generated_tokens": 98,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\n5 | surroundings | where the water and earth can no longer be distinguished from one another"
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "the water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ7"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 5,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ2",
+     "occs": [
+      "w571occ2"
+     ],
+     "line": 10,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ3",
+     "occs": [
+      "w571occ3"
+     ],
+     "line": 15,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ4",
+     "occs": [
+      "w571occ4"
+     ],
+     "line": 23,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ5",
+     "occs": [
+      "w571occ5"
+     ],
+     "line": 23,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ6",
+     "occs": [
+      "w571occ6"
+     ],
+     "line": 28,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ7",
+     "occs": [
+      "w571occ7"
+     ],
+     "line": 29,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ8",
+     "occs": [
+      "w571occ8"
+     ],
+     "line": 31,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ9",
+     "occs": [
+      "w571occ9"
+     ],
+     "line": 32,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ10",
+     "occs": [
+      "w571occ10"
+     ],
+     "line": 34,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ11",
+     "occs": [
+      "w571occ11"
+     ],
+     "line": 45,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ12",
+     "occs": [
+      "w571occ12"
+     ],
+     "line": 48,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ13",
+     "occs": [
+      "w571occ13"
+     ],
+     "line": 51,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ14",
+     "occs": [
+      "w571occ14"
+     ],
+     "line": 57,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ15",
+     "occs": [
+      "w571occ15"
+     ],
+     "line": 67,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ16",
+     "occs": [
+      "w571occ16"
+     ],
+     "line": 69,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ17",
+     "occs": [
+      "w571occ17"
+     ],
+     "line": 73,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ18",
+     "occs": [
+      "w571occ18"
+     ],
+     "line": 77,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ19",
+     "occs": [
+      "w571occ19"
+     ],
+     "line": 78,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ20",
+     "occs": [
+      "w571occ20"
+     ],
+     "line": 81,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ21",
+     "occs": [
+      "w571occ21"
+     ],
+     "line": 107,
+     "text": "water",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "armor",
+   "variants": [
+    {
+     "surface": "the armor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ165"
+    },
+    {
+     "surface": "The armor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w10occ51"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457",
+     "occs": [
+      "w7457"
+     ],
+     "line": 6,
+     "text": "armor",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ2",
+     "occs": [
+      "w7457occ2"
+     ],
+     "line": 7,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ3",
+     "occs": [
+      "w7457occ3"
+     ],
+     "line": 9,
+     "text": "armor",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ4",
+     "occs": [
+      "w7457occ4"
+     ],
+     "line": 9,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ5",
+     "occs": [
+      "w7457occ5"
+     ],
+     "line": 18,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ6",
+     "occs": [
+      "w7457occ6"
+     ],
+     "line": 18,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ7",
+     "occs": [
+      "w7457occ7"
+     ],
+     "line": 20,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ8",
+     "occs": [
+      "w7457occ8"
+     ],
+     "line": 22,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ9",
+     "occs": [
+      "w7457occ9"
+     ],
+     "line": 27,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ10",
+     "occs": [
+      "w7457occ10"
+     ],
+     "line": 34,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ11",
+     "occs": [
+      "w7457occ11"
+     ],
+     "line": 35,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ12",
+     "occs": [
+      "w7457occ12"
+     ],
+     "line": 37,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ13",
+     "occs": [
+      "w7457occ13"
+     ],
+     "line": 40,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ14",
+     "occs": [
+      "w7457occ14"
+     ],
+     "line": 46,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ15",
+     "occs": [
+      "w7457occ15"
+     ],
+     "line": 48,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ16",
+     "occs": [
+      "w7457occ16"
+     ],
+     "line": 50,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ17",
+     "occs": [
+      "w7457occ17"
+     ],
+     "line": 51,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ18",
+     "occs": [
+      "w7457occ18"
+     ],
+     "line": 53,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ19",
+     "occs": [
+      "w7457occ19"
+     ],
+     "line": 59,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ20",
+     "occs": [
+      "w7457occ20"
+     ],
+     "line": 71,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ21",
+     "occs": [
+      "w7457occ21"
+     ],
+     "line": 72,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ22",
+     "occs": [
+      "w7457occ22"
+     ],
+     "line": 75,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ23",
+     "occs": [
+      "w7457occ23"
+     ],
+     "line": 82,
+     "text": "armor",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ24",
+     "occs": [
+      "w7457occ24"
+     ],
+     "line": 82,
+     "text": "armor",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ25",
+     "occs": [
+      "w7457occ25"
+     ],
+     "line": 93,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ26",
+     "occs": [
+      "w7457occ26"
+     ],
+     "line": 94,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ27",
+     "occs": [
+      "w7457occ27"
+     ],
+     "line": 98,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ28",
+     "occs": [
+      "w7457occ28"
+     ],
+     "line": 99,
+     "text": "armor",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ29",
+     "occs": [
+      "w7457occ29"
+     ],
+     "line": 110,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w7457occ30",
+     "occs": [
+      "w7457occ30"
+     ],
+     "line": 111,
+     "text": "armor",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the armor",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "The armor",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 17,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 81,
+     "words": "Dragon Mail",
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ18",
+     "place": "The armor",
+     "verdict": "no"
+    },
+    {
+     "line": 81,
+     "words": "chestplate",
+     "ref": "fragmented_beginning/the_breath_of_life#w16703",
+     "place": "The armor",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "three fragments",
+     "ref": "fragmented_beginning/the_breath_of_life#w696occ2",
+     "place": "The armor",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "pulsing",
+     "ref": "fragmented_beginning/the_breath_of_life#w2803occ3",
+     "place": "The armor",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.9,
+    "truncated": false,
+    "prompt_tokens": 3096,
+    "generated_tokens": 89,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no"
+  },
+  {
+   "key": "surface",
+   "variants": [
+    {
+     "surface": "the surface",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ175"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398",
+     "occs": [
+      "w398"
+     ],
+     "line": 8,
+     "text": "surface",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ2",
+     "occs": [
+      "w398occ2"
+     ],
+     "line": 10,
+     "text": "surface",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ3",
+     "occs": [
+      "w398occ3"
+     ],
+     "line": 29,
+     "text": "surface",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ4",
+     "occs": [
+      "w398occ4"
+     ],
+     "line": 31,
+     "text": "surface",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ5",
+     "occs": [
+      "w398occ5"
+     ],
+     "line": 45,
+     "text": "surface",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ6",
+     "occs": [
+      "w398occ6"
+     ],
+     "line": 48,
+     "text": "surface",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ7",
+     "occs": [
+      "w398occ7"
+     ],
+     "line": 52,
+     "text": "surface",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ8",
+     "occs": [
+      "w398occ8"
+     ],
+     "line": 63,
+     "text": "surface",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ9",
+     "occs": [
+      "w398occ9"
+     ],
+     "line": 67,
+     "text": "surface",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ10",
+     "occs": [
+      "w398occ10"
+     ],
+     "line": 70,
+     "text": "surface",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ11",
+     "occs": [
+      "w398occ11"
+     ],
+     "line": 88,
+     "text": "surface",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ12",
+     "occs": [
+      "w398occ12"
+     ],
+     "line": 108,
+     "text": "surface",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the surface",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 8,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "Ironspire",
+     "ref": "fragmented_beginning/the_breath_of_life#w2635",
+     "place": "the surface",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "beneath the surface",
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ5",
+     "place": "the surface",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "foundations",
+     "ref": "fragmented_beginning/the_breath_of_life#w2611",
+     "place": "the surface",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 2763,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | yes\nf3 | no"
+  },
+  {
+   "key": "tiamat",
+   "variants": [
+    {
+     "surface": "Tiamat",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w308occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w308",
+     "occs": [
+      "w308"
+     ],
+     "line": 9,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w308occ2",
+     "occs": [
+      "w308occ2"
+     ],
+     "line": 13,
+     "text": "Tiamat",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w308occ3",
+     "occs": [
+      "w308occ3"
+     ],
+     "line": 15,
+     "text": "Tiamat",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w308occ4",
+     "occs": [
+      "w308occ4"
+     ],
+     "line": 35,
+     "text": "Tiamat",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w308occ5",
+     "occs": [
+      "w308occ5"
+     ],
+     "line": 39,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w308occ6",
+     "occs": [
+      "w308occ6"
+     ],
+     "line": 63,
+     "text": "Tiamat",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w308occ7",
+     "occs": [
+      "w308occ7"
+     ],
+     "line": 111,
+     "text": "Tiamat",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Tiamat",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 2,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 2823,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place"
+  },
+  {
+   "key": "shallow pool",
+   "variants": [
+    {
+     "surface": "a shallow pool",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w27occ6"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2388",
+     "occs": [
+      "w2388",
+      "w562"
+     ],
+     "line": 10,
+     "text": "shallow pool",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a shallow pool",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "shallow pool",
+     "ref": "fragmented_beginning/the_breath_of_life#w2388",
+     "place": "a shallow pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "edge of a shallow pool",
+     "ref": "fragmented_beginning/the_breath_of_life#w561",
+     "place": "a shallow pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "surface where strange patterns rippled outward from invisible sources",
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ2",
+     "place": "a shallow pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "through the water",
+     "ref": "fragmented_beginning/the_breath_of_life#w35",
+     "place": "a shallow pool",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "the surface where strange patterns rippled outward from invisible sources",
+     "occ": [
+      "w20occ22",
+      "w398occ2",
+      "w29occ3",
+      "w1546",
+      "w97",
+      "w87",
+      "w589",
+      "w63occ4",
+      "w2263",
+      "w2077"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w20occ22",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 2687,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n10 | surroundings | the surface where strange patterns rippled outward from invisible sources"
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w116"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 4,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 5,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 13,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 14,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 107,
+     "text": "earth",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "sodden ground",
+     "occ": [
+      "w19131",
+      "w196"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w19131",
+     "in_pass2": false
+    },
+    {
+     "line": 5,
+     "kind": "surroundings",
+     "words": "Nephoretti territory",
+     "occ": [
+      "w688",
+      "w2710"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w688",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 13,
+     "kind": "adjective",
+     "words": "Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 14,
+     "kind": "place",
+     "words": "Earth Giant settlement",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.4,
+    "truncated": false,
+    "prompt_tokens": 2751,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | adjective\no4 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n4 | surroundings | sodden ground\n5 | surroundings | Nephoretti territory\n13 | adjective | Earth\n14 | place | Earth Giant settlement"
+  },
+  {
+   "key": "earth giant settlement",
+   "variants": [
+    {
+     "surface": "the Earth Giant settlement",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ31"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w116occ2",
+     "occs": [
+      "w116occ2",
+      "w1399",
+      "w10750"
+     ],
+     "line": 14,
+     "text": "Earth Giant settlement",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Earth Giant settlement",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "the edge of the Earth Giant settlement",
+     "occ": [
+      "w20occ30",
+      "w561occ2",
+      "w38occ12",
+      "w20occ31",
+      "w116occ2",
+      "w1399",
+      "w10750"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w20occ30",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 2648,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n14 | surroundings | the edge of the Earth Giant settlement"
+  },
+  {
+   "key": "desert",
+   "variants": [
+    {
+     "surface": "the desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ34"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1508",
+     "occs": [
+      "w1508"
+     ],
+     "line": 14,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1508occ2",
+     "occs": [
+      "w1508occ2"
+     ],
+     "line": 23,
+     "text": "desert",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1508occ3",
+     "occs": [
+      "w1508occ3"
+     ],
+     "line": 70,
+     "text": "desert",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the desert",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 2673,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\nf1 | no"
+  },
+  {
+   "key": "tiamat's breath",
+   "variants": [
+    {
+     "surface": "Tiamat's breath",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w308occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w308occ3",
+     "occs": [
+      "w308occ3",
+      "p117occ6",
+      "w2163occ2"
+     ],
+     "line": 15,
+     "text": "Tiamat's breath",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Tiamat's breath",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 15,
+     "kind": "surroundings",
+     "words": "composed of swirling vegetation and glowing spores",
+     "occ": [
+      "w469",
+      "w38occ13",
+      "w6856",
+      "w433occ2",
+      "w24occ6",
+      "w1837",
+      "w12857"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w469",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 2651,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\n15 | surroundings | composed of swirling vegetation and glowing spores"
+  },
+  {
+   "key": "green fragment",
+   "variants": [
+    {
+     "surface": "The Green Fragment",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w10occ40"
+    },
+    {
+     "surface": "the Green Fragment",
+     "types": [
+      "material",
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ89"
+    }
+   ],
+   "types": [
+    "material",
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2149",
+     "occs": [
+      "w2149",
+      "w14021"
+     ],
+     "line": 15,
+     "text": "Green Fragment",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2149occ2",
+     "occs": [
+      "w2149occ2",
+      "w14021occ3"
+     ],
+     "line": 41,
+     "text": "Green Fragment",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2149occ3",
+     "occs": [
+      "w2149occ3",
+      "w14021occ4"
+     ],
+     "line": 42,
+     "text": "Green Fragment",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2149occ4",
+     "occs": [
+      "w2149occ4",
+      "w14021occ6"
+     ],
+     "line": 58,
+     "text": "Green Fragment",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2149occ6",
+     "occs": [
+      "w2149occ6",
+      "w14021occ7"
+     ],
+     "line": 66,
+     "text": "Green Fragment",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2149occ7",
+     "occs": [
+      "w2149occ7",
+      "w14021occ8"
+     ],
+     "line": 68,
+     "text": "Green Fragment",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2149occ8",
+     "occs": [
+      "w2149occ8",
+      "w14021occ10"
+     ],
+     "line": 77,
+     "text": "Green Fragment",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2149occ9",
+     "occs": [
+      "w2149occ9",
+      "w14021occ12"
+     ],
+     "line": 81,
+     "text": "Green Fragment",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2149occ11",
+     "occs": [
+      "w2149occ11",
+      "w14021occ13"
+     ],
+     "line": 84,
+     "text": "Green Fragment",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2149occ12",
+     "occs": [
+      "w2149occ12",
+      "w14021occ17"
+     ],
+     "line": 98,
+     "text": "Green Fragment",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mist",
+   "variants": [
+    {
+     "surface": "the mist",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ40"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w12961",
+     "occs": [
+      "w12961"
+     ],
+     "line": 4,
+     "text": "Mist",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1363",
+     "occs": [
+      "w1363"
+     ],
+     "line": 19,
+     "text": "mist",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1363occ2",
+     "occs": [
+      "w1363occ2"
+     ],
+     "line": 109,
+     "text": "mist",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "twisted trees",
+   "variants": [
+    {
+     "surface": "the twisted trees",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ41"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4034",
+     "occs": [
+      "w4034",
+      "w1714occ2"
+     ],
+     "line": 19,
+     "text": "twisted trees",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "massive fungi",
+   "variants": [
+    {
+     "surface": "Massive fungi",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w455"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w455",
+     "occs": [
+      "w455",
+      "w7376"
+     ],
+     "line": 23,
+     "text": "Massive fungi",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w420",
+     "occs": [
+      "w420",
+      "w7376occ2"
+     ],
+     "line": 28,
+     "text": "massive fungi",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "desert cacti",
+   "variants": [
+    {
+     "surface": "desert cacti",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w1508occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1508occ2",
+     "occs": [
+      "w1508occ2",
+      "w19145"
+     ],
+     "line": 23,
+     "text": "desert cacti",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "deep-sea kelp",
+   "variants": [
+    {
+     "surface": "deep-sea kelp",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w494"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w494",
+     "occs": [
+      "w494",
+      "p189occ4",
+      "w462",
+      "w19146"
+     ],
+     "line": 23,
+     "text": "deep-sea kelp",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "marsh",
+   "variants": [
+    {
+     "surface": "the marsh",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ55"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w19147",
+     "occs": [
+      "w19147"
+     ],
+     "line": 26,
+     "text": "marsh",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w19147occ2",
+     "occs": [
+      "w19147occ2"
+     ],
+     "line": 28,
+     "text": "marsh",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w19150",
+     "occs": [
+      "w19150"
+     ],
+     "line": 30,
+     "text": "Marsh",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w19147occ3",
+     "occs": [
+      "w19147occ3"
+     ],
+     "line": 108,
+     "text": "marsh",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the marsh",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 26,
+     "words": "soft, melodic humming",
+     "ref": "fragmented_beginning/the_breath_of_life#w1723",
+     "place": "the marsh",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "emanate from the marsh itself",
+     "ref": "fragmented_beginning/the_breath_of_life#w6865",
+     "place": "the marsh",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "vast clearing",
+     "ref": "fragmented_beginning/the_breath_of_life#w2181",
+     "place": "the marsh",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "clear water",
+     "ref": "fragmented_beginning/the_breath_of_life#w1867",
+     "place": "the marsh",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "ring of trees",
+     "ref": "fragmented_beginning/the_breath_of_life#w5898",
+     "place": "the marsh",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "branches twined together",
+     "ref": "fragmented_beginning/the_breath_of_life#w5484",
+     "place": "the marsh",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "shafts of sunlight",
+     "ref": "fragmented_beginning/the_breath_of_life#w12054occ2",
+     "place": "the marsh",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "galaxy of tiny, luminous particles",
+     "ref": "fragmented_beginning/the_breath_of_life#w5508",
+     "place": "the marsh",
+     "verdict": "yes"
+    },
+    {
+     "line": 29,
+     "words": "structure that defied conventional architecture",
+     "ref": "fragmented_beginning/the_breath_of_life#w1594",
+     "place": "the marsh",
+     "verdict": "yes"
+    },
+    {
+     "line": 29,
+     "words": "surface rippled like water",
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ3",
+     "place": "the marsh",
+     "verdict": "yes"
+    },
+    {
+     "line": 29,
+     "words": "glowing with internal bioluminescence",
+     "ref": "fragmented_beginning/the_breath_of_life#w1837occ3",
+     "place": "the marsh",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "soft, melodic humming",
+     "occ": [
+      "w1723",
+      "p26occ37",
+      "w18826",
+      "w6827"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w1723",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "a vast clearing within the marsh",
+     "occ": [
+      "w27occ16",
+      "w2181",
+      "w2539",
+      "w258",
+      "w20occ59",
+      "w19147occ2"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ16",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "a perfect circle of clear water",
+     "occ": [
+      "w27occ17",
+      "w585",
+      "w5052",
+      "w38occ19",
+      "w1867",
+      "w571occ6"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ17",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "a ring of trees",
+     "occ": [
+      "w27occ18",
+      "w5898",
+      "w38occ20",
+      "w1714occ3"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ18",
+     "in_pass2": true
+    },
+    {
+     "line": 29,
+     "kind": "surroundings",
+     "words": "a structure that defied conventional architecture",
+     "occ": [
+      "w27occ21",
+      "w1594",
+      "w60occ7",
+      "w5763",
+      "w5174",
+      "w1186"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ21",
+     "in_pass2": true
+    },
+    {
+     "line": 29,
+     "kind": "surroundings",
+     "words": "surface rippled like water",
+     "occ": [
+      "w398occ3",
+      "w87occ2",
+      "w32occ7",
+      "w571occ7"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 29,
+     "kind": "surroundings",
+     "words": "glowing with internal bioluminescence",
+     "occ": [
+      "w1837occ3",
+      "w88occ16",
+      "w2116",
+      "w1655"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w1837occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.0,
+    "truncated": false,
+    "prompt_tokens": 2852,
+    "generated_tokens": 154,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | yes\nf11 | yes\n26 | surroundings | soft, melodic humming\n28 | surroundings | a vast clearing within the marsh\n28 | surroundings | a perfect circle of clear water\n28 | surroundings | a ring of trees\n29 | surroundings | a structure that defied conventional architecture\n29 | surroundings | surface rippled like water\n29 | surroundings | glowing with internal bioluminescence"
+  },
+  {
+   "key": "dragon mail",
+   "variants": [
+    {
+     "surface": "The Dragon Mail",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w10occ41"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535",
+     "occs": [
+      "w4535",
+      "w8918"
+     ],
+     "line": 6,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ2",
+     "occs": [
+      "w4535occ2",
+      "w8918occ2"
+     ],
+     "line": 9,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ3",
+     "occs": [
+      "w4535occ3",
+      "w8918occ3"
+     ],
+     "line": 16,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ4",
+     "occs": [
+      "w4535occ4",
+      "w8918occ4"
+     ],
+     "line": 21,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ5",
+     "occs": [
+      "w4535occ5",
+      "w8918occ5"
+     ],
+     "line": 22,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ6",
+     "occs": [
+      "w4535occ6",
+      "w8918occ6"
+     ],
+     "line": 26,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ7",
+     "occs": [
+      "w4535occ7",
+      "w8918occ7"
+     ],
+     "line": 32,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ8",
+     "occs": [
+      "w4535occ8",
+      "w8918occ8"
+     ],
+     "line": 36,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ9",
+     "occs": [
+      "w4535occ9",
+      "w8918occ9"
+     ],
+     "line": 40,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ10",
+     "occs": [
+      "w4535occ10",
+      "w8918occ10"
+     ],
+     "line": 48,
+     "text": "Dragon Mail",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ11",
+     "occs": [
+      "w4535occ11",
+      "w8918occ11"
+     ],
+     "line": 56,
+     "text": "Dragon Mail",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ12",
+     "occs": [
+      "w4535occ12",
+      "w8918occ12"
+     ],
+     "line": 59,
+     "text": "Dragon Mail",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ13",
+     "occs": [
+      "w4535occ13",
+      "w8918occ13"
+     ],
+     "line": 62,
+     "text": "Dragon Mail",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ14",
+     "occs": [
+      "w4535occ14",
+      "w8918occ14"
+     ],
+     "line": 65,
+     "text": "Dragon Mail",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ15",
+     "occs": [
+      "w4535occ15",
+      "w8918occ15"
+     ],
+     "line": 70,
+     "text": "Dragon Mail",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ16",
+     "occs": [
+      "w4535occ16",
+      "w8918occ16"
+     ],
+     "line": 76,
+     "text": "Dragon Mail",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ17",
+     "occs": [
+      "w4535occ17",
+      "w8918occ17"
+     ],
+     "line": 79,
+     "text": "Dragon Mail",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ18",
+     "occs": [
+      "w4535occ18",
+      "w8918occ18"
+     ],
+     "line": 81,
+     "text": "Dragon Mail",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ19",
+     "occs": [
+      "w4535occ19",
+      "w8918occ19"
+     ],
+     "line": 92,
+     "text": "Dragon Mail",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ20",
+     "occs": [
+      "w4535occ20",
+      "w8918occ20"
+     ],
+     "line": 98,
+     "text": "Dragon Mail",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ21",
+     "occs": [
+      "w4535occ21",
+      "w8918occ21"
+     ],
+     "line": 105,
+     "text": "Dragon Mail",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ22",
+     "occs": [
+      "w4535occ22",
+      "w8918occ22"
+     ],
+     "line": 108,
+     "text": "Dragon Mail",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ23",
+     "occs": [
+      "w4535occ23",
+      "w8918occ23"
+     ],
+     "line": 112,
+     "text": "Dragon Mail",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Dragon Mail",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 14,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 2907,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place"
+  },
+  {
+   "key": "vast clearing",
+   "variants": [
+    {
+     "surface": "a vast clearing",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w27occ16"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2181",
+     "occs": [
+      "w2181",
+      "w2539"
+     ],
+     "line": 28,
+     "text": "vast clearing",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a vast clearing",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "a vast clearing",
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ16",
+     "place": "a vast clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "a perfect circle",
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ17",
+     "place": "a vast clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "clear water",
+     "ref": "fragmented_beginning/the_breath_of_life#w1867",
+     "place": "a vast clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "a ring of trees",
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ18",
+     "place": "a vast clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "Spores drifted through shafts of sunlight",
+     "ref": "fragmented_beginning/the_breath_of_life#w19149",
+     "place": "a vast clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "galaxy of tiny, luminous particles",
+     "ref": "fragmented_beginning/the_breath_of_life#w5508",
+     "place": "a vast clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 29,
+     "words": "a structure",
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ21",
+     "place": "a vast clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 29,
+     "words": "Its surface rippled like water",
+     "ref": "fragmented_beginning/the_breath_of_life#w1403",
+     "place": "a vast clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 29,
+     "words": "glowing with internal bioluminescence",
+     "ref": "fragmented_beginning/the_breath_of_life#w1837occ3",
+     "place": "a vast clearing",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "a perfect circle of clear water surrounded by a ring of trees",
+     "occ": [
+      "w27occ17",
+      "w585",
+      "w5052",
+      "w38occ19",
+      "w1867",
+      "w571occ6",
+      "w1242",
+      "w618",
+      "w27occ18",
+      "w5898",
+      "w38occ20",
+      "w1714occ3"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ17",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 2755,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n28 | surroundings | a perfect circle of clear water surrounded by a ring of trees"
+  },
+  {
+   "key": "ring of trees",
+   "variants": [
+    {
+     "surface": "a ring of trees",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w27occ18"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w5898",
+     "occs": [
+      "w5898",
+      "w38occ20",
+      "w1714occ3"
+     ],
+     "line": 28,
+     "text": "ring of trees",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "center of the pool",
+   "variants": [
+    {
+     "surface": "the center of the pool",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ211"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2070",
+     "occs": [
+      "w2070",
+      "w38occ23",
+      "w20occ63",
+      "w562occ2"
+     ],
+     "line": 29,
+     "text": "center of the pool",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2070occ4",
+     "occs": [
+      "w2070occ4",
+      "w38occ70",
+      "w20occ212",
+      "w562occ5"
+     ],
+     "line": 107,
+     "text": "center of the pool",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the center of the pool",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 107,
+     "words": "center of the pool",
+     "ref": "fragmented_beginning/the_breath_of_life#w2070occ4",
+     "place": "the center of the pool",
+     "verdict": "no"
+    },
+    {
+     "line": 107,
+     "words": "merge once more with the water",
+     "ref": "fragmented_beginning/the_breath_of_life#w5867",
+     "place": "the center of the pool",
+     "verdict": "no"
+    },
+    {
+     "line": 108,
+     "words": "solemn silence",
+     "ref": "fragmented_beginning/the_breath_of_life#w6672",
+     "place": "the center of the pool",
+     "verdict": "no"
+    },
+    {
+     "line": 108,
+     "words": "beneath the surface",
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ11",
+     "place": "the center of the pool",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 29,
+     "kind": "appearance",
+     "words": "a structure that defied conventional architecture—neither building nor plant, but something between",
+     "occ": [
+      "w27occ21",
+      "w1594",
+      "w60occ7",
+      "w5763",
+      "w5174",
+      "w1186",
+      "p9occ11",
+      "w3651",
+      "w899",
+      "w7866",
+      "w3969",
+      "p26occ44",
+      "w55occ5",
+      "w128occ5",
+      "w22occ4"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ21",
+     "in_pass2": false
+    },
+    {
+     "line": 29,
+     "kind": "surroundings",
+     "words": "Its surface rippled like water while maintaining solid form, glowing with internal bioluminescence that pulsed in patterns matching the humming they'd been hearing",
+     "occ": [
+      "w1403",
+      "w398occ3",
+      "w87occ2",
+      "w32occ7",
+      "w571occ7",
+      "w312",
+      "w264",
+      "w4777occ2",
+      "w25occ4",
+      "p26occ45",
+      "w1837occ3",
+      "w88occ16",
+      "w2116",
+      "w1655",
+      "w60occ8",
+      "w2167occ3",
+      "w19occ16",
+      "w97occ3",
+      "w18216",
+      "w20occ64",
+      "w6827occ2",
+      "w139occ7",
+      "p1772occ3",
+      "w244occ5",
+      "w5864"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w1403",
+     "in_pass2": false
+    },
+    {
+     "line": 29,
+     "kind": "spatial",
+     "words": "At the center of the pool rose",
+     "occ": [
+      "w2094",
+      "w20occ62",
+      "w2070",
+      "w38occ23",
+      "w20occ63",
+      "w562occ2",
+      "w422occ3"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w2094",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.7,
+    "truncated": false,
+    "prompt_tokens": 2684,
+    "generated_tokens": 97,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n29 | appearance | a structure that defied conventional architecture—neither building nor plant, but something between\n29 | surroundings | Its surface rippled like water while maintaining solid form, glowing with internal bioluminescence that pulsed in patterns matching the humming they'd been hearing\n29 | spatial | At the center of the pool rose"
+  },
+  {
+   "key": "pool",
+   "variants": [
+    {
+     "surface": "the pool",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ68"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w16038",
+     "occs": [
+      "w16038"
+     ],
+     "line": 9,
+     "text": "Pool",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w562",
+     "occs": [
+      "w562"
+     ],
+     "line": 10,
+     "text": "pool",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w562occ2",
+     "occs": [
+      "w562occ2"
+     ],
+     "line": 29,
+     "text": "pool",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w562occ3",
+     "occs": [
+      "w562occ3"
+     ],
+     "line": 31,
+     "text": "pool",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w562occ4",
+     "occs": [
+      "w562occ4"
+     ],
+     "line": 96,
+     "text": "pool",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w562occ5",
+     "occs": [
+      "w562occ5"
+     ],
+     "line": 107,
+     "text": "pool",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the pool",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 2,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 31,
+     "words": "surface of the pool around the structure began to move in concentric circles",
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ4",
+     "place": "the pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 31,
+     "words": "figures that seemed composed primarily of light and vegetation",
+     "ref": "fragmented_beginning/the_breath_of_life#w6892",
+     "place": "the pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 31,
+     "words": "crystalline formations",
+     "ref": "fragmented_beginning/the_breath_of_life#w36",
+     "place": "the pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 31,
+     "words": "filtered sunlight",
+     "ref": "fragmented_beginning/the_breath_of_life#w6852occ2",
+     "place": "the pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 31,
+     "words": "prismatic patterns",
+     "ref": "fragmented_beginning/the_breath_of_life#w2132",
+     "place": "the pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 31,
+     "words": "lichen, fungi",
+     "ref": "fragmented_beginning/the_breath_of_life#w17540",
+     "place": "the pool",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 2812,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes"
+  },
+  {
+   "key": "structure",
+   "variants": [
+    {
+     "surface": "a structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w27occ21"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1594",
+     "occs": [
+      "w1594"
+     ],
+     "line": 29,
+     "text": "structure",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1594occ2",
+     "occs": [
+      "w1594occ2"
+     ],
+     "line": 31,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1594occ3",
+     "occs": [
+      "w1594occ3"
+     ],
+     "line": 42,
+     "text": "structure",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1594occ4",
+     "occs": [
+      "w1594occ4"
+     ],
+     "line": 45,
+     "text": "structure",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1594occ5",
+     "occs": [
+      "w1594occ5"
+     ],
+     "line": 52,
+     "text": "structure",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a structure",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 3,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 29,
+     "words": "At the center of the pool",
+     "ref": "fragmented_beginning/the_breath_of_life#w2094",
+     "place": "a structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 29,
+     "words": "Its surface rippled like water while maintaining solid form",
+     "ref": "fragmented_beginning/the_breath_of_life#w1403",
+     "place": "a structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 29,
+     "words": "glowing with internal bioluminescence that pulsed in patterns",
+     "ref": "fragmented_beginning/the_breath_of_life#w1837occ3",
+     "place": "a structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 29,
+     "words": "neither building nor plant, but something between",
+     "ref": "fragmented_beginning/the_breath_of_life#w3651",
+     "place": "a structure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 29,
+     "kind": "appearance",
+     "words": "a structure that defied conventional architecture—neither building nor plant, but something between",
+     "occ": [
+      "w27occ21",
+      "w1594",
+      "w60occ7",
+      "w5763",
+      "w5174",
+      "w1186",
+      "p9occ11",
+      "w3651",
+      "w899",
+      "w7866",
+      "w3969",
+      "p26occ44",
+      "w55occ5",
+      "w128occ5",
+      "w22occ4"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ21",
+     "in_pass2": true
+    },
+    {
+     "line": 29,
+     "kind": "surroundings",
+     "words": "At the center of the pool",
+     "occ": [
+      "w2094",
+      "w20occ62",
+      "w2070",
+      "w38occ23",
+      "w20occ63",
+      "w562occ2"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 29,
+     "kind": "appearance",
+     "words": "Its surface rippled like water while maintaining solid form",
+     "occ": [
+      "w1403",
+      "w398occ3",
+      "w87occ2",
+      "w32occ7",
+      "w571occ7",
+      "w312",
+      "w264",
+      "w4777occ2",
+      "w25occ4"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w1403",
+     "in_pass2": true
+    },
+    {
+     "line": 29,
+     "kind": "appearance",
+     "words": "glowing with internal bioluminescence that pulsed in patterns",
+     "occ": [
+      "w1837occ3",
+      "w88occ16",
+      "w2116",
+      "w1655",
+      "w60occ8",
+      "w2167occ3",
+      "w19occ16",
+      "w97occ3"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w1837occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 29,
+     "kind": "appearance",
+     "words": "neither building nor plant, but something between",
+     "occ": [
+      "w3651",
+      "w899",
+      "w7866",
+      "w3969",
+      "p26occ44",
+      "w55occ5",
+      "w128occ5",
+      "w22occ4"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w3651",
+     "in_pass2": true
+    },
+    {
+     "line": 31,
+     "kind": "surroundings",
+     "words": "around the structure",
+     "occ": [
+      "w267occ3",
+      "w20occ69",
+      "w1594occ2"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w267occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 31,
+     "kind": "surroundings",
+     "words": "From beneath the water",
+     "occ": [
+      "w6812",
+      "w341occ2",
+      "w20occ70",
+      "w571occ8"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w6812",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.5,
+    "truncated": false,
+    "prompt_tokens": 2737,
+    "generated_tokens": 132,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n29 | appearance | a structure that defied conventional architecture—neither building nor plant, but something between\n29 | surroundings | At the center of the pool\n29 | appearance | Its surface rippled like water while maintaining solid form\n29 | appearance | glowing with internal bioluminescence that pulsed in patterns\n29 | appearance | neither building nor plant, but something between\n31 | surroundings | around the structure\n31 | surroundings | From beneath the water"
+  },
+  {
+   "key": "heart of the marsh",
+   "variants": [
+    {
+     "surface": "The Heart of the Marsh",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w10occ23"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w11917",
+     "occs": [
+      "w11917",
+      "w38occ24",
+      "w20occ65",
+      "w19150"
+     ],
+     "line": 30,
+     "text": "Heart of the Marsh",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Heart of the Marsh",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 29,
+     "words": "structure that defied conventional architecture",
+     "ref": "fragmented_beginning/the_breath_of_life#w1594",
+     "place": "The Heart of the Marsh",
+     "verdict": "no"
+    },
+    {
+     "line": 29,
+     "words": "surface rippled like water",
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ3",
+     "place": "The Heart of the Marsh",
+     "verdict": "no"
+    },
+    {
+     "line": 29,
+     "words": "glowing with internal bioluminescence",
+     "ref": "fragmented_beginning/the_breath_of_life#w1837occ3",
+     "place": "The Heart of the Marsh",
+     "verdict": "no"
+    },
+    {
+     "line": 29,
+     "words": "humming",
+     "ref": "fragmented_beginning/the_breath_of_life#w6827occ2",
+     "place": "The Heart of the Marsh",
+     "verdict": "no"
+    },
+    {
+     "line": 31,
+     "words": "composed primarily of light and vegetation",
+     "ref": "fragmented_beginning/the_breath_of_life#w469occ2",
+     "place": "The Heart of the Marsh",
+     "verdict": "no"
+    },
+    {
+     "line": 31,
+     "words": "mosaic of lichen, fungi, and crystalline formations",
+     "ref": "fragmented_beginning/the_breath_of_life#w16795",
+     "place": "The Heart of the Marsh",
+     "verdict": "no"
+    },
+    {
+     "line": 31,
+     "words": "caught the filtered sunlight",
+     "ref": "fragmented_beginning/the_breath_of_life#w1652",
+     "place": "The Heart of the Marsh",
+     "verdict": "no"
+    },
+    {
+     "line": 31,
+     "words": "broke it into prismatic patterns",
+     "ref": "fragmented_beginning/the_breath_of_life#w5404",
+     "place": "The Heart of the Marsh",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 30,
+     "kind": "alias",
+     "words": "The Heart of the Marsh",
+     "occ": [
+      "w10occ23",
+      "w11917",
+      "w38occ24",
+      "w20occ65",
+      "w19150"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w10occ23",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "function",
+     "words": "The dwelling place of the Nephoretti",
+     "occ": [
+      "w10occ24",
+      "w11847",
+      "w2711occ3",
+      "w38occ25",
+      "w20occ66",
+      "w688occ6"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w10occ24",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 2748,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n30 | alias | The Heart of the Marsh\n30 | function | The dwelling place of the Nephoretti"
+  },
+  {
+   "key": "dwelling place of the nephoretti elders",
+   "variants": [
+    {
+     "surface": "The dwelling place of the Nephoretti Elders",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w10occ24"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w11847",
+     "occs": [
+      "w11847",
+      "w2711occ3",
+      "w38occ25",
+      "w20occ66",
+      "w688occ6",
+      "w7289"
+     ],
+     "line": 30,
+     "text": "dwelling place of the Nephoretti Elders",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The dwelling place of the Nephoretti Elders",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 29,
+     "words": "At the center of the pool rose a structure that defied conventional architecture—neither building nor plant, but something between",
+     "ref": "fragmented_beginning/the_breath_of_life#w2094",
+     "place": "The dwelling place of the Nephoretti Elders",
+     "verdict": "yes"
+    },
+    {
+     "line": 29,
+     "words": "Its surface rippled like water while maintaining solid form, glowing with internal bioluminescence that pulsed in patterns matching the humming they'd been hearing",
+     "ref": "fragmented_beginning/the_breath_of_life#w1403",
+     "place": "The dwelling place of the Nephoretti Elders",
+     "verdict": "yes"
+    },
+    {
+     "line": 31,
+     "words": "From beneath the water rose figures that seemed composed primarily of light and vegetation—humanoid in basic shape, but with features that shifted and flowed like liquid",
+     "ref": "fragmented_beginning/the_breath_of_life#w6812",
+     "place": "The dwelling place of the Nephoretti Elders",
+     "verdict": "yes"
+    },
+    {
+     "line": 31,
+     "words": "Their \"skin\" was a mosaic of lichen, fungi, and crystalline formations that caught the filtered sunlight and broke it into prismatic patterns",
+     "ref": "fragmented_beginning/the_breath_of_life#w293occ2",
+     "place": "The dwelling place of the Nephoretti Elders",
+     "verdict": "yes"
+    },
+    {
+     "line": 31,
+     "words": "lichen, fungi",
+     "ref": "fragmented_beginning/the_breath_of_life#w17540",
+     "place": "The dwelling place of the Nephoretti Elders",
+     "verdict": "yes"
+    },
+    {
+     "line": 31,
+     "words": "caught the filtered sunlight and broke it into prismatic patterns",
+     "ref": "fragmented_beginning/the_breath_of_life#w1652",
+     "place": "The dwelling place of the Nephoretti Elders",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 30,
+     "kind": "alias",
+     "words": "The Heart of the Marsh",
+     "occ": [
+      "w10occ23",
+      "w11917",
+      "w38occ24",
+      "w20occ65",
+      "w19150"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w10occ23",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 30,
+     "kind": "place",
+     "words": "The dwelling place of the Nephoretti Elders",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 2822,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\n30 | alias | The Heart of the Marsh\n30 | place | The dwelling place of the Nephoretti Elders"
+  },
+  {
+   "key": "tiamat's last breath",
+   "variants": [
+    {
+     "surface": "Tiamat's last breath",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w308occ4"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w308occ4",
+     "occs": [
+      "w308occ4",
+      "p117occ15",
+      "w1234occ2",
+      "w2163occ3"
+     ],
+     "line": 35,
+     "text": "Tiamat's last breath",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "red and blue fragments",
+   "variants": [
+    {
+     "surface": "the Red and Blue Fragments",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ119"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w3506",
+     "occs": [
+      "w3506",
+      "w24occ5",
+      "w7953",
+      "w13642"
+     ],
+     "line": 9,
+     "text": "Red and Blue Fragments",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w3506occ2",
+     "occs": [
+      "w3506occ2",
+      "w24occ8",
+      "w7953occ2",
+      "w13642occ2"
+     ],
+     "line": 19,
+     "text": "Red and Blue Fragments",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w3506occ3",
+     "occs": [
+      "w3506occ3",
+      "w24occ24",
+      "w7953occ3",
+      "w13642occ3"
+     ],
+     "line": 41,
+     "text": "Red and Blue Fragments",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w3506occ4",
+     "occs": [
+      "w3506occ4",
+      "w24occ29",
+      "w7953occ4",
+      "w13642occ4"
+     ],
+     "line": 58,
+     "text": "Red and Blue Fragments",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "central structure",
+   "variants": [
+    {
+     "surface": "the central structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ110"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2636",
+     "occs": [
+      "w2636",
+      "w1594occ3"
+     ],
+     "line": 42,
+     "text": "central structure",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2636occ2",
+     "occs": [
+      "w2636occ2",
+      "w1594occ4"
+     ],
+     "line": 45,
+     "text": "central structure",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2636occ3",
+     "occs": [
+      "w2636occ3",
+      "w1594occ5"
+     ],
+     "line": 52,
+     "text": "central structure",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the central structure",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 3,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "surface rippled and parted",
+     "ref": "fragmented_beginning/the_breath_of_life#w398occ7",
+     "place": "the central structure",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "green light",
+     "ref": "fragmented_beginning/the_breath_of_life#w1119occ2",
+     "place": "the central structure",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "central structure",
+     "ref": "fragmented_beginning/the_breath_of_life#w2636occ3",
+     "place": "the central structure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 29,
+     "kind": "appearance",
+     "words": "a structure that defied conventional architecture—neither building nor plant, but something between. Its surface rippled like water while maintaining solid form, glowing with internal bioluminescence that pulsed in patterns matching the humming they'd been hearing.",
+     "occ": [
+      "w27occ21",
+      "w1594",
+      "w60occ7",
+      "w5763",
+      "w5174",
+      "w1186",
+      "p9occ11",
+      "w3651",
+      "w899",
+      "w7866",
+      "w3969",
+      "p26occ44",
+      "w55occ5",
+      "w128occ5",
+      "w22occ4",
+      "p7occ45",
+      "w1403",
+      "w398occ3",
+      "w87occ2",
+      "w32occ7",
+      "w571occ7",
+      "w312",
+      "w264",
+      "w4777occ2",
+      "w25occ4",
+      "p26occ45",
+      "w1837occ3",
+      "w88occ16",
+      "w2116",
+      "w1655",
+      "w60occ8",
+      "w2167occ3",
+      "w19occ16",
+      "w97occ3",
+      "w18216",
+      "w20occ64",
+      "w6827occ2",
+      "w139occ7",
+      "p1772occ3",
+      "w244occ5",
+      "w5864",
+      "p7occ46"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ21",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "alias",
+     "words": "The Heart of the Marsh",
+     "occ": [
+      "w10occ23",
+      "w11917",
+      "w38occ24",
+      "w20occ65",
+      "w19150"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w10occ23",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "function",
+     "words": "The dwelling place of the Nephoretti Elders.",
+     "occ": [
+      "w10occ24",
+      "w11847",
+      "w2711occ3",
+      "w38occ25",
+      "w20occ66",
+      "w688occ6",
+      "w7289",
+      "p123occ27"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w10occ24",
+     "in_pass2": false
+    },
+    {
+     "line": 35,
+     "kind": "guardian",
+     "words": "We are the Memory Keepers of Tiamat's last breath. We welcome the Fragment Bearer and the armor that once sheltered our creator.",
+     "occ": [
+      "w354occ3",
+      "w119occ3",
+      "w20occ75",
+      "w5210occ2",
+      "w46occ2",
+      "w38occ30",
+      "w308occ4",
+      "p117occ15",
+      "w1234occ2",
+      "w2163occ3",
+      "p123occ29",
+      "w354occ4",
+      "w5348occ2",
+      "w20occ76",
+      "w14021occ2",
+      "w15464",
+      "w24occ21",
+      "w20occ77",
+      "w7457occ11",
+      "w60occ13",
+      "w351occ2",
+      "w10772",
+      "w315occ3",
+      "w18534",
+      "p123occ30"
+     ],
+     "ref": "fragmented_beginning/the_breath_of_life#w354occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 31,
+     "kind": "surroundings",
+     "words": "At the center of the pool rose a structure... From beneath the water rose figures that seemed composed primarily of light and vegetation...",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 39,
+     "kind": "inhabitant",
+     "words": "We were his creations... Projections of the Aeon Keepers' consciousness into the physical realm.",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.7,
+    "truncated": false,
+    "prompt_tokens": 2636,
+    "generated_tokens": 198,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\n29 | appearance | a structure that defied conventional architecture—neither building nor plant, but something between. Its surface rippled like water while maintaining solid form, glowing with internal bioluminescence that pulsed in patterns matching the humming they'd been hearing.\n30 | alias | The Heart of the Marsh\n30 | function | The dwelling place of the Nephoretti Elders.\n31 | surroundings | At the center of the pool rose a structure... From beneath the water rose figures that seemed composed primarily of light and vegetation...\n35 | guardian | We are the Memory Keepers of Tiamat's last breath. We welcome the Fragment Bearer and the armor that once sheltered our creator.\n39 | inhabitant | We were his creations... Projections of the Aeon Keepers' consciousness into the physical realm."
+  },
+  {
+   "key": "memory chamber",
+   "variants": [
+    {
+     "surface": "the Memory Chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ94"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w5210occ3",
+     "occs": [
+      "w5210occ3",
+      "w4897"
+     ],
+     "line": 42,
+     "text": "Memory Chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w5210occ4",
+     "occs": [
+      "w5210occ4",
+      "w4897occ2"
+     ],
+     "line": 48,
+     "text": "Memory Chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w5210occ5",
+     "occs": [
+      "w5210occ5",
+      "w4897occ3"
+     ],
+     "line": 100,
+     "text": "Memory Chamber",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Memory Chamber",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 3,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "central structure",
+     "ref": "fragmented_beginning/the_breath_of_life#w2636",
+     "place": "the Memory Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "ripples moving across its fungal features",
+     "ref": "fragmented_beginning/the_breath_of_life#w2387",
+     "place": "the Memory Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "toward the Memory Chamber",
+     "ref": "fragmented_beginning/the_breath_of_life#w174occ5",
+     "place": "the Memory Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "water's surface",
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ12",
+     "place": "the Memory Chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 4,
+     "kind": "place",
+     "words": "marshlands",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 5,
+     "kind": "place",
+     "words": "Nephoretti territory",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 8,
+     "kind": "place",
+     "words": "here",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 10,
+     "kind": "place",
+     "words": "edge of a shallow pool",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 12,
+     "kind": "place",
+     "words": "marshlands",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 13,
+     "kind": "place",
+     "words": "Earth Giant settlement",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 14,
+     "kind": "place",
+     "words": "edge of the Earth Giant settlement",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 15,
+     "kind": "place",
+     "words": "there",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 16,
+     "kind": "place",
+     "words": "his skin",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 19,
+     "kind": "place",
+     "words": "a particular direction",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 22,
+     "kind": "place",
+     "words": "certain pools",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 23,
+     "kind": "place",
+     "words": "the water",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 28,
+     "kind": "place",
+     "words": "a vast clearing within the marsh",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 29,
+     "kind": "place",
+     "words": "the center of the pool",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 30,
+     "kind": "place",
+     "words": "The Heart of the Marsh",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 31,
+     "kind": "place",
+     "words": "the surface of the pool",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 33,
+     "kind": "place",
+     "words": "the water",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 35,
+     "kind": "place",
+     "words": "Tiamat's last breath",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 37,
+     "kind": "place",
+     "words": "the physical realm",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 39,
+     "kind": "place",
+     "words": "this new world",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "the armor",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 41,
+     "kind": "place",
+     "words": "the Green Fragment",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 43,
+     "kind": "place",
+     "words": "what",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 44,
+     "kind": "place",
+     "words": "life's purpose",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 47,
+     "kind": "place",
+     "words": "this",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 49,
+     "kind": "place",
+     "words": "Tran",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.9,
+    "truncated": false,
+    "prompt_tokens": 2651,
+    "generated_tokens": 258,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n4 | place | marshlands\n5 | place | Nephoretti territory\n8 | place | here\n10 | place | edge of a shallow pool\n12 | place | marshlands\n13 | place | Earth Giant settlement\n14 | place | edge of the Earth Giant settlement\n15 | place | there\n16 | place | his skin\n19 | place | a particular direction\n22 | place | certain pools\n23 | place | the water\n28 | place | a vast clearing within the marsh\n29 | place | the center of the pool\n30 | place | The Heart of the Marsh\n31 | place | the surface of the pool\n33 | place | the water\n35 | place | Tiamat's last breath\n37 | place | the physical realm\n39 | place | this new world\n40 | place | the armor\n41 | place | the Green Fragment\n43 | place | what\n44 | place | life's purpose\n47 | place | this\n49 | place | Tran"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ117"
+    },
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w10occ53"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4897",
+     "occs": [
+      "w4897"
+     ],
+     "line": 42,
+     "text": "Chamber",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4897occ2",
+     "occs": [
+      "w4897occ2"
+     ],
+     "line": 48,
+     "text": "Chamber",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 56,
+     "text": "chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 57,
+     "text": "chamber",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 67,
+     "text": "chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 86,
+     "text": "chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 96,
+     "text": "chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4897occ3",
+     "occs": [
+      "w4897occ3"
+     ],
+     "line": 100,
+     "text": "Chamber",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2662occ6",
+     "occs": [
+      "w2662occ6"
+     ],
+     "line": 104,
+     "text": "chamber",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 9
+    },
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 9,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 56,
+     "words": "expanded impossibly—its interior dimensions far exceeding what had appeared possible from outside",
+     "ref": "fragmented_beginning/the_breath_of_life#w2483occ2",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 57,
+     "words": "walls weren't solid but composed of countless interwoven plants and fungi",
+     "ref": "fragmented_beginning/the_breath_of_life#w1114",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 57,
+     "words": "pulsing with bioluminescent light that created patterns reminiscent of flowing data",
+     "ref": "fragmented_beginning/the_breath_of_life#w2803",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 57,
+     "words": "a perfect sphere of water, suspended without visible support",
+     "ref": "fragmented_beginning/the_breath_of_life#w27occ31",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 57,
+     "words": "within which glowed a fragment of metal emitting brilliant green light",
+     "ref": "fragmented_beginning/the_breath_of_life#w258occ5",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 67,
+     "words": "water flowing outward to surround Tran in a perfect bubble",
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ15",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 67,
+     "words": "beyond the bubble's surface",
+     "ref": "fragmented_beginning/the_breath_of_life#w378",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 96,
+     "words": "The walls of the chamber began to part",
+     "ref": "fragmented_beginning/the_breath_of_life#w10occ59",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 96,
+     "words": "back to the exterior pool",
+     "ref": "fragmented_beginning/the_breath_of_life#w276occ5",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "began to pulse with new light",
+     "ref": "fragmented_beginning/the_breath_of_life#w577occ9",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 86,
+     "words": "patterns on the walls",
+     "ref": "fragmented_beginning/the_breath_of_life#w97occ6",
+     "place": "The chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 56,
+     "kind": "appearance",
+     "words": "expanded impossibly—its interior dimensions far exceeding what had appeared possible from outside",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 57,
+     "kind": "surroundings",
+     "words": "walls weren't solid but composed of countless interwoven plants and fungi",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 57,
+     "kind": "surroundings",
+     "words": "pulsing with bioluminescent light that created patterns reminiscent of flowing data",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 57,
+     "kind": "appearance",
+     "words": "a perfect sphere of water, suspended without visible support",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 57,
+     "kind": "appearance",
+     "words": "within which glowed a fragment of metal emitting brilliant green light",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 67,
+     "kind": "surroundings",
+     "words": "water flowing outward to surround Tran in a perfect bubble",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 67,
+     "kind": "surroundings",
+     "words": "beyond the bubble's surface",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 86,
+     "kind": "function",
+     "words": "The walls of the chamber began to part",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "back to the exterior pool",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 96,
+     "kind": "appearance",
+     "words": "began to pulse with new light",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "patterns on the walls",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.5,
+    "truncated": false,
+    "prompt_tokens": 2796,
+    "generated_tokens": 232,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | yes\nf9 | no\nf10 | yes\nf11 | yes\n56 | appearance | expanded impossibly—its interior dimensions far exceeding what had appeared possible from outside\n57 | surroundings | walls weren't solid but composed of countless interwoven plants and fungi\n57 | surroundings | pulsing with bioluminescent light that created patterns reminiscent of flowing data\n57 | appearance | a perfect sphere of water, suspended without visible support\n57 | appearance | within which glowed a fragment of metal emitting brilliant green light\n67 | surroundings | water flowing outward to surround Tran in a perfect bubble\n67 | surroundings | beyond the bubble's surface\n86 | function | The walls of the chamber began to part\n86 | surroundings | back to the exterior pool\n96 | appearance | began to pulse with new light\n96 | surroundings | patterns on the walls"
+  },
+  {
+   "key": "walls",
+   "variants": [
+    {
+     "surface": "The walls",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w10occ39"
+    },
+    {
+     "surface": "the walls",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ171"
+    }
+   ],
+   "types": [
+    "material",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1114",
+     "occs": [
+      "w1114"
+     ],
+     "line": 57,
+     "text": "walls",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1114occ2",
+     "occs": [
+      "w1114occ2"
+     ],
+     "line": 86,
+     "text": "walls",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1114occ3",
+     "occs": [
+      "w1114occ3"
+     ],
+     "line": 96,
+     "text": "walls",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the walls",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 3,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 86,
+     "words": "new light",
+     "ref": "fragmented_beginning/the_breath_of_life#w523occ2",
+     "place": "the walls",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "the walls",
+     "ref": "fragmented_beginning/the_breath_of_life#w20occ171",
+     "place": "the walls",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 2622,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | unclear\nf1 | no\nf2 | no"
+  },
+  {
+   "key": "opposite side",
+   "variants": [
+    {
+     "surface": "the opposite side",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ121"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w6063",
+     "occs": [
+      "w6063",
+      "w2961"
+     ],
+     "line": 60,
+     "text": "opposite side",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the opposite side",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 60,
+     "words": "opposite side of the suspended sphere",
+     "ref": "fragmented_beginning/the_breath_of_life#w6063",
+     "place": "the opposite side",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 2617,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | unclear\nf1 | no"
+  },
+  {
+   "key": "suspended sphere",
+   "variants": [
+    {
+     "surface": "the suspended sphere",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ122"
+    },
+    {
+     "surface": "The suspended sphere",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w10occ44"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2491occ3",
+     "occs": [
+      "w2491occ3",
+      "w8647occ2"
+     ],
+     "line": 60,
+     "text": "suspended sphere",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2491occ4",
+     "occs": [
+      "w2491occ4",
+      "w8647occ3"
+     ],
+     "line": 63,
+     "text": "suspended sphere",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the suspended sphere",
+     "status": "described",
+     "facts": 1
+    },
+    {
+     "surface": "The suspended sphere",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 2,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 60,
+     "words": "opposite side of the suspended sphere",
+     "ref": "fragmented_beginning/the_breath_of_life#w6063",
+     "place": "the suspended sphere",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "watery surface",
+     "ref": "fragmented_beginning/the_breath_of_life#w19155",
+     "place": "The suspended sphere",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 2628,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | unclear\nf1 | no\nf2 | no"
+  },
+  {
+   "key": "its watery surface",
+   "variants": [
+    {
+     "surface": "its watery surface",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w265occ15"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w265occ15",
+     "occs": [
+      "w265occ15",
+      "w19155",
+      "w398occ8"
+     ],
+     "line": 63,
+     "text": "its watery surface",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "perfect bubble",
+   "variants": [
+    {
+     "surface": "a perfect bubble",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w27occ34"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w585occ4",
+     "occs": [
+      "w585occ4",
+      "w10584"
+     ],
+     "line": 67,
+     "text": "perfect bubble",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a perfect bubble",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 67,
+     "words": "sphere",
+     "ref": "fragmented_beginning/the_breath_of_life#w8647occ4",
+     "place": "a perfect bubble",
+     "verdict": "no"
+    },
+    {
+     "line": 67,
+     "words": "water flowing outward",
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ15",
+     "place": "a perfect bubble",
+     "verdict": "no"
+    },
+    {
+     "line": 67,
+     "words": "perfect bubble",
+     "ref": "fragmented_beginning/the_breath_of_life#w585occ4",
+     "place": "a perfect bubble",
+     "verdict": "no"
+    },
+    {
+     "line": 67,
+     "words": "rest of the chamber",
+     "ref": "fragmented_beginning/the_breath_of_life#w3791",
+     "place": "a perfect bubble",
+     "verdict": "no"
+    },
+    {
+     "line": 67,
+     "words": "distorted and distant",
+     "ref": "fragmented_beginning/the_breath_of_life#w7053",
+     "place": "a perfect bubble",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 2656,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | unclear\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no"
+  },
+  {
+   "key": "rest of the chamber",
+   "variants": [
+    {
+     "surface": "the rest of the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ131"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w3791",
+     "occs": [
+      "w3791",
+      "w38occ57",
+      "w20occ132",
+      "w2662occ3"
+     ],
+     "line": 67,
+     "text": "rest of the chamber",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the rest of the chamber",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 67,
+     "words": "water flowing outward to surround Tran in a perfect bubble",
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ15",
+     "place": "the rest of the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 67,
+     "words": "everything beyond the bubble's surface became distorted and distant",
+     "ref": "fragmented_beginning/the_breath_of_life#w649",
+     "place": "the rest of the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 67,
+     "words": "the rest of the chamber",
+     "ref": "fragmented_beginning/the_breath_of_life#w20occ131",
+     "place": "the rest of the chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 2654,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | unclear\nf1 | no\nf2 | no\nf3 | yes"
+  },
+  {
+   "key": "sundrift",
+   "variants": [
+    {
+     "surface": "Sundrift",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w11361"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w11361",
+     "occs": [
+      "w11361"
+     ],
+     "line": 70,
+     "text": "Sundrift",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sundrift",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [
+    "f36"
+   ],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 60.6,
+    "truncated": true,
+    "prompt_tokens": 2606,
+    "generated_tokens": 3000,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\no15 | place\no16 | place\no17 | place\no18 | place\no19 | place\no20 | place\no21 | place\no22 | place\no23 | place\no24 | place\no25 | place\no26 | place\no27 | place\no28 | place\no29 | place\no30 | place\no31 | place\no32 | place\no33 | place\no34 | place\no35 | place\no36 | place\no37 | place\no38 | place\no39 | place\no40 | place\no41 | place\no42 | place\no43 | place\no44 | place\no45 | place\no46 | place\no47 | place\no48 | place\no49 | place\no50 | place\no51 | place\no52 | place\no53 | place\no54 | place\no55 | place\no56 | place\no57 | place\no58 | place\no59 | place\no60 | place\no61 | place\no62 | place\no63 | place\no64 | place\no65 | place\no66 | place\no67 | place\no68 | place\no69 | place\no70 | place\no71 | place\no72 | place\no73 | place\no74 | place\no75 | place\no76 | place\no77 | place\no78 | place\no79 | place\no80 | place\no81 | place\no82 | place\no83 | place\no84 | place\no85 | place\no86 | place\no87 | place\no88 | place\no89 | place\no90 | place\no91 | place\no92 | place\no93 | place\no94 | place\no95 | place\no96 | place\no97 | place\no98 | place\no99 | place\no100 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\nf19 | no\nf20 | no\nf21 | no\nf22 | no\nf23 | no\nf24 | no\nf25 | no\nf26 | no\nf27 | no\nf28 | no\nf29 | no\nf30 | no\nf31 | no\nf32 | no\nf33 | no\nf34 | no\nf35 | no\nf36 | no\nf37 | no\nf38 | no\nf39 | no\nf40 | no\nf41 | no\nf42 | no\nf43 | no\nf44 | no\nf45 | no\nf46 | no\nf47 | no\nf48 | no\nf49 | no\nf50 | no\nf51 | no\nf52 | no\nf53 | no\nf54 | no\nf55 | no\nf56 | no\nf57 | no\nf58 | no\nf59 | no\nf60 | no\nf61 | no\nf62 | no\nf63 | no\nf64 | no\nf65 | no\nf66 | no\nf67 | no\nf68 | no\nf69 | no\nf70 | no\nf71 | no\nf72 | no\nf73 | no\nf74 | no\nf75 | no\nf76 | no\nf77 | no\nf78 | no\nf79 | no\nf80 | no\nf81 | no\nf82 | no\nf83 | no\nf84 | no\nf85 | no\nf86 | no\nf87 | no\nf88 | no\nf89 | no\nf90 | no\nf91 | no\nf92 | no\nf93 | no\nf94 | no\nf95 | no\nf96 | no\nf97 | no\nf98 | no\nf99 | no\nf100 | no\nf101 | no\nf102 | no\nf103 | no\nf104 | no\nf105 | no\nf106 | no\nf107 | no\nf108 | no\nf109 | no\nf110 | no\nf111 | no\nf112 | no\nf113 | no\nf114 | no\nf115 | no\nf116 | no\nf117 | no\nf118 | no\nf119 | no\nf120 | no\nf121 | no\nf122 | no\nf123 | no\nf124 | no\nf125 | no\nf126 | no\nf127 | no\nf128 | no\nf129 | no\nf130 | no\nf131 | no\nf132 | no\nf133 | no\nf134 | no\nf135 | no\nf136 | no\nf137 | no\nf138 | no\nf139 | no\nf140 | no\nf141 | no\nf142 | no\nf143 | no\nf144 | no\nf145 | no\nf146 | no\nf147 | no\nf148 | no\nf149 | no\nf150 | no\nf151 | no\nf152 | no\nf153 | no\nf154 | no\nf155 | no\nf156 | no\nf157 | no\nf158 | no\nf159 | no\nf160 | no\nf161 | no\nf162 | no\nf163 | no\nf164 | no\nf165 | no\nf166 | no\nf167 | no\nf168 | no\nf169 | no\nf170 | no\nf171 | no\nf172 | no\nf173 | no\nf174 | no\nf175 | no\nf176 | no\nf177 | no\nf178 | no\nf179 | no\nf180 | no\nf181 | no\nf182 | no\nf183 | no\nf184 | no\nf185 | no\nf186 | no\nf187 | no\nf188 | no\nf189 | no\nf190 | no\nf191 | no\nf192 | no\nf193 | no\nf194 | no\nf195 | no\nf196 | no\nf197 | no\nf198 | no\nf199 | no\nf200 | no\nf201 | no\nf202 | no\nf203 | no\nf204 | no\nf205 | no\nf206 | no\nf207 | no\nf208 | no\nf209 | no\nf210 | no\nf211 | no\nf212 | no\nf213 | no\nf214 | no\nf215 | no\nf216 | no\nf217 | no\nf218 | no\nf219 | no\nf220 | no\nf221 | no\nf222 | no\nf223 | no\nf224 | no\nf225 | no\nf226 | no\nf227 | no\nf228 | no\nf229 | no\nf230 | no\nf231 | no\nf232 | no\nf233 | no\nf234 | no\nf235 | no\nf236 | no\nf237 | no\nf238 | no\nf239 | no\nf240 | no\nf241 | no\nf242 | no\nf243 | no\nf244 | no\nf245 | no\nf246 | no\nf247 | no\nf248 | no\nf249 | no\nf250 | no\nf251 | no\nf252 | no\nf253 | no\nf254 | no\nf255 | no\nf256 | no\nf257 | no\nf258 | no\nf259 | no\nf260 | no\nf261 | no\nf262 | no\nf263 | no\nf264 | no\nf265 | no\nf266 | no\nf267 | no\nf268 | no\nf269 | no\nf270 | no\nf271 | no\nf272 | no\nf273 | no\nf274 | no\nf275 | no\nf276 | no\nf277 | no\nf278 | no\nf279 | no\nf280 | no\nf281 | no\nf282 | no\nf283 | no\nf284 | no\nf285 | no\nf286 | no\nf287 | no\nf288 | no\nf289 | no\nf290 | no\nf291 | no\nf292 | no\nf293 | no\nf294 | no\nf295 | no\nf296 | no\nf297 | no\nf298 | no\nf299 | no\nf300 | no\nf301 | no\nf302 | no\nf303 | no\nf304 | no\nf305 | no\nf306 | no\nf307 | no\nf308 | no\nf309 | no\nf310 | no\nf311 | no\nf312 | no\nf313 | no\nf314 | no\nf315 | no\nf316 | no\nf317 | no\nf318 | no\nf319 | no\nf320 | no\nf321 | no\nf322 | no\nf323 | no\nf324 | no\nf325 | no\nf326 | no\nf327 | no\nf328 | no\nf329 | no\nf330 | no\nf331 | no\nf332 | no\nf333 | no\nf334 | no\nf335 | no\nf336 | no\nf337 | no\nf338 | no\nf339 | no\nf340 | no\nf341 | no\nf342 | no\nf343 | no\nf344 | no\nf345 | no\nf346 | no\nf347 | no\nf348 | no\nf349 | no\nf350 | no\nf351 | no\nf352 | no\nf353 | no\nf354 | no\nf355 | no\nf356 | no\nf357 | no\nf358 | no\nf359 | no\nf36"
+  },
+  {
+   "key": "beneath the waves",
+   "variants": [
+    {
+     "surface": "beneath the waves",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w341occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ4",
+     "occs": [
+      "w341occ4",
+      "w20occ141",
+      "w1350"
+     ],
+     "line": 70,
+     "text": "beneath the waves",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "beneath the waves",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "beneath the waves",
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ4",
+     "place": "beneath the waves",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 2614,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | unclear\nf1 | no"
+  },
+  {
+   "key": "water bubble",
+   "variants": [
+    {
+     "surface": "The water bubble",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w10occ49"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ17",
+     "occs": [
+      "w571occ17",
+      "w10584occ4"
+     ],
+     "line": 73,
+     "text": "water bubble",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ18",
+     "occs": [
+      "w571occ18",
+      "w10584occ5"
+     ],
+     "line": 77,
+     "text": "water bubble",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w571occ20",
+     "occs": [
+      "w571occ20",
+      "w10584occ6"
+     ],
+     "line": 81,
+     "text": "water bubble",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The water bubble",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 3,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 77,
+     "words": "The water bubble thrummed with energy",
+     "ref": "fragmented_beginning/the_breath_of_life#w10occ49",
+     "place": "The water bubble",
+     "verdict": "no"
+    },
+    {
+     "line": 77,
+     "words": "The water bubble",
+     "ref": "fragmented_beginning/the_breath_of_life#w10occ49",
+     "place": "The water bubble",
+     "verdict": "no"
+    },
+    {
+     "line": 77,
+     "words": "the Green Fragment at its center glowing more intensely",
+     "ref": "fragmented_beginning/the_breath_of_life#w20occ156",
+     "place": "The water bubble",
+     "verdict": "no"
+    },
+    {
+     "line": 78,
+     "words": "the water around him",
+     "ref": "fragmented_beginning/the_breath_of_life#w20occ158",
+     "place": "The water bubble",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 2659,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | unclear\nf1 | no\nf2 | no\nf3 | no\nf4 | no"
+  },
+  {
+   "key": "dragon mail's chestplate",
+   "variants": [
+    {
+     "surface": "the Dragon Mail's chestplate",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ162"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ18",
+     "occs": [
+      "w4535occ18",
+      "w8918occ18",
+      "p117occ37",
+      "w16703"
+     ],
+     "line": 81,
+     "text": "Dragon Mail's chestplate",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Dragon Mail's chestplate",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 81,
+     "words": "Dragon Mail's chestplate",
+     "ref": "fragmented_beginning/the_breath_of_life#w4535occ18",
+     "place": "the Dragon Mail's chestplate",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "sound like a sigh of relief",
+     "ref": "fragmented_beginning/the_breath_of_life#w567occ4",
+     "place": "the Dragon Mail's chestplate",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 81,
+     "kind": "appearance",
+     "words": "Dragon Mail's chestplate",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 2633,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n81 | appearance | Dragon Mail's chestplate"
+  },
+  {
+   "key": "mountains",
+   "variants": [
+    {
+     "surface": "the mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ173"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2184",
+     "occs": [
+      "w2184"
+     ],
+     "line": 87,
+     "text": "mountains",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2184occ2",
+     "occs": [
+      "w2184occ2"
+     ],
+     "line": 97,
+     "text": "mountains",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2184occ3",
+     "occs": [
+      "w2184occ3"
+     ],
+     "line": 106,
+     "text": "mountains",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2184occ4",
+     "occs": [
+      "w2184occ4"
+     ],
+     "line": 109,
+     "text": "mountains",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2184occ5",
+     "occs": [
+      "w2184occ5"
+     ],
+     "line": 112,
+     "text": "mountains",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountains",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 5,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 106,
+     "words": "to the north",
+     "ref": "fragmented_beginning/the_breath_of_life#w71occ78",
+     "place": "the mountains",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 106,
+     "kind": "surroundings",
+     "words": "to the north",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 2614,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n106 | surroundings | to the north"
+  },
+  {
+   "key": "ironspire",
+   "variants": [
+    {
+     "surface": "Ironspire",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w2635"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2635",
+     "occs": [
+      "w2635"
+     ],
+     "line": 88,
+     "text": "Ironspire",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2635occ2",
+     "occs": [
+      "w2635occ2"
+     ],
+     "line": 89,
+     "text": "Ironspire",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2635occ3",
+     "occs": [
+      "w2635occ3"
+     ],
+     "line": 91,
+     "text": "Ironspire",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2635occ4",
+     "occs": [
+      "w2635occ4"
+     ],
+     "line": 93,
+     "text": "Ironspire",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2635occ5",
+     "occs": [
+      "w2635occ5"
+     ],
+     "line": 101,
+     "text": "Ironspire",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2635occ6",
+     "occs": [
+      "w2635occ6"
+     ],
+     "line": 103,
+     "text": "Ironspire",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2635occ7",
+     "occs": [
+      "w2635occ7"
+     ],
+     "line": 111,
+     "text": "Ironspire",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 7,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "The patterns on the wall coalesced into images—Ironspire",
+     "ref": "fragmented_beginning/the_breath_of_life#w10occ55",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "its foundations extending deep beneath the surface",
+     "ref": "fragmented_beginning/the_breath_of_life#w265occ24",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "strange machinery pulsed with harvested energy",
+     "ref": "fragmented_beginning/the_breath_of_life#w1546occ3",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 89,
+     "words": "Those who dwell beneath Ironspire",
+     "ref": "fragmented_beginning/the_breath_of_life#w513occ2",
+     "place": "Ironspire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 2670,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | unclear\nf1 | no\nf2 | no\nf3 | no\nf4 | no"
+  },
+  {
+   "key": "strange machinery",
+   "variants": [
+    {
+     "surface": "strange machinery",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w1546occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w1546occ3",
+     "occs": [
+      "w1546occ3",
+      "w1041"
+     ],
+     "line": 88,
+     "text": "strange machinery",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "strange machinery",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "foundations extending deep beneath the surface",
+     "ref": "fragmented_beginning/the_breath_of_life#w2611",
+     "place": "strange machinery",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "strange machinery",
+     "ref": "fragmented_beginning/the_breath_of_life#w1546occ3",
+     "place": "strange machinery",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "pulsed with harvested energy",
+     "ref": "fragmented_beginning/the_breath_of_life#w2167occ7",
+     "place": "strange machinery",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 88,
+     "kind": "appearance",
+     "words": "strange machinery",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "foundations extending deep beneath the surface",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 88,
+     "kind": "function",
+     "words": "pulsed with harvested energy",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 2639,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\n88 | appearance | strange machinery\n88 | surroundings | foundations extending deep beneath the surface\n88 | function | pulsed with harvested energy"
+  },
+  {
+   "key": "beneath ironspire",
+   "variants": [
+    {
+     "surface": "beneath Ironspire",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w341occ6"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ6",
+     "occs": [
+      "w341occ6",
+      "w2635occ2"
+     ],
+     "line": 89,
+     "text": "beneath Ironspire",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ8",
+     "occs": [
+      "w341occ8",
+      "w2635occ4"
+     ],
+     "line": 93,
+     "text": "beneath Ironspire",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ9",
+     "occs": [
+      "w341occ9",
+      "w2635occ5"
+     ],
+     "line": 101,
+     "text": "beneath Ironspire",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ10",
+     "occs": [
+      "w341occ10",
+      "w2635occ6"
+     ],
+     "line": 103,
+     "text": "beneath Ironspire",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ12",
+     "occs": [
+      "w341occ12",
+      "w2635occ7"
+     ],
+     "line": 111,
+     "text": "beneath Ironspire",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "beneath Ironspire",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 5,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "foundations extending deep beneath the surface",
+     "ref": "fragmented_beginning/the_breath_of_life#w2611",
+     "place": "beneath Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "strange machinery",
+     "ref": "fragmented_beginning/the_breath_of_life#w1546occ3",
+     "place": "beneath Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 89,
+     "words": "beneath Ironspire",
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ6",
+     "place": "beneath Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 103,
+     "words": "beneath Ironspire",
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ10",
+     "place": "beneath Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 111,
+     "words": "beneath Ironspire",
+     "ref": "fragmented_beginning/the_breath_of_life#w341occ12",
+     "place": "beneath Ironspire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 2666,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no"
+  },
+  {
+   "key": "exterior pool",
+   "variants": [
+    {
+     "surface": "the exterior pool",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ189"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w3268",
+     "occs": [
+      "w3268",
+      "w562occ4"
+     ],
+     "line": 96,
+     "text": "exterior pool",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the exterior pool",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 96,
+     "words": "The walls of the chamber",
+     "ref": "fragmented_beginning/the_breath_of_life#w10occ59",
+     "place": "the exterior pool",
+     "verdict": "no"
+    },
+    {
+     "line": 96,
+     "words": "back to the exterior pool",
+     "ref": "fragmented_beginning/the_breath_of_life#w276occ5",
+     "place": "the exterior pool",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "The walls of the chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "back to the exterior pool",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 2629,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n96 | surroundings | The walls of the chamber\n96 | surroundings | back to the exterior pool"
+  },
+  {
+   "key": "nexus engine chamber",
+   "variants": [
+    {
+     "surface": "the Nexus Engine chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/the_breath_of_life#w20occ205"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/the_breath_of_life#w2766",
+     "occs": [
+      "w2766",
+      "w19161",
+      "w2662occ6"
+     ],
+     "line": 104,
+     "text": "Nexus Engine chamber",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Nexus Engine chamber",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    47,
+    49
+   ],
+   "unread_lines": [
+    42,
+    45,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 1,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 2,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 3,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 4,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 5,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 6,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 7,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 8,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 9,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 10,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 11,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 12,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 13,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 14,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 15,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 16,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 17,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 18,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 19,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 20,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 21,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 22,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 23,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 24,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 25,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 26,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 27,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 28,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 29,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 30,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 31,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 32,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 33,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 34,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 35,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 36,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 37,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 38,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 39,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 40,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 41,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 42,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 43,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 44,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 45,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 46,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 47,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 48,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 49,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 50,
+     "kind": "unclear",
+     "words": "the Nexus Engine chamber",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 22.7,
+    "truncated": false,
+    "prompt_tokens": 2608,
+    "generated_tokens": 1073,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | unclear\no2 | unclear\no3 | unclear\no4 | unclear\no5 | unclear\no6 | unclear\no7 | unclear\no8 | unclear\no9 | unclear\no10 | unclear\no11 | unclear\no12 | unclear\no13 | unclear\no14 | unclear\no15 | unclear\no16 | unclear\no17 | unclear\no18 | unclear\no19 | unclear\no20 | unclear\no21 | unclear\no22 | unclear\no23 | unclear\no24 | unclear\no25 | unclear\no26 | unclear\no27 | unclear\no28 | unclear\no29 | unclear\no30 | unclear\no31 | unclear\no32 | unclear\no33 | unclear\no34 | unclear\no35 | unclear\no36 | unclear\no37 | unclear\no38 | unclear\no39 | unclear\no40 | unclear\no41 | unclear\no42 | unclear\no43 | unclear\no44 | unclear\no45 | unclear\no46 | unclear\no47 | unclear\no48 | unclear\no49 | unclear\no50 | unclear\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\nf19 | no\nf20 | no\nf21 | no\nf22 | no\nf23 | no\nf24 | no\nf25 | no\nf26 | no\nf27 | no\nf28 | no\nf29 | no\nf30 | no\nf31 | no\nf32 | no\nf33 | no\nf34 | no\nf35 | no\nf36 | no\nf37 | no\nf38 | no\nf39 | no\nf40 | no\nf41 | no\nf42 | no\nf43 | no\nf44 | no\nf45 | no\nf46 | no\nf47 | no\nf48 | no\nf49 | no\nf50 | no\n1 | unclear | the Nexus Engine chamber\n2 | unclear | the Nexus Engine chamber\n3 | unclear | the Nexus Engine chamber\n4 | unclear | the Nexus Engine chamber\n5 | unclear | the Nexus Engine chamber\n6 | unclear | the Nexus Engine chamber\n7 | unclear | the Nexus Engine chamber\n8 | unclear | the Nexus Engine chamber\n9 | unclear | the Nexus Engine chamber\n10 | unclear | the Nexus Engine chamber\n11 | unclear | the Nexus Engine chamber\n12 | unclear | the Nexus Engine chamber\n13 | unclear | the Nexus Engine chamber\n14 | unclear | the Nexus Engine chamber\n15 | unclear | the Nexus Engine chamber\n16 | unclear | the Nexus Engine chamber\n17 | unclear | the Nexus Engine chamber\n18 | unclear | the Nexus Engine chamber\n19 | unclear | the Nexus Engine chamber\n20 | unclear | the Nexus Engine chamber\n21 | unclear | the Nexus Engine chamber\n22 | unclear | the Nexus Engine chamber\n23 | unclear | the Nexus Engine chamber\n24 | unclear | the Nexus Engine chamber\n25 | unclear | the Nexus Engine chamber\n26 | unclear | the Nexus Engine chamber\n27 | unclear | the Nexus Engine chamber\n28 | unclear | the Nexus Engine chamber\n29 | unclear | the Nexus Engine chamber\n30 | unclear | the Nexus Engine chamber\n31 | unclear | the Nexus Engine chamber\n32 | unclear | the Nexus Engine chamber\n33 | unclear | the Nexus Engine chamber\n34 | unclear | the Nexus Engine chamber\n35 | unclear | the Nexus Engine chamber\n36 | unclear | the Nexus Engine chamber\n37 | unclear | the Nexus Engine chamber\n38 | unclear | the Nexus Engine chamber\n39 | unclear | the Nexus Engine chamber\n40 | unclear | the Nexus Engine chamber\n41 | unclear | the Nexus Engine chamber\n42 | unclear | the Nexus Engine chamber\n43 | unclear | the Nexus Engine chamber\n44 | unclear | the Nexus Engine chamber\n45 | unclear | the Nexus Engine chamber\n46 | unclear | the Nexus Engine chamber\n47 | unclear | the Nexus Engine chamber\n48 | unclear | the Nexus Engine chamber\n49 | unclear | the Nexus Engine chamber\n50 | unclear | the Nexus Engine chamber"
+  }
+ ],
+ "counts": {
+  "subjects": 48,
+  "read": 37,
+  "occurrences": 206,
+  "pass1_model": 74,
+  "pass1_text match": 74,
+  "pass1_missing": 58,
+  "usage": {
+   "place": 55,
+   "figurative": 3,
+   "adjective": 1,
+   "other": 0,
+   "unclear": 0,
+   "null": 147
+  },
+  "type_conflicts": 3,
+  "pass2_judged": {
+   "yes": 43,
+   "no": 113,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 6,
+   "surroundings": 19,
+   "spatial": 1,
+   "former_state": 0,
+   "function": 2,
+   "guardian": 1,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 3
+  },
+  "missed_descriptions": 10,
+  "unverified": 99,
+  "unparsed": 1,
+  "truncated": 1,
+  "failures": 0,
+  "model_seconds": 195.6
+ },
+ "seconds_this_run": 195.5
+}

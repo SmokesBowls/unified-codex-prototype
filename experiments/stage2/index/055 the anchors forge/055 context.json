@@ -1,0 +1,9219 @@
+{
+ "chapter": "bureaucratic_debt/the_anchors_forge",
+ "chapter_number": "055",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "017f51d1ba47",
+  "descriptions_sha": "a27741052185"
+ },
+ "source": {
+  "path": "book_09_bureaucratic_debt/055_the_anchors_forge.md",
+  "sha256": "77f3b14799e41830f8de74e355d6e28e1ca9faadd2593f4b9d8e1a8e196eebe4"
+ },
+ "subjects": [
+  {
+   "key": "anchor's forge",
+   "variants": [
+    {
+     "surface": "THE ANCHOR'S FORGE",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w5472"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w12970",
+     "occs": [
+      "w12970",
+      "p5591",
+      "w16233"
+     ],
+     "line": 8,
+     "text": "ANCHOR'S FORGE",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     10
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "THE ANCHOR'S FORGE",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    8,
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 614,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | BOOK 9 CHAPTER 53 THE ANCHOR'S FORGE"
+  },
+  {
+   "key": "library floor",
+   "variants": [
+    {
+     "surface": "the library floor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w262",
+     "occs": [
+      "w262",
+      "w3710"
+     ],
+     "line": 16,
+     "text": "library floor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the library floor",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "The Akashic truth settled into Geralt’s bones like a cold, heavy ore",
+     "ref": "bureaucratic_debt/the_anchors_forge#w10",
+     "place": "the library floor",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "the library floor",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ3",
+     "place": "the library floor",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "Kyh’s shadowy hands steadying him",
+     "occ": [
+      "w15603",
+      "p4552occ2",
+      "w16121",
+      "w570",
+      "w11806",
+      "w3149"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w15603",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n16 | surroundings | Kyh's shadowy hands steadying him"
+  },
+  {
+   "key": "nexus",
+   "variants": [
+    {
+     "surface": "the Nexus",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ16"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16235",
+     "occs": [
+      "w16235"
+     ],
+     "line": 30,
+     "text": "NEXUS",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2766",
+     "occs": [
+      "w2766"
+     ],
+     "line": 32,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2766occ2",
+     "occs": [
+      "w2766occ2"
+     ],
+     "line": 45,
+     "text": "Nexus",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2766occ3",
+     "occs": [
+      "w2766occ3"
+     ],
+     "line": 69,
+     "text": "Nexus",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     32
+    ],
+    [
+     45,
+     45
+    ],
+    [
+     69,
+     69
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Nexus",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    30,
+    32,
+    34,
+    45,
+    69
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 32,
+     "words": "timeless gold",
+     "ref": "bureaucratic_debt/the_anchors_forge#w16237",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "the Nexus",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ16",
+     "place": "the Nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "the scale",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ22",
+     "place": "the Nexus",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 954,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | yes\nf3 | no"
+  },
+  {
+   "key": "compound",
+   "variants": [
+    {
+     "surface": "the compound",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ23"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6541",
+     "occs": [
+      "w6541"
+     ],
+     "line": 41,
+     "text": "compound",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the compound",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    41
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 649,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | a phantom version of the compound"
+  },
+  {
+   "key": "wall",
+   "variants": [
+    {
+     "surface": "the wall",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ26"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1709",
+     "occs": [
+      "w1709"
+     ],
+     "line": 41,
+     "text": "wall",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1709occ2",
+     "occs": [
+      "w1709occ2"
+     ],
+     "line": 49,
+     "text": "wall",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1709occ3",
+     "occs": [
+      "w1709occ3"
+     ],
+     "line": 49,
+     "text": "wall",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1709occ4",
+     "occs": [
+      "w1709occ4"
+     ],
+     "line": 117,
+     "text": "wall",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1709occ5",
+     "occs": [
+      "w1709occ5"
+     ],
+     "line": 304,
+     "text": "wall",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ],
+    [
+     49,
+     49
+    ],
+    [
+     117,
+     117
+    ],
+    [
+     304,
+     304
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the wall",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    41,
+    49,
+    117,
+    304
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 41,
+     "words": "a section of the wall",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ8",
+     "place": "the wall",
+     "verdict": "yes"
+    },
+    {
+     "line": 41,
+     "words": "on a group of newly-freed, nameless slaves hiding nearby",
+     "ref": "bureaucratic_debt/the_anchors_forge#w605",
+     "place": "the wall",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 1079,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | figurative\no5 | place\nf1 | yes\nf2 | no"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ39"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 49,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 69,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     49,
+     49
+    ],
+    [
+     69,
+     69
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    49,
+    69
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 49,
+     "words": "silent scream that echoed in the chamber of his soul",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2944",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 49,
+     "words": "the chamber of his soul",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ39",
+     "place": "the chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 69,
+     "kind": "appearance",
+     "words": "simple stone chamber",
+     "occ": [
+      "w985occ3",
+      "w340",
+      "w2662occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w985occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 49,
+     "kind": "figurative",
+     "words": "chamber of his soul",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 819,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\nf1 | no\nf2 | no\n49 | figurative | chamber of his soul\n69 | appearance | simple stone chamber"
+  },
+  {
+   "key": "golden space",
+   "variants": [
+    {
+     "surface": "the golden space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ51"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w3008",
+     "occs": [
+      "w3008",
+      "w190occ2"
+     ],
+     "line": 55,
+     "text": "golden space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     55,
+     55
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the golden space",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    55
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 55,
+     "words": "golden space",
+     "ref": "bureaucratic_debt/the_anchors_forge#w3008",
+     "place": "the golden space",
+     "verdict": "yes"
+    },
+    {
+     "line": 55,
+     "words": "through the golden space",
+     "ref": "bureaucratic_debt/the_anchors_forge#w35",
+     "place": "the golden space",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 55,
+     "kind": "surroundings",
+     "words": "falling in slow motion through the golden space",
+     "occ": [
+      "w1134",
+      "w19occ9",
+      "w473",
+      "w1861",
+      "w35",
+      "w20occ51",
+      "w3008",
+      "w190occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1134",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 623,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n55 | surroundings | falling in slow motion through the golden space"
+  },
+  {
+   "key": "cave",
+   "variants": [
+    {
+     "surface": "a cave",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ18"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w4922",
+     "occs": [
+      "w4922"
+     ],
+     "line": 57,
+     "text": "cave",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     57,
+     57
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a cave",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    57
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 640,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | a cave no living being has seen"
+  },
+  {
+   "key": "her simple stone chamber",
+   "variants": [
+    {
+     "surface": "her simple stone chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w109occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w109occ3",
+     "occs": [
+      "w109occ3",
+      "w985occ3",
+      "w340",
+      "w2662occ2"
+     ],
+     "line": 69,
+     "text": "her simple stone chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     69,
+     69
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "her simple stone chamber",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    69
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 69,
+     "words": "her simple stone chamber",
+     "ref": "bureaucratic_debt/the_anchors_forge#w109occ3",
+     "place": "her simple stone chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 69,
+     "words": "stone",
+     "ref": "bureaucratic_debt/the_anchors_forge#w340",
+     "place": "her simple stone chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 69,
+     "kind": "surroundings",
+     "words": "simple stone chamber",
+     "occ": [
+      "w985occ3",
+      "w340",
+      "w2662occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w985occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 668,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n69 | surroundings | simple stone chamber"
+  },
+  {
+   "key": "door",
+   "variants": [
+    {
+     "surface": "the door",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ253"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6984",
+     "occs": [
+      "w6984"
+     ],
+     "line": 73,
+     "text": "door",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6984occ2",
+     "occs": [
+      "w6984occ2"
+     ],
+     "line": 105,
+     "text": "door",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w14245",
+     "occs": [
+      "w14245"
+     ],
+     "line": 148,
+     "text": "DOOR",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w14245occ2",
+     "occs": [
+      "w14245occ2"
+     ],
+     "line": 232,
+     "text": "DOOR",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6984occ3",
+     "occs": [
+      "w6984occ3"
+     ],
+     "line": 250,
+     "text": "door",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6984occ4",
+     "occs": [
+      "w6984occ4"
+     ],
+     "line": 264,
+     "text": "door",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6984occ5",
+     "occs": [
+      "w6984occ5"
+     ],
+     "line": 266,
+     "text": "door",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6984occ6",
+     "occs": [
+      "w6984occ6"
+     ],
+     "line": 272,
+     "text": "door",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6984occ7",
+     "occs": [
+      "w6984occ7"
+     ],
+     "line": 280,
+     "text": "door",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6984occ8",
+     "occs": [
+      "w6984occ8"
+     ],
+     "line": 304,
+     "text": "door",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     73,
+     73
+    ],
+    [
+     105,
+     105
+    ],
+    [
+     146,
+     150
+    ],
+    [
+     230,
+     234
+    ],
+    [
+     248,
+     252
+    ],
+    [
+     264,
+     268
+    ],
+    [
+     272,
+     272
+    ],
+    [
+     278,
+     282
+    ],
+    [
+     304,
+     304
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the door",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    73,
+    105,
+    146,
+    148,
+    150,
+    230,
+    232,
+    234,
+    248,
+    250,
+    252,
+    264,
+    266,
+    268,
+    272,
+    278,
+    280,
+    282,
+    304
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 304,
+     "words": "the door",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ253",
+     "place": "the door",
+     "verdict": "yes"
+    },
+    {
+     "line": 304,
+     "words": "a guild wall",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ160",
+     "place": "the door",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 73,
+     "kind": "surroundings",
+     "words": "She turned her milky-white eye toward the door",
+     "occ": [
+      "w771occ4",
+      "w793",
+      "w109occ4",
+      "w13449",
+      "p189occ15",
+      "w2131",
+      "w2211",
+      "w174",
+      "w20occ63",
+      "w6984"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w771occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 105,
+     "kind": "function",
+     "words": "The hangar door’s gears ground to a halt",
+     "occ": [
+      "w10occ23",
+      "w16281occ2",
+      "w6984occ2",
+      "p4552occ21",
+      "w200",
+      "w196occ2",
+      "w71occ23",
+      "w27occ37",
+      "w10357"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ23",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 148,
+     "kind": "other",
+     "words": "THE KEYSTONE AND THE DOOR",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 232,
+     "kind": "other",
+     "words": "THE SEED AND THE DOOR",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 250,
+     "kind": "place",
+     "words": "It was a door",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 264,
+     "kind": "place",
+     "words": "The shimmering door Kyh had woven began to fray at the edges",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 266,
+     "kind": "place",
+     "words": "The door is crumbling",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 272,
+     "kind": "figurative",
+     "words": "Not a door, but a catapult",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 280,
+     "kind": "place",
+     "words": "Through the door",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 304,
+     "kind": "place",
+     "words": "pull through the door",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.0,
+    "truncated": false,
+    "prompt_tokens": 1623,
+    "generated_tokens": 202,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | other\no4 | other\no5 | place\no6 | place\no7 | place\no8 | figurative\no9 | place\no10 | place\nf1 | yes\nf2 | no\n73 | surroundings | She turned her milky-white eye toward the door\n105 | function | The hangar door's gears ground to a halt\n148 | other | THE KEYSTONE AND THE DOOR\n232 | other | THE SEED AND THE DOOR\n250 | place | It was a door\n264 | place | The shimmering door Kyh had woven began to fray at the edges\n266 | place | The door is crumbling\n272 | figurative | Not a door, but a catapult\n280 | place | Through the door\n304 | place | pull through the door"
+  },
+  {
+   "key": "guild",
+   "variants": [
+    {
+     "surface": "the Guild",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ65"
+    },
+    {
+     "surface": "The Guild",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ74"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16135",
+     "occs": [
+      "w16135"
+     ],
+     "line": 79,
+     "text": "Guild",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16135occ2",
+     "occs": [
+      "w16135occ2"
+     ],
+     "line": 246,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16135occ3",
+     "occs": [
+      "w16135occ3"
+     ],
+     "line": 292,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16135occ4",
+     "occs": [
+      "w16135occ4"
+     ],
+     "line": 304,
+     "text": "Guild",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16196",
+     "occs": [
+      "w16196"
+     ],
+     "line": 304,
+     "text": "guild",
+     "pass1": "missing",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     79,
+     79
+    ],
+    [
+     246,
+     246
+    ],
+    [
+     292,
+     292
+    ],
+    [
+     304,
+     304
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Guild",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "The Guild",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    79,
+    246,
+    292,
+    304,
+    306
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 79,
+     "words": "solid stone",
+     "ref": "bureaucratic_debt/the_anchors_forge#w4777",
+     "place": "the Guild",
+     "verdict": "yes"
+    },
+    {
+     "line": 79,
+     "words": "rushing geothermal waters",
+     "ref": "bureaucratic_debt/the_anchors_forge#w6060",
+     "place": "the Guild",
+     "verdict": "yes"
+    },
+    {
+     "line": 79,
+     "words": "material vestibule",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2725",
+     "place": "the Guild",
+     "verdict": "yes"
+    },
+    {
+     "line": 304,
+     "words": "guild wall",
+     "ref": "bureaucratic_debt/the_anchors_forge#w16196",
+     "place": "The Guild",
+     "verdict": "yes"
+    },
+    {
+     "line": 306,
+     "words": "crystalline window",
+     "ref": "bureaucratic_debt/the_anchors_forge#w36",
+     "place": "The Guild",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 79,
+     "kind": "surroundings",
+     "words": "a place of solid stone and rushing geothermal waters",
+     "occ": [
+      "w27occ24",
+      "w2711occ3",
+      "w38occ20",
+      "w4777",
+      "w340occ2",
+      "w24occ14",
+      "w6060",
+      "w14308",
+      "w2741"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ24",
+     "in_pass2": true
+    },
+    {
+     "line": 246,
+     "kind": "surroundings",
+     "words": "a map of celestial connections",
+     "occ": [
+      "w27occ123",
+      "w4589",
+      "w38occ76",
+      "w4302",
+      "w7968"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ123",
+     "in_pass2": false
+    },
+    {
+     "line": 292,
+     "kind": "appearance",
+     "words": "the smooth, silent floor",
+     "occ": [
+      "w20occ245",
+      "w2732",
+      "p26occ230",
+      "w2944occ4",
+      "w3710occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ245",
+     "in_pass2": false
+    },
+    {
+     "line": 304,
+     "kind": "inhabitant",
+     "words": "The Guild’s healers",
+     "occ": [
+      "w10occ74",
+      "w16135occ4",
+      "p4552occ64",
+      "w16361"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ74",
+     "in_pass2": false
+    },
+    {
+     "line": 304,
+     "kind": "surroundings",
+     "words": "a guild wall",
+     "occ": [
+      "w27occ160",
+      "w16196",
+      "w1709occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ160",
+     "in_pass2": true
+    },
+    {
+     "line": 306,
+     "kind": "surroundings",
+     "words": "a crystalline window",
+     "occ": [
+      "w27occ161",
+      "w36",
+      "w2983"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ161",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 1042,
+    "generated_tokens": 125,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | place\no5 | other\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\n79 | surroundings | a place of solid stone and rushing geothermal waters\n246 | surroundings | a map of celestial connections\n292 | appearance | the smooth, silent floor\n304 | inhabitant | The Guild's healers\n304 | surroundings | a guild wall\n306 | surroundings | a crystalline window"
+  },
+  {
+   "key": "orion remnant",
+   "variants": [
+    {
+     "surface": "The Orion remnant",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ12"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16132",
+     "occs": [
+      "w16132",
+      "w16252"
+     ],
+     "line": 81,
+     "text": "Orion remnant",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     81,
+     81
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Orion remnant",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    79,
+    81
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 81,
+     "words": "a ghost town",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ25",
+     "place": "The Orion remnant",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "docks",
+     "ref": "bureaucratic_debt/the_anchors_forge#w16253",
+     "place": "The Orion remnant",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "subterranean hangars",
+     "ref": "bureaucratic_debt/the_anchors_forge#w5430",
+     "place": "The Orion remnant",
+     "verdict": "yes"
+    },
+    {
+     "line": 79,
+     "words": "solid stone",
+     "ref": "bureaucratic_debt/the_anchors_forge#w4777",
+     "place": "The Orion remnant",
+     "verdict": "no"
+    },
+    {
+     "line": 79,
+     "words": "rushing geothermal waters",
+     "ref": "bureaucratic_debt/the_anchors_forge#w6060",
+     "place": "The Orion remnant",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 81,
+     "kind": "appearance",
+     "words": "a ghost town",
+     "occ": [
+      "w27occ25",
+      "w10957",
+      "w14679"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ25",
+     "in_pass2": true
+    },
+    {
+     "line": 81,
+     "kind": "surroundings",
+     "words": "their docks",
+     "occ": [
+      "w48",
+      "w16253"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w48",
+     "in_pass2": true
+    },
+    {
+     "line": 81,
+     "kind": "surroundings",
+     "words": "subterranean hangars",
+     "occ": [
+      "w5430",
+      "w16256"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5430",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 737,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\n81 | appearance | a ghost town\n81 | surroundings | their docks\n81 | surroundings | subterranean hangars"
+  },
+  {
+   "key": "their docks",
+   "variants": [
+    {
+     "surface": "their docks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w48"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w48",
+     "occs": [
+      "w48",
+      "w16253"
+     ],
+     "line": 81,
+     "text": "their docks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     81,
+     81
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their docks",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    81
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 81,
+     "words": "their docks",
+     "ref": "bureaucratic_debt/the_anchors_forge#w48",
+     "place": "their docks",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "subterranean hangars",
+     "ref": "bureaucratic_debt/the_anchors_forge#w5430",
+     "place": "their docks",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 81,
+     "kind": "surroundings",
+     "words": "ghost town",
+     "occ": [
+      "w10957",
+      "w14679"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10957",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 662,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n81 | surroundings | ghost town"
+  },
+  {
+   "key": "subterranean hangars",
+   "variants": [
+    {
+     "surface": "the subterranean hangars",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ66"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w5430",
+     "occs": [
+      "w5430",
+      "w16256"
+     ],
+     "line": 81,
+     "text": "subterranean hangars",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     81,
+     81
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the subterranean hangars",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    81
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 81,
+     "words": "subterranean hangars",
+     "ref": "bureaucratic_debt/the_anchors_forge#w5430",
+     "place": "the subterranean hangars",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "subterranean",
+     "ref": "bureaucratic_debt/the_anchors_forge#w5430",
+     "place": "the subterranean hangars",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 81,
+     "kind": "surroundings",
+     "words": "old Sirian jump-ships",
+     "occ": [
+      "w2286",
+      "w16117",
+      "w11584",
+      "p176",
+      "w7730"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2286",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 667,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n81 | surroundings | old Sirian jump-ships"
+  },
+  {
+   "key": "network",
+   "variants": [
+    {
+     "surface": "the network",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ68"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2800",
+     "occs": [
+      "w2800"
+     ],
+     "line": 83,
+     "text": "network",
+     "pass1": "model"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2800occ2",
+     "occs": [
+      "w2800occ2"
+     ],
+     "line": 166,
+     "text": "network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2800occ3",
+     "occs": [
+      "w2800occ3"
+     ],
+     "line": 240,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w3171",
+     "occs": [
+      "w3171"
+     ],
+     "line": 240,
+     "text": "Network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2800occ4",
+     "occs": [
+      "w2800occ4"
+     ],
+     "line": 242,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2800occ5",
+     "occs": [
+      "w2800occ5"
+     ],
+     "line": 246,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2800occ6",
+     "occs": [
+      "w2800occ6"
+     ],
+     "line": 256,
+     "text": "network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2800occ7",
+     "occs": [
+      "w2800occ7"
+     ],
+     "line": 270,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2800occ8",
+     "occs": [
+      "w2800occ8"
+     ],
+     "line": 296,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2800occ9",
+     "occs": [
+      "w2800occ9"
+     ],
+     "line": 309,
+     "text": "network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2800occ10",
+     "occs": [
+      "w2800occ10"
+     ],
+     "line": 314,
+     "text": "network",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     83,
+     83
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     240,
+     240
+    ],
+    [
+     242,
+     242
+    ],
+    [
+     246,
+     246
+    ],
+    [
+     256,
+     256
+    ],
+    [
+     270,
+     270
+    ],
+    [
+     296,
+     296
+    ],
+    [
+     308,
+     310
+    ],
+    [
+     314,
+     314
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "asteroid belt",
+   "variants": [
+    {
+     "surface": "the asteroid belt",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ69"
+    },
+    {
+     "surface": "The asteroid belt",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ32"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113",
+     "occs": [
+      "w16113",
+      "w7466"
+     ],
+     "line": 83,
+     "text": "asteroid belt",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ2",
+     "occs": [
+      "w16113occ2",
+      "w7466occ2"
+     ],
+     "line": 121,
+     "text": "asteroid belt",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ3",
+     "occs": [
+      "w16113occ3",
+      "w7466occ4"
+     ],
+     "line": 142,
+     "text": "asteroid belt",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ4",
+     "occs": [
+      "w16113occ4",
+      "w7466occ5"
+     ],
+     "line": 156,
+     "text": "asteroid belt",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     83,
+     83
+    ],
+    [
+     121,
+     121
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     156,
+     156
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the asteroid belt",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "The asteroid belt",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    83,
+    121,
+    142,
+    156,
+    158
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 156,
+     "words": "a wound",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ73",
+     "place": "The asteroid belt",
+     "verdict": "yes"
+    },
+    {
+     "line": 158,
+     "words": "a psychic scream frozen in stone",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ74",
+     "place": "The asteroid belt",
+     "verdict": "no"
+    },
+    {
+     "line": 158,
+     "words": "a grief so vast it had crystallized into gravitational eddies and recursive time-loops",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ75",
+     "place": "The asteroid belt",
+     "verdict": "no"
+    },
+    {
+     "line": 158,
+     "words": "The shuttle’s sensors",
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ33",
+     "place": "The asteroid belt",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 158,
+     "kind": "surroundings",
+     "words": "a psychic scream frozen in stone",
+     "occ": [
+      "w27occ74",
+      "w4646occ2",
+      "w3638occ2",
+      "w1921",
+      "w19occ32",
+      "w340occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ74",
+     "in_pass2": true
+    },
+    {
+     "line": 158,
+     "kind": "surroundings",
+     "words": "a grief so vast it had crystallized into gravitational eddies and recursive time-loops",
+     "occ": [
+      "w27occ75",
+      "w2333occ2",
+      "w559occ3",
+      "w2181occ3",
+      "w281occ19",
+      "w98occ13",
+      "w471",
+      "w65occ6",
+      "w4124",
+      "w11672",
+      "w24occ27",
+      "w4506",
+      "w328occ5",
+      "p189occ35",
+      "w11682"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ75",
+     "in_pass2": true
+    },
+    {
+     "line": 158,
+     "kind": "surroundings",
+     "words": "impossible mass readings, temporal distortions, pockets of reality where physics just gave up",
+     "occ": [
+      "w802occ2",
+      "w2496occ2",
+      "w7305",
+      "p26occ112",
+      "w133",
+      "w1554",
+      "p26occ113",
+      "w551",
+      "w38occ42",
+      "w62occ3",
+      "w29occ2",
+      "w2997",
+      "w1079occ3",
+      "w968occ2",
+      "w1006occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w802occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "the asteroid belt",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 121,
+     "kind": "place",
+     "words": "the asteroid belt",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 142,
+     "kind": "place",
+     "words": "the asteroid belt",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 156,
+     "kind": "figurative",
+     "words": "a wound",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 960,
+    "generated_tokens": 141,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | figurative\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n83 | place | the asteroid belt\n121 | place | the asteroid belt\n142 | place | the asteroid belt\n156 | figurative | a wound\n158 | surroundings | a psychic scream frozen in stone\n158 | surroundings | a grief so vast it had crystallized into gravitational eddies and recursive time-loops\n158 | surroundings | impossible mass readings, temporal distortions, pockets of reality where physics just gave up"
+  },
+  {
+   "key": "shattered mind",
+   "variants": [
+    {
+     "surface": "the Shattered Mind",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ72"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w10922",
+     "occs": [
+      "w10922",
+      "w15270"
+     ],
+     "line": 85,
+     "text": "Shattered Mind",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w10922occ2",
+     "occs": [
+      "w10922occ2",
+      "w15270occ2"
+     ],
+     "line": 125,
+     "text": "Shattered Mind",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w10922occ3",
+     "occs": [
+      "w10922occ3",
+      "w15270occ3"
+     ],
+     "line": 183,
+     "text": "Shattered Mind",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     85,
+     85
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     183,
+     183
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Shattered Mind",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    85,
+    125,
+    183
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 846,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative"
+  },
+  {
+   "key": "human bridges",
+   "variants": [
+    {
+     "surface": "Human bridges",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w6400"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6400",
+     "occs": [
+      "w6400",
+      "w1611"
+     ],
+     "line": 87,
+     "text": "Human bridges",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "lower lunar taverns",
+   "variants": [
+    {
+     "surface": "the lower lunar taverns",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ78"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w194",
+     "occs": [
+      "w194",
+      "w16105",
+      "w16272"
+     ],
+     "line": 93,
+     "text": "lower lunar taverns",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     93,
+     93
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lower lunar taverns",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    93
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "the lower lunar taverns",
+     "occ": [
+      "w20occ78",
+      "w194",
+      "w16105",
+      "w16272"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ78",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 702,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n93 | surroundings | the lower lunar taverns"
+  },
+  {
+   "key": "ship",
+   "variants": [
+    {
+     "surface": "the ship",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ81"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7448",
+     "occs": [
+      "w7448"
+     ],
+     "line": 93,
+     "text": "ship",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7448occ2",
+     "occs": [
+      "w7448occ2"
+     ],
+     "line": 113,
+     "text": "ship",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     93,
+     93
+    ],
+    [
+     113,
+     113
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ship",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    93,
+    113
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 113,
+     "kind": "appearance",
+     "words": "poorly made",
+     "occ": [
+      "w7065",
+      "w393occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7065",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 767,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | figurative\n113 | appearance | poorly made"
+  },
+  {
+   "key": "shuttle",
+   "variants": [
+    {
+     "surface": "the shuttle",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ129"
+    },
+    {
+     "surface": "The shuttle",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ28"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265",
+     "occs": [
+      "w16265"
+     ],
+     "line": 91,
+     "text": "shuttle",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ2",
+     "occs": [
+      "w16265occ2"
+     ],
+     "line": 103,
+     "text": "shuttle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ3",
+     "occs": [
+      "w16265occ3"
+     ],
+     "line": 125,
+     "text": "shuttle",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ4",
+     "occs": [
+      "w16265occ4"
+     ],
+     "line": 133,
+     "text": "shuttle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ5",
+     "occs": [
+      "w16265occ5"
+     ],
+     "line": 138,
+     "text": "shuttle",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ6",
+     "occs": [
+      "w16265occ6"
+     ],
+     "line": 142,
+     "text": "shuttle",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ7",
+     "occs": [
+      "w16265occ7"
+     ],
+     "line": 158,
+     "text": "shuttle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ8",
+     "occs": [
+      "w16265occ8"
+     ],
+     "line": 164,
+     "text": "shuttle",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ9",
+     "occs": [
+      "w16265occ9"
+     ],
+     "line": 166,
+     "text": "shuttle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ10",
+     "occs": [
+      "w16265occ10"
+     ],
+     "line": 168,
+     "text": "shuttle",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ11",
+     "occs": [
+      "w16265occ11"
+     ],
+     "line": 238,
+     "text": "shuttle",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     91,
+     91
+    ],
+    [
+     103,
+     103
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     133,
+     133
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     164,
+     164
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     238,
+     238
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the shuttle",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "The shuttle",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    91,
+    103,
+    125,
+    133,
+    138,
+    142,
+    158,
+    164,
+    166,
+    168,
+    238
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 164,
+     "words": "shuttle’s hull",
+     "ref": "bureaucratic_debt/the_anchors_forge#w16265occ8",
+     "place": "the shuttle",
+     "verdict": "yes"
+    },
+    {
+     "line": 164,
+     "words": "stress fractures",
+     "ref": "bureaucratic_debt/the_anchors_forge#w1023",
+     "place": "the shuttle",
+     "verdict": "yes"
+    },
+    {
+     "line": 138,
+     "words": "compromised hangar",
+     "ref": "bureaucratic_debt/the_anchors_forge#w9815",
+     "place": "The shuttle",
+     "verdict": "no"
+    },
+    {
+     "line": 138,
+     "words": "one \"honest\" column",
+     "ref": "bureaucratic_debt/the_anchors_forge#w556occ4",
+     "place": "The shuttle",
+     "verdict": "no"
+    },
+    {
+     "line": 138,
+     "words": "regolith",
+     "ref": "bureaucratic_debt/the_anchors_forge#w13027",
+     "place": "The shuttle",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 91,
+     "kind": "place",
+     "words": "that shuttle",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 103,
+     "kind": "place",
+     "words": "the shuttle",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 125,
+     "kind": "figurative",
+     "words": "not at the shuttle",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 133,
+     "kind": "place",
+     "words": "toward the shuttle",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 138,
+     "kind": "place",
+     "words": "The shuttle",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 142,
+     "kind": "place",
+     "words": "their shuttle",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 158,
+     "kind": "place",
+     "words": "The shuttle's",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 164,
+     "kind": "place",
+     "words": "the shuttle's",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 166,
+     "kind": "place",
+     "words": "the shuttle's",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 168,
+     "kind": "place",
+     "words": "stolen slaver shuttle",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 238,
+     "kind": "place",
+     "words": "Their shuttle",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.8,
+    "truncated": false,
+    "prompt_tokens": 1647,
+    "generated_tokens": 190,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n91 | place | that shuttle\n103 | place | the shuttle\n125 | figurative | not at the shuttle\n133 | place | toward the shuttle\n138 | place | The shuttle\n142 | place | their shuttle\n158 | place | The shuttle's\n164 | place | the shuttle's\n166 | place | the shuttle's\n168 | place | stolen slaver shuttle\n238 | place | Their shuttle"
+  },
+  {
+   "key": "lunar ground",
+   "variants": [
+    {
+     "surface": "the lunar ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ87"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16105occ2",
+     "occs": [
+      "w16105occ2",
+      "w196"
+     ],
+     "line": 103,
+     "text": "lunar ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     103,
+     103
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lunar ground",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    103,
+    105
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 103,
+     "words": "beneath the hangar",
+     "ref": "bureaucratic_debt/the_anchors_forge#w341",
+     "place": "the lunar ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 105,
+     "words": "The very rock",
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ24",
+     "place": "the lunar ground",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 103,
+     "kind": "surroundings",
+     "words": "beneath the hangar",
+     "occ": [
+      "w341",
+      "w20occ88",
+      "w16281"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w341",
+     "in_pass2": true
+    },
+    {
+     "line": 105,
+     "kind": "surroundings",
+     "words": "The very rock",
+     "occ": [
+      "w10occ24",
+      "w1593",
+      "w632"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ24",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 731,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n103 | surroundings | beneath the hangar\n105 | surroundings | The very rock"
+  },
+  {
+   "key": "hangar",
+   "variants": [
+    {
+     "surface": "the hangar",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ88"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16281",
+     "occs": [
+      "w16281"
+     ],
+     "line": 103,
+     "text": "hangar",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16281occ2",
+     "occs": [
+      "w16281occ2"
+     ],
+     "line": 105,
+     "text": "hangar",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16281occ3",
+     "occs": [
+      "w16281occ3"
+     ],
+     "line": 107,
+     "text": "hangar",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16281occ4",
+     "occs": [
+      "w16281occ4"
+     ],
+     "line": 125,
+     "text": "hangar",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16281occ5",
+     "occs": [
+      "w16281occ5"
+     ],
+     "line": 138,
+     "text": "hangar",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     103,
+     103
+    ],
+    [
+     105,
+     109
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     138,
+     138
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the hangar",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    103,
+    105,
+    107,
+    109,
+    125,
+    127,
+    138
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 103,
+     "words": "the hangar",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ88",
+     "place": "the hangar",
+     "verdict": "yes"
+    },
+    {
+     "line": 105,
+     "words": "The hangar door",
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ23",
+     "place": "the hangar",
+     "verdict": "yes"
+    },
+    {
+     "line": 125,
+     "words": "support column in the hangar",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2349",
+     "place": "the hangar",
+     "verdict": "no"
+    },
+    {
+     "line": 125,
+     "words": "brick-ended finger",
+     "ref": "bureaucratic_debt/the_anchors_forge#w14677occ2",
+     "place": "the hangar",
+     "verdict": "no"
+    },
+    {
+     "line": 125,
+     "words": "weak stone",
+     "ref": "bureaucratic_debt/the_anchors_forge#w6147",
+     "place": "the hangar",
+     "verdict": "no"
+    },
+    {
+     "line": 125,
+     "words": "This moon",
+     "ref": "bureaucratic_debt/the_anchors_forge#w1999occ4",
+     "place": "the hangar",
+     "verdict": "no"
+    },
+    {
+     "line": 127,
+     "words": "dusty air",
+     "ref": "bureaucratic_debt/the_anchors_forge#w7738",
+     "place": "the hangar",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 103,
+     "kind": "surroundings",
+     "words": "lunar ground beneath the hangar",
+     "occ": [
+      "w16105occ2",
+      "w196",
+      "w341",
+      "w20occ88",
+      "w16281"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16105occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 105,
+     "kind": "surroundings",
+     "words": "The hangar door’s gears",
+     "occ": [
+      "w10occ23",
+      "w16281occ2",
+      "w6984occ2",
+      "p4552occ21",
+      "w200"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ23",
+     "in_pass2": true
+    },
+    {
+     "line": 107,
+     "kind": "surroundings",
+     "words": "hangar bay",
+     "occ": [
+      "w16281occ3",
+      "w10468"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w16281occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 125,
+     "kind": "surroundings",
+     "words": "support column in the hangar",
+     "occ": [
+      "w2349",
+      "w7062",
+      "w19occ24",
+      "w20occ101",
+      "w16281occ4"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2349",
+     "in_pass2": true
+    },
+    {
+     "line": 138,
+     "kind": "surroundings",
+     "words": "compromised hangar",
+     "occ": [
+      "w9815",
+      "w16281occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w9815",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 1256,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | yes\n103 | surroundings | lunar ground beneath the hangar\n105 | surroundings | The hangar door's gears\n107 | surroundings | hangar bay\n125 | surroundings | support column in the hangar\n138 | surroundings | compromised hangar"
+  },
+  {
+   "key": "hangar door",
+   "variants": [
+    {
+     "surface": "The hangar door",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ23"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16281occ2",
+     "occs": [
+      "w16281occ2",
+      "w6984occ2"
+     ],
+     "line": 105,
+     "text": "hangar door",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     105,
+     105
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The hangar door",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    105
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 105,
+     "words": "The hangar door",
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ23",
+     "place": "The hangar door",
+     "verdict": "yes"
+    },
+    {
+     "line": 105,
+     "words": "Support struts",
+     "ref": "bureaucratic_debt/the_anchors_forge#w14164",
+     "place": "The hangar door",
+     "verdict": "no"
+    },
+    {
+     "line": 105,
+     "words": "grit",
+     "ref": "bureaucratic_debt/the_anchors_forge#w7163",
+     "place": "The hangar door",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 105,
+     "kind": "place",
+     "words": "The hangar door's gears ground to a halt, seized by grit that hadn't been there a second before.",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 690,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n105 | place | The hangar door's gears ground to a halt, seized by grit that hadn't been there a second before."
+  },
+  {
+   "key": "service shaft",
+   "variants": [
+    {
+     "surface": "a service shaft",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ39"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6445",
+     "occs": [
+      "w6445",
+      "w12113"
+     ],
+     "line": 107,
+     "text": "service shaft",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     105,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a service shaft",
+     "status": "described",
+     "facts": 14
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    105,
+    107,
+    109
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 109,
+     "words": "clay and brick",
+     "ref": "bureaucratic_debt/the_anchors_forge#w4620",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "fired earth",
+     "ref": "bureaucratic_debt/the_anchors_forge#w6879",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "mortar",
+     "ref": "bureaucratic_debt/the_anchors_forge#w5024",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "rusted rebar",
+     "ref": "bureaucratic_debt/the_anchors_forge#w13026",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "solid basalt",
+     "ref": "bureaucratic_debt/the_anchors_forge#w4777occ2",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "mud",
+     "ref": "bureaucratic_debt/the_anchors_forge#w10887",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "wire",
+     "ref": "bureaucratic_debt/the_anchors_forge#w11142",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "asymmetical patchwork",
+     "ref": "bureaucratic_debt/the_anchors_forge#w16283",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "One leg was solid basalt",
+     "ref": "bureaucratic_debt/the_anchors_forge#w621occ2",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "the other a crumbling mix of mud and wire",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ90",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "Cracks webworked across its torso",
+     "ref": "bureaucratic_debt/the_anchors_forge#w16285",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "shedding fine dust",
+     "ref": "bureaucratic_debt/the_anchors_forge#w15558",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "Its face was a crude impression in clay",
+     "ref": "bureaucratic_debt/the_anchors_forge#w1403",
+     "place": "a service shaft",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "thumb-sockets for eyes",
+     "ref": "bureaucratic_debt/the_anchors_forge#w12337",
+     "place": "a service shaft",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 107,
+     "kind": "place",
+     "words": "From a service shaft",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 929,
+    "generated_tokens": 91,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\n107 | place | From a service shaft"
+  },
+  {
+   "key": "hangar bay",
+   "variants": [
+    {
+     "surface": "the hangar bay",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ89"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16281occ3",
+     "occs": [
+      "w16281occ3",
+      "w10468"
+     ],
+     "line": 107,
+     "text": "hangar bay",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     105,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the hangar bay",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    105,
+    107,
+    109
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 105,
+     "words": "The hangar door",
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ23",
+     "place": "the hangar bay",
+     "verdict": "no"
+    },
+    {
+     "line": 107,
+     "words": "the hangar bay",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ89",
+     "place": "the hangar bay",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "clay and brick",
+     "ref": "bureaucratic_debt/the_anchors_forge#w4620",
+     "place": "the hangar bay",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "fired earth, mortar, and rusted rebar",
+     "ref": "bureaucratic_debt/the_anchors_forge#w6879",
+     "place": "the hangar bay",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "solid basalt",
+     "ref": "bureaucratic_debt/the_anchors_forge#w4777occ2",
+     "place": "the hangar bay",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "mud and wire",
+     "ref": "bureaucratic_debt/the_anchors_forge#w10887",
+     "place": "the hangar bay",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "grotesque, asymmetical patchwork",
+     "ref": "bureaucratic_debt/the_anchors_forge#w4528",
+     "place": "the hangar bay",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "Cracks webworked across its torso",
+     "ref": "bureaucratic_debt/the_anchors_forge#w16285",
+     "place": "the hangar bay",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "shedding fine dust",
+     "ref": "bureaucratic_debt/the_anchors_forge#w15558",
+     "place": "the hangar bay",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "crude impression in clay",
+     "ref": "bureaucratic_debt/the_anchors_forge#w614occ2",
+     "place": "the hangar bay",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 105,
+     "kind": "other",
+     "words": "The hangar door",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 107,
+     "kind": "place",
+     "words": "the hangar bay",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "other",
+     "words": "clay and brick",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "other",
+     "words": "fired earth, mortar, and rusted rebar",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "other",
+     "words": "solid basalt",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "other",
+     "words": "mud and wire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "other",
+     "words": "grotesque, asymmetical patchwork",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "other",
+     "words": "Cracks webworked across its torso",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "other",
+     "words": "shedding fine dust",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "other",
+     "words": "crude impression in clay",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.8,
+    "truncated": false,
+    "prompt_tokens": 881,
+    "generated_tokens": 175,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | yes\n105 | other | The hangar door\n107 | place | the hangar bay\n109 | other | clay and brick\n109 | other | fired earth, mortar, and rusted rebar\n109 | other | solid basalt\n109 | other | mud and wire\n109 | other | grotesque, asymmetical patchwork\n109 | other | Cracks webworked across its torso\n109 | other | shedding fine dust\n109 | other | crude impression in clay"
+  },
+  {
+   "key": "kilometer down",
+   "variants": [
+    {
+     "surface": "a kilometer down",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ47"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w14171",
+     "occs": [
+      "w14171",
+      "w402"
+     ],
+     "line": 113,
+     "text": "kilometer down",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     113,
+     113
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a kilometer down",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    113
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 113,
+     "words": "a kilometer down",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ47",
+     "place": "a kilometer down",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 113,
+     "kind": "figurative",
+     "words": "a kilometer down",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 636,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n113 | figurative | a kilometer down"
+  },
+  {
+   "key": "belt",
+   "variants": [
+    {
+     "surface": "The belt",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ26"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7466",
+     "occs": [
+      "w7466"
+     ],
+     "line": 83,
+     "text": "belt",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7466occ2",
+     "occs": [
+      "w7466occ2"
+     ],
+     "line": 121,
+     "text": "belt",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7466occ3",
+     "occs": [
+      "w7466occ3"
+     ],
+     "line": 125,
+     "text": "belt",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7466occ4",
+     "occs": [
+      "w7466occ4"
+     ],
+     "line": 142,
+     "text": "belt",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7466occ5",
+     "occs": [
+      "w7466occ5"
+     ],
+     "line": 156,
+     "text": "belt",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7466occ6",
+     "occs": [
+      "w7466occ6"
+     ],
+     "line": 248,
+     "text": "belt",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     83,
+     83
+    ],
+    [
+     121,
+     121
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     248,
+     248
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The belt",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    83,
+    121,
+    125,
+    127,
+    142,
+    156,
+    248
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 125,
+     "words": "brick-ended",
+     "ref": "bureaucratic_debt/the_anchors_forge#w14677occ2",
+     "place": "The belt",
+     "verdict": "no"
+    },
+    {
+     "line": 125,
+     "words": "weak stone",
+     "ref": "bureaucratic_debt/the_anchors_forge#w6147",
+     "place": "The belt",
+     "verdict": "no"
+    },
+    {
+     "line": 127,
+     "words": "dusty air",
+     "ref": "bureaucratic_debt/the_anchors_forge#w7738",
+     "place": "The belt",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 83,
+     "kind": "surroundings",
+     "words": "the asteroid belt",
+     "occ": [
+      "w20occ69",
+      "w16113",
+      "w7466"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ69",
+     "in_pass2": false
+    },
+    {
+     "line": 121,
+     "kind": "surroundings",
+     "words": "the asteroid belt",
+     "occ": [
+      "w20occ97",
+      "w16113occ2",
+      "w7466occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ97",
+     "in_pass2": false
+    },
+    {
+     "line": 125,
+     "kind": "surroundings",
+     "words": "The belt… has better materials",
+     "occ": [
+      "w10occ26",
+      "w7466occ3",
+      "p6742occ3",
+      "w126occ3",
+      "w355",
+      "w3174"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ26",
+     "in_pass2": false
+    },
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "The journey to the asteroid belt",
+     "occ": [
+      "w10occ29",
+      "w2275",
+      "w71occ38",
+      "w20occ114",
+      "w16113occ3",
+      "w7466occ4"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ29",
+     "in_pass2": false
+    },
+    {
+     "line": 156,
+     "kind": "appearance",
+     "words": "The asteroid belt was not a field of rocks. It was a wound.",
+     "occ": [
+      "w10occ32",
+      "w16113occ4",
+      "w7466occ5",
+      "w69occ34",
+      "w51occ14",
+      "w27occ72",
+      "w125",
+      "w38occ41",
+      "w2326",
+      "p7occ142",
+      "w291occ20",
+      "w69occ35",
+      "w27occ73",
+      "w3571",
+      "p7occ143"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ32",
+     "in_pass2": false
+    },
+    {
+     "line": 248,
+     "kind": "surroundings",
+     "words": "the chaotic belt",
+     "occ": [
+      "w20occ205",
+      "w1911occ3",
+      "w7466occ6"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ205",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 1114,
+    "generated_tokens": 122,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | no\nf3 | no\n83 | surroundings | the asteroid belt\n121 | surroundings | the asteroid belt\n125 | surroundings | The belt… has better materials\n142 | surroundings | The journey to the asteroid belt\n156 | appearance | The asteroid belt was not a field of rocks. It was a wound.\n248 | surroundings | the chaotic belt"
+  },
+  {
+   "key": "compromised hangar",
+   "variants": [
+    {
+     "surface": "the compromised hangar",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ111"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w9815",
+     "occs": [
+      "w9815",
+      "w16281occ5"
+     ],
+     "line": 138,
+     "text": "compromised hangar",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     138,
+     138
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the compromised hangar",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    138
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 138,
+     "words": "the compromised hangar",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ111",
+     "place": "the compromised hangar",
+     "verdict": "yes"
+    },
+    {
+     "line": 138,
+     "words": "missing its one \"honest\" column",
+     "ref": "bureaucratic_debt/the_anchors_forge#w8683",
+     "place": "the compromised hangar",
+     "verdict": "yes"
+    },
+    {
+     "line": 138,
+     "words": "regolith",
+     "ref": "bureaucratic_debt/the_anchors_forge#w13027",
+     "place": "the compromised hangar",
+     "verdict": "no"
+    },
+    {
+     "line": 138,
+     "words": "quietly subsided",
+     "ref": "bureaucratic_debt/the_anchors_forge#w820",
+     "place": "the compromised hangar",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 138,
+     "kind": "appearance",
+     "words": "the compromised hangar, missing its one \"honest\" column",
+     "occ": [
+      "w20occ111",
+      "w9815",
+      "w16281occ5",
+      "p26occ100",
+      "w8683",
+      "w265occ12",
+      "w556occ4",
+      "p102",
+      "w8360occ2",
+      "p107",
+      "w7062occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ111",
+     "in_pass2": true
+    },
+    {
+     "line": 138,
+     "kind": "surroundings",
+     "words": "Below, the compromised hangar",
+     "occ": [
+      "w2843",
+      "p26occ99",
+      "w20occ111",
+      "w9815",
+      "w16281occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2843",
+     "in_pass2": true
+    },
+    {
+     "line": 138,
+     "kind": "former_state",
+     "words": "missing its one \"honest\" column",
+     "occ": [
+      "w8683",
+      "w265occ12",
+      "w556occ4",
+      "p102",
+      "w8360occ2",
+      "p107",
+      "w7062occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w8683",
+     "in_pass2": true
+    },
+    {
+     "line": 138,
+     "kind": "function",
+     "words": "the compromised hangar",
+     "occ": [
+      "w20occ111",
+      "w9815",
+      "w16281occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ111",
+     "in_pass2": true
+    },
+    {
+     "line": 138,
+     "kind": "rule",
+     "words": "the compromised hangar",
+     "occ": [
+      "w20occ111",
+      "w9815",
+      "w16281occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ111",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 697,
+    "generated_tokens": 96,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\n138 | appearance | the compromised hangar, missing its one \"honest\" column\n138 | surroundings | Below, the compromised hangar\n138 | former_state | missing its one \"honest\" column\n138 | function | the compromised hangar\n138 | rule | the compromised hangar"
+  },
+  {
+   "key": "regolith",
+   "variants": [
+    {
+     "surface": "the regolith",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ112"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w13027",
+     "occs": [
+      "w13027"
+     ],
+     "line": 138,
+     "text": "regolith",
+     "pass1": "model"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w13027occ2",
+     "occs": [
+      "w13027occ2"
+     ],
+     "line": 252,
+     "text": "regolith",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w13027occ3",
+     "occs": [
+      "w13027occ3"
+     ],
+     "line": 292,
+     "text": "regolith",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     138,
+     138
+    ],
+    [
+     252,
+     252
+    ],
+    [
+     292,
+     292
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "asteroid",
+   "variants": [
+    {
+     "surface": "the asteroid",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ195"
+    },
+    {
+     "surface": "The asteroid",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ62"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113",
+     "occs": [
+      "w16113"
+     ],
+     "line": 83,
+     "text": "asteroid",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ2",
+     "occs": [
+      "w16113occ2"
+     ],
+     "line": 121,
+     "text": "asteroid",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ3",
+     "occs": [
+      "w16113occ3"
+     ],
+     "line": 142,
+     "text": "asteroid",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ4",
+     "occs": [
+      "w16113occ4"
+     ],
+     "line": 156,
+     "text": "asteroid",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ5",
+     "occs": [
+      "w16113occ5"
+     ],
+     "line": 162,
+     "text": "asteroid",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ6",
+     "occs": [
+      "w16113occ6"
+     ],
+     "line": 173,
+     "text": "asteroid",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16318",
+     "occs": [
+      "w16318"
+     ],
+     "line": 181,
+     "text": "Asteroid",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ7",
+     "occs": [
+      "w16113occ7"
+     ],
+     "line": 187,
+     "text": "asteroid",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16318occ2",
+     "occs": [
+      "w16318occ2"
+     ],
+     "line": 224,
+     "text": "Asteroid",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ8",
+     "occs": [
+      "w16113occ8"
+     ],
+     "line": 234,
+     "text": "asteroid",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ9",
+     "occs": [
+      "w16113occ9"
+     ],
+     "line": 234,
+     "text": "asteroid",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ10",
+     "occs": [
+      "w16113occ10"
+     ],
+     "line": 248,
+     "text": "asteroid",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ11",
+     "occs": [
+      "w16113occ11"
+     ],
+     "line": 254,
+     "text": "asteroid",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ12",
+     "occs": [
+      "w16113occ12"
+     ],
+     "line": 256,
+     "text": "asteroid",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16318occ3",
+     "occs": [
+      "w16318occ3"
+     ],
+     "line": 308,
+     "text": "Asteroid",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     83,
+     83
+    ],
+    [
+     121,
+     121
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     162,
+     162
+    ],
+    [
+     173,
+     173
+    ],
+    [
+     181,
+     181
+    ],
+    [
+     187,
+     187
+    ],
+    [
+     224,
+     224
+    ],
+    [
+     234,
+     234
+    ],
+    [
+     248,
+     248
+    ],
+    [
+     254,
+     254
+    ],
+    [
+     256,
+     256
+    ],
+    [
+     308,
+     310
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the asteroid",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "The asteroid",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    83,
+    121,
+    142,
+    156,
+    162,
+    173,
+    181,
+    187,
+    224,
+    234,
+    236,
+    248,
+    254,
+    256,
+    308,
+    309,
+    310
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 234,
+     "words": "silence was more deafening",
+     "ref": "bureaucratic_debt/the_anchors_forge#w665",
+     "place": "the asteroid",
+     "verdict": "no"
+    },
+    {
+     "line": 234,
+     "words": "klaxons blared",
+     "ref": "bureaucratic_debt/the_anchors_forge#w10832",
+     "place": "the asteroid",
+     "verdict": "no"
+    },
+    {
+     "line": 234,
+     "words": "wave of searching, cold wrath",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2499",
+     "place": "the asteroid",
+     "verdict": "no"
+    },
+    {
+     "line": 234,
+     "words": "metallic coral",
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271occ3",
+     "place": "The asteroid",
+     "verdict": "no"
+    },
+    {
+     "line": 234,
+     "words": "unstable geology",
+     "ref": "bureaucratic_debt/the_anchors_forge#w4425occ2",
+     "place": "The asteroid",
+     "verdict": "no"
+    },
+    {
+     "line": 236,
+     "words": "ground cracked",
+     "ref": "bureaucratic_debt/the_anchors_forge#w196occ4",
+     "place": "The asteroid",
+     "verdict": "no"
+    },
+    {
+     "line": 234,
+     "words": "silence",
+     "ref": "bureaucratic_debt/the_anchors_forge#w665",
+     "place": "The asteroid",
+     "verdict": "no"
+    },
+    {
+     "line": 234,
+     "words": "cold wrath",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2268occ3",
+     "place": "The asteroid",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "the asteroid belt",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 121,
+     "kind": "place",
+     "words": "the asteroid belt",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 142,
+     "kind": "place",
+     "words": "the asteroid belt",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 156,
+     "kind": "figurative",
+     "words": "a wound",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 162,
+     "kind": "place",
+     "words": "the largest asteroid",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 162,
+     "kind": "place",
+     "words": "the Amygdala Analogue",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 173,
+     "kind": "place",
+     "words": "the central asteroid",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 181,
+     "kind": "place",
+     "words": "the Asteroid Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 187,
+     "kind": "place",
+     "words": "the asteroid",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 224,
+     "kind": "place",
+     "words": "the Asteroid Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 234,
+     "kind": "place",
+     "words": "the asteroid",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 248,
+     "kind": "place",
+     "words": "the asteroid",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 254,
+     "kind": "place",
+     "words": "the asteroid",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 256,
+     "kind": "place",
+     "words": "the asteroid",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 308,
+     "kind": "place",
+     "words": "the Asteroid Spire",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.7,
+    "truncated": false,
+    "prompt_tokens": 2001,
+    "generated_tokens": 275,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | figurative\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\no15 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n83 | place | the asteroid belt\n121 | place | the asteroid belt\n142 | place | the asteroid belt\n156 | figurative | a wound\n162 | place | the largest asteroid\n162 | place | the Amygdala Analogue\n173 | place | the central asteroid\n181 | place | the Asteroid Spire\n187 | place | the asteroid\n224 | place | the Asteroid Spire\n234 | place | the asteroid\n248 | place | the asteroid\n254 | place | the asteroid\n256 | place | the asteroid\n308 | place | the Asteroid Spire"
+  },
+  {
+   "key": "keystone and the door",
+   "variants": [
+    {
+     "surface": "THE KEYSTONE AND THE DOOR",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w5472occ7"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16302",
+     "occs": [
+      "w16302",
+      "w8996occ2",
+      "w5472occ8",
+      "w14245"
+     ],
+     "line": 148,
+     "text": "KEYSTONE AND THE DOOR",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     146,
+     150
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "bridge of bones",
+   "variants": [
+    {
+     "surface": "THE BRIDGE OF BONES",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w5472occ9"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16303",
+     "occs": [
+      "w16303",
+      "w5239occ2",
+      "w16304"
+     ],
+     "line": 154,
+     "text": "BRIDGE OF BONES",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     152,
+     156
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "THE BRIDGE OF BONES",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    152,
+    154,
+    156
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 612,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other | ACT 5: THE BRIDGE OF BONES"
+  },
+  {
+   "key": "void",
+   "variants": [
+    {
+     "surface": "the void",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ198"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1123",
+     "occs": [
+      "w1123"
+     ],
+     "line": 158,
+     "text": "void",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1123occ2",
+     "occs": [
+      "w1123occ2"
+     ],
+     "line": 162,
+     "text": "void",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1123occ3",
+     "occs": [
+      "w1123occ3"
+     ],
+     "line": 168,
+     "text": "void",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1123occ4",
+     "occs": [
+      "w1123occ4"
+     ],
+     "line": 238,
+     "text": "void",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1123occ5",
+     "occs": [
+      "w1123occ5"
+     ],
+     "line": 292,
+     "text": "void",
+     "pass1": "missing",
+     "usage": "adjective"
+    }
+   ],
+   "paragraphs": [
+    [
+     158,
+     158
+    ],
+    [
+     162,
+     162
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     238,
+     238
+    ],
+    [
+     292,
+     292
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the void",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    158,
+    162,
+    168,
+    238,
+    292
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 1119,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | adjective\no4 | place\no5 | adjective"
+  },
+  {
+   "key": "largest asteroid",
+   "variants": [
+    {
+     "surface": "the largest asteroid",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ122"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1422",
+     "occs": [
+      "w1422",
+      "w16113occ5"
+     ],
+     "line": 162,
+     "text": "largest asteroid",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the largest asteroid",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 162,
+     "words": "pulsed with a sick, violet light",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2167",
+     "place": "the largest asteroid",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "Organic, Anunnaki-grown support structures—like metallic coral—crawled over the surface",
+     "ref": "bureaucratic_debt/the_anchors_forge#w9110",
+     "place": "the largest asteroid",
+     "verdict": "yes"
+    },
+    {
+     "line": 162,
+     "words": "crawling across the void between it and other fragments",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2335",
+     "place": "the largest asteroid",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "between it and other fragments",
+     "ref": "bureaucratic_debt/the_anchors_forge#w22occ2",
+     "place": "the largest asteroid",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 162,
+     "kind": "appearance",
+     "words": "metallic coral",
+     "occ": [
+      "w7271",
+      "w1390"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "appearance",
+     "words": "sick, violet light",
+     "occ": [
+      "w3785",
+      "p26occ119",
+      "w7233",
+      "w1136"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w3785",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "crawling across the void between it and other fragments",
+     "occ": [
+      "w2335",
+      "w84occ2",
+      "w20occ124",
+      "w1123occ2",
+      "w22occ2",
+      "w281occ21",
+      "w24occ28",
+      "w199occ2",
+      "w1950occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2335",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "other fragments",
+     "occ": [
+      "w199occ2",
+      "w1950occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w199occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 798,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\n162 | appearance | metallic coral\n162 | appearance | sick, violet light\n162 | surroundings | crawling across the void between it and other fragments\n162 | surroundings | other fragments"
+  },
+  {
+   "key": "amygdala analogue",
+   "variants": [
+    {
+     "surface": "the Amygdala Analogue",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ123"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16207",
+     "occs": [
+      "w16207",
+      "w16208"
+     ],
+     "line": 162,
+     "text": "Amygdala Analogue",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Amygdala Analogue",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 162,
+     "words": "It was not a clean, technological facility. It was a graft. Organic, Anunnaki-grown support structures—like metallic coral—crawled over the surface of the largest asteroid, which pulsed with a sick, violet light.",
+     "ref": "bureaucratic_debt/the_anchors_forge#w291occ21",
+     "place": "the Amygdala Analogue",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "the largest asteroid",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ122",
+     "place": "the Amygdala Analogue",
+     "verdict": "yes"
+    },
+    {
+     "line": 162,
+     "words": "Organic, Anunnaki-grown support structures—like metallic coral",
+     "ref": "bureaucratic_debt/the_anchors_forge#w9110",
+     "place": "the Amygdala Analogue",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "the surface of the largest asteroid",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ121",
+     "place": "the Amygdala Analogue",
+     "verdict": "yes"
+    },
+    {
+     "line": 162,
+     "words": "pulsed with a sick, violet light",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2167",
+     "place": "the Amygdala Analogue",
+     "verdict": "yes"
+    },
+    {
+     "line": 162,
+     "words": "crawling across the void between it and other fragments",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2335",
+     "place": "the Amygdala Analogue",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "Gravity tethers",
+     "ref": "bureaucratic_debt/the_anchors_forge#w10828",
+     "place": "the Amygdala Analogue",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "between it and other fragments",
+     "ref": "bureaucratic_debt/the_anchors_forge#w22occ2",
+     "place": "the Amygdala Analogue",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "lines of living light",
+     "ref": "bureaucratic_debt/the_anchors_forge#w1176",
+     "place": "the Amygdala Analogue",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "across the void between it and other fragments",
+     "ref": "bureaucratic_debt/the_anchors_forge#w84occ2",
+     "place": "the Amygdala Analogue",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "figures. Slaves. Hundreds of them, minds broken by neural spikes, their collective telekinetic will being harvested to literally drag the god-fragments closer.",
+     "ref": "bureaucratic_debt/the_anchors_forge#w6892",
+     "place": "the Amygdala Analogue",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "Organic, Anunnaki-grown support structures—like metallic coral—crawled over the surface of the largest asteroid, which pulsed with a sick, violet light.",
+     "occ": [
+      "w9110",
+      "p26occ117",
+      "w2976occ2",
+      "p189occ36",
+      "w2871",
+      "w2349occ2",
+      "w779",
+      "p9occ14",
+      "w32occ7",
+      "w7271",
+      "w1390",
+      "p9occ15",
+      "w8038",
+      "w490",
+      "w20occ121",
+      "w398",
+      "w38occ44",
+      "w20occ122",
+      "w1422",
+      "w16113occ5",
+      "p26occ118",
+      "w1795occ3",
+      "w2167",
+      "w88occ10",
+      "w27occ78",
+      "w3785",
+      "p26occ119",
+      "w7233",
+      "w1136",
+      "p7occ149"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w9110",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "crawling across the void between it and other fragments were lines of living light.",
+     "occ": [
+      "w2335",
+      "w84occ2",
+      "w20occ124",
+      "w1123occ2",
+      "w22occ2",
+      "w281occ21",
+      "w24occ28",
+      "w199occ2",
+      "w1950occ3",
+      "w365occ2",
+      "w1176",
+      "w38occ45",
+      "w470occ3",
+      "w1136occ2",
+      "p7occ151"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2335",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "inhabitant",
+     "words": "figures. Slaves. Hundreds of them, minds broken by neural spikes, their collective telekinetic will being harvested to literally drag the god-fragments closer.",
+     "occ": [
+      "w6892",
+      "p7occ153",
+      "w4298",
+      "p7occ154",
+      "w3546",
+      "w38occ46",
+      "w147occ7",
+      "p26occ122",
+      "w3228",
+      "w2530",
+      "w618occ7",
+      "w1037",
+      "w11926",
+      "p26occ123",
+      "w48occ5",
+      "w405",
+      "w6961occ2",
+      "w872occ7",
+      "w80occ3",
+      "w3325",
+      "w71occ41",
+      "w9280",
+      "w11580",
+      "w20occ125",
+      "w8628occ4",
+      "p189occ37",
+      "w1950occ4",
+      "w1640",
+      "p7occ155"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w6892",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "function",
+     "words": "Gravity tethers.",
+     "occ": [
+      "w10828",
+      "w16262occ2",
+      "p7occ152"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10828",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "appearance",
+     "words": "metallic coral",
+     "occ": [
+      "w7271",
+      "w1390"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "appearance",
+     "words": "sick, violet light",
+     "occ": [
+      "w3785",
+      "p26occ119",
+      "w7233",
+      "w1136"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w3785",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "appearance",
+     "words": "lines of living light",
+     "occ": [
+      "w1176",
+      "w38occ45",
+      "w470occ3",
+      "w1136occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1176",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.6,
+    "truncated": false,
+    "prompt_tokens": 965,
+    "generated_tokens": 210,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | yes\nf5 | yes\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n162 | surroundings | Organic, Anunnaki-grown support structures—like metallic coral—crawled over the surface of the largest asteroid, which pulsed with a sick, violet light.\n162 | surroundings | crawling across the void between it and other fragments were lines of living light.\n162 | inhabitant | figures. Slaves. Hundreds of them, minds broken by neural spikes, their collective telekinetic will being harvested to literally drag the god-fragments closer.\n162 | function | Gravity tethers.\n162 | appearance | metallic coral\n162 | appearance | sick, violet light\n162 | appearance | lines of living light"
+  },
+  {
+   "key": "other fragments",
+   "variants": [
+    {
+     "surface": "other fragments",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w199occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w199occ2",
+     "occs": [
+      "w199occ2",
+      "w1950occ3"
+     ],
+     "line": 162,
+     "text": "other fragments",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "other fragments",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 162,
+     "words": "sick, violet light",
+     "ref": "bureaucratic_debt/the_anchors_forge#w3785",
+     "place": "other fragments",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "metallic coral",
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271",
+     "place": "other fragments",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "surface of the largest asteroid",
+     "ref": "bureaucratic_debt/the_anchors_forge#w398",
+     "place": "other fragments",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "Gravity tethers",
+     "ref": "bureaucratic_debt/the_anchors_forge#w10828",
+     "place": "other fragments",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "between it and other fragments",
+     "ref": "bureaucratic_debt/the_anchors_forge#w22occ2",
+     "place": "other fragments",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "crawling across the void",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2335",
+     "place": "other fragments",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "crawling across the void between it and other fragments",
+     "occ": [
+      "w2335",
+      "w84occ2",
+      "w20occ124",
+      "w1123occ2",
+      "w22occ2",
+      "w281occ21",
+      "w24occ28",
+      "w199occ2",
+      "w1950occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2335",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 797,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n162 | surroundings | crawling across the void between it and other fragments"
+  },
+  {
+   "key": "holding dock",
+   "variants": [
+    {
+     "surface": "a holding dock",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ80"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2162occ3",
+     "occs": [
+      "w2162occ3",
+      "w16313"
+     ],
+     "line": 168,
+     "text": "holding dock",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     168,
+     168
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a holding dock",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    168,
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 168,
+     "words": "tethers",
+     "ref": "bureaucratic_debt/the_anchors_forge#w16262occ4",
+     "place": "a holding dock",
+     "verdict": "no"
+    },
+    {
+     "line": 170,
+     "words": "breach the dock",
+     "ref": "bureaucratic_debt/the_anchors_forge#w4599",
+     "place": "a holding dock",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 168,
+     "kind": "place",
+     "words": "a holding dock",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 170,
+     "kind": "place",
+     "words": "the dock",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 734,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n168 | place | a holding dock\n170 | place | the dock"
+  },
+  {
+   "key": "tethers",
+   "variants": [
+    {
+     "surface": "the tethers",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ139"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16262",
+     "occs": [
+      "w16262"
+     ],
+     "line": 87,
+     "text": "tethers",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16262occ2",
+     "occs": [
+      "w16262occ2"
+     ],
+     "line": 162,
+     "text": "tethers",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16262occ3",
+     "occs": [
+      "w16262occ3"
+     ],
+     "line": 162,
+     "text": "tethers",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16262occ4",
+     "occs": [
+      "w16262occ4"
+     ],
+     "line": 168,
+     "text": "tethers",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16262occ5",
+     "occs": [
+      "w16262occ5"
+     ],
+     "line": 173,
+     "text": "tethers",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16262occ6",
+     "occs": [
+      "w16262occ6"
+     ],
+     "line": 224,
+     "text": "tethers",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ],
+    [
+     162,
+     162
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     173,
+     173
+    ],
+    [
+     224,
+     224
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the tethers",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    87,
+    162,
+    168,
+    173,
+    224
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 168,
+     "words": "the tethers",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ139",
+     "place": "the tethers",
+     "verdict": "yes"
+    },
+    {
+     "line": 168,
+     "words": "the structure",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ141",
+     "place": "the tethers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 1225,
+    "generated_tokens": 108,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | crude gravity tethers\no2 | place | lines of living light. Gravity tethers. And along those tethers\no3 | place | lines of living light. Gravity tethers. And along those tethers\no4 | place | onto the tethers\no5 | place | one of the active, slave-powered gravity tethers\no6 | place | The gravity tethers flickered and died\nf1 | yes\nf2 | no"
+  },
+  {
+   "key": "bridge",
+   "variants": [
+    {
+     "surface": "the bridge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ146"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16303",
+     "occs": [
+      "w16303"
+     ],
+     "line": 154,
+     "text": "BRIDGE",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w283",
+     "occs": [
+      "w283"
+     ],
+     "line": 171,
+     "text": "bridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w283occ2",
+     "occs": [
+      "w283occ2"
+     ],
+     "line": 173,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w283occ3",
+     "occs": [
+      "w283occ3"
+     ],
+     "line": 268,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w283occ4",
+     "occs": [
+      "w283occ4"
+     ],
+     "line": 270,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w283occ5",
+     "occs": [
+      "w283occ5"
+     ],
+     "line": 282,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     152,
+     156
+    ],
+    [
+     170,
+     171
+    ],
+    [
+     173,
+     173
+    ],
+    [
+     268,
+     268
+    ],
+    [
+     270,
+     270
+    ],
+    [
+     282,
+     282
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the bridge",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    152,
+    154,
+    156,
+    170,
+    171,
+    173,
+    268,
+    270,
+    282
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 171,
+     "words": "the bridge they’re building",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ146",
+     "place": "the bridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 173,
+     "words": "one of the active, slave-powered gravity tethers",
+     "ref": "bureaucratic_debt/the_anchors_forge#w556occ5",
+     "place": "the bridge",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 154,
+     "kind": "alias",
+     "words": "THE BRIDGE OF BONES",
+     "occ": [
+      "w5472occ9",
+      "w16303",
+      "w5239occ2",
+      "w16304"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w5472occ9",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 171,
+     "kind": "place",
+     "words": "the bridge they're building",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 173,
+     "kind": "place",
+     "words": "the very bridge of suffering",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 268,
+     "kind": "place",
+     "words": "Kyh's bridge",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 270,
+     "kind": "place",
+     "words": "the whole bridge",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 282,
+     "kind": "place",
+     "words": "Kyh's fading bridge",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 1148,
+    "generated_tokens": 110,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | yes\nf2 | yes\n154 | alias | THE BRIDGE OF BONES\n171 | place | the bridge they're building\n173 | place | the very bridge of suffering\n268 | place | Kyh's bridge\n270 | place | the whole bridge\n282 | place | Kyh's fading bridge"
+  },
+  {
+   "key": "secondary fragment",
+   "variants": [
+    {
+     "surface": "a secondary fragment",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ82"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w3988",
+     "occs": [
+      "w3988",
+      "w975"
+     ],
+     "line": 173,
+     "text": "secondary fragment",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     173,
+     173
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a secondary fragment",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    173
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 657,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | secondary fragment"
+  },
+  {
+   "key": "one of the active, slave-powered gravity tethers",
+   "variants": [
+    {
+     "surface": "one of the active, slave-powered gravity tethers",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w556occ5"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w556occ5",
+     "occs": [
+      "w556occ5",
+      "w38occ52",
+      "w20occ147",
+      "w5847",
+      "p26occ131",
+      "w3274",
+      "p189occ41",
+      "w13965occ2",
+      "w1274occ2",
+      "w16262occ5"
+     ],
+     "line": 173,
+     "text": "one of the active, slave-powered gravity tethers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     173,
+     173
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "one of the active, slave-powered gravity tethers",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    173
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 173,
+     "words": "one of the active, slave-powered gravity tethers",
+     "ref": "bureaucratic_debt/the_anchors_forge#w556occ5",
+     "place": "one of the active, slave-powered gravity tethers",
+     "verdict": "yes"
+    },
+    {
+     "line": 173,
+     "words": "the most direct path to the central asteroid",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ148",
+     "place": "one of the active, slave-powered gravity tethers",
+     "verdict": "yes"
+    },
+    {
+     "line": 173,
+     "words": "the very bridge of suffering",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ150",
+     "place": "one of the active, slave-powered gravity tethers",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 173,
+     "kind": "surroundings",
+     "words": "the most direct path to the central asteroid",
+     "occ": [
+      "w20occ148",
+      "w183occ2",
+      "w647",
+      "w5188occ3",
+      "w71occ48",
+      "w20occ149",
+      "w2636",
+      "w16113occ6"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ148",
+     "in_pass2": true
+    },
+    {
+     "line": 173,
+     "kind": "surroundings",
+     "words": "the very bridge of suffering",
+     "occ": [
+      "w20occ150",
+      "w1593occ3",
+      "w283occ2",
+      "w38occ53",
+      "w3645"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ150",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 723,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n173 | surroundings | the most direct path to the central asteroid\n173 | surroundings | the very bridge of suffering"
+  },
+  {
+   "key": "metallic coral growth",
+   "variants": [
+    {
+     "surface": "the metallic coral growth",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ153"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271occ2",
+     "occs": [
+      "w7271occ2",
+      "w1390occ2",
+      "w1997occ2"
+     ],
+     "line": 181,
+     "text": "metallic coral growth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     181,
+     181
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the metallic coral growth",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    181
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 181,
+     "words": "metallic coral growth",
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271occ2",
+     "place": "the metallic coral growth",
+     "verdict": "yes"
+    },
+    {
+     "line": 181,
+     "words": "jagged, corrupted crystal",
+     "ref": "bureaucratic_debt/the_anchors_forge#w11110",
+     "place": "the metallic coral growth",
+     "verdict": "no"
+    },
+    {
+     "line": 181,
+     "words": "Anunnaki biotech",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2976occ3",
+     "place": "the metallic coral growth",
+     "verdict": "no"
+    },
+    {
+     "line": 181,
+     "words": "warm",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2261",
+     "place": "the metallic coral growth",
+     "verdict": "yes"
+    },
+    {
+     "line": 181,
+     "words": "Asteroid Spire",
+     "ref": "bureaucratic_debt/the_anchors_forge#w16318",
+     "place": "the metallic coral growth",
+     "verdict": "no"
+    },
+    {
+     "line": 181,
+     "words": "veins of Anunnaki biotech threading through it like a parasitic vine",
+     "ref": "bureaucratic_debt/the_anchors_forge#w1423",
+     "place": "the metallic coral growth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 181,
+     "kind": "appearance",
+     "words": "metallic coral growth",
+     "occ": [
+      "w7271occ2",
+      "w1390occ2",
+      "w1997occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 181,
+     "kind": "appearance",
+     "words": "alive, warm, and pulsed like a heart",
+     "occ": [
+      "w1304occ2",
+      "p26occ135",
+      "w2261",
+      "p26occ136",
+      "w24occ30",
+      "w2167occ2",
+      "w32occ9",
+      "w27occ86",
+      "w1922occ4"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1304occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 181,
+     "kind": "surroundings",
+     "words": "Deep inside, throbbing with the same rhythm, was the Asteroid Spire",
+     "occ": [
+      "w4156",
+      "w2660",
+      "p26occ137",
+      "w11358",
+      "w88occ13",
+      "w20occ154",
+      "w1018occ2",
+      "w2060",
+      "p26occ138",
+      "w69occ43",
+      "w20occ155",
+      "w16318",
+      "w11128occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w4156",
+     "in_pass2": true
+    },
+    {
+     "line": 181,
+     "kind": "appearance",
+     "words": "jagged, corrupted crystal",
+     "occ": [
+      "w11110",
+      "p26occ140",
+      "w4792",
+      "w1113"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w11110",
+     "in_pass2": true
+    },
+    {
+     "line": 181,
+     "kind": "appearance",
+     "words": "veins of Anunnaki biotech threading through it like a parasitic vine",
+     "occ": [
+      "w1423",
+      "w38occ57",
+      "w2976occ3",
+      "w16319",
+      "w6096",
+      "w35occ7",
+      "w281occ23",
+      "w32occ10",
+      "w27occ89",
+      "w8661",
+      "w11297"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1423",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 742,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\n181 | appearance | metallic coral growth\n181 | appearance | alive, warm, and pulsed like a heart\n181 | surroundings | Deep inside, throbbing with the same rhythm, was the Asteroid Spire\n181 | appearance | jagged, corrupted crystal\n181 | appearance | veins of Anunnaki biotech threading through it like a parasitic vine"
+  },
+  {
+   "key": "asteroid spire",
+   "variants": [
+    {
+     "surface": "the Asteroid Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ155"
+    },
+    {
+     "surface": "The Asteroid Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ75"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16318",
+     "occs": [
+      "w16318",
+      "w11128occ2"
+     ],
+     "line": 181,
+     "text": "Asteroid Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16318occ2",
+     "occs": [
+      "w16318occ2",
+      "w11128occ10"
+     ],
+     "line": 224,
+     "text": "Asteroid Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16318occ3",
+     "occs": [
+      "w16318occ3",
+      "w11128occ18"
+     ],
+     "line": 308,
+     "text": "Asteroid Spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     181,
+     181
+    ],
+    [
+     224,
+     224
+    ],
+    [
+     308,
+     310
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Asteroid Spire",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "The Asteroid Spire",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    181,
+    222,
+    224,
+    306,
+    308,
+    309,
+    310
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 181,
+     "words": "metallic coral growth",
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271occ2",
+     "place": "the Asteroid Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 181,
+     "words": "jagged, corrupted crystal",
+     "ref": "bureaucratic_debt/the_anchors_forge#w11110",
+     "place": "the Asteroid Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 181,
+     "words": "veins of Anunnaki biotech threading through it",
+     "ref": "bureaucratic_debt/the_anchors_forge#w1423",
+     "place": "the Asteroid Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 181,
+     "words": "warm",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2261",
+     "place": "the Asteroid Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 222,
+     "words": "violet light flickered",
+     "ref": "bureaucratic_debt/the_anchors_forge#w7233occ2",
+     "place": "the Asteroid Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 224,
+     "words": "went dark",
+     "ref": "bureaucratic_debt/the_anchors_forge#w540",
+     "place": "the Asteroid Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 306,
+     "words": "a blue-green gem in the black",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ162",
+     "place": "The Asteroid Spire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 997,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | yes\nf7 | no"
+  },
+  {
+   "key": "spire's core",
+   "variants": [
+    {
+     "surface": "the Spire’s core",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ187"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w11128occ4",
+     "occs": [
+      "w11128occ4",
+      "p4552occ36",
+      "w104"
+     ],
+     "line": 193,
+     "text": "Spire’s core",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w11128occ8",
+     "occs": [
+      "w11128occ8",
+      "p4552occ44",
+      "w104occ4"
+     ],
+     "line": 212,
+     "text": "Spire’s core",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     193,
+     193
+    ],
+    [
+     212,
+     212
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Spire’s core",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    193,
+    212
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 193,
+     "kind": "function",
+     "words": "attempt to interface with the Spire’s core",
+     "occ": [
+      "w938",
+      "w71occ52",
+      "w3206occ3",
+      "w88occ14",
+      "w20occ169",
+      "w11128occ4",
+      "p4552occ36",
+      "w104"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w938",
+     "in_pass2": false
+    },
+    {
+     "line": 212,
+     "kind": "function",
+     "words": "broadcast it, not as a command, but as a fact, into the Spire’s core",
+     "occ": [
+      "w7870",
+      "w281occ35",
+      "p26occ164",
+      "w51occ20",
+      "w52occ11",
+      "w27occ108",
+      "w892occ4",
+      "p26occ165",
+      "w55occ9",
+      "w52occ12",
+      "w27occ109",
+      "w4411occ4",
+      "p26occ166",
+      "w65occ10",
+      "w20occ187",
+      "w11128occ8",
+      "p4552occ44",
+      "w104occ4"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7870",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 736,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n193 | function | attempt to interface with the Spire's core\n212 | function | broadcast it, not as a command, but as a fact, into the Spire's core"
+  },
+  {
+   "key": "bridges",
+   "variants": [
+    {
+     "surface": "the bridges",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ192"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1611",
+     "occs": [
+      "w1611"
+     ],
+     "line": 87,
+     "text": "bridges",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1611occ2",
+     "occs": [
+      "w1611occ2"
+     ],
+     "line": 224,
+     "text": "bridges",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ],
+    [
+     224,
+     224
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the bridges",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    87,
+    224
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 224,
+     "words": "the bridges",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ192",
+     "place": "the bridges",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 87,
+     "kind": "alias",
+     "words": "Human bridges",
+     "occ": [
+      "w6400",
+      "w1611"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w6400",
+     "in_pass2": false
+    },
+    {
+     "line": 224,
+     "kind": "surroundings",
+     "words": "The slaves on the bridges",
+     "occ": [
+      "w10occ55",
+      "w3584occ7",
+      "w605occ14",
+      "w20occ192",
+      "w1611occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ55",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 720,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n87 | alias | Human bridges\n224 | surroundings | the slaves on the bridges"
+  },
+  {
+   "key": "metallic coral",
+   "variants": [
+    {
+     "surface": "The metallic coral",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ61"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271",
+     "occs": [
+      "w7271",
+      "w1390"
+     ],
+     "line": 162,
+     "text": "metallic coral",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271occ2",
+     "occs": [
+      "w7271occ2",
+      "w1390occ2"
+     ],
+     "line": 181,
+     "text": "metallic coral",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w7271occ3",
+     "occs": [
+      "w7271occ3",
+      "w1390occ3"
+     ],
+     "line": 234,
+     "text": "metallic coral",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ],
+    [
+     181,
+     181
+    ],
+    [
+     234,
+     234
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "dead spire",
+   "variants": [
+    {
+     "surface": "the dead Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ202"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w3669occ3",
+     "occs": [
+      "w3669occ3",
+      "w11128occ15"
+     ],
+     "line": 246,
+     "text": "dead Spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     246,
+     246
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the dead Spire",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    246
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 246,
+     "words": "the dead Spire",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ202",
+     "place": "the dead Spire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 246,
+     "kind": "place",
+     "words": "the dead Spire",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 671,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n246 | place | the dead Spire"
+  },
+  {
+   "key": "lunar guild",
+   "variants": [
+    {
+     "surface": "the Lunar Guild",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ204"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w15279",
+     "occs": [
+      "w15279",
+      "w16135occ2"
+     ],
+     "line": 246,
+     "text": "Lunar Guild",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     246,
+     246
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Lunar Guild",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    246,
+    248
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 248,
+     "words": "connecting the asteroid to the Moon",
+     "ref": "bureaucratic_debt/the_anchors_forge#w5092",
+     "place": "the Lunar Guild",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 246,
+     "kind": "place",
+     "words": "the Lunar Guild",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 690,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n246 | place | the Lunar Guild"
+  },
+  {
+   "key": "moon",
+   "variants": [
+    {
+     "surface": "the Moon",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ207"
+    },
+    {
+     "surface": "the moon",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ243"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w269",
+     "occs": [
+      "w269"
+     ],
+     "line": 125,
+     "text": "moon",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16116",
+     "occs": [
+      "w16116"
+     ],
+     "line": 248,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w269occ2",
+     "occs": [
+      "w269occ2"
+     ],
+     "line": 286,
+     "text": "moon",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     125,
+     125
+    ],
+    [
+     248,
+     248
+    ],
+    [
+     284,
+     288
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Moon",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "the moon",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    125,
+    248,
+    284,
+    286,
+    288
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 248,
+     "words": "a tunnel of coherent spacetime",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ125",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 248,
+     "words": "A shimmering pathway of stabilized reality",
+     "ref": "bureaucratic_debt/the_anchors_forge#w233occ17",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 248,
+     "words": "connecting the asteroid to the Moon",
+     "ref": "bureaucratic_debt/the_anchors_forge#w5092",
+     "place": "the Moon",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 856,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective | weak stone\no2 | place | connecting the asteroid to the Moon\no3 | place | On the moon\nf1 | no\nf2 | no\nf3 | yes"
+  },
+  {
+   "key": "asteroid's flesh",
+   "variants": [
+    {
+     "surface": "the asteroid’s flesh",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ213"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16113occ12",
+     "occs": [
+      "w16113occ12",
+      "p4552occ52",
+      "w790"
+     ],
+     "line": 256,
+     "text": "asteroid’s flesh",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     256,
+     256
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "shimmering door",
+   "variants": [
+    {
+     "surface": "The shimmering door",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ67"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w4844occ3",
+     "occs": [
+      "w4844occ3",
+      "w6984occ4"
+     ],
+     "line": 264,
+     "text": "shimmering door",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     264,
+     264
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The shimmering door",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    264,
+    266
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 264,
+     "words": "shimmering door",
+     "ref": "bureaucratic_debt/the_anchors_forge#w4844occ3",
+     "place": "The shimmering door",
+     "verdict": "yes"
+    },
+    {
+     "line": 264,
+     "words": "began to fray at the edges",
+     "ref": "bureaucratic_debt/the_anchors_forge#w577occ2",
+     "place": "The shimmering door",
+     "verdict": "yes"
+    },
+    {
+     "line": 264,
+     "words": "woven",
+     "ref": "bureaucratic_debt/the_anchors_forge#w1812occ3",
+     "place": "The shimmering door",
+     "verdict": "yes"
+    },
+    {
+     "line": 266,
+     "words": "crumbling",
+     "ref": "bureaucratic_debt/the_anchors_forge#w3718occ3",
+     "place": "The shimmering door",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 264,
+     "kind": "appearance",
+     "words": "The shimmering door Kyh had woven",
+     "occ": [
+      "w10occ67",
+      "w4844occ3",
+      "w6984occ4",
+      "w15603occ13",
+      "w98occ17",
+      "w1812occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ67",
+     "in_pass2": true
+    },
+    {
+     "line": 264,
+     "kind": "former_state",
+     "words": "began to fray at the edges, destabilizing",
+     "occ": [
+      "w577occ2",
+      "w71occ69",
+      "w11758occ2",
+      "w220occ8",
+      "w20occ223",
+      "w203",
+      "p26occ205",
+      "w4141"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w577occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 266,
+     "kind": "appearance",
+     "words": "The door is crumbling",
+     "occ": [
+      "w10occ69",
+      "w6984occ5",
+      "w237occ25",
+      "w3718occ3"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ69",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 698,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n264 | appearance | The shimmering door Kyh had woven\n264 | former_state | began to fray at the edges, destabilizing\n266 | appearance | The door is crumbling"
+  },
+  {
+   "key": "kyh's bridge",
+   "variants": [
+    {
+     "surface": "Kyh’s bridge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w15603occ14"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w15603occ14",
+     "occs": [
+      "w15603occ14",
+      "p4552occ56",
+      "w283occ3"
+     ],
+     "line": 268,
+     "text": "Kyh’s bridge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     268,
+     268
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Kyh’s bridge",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    268
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 627,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Kyh's bridge"
+  },
+  {
+   "key": "lunar anchor",
+   "variants": [
+    {
+     "surface": "the lunar anchor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ231"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16105occ3",
+     "occs": [
+      "w16105occ3",
+      "w278occ4"
+     ],
+     "line": 270,
+     "text": "lunar anchor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     270,
+     270
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lunar anchor",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    270
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 270,
+     "kind": "other",
+     "words": "the lunar anchor",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 672,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n270 | other | the lunar anchor"
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "the air",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ236"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 127,
+     "text": "air",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1245occ2",
+     "occs": [
+      "w1245occ2"
+     ],
+     "line": 278,
+     "text": "air",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1245occ3",
+     "occs": [
+      "w1245occ3"
+     ],
+     "line": 292,
+     "text": "air",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     127,
+     127
+    ],
+    [
+     278,
+     278
+    ],
+    [
+     292,
+     292
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the air",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    127,
+    278,
+    292
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 278,
+     "words": "a tiny, brilliant star",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ149",
+     "place": "the air",
+     "verdict": "no"
+    },
+    {
+     "line": 278,
+     "words": "the size of a pebble",
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ237",
+     "place": "the air",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 127,
+     "kind": "surroundings",
+     "words": "dusty",
+     "occ": [
+      "w7738"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w7738",
+     "in_pass2": false
+    },
+    {
+     "line": 278,
+     "kind": "appearance",
+     "words": "a tiny, brilliant star the size of a pebble",
+     "occ": [
+      "w27occ149",
+      "w1294occ6",
+      "p26occ222",
+      "w7434",
+      "w3013",
+      "w20occ237",
+      "w1502occ2",
+      "w38occ85",
+      "w27occ150",
+      "w16359"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ149",
+     "in_pass2": true
+    },
+    {
+     "line": 292,
+     "kind": "surroundings",
+     "words": "smooth, silent",
+     "occ": [
+      "w2732",
+      "p26occ230",
+      "w2944occ4"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2732",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 807,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | place\nf1 | no\nf2 | no\n127 | surroundings | dusty\n278 | appearance | a tiny, brilliant star the size of a pebble\n292 | surroundings | smooth, silent"
+  },
+  {
+   "key": "path",
+   "variants": [
+    {
+     "surface": "the path",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ242"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w5188",
+     "occs": [
+      "w5188"
+     ],
+     "line": 49,
+     "text": "path",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w5188occ2",
+     "occs": [
+      "w5188occ2"
+     ],
+     "line": 53,
+     "text": "path",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w5188occ3",
+     "occs": [
+      "w5188occ3"
+     ],
+     "line": 173,
+     "text": "path",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w5188occ4",
+     "occs": [
+      "w5188occ4"
+     ],
+     "line": 262,
+     "text": "path",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w5188occ5",
+     "occs": [
+      "w5188occ5"
+     ],
+     "line": 264,
+     "text": "path",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w5188occ6",
+     "occs": [
+      "w5188occ6"
+     ],
+     "line": 272,
+     "text": "path",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w5188occ7",
+     "occs": [
+      "w5188occ7"
+     ],
+     "line": 282,
+     "text": "path",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     49,
+     49
+    ],
+    [
+     53,
+     53
+    ],
+    [
+     173,
+     173
+    ],
+    [
+     262,
+     262
+    ],
+    [
+     264,
+     264
+    ],
+    [
+     272,
+     272
+    ],
+    [
+     282,
+     282
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the path",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    49,
+    53,
+    173,
+    262,
+    264,
+    272,
+    282
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 282,
+     "words": "Kyh’s fading bridge",
+     "ref": "bureaucratic_debt/the_anchors_forge#w15603occ17",
+     "place": "the path",
+     "verdict": "no"
+    },
+    {
+     "line": 282,
+     "words": "center of the path",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2070occ2",
+     "place": "the path",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 49,
+     "kind": "place",
+     "words": "the wall's path",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 53,
+     "kind": "figurative",
+     "words": "a branching path of tragedy",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 173,
+     "kind": "place",
+     "words": "the most direct path to the central asteroid",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 262,
+     "kind": "place",
+     "words": "the shimmering path",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 264,
+     "kind": "place",
+     "words": "The path wouldn't hold long enough",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 272,
+     "kind": "place",
+     "words": "a pre-made path",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 282,
+     "kind": "place",
+     "words": "the center of the path",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 1253,
+    "generated_tokens": 131,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | no\nf2 | yes\n49 | place | the wall's path\n53 | figurative | a branching path of tragedy\n173 | place | the most direct path to the central asteroid\n262 | place | the shimmering path\n264 | place | The path wouldn't hold long enough\n272 | place | a pre-made path\n282 | place | the center of the path"
+  },
+  {
+   "key": "lunar regolith",
+   "variants": [
+    {
+     "surface": "lunar regolith",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w16105occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16105occ4",
+     "occs": [
+      "w16105occ4",
+      "w13027occ3"
+     ],
+     "line": 292,
+     "text": "lunar regolith",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     292,
+     292
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mages' guild atrium",
+   "variants": [
+    {
+     "surface": "the Mages’ Guild atrium",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ246"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w11274",
+     "occs": [
+      "w11274",
+      "p4791occ2",
+      "w16135occ3",
+      "w16137"
+     ],
+     "line": 292,
+     "text": "Mages’ Guild atrium",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     292,
+     292
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Mages’ Guild atrium",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    292
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 292,
+     "words": "smooth, silent floor",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2732",
+     "place": "the Mages’ Guild atrium",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 292,
+     "kind": "appearance",
+     "words": "smooth, silent floor",
+     "occ": [
+      "w2732",
+      "p26occ230",
+      "w2944occ4",
+      "w3710occ2"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2732",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 670,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n292 | appearance | smooth, silent floor"
+  },
+  {
+   "key": "geralt's arms",
+   "variants": [
+    {
+     "surface": "Geralt’s arms",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w6822occ38"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w6822occ38",
+     "occs": [
+      "w6822occ38",
+      "p4552occ63",
+      "w1221occ2"
+     ],
+     "line": 294,
+     "text": "Geralt’s arms",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     294,
+     294
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Geralt’s arms",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    294
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 294,
+     "words": "insubstantial as smoke",
+     "ref": "bureaucratic_debt/the_anchors_forge#w13930",
+     "place": "Geralt’s arms",
+     "verdict": "no"
+    },
+    {
+     "line": 294,
+     "words": "in Geralt’s arms",
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ49",
+     "place": "Geralt’s arms",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 294,
+     "kind": "place",
+     "words": "Kyh lay insubstantial as smoke in Geralt's arms",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n294 | place | Kyh lay insubstantial as smoke in Geralt's arms"
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w116"
+    },
+    {
+     "surface": "the Earth",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ255"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 109,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 296,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 306,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 314,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     109,
+     109
+    ],
+    [
+     296,
+     296
+    ],
+    [
+     306,
+     306
+    ],
+    [
+     314,
+     314
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "the Earth",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    109,
+    296,
+    298,
+    306,
+    314
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 298,
+     "words": "a shattered, collapsing god-fragment",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ156",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 298,
+     "words": "in the dark",
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ52",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 298,
+     "words": "a seed of clay",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ157",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 306,
+     "words": "a blue-green gem in the black",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ162",
+     "place": "the Earth",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 109,
+     "kind": "appearance",
+     "words": "a man of clay and brick. A grotesque, asymmetical patchwork of fired earth, mortar, and rusted rebar. One leg was solid basalt, the other a crumbling mix of mud and wire. Cracks webworked across its torso, shedding fine dust. Its face was a crude impression in clay, thumb-sockets for eyes that held a spark of weary, ancient intelligence.",
+     "occ": [
+      "w27occ40",
+      "w10598occ2",
+      "w38occ28",
+      "w4620",
+      "w24occ18",
+      "w14677",
+      "p7occ101",
+      "w233occ7",
+      "w4528",
+      "p26occ66",
+      "w16283",
+      "w12481",
+      "w38occ29",
+      "w6879",
+      "w1717",
+      "p26occ67",
+      "w5024",
+      "p26occ68",
+      "w24occ19",
+      "w13026",
+      "w16284",
+      "p7occ102",
+      "w621occ2",
+      "w4631",
+      "w69occ28",
+      "w4777occ2",
+      "w4604",
+      "p26occ69",
+      "w20occ90",
+      "w199",
+      "w27occ41",
+      "w3718",
+      "w11209",
+      "w38occ30",
+      "w10887",
+      "w24occ20",
+      "w11142",
+      "p7occ103",
+      "w16285",
+      "w16286",
+      "w84",
+      "w265occ4",
+      "w1222",
+      "p26occ70",
+      "w15558",
+      "w1758",
+      "w2508",
+      "p7occ104",
+      "w1403",
+      "w625",
+      "w69occ29",
+      "w27occ42",
+      "w614occ2",
+      "w869",
+      "w19occ21",
+      "w4620occ2",
+      "p26occ71",
+      "w12337",
+      "p189occ24",
+      "w16287",
+      "w324occ9",
+      "w1180occ3",
+      "w60occ8",
+      "w2243occ2",
+      "w27occ43",
+      "w4623",
+      "w38occ31",
+      "w10900",
+      "p26occ72",
+      "w821",
+      "w2173",
+      "p7occ105"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ40",
+     "in_pass2": false
+    },
+    {
+     "line": 296,
+     "kind": "surroundings",
+     "words": "Not home to Earth. But home to the sanctuary. The Lunar Spire. The first node in their new, fragile network.",
+     "occ": [
+      "w1028occ11",
+      "w2709occ2",
+      "w71occ71",
+      "w116",
+      "p7occ318",
+      "w285occ8",
+      "w2709occ3",
+      "w71occ72",
+      "w20occ249",
+      "w4884",
+      "p7occ319",
+      "w10occ72",
+      "w15279occ2",
+      "w11128occ17",
+      "p7occ320",
+      "w10occ73",
+      "w70occ5",
+      "w6219occ3",
+      "w19occ50",
+      "w48occ10",
+      "w523occ4",
+      "p26occ235",
+      "w4906occ3",
+      "w2800occ8",
+      "p7occ321"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1028occ11",
+     "in_pass2": false
+    },
+    {
+     "line": 306,
+     "kind": "appearance",
+     "words": "a blue-green gem in the black.",
+     "occ": [
+      "w27occ162",
+      "w449",
+      "p189occ64",
+      "w1119",
+      "w16364",
+      "w19occ54",
+      "w20occ256",
+      "w2923",
+      "p7occ328"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ162",
+     "in_pass2": true
+    },
+    {
+     "line": 314,
+     "kind": "function",
+     "words": "The long, slow work of building a web to cradle a sleeping Earth could begin.",
+     "occ": [
+      "w10occ81",
+      "w2024occ3",
+      "p26occ248",
+      "w473occ2",
+      "w371occ4",
+      "w38occ98",
+      "w899occ3",
+      "w27occ165",
+      "w2815occ2",
+      "w71occ77",
+      "w12430",
+      "w27occ166",
+      "w1125",
+      "w116occ3",
+      "w78occ11",
+      "w940",
+      "p7occ344"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w10occ81",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.4,
+    "truncated": false,
+    "prompt_tokens": 989,
+    "generated_tokens": 202,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n109 | appearance | a man of clay and brick. A grotesque, asymmetical patchwork of fired earth, mortar, and rusted rebar. One leg was solid basalt, the other a crumbling mix of mud and wire. Cracks webworked across its torso, shedding fine dust. Its face was a crude impression in clay, thumb-sockets for eyes that held a spark of weary, ancient intelligence.\n296 | surroundings | Not home to Earth. But home to the sanctuary. The Lunar Spire. The first node in their new, fragile network.\n306 | appearance | a blue-green gem in the black.\n314 | function | The long, slow work of building a web to cradle a sleeping Earth could begin."
+  },
+  {
+   "key": "sanctuary",
+   "variants": [
+    {
+     "surface": "the sanctuary",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ249"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w4884",
+     "occs": [
+      "w4884"
+     ],
+     "line": 296,
+     "text": "sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     296,
+     296
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the sanctuary",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    296,
+    298
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 298,
+     "words": "in the heart of a shattered, collapsing god-fragment",
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ51",
+     "place": "the sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 298,
+     "words": "in the dark",
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ52",
+     "place": "the sanctuary",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 296,
+     "kind": "place",
+     "words": "home to the sanctuary",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 679,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n296 | place | home to the sanctuary"
+  },
+  {
+   "key": "lunar spire",
+   "variants": [
+    {
+     "surface": "The Lunar Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w10occ72"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w15279occ2",
+     "occs": [
+      "w15279occ2",
+      "w11128occ17"
+     ],
+     "line": 296,
+     "text": "Lunar Spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     296,
+     296
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Lunar Spire",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    296,
+    298
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 298,
+     "words": "a shattered, collapsing god-fragment",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ156",
+     "place": "The Lunar Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 298,
+     "words": "in the dark",
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ52",
+     "place": "The Lunar Spire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 296,
+     "kind": "place",
+     "words": "The Lunar Spire",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 677,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n296 | place | The Lunar Spire"
+  },
+  {
+   "key": "shattered, collapsing god-fragment",
+   "variants": [
+    {
+     "surface": "a shattered, collapsing god-fragment",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ156"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w307",
+     "occs": [
+      "w307",
+      "p26occ237",
+      "w64occ3",
+      "w8628occ5",
+      "p189occ60",
+      "w975occ5"
+     ],
+     "line": 298,
+     "text": "shattered, collapsing god-fragment",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     298,
+     298
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a shattered, collapsing god-fragment",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    298
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 298,
+     "words": "a shattered, collapsing god-fragment",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ156",
+     "place": "a shattered, collapsing god-fragment",
+     "verdict": "yes"
+    },
+    {
+     "line": 298,
+     "words": "in the dark",
+     "ref": "bureaucratic_debt/the_anchors_forge#w19occ52",
+     "place": "a shattered, collapsing god-fragment",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 298,
+     "kind": "surroundings",
+     "words": "far away, in the heart of a shattered, collapsing god-fragment",
+     "occ": [
+      "w2165occ2",
+      "w1264occ2",
+      "p26occ236",
+      "w19occ51",
+      "w20occ250",
+      "w1922occ5",
+      "w38occ90",
+      "w27occ156",
+      "w307",
+      "p26occ237",
+      "w64occ3",
+      "w8628occ5",
+      "p189occ60",
+      "w975occ5"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w2165occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 656,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n298 | surroundings | far away, in the heart of a shattered, collapsing god-fragment"
+  },
+  {
+   "key": "guild wall",
+   "variants": [
+    {
+     "surface": "a guild wall",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ160"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w16196",
+     "occs": [
+      "w16196",
+      "w1709occ5"
+     ],
+     "line": 304,
+     "text": "guild wall",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     304,
+     304
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a guild wall",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    304
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 304,
+     "words": "mortar pilfered from a guild wall",
+     "ref": "bureaucratic_debt/the_anchors_forge#w5024occ5",
+     "place": "a guild wall",
+     "verdict": "yes"
+    },
+    {
+     "line": 304,
+     "words": "a guild wall",
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ160",
+     "place": "a guild wall",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 304,
+     "kind": "place",
+     "words": "a guild wall",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 675,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n304 | place | a guild wall"
+  },
+  {
+   "key": "crystalline window",
+   "variants": [
+    {
+     "surface": "a crystalline window",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w27occ161"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w36",
+     "occs": [
+      "w36",
+      "w2983"
+     ],
+     "line": 306,
+     "text": "crystalline window",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     306,
+     306
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a crystalline window",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    306
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 306,
+     "words": "crystalline window",
+     "ref": "bureaucratic_debt/the_anchors_forge#w36",
+     "place": "a crystalline window",
+     "verdict": "yes"
+    },
+    {
+     "line": 306,
+     "words": "looking out at the Earth, a blue-green gem in the black",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2281",
+     "place": "a crystalline window",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 306,
+     "kind": "surroundings",
+     "words": "a blue-green gem in the black",
+     "occ": [
+      "w27occ162",
+      "w449",
+      "p189occ64",
+      "w1119",
+      "w16364",
+      "w19occ54",
+      "w20occ256",
+      "w2923"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w27occ162",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 638,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n306 | surroundings | a blue-green gem in the black"
+  },
+  {
+   "key": "room",
+   "variants": [
+    {
+     "surface": "the room",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ267"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w8229",
+     "occs": [
+      "w8229"
+     ],
+     "line": 318,
+     "text": "room",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     318,
+     318
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the room",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    318
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 318,
+     "words": "floating orbs of light",
+     "ref": "bureaucratic_debt/the_anchors_forge#w5223",
+     "place": "the room",
+     "verdict": "no"
+    },
+    {
+     "line": 318,
+     "words": "whisper in the geothermal vent’s steam",
+     "ref": "bureaucratic_debt/the_anchors_forge#w1232",
+     "place": "the room",
+     "verdict": "no"
+    },
+    {
+     "line": 318,
+     "words": "sigh in the stone",
+     "ref": "bureaucratic_debt/the_anchors_forge#w9485",
+     "place": "the room",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 318,
+     "kind": "surroundings",
+     "words": "not in the room",
+     "occ": [
+      "w51occ26",
+      "w19occ58",
+      "w20occ267",
+      "w8229"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w51occ26",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 670,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\nf1 | no\nf2 | no\nf3 | no\n318 | surroundings | not in the room"
+  },
+  {
+   "key": "elements",
+   "variants": [
+    {
+     "surface": "the elements",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ268"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w1748",
+     "occs": [
+      "w1748"
+     ],
+     "line": 318,
+     "text": "elements",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     318,
+     318
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "geothermal vent",
+   "variants": [
+    {
+     "surface": "the geothermal vent",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ269"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w14308occ2",
+     "occs": [
+      "w14308occ2",
+      "w13178"
+     ],
+     "line": 318,
+     "text": "geothermal vent",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     318,
+     318
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the geothermal vent",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    318
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 318,
+     "words": "steam",
+     "ref": "bureaucratic_debt/the_anchors_forge#w1553",
+     "place": "the geothermal vent",
+     "verdict": "no"
+    },
+    {
+     "line": 318,
+     "words": "whisper in the geothermal vent’s steam",
+     "ref": "bureaucratic_debt/the_anchors_forge#w1232",
+     "place": "the geothermal vent",
+     "verdict": "yes"
+    },
+    {
+     "line": 318,
+     "words": "chime in the floating orbs of light",
+     "ref": "bureaucratic_debt/the_anchors_forge#w1441",
+     "place": "the geothermal vent",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 318,
+     "kind": "surroundings",
+     "words": "steam",
+     "occ": [
+      "w1553"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w1553",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\n318 | surroundings | steam"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "the stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ270"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 69,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 79,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 125,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 129,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 158,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 318,
+     "text": "stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     69,
+     69
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     318,
+     318
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "floating orbs of light",
+   "variants": [
+    {
+     "surface": "the floating orbs of light",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ271"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w5223",
+     "occs": [
+      "w5223",
+      "w13989",
+      "w38occ100",
+      "w1136occ5"
+     ],
+     "line": 318,
+     "text": "floating orbs of light",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     318,
+     318
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "window",
+   "variants": [
+    {
+     "surface": "the window",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_anchors_forge#w20occ275"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2983",
+     "occs": [
+      "w2983"
+     ],
+     "line": 306,
+     "text": "window",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_anchors_forge#w2983occ2",
+     "occs": [
+      "w2983occ2"
+     ],
+     "line": 322,
+     "text": "window",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     306,
+     306
+    ],
+    [
+     320,
+     324
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the window",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    306,
+    320,
+    322,
+    324
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 322,
+     "words": "cool crystal",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2144",
+     "place": "the window",
+     "verdict": "yes"
+    },
+    {
+     "line": 322,
+     "words": "cool",
+     "ref": "bureaucratic_debt/the_anchors_forge#w2144",
+     "place": "the window",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 306,
+     "kind": "surroundings",
+     "words": "the Earth, a blue-green gem in the black",
+     "occ": [
+      "w20occ255",
+      "w116occ2",
+      "p26occ245",
+      "w27occ162",
+      "w449",
+      "p189occ64",
+      "w1119",
+      "w16364",
+      "w19occ54",
+      "w20occ256",
+      "w2923"
+     ],
+     "ref": "bureaucratic_debt/the_anchors_forge#w20occ255",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 322,
+     "kind": "appearance",
+     "words": "a cool crystal",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 751,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n306 | surroundings | the Earth, a blue-green gem in the black\n322 | appearance | a cool crystal"
+  }
+ ],
+ "counts": {
+  "subjects": 71,
+  "read": 61,
+  "occurrences": 182,
+  "pass1_model": 81,
+  "pass1_text match": 24,
+  "pass1_missing": 77,
+  "usage": {
+   "place": 126,
+   "figurative": 17,
+   "adjective": 3,
+   "other": 7,
+   "unclear": 0,
+   "null": 29
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 73,
+   "no": 99,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 21,
+   "surroundings": 46,
+   "spatial": 0,
+   "former_state": 2,
+   "function": 6,
+   "guardian": 0,
+   "inhabitant": 2,
+   "rule": 1,
+   "alias": 2
+  },
+  "missed_descriptions": 24,
+  "unverified": 74,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 96.6
+ },
+ "seconds_this_run": 97.1
+}

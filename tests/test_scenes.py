@@ -130,5 +130,26 @@ class SceneEmitTests(unittest.TestCase):
         self.assertTrue(any("proposed.char.nobody is not a character record" in e for e in res["errors"]), res)
 
 
+    def test_discovery_packet_is_embedded_only_in_its_own_scene(self):
+        disc = os.path.join(self.tmp, "disc")
+        os.makedirs(disc)
+        json.dump({"scene_id": "scene.codex_yard", "manuscript": [{"line": 3, "text": "x"}]},
+                  open(os.path.join(disc, "scene.codex_yard.discovery.json"), "w"))
+        res = emit_scenes(self.export, "proposed.char.hero", "res://kit", self.out, discovery_dir=disc)
+        self.assertEqual(res["discovery"], ["scene.codex_yard"])
+        yard = json.load(open(os.path.join(self.out, "scenes", "scene.codex_yard.json")))
+        hall = json.load(open(os.path.join(self.out, "scenes", "scene.codex_hall.json")))
+        self.assertEqual(yard["codex"]["discovery"]["manuscript"][0]["line"], 3)
+        self.assertNotIn("discovery", hall["codex"])
+
+    def test_discovery_packet_for_another_scene_writes_nothing(self):
+        disc = os.path.join(self.tmp, "disc")
+        os.makedirs(disc)
+        json.dump({"scene_id": "scene.codex_hall"}, open(os.path.join(disc, "scene.codex_yard.discovery.json"), "w"))
+        res = emit_scenes(self.export, "proposed.char.hero", "res://kit", self.out, discovery_dir=disc)
+        self.assertFalse(res["ok"])
+        self.assertFalse(os.path.exists(self.out))
+
+
 if __name__ == "__main__":
     unittest.main()

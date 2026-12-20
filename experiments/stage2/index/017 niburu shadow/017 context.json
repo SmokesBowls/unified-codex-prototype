@@ -1,0 +1,7522 @@
+{
+ "chapter": "sage_saga/niburu_shadow",
+ "chapter_number": "017",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "4a765731b1ab",
+  "descriptions_sha": "cb9bd466dd14"
+ },
+ "source": {
+  "path": "book_04_sage_saga/017_niburu_shadow.md",
+  "sha256": "55435d9f6b4b5b111f969cf4418935aae20b801aba111d91dc953f6c83e095c7"
+ },
+ "subjects": [
+  {
+   "key": "war-moon",
+   "variants": [
+    {
+     "surface": "the war-moon",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w4695",
+     "occs": [
+      "w4695",
+      "p189occ3",
+      "w269"
+     ],
+     "line": 20,
+     "text": "war-moon",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     11,
+     22
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the war-moon",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    22
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 15,
+     "words": "above Sol-3",
+     "ref": null,
+     "place": "the war-moon",
+     "verdict": "yes"
+    },
+    {
+     "line": 15,
+     "words": "Nibiru",
+     "ref": null,
+     "place": "the war-moon",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 830,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | On the war-moon above\nf1 | yes\nf2 | no"
+  },
+  {
+   "key": "anunnaki war-moon",
+   "variants": [
+    {
+     "surface": "Anunnaki War-Moon",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Anunnaki War-Moon",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "orbit above sol-3",
+   "variants": [
+    {
+     "surface": "Orbit above Sol-3",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Orbit above Sol-3",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "sol-3",
+   "variants": [
+    {
+     "surface": "Sol-3",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w5656"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5656",
+     "occs": [
+      "w5656",
+      "p176occ4",
+      "w3232"
+     ],
+     "line": 71,
+     "text": "Sol-3",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5656occ2",
+     "occs": [
+      "w5656occ2",
+      "p189occ23",
+      "w3232occ2"
+     ],
+     "line": 87,
+     "text": "Sol-3",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5656occ3",
+     "occs": [
+      "w5656occ3",
+      "p189occ30",
+      "w3232occ3"
+     ],
+     "line": 114,
+     "text": "Sol-3",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5656occ4",
+     "occs": [
+      "w5656occ4",
+      "p189occ31",
+      "w3232occ4"
+     ],
+     "line": 116,
+     "text": "Sol-3",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     107,
+     118
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sol-3",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    15,
+    71,
+    87,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    116,
+    118
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 15,
+     "words": "above Sol-3",
+     "ref": null,
+     "place": "Sol-3",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "Third planet",
+     "ref": "sage_saga/niburu_shadow#w5172",
+     "place": "Sol-3",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "predominantly water",
+     "ref": "sage_saga/niburu_shadow#w5658",
+     "place": "Sol-3",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "developing carbon-based biosphere",
+     "ref": "sage_saga/niburu_shadow#w3369occ2",
+     "place": "Sol-3",
+     "verdict": "yes"
+    },
+    {
+     "line": 87,
+     "words": "between Sol-3 and its star",
+     "ref": "sage_saga/niburu_shadow#w22",
+     "place": "Sol-3",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "creating a shadow-zone",
+     "ref": "sage_saga/niburu_shadow#w588",
+     "place": "Sol-3",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "plunge entire continents into perpetual cold",
+     "ref": "sage_saga/niburu_shadow#w1086",
+     "place": "Sol-3",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "grinding, inexorable death by attrition",
+     "ref": "sage_saga/niburu_shadow#w966",
+     "place": "Sol-3",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "primitive world where several refugee clusters have sought refuge",
+     "occ": [
+      "w1973",
+      "w510occ2",
+      "w29occ2",
+      "w1265",
+      "w5657",
+      "w1512",
+      "w243occ3",
+      "w2760",
+      "w5321"
+     ],
+     "ref": "sage_saga/niburu_shadow#w1973",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "appearance",
+     "words": "Third planet, predominantly water, developing carbon-based biosphere",
+     "occ": [
+      "w5172",
+      "w268occ3",
+      "p106occ11",
+      "w5658",
+      "w571",
+      "p106occ12",
+      "w3369occ2",
+      "w5659",
+      "p176occ5",
+      "w1540",
+      "w5660"
+     ],
+     "ref": "sage_saga/niburu_shadow#w5172",
+     "in_pass2": true
+    },
+    {
+     "line": 87,
+     "kind": "surroundings",
+     "words": "between Sol-3 and its star",
+     "occ": [
+      "w22",
+      "w5656occ2",
+      "p189occ23",
+      "w3232occ2",
+      "w24occ5",
+      "w265",
+      "w3013occ3"
+     ],
+     "ref": "sage_saga/niburu_shadow#w22",
+     "in_pass2": true
+    },
+    {
+     "line": 87,
+     "kind": "surroundings",
+     "words": "creating a shadow-zone that would plunge entire continents into perpetual cold",
+     "occ": [
+      "w588",
+      "w27occ8",
+      "w799occ4",
+      "p189occ24",
+      "w1081",
+      "w60occ13",
+      "w704occ6",
+      "w1086",
+      "w381occ3",
+      "w568occ2",
+      "w65occ4",
+      "w4539",
+      "w2268"
+     ],
+     "ref": "sage_saga/niburu_shadow#w588",
+     "in_pass2": true
+    },
+    {
+     "line": 114,
+     "kind": "surroundings",
+     "words": "environmental onset of Nibiru's shadow and perpetual ice age over Sol-3",
+     "occ": [
+      "w3421",
+      "w5700",
+      "w38occ23",
+      "w4120occ7",
+      "p117occ12",
+      "w799occ6",
+      "w24occ9",
+      "w4539occ2",
+      "w1030occ2",
+      "w2859occ2",
+      "w490occ2",
+      "w5656occ3",
+      "p189occ30",
+      "w3232occ3"
+     ],
+     "ref": "sage_saga/niburu_shadow#w3421",
+     "in_pass2": false
+    },
+    {
+     "line": 116,
+     "kind": "surroundings",
+     "words": "Sol-3 Surface - Northern Landmass",
+     "occ": [
+      "w5656occ4",
+      "p189occ31",
+      "w3232occ4",
+      "w5701",
+      "p189occ32",
+      "w4131occ2",
+      "w5702"
+     ],
+     "ref": "sage_saga/niburu_shadow#w5656occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.8,
+    "truncated": false,
+    "prompt_tokens": 1232,
+    "generated_tokens": 161,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n71 | surroundings | primitive world where several refugee clusters have sought refuge\n71 | appearance | Third planet, predominantly water, developing carbon-based biosphere\n87 | surroundings | between Sol-3 and its star\n87 | surroundings | creating a shadow-zone that would plunge entire continents into perpetual cold\n114 | surroundings | environmental onset of Nibiru's shadow and perpetual ice age over Sol-3\n116 | surroundings | Sol-3 Surface - Northern Landmass"
+  },
+  {
+   "key": "quantum foam",
+   "variants": [
+    {
+     "surface": "quantum foam",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": null
+    },
+    {
+     "surface": "the quantum foam",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ86"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w150",
+     "occs": [
+      "w150",
+      "w1013"
+     ],
+     "line": 27,
+     "text": "quantum foam",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w150occ3",
+     "occs": [
+      "w150occ3",
+      "w1013occ2"
+     ],
+     "line": 167,
+     "text": "quantum foam",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w150occ4",
+     "occs": [
+      "w150occ4",
+      "w1013occ3"
+     ],
+     "line": 175,
+     "text": "quantum foam",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     27,
+     27
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     175,
+     175
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nibiru",
+   "variants": [
+    {
+     "surface": "Nibiru",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w4120occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5590",
+     "occs": [
+      "w5590"
+     ],
+     "line": 4,
+     "text": "NIBIRU",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4120",
+     "occs": [
+      "w4120"
+     ],
+     "line": 18,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4120occ2",
+     "occs": [
+      "w4120occ2"
+     ],
+     "line": 79,
+     "text": "Nibiru",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4120occ3",
+     "occs": [
+      "w4120occ3"
+     ],
+     "line": 81,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4120occ4",
+     "occs": [
+      "w4120occ4"
+     ],
+     "line": 83,
+     "text": "Nibiru",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4120occ5",
+     "occs": [
+      "w4120occ5"
+     ],
+     "line": 87,
+     "text": "Nibiru",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4120occ6",
+     "occs": [
+      "w4120occ6"
+     ],
+     "line": 97,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4120occ7",
+     "occs": [
+      "w4120occ7"
+     ],
+     "line": 114,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4120occ8",
+     "occs": [
+      "w4120occ8"
+     ],
+     "line": 124,
+     "text": "Nibiru",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4120occ9",
+     "occs": [
+      "w4120occ9"
+     ],
+     "line": 128,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     5
+    ],
+    [
+     11,
+     18
+    ],
+    [
+     77,
+     81
+    ],
+    [
+     83,
+     83
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     95,
+     99
+    ],
+    [
+     107,
+     114
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Nibiru",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    77,
+    79,
+    81,
+    83,
+    87,
+    95,
+    97,
+    99,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    122,
+    124,
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 122,
+     "words": "A dark world",
+     "ref": "sage_saga/niburu_shadow#w233",
+     "place": "Nibiru",
+     "verdict": "yes"
+    },
+    {
+     "line": 122,
+     "words": "vast beyond comprehension",
+     "ref": "sage_saga/niburu_shadow#w2181",
+     "place": "Nibiru",
+     "verdict": "yes"
+    },
+    {
+     "line": 122,
+     "words": "The shadow it cast wasn't merely the absence of light—it was the presence of cold, engineered and deliberate, designed to persist.",
+     "ref": "sage_saga/niburu_shadow#w10occ20",
+     "place": "Nibiru",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 15,
+     "kind": "function",
+     "words": "Anunnaki leadership notes that 73% of the Igigi successfully scattered across quantum foam; Queen Eduhauana orders Nibiru moved into permanent eclipse positioning to trigger planetary ice-age protocols as punishment for indigenous resistance and refugee survival",
+     "occ": [],
+     "ref": null,
+     "in_pass2": false
+    },
+    {
+     "line": 18,
+     "kind": "function",
+     "words": "Anunnaki orbital command session authorizing the Nibiru eclipse and planetary ice-age protocols",
+     "occ": [
+      "w2976",
+      "w2977",
+      "w892",
+      "w5562",
+      "w5593",
+      "w20",
+      "w4120",
+      "w5594",
+      "w24",
+      "w103",
+      "w1030",
+      "p189occ2",
+      "w2859",
+      "w3057"
+     ],
+     "ref": "sage_saga/niburu_shadow#w2976",
+     "in_pass2": false
+    },
+    {
+     "line": 77,
+     "kind": "surroundings",
+     "words": "War-Sage Marduk's ancient mind accessed deep strategic archives, reviewing millennia of punishment precedents. \"Environmental manipulation would be... elegant. The planet's climate systems operate on delicate equilibrium models. Disruption would create cascading ecosystem failures without requiring direct military intervention.",
+     "occ": [
+      "w5613occ3",
+      "p189occ19",
+      "w5627occ2",
+      "w305occ4",
+      "p117occ6",
+      "w821occ2",
+      "w1750occ2",
+      "w5669",
+      "w494",
+      "w3068occ2",
+      "w303",
+      "p26occ19",
+      "w5432",
+      "w491occ2",
+      "w38occ15",
+      "w5651occ3",
+      "w5670",
+      "p7occ37",
+      "p102occ29",
+      "w5671",
+      "w904occ2",
+      "w704occ4",
+      "w368occ5",
+      "p123occ52",
+      "p123occ53",
+      "p123occ54",
+      "w3177",
+      "p123occ55",
+      "w10occ12",
+      "w268occ4",
+      "p117occ7",
+      "w5672",
+      "w2649occ3",
+      "w4294",
+      "w605occ2",
+      "w384",
+      "w5673",
+      "w5674",
+      "p123occ56",
+      "w5675",
+      "w704occ5",
+      "w708",
+      "w5676",
+      "w5668occ2",
+      "w2622",
+      "w356",
+      "w971",
+      "w647",
+      "w3049",
+      "w944",
+      "p123occ57"
+     ],
+     "ref": "sage_saga/niburu_shadow#w5613occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 95,
+     "kind": "surroundings",
+     "words": "The chamber's crystalline walls pulsed with approval as the assembled war-lords savored the elegant cruelty of the punishment. This was Anunnaki artistry—not mere destruction, but sophisticated torture designed to echo across generations, to serve as an eternal reminder that resistance brought only suffering.",
+     "occ": [
+      "w10occ18",
+      "w2662occ5",
+      "p117occ11",
+      "w36occ2",
+      "w1114",
+      "w2167",
+      "w88occ12",
+      "w4364",
+      "w52occ3",
+      "w20occ41",
+      "w1549occ3",
+      "w4695occ4",
+      "p189occ26",
+      "w5607occ3",
+      "w5695",
+      "w20occ42",
+      "w3177occ2",
+      "w2342",
+      "w38occ22",
+      "w20occ43",
+      "w5651occ5",
+      "p7occ49",
+      "w1999",
+      "w69occ6",
+      "w2976occ5",
+      "w5696",
+      "p9occ6",
+      "w51occ7",
+      "w813occ3",
+      "w553occ2",
+      "p26occ28",
+      "w55occ5",
+      "w983",
+      "w5159",
+      "w754occ4",
+      "w71occ13",
+      "w3708",
+      "w84occ5",
+      "w2701",
+      "p26occ29",
+      "w71occ14",
+      "w282",
+      "w52occ4",
+      "w1138occ2",
+      "w49",
+      "w5697",
+      "w60occ14",
+      "w1246occ3",
+      "w1695",
+      "w507occ3",
+      "w3645",
+      "p7occ50"
+     ],
+     "ref": "sage_saga/niburu_shadow#w10occ18",
+     "in_pass2": false
+    },
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "Across the void, the dark planet began its journey toward the small blue world where scattered Igigi refugees huddled in primitive shelters, still believing they had chosen freedom.",
+     "occ": [
+      "w3113",
+      "w20occ44",
+      "w1123occ2",
+      "p26occ30",
+      "w20occ45",
+      "w1698occ2",
+      "w268occ6",
+      "w577",
+      "w265occ2",
+      "w2275",
+      "w174occ2",
+      "w20occ46",
+      "w1634",
+      "w449occ2",
+      "w510occ5",
+      "w29occ3",
+      "w783occ2",
+      "w3093occ4",
+      "w5349occ3",
+      "w1719",
+      "w19occ8",
+      "w1973occ3",
+      "w5666occ2",
+      "p26occ31",
+      "w428",
+      "w4577",
+      "w139occ5",
+      "w98occ6",
+      "w918",
+      "w3413occ2",
+      "p7occ52"
+     ],
+     "ref": "sage_saga/niburu_shadow#w3113",
+     "in_pass2": false
+    },
+    {
+     "line": 108,
+     "kind": "surroundings",
+     "words": "Sol-3 Surface (Northern Landmass)",
+     "occ": [],
+     "ref": null,
+     "in_pass2": false
+    },
+    {
+     "line": 110,
+     "kind": "surroundings",
+     "words": "Zephyr, scattered Igigi refugees, indigenous surface populations",
+     "occ": [],
+     "ref": null,
+     "in_pass2": false
+    },
+    {
+     "line": 111,
+     "kind": "surroundings",
+     "words": "Zephyr emerges from his shelter on Sol-3 to witness Nibiru sliding between Sol-3 and its star, casting an engineered perpetual shadow that plunges the planet into grinding cold and disrupts surface populations and refugee survival.",
+     "occ": [],
+     "ref": null,
+     "in_pass2": false
+    },
+    {
+     "line": 112,
+     "kind": "surroundings",
+     "words": "Immediately follows the Anunnaki orbital deployment in scene 017.1",
+     "occ": [],
+     "ref": null,
+     "in_pass2": false
+    },
+    {
+     "line": 113,
+     "kind": "surroundings",
+     "words": "cutscene",
+     "occ": [
+      "w2827occ3"
+     ],
+     "ref": "sage_saga/niburu_shadow#w2827occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 114,
+     "kind": "surroundings",
+     "words": "The visual and environmental onset of Nibiru's shadow and perpetual ice age over Sol-3.",
+     "occ": [
+      "w10occ19",
+      "w5699",
+      "w24occ8",
+      "w3421",
+      "w5700",
+      "w38occ23",
+      "w4120occ7",
+      "p117occ12",
+      "w799occ6",
+      "w24occ9",
+      "w4539occ2",
+      "w1030occ2",
+      "w2859occ2",
+      "w490occ2",
+      "w5656occ3",
+      "p189occ30",
+      "w3232occ3",
+      "p7occ53"
+     ],
+     "ref": "sage_saga/niburu_shadow#w10occ19",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "appearance",
+     "words": "A dark world, vast beyond comprehension, sliding between the local star and the planet surface like a predator moving to devour its prey. The shadow it cast wasn't merely the absence of light—it was the presence of cold, engineered and deliberate, designed to persist.",
+     "occ": [
+      "w233",
+      "w1698occ3",
+      "w510occ6",
+      "p26occ36",
+      "w2181",
+      "w378occ4",
+      "w2935",
+      "p26occ37",
+      "w5683occ2",
+      "w22occ2",
+      "w20occ57",
+      "w5624occ4",
+      "w3013occ4",
+      "w24occ11",
+      "w20occ58",
+      "w268occ7",
+      "w398",
+      "w32",
+      "w27occ11",
+      "w5709",
+      "w789",
+      "w71occ15",
+      "w5710",
+      "w265occ3",
+      "w4977",
+      "p7occ59",
+      "w10occ20",
+      "w799occ7",
+      "w281occ4",
+      "w5711",
+      "w69occ7",
+      "p395occ3",
+      "w742occ2",
+      "w20occ59",
+      "w1703",
+      "w38occ26",
+      "w1136occ3",
+      "p9occ8",
+      "w281occ5",
+      "w69occ8",
+      "w20occ60",
+      "w863occ2",
+      "w38occ27",
+      "w2268occ3",
+      "p26occ38",
+      "w4421",
+      "w24occ12",
+      "w1852",
+      "p26occ39",
+      "w754occ5",
+      "w71occ16",
+      "w5085",
+      "p7occ60"
+     ],
+     "ref": "sage_saga/niburu_shadow#w233",
+     "in_pass2": true
+    },
+    {
+     "line": 128,
+     "kind": "surroundings",
+     "words": "The indigenous populations—primitive bipedal mammals with crude stone-age technologies—were already beginning to suffer. Their agricultural systems, barely above subsistence level, started failing as crops froze in fields that had never known winter. Their settlements, designed for temperate climates, offered no protection against the grinding cold that Nibiru's shadow brought.",
+     "occ": [
+      "w10occ22",
+      "w3065occ4",
+      "w3066occ3",
+      "p9occ9",
+      "w1973occ5",
+      "w1469",
+      "w5715",
+      "w88occ14",
+      "w614occ2",
+      "w340",
+      "p189occ35",
+      "w2859occ3",
+      "w5567",
+      "p9occ10",
+      "w365occ4",
+      "w858occ2",
+      "w859",
+      "w71occ18",
+      "w5177",
+      "p7occ65",
+      "w293occ2",
+      "w5716",
+      "w2649occ4",
+      "p26occ44",
+      "w1249",
+      "w1213occ2",
+      "w5717",
+      "w399",
+      "p26occ45",
+      "w2466",
+      "w4900",
+      "w52occ5",
+      "w5718",
+      "w1864",
+      "w19occ11",
+      "w3303",
+      "w60occ16",
+      "w98occ10",
+      "w1129",
+      "w2772",
+      "w5333occ4",
+      "p7occ66",
+      "w293occ3",
+      "w4662",
+      "p26occ46",
+      "w754occ6",
+      "w324occ6",
+      "w5719",
+      "w5720",
+      "p26occ47",
+      "w2255",
+      "w828",
+      "w1747",
+      "w197occ3",
+      "w20occ67",
+      "w966occ2",
+      "w2268occ4",
+      "w60occ17",
+      "w4120occ9",
+      "p117occ13",
+      "w799occ8",
+      "w1695occ3",
+      "p7occ67"
+     ],
+     "ref": "sage_saga/niburu_shadow#w10occ22",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "Anunnaki orbital command session",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 14,
+     "kind": "function",
+     "words": "Anunnaki orbital command session authorizing the Nibiru eclipse and planetary ice-age protocols",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 79,
+     "kind": "place",
+     "words": "Nibiru,\" Enlil commanded.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 81,
+     "kind": "place",
+     "words": "Nibiru—the shadow-world, the planet-killer, the manifestation of Anunnaki technological supremacy. Not merely a weapon, but a controlled celestial body designed for exactly this kind of systematic punishment.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "Orbital insertion parameters?\" Tiamat inquired, her serpentine form already interfacing with Nibiru's navigation consciousness.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 87,
+     "kind": "place",
+     "words": "The tactical display reconfigured, showing Nibiru's projected orbital path—a massive dark world sliding between Sol-3 and its star, creating a shadow-zone that would plunge entire continents into perpetual cold. The calculations were beautiful in their precision: not enough to kill immediately, but enough to create a grinding, inexorable death by attrition.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 97,
+     "kind": "place",
+     "words": "Initiate Nibiru displacement protocols,\" Enlil commanded. \"Full shadow-positioning. Duration... indefinite.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 124,
+     "kind": "place",
+     "words": "Nibiru,\" he whispered, the word carrying the weight of species-death in its ancient syllables.",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 18.0,
+    "truncated": false,
+    "prompt_tokens": 1840,
+    "generated_tokens": 850,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\nf1 | yes\nf2 | yes\nf3 | yes\n12 | surroundings | Anunnaki orbital command session\n14 | function | Anunnaki orbital command session authorizing the Nibiru eclipse and planetary ice-age protocols\n15 | function | Anunnaki leadership notes that 73% of the Igigi successfully scattered across quantum foam; Queen Eduhauana orders Nibiru moved into permanent eclipse positioning to trigger planetary ice-age protocols as punishment for indigenous resistance and refugee survival\n18 | function | Anunnaki orbital command session authorizing the Nibiru eclipse and planetary ice-age protocols\n77 | surroundings | War-Sage Marduk's ancient mind accessed deep strategic archives, reviewing millennia of punishment precedents. \"Environmental manipulation would be... elegant. The planet's climate systems operate on delicate equilibrium models. Disruption would create cascading ecosystem failures without requiring direct military intervention.\"\n79 | place | \"Nibiru,\" Enlil commanded.\n81 | place | Nibiru—the shadow-world, the planet-killer, the manifestation of Anunnaki technological supremacy. Not merely a weapon, but a controlled celestial body designed for exactly this kind of systematic punishment.\n83 | place | \"Orbital insertion parameters?\" Tiamat inquired, her serpentine form already interfacing with Nibiru's navigation consciousness.\n87 | place | The tactical display reconfigured, showing Nibiru's projected orbital path—a massive dark world sliding between Sol-3 and its star, creating a shadow-zone that would plunge entire continents into perpetual cold. The calculations were beautiful in their precision: not enough to kill immediately, but enough to create a grinding, inexorable death by attrition.\n95 | surroundings | The chamber's crystalline walls pulsed with approval as the assembled war-lords savored the elegant cruelty of the punishment. This was Anunnaki artistry—not mere destruction, but sophisticated torture designed to echo across generations, to serve as an eternal reminder that resistance brought only suffering.\n97 | place | \"Initiate Nibiru displacement protocols,\" Enlil commanded. \"Full shadow-positioning. Duration... indefinite.\"\n99 | surroundings | Across the void, the dark planet began its journey toward the small blue world where scattered Igigi refugees huddled in primitive shelters, still believing they had chosen freedom.\n108 | surroundings | Sol-3 Surface (Northern Landmass)\n110 | surroundings | Zephyr, scattered Igigi refugees, indigenous surface populations\n111 | surroundings | Zephyr emerges from his shelter on Sol-3 to witness Nibiru sliding between Sol-3 and its star, casting an engineered perpetual shadow that plunges the planet into grinding cold and disrupts surface populations and refugee survival.\n112 | surroundings | Immediately follows the Anunnaki orbital deployment in scene 017.1\n113 | surroundings | cutscene\n114 | surroundings | The visual and environmental onset of Nibiru's shadow and perpetual ice age over Sol-3.\n122 | appearance | A dark world, vast beyond comprehension, sliding between the local star and the planet surface like a predator moving to devour its prey. The shadow it cast wasn't merely the absence of light—it was the presence of cold, engineered and deliberate, designed to persist.\n124 | place | \"Nibiru,\" he whispered, the word carrying the weight of species-death in its ancient syllables.\n128 | surroundings | The indigenous populations—primitive bipedal mammals with crude stone-age technologies—were already beginning to suffer. Their agricultural systems, barely above subsistence level, started failing as crops froze in fields that had never known winter. Their settlements, designed for temperate climates, offered no protection against the grinding cold that Nibiru's shadow brought."
+  },
+  {
+   "key": "ice",
+   "variants": [
+    {
+     "surface": "ice",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w1030occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1030",
+     "occs": [
+      "w1030"
+     ],
+     "line": 18,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1030occ2",
+     "occs": [
+      "w1030occ2"
+     ],
+     "line": 114,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1030occ3",
+     "occs": [
+      "w1030occ3"
+     ],
+     "line": 136,
+     "text": "ice",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1030occ4",
+     "occs": [
+      "w1030occ4"
+     ],
+     "line": 157,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1030occ5",
+     "occs": [
+      "w1030occ5"
+     ],
+     "line": 173,
+     "text": "ice",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1030occ6",
+     "occs": [
+      "w1030occ6"
+     ],
+     "line": 199,
+     "text": "ice",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     11,
+     18
+    ],
+    [
+     107,
+     114
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     157,
+     157
+    ],
+    [
+     173,
+     173
+    ],
+    [
+     199,
+     199
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ4"
+    },
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w10occ18"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 25,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 37,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 56,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 69,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 95,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     25,
+     25
+    ],
+    [
+     37,
+     37
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     95,
+     95
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    25,
+    37,
+    56,
+    69,
+    95
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 25,
+     "words": "the chamber",
+     "ref": "sage_saga/niburu_shadow#w20occ4",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 25,
+     "words": "Lord Commander Enlil's presence dominated the chamber",
+     "ref": "sage_saga/niburu_shadow#w5601",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 25,
+     "words": "his form a writhing mass of bio-mechanical perfection",
+     "ref": "sage_saga/niburu_shadow#w136",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 25,
+     "words": "neural interfaces crackling with the harvested consciousness of a thousand extinct species",
+     "ref": "sage_saga/niburu_shadow#w1037",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "crystalline walls",
+     "ref": "sage_saga/niburu_shadow#w36occ2",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 95,
+     "words": "The chamber",
+     "ref": "sage_saga/niburu_shadow#w10occ18",
+     "place": "The chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 25,
+     "kind": "surroundings",
+     "words": "Lord Commander Enlil's presence dominated the chamber",
+     "occ": [
+      "w5601",
+      "w5602",
+      "w3150",
+      "p117",
+      "w863",
+      "w2585",
+      "w20occ4",
+      "w2662"
+     ],
+     "ref": "sage_saga/niburu_shadow#w5601",
+     "in_pass2": true
+    },
+    {
+     "line": 37,
+     "kind": "surroundings",
+     "words": "The tactical display materialized in the chamber's center",
+     "occ": [
+      "w10occ6",
+      "w2992occ2",
+      "w5595occ2",
+      "w5583",
+      "w19",
+      "w20occ8",
+      "w2662occ2",
+      "p117occ3",
+      "w2070"
+     ],
+     "ref": "sage_saga/niburu_shadow#w10occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 56,
+     "kind": "surroundings",
+     "words": "her towering form casting shadows that moved independently in the chamber's ethereal light",
+     "occ": [
+      "w109occ3",
+      "w2174",
+      "w25occ5",
+      "w798",
+      "w2068",
+      "w60occ8",
+      "w457",
+      "w5643",
+      "w19occ3",
+      "w20occ16",
+      "w2662occ3",
+      "p117occ4",
+      "w191",
+      "w1136occ2"
+     ],
+     "ref": "sage_saga/niburu_shadow#w109occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 69,
+     "kind": "surroundings",
+     "words": "The chamber fell silent",
+     "occ": [
+      "w10occ8",
+      "w2662occ4",
+      "w584",
+      "w2944"
+     ],
+     "ref": "sage_saga/niburu_shadow#w10occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 95,
+     "kind": "appearance",
+     "words": "The chamber's crystalline walls pulsed with approval",
+     "occ": [
+      "w10occ18",
+      "w2662occ5",
+      "p117occ11",
+      "w36occ2",
+      "w1114",
+      "w2167",
+      "w88occ12",
+      "w4364"
+     ],
+     "ref": "sage_saga/niburu_shadow#w10occ18",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 1104,
+    "generated_tokens": 134,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | yes\n25 | surroundings | Lord Commander Enlil's presence dominated the chamber\n37 | surroundings | The tactical display materialized in the chamber's center\n56 | surroundings | her towering form casting shadows that moved independently in the chamber's ethereal light\n69 | surroundings | The chamber fell silent\n95 | appearance | The chamber's crystalline walls pulsed with approval"
+  },
+  {
+   "key": "igigi",
+   "variants": [
+    {
+     "surface": "The Igigi",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w10occ23"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w3093",
+     "occs": [
+      "w3093"
+     ],
+     "line": 27,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w3093occ2",
+     "occs": [
+      "w3093occ2"
+     ],
+     "line": 37,
+     "text": "Igigi",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w3093occ3",
+     "occs": [
+      "w3093occ3"
+     ],
+     "line": 62,
+     "text": "Igigi",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w3093occ4",
+     "occs": [
+      "w3093occ4"
+     ],
+     "line": 99,
+     "text": "Igigi",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w3093occ5",
+     "occs": [
+      "w3093occ5"
+     ],
+     "line": 120,
+     "text": "Igigi",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w3093occ6",
+     "occs": [
+      "w3093occ6"
+     ],
+     "line": 130,
+     "text": "Igigi",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w3093occ7",
+     "occs": [
+      "w3093occ7"
+     ],
+     "line": 159,
+     "text": "Igigi",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w3093occ8",
+     "occs": [
+      "w3093occ8"
+     ],
+     "line": 181,
+     "text": "Igigi",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w3093occ9",
+     "occs": [
+      "w3093occ9"
+     ],
+     "line": 187,
+     "text": "Igigi",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     27,
+     27
+    ],
+    [
+     37,
+     37
+    ],
+    [
+     60,
+     64
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     157,
+     161
+    ],
+    [
+     181,
+     181
+    ],
+    [
+     187,
+     187
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "pillar of pure energy",
+   "variants": [
+    {
+     "surface": "a pillar of pure energy",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w27occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w2559",
+     "occs": [
+      "w2559",
+      "w38occ5",
+      "w39",
+      "w375"
+     ],
+     "line": 33,
+     "text": "pillar of pure energy",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     33,
+     33
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a pillar of pure energy",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    33
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 33,
+     "words": "pillar of pure energy",
+     "ref": "sage_saga/niburu_shadow#w2559",
+     "place": "a pillar of pure energy",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 33,
+     "kind": "surroundings",
+     "words": "a pillar of pure energy",
+     "occ": [
+      "w27occ3",
+      "w2559",
+      "w38occ5",
+      "w39",
+      "w375"
+     ],
+     "ref": "sage_saga/niburu_shadow#w27occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 661,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n33 | surroundings | a pillar of pure energy"
+  },
+  {
+   "key": "chamber's center",
+   "variants": [
+    {
+     "surface": "the chamber's center",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w2662occ2",
+     "occs": [
+      "w2662occ2",
+      "p117occ3",
+      "w2070"
+     ],
+     "line": 37,
+     "text": "chamber's center",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     37,
+     37
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber's center",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    37
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 37,
+     "words": "The tactical display materialized in the chamber's center",
+     "ref": "sage_saga/niburu_shadow#w10occ6",
+     "place": "the chamber's center",
+     "verdict": "yes"
+    },
+    {
+     "line": 37,
+     "words": "a three-dimensional map",
+     "ref": "sage_saga/niburu_shadow#w27occ4",
+     "place": "the chamber's center",
+     "verdict": "yes"
+    },
+    {
+     "line": 37,
+     "words": "showing the scattered Igigi refugees as tiny points of light",
+     "ref": "sage_saga/niburu_shadow#w1633",
+     "place": "the chamber's center",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 37,
+     "kind": "appearance",
+     "words": "a three-dimensional map of local space",
+     "occ": [
+      "w27occ4",
+      "w696occ2",
+      "p189occ12",
+      "w95",
+      "w4589",
+      "w38occ8",
+      "w5624",
+      "w190"
+     ],
+     "ref": "sage_saga/niburu_shadow#w27occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 37,
+     "kind": "surroundings",
+     "words": "showing the scattered Igigi refugees as tiny points of light",
+     "occ": [
+      "w1633",
+      "w20occ9",
+      "w783",
+      "w3093occ2",
+      "w5349",
+      "w52",
+      "w1294",
+      "w950",
+      "w38occ9",
+      "w1136"
+     ],
+     "ref": "sage_saga/niburu_shadow#w1633",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 700,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n37 | appearance | a three-dimensional map of local space\n37 | surroundings | showing the scattered Igigi refugees as tiny points of light"
+  },
+  {
+   "key": "local space",
+   "variants": [
+    {
+     "surface": "local space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5624"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5624",
+     "occs": [
+      "w5624",
+      "w190"
+     ],
+     "line": 37,
+     "text": "local space",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5624occ3",
+     "occs": [
+      "w5624occ3",
+      "w190occ2"
+     ],
+     "line": 118,
+     "text": "local space",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     37,
+     37
+    ],
+    [
+     118,
+     118
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "local space",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    37,
+    118
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 37,
+     "words": "scattered Igigi refugees as tiny points of light",
+     "ref": "sage_saga/niburu_shadow#w783",
+     "place": "local space",
+     "verdict": "no"
+    },
+    {
+     "line": 37,
+     "words": "galactic periphery",
+     "ref": "sage_saga/niburu_shadow#w3018occ2",
+     "place": "local space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 37,
+     "kind": "appearance",
+     "words": "a three-dimensional map of local space",
+     "occ": [
+      "w27occ4",
+      "w696occ2",
+      "p189occ12",
+      "w95",
+      "w4589",
+      "w38occ8",
+      "w5624",
+      "w190"
+     ],
+     "ref": "sage_saga/niburu_shadow#w27occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 37,
+     "kind": "surroundings",
+     "words": "the chamber's center",
+     "occ": [
+      "w20occ8",
+      "w2662occ2",
+      "p117occ3",
+      "w2070"
+     ],
+     "ref": "sage_saga/niburu_shadow#w20occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 118,
+     "kind": "surroundings",
+     "words": "the crude shelter he'd constructed from indigenous materials",
+     "occ": [
+      "w20occ50",
+      "w614",
+      "w1734",
+      "w161occ4",
+      "p1772occ2",
+      "w3699",
+      "w63occ3",
+      "w3065occ2",
+      "w3174"
+     ],
+     "ref": "sage_saga/niburu_shadow#w20occ50",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 790,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | no\nf2 | no\n37 | appearance | a three-dimensional map of local space\n37 | surroundings | the chamber's center\n118 | surroundings | the crude shelter he'd constructed from indigenous materials"
+  },
+  {
+   "key": "scattered igigi refugees",
+   "variants": [
+    {
+     "surface": "scattered Igigi refugees",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w783occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w783",
+     "occs": [
+      "w783",
+      "w3093occ2",
+      "w5349"
+     ],
+     "line": 37,
+     "text": "scattered Igigi refugees",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w783occ2",
+     "occs": [
+      "w783occ2",
+      "w3093occ4",
+      "w5349occ3"
+     ],
+     "line": 99,
+     "text": "scattered Igigi refugees",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     37,
+     37
+    ],
+    [
+     99,
+     99
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "planet",
+   "variants": [
+    {
+     "surface": "the planet",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ14"
+    },
+    {
+     "surface": "The planet",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w10occ12"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w268",
+     "occs": [
+      "w268"
+     ],
+     "line": 35,
+     "text": "planet",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w268occ2",
+     "occs": [
+      "w268occ2"
+     ],
+     "line": 46,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w268occ3",
+     "occs": [
+      "w268occ3"
+     ],
+     "line": 71,
+     "text": "planet",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w268occ4",
+     "occs": [
+      "w268occ4"
+     ],
+     "line": 77,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w268occ5",
+     "occs": [
+      "w268occ5"
+     ],
+     "line": 81,
+     "text": "planet",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w268occ6",
+     "occs": [
+      "w268occ6"
+     ],
+     "line": 99,
+     "text": "planet",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w268occ7",
+     "occs": [
+      "w268occ7"
+     ],
+     "line": 122,
+     "text": "planet",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     35,
+     35
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     77,
+     77
+    ],
+    [
+     81,
+     81
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the planet",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "The planet",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    35,
+    46,
+    71,
+    77,
+    81,
+    99,
+    122
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 77,
+     "words": "climate systems operate on delicate equilibrium models",
+     "ref": "sage_saga/niburu_shadow#w5672",
+     "place": "The planet",
+     "verdict": "no"
+    },
+    {
+     "line": 77,
+     "words": "cascading ecosystem failures",
+     "ref": "sage_saga/niburu_shadow#w5676",
+     "place": "The planet",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 1203,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | no\nf2 | no"
+  },
+  {
+   "key": "south",
+   "variants": [
+    {
+     "surface": "the South",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w20occ26"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5644",
+     "occs": [
+      "w5644"
+     ],
+     "line": 56,
+     "text": "South",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5644occ2",
+     "occs": [
+      "w5644occ2"
+     ],
+     "line": 60,
+     "text": "South",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5644occ3",
+     "occs": [
+      "w5644occ3"
+     ],
+     "line": 64,
+     "text": "South",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     56
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the South",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    56,
+    60,
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 779,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\nf1 | no\nf2 | no\nf3 | no"
+  },
+  {
+   "key": "blue-green world",
+   "variants": [
+    {
+     "surface": "the blue-green world",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ21"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w449",
+     "occs": [
+      "w449",
+      "p189occ17",
+      "w1119occ2",
+      "w510"
+     ],
+     "line": 58,
+     "text": "blue-green world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the blue-green world",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "blue-green world",
+     "ref": "sage_saga/niburu_shadow#w449",
+     "place": "the blue-green world",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "suspended in the void below",
+     "ref": "sage_saga/niburu_shadow#w2491",
+     "place": "the blue-green world",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "hang suspended in the void below",
+     "occ": [
+      "w2490",
+      "w2491",
+      "w19occ4",
+      "w20occ22",
+      "w1123",
+      "w416"
+     ],
+     "ref": "sage_saga/niburu_shadow#w2490",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 618,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n58 | surroundings | hang suspended in the void below"
+  },
+  {
+   "key": "void",
+   "variants": [
+    {
+     "surface": "the void",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ22"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1123",
+     "occs": [
+      "w1123"
+     ],
+     "line": 58,
+     "text": "void",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1123occ2",
+     "occs": [
+      "w1123occ2"
+     ],
+     "line": 99,
+     "text": "void",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1123occ3",
+     "occs": [
+      "w1123occ3"
+     ],
+     "line": 126,
+     "text": "void",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the void",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58,
+    99,
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "blue-green world hang suspended in the void below",
+     "ref": "sage_saga/niburu_shadow#w449",
+     "place": "the void",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "Across the void",
+     "ref": "sage_saga/niburu_shadow#w3113",
+     "place": "the void",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "toward the small blue world",
+     "ref": "sage_saga/niburu_shadow#w174occ2",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "where scattered Igigi refugees huddled",
+     "ref": "sage_saga/niburu_shadow#w29occ3",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 126,
+     "words": "Across the continents",
+     "ref": "sage_saga/niburu_shadow#w3113occ2",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 126,
+     "words": "across the void",
+     "ref": "sage_saga/niburu_shadow#w84occ6",
+     "place": "the void",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "blue-green world hang suspended in the void below",
+     "occ": [
+      "w449",
+      "p189occ17",
+      "w1119occ2",
+      "w510",
+      "w2490",
+      "w2491",
+      "w19occ4",
+      "w20occ22",
+      "w1123",
+      "w416"
+     ],
+     "ref": "sage_saga/niburu_shadow#w449",
+     "in_pass2": true
+    },
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "Across the void",
+     "occ": [
+      "w3113",
+      "w20occ44",
+      "w1123occ2"
+     ],
+     "ref": "sage_saga/niburu_shadow#w3113",
+     "in_pass2": true
+    },
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "toward the small blue world",
+     "occ": [
+      "w174occ2",
+      "w20occ46",
+      "w1634",
+      "w449occ2",
+      "w510occ5"
+     ],
+     "ref": "sage_saga/niburu_shadow#w174occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "where scattered Igigi refugees huddled",
+     "occ": [
+      "w29occ3",
+      "w783occ2",
+      "w3093occ4",
+      "w5349occ3",
+      "w1719"
+     ],
+     "ref": "sage_saga/niburu_shadow#w29occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 126,
+     "kind": "surroundings",
+     "words": "Across the continents",
+     "occ": [
+      "w3113occ2",
+      "w20occ63",
+      "w568occ3"
+     ],
+     "ref": "sage_saga/niburu_shadow#w3113occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 126,
+     "kind": "surroundings",
+     "words": "across the void",
+     "occ": [
+      "w84occ6",
+      "w20occ66",
+      "w1123occ3"
+     ],
+     "ref": "sage_saga/niburu_shadow#w84occ6",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 831,
+    "generated_tokens": 113,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | yes\n58 | surroundings | blue-green world hang suspended in the void below\n99 | surroundings | Across the void\n99 | surroundings | toward the small blue world\n99 | surroundings | where scattered Igigi refugees huddled\n126 | surroundings | Across the continents\n126 | surroundings | across the void"
+  },
+  {
+   "key": "sun",
+   "variants": [
+    {
+     "surface": "the sun",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ24"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w797",
+     "occs": [
+      "w797"
+     ],
+     "line": 60,
+     "text": "sun",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     60,
+     60
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the sun",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    60
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 60,
+     "words": "Block the sun",
+     "ref": "sage_saga/niburu_shadow#w5646",
+     "place": "the sun",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 60,
+     "kind": "other",
+     "words": "Block the sun",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 613,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n60 | other | Block the sun"
+  },
+  {
+   "key": "north",
+   "variants": [
+    {
+     "surface": "the North",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w20occ27"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5647",
+     "occs": [
+      "w5647"
+     ],
+     "line": 60,
+     "text": "North",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5647occ2",
+     "occs": [
+      "w5647occ2"
+     ],
+     "line": 64,
+     "text": "North",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     60,
+     60
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the North",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    60,
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 64,
+     "words": "winter",
+     "ref": "sage_saga/niburu_shadow#w5333",
+     "place": "the North",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 60,
+     "kind": "place",
+     "words": "North and South",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 64,
+     "kind": "place",
+     "words": "the North",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 691,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n60 | place | North and South\n64 | place | the North"
+  },
+  {
+   "key": "winter",
+   "variants": [
+    {
+     "surface": "winter",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5333occ5"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5333",
+     "occs": [
+      "w5333"
+     ],
+     "line": 64,
+     "text": "winter",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5333occ2",
+     "occs": [
+      "w5333occ2"
+     ],
+     "line": 85,
+     "text": "winter",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5333occ3",
+     "occs": [
+      "w5333occ3"
+     ],
+     "line": 126,
+     "text": "winter",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5333occ4",
+     "occs": [
+      "w5333occ4"
+     ],
+     "line": 128,
+     "text": "winter",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5333occ5",
+     "occs": [
+      "w5333occ5"
+     ],
+     "line": 185,
+     "text": "winter",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5333occ6",
+     "occs": [
+      "w5333occ6"
+     ],
+     "line": 199,
+     "text": "winter",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     64,
+     64
+    ],
+    [
+     85,
+     85
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     185,
+     185
+    ],
+    [
+     199,
+     199
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "winter",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    64,
+    85,
+    126,
+    128,
+    185,
+    199
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1115,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative"
+  },
+  {
+   "key": "indigenous populations",
+   "variants": [
+    {
+     "surface": "The indigenous populations",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w10occ22"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w3065",
+     "occs": [
+      "w3065",
+      "w3066"
+     ],
+     "line": 75,
+     "text": "indigenous populations",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w3065occ4",
+     "occs": [
+      "w3065occ4",
+      "w3066occ3"
+     ],
+     "line": 128,
+     "text": "indigenous populations",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     75,
+     75
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "primitive shelters",
+   "variants": [
+    {
+     "surface": "primitive shelters",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w1973occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1973occ2",
+     "occs": [
+      "w1973occ2",
+      "w5666"
+     ],
+     "line": 75,
+     "text": "primitive shelters",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1973occ3",
+     "occs": [
+      "w1973occ3",
+      "w5666occ2"
+     ],
+     "line": 99,
+     "text": "primitive shelters",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     75,
+     75
+    ],
+    [
+     99,
+     99
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "primitive shelters",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    75,
+    99
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 99,
+     "words": "primitive shelters",
+     "ref": "sage_saga/niburu_shadow#w1973occ3",
+     "place": "primitive shelters",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 75,
+     "kind": "surroundings",
+     "words": "northern landmasses",
+     "occ": [
+      "w958",
+      "w421"
+     ],
+     "ref": "sage_saga/niburu_shadow#w958",
+     "in_pass2": false
+    },
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "small blue world",
+     "occ": [
+      "w1634",
+      "w449occ2",
+      "w510occ5"
+     ],
+     "ref": "sage_saga/niburu_shadow#w1634",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 711,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n75 | surroundings | northern landmasses\n99 | surroundings | small blue world"
+  },
+  {
+   "key": "northern landmasses",
+   "variants": [
+    {
+     "surface": "the northern landmasses",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ33"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w958",
+     "occs": [
+      "w958",
+      "w421"
+     ],
+     "line": 75,
+     "text": "northern landmasses",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     75,
+     75
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the northern landmasses",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    75
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 75,
+     "kind": "surroundings",
+     "words": "primitive shelters",
+     "occ": [
+      "w1973occ2",
+      "w5666"
+     ],
+     "ref": "sage_saga/niburu_shadow#w1973occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 634,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n75 | surroundings | primitive shelters"
+  },
+  {
+   "key": "ecosystem",
+   "variants": [
+    {
+     "surface": "ecosystem",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5668occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5668",
+     "occs": [
+      "w5668"
+     ],
+     "line": 75,
+     "text": "ecosystem",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5668occ2",
+     "occs": [
+      "w5668occ2"
+     ],
+     "line": 77,
+     "text": "ecosystem",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     75,
+     75
+    ],
+    [
+     77,
+     77
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "shadow-world",
+   "variants": [
+    {
+     "surface": "the shadow-world",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ35"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w799occ3",
+     "occs": [
+      "w799occ3",
+      "p189occ21",
+      "w510occ3"
+     ],
+     "line": 81,
+     "text": "shadow-world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     81,
+     81
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the shadow-world",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    81
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Nibiru—the shadow-world"
+  },
+  {
+   "key": "planet-killer",
+   "variants": [
+    {
+     "surface": "the planet-killer",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ36"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w268occ5",
+     "occs": [
+      "w268occ5",
+      "p189occ22",
+      "w5677"
+     ],
+     "line": 81,
+     "text": "planet-killer",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     81,
+     81
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the planet-killer",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    81
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 81,
+     "kind": "alias",
+     "words": "Nibiru—the shadow-world, the planet-killer, the manifestation of Anunnaki technological supremacy",
+     "occ": [
+      "w4120occ3",
+      "p9occ4",
+      "w20occ35",
+      "w799occ3",
+      "p189occ21",
+      "w510occ3",
+      "p26occ20",
+      "w20occ36",
+      "w268occ5",
+      "p189occ22",
+      "w5677",
+      "p26occ21",
+      "w20occ37",
+      "w751",
+      "w38occ17",
+      "w2976occ4",
+      "w3007occ3",
+      "w3147"
+     ],
+     "ref": "sage_saga/niburu_shadow#w4120occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 648,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n81 | alias | Nibiru—the shadow-world, the planet-killer, the manifestation of Anunnaki technological supremacy"
+  },
+  {
+   "key": "anunnaki technological supremacy",
+   "variants": [
+    {
+     "surface": "Anunnaki technological supremacy",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w2976occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w2976occ4",
+     "occs": [
+      "w2976occ4",
+      "w3007occ3",
+      "w3147"
+     ],
+     "line": 81,
+     "text": "Anunnaki technological supremacy",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     81,
+     81
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nibiru's navigation consciousness",
+   "variants": [
+    {
+     "surface": "Nibiru's navigation consciousness",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w4120occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w4120occ4",
+     "occs": [
+      "w4120occ4",
+      "p117occ8",
+      "w5680",
+      "w30occ5"
+     ],
+     "line": 83,
+     "text": "Nibiru's navigation consciousness",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     83,
+     83
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "darkness",
+   "variants": [
+    {
+     "surface": "darkness",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w1694"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1694",
+     "occs": [
+      "w1694"
+     ],
+     "line": 85,
+     "text": "darkness",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1694occ2",
+     "occs": [
+      "w1694occ2"
+     ],
+     "line": 167,
+     "text": "darkness",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     85,
+     85
+    ],
+    [
+     167,
+     167
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "endless winter",
+   "variants": [
+    {
+     "surface": "endless winter",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5681"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5681",
+     "occs": [
+      "w5681",
+      "w5333occ2"
+     ],
+     "line": 85,
+     "text": "endless winter",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5681occ3",
+     "occs": [
+      "w5681occ3",
+      "w5333occ6"
+     ],
+     "line": 199,
+     "text": "endless winter",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     85,
+     85
+    ],
+    [
+     199,
+     199
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nibiru's projected orbital path",
+   "variants": [
+    {
+     "surface": "Nibiru's projected orbital path",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w4120occ5"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w4120occ5",
+     "occs": [
+      "w4120occ5",
+      "p117occ9",
+      "w186",
+      "w2977occ3",
+      "w5188"
+     ],
+     "line": 87,
+     "text": "Nibiru's projected orbital path",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Nibiru's projected orbital path",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    87
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 87,
+     "words": "a massive dark world",
+     "ref": "sage_saga/niburu_shadow#w27occ7",
+     "place": "Nibiru's projected orbital path",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "sliding between Sol-3 and its star",
+     "ref": "sage_saga/niburu_shadow#w5683",
+     "place": "Nibiru's projected orbital path",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "creating a shadow-zone",
+     "ref": "sage_saga/niburu_shadow#w588",
+     "place": "Nibiru's projected orbital path",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "plunge entire continents into perpetual cold",
+     "ref": "sage_saga/niburu_shadow#w1086",
+     "place": "Nibiru's projected orbital path",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "grinding, inexorable death by attrition",
+     "ref": "sage_saga/niburu_shadow#w966",
+     "place": "Nibiru's projected orbital path",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 87,
+     "kind": "appearance",
+     "words": "a massive dark world",
+     "occ": [
+      "w27occ7",
+      "w420",
+      "w1698",
+      "w510occ4"
+     ],
+     "ref": "sage_saga/niburu_shadow#w27occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 87,
+     "kind": "spatial",
+     "words": "sliding between Sol-3 and its star",
+     "occ": [
+      "w5683",
+      "w22",
+      "w5656occ2",
+      "p189occ23",
+      "w3232occ2",
+      "w24occ5",
+      "w265",
+      "w3013occ3"
+     ],
+     "ref": "sage_saga/niburu_shadow#w5683",
+     "in_pass2": true
+    },
+    {
+     "line": 87,
+     "kind": "function",
+     "words": "creating a shadow-zone",
+     "occ": [
+      "w588",
+      "w27occ8",
+      "w799occ4",
+      "p189occ24",
+      "w1081"
+     ],
+     "ref": "sage_saga/niburu_shadow#w588",
+     "in_pass2": true
+    },
+    {
+     "line": 87,
+     "kind": "surroundings",
+     "words": "plunge entire continents into perpetual cold",
+     "occ": [
+      "w1086",
+      "w381occ3",
+      "w568occ2",
+      "w65occ4",
+      "w4539",
+      "w2268"
+     ],
+     "ref": "sage_saga/niburu_shadow#w1086",
+     "in_pass2": true
+    },
+    {
+     "line": 87,
+     "kind": "rule",
+     "words": "grinding, inexorable death by attrition",
+     "occ": [
+      "w966",
+      "p26occ27",
+      "w4563",
+      "w2988",
+      "w618",
+      "w5684"
+     ],
+     "ref": "sage_saga/niburu_shadow#w966",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 728,
+    "generated_tokens": 90,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n87 | appearance | a massive dark world\n87 | spatial | sliding between Sol-3 and its star\n87 | function | creating a shadow-zone\n87 | surroundings | plunge entire continents into perpetual cold\n87 | rule | grinding, inexorable death by attrition"
+  },
+  {
+   "key": "its star",
+   "variants": [
+    {
+     "surface": "its star",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w265"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w265",
+     "occs": [
+      "w265",
+      "w3013occ3"
+     ],
+     "line": 87,
+     "text": "its star",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "its star",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    87
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 87,
+     "kind": "surroundings",
+     "words": "its star",
+     "occ": [
+      "w265",
+      "w3013occ3"
+     ],
+     "ref": "sage_saga/niburu_shadow#w265",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 656,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n87 | surroundings | its star"
+  },
+  {
+   "key": "shadow-zone",
+   "variants": [
+    {
+     "surface": "shadow-zone",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w799occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w799occ4",
+     "occs": [
+      "w799occ4",
+      "p189occ24",
+      "w1081"
+     ],
+     "line": 87,
+     "text": "shadow-zone",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "shadow-zone",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    87
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 87,
+     "words": "massive dark world",
+     "ref": "sage_saga/niburu_shadow#w420",
+     "place": "shadow-zone",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "between Sol-3 and its star",
+     "ref": "sage_saga/niburu_shadow#w22",
+     "place": "shadow-zone",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "creating a shadow-zone",
+     "ref": "sage_saga/niburu_shadow#w588",
+     "place": "shadow-zone",
+     "verdict": "yes"
+    },
+    {
+     "line": 87,
+     "words": "plunge entire continents into perpetual cold",
+     "ref": "sage_saga/niburu_shadow#w1086",
+     "place": "shadow-zone",
+     "verdict": "yes"
+    },
+    {
+     "line": 87,
+     "words": "grinding, inexorable death by attrition",
+     "ref": "sage_saga/niburu_shadow#w966",
+     "place": "shadow-zone",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 87,
+     "kind": "place",
+     "words": "shadow-zone that would plunge entire continents into perpetual cold",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 722,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | no\n87 | place | shadow-zone that would plunge entire continents into perpetual cold"
+  },
+  {
+   "key": "entire continents",
+   "variants": [
+    {
+     "surface": "entire continents",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w381occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w381occ3",
+     "occs": [
+      "w381occ3",
+      "w568occ2"
+     ],
+     "line": 87,
+     "text": "entire continents",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "entire continents",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    87
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 87,
+     "words": "between Sol-3 and its star",
+     "ref": "sage_saga/niburu_shadow#w22",
+     "place": "entire continents",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "perpetual cold",
+     "ref": "sage_saga/niburu_shadow#w4539",
+     "place": "entire continents",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 87,
+     "kind": "place",
+     "words": "entire continents",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 678,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n87 | place | entire continents"
+  },
+  {
+   "key": "refugee populations",
+   "variants": [
+    {
+     "surface": "refugee populations",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5657occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5657occ2",
+     "occs": [
+      "w5657occ2",
+      "w3066occ2"
+     ],
+     "line": 89,
+     "text": "refugee populations",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     89,
+     89
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "consciousness-crafting abilities",
+   "variants": [
+    {
+     "surface": "consciousness-crafting abilities",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w30occ6"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w30occ6",
+     "occs": [
+      "w30occ6",
+      "p176occ7",
+      "w700occ2",
+      "w593"
+     ],
+     "line": 89,
+     "text": "consciousness-crafting abilities",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w30occ11",
+     "occs": [
+      "w30occ11",
+      "p189occ42",
+      "w700occ3",
+      "w593occ2"
+     ],
+     "line": 161,
+     "text": "consciousness-crafting abilities",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     89,
+     89
+    ],
+    [
+     161,
+     161
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystalline walls",
+   "variants": [
+    {
+     "surface": "crystalline walls",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w36occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w36occ2",
+     "occs": [
+      "w36occ2",
+      "w1114"
+     ],
+     "line": 95,
+     "text": "crystalline walls",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     95,
+     95
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "anunnaki artistry",
+   "variants": [
+    {
+     "surface": "Anunnaki artistry",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w2976occ5"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w2976occ5",
+     "occs": [
+      "w2976occ5",
+      "w5696"
+     ],
+     "line": 95,
+     "text": "Anunnaki artistry",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     95,
+     95
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "dark planet",
+   "variants": [
+    {
+     "surface": "the dark planet",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ45"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1698occ2",
+     "occs": [
+      "w1698occ2",
+      "w268occ6"
+     ],
+     "line": 99,
+     "text": "dark planet",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     99,
+     99
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the dark planet",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    99
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "the void",
+     "occ": [
+      "w20occ44",
+      "w1123occ2"
+     ],
+     "ref": "sage_saga/niburu_shadow#w20occ44",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 613,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n99 | surroundings | the void"
+  },
+  {
+   "key": "small blue world",
+   "variants": [
+    {
+     "surface": "the small blue world",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ46"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1634",
+     "occs": [
+      "w1634",
+      "w449occ2",
+      "w510occ5"
+     ],
+     "line": 99,
+     "text": "small blue world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     99,
+     99
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the small blue world",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    99
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 99,
+     "words": "small blue world",
+     "ref": "sage_saga/niburu_shadow#w1634",
+     "place": "the small blue world",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "scattered Igigi refugees huddled in primitive shelters",
+     "ref": "sage_saga/niburu_shadow#w783occ2",
+     "place": "the small blue world",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "scattered Igigi refugees huddled in primitive shelters",
+     "occ": [
+      "w783occ2",
+      "w3093occ4",
+      "w5349occ3",
+      "w1719",
+      "w19occ8",
+      "w1973occ3",
+      "w5666occ2"
+     ],
+     "ref": "sage_saga/niburu_shadow#w783occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 646,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n99 | surroundings | scattered Igigi refugees huddled in primitive shelters"
+  },
+  {
+   "key": "sol-3 surface",
+   "variants": [
+    {
+     "surface": "Sol-3 Surface",
+     "types": [
+      "region",
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w5656occ4"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5656occ4",
+     "occs": [
+      "w5656occ4",
+      "p189occ31",
+      "w3232occ4",
+      "w5701"
+     ],
+     "line": 116,
+     "text": "Sol-3 Surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     107,
+     118
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sol-3 Surface",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    116,
+    118
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 830,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Sol-3 Surface - Northern Landmass"
+  },
+  {
+   "key": "northern landmass",
+   "variants": [
+    {
+     "surface": "Northern Landmass",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w4131occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w4131occ2",
+     "occs": [
+      "w4131occ2",
+      "w5702"
+     ],
+     "line": 116,
+     "text": "Northern Landmass",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     107,
+     118
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Northern Landmass",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    116,
+    118
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 829,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Sol-3 Surface - Northern Landmass"
+  },
+  {
+   "key": "shelter",
+   "variants": [
+    {
+     "surface": "shelter",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w1734occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1734",
+     "occs": [
+      "w1734"
+     ],
+     "line": 118,
+     "text": "shelter",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1734occ2",
+     "occs": [
+      "w1734occ2"
+     ],
+     "line": 120,
+     "text": "shelter",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1734occ3",
+     "occs": [
+      "w1734occ3"
+     ],
+     "line": 175,
+     "text": "shelter",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     118,
+     118
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     175,
+     175
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "shelter",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    118,
+    120,
+    175
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 118,
+     "kind": "surroundings",
+     "words": "crude shelter he'd constructed from indigenous materials",
+     "occ": [
+      "w614",
+      "w1734",
+      "w161occ4",
+      "p1772occ2",
+      "w3699",
+      "w63occ3",
+      "w3065occ2",
+      "w3174"
+     ],
+     "ref": "sage_saga/niburu_shadow#w614",
+     "in_pass2": false
+    },
+    {
+     "line": 120,
+     "kind": "surroundings",
+     "words": "emerged from the shelter",
+     "occ": [
+      "w1236",
+      "w63occ4",
+      "w20occ52",
+      "w1734occ2"
+     ],
+     "ref": "sage_saga/niburu_shadow#w1236",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 175,
+     "kind": "figurative",
+     "words": "find shelter, to reach safety",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 810,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\n118 | surroundings | crude shelter he'd constructed from indigenous materials\n120 | surroundings | emerged from the shelter\n175 | figurative | find shelter, to reach safety"
+  },
+  {
+   "key": "local space-time",
+   "variants": [
+    {
+     "surface": "local space-time",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5624occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5624occ3",
+     "occs": [
+      "w5624occ3",
+      "w190occ2",
+      "p189occ33",
+      "w328occ2"
+     ],
+     "line": 118,
+     "text": "local space-time",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     118,
+     118
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "indigenous materials",
+   "variants": [
+    {
+     "surface": "indigenous materials",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w3065occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w3065occ2",
+     "occs": [
+      "w3065occ2",
+      "w3174"
+     ],
+     "line": 118,
+     "text": "indigenous materials",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     118,
+     118
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sky",
+   "variants": [
+    {
+     "surface": "the sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ53"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w445",
+     "occs": [
+      "w445"
+     ],
+     "line": 120,
+     "text": "sky",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     120,
+     120
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the sky",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    120,
+    122
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 120,
+     "words": "his enhanced Igigi vision perceiving electromagnetic spectra far beyond the range of the primitive indigenous species",
+     "ref": "sage_saga/niburu_shadow#w136occ8",
+     "place": "the sky",
+     "verdict": "no"
+    },
+    {
+     "line": 122,
+     "words": "A dark world",
+     "ref": "sage_saga/niburu_shadow#w233",
+     "place": "the sky",
+     "verdict": "no"
+    },
+    {
+     "line": 122,
+     "words": "absence of light",
+     "ref": "sage_saga/niburu_shadow#w1703",
+     "place": "the sky",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 120,
+     "kind": "place",
+     "words": "the sky",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 122,
+     "kind": "figurative",
+     "words": "A dark world",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 732,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\n120 | place | the sky\n122 | figurative | A dark world"
+  },
+  {
+   "key": "dark world",
+   "variants": [
+    {
+     "surface": "A dark world",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w233"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1698",
+     "occs": [
+      "w1698",
+      "w510occ4"
+     ],
+     "line": 87,
+     "text": "dark world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w1698occ3",
+     "occs": [
+      "w1698occ3",
+      "w510occ6"
+     ],
+     "line": 122,
+     "text": "dark world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ],
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "A dark world",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    87,
+    122
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 122,
+     "words": "A dark world",
+     "ref": "sage_saga/niburu_shadow#w233",
+     "place": "A dark world",
+     "verdict": "yes"
+    },
+    {
+     "line": 122,
+     "words": "vast beyond comprehension",
+     "ref": "sage_saga/niburu_shadow#w2181",
+     "place": "A dark world",
+     "verdict": "yes"
+    },
+    {
+     "line": 122,
+     "words": "sliding between the local star and the planet surface",
+     "ref": "sage_saga/niburu_shadow#w5683occ2",
+     "place": "A dark world",
+     "verdict": "yes"
+    },
+    {
+     "line": 122,
+     "words": "The shadow it cast wasn't merely the absence of light—it was the presence of cold, engineered and deliberate, designed to persist",
+     "ref": "sage_saga/niburu_shadow#w10occ20",
+     "place": "A dark world",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 87,
+     "kind": "appearance",
+     "words": "a massive dark world",
+     "occ": [
+      "w27occ7",
+      "w420",
+      "w1698",
+      "w510occ4"
+     ],
+     "ref": "sage_saga/niburu_shadow#w27occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 87,
+     "kind": "function",
+     "words": "creating a shadow-zone",
+     "occ": [
+      "w588",
+      "w27occ8",
+      "w799occ4",
+      "p189occ24",
+      "w1081"
+     ],
+     "ref": "sage_saga/niburu_shadow#w588",
+     "in_pass2": false
+    },
+    {
+     "line": 87,
+     "kind": "rule",
+     "words": "plunge entire continents into perpetual cold",
+     "occ": [
+      "w1086",
+      "w381occ3",
+      "w568occ2",
+      "w65occ4",
+      "w4539",
+      "w2268"
+     ],
+     "ref": "sage_saga/niburu_shadow#w1086",
+     "in_pass2": false
+    },
+    {
+     "line": 87,
+     "kind": "rule",
+     "words": "create a grinding, inexorable death by attrition",
+     "occ": [
+      "w708occ2",
+      "w27occ9",
+      "w966",
+      "p26occ27",
+      "w4563",
+      "w2988",
+      "w618",
+      "w5684"
+     ],
+     "ref": "sage_saga/niburu_shadow#w708occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "appearance",
+     "words": "A dark world, vast beyond comprehension",
+     "occ": [
+      "w233",
+      "w1698occ3",
+      "w510occ6",
+      "p26occ36",
+      "w2181",
+      "w378occ4",
+      "w2935"
+     ],
+     "ref": "sage_saga/niburu_shadow#w233",
+     "in_pass2": true
+    },
+    {
+     "line": 122,
+     "kind": "surroundings",
+     "words": "sliding between the local star and the planet surface",
+     "occ": [
+      "w5683occ2",
+      "w22occ2",
+      "w20occ57",
+      "w5624occ4",
+      "w3013occ4",
+      "w24occ11",
+      "w20occ58",
+      "w268occ7",
+      "w398"
+     ],
+     "ref": "sage_saga/niburu_shadow#w5683occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 122,
+     "kind": "function",
+     "words": "The shadow it cast wasn't merely the absence of light—it was the presence of cold, engineered and deliberate, designed to persist",
+     "occ": [
+      "w10occ20",
+      "w799occ7",
+      "w281occ4",
+      "w5711",
+      "w69occ7",
+      "p395occ3",
+      "w742occ2",
+      "w20occ59",
+      "w1703",
+      "w38occ26",
+      "w1136occ3",
+      "p9occ8",
+      "w281occ5",
+      "w69occ8",
+      "w20occ60",
+      "w863occ2",
+      "w38occ27",
+      "w2268occ3",
+      "p26occ38",
+      "w4421",
+      "w24occ12",
+      "w1852",
+      "p26occ39",
+      "w754occ5",
+      "w71occ16",
+      "w5085"
+     ],
+     "ref": "sage_saga/niburu_shadow#w10occ20",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 817,
+    "generated_tokens": 140,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\n87 | appearance | a massive dark world\n87 | function | creating a shadow-zone\n87 | rule | plunge entire continents into perpetual cold\n87 | rule | create a grinding, inexorable death by attrition\n122 | appearance | A dark world, vast beyond comprehension\n122 | surroundings | sliding between the local star and the planet surface\n122 | function | The shadow it cast wasn't merely the absence of light—it was the presence of cold, engineered and deliberate, designed to persist"
+  },
+  {
+   "key": "local star",
+   "variants": [
+    {
+     "surface": "the local star",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ57"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5624occ4",
+     "occs": [
+      "w5624occ4",
+      "w3013occ4"
+     ],
+     "line": 122,
+     "text": "local star",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the local star",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    122
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 122,
+     "words": "A dark world",
+     "ref": "sage_saga/niburu_shadow#w233",
+     "place": "the local star",
+     "verdict": "no"
+    },
+    {
+     "line": 122,
+     "words": "vast beyond comprehension",
+     "ref": "sage_saga/niburu_shadow#w2181",
+     "place": "the local star",
+     "verdict": "no"
+    },
+    {
+     "line": 122,
+     "words": "between the local star and the planet surface",
+     "ref": "sage_saga/niburu_shadow#w22occ2",
+     "place": "the local star",
+     "verdict": "yes"
+    },
+    {
+     "line": 122,
+     "words": "The shadow it cast wasn't merely the absence of light—it was the presence of cold",
+     "ref": "sage_saga/niburu_shadow#w10occ20",
+     "place": "the local star",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 122,
+     "kind": "surroundings",
+     "words": "A dark world, vast beyond comprehension",
+     "occ": [
+      "w233",
+      "w1698occ3",
+      "w510occ6",
+      "p26occ36",
+      "w2181",
+      "w378occ4",
+      "w2935"
+     ],
+     "ref": "sage_saga/niburu_shadow#w233",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\n122 | surroundings | A dark world, vast beyond comprehension"
+  },
+  {
+   "key": "planet surface",
+   "variants": [
+    {
+     "surface": "the planet surface",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ58"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w268occ7",
+     "occs": [
+      "w268occ7",
+      "w398"
+     ],
+     "line": 122,
+     "text": "planet surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the planet surface",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    122
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 122,
+     "words": "A dark world",
+     "ref": "sage_saga/niburu_shadow#w233",
+     "place": "the planet surface",
+     "verdict": "no"
+    },
+    {
+     "line": 122,
+     "words": "vast beyond comprehension",
+     "ref": "sage_saga/niburu_shadow#w2181",
+     "place": "the planet surface",
+     "verdict": "no"
+    },
+    {
+     "line": 122,
+     "words": "between the local star and the planet surface",
+     "ref": "sage_saga/niburu_shadow#w22occ2",
+     "place": "the planet surface",
+     "verdict": "yes"
+    },
+    {
+     "line": 122,
+     "words": "The shadow it cast wasn't merely the absence of light—it was the presence of cold",
+     "ref": "sage_saga/niburu_shadow#w10occ20",
+     "place": "the planet surface",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 122,
+     "kind": "place",
+     "words": "the planet surface",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 708,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\n122 | place | the planet surface"
+  },
+  {
+   "key": "other scattered refugees",
+   "variants": [
+    {
+     "surface": "the other scattered refugees",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ64"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w199occ2",
+     "occs": [
+      "w199occ2",
+      "w783occ3",
+      "w5349occ4"
+     ],
+     "line": 126,
+     "text": "other scattered refugees",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "their agricultural systems",
+   "variants": [
+    {
+     "surface": "Their agricultural systems",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w293occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w293occ2",
+     "occs": [
+      "w293occ2",
+      "w5716",
+      "w2649occ4"
+     ],
+     "line": 128,
+     "text": "Their agricultural systems",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "fields",
+   "variants": [
+    {
+     "surface": "fields",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w3303"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w3303",
+     "occs": [
+      "w3303"
+     ],
+     "line": 128,
+     "text": "fields",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "fields",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 128,
+     "words": "crops froze in fields",
+     "ref": "sage_saga/niburu_shadow#w5718",
+     "place": "fields",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 128,
+     "kind": "place",
+     "words": "fields that had never known winter",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 665,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n128 | place | fields that had never known winter"
+  },
+  {
+   "key": "their settlements",
+   "variants": [
+    {
+     "surface": "Their settlements",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w293occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w293occ3",
+     "occs": [
+      "w293occ3",
+      "w4662"
+     ],
+     "line": 128,
+     "text": "Their settlements",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Their settlements",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 128,
+     "words": "Their settlements",
+     "ref": "sage_saga/niburu_shadow#w293occ3",
+     "place": "Their settlements",
+     "verdict": "yes"
+    },
+    {
+     "line": 128,
+     "words": "designed for temperate climates",
+     "ref": "sage_saga/niburu_shadow#w754occ6",
+     "place": "Their settlements",
+     "verdict": "yes"
+    },
+    {
+     "line": 128,
+     "words": "fields that had never known winter",
+     "ref": "sage_saga/niburu_shadow#w3303",
+     "place": "Their settlements",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "crops froze in fields",
+     "ref": "sage_saga/niburu_shadow#w5718",
+     "place": "Their settlements",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "grinding cold",
+     "ref": "sage_saga/niburu_shadow#w966occ2",
+     "place": "Their settlements",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 128,
+     "kind": "surroundings",
+     "words": "fields that had never known winter",
+     "occ": [
+      "w3303",
+      "w60occ16",
+      "w98occ10",
+      "w1129",
+      "w2772",
+      "w5333occ4"
+     ],
+     "ref": "sage_saga/niburu_shadow#w3303",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 717,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n128 | surroundings | fields that had never known winter"
+  },
+  {
+   "key": "temperate climates",
+   "variants": [
+    {
+     "surface": "temperate climates",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5719"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5719",
+     "occs": [
+      "w5719",
+      "w5720"
+     ],
+     "line": 128,
+     "text": "temperate climates",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "world",
+   "variants": [
+    {
+     "surface": "the world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ69"
+    },
+    {
+     "surface": "this world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w530occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w510",
+     "occs": [
+      "w510"
+     ],
+     "line": 58,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w510occ2",
+     "occs": [
+      "w510occ2"
+     ],
+     "line": 71,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w510occ3",
+     "occs": [
+      "w510occ3"
+     ],
+     "line": 81,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w510occ4",
+     "occs": [
+      "w510occ4"
+     ],
+     "line": 87,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w510occ5",
+     "occs": [
+      "w510occ5"
+     ],
+     "line": 99,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w510occ6",
+     "occs": [
+      "w510occ6"
+     ],
+     "line": 122,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w510occ7",
+     "occs": [
+      "w510occ7"
+     ],
+     "line": 130,
+     "text": "world",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w510occ8",
+     "occs": [
+      "w510occ8"
+     ],
+     "line": 161,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w510occ9",
+     "occs": [
+      "w510occ9"
+     ],
+     "line": 185,
+     "text": "world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     81,
+     81
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     161,
+     161
+    ],
+    [
+     185,
+     185
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the world",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "this world",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58,
+    71,
+    81,
+    87,
+    99,
+    122,
+    130,
+    161,
+    185
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 130,
+     "words": "frozen wasteland",
+     "ref": "sage_saga/niburu_shadow#w1921",
+     "place": "the world",
+     "verdict": "yes"
+    },
+    {
+     "line": 130,
+     "words": "the world they'd chosen for sanctuary",
+     "ref": "sage_saga/niburu_shadow#w20occ69",
+     "place": "the world",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 1382,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | blue-green world\no2 | place | primitive world\no3 | place | shadow-world\no4 | place | dark world\no5 | place | small blue world\no6 | place | dark world\no7 | place | world\no8 | place | world\no9 | place | world\nf1 | yes\nf2 | yes"
+  },
+  {
+   "key": "frozen wasteland",
+   "variants": [
+    {
+     "surface": "a frozen wasteland",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w27occ13"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1921",
+     "occs": [
+      "w1921",
+      "w5721"
+     ],
+     "line": 130,
+     "text": "frozen wasteland",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     130,
+     130
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a frozen wasteland",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    130
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 130,
+     "words": "a frozen wasteland",
+     "ref": "sage_saga/niburu_shadow#w27occ13",
+     "place": "a frozen wasteland",
+     "verdict": "yes"
+    },
+    {
+     "line": 130,
+     "words": "scattered and alone",
+     "ref": "sage_saga/niburu_shadow#w783occ4",
+     "place": "a frozen wasteland",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 130,
+     "kind": "surroundings",
+     "words": "watching the world they'd chosen for sanctuary transform into a frozen wasteland that would make their survival a daily struggle against entropy itself",
+     "occ": [
+      "w1453occ2",
+      "w20occ69",
+      "w510occ7",
+      "w139occ7",
+      "p1772occ3",
+      "w918occ2",
+      "w324occ7",
+      "w4884",
+      "w2044",
+      "w65occ6",
+      "w27occ13",
+      "w1921",
+      "w5721",
+      "w60occ18",
+      "w704occ8",
+      "w2355occ3",
+      "w48occ7",
+      "w814occ4",
+      "w27occ14",
+      "w5722",
+      "w4020",
+      "w197occ4",
+      "w5515",
+      "w271occ2"
+     ],
+     "ref": "sage_saga/niburu_shadow#w1453occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 658,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n130 | surroundings | watching the world they'd chosen for sanctuary transform into a frozen wasteland that would make their survival a daily struggle against entropy itself"
+  },
+  {
+   "key": "food production",
+   "variants": [
+    {
+     "surface": "Food production",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5723"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5723",
+     "occs": [
+      "w5723",
+      "w3486"
+     ],
+     "line": 132,
+     "text": "Food production",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "local cycles",
+   "variants": [
+    {
+     "surface": "local cycles",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5624occ5"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5624occ5",
+     "occs": [
+      "w5624occ5",
+      "w2583occ2"
+     ],
+     "line": 132,
+     "text": "local cycles",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "energy requirements",
+   "variants": [
+    {
+     "surface": "Energy requirements",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5725"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5725",
+     "occs": [
+      "w5725",
+      "w3164"
+     ],
+     "line": 132,
+     "text": "Energy requirements",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "basic thermal maintenance",
+   "variants": [
+    {
+     "surface": "basic thermal maintenance",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w1185"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1185",
+     "occs": [
+      "w1185",
+      "w229",
+      "w673"
+     ],
+     "line": 132,
+     "text": "basic thermal maintenance",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "consciousness-reserves",
+   "variants": [
+    {
+     "surface": "consciousness-reserves",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w30occ10"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w30occ10",
+     "occs": [
+      "w30occ10",
+      "p189occ36",
+      "w5727"
+     ],
+     "line": 132,
+     "text": "consciousness-reserves",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "indigenous biosphere",
+   "variants": [
+    {
+     "surface": "The indigenous biosphere",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w10occ24"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w3065occ5",
+     "occs": [
+      "w3065occ5",
+      "w5660occ2"
+     ],
+     "line": 132,
+     "text": "indigenous biosphere",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "darkening landscape",
+   "variants": [
+    {
+     "surface": "the darkening landscape",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ75"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5733",
+     "occs": [
+      "w5733",
+      "w782"
+     ],
+     "line": 136,
+     "text": "darkening landscape",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the darkening landscape",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 136,
+     "words": "darkening landscape",
+     "ref": "sage_saga/niburu_shadow#w5733",
+     "place": "the darkening landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 136,
+     "words": "ice that cut like blades of glass",
+     "ref": "sage_saga/niburu_shadow#w1030occ3",
+     "place": "the darkening landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 136,
+     "words": "storm winds began to howl",
+     "ref": "sage_saga/niburu_shadow#w4716",
+     "place": "the darkening landscape",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "storm winds began to howl across the darkening landscape, carrying ice that cut like blades of glass",
+     "occ": [
+      "w4716",
+      "w5557",
+      "w577occ3",
+      "w71occ19",
+      "w5732",
+      "w84occ7",
+      "w20occ75",
+      "w5733",
+      "w782",
+      "p26occ53",
+      "w163occ2",
+      "w1030occ3",
+      "w60occ19",
+      "w4694",
+      "w32occ2",
+      "w5734",
+      "w38occ33",
+      "w1227"
+     ],
+     "ref": "sage_saga/niburu_shadow#w4716",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 701,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n136 | surroundings | storm winds began to howl across the darkening landscape, carrying ice that cut like blades of glass"
+  },
+  {
+   "key": "storm",
+   "variants": [
+    {
+     "surface": "the storm",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ105"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w4716",
+     "occs": [
+      "w4716"
+     ],
+     "line": 136,
+     "text": "storm",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4716occ2",
+     "occs": [
+      "w4716occ2"
+     ],
+     "line": 185,
+     "text": "storm",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4716occ3",
+     "occs": [
+      "w4716occ3"
+     ],
+     "line": 193,
+     "text": "storm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w4716occ4",
+     "occs": [
+      "w4716occ4"
+     ],
+     "line": 197,
+     "text": "storm",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ],
+    [
+     185,
+     185
+    ],
+    [
+     193,
+     193
+    ],
+    [
+     197,
+     197
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the storm",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    136,
+    185,
+    193,
+    197
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 193,
+     "words": "through the storm",
+     "ref": "sage_saga/niburu_shadow#w35occ7",
+     "place": "the storm",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "darkening landscape",
+     "occ": [
+      "w5733",
+      "w782"
+     ],
+     "ref": "sage_saga/niburu_shadow#w5733",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 185,
+     "kind": "figurative",
+     "words": "commanded water and storm",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 193,
+     "kind": "place",
+     "words": "through the storm",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 197,
+     "kind": "figurative",
+     "words": "presence—vast, warm, patient",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 912,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | figurative\nf1 | yes\n136 | surroundings | darkening landscape\n185 | figurative | commanded water and storm\n193 | place | through the storm\n197 | figurative | presence—vast, warm, patient"
+  },
+  {
+   "key": "frozen northern wilderness",
+   "variants": [
+    {
+     "surface": "Frozen Northern Wilderness",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Frozen Northern Wilderness",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "blizzard",
+   "variants": [
+    {
+     "surface": "the blizzard",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ103"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5737",
+     "occs": [
+      "w5737"
+     ],
+     "line": 153,
+     "text": "blizzard",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5737occ2",
+     "occs": [
+      "w5737occ2"
+     ],
+     "line": 171,
+     "text": "blizzard",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5737occ3",
+     "occs": [
+      "w5737occ3"
+     ],
+     "line": 189,
+     "text": "blizzard",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     146,
+     153
+    ],
+    [
+     169,
+     173
+    ],
+    [
+     187,
+     191
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the blizzard",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    169,
+    171,
+    173,
+    187,
+    189,
+    191
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 1142,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative"
+  },
+  {
+   "key": "great forests",
+   "variants": [
+    {
+     "surface": "The great forests",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w10occ27"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w261",
+     "occs": [
+      "w261",
+      "w2401"
+     ],
+     "line": 157,
+     "text": "great forests",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     157,
+     157
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The great forests",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    157
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 157,
+     "words": "graveyards of frozen wood",
+     "ref": "sage_saga/niburu_shadow#w5741",
+     "place": "The great forests",
+     "verdict": "no"
+    },
+    {
+     "line": 157,
+     "words": "mighty rivers turned to ribbons of ice that never thawed",
+     "ref": "sage_saga/niburu_shadow#w5742",
+     "place": "The great forests",
+     "verdict": "no"
+    },
+    {
+     "line": 157,
+     "words": "primitive human settlements that had once dotted the landscape vanished beneath snow drifts",
+     "ref": "sage_saga/niburu_shadow#w1973occ6",
+     "place": "The great forests",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 157,
+     "kind": "former_state",
+     "words": "became graveyards of frozen wood",
+     "occ": [
+      "w329",
+      "w5741",
+      "w38occ36",
+      "w1921occ2",
+      "w2127"
+     ],
+     "ref": "sage_saga/niburu_shadow#w329",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 680,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n157 | former_state | became graveyards of frozen wood"
+  },
+  {
+   "key": "frozen wood",
+   "variants": [
+    {
+     "surface": "frozen wood",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w1921occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1921occ2",
+     "occs": [
+      "w1921occ2",
+      "w2127"
+     ],
+     "line": 157,
+     "text": "frozen wood",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     157,
+     157
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mighty rivers",
+   "variants": [
+    {
+     "surface": "The mighty rivers",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w10occ28"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5742",
+     "occs": [
+      "w5742",
+      "w442"
+     ],
+     "line": 157,
+     "text": "mighty rivers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     157,
+     157
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The mighty rivers",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    157
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 157,
+     "words": "ribbons of ice",
+     "ref": "sage_saga/niburu_shadow#w5743",
+     "place": "The mighty rivers",
+     "verdict": "yes"
+    },
+    {
+     "line": 157,
+     "words": "ice",
+     "ref": "sage_saga/niburu_shadow#w1030occ4",
+     "place": "The mighty rivers",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 157,
+     "kind": "appearance",
+     "words": "ribbons of ice",
+     "occ": [
+      "w5743",
+      "w38occ37",
+      "w1030occ4"
+     ],
+     "ref": "sage_saga/niburu_shadow#w5743",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 657,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n157 | appearance | ribbons of ice"
+  },
+  {
+   "key": "ribbons of ice",
+   "variants": [
+    {
+     "surface": "ribbons of ice",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5743"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5743",
+     "occs": [
+      "w5743",
+      "w38occ37",
+      "w1030occ4"
+     ],
+     "line": 157,
+     "text": "ribbons of ice",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     157,
+     157
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "primitive human settlements",
+   "variants": [
+    {
+     "surface": "The primitive human settlements",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w10occ29"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1973occ6",
+     "occs": [
+      "w1973occ6",
+      "w5447",
+      "w4662occ2"
+     ],
+     "line": 157,
+     "text": "primitive human settlements",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     157,
+     157
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The primitive human settlements",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    157
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 157,
+     "words": "snow drifts",
+     "ref": "sage_saga/niburu_shadow#w2130",
+     "place": "The primitive human settlements",
+     "verdict": "no"
+    },
+    {
+     "line": 157,
+     "words": "frozen",
+     "ref": "sage_saga/niburu_shadow#w1921occ2",
+     "place": "The primitive human settlements",
+     "verdict": "no"
+    },
+    {
+     "line": 157,
+     "words": "ribbons of ice",
+     "ref": "sage_saga/niburu_shadow#w5743",
+     "place": "The primitive human settlements",
+     "verdict": "no"
+    },
+    {
+     "line": 157,
+     "words": "never thawed",
+     "ref": "sage_saga/niburu_shadow#w1129occ2",
+     "place": "The primitive human settlements",
+     "verdict": "no"
+    },
+    {
+     "line": 157,
+     "words": "primitive human settlements",
+     "ref": "sage_saga/niburu_shadow#w1973occ6",
+     "place": "The primitive human settlements",
+     "verdict": "yes"
+    },
+    {
+     "line": 157,
+     "words": "dotted the landscape",
+     "ref": "sage_saga/niburu_shadow#w2845",
+     "place": "The primitive human settlements",
+     "verdict": "yes"
+    },
+    {
+     "line": 157,
+     "words": "vanished beneath",
+     "ref": "sage_saga/niburu_shadow#w5599occ2",
+     "place": "The primitive human settlements",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 157,
+     "kind": "former_state",
+     "words": "vanished beneath snow drifts",
+     "occ": [
+      "w5599occ2",
+      "w341",
+      "w2130",
+      "w5745"
+     ],
+     "ref": "sage_saga/niburu_shadow#w5599occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 721,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\nf6 | yes\nf7 | yes\n157 | former_state | vanished beneath snow drifts"
+  },
+  {
+   "key": "snow drifts",
+   "variants": [
+    {
+     "surface": "snow drifts",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w2130"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w2130",
+     "occs": [
+      "w2130",
+      "w5745"
+     ],
+     "line": 157,
+     "text": "snow drifts",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     157,
+     157
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "dying continents",
+   "variants": [
+    {
+     "surface": "the dying continents",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ82"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1620occ2",
+     "occs": [
+      "w1620occ2",
+      "w568occ4"
+     ],
+     "line": 161,
+     "text": "dying continents",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     161,
+     161
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the dying continents",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    161
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 639,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Scattered across the dying continents"
+  },
+  {
+   "key": "wind",
+   "variants": [
+    {
+     "surface": "Wind",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w1298"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1298",
+     "occs": [
+      "w1298"
+     ],
+     "line": 173,
+     "text": "Wind",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w579",
+     "occs": [
+      "w579"
+     ],
+     "line": 181,
+     "text": "wind",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w579occ2",
+     "occs": [
+      "w579occ2"
+     ],
+     "line": 201,
+     "text": "wind",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     173,
+     173
+    ],
+    [
+     181,
+     181
+    ],
+    [
+     201,
+     201
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "safety",
+   "variants": [
+    {
+     "surface": "safety",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w1065"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w1065",
+     "occs": [
+      "w1065"
+     ],
+     "line": 175,
+     "text": "safety",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     175,
+     175
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "howling wind",
+   "variants": [
+    {
+     "surface": "the howling wind",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ112"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5771",
+     "occs": [
+      "w5771",
+      "w579"
+     ],
+     "line": 181,
+     "text": "howling wind",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5771occ2",
+     "occs": [
+      "w5771occ2",
+      "w579occ2"
+     ],
+     "line": 201,
+     "text": "howling wind",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     181,
+     181
+    ],
+    [
+     201,
+     201
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "tidecaller giants",
+   "variants": [
+    {
+     "surface": "Tidecaller Giants",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/niburu_shadow#w2699occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w2699occ2",
+     "occs": [
+      "w2699occ2",
+      "w1378"
+     ],
+     "line": 185,
+     "text": "Tidecaller Giants",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     185,
+     185
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "old wars",
+   "variants": [
+    {
+     "surface": "the old wars",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ102"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w2286",
+     "occs": [
+      "w2286",
+      "w5774"
+     ],
+     "line": 187,
+     "text": "old wars",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     187,
+     187
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "driving snow",
+   "variants": [
+    {
+     "surface": "the driving snow",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w20occ109"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w2337",
+     "occs": [
+      "w2337",
+      "w2130occ2"
+     ],
+     "line": 181,
+     "text": "driving snow",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w2337occ2",
+     "occs": [
+      "w2337occ2",
+      "w2130occ3"
+     ],
+     "line": 199,
+     "text": "driving snow",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     181,
+     181
+    ],
+    [
+     199,
+     199
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "niburu shadow",
+   "variants": [
+    {
+     "surface": "niburu shadow",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/niburu_shadow#w5588occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/niburu_shadow#w5588",
+     "occs": [
+      "w5588",
+      "w799"
+     ],
+     "line": 2,
+     "text": "niburu shadow",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "sage_saga/niburu_shadow#w5588occ2",
+     "occs": [
+      "w5588occ2",
+      "w799occ9"
+     ],
+     "line": 209,
+     "text": "niburu shadow",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     2
+    ],
+    [
+     207,
+     209
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "niburu shadow",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    207,
+    209
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 2,
+     "kind": "other",
+     "words": "chapter 017-niburu shadow",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 209,
+     "kind": "other",
+     "words": "end of chapter 017-niburu shadow",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | other\n2 | other | chapter 017-niburu shadow\n209 | other | end of chapter 017-niburu shadow"
+  }
+ ],
+ "counts": {
+  "subjects": 80,
+  "read": 43,
+  "occurrences": 153,
+  "pass1_model": 84,
+  "pass1_text match": 35,
+  "pass1_missing": 34,
+  "usage": {
+   "place": 78,
+   "figurative": 13,
+   "adjective": 0,
+   "other": 3,
+   "unclear": 0,
+   "null": 59
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 45,
+   "no": 48,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 9,
+   "surroundings": 45,
+   "spatial": 1,
+   "former_state": 2,
+   "function": 5,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 3,
+   "alias": 1
+  },
+  "missed_descriptions": 28,
+  "unverified": 23,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 3,
+  "model_seconds": 67.9
+ },
+ "seconds_this_run": 68.4
+}

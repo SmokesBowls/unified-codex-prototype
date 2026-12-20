@@ -1,0 +1,1862 @@
+{
+ "basis": "environmental details stated in the text, chapter level; no ownership, placement or hierarchy",
+ "groups": {
+  "terrain": [
+   {
+    "line": 20,
+    "words": "solid ground",
+    "occ": [
+     "w4777",
+     "w196"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w4777",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "stretched to the horizon in all directions",
+    "occ": [
+     "w1020occ2",
+     "w71occ7",
+     "w20occ14",
+     "w1613",
+     "w19occ7",
+     "w148",
+     "w1308"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1020occ2",
+    "categories": [
+     "terrain",
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "vast plain covered in fine, gray ash",
+    "occ": [
+     "w2181",
+     "w11931",
+     "w3180",
+     "w19occ6",
+     "w1758",
+     "p26occ31",
+     "w13555",
+     "w447"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w2181",
+    "categories": [
+     "terrain",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "covered in fine, gray ash",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w3180"
+     },
+     {
+      "words": "fine, gray ash",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1758"
+     }
+    ]
+   },
+   {
+    "line": 96,
+    "words": "corridors and chambers",
+    "occ": [
+     "w2206",
+     "w24occ14",
+     "w2656"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w2206",
+    "categories": [
+     "terrain",
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "stone beneath",
+    "occ": [
+     "w340",
+     "w341occ3"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w340",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 212,
+    "words": "scorched crust",
+    "occ": [
+     "w11344",
+     "w11497"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w11344",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 224,
+    "words": "surface of Zar’Vokh",
+    "occ": [
+     "w398",
+     "w38occ60",
+     "w15257occ3",
+     "p15258occ3"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w398",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "vegetation": [
+   {
+    "line": 96,
+    "words": "twisted trees",
+    "occ": [
+     "w4034occ3",
+     "w1714occ2"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w4034occ3",
+    "categories": [
+     "vegetation"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "ash had been swept away",
+    "occ": [
+     "w447occ15",
+     "w98occ9",
+     "w244occ5",
+     "w5086",
+     "w1264occ3"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w447occ15",
+    "categories": [
+     "vegetation"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "water": [
+   {
+    "line": 214,
+    "words": "veins of liquid silver",
+    "occ": [
+     "w1423occ2",
+     "w38occ57",
+     "w33occ3",
+     "w7438"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1423occ2",
+    "categories": [
+     "water",
+     "material",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "liquid silver",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w33occ3"
+     }
+    ]
+   }
+  ],
+  "structure": [
+   {
+    "line": 64,
+    "words": "formation of twisted, petrified trees",
+    "occ": [
+     "w152occ2",
+     "w38occ15",
+     "w4034occ2",
+     "p26occ57",
+     "w11746",
+     "w1714"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w152occ2",
+    "categories": [
+     "structure",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 96,
+    "words": "chambers of petrified wood",
+    "occ": [
+     "w2656",
+     "w38occ20",
+     "w11746occ4",
+     "w2127"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w2656",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "petrified wood",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w11746occ4"
+     }
+    ]
+   },
+   {
+    "line": 102,
+    "words": "dome around the clearing",
+    "occ": [
+     "w10372",
+     "w267occ4",
+     "w20occ60",
+     "w2539occ2"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w10372",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "around the clearing",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w267occ4"
+     },
+     {
+      "words": "dome",
+      "categories": [
+       "structure"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w10372"
+     }
+    ]
+   },
+   {
+    "line": 102,
+    "words": "a dome",
+    "occ": [
+     "w27occ27",
+     "w10372"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w27occ27",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 102,
+    "words": "carved lines",
+    "occ": [
+     "w443occ2",
+     "w1176"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w443occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 112,
+    "words": "an altar of obsidian glass",
+    "occ": [
+     "w1138",
+     "w13169",
+     "w38occ25",
+     "w4603occ4",
+     "w1227occ3"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1138",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "altar of obsidian glass",
+      "categories": [
+       "structure"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w13169"
+     },
+     {
+      "words": "obsidian glass",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w4603occ4"
+     }
+    ]
+   },
+   {
+    "line": 170,
+    "words": "the harmonic pathways beneath the city",
+    "occ": [
+     "w20occ123",
+     "w112occ2",
+     "w122",
+     "w341occ6",
+     "w20occ124",
+     "w2632"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w20occ123",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 212,
+    "words": "dormant Void Spire",
+    "occ": [
+     "w7394occ7",
+     "w5570occ12",
+     "w11128occ8"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w7394occ7",
+    "categories": [
+     "structure",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Void Spire",
+      "categories": [
+       "structure"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w5570occ12"
+     }
+    ]
+   },
+   {
+    "line": 214,
+    "words": "neural lattice",
+    "occ": [
+     "w1037",
+     "w406"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1037",
+    "categories": [
+     "structure",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 214,
+    "words": "Spire-9 Echo Prime",
+    "occ": [
+     "w11128occ9",
+     "p189occ32",
+     "w3646",
+     "w9131",
+     "w1439"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w11128occ9",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 214,
+    "words": "central spire",
+    "occ": [
+     "w2636",
+     "w4655occ5"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w2636",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 214,
+    "words": "Void Spire core",
+    "occ": [
+     "w5570occ13",
+     "w11128occ10",
+     "w104"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w5570occ13",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 220,
+    "words": "stasis pods lining the chamber walls",
+    "occ": [
+     "w388",
+     "w3116",
+     "w8147",
+     "w20occ169",
+     "w2662occ2",
+     "w1114"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w388",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "chamber walls",
+      "categories": [
+       "structure"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w2662occ2"
+     }
+    ]
+   },
+   {
+    "line": 224,
+    "words": "newly-forged memoryless clones",
+    "occ": [
+     "w1252",
+     "p189occ37",
+     "w5017",
+     "w19212",
+     "w19213"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1252",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 224,
+    "words": "bipedal constructs",
+    "occ": [
+     "w1469",
+     "w3399"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1469",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 224,
+    "words": "mind-synced pilots",
+    "occ": [
+     "w1750occ7",
+     "p189occ36",
+     "w11801",
+     "w19211"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1750occ7",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 224,
+    "words": "darkwave lances",
+    "occ": [
+     "w19214",
+     "w12591"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w19214",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 224,
+    "words": "legions of engineered troops",
+    "occ": [
+     "w4730",
+     "w38occ61",
+     "w4421",
+     "w11018"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w4730",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 226,
+    "words": "an orbiting fleet",
+    "occ": [
+     "w1138occ7",
+     "w7899",
+     "w4249"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1138occ7",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 226,
+    "words": "orbiting fleet arranged in sacred geometry",
+    "occ": [
+     "w7899",
+     "w4249",
+     "w1884occ2",
+     "w19occ36",
+     "w2875",
+     "w34"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w7899",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "arranged in sacred geometry",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1884occ2"
+     },
+     {
+      "words": "orbiting fleet",
+      "categories": [
+       "structure"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w7899"
+     }
+    ]
+   }
+  ],
+  "light_atmosphere": [
+   {
+    "line": 8,
+    "words": "Colors inverted",
+    "occ": [
+     "w17233",
+     "w9144"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w17233",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 8,
+    "words": "the very concept of self began to dissolve",
+    "occ": [
+     "w20occ4",
+     "w1593",
+     "w327",
+     "w38occ2",
+     "w994",
+     "w577",
+     "w71occ2",
+     "w5096"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w20occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 8,
+    "words": "sound became texture",
+    "occ": [
+     "w567",
+     "w329",
+     "w1510"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w567",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "The sky above was locked in permanent twilight",
+    "occ": [
+     "w10occ5",
+     "w445",
+     "w1213",
+     "w69occ4",
+     "w4568",
+     "w19occ8",
+     "w942",
+     "w7891"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w10occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "sky above was locked in permanent twilight",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w445"
+     },
+     {
+      "words": "locked in permanent twilight",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w4568"
+     },
+     {
+      "words": "permanent twilight",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w942"
+     }
+    ]
+   },
+   {
+    "line": 34,
+    "words": "stars were visible",
+    "occ": [
+     "w1133",
+     "w365",
+     "w1552"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1133",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "neither day nor night, but a haunting in-between state",
+    "occ": [
+     "w3651",
+     "w792",
+     "w7866occ2",
+     "w1683",
+     "p26occ32",
+     "w55occ6",
+     "w27occ8",
+     "w11919",
+     "w19occ9",
+     "p189occ4",
+     "w22",
+     "w4632"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w3651",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "haunting in-between state",
+      "categories": [
+       "light_atmosphere",
+       "appearance"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w11919"
+     },
+     {
+      "words": "neither day nor night",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w3651"
+     }
+    ]
+   },
+   {
+    "line": 34,
+    "words": "ambient light suffused the landscape",
+    "occ": [
+     "w7216",
+     "w1136",
+     "w18819",
+     "w20occ15",
+     "w782"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w7216",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 46,
+    "words": "distant howl echoed across the plains",
+    "occ": [
+     "w1707",
+     "w5732",
+     "w2236",
+     "w84occ2",
+     "w20occ20",
+     "w11349"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1707",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 102,
+    "words": "cobalt light",
+    "occ": [
+     "w13105occ2",
+     "w1136occ3"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w13105occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 124,
+    "words": "half the light was gone forever",
+    "occ": [
+     "w1208occ2",
+     "w20occ83",
+     "w1136occ6",
+     "w69occ11",
+     "w4321",
+     "w4856"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1208occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 142,
+    "words": "permanent twilight",
+    "occ": [
+     "w942occ2",
+     "w7891occ5"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w942occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 144,
+    "words": "subtle variations in the cloud patterns created shifting bands of lighter and darker regions",
+    "occ": [
+     "w1451",
+     "w1505",
+     "w19occ25",
+     "w20occ97",
+     "w7942",
+     "w97occ9",
+     "w661",
+     "w173occ3",
+     "w7563",
+     "w38occ32",
+     "w10710",
+     "w24occ17",
+     "w11412",
+     "w459"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1451",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 144,
+    "words": "waking ash and sleeping ash",
+    "occ": [
+     "w3561",
+     "w447occ20",
+     "w24occ19",
+     "w1125",
+     "w447occ21"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w3561",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 146,
+    "words": "patterns of light in the sky",
+    "occ": [
+     "w97occ10",
+     "w38occ34",
+     "w1136occ11",
+     "w19occ26",
+     "w20occ101",
+     "w445occ5"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w97occ10",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 184,
+    "words": "night began to settle more firmly over the Ashfall Plains",
+    "occ": [
+     "w1683occ3",
+     "w577occ3",
+     "w71occ60",
+     "w2904",
+     "w359occ5",
+     "w9693",
+     "w490",
+     "w20occ133",
+     "w19165occ4",
+     "w13762occ4"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1683occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 188,
+    "words": "dim light of the sanctuary",
+    "occ": [
+     "w2901",
+     "w1136occ13",
+     "w38occ45",
+     "w20occ144",
+     "w4884occ5"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w2901",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 204,
+    "words": "ash continued to fall softly around their protected clearing, covering the world in a blanket of gray that held the memory of fire long extinguished",
+    "occ": [
+     "w447occ22",
+     "w659occ2",
+     "w71occ72",
+     "w1174occ2",
+     "w840",
+     "w267occ6",
+     "w48occ15",
+     "w5063",
+     "w2539occ4",
+     "p26occ124",
+     "w9111",
+     "w20occ150",
+     "w510occ4",
+     "w19occ31",
+     "w27occ42",
+     "w11604",
+     "w38occ49",
+     "w13555occ2",
+     "w60occ27",
+     "w2243occ2",
+     "w20occ151",
+     "w768occ4",
+     "w38occ50",
+     "w3135",
+     "w2024",
+     "w10288"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w447occ22",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "covering the world in a blanket of gray",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w9111"
+     },
+     {
+      "words": "memory of fire long extinguished",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w768occ4"
+     },
+     {
+      "words": "ash continued to fall softly",
+      "categories": [
+       "light_atmosphere",
+       "surroundings"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w447occ22"
+     },
+     {
+      "words": "protected clearing",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w5063"
+     },
+     {
+      "words": "blanket of gray",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w11604"
+     }
+    ]
+   },
+   {
+    "line": 206,
+    "words": "twilight sky",
+    "occ": [
+     "w7891occ6",
+     "w445occ6"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w7891occ6",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 212,
+    "words": "artificial eclipse",
+    "occ": [
+     "w3780",
+     "w5594"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w3780",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 226,
+    "words": "The sky above shimmered",
+    "occ": [
+     "w10occ49",
+     "w445occ7",
+     "w1213occ2",
+     "w3284occ2"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w10occ49",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "sky above shimmered",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w445occ7"
+     }
+    ]
+   }
+  ],
+  "surroundings": [
+   {
+    "line": 22,
+    "words": "survey their surroundings",
+    "occ": [
+     "w3027",
+     "w48occ4",
+     "w9380"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w3027",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "their peaks lost in low-hanging clouds",
+    "occ": [
+     "w48occ6",
+     "w2577",
+     "w314",
+     "w19occ11",
+     "w1365",
+     "p189occ5",
+     "w5569",
+     "w1144"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w48occ6",
+    "categories": [
+     "surroundings",
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "peaks lost in low-hanging clouds",
+      "categories": [
+       "surroundings",
+       "light_atmosphere"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w2577"
+     },
+     {
+      "words": "low-hanging clouds",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1365"
+     }
+    ]
+   },
+   {
+    "line": 34,
+    "words": "Dark, jagged mountains rose in the distance",
+    "occ": [
+     "w5250",
+     "p26occ33",
+     "w11110",
+     "w2184",
+     "w422occ2",
+     "w19occ10",
+     "w20occ16",
+     "w1516"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w5250",
+    "categories": [
+     "surroundings",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Dark, jagged mountains",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w5250"
+     },
+     {
+      "words": "in the distance",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w19occ10"
+     }
+    ]
+   },
+   {
+    "line": 66,
+    "words": "ash billowing behind them",
+    "occ": [
+     "w447occ8",
+     "w19169",
+     "w2506occ2",
+     "w147occ4"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w447occ8",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "ash",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w447occ8"
+     }
+    ]
+   }
+  ],
+  "material": [
+   {
+    "line": 14,
+    "words": "darkness",
+    "occ": [
+     "w1694"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1694",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 42,
+    "words": "ash",
+    "occ": [
+     "w447occ3"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w447occ3",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 54,
+    "words": "obsidian glass",
+    "occ": [
+     "w4603",
+     "w1227"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w4603",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 90,
+    "words": "the swirling ash",
+    "occ": [
+     "w20occ45",
+     "w6856occ2",
+     "w447occ13"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w20occ45",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 92,
+    "words": "the ash",
+    "occ": [
+     "w20occ46",
+     "w447occ14"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w20occ46",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "the stone",
+    "occ": [
+     "w20occ52",
+     "w340"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w20occ52",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 130,
+    "words": "the ash",
+    "occ": [
+     "w20occ90",
+     "w447occ17"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w20occ90",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ],
+    "contains": [
+     {
+      "words": "ash",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w447occ17"
+     }
+    ]
+   },
+   {
+    "line": 162,
+    "words": "the forest",
+    "occ": [
+     "w20occ114",
+     "w1413occ4"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w20occ114",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 214,
+    "words": "mantle of obsidian and gold-threaded psion mesh",
+    "occ": [
+     "w14792",
+     "w38occ56",
+     "w4603occ8",
+     "w24occ27",
+     "w7454",
+     "p189occ33",
+     "w2734",
+     "w19206",
+     "w19207"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w14792",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "gold-threaded psion mesh",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w7454"
+     },
+     {
+      "words": "mantle of obsidian",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w14792"
+     },
+     {
+      "words": "obsidian",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w4603occ8"
+     }
+    ]
+   }
+  ],
+  "appearance": [
+   {
+    "line": 46,
+    "words": "ash dance in spiraling patterns",
+    "occ": [
+     "w447occ4",
+     "w4836",
+     "w19occ14",
+     "w1945",
+     "w97occ3"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w447occ4",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 50,
+    "words": "formation of crystalline structures that pulsed with faint, familiar energy",
+    "occ": [
+     "w152",
+     "w38occ13",
+     "w36",
+     "w779",
+     "w60occ7",
+     "w2167occ2",
+     "w88occ4",
+     "w1839",
+     "p26occ44",
+     "w2932",
+     "w375occ2"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w152",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 62,
+    "words": "dark shapes racing across the ash with unnatural speed",
+    "occ": [
+     "w1698",
+     "w2934",
+     "w10769",
+     "w84occ3",
+     "w20occ32",
+     "w447occ7",
+     "w88occ6",
+     "w6027",
+     "w1794"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1698",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "dark shapes racing across the ash",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1698"
+     },
+     {
+      "words": "ash",
+      "categories": [
+       "terrain",
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w447occ7"
+     }
+    ]
+   },
+   {
+    "line": 66,
+    "words": "branches reaching toward the twilight sky like supplicating hands",
+    "occ": [
+     "w5484",
+     "w767",
+     "w174occ6",
+     "w20occ34",
+     "w7891occ2",
+     "w445occ2",
+     "w32occ2",
+     "w19170",
+     "w570occ2"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w5484",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "branches reaching toward the twilight sky",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w5484"
+     },
+     {
+      "words": "twilight sky",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w7891occ2"
+     }
+    ]
+   },
+   {
+    "line": 176,
+    "words": "another pattern to illuminate",
+    "occ": [
+     "w1484occ2",
+     "w982occ4",
+     "w71occ58",
+     "w12953occ2"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1484occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 204,
+    "words": "glowing eyes",
+    "occ": [
+     "w1837occ2",
+     "w1180occ6"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1837occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 212,
+    "words": "Geometric towers rose like bone-white obelisks",
+    "occ": [
+     "w17669",
+     "w7706",
+     "w422occ5",
+     "w32occ7",
+     "w1282occ4",
+     "p189occ30",
+     "w2131",
+     "w2573"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w17669",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "bone-white obelisks",
+      "categories": [
+       "material",
+       "shape_size",
+       "appearance"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1282occ4"
+     },
+     {
+      "words": "Geometric towers",
+      "categories": [
+       "structure"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w17669"
+     },
+     {
+      "words": "bone-white",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1282occ4"
+     }
+    ]
+   },
+   {
+    "line": 220,
+    "words": "writhing construct of bronze sinew and blackened glass",
+    "occ": [
+     "w5603",
+     "w8978",
+     "w38occ59",
+     "w9135",
+     "w1035",
+     "w24occ28",
+     "w6858",
+     "w1227occ4"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w5603",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "blackened glass",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w6858"
+     },
+     {
+      "words": "bronze sinew",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w9135"
+     }
+    ]
+   }
+  ],
+  "shape_size": [
+   {
+    "line": 50,
+    "words": "half-buried in the ash a few meters away",
+    "occ": [
+     "w1208",
+     "p189occ7",
+     "w493",
+     "w19occ15",
+     "w20occ24",
+     "w447occ5",
+     "w27occ13",
+     "w1514",
+     "w3161",
+     "w1264"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1208",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "ash",
+      "categories": [
+       "material"
+      ],
+      "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w447occ5"
+     }
+    ]
+   },
+   {
+    "line": 66,
+    "words": "loomed closer",
+    "occ": [
+     "w7974",
+     "w1640occ2"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w7974",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "circular clearing",
+    "occ": [
+     "w8194",
+     "w2539"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w8194",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "spatial": [
+   {
+    "line": 8,
+    "words": "toward Umbrageous",
+    "occ": [
+     "w174",
+     "w15267"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w174",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 66,
+    "words": "before them",
+    "occ": [
+     "w326occ4",
+     "w147occ5"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w326occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 112,
+    "words": "at the clearing's edge",
+    "occ": [
+     "w220occ4",
+     "w20occ65",
+     "w2539occ3",
+     "p117occ11",
+     "w561"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w220occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 130,
+    "words": "distant mountains",
+    "occ": [
+     "w1707occ3",
+     "w2184occ2"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w1707occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 130,
+    "words": "beneath the City of Echoes",
+    "occ": [
+     "w341occ5",
+     "w20occ88",
+     "w15999",
+     "w38occ30",
+     "w12458"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w341occ5",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 206,
+    "words": "ancestral homeland",
+    "occ": [
+     "w2287",
+     "w13875occ2"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w2287",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 206,
+    "words": "to the City of Echoes",
+    "occ": [
+     "w71occ73",
+     "w20occ152",
+     "w15999occ7",
+     "w38occ51",
+     "w12458occ7"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w71occ73",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 210,
+    "words": "Orbiting Zar’Vokh",
+    "occ": [
+     "w19203",
+     "w15257",
+     "p15258"
+    ],
+    "ref": "ancestral_debt/shadows_of_umbrageous_fixed#w19203",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ]
+ },
+ "counts": {
+  "description_copies": 239,
+  "unique_spans": 124,
+  "entries": 82,
+  "nested": 42,
+  "by_category": {
+   "terrain": 7,
+   "vegetation": 2,
+   "water": 1,
+   "structure": 20,
+   "light_atmosphere": 20,
+   "surroundings": 4,
+   "material": 9,
+   "appearance": 8,
+   "shape_size": 3,
+   "spatial": 8
+  }
+ },
+ "chapter": "ancestral_debt/shadows_of_umbrageous_fixed",
+ "chapter_number": "088",
+ "source": {
+  "path": "book_17_ancestral_debt/088_shadows_of_umbrageous_fixed.md",
+  "sha256": "fb8b9b6b8ec72c5dcc68f9cf03c449c16d69362b198cf9c424950b60601cde14"
+ },
+ "inputs": {
+  "descriptions_sha256": "605f3c4cf9ec6c3cde0e47a1a774815b6cf573871b0fa490d65b396606ae2c4c",
+  "locations_sha256": "ee9693d6893382055eb6fa06c755433f319244a9b7712b7d366cbda6585ba1aa"
+ }
+}

@@ -1,0 +1,6450 @@
+{
+ "chapter": "lessons_of_inheritance/stone_and_root",
+ "chapter_number": "073",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "5da0ed6292db",
+  "descriptions_sha": "97822a3988d0"
+ },
+ "source": {
+  "path": "book_14_lessons_of_inheritance/073_stone_and_root.md",
+  "sha256": "33b7fc7bfa4131489344ab4e7acc4b7855a3d0af829f5110d3b96598f0b35473"
+ },
+ "subjects": [
+  {
+   "key": "crystalline corridor",
+   "variants": [
+    {
+     "surface": "crystalline corridor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w36"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w36",
+     "occs": [
+      "w36",
+      "w7141"
+     ],
+     "line": 4,
+     "text": "crystalline corridor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "crystalline corridor",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "vast underground cavern",
+     "ref": "lessons_of_inheritance/stone_and_root#w2181",
+     "place": "crystalline corridor",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "living stone",
+     "ref": "lessons_of_inheritance/stone_and_root#w470",
+     "place": "crystalline corridor",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "predated human civilization by eons",
+     "ref": "lessons_of_inheritance/stone_and_root#w2996",
+     "place": "crystalline corridor",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "walls",
+     "ref": "lessons_of_inheritance/stone_and_root#w1114",
+     "place": "crystalline corridor",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "water that had flowed",
+     "ref": "lessons_of_inheritance/stone_and_root#w571",
+     "place": "crystalline corridor",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "underground",
+     "ref": "lessons_of_inheritance/stone_and_root#w2146",
+     "place": "crystalline corridor",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 4,
+     "kind": "place",
+     "words": "The crystalline corridor dissolved around Keen",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 764,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n4 | place | The crystalline corridor dissolved around Keen"
+  },
+  {
+   "key": "akashic records",
+   "variants": [
+    {
+     "surface": "Akashic Records",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w259"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w259",
+     "occs": [
+      "w259",
+      "w260"
+     ],
+     "line": 4,
+     "text": "Akashic Records",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Akashic Records",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "vast underground cavern",
+     "ref": "lessons_of_inheritance/stone_and_root#w2181",
+     "place": "Akashic Records",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "living stone",
+     "ref": "lessons_of_inheritance/stone_and_root#w470",
+     "place": "Akashic Records",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "predated human civilization by eons",
+     "ref": "lessons_of_inheritance/stone_and_root#w2996",
+     "place": "Akashic Records",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "surfaces carved by water",
+     "ref": "lessons_of_inheritance/stone_and_root#w1380",
+     "place": "Akashic Records",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "pressures that had shaped continents when the galaxy was young",
+     "ref": "lessons_of_inheritance/stone_and_root#w5858",
+     "place": "Akashic Records",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 4,
+     "kind": "place",
+     "words": "the Akashic Records",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 777,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n4 | place | the Akashic Records"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w340occ5"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 2,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 4,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 6,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 10,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 12,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 14,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ7",
+     "occs": [
+      "w340occ7"
+     ],
+     "line": 16,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ8",
+     "occs": [
+      "w340occ8"
+     ],
+     "line": 16,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ9",
+     "occs": [
+      "w340occ9"
+     ],
+     "line": 24,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ10",
+     "occs": [
+      "w340occ10"
+     ],
+     "line": 24,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ11",
+     "occs": [
+      "w340occ11"
+     ],
+     "line": 26,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ12",
+     "occs": [
+      "w340occ12"
+     ],
+     "line": 28,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ13",
+     "occs": [
+      "w340occ13"
+     ],
+     "line": 30,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ14",
+     "occs": [
+      "w340occ14"
+     ],
+     "line": 30,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ15",
+     "occs": [
+      "w340occ15"
+     ],
+     "line": 38,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ16",
+     "occs": [
+      "w340occ16"
+     ],
+     "line": 44,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ17",
+     "occs": [
+      "w340occ17"
+     ],
+     "line": 52,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ18",
+     "occs": [
+      "w340occ18"
+     ],
+     "line": 152,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ19",
+     "occs": [
+      "w340occ19"
+     ],
+     "line": 156,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ20",
+     "occs": [
+      "w340occ20"
+     ],
+     "line": 168,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ21",
+     "occs": [
+      "w340occ21"
+     ],
+     "line": 174,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     172,
+     174
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "underground cavern",
+   "variants": [
+    {
+     "surface": "underground cavern",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w2146"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2146",
+     "occs": [
+      "w2146",
+      "w7142"
+     ],
+     "line": 6,
+     "text": "underground cavern",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground cavern",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "vast underground cavern",
+     "ref": "lessons_of_inheritance/stone_and_root#w2181",
+     "place": "underground cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "living stone",
+     "ref": "lessons_of_inheritance/stone_and_root#w470",
+     "place": "underground cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "walls",
+     "ref": "lessons_of_inheritance/stone_and_root#w1114",
+     "place": "underground cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "water that had flowed",
+     "ref": "lessons_of_inheritance/stone_and_root#w571",
+     "place": "underground cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "underground",
+     "ref": "lessons_of_inheritance/stone_and_root#w2146",
+     "place": "underground cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "chamber",
+     "ref": "lessons_of_inheritance/stone_and_root#w2662",
+     "place": "underground cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "stalactites",
+     "ref": "lessons_of_inheritance/stone_and_root#w12914",
+     "place": "underground cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "mineral formations",
+     "ref": "lessons_of_inheritance/stone_and_root#w436",
+     "place": "underground cavern",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "appearance",
+     "words": "vast underground cavern",
+     "occ": [
+      "w2181",
+      "w2146",
+      "w7142"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w2181",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "living stone",
+     "occ": [
+      "w470",
+      "w340occ3"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w470",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "walls",
+     "occ": [
+      "w1114"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1114",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "water that had flowed",
+     "occ": [
+      "w571",
+      "w60occ2",
+      "w98",
+      "w31"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w571",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "chamber",
+     "occ": [
+      "w2662"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w2662",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "inhabitant",
+     "words": "stalactites",
+     "occ": [
+      "w12914"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w12914",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "inhabitant",
+     "words": "mineral formations",
+     "occ": [
+      "w436",
+      "w1389"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w436",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 803,
+    "generated_tokens": 98,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\n6 | appearance | vast underground cavern\n6 | surroundings | living stone\n6 | surroundings | walls\n6 | surroundings | water that had flowed\n8 | surroundings | chamber\n8 | inhabitant | stalactites\n8 | inhabitant | mineral formations"
+  },
+  {
+   "key": "cavern",
+   "variants": [
+    {
+     "surface": "cavern",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w7142occ2"
+    },
+    {
+     "surface": "the cavern",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ81"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142",
+     "occs": [
+      "w7142"
+     ],
+     "line": 6,
+     "text": "cavern",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ2",
+     "occs": [
+      "w7142occ2"
+     ],
+     "line": 8,
+     "text": "cavern",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ3",
+     "occs": [
+      "w7142occ3"
+     ],
+     "line": 10,
+     "text": "cavern",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ4",
+     "occs": [
+      "w7142occ4"
+     ],
+     "line": 12,
+     "text": "cavern",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ5",
+     "occs": [
+      "w7142occ5"
+     ],
+     "line": 16,
+     "text": "cavern",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ6",
+     "occs": [
+      "w7142occ6"
+     ],
+     "line": 18,
+     "text": "cavern",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ7",
+     "occs": [
+      "w7142occ7"
+     ],
+     "line": 24,
+     "text": "cavern",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ8",
+     "occs": [
+      "w7142occ8"
+     ],
+     "line": 26,
+     "text": "cavern",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ9",
+     "occs": [
+      "w7142occ9"
+     ],
+     "line": 38,
+     "text": "cavern",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ10",
+     "occs": [
+      "w7142occ10"
+     ],
+     "line": 56,
+     "text": "cavern",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     56,
+     56
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cavern",
+     "status": "described",
+     "facts": 22
+    },
+    {
+     "surface": "the cavern",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    24,
+    26,
+    38,
+    56,
+    58
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "vast underground cavern",
+     "ref": "lessons_of_inheritance/stone_and_root#w2181",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "living stone pulsed with slow, patient rhythms",
+     "ref": "lessons_of_inheritance/stone_and_root#w470",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "walls breathed with geological time",
+     "ref": "lessons_of_inheritance/stone_and_root#w1114",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "surfaces carved by water",
+     "ref": "lessons_of_inheritance/stone_and_root#w1380",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "water that had flowed before the first star learned to shine",
+     "ref": "lessons_of_inheritance/stone_and_root#w571",
+     "place": "cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "pressures that had shaped continents",
+     "ref": "lessons_of_inheritance/stone_and_root#w5858",
+     "place": "cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "chamber existed in a state of perpetual becoming",
+     "ref": "lessons_of_inheritance/stone_and_root#w2662",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "stalactites grew and shifted",
+     "ref": "lessons_of_inheritance/stone_and_root#w12914",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "mineral formations rearranged themselves",
+     "ref": "lessons_of_inheritance/stone_and_root#w436",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "Foundation Chamber",
+     "ref": "lessons_of_inheritance/stone_and_root#w2805",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "stone vibration",
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ4",
+     "place": "cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "rock formations sing",
+     "ref": "lessons_of_inheritance/stone_and_root#w632",
+     "place": "cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "stone's solidity",
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ6",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "nearest wall",
+     "ref": "lessons_of_inheritance/stone_and_root#w1398",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "Each crystal",
+     "ref": "lessons_of_inheritance/stone_and_root#w1051occ2",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "every mineral grain",
+     "ref": "lessons_of_inheritance/stone_and_root#w1116",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "ocean floor",
+     "ref": "lessons_of_inheritance/stone_and_root#w1255",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "seas that covered continents",
+     "ref": "lessons_of_inheritance/stone_and_root#w14389",
+     "place": "cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "water carving passages through solid rock",
+     "ref": "lessons_of_inheritance/stone_and_root#w571occ2",
+     "place": "cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "crystallized minerals into patterns of impossible beauty",
+     "ref": "lessons_of_inheritance/stone_and_root#w471",
+     "place": "cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "flowstone formations throughout the cavern",
+     "ref": "lessons_of_inheritance/stone_and_root#w18391",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 18,
+     "words": "gentle bioluminescence",
+     "ref": "lessons_of_inheritance/stone_and_root#w2718",
+     "place": "cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 56,
+     "words": "the cavern around them began to transform into something that resembled a vast map of the planetary network",
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ81",
+     "place": "the cavern",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "root systems",
+     "ref": "lessons_of_inheritance/stone_and_root#w2648occ6",
+     "place": "the cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "trees",
+     "ref": "lessons_of_inheritance/stone_and_root#w1714",
+     "place": "the cavern",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "vast underground cavern",
+     "occ": [
+      "w2181",
+      "w2146",
+      "w7142"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w2181",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "living stone pulsed with slow, patient rhythms",
+     "occ": [
+      "w470",
+      "w340occ3",
+      "w2167",
+      "w88",
+      "w473",
+      "p26occ4",
+      "w145",
+      "w2096"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w470",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "walls breathed with geological time",
+     "occ": [
+      "w1114",
+      "w481",
+      "w88occ2",
+      "w475",
+      "w328"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1114",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "surfaces carved by water",
+     "occ": [
+      "w1380",
+      "w443",
+      "w618occ2",
+      "w571"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1380",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "water that had flowed before the first star learned to shine",
+     "occ": [
+      "w571",
+      "w60occ2",
+      "w98",
+      "w31",
+      "w326",
+      "w20occ3",
+      "w70",
+      "w3013",
+      "w2134",
+      "w71",
+      "w15930"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w571",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "pressures that had shaped continents",
+     "occ": [
+      "w5858",
+      "w60occ3",
+      "w98occ2",
+      "w352",
+      "w568"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w5858",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "chamber existed in a state of perpetual becoming",
+     "occ": [
+      "w2662",
+      "w18",
+      "w19occ3",
+      "w27occ2",
+      "w4632",
+      "w38occ3",
+      "w4539",
+      "w1204"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w2662",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "stalactites grew and shifted",
+     "occ": [
+      "w12914",
+      "w954",
+      "w24occ4",
+      "w1572"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w12914",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "mineral formations rearranged themselves",
+     "occ": [
+      "w436",
+      "w1389",
+      "w7556",
+      "w705"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w436",
+     "in_pass2": true
+    },
+    {
+     "line": 10,
+     "kind": "alias",
+     "words": "Foundation Chamber",
+     "occ": [
+      "w2805",
+      "w4897"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w2805",
+     "in_pass2": true
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "stone vibration",
+     "occ": [
+      "w340occ4",
+      "w1473"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "rock formations sing",
+     "occ": [
+      "w632",
+      "w1389occ2",
+      "w2738"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w632",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "stone's solidity",
+     "occ": [
+      "w340occ6",
+      "p117occ5",
+      "w11551"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "nearest wall",
+     "occ": [
+      "w1398",
+      "w1709"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1398",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Each crystal",
+     "occ": [
+      "w1051occ2",
+      "w1113"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1051occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "every mineral grain",
+     "occ": [
+      "w1116",
+      "w436occ3",
+      "w1337"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1116",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "former_state",
+     "words": "ocean floor",
+     "occ": [
+      "w1255",
+      "w3710"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1255",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "seas that covered continents",
+     "occ": [
+      "w14389",
+      "w60occ14",
+      "w3180",
+      "w568occ2"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w14389",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "water carving passages through solid rock",
+     "occ": [
+      "w571occ2",
+      "w2757",
+      "w2737",
+      "w35occ3",
+      "w4777",
+      "w632occ3"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w571occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "crystallized minerals into patterns of impossible beauty",
+     "occ": [
+      "w471",
+      "w472",
+      "w65occ4",
+      "w97occ2",
+      "w38occ14",
+      "w802",
+      "w2571"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w471",
+     "in_pass2": true
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "flowstone formations throughout the cavern",
+     "occ": [
+      "w18391",
+      "w1389occ3",
+      "w946",
+      "w20occ23",
+      "w7142occ6"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w18391",
+     "in_pass2": true
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "gentle bioluminescence",
+     "occ": [
+      "w2718",
+      "w1655"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w2718",
+     "in_pass2": true
+    },
+    {
+     "line": 56,
+     "kind": "surroundings",
+     "words": "the cavern around them began to transform into something that resembled a vast map of the planetary network",
+     "occ": [
+      "w20occ81",
+      "w7142occ10",
+      "w267occ3",
+      "w147occ2",
+      "w577occ4",
+      "w71occ47",
+      "w2044",
+      "w65occ10",
+      "w128occ4",
+      "w60occ36",
+      "w1394",
+      "w27occ19",
+      "w2181occ7",
+      "w4589",
+      "w38occ41",
+      "w20occ82",
+      "w103occ5",
+      "w2800occ6"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ81",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "root systems",
+     "occ": [
+      "w2648occ6",
+      "w2649occ4"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w2648occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "trees",
+     "occ": [
+      "w1714"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1714",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 10.4,
+    "truncated": false,
+    "prompt_tokens": 2102,
+    "generated_tokens": 459,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | yes\nf11 | no\nf12 | no\nf13 | yes\nf14 | yes\nf15 | yes\nf16 | yes\nf17 | yes\nf18 | no\nf19 | no\nf20 | no\nf21 | yes\nf22 | yes\nf23 | yes\nf24 | no\nf25 | no\n6 | surroundings | vast underground cavern\n6 | surroundings | living stone pulsed with slow, patient rhythms\n6 | surroundings | walls breathed with geological time\n6 | surroundings | surfaces carved by water\n6 | surroundings | water that had flowed before the first star learned to shine\n6 | surroundings | pressures that had shaped continents\n8 | surroundings | chamber existed in a state of perpetual becoming\n8 | surroundings | stalactites grew and shifted\n8 | surroundings | mineral formations rearranged themselves\n10 | alias | Foundation Chamber\n10 | surroundings | stone vibration\n10 | surroundings | rock formations sing\n14 | surroundings | stone's solidity\n14 | surroundings | nearest wall\n14 | surroundings | Each crystal\n14 | surroundings | every mineral grain\n16 | former_state | ocean floor\n16 | surroundings | seas that covered continents\n16 | surroundings | water carving passages through solid rock\n16 | surroundings | crystallized minerals into patterns of impossible beauty\n18 | surroundings | flowstone formations throughout the cavern\n18 | surroundings | gentle bioluminescence\n56 | surroundings | the cavern around them began to transform into something that resembled a vast map of the planetary network\n58 | surroundings | root systems\n58 | surroundings | trees"
+  },
+  {
+   "key": "living stone",
+   "variants": [
+    {
+     "surface": "living stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w470"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w470",
+     "occs": [
+      "w470",
+      "w340occ3"
+     ],
+     "line": 6,
+     "text": "living stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ4",
+     "occs": [
+      "w470occ4",
+      "w340occ12"
+     ],
+     "line": 28,
+     "text": "living stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ5",
+     "occs": [
+      "w470occ5",
+      "w340occ15"
+     ],
+     "line": 38,
+     "text": "living stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ11",
+     "occs": [
+      "w470occ11",
+      "w340occ19"
+     ],
+     "line": 156,
+     "text": "living stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ12",
+     "occs": [
+      "w470occ12",
+      "w340occ20"
+     ],
+     "line": 168,
+     "text": "living stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     168,
+     168
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w2662occ2"
+    },
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ178"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 8,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w4897",
+     "occs": [
+      "w4897"
+     ],
+     "line": 10,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 28,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 36,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 86,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 140,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w4897occ2",
+     "occs": [
+      "w4897occ2"
+     ],
+     "line": 150,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w4897occ3",
+     "occs": [
+      "w4897occ3"
+     ],
+     "line": 156,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w4897occ4",
+     "occs": [
+      "w4897occ4"
+     ],
+     "line": 166,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2662occ6",
+     "occs": [
+      "w2662occ6"
+     ],
+     "line": 168,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     168,
+     168
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "chamber",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    10,
+    28,
+    36,
+    86,
+    140,
+    150,
+    156,
+    166,
+    168
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "deep, slow pulse",
+     "ref": "lessons_of_inheritance/stone_and_root#w494occ2",
+     "place": "chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "patient, deliberate consciousness",
+     "ref": "lessons_of_inheritance/stone_and_root#w145occ3",
+     "place": "chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "chamber",
+     "ref": "lessons_of_inheritance/stone_and_root#w2662occ2",
+     "place": "chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 140,
+     "words": "harmonic resonance",
+     "ref": "lessons_of_inheritance/stone_and_root#w112",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 166,
+     "words": "The Foundation Chamber",
+     "ref": "lessons_of_inheritance/stone_and_root#w10occ53",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 166,
+     "words": "crystal",
+     "ref": "lessons_of_inheritance/stone_and_root#w1113occ7",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 168,
+     "words": "living stone",
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ12",
+     "place": "the chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 8,
+     "kind": "place",
+     "words": "The chamber existed in a state of perpetual becoming—stalactites grew and shifted",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 10,
+     "kind": "place",
+     "words": "Welcome to the Foundation Chamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 28,
+     "kind": "place",
+     "words": "consciousness that pervaded the chamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 36,
+     "kind": "place",
+     "words": "Keen's consciousness settled into harmony with the chamber's deep rhythms",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 86,
+     "kind": "place",
+     "words": "flowstone formations throughout the chamber pulse with harmonious light",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 140,
+     "kind": "place",
+     "words": "mineral formations throughout the chamber ring with harmonic resonance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 150,
+     "kind": "place",
+     "words": "training in the Foundation Chamber reached completion",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 156,
+     "kind": "place",
+     "words": "Standing in the Foundation Chamber, surrounded by living stone that pulsed with geological patience",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 166,
+     "kind": "place",
+     "words": "The Foundation Chamber pulsed with approval",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 168,
+     "kind": "place",
+     "words": "look around the chamber where living stone had taught her",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.9,
+    "truncated": false,
+    "prompt_tokens": 1670,
+    "generated_tokens": 250,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | no\nf7 | yes\n8 | place | The chamber existed in a state of perpetual becoming—stalactites grew and shifted\n10 | place | Welcome to the Foundation Chamber\n28 | place | consciousness that pervaded the chamber\n36 | place | Keen's consciousness settled into harmony with the chamber's deep rhythms\n86 | place | flowstone formations throughout the chamber pulse with harmonious light\n140 | place | mineral formations throughout the chamber ring with harmonic resonance\n150 | place | training in the Foundation Chamber reached completion\n156 | place | Standing in the Foundation Chamber, surrounded by living stone that pulsed with geological patience\n166 | place | The Foundation Chamber pulsed with approval\n168 | place | look around the chamber where living stone had taught her"
+  },
+  {
+   "key": "mineral formations",
+   "variants": [
+    {
+     "surface": "mineral formations",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w436occ7"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w436",
+     "occs": [
+      "w436",
+      "w1389"
+     ],
+     "line": 8,
+     "text": "mineral formations",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w436occ4",
+     "occs": [
+      "w436occ4",
+      "w1389occ4"
+     ],
+     "line": 38,
+     "text": "mineral formations",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w436occ5",
+     "occs": [
+      "w436occ5",
+      "w1389occ5"
+     ],
+     "line": 42,
+     "text": "mineral formations",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w436occ7",
+     "occs": [
+      "w436occ7",
+      "w1389occ7"
+     ],
+     "line": 106,
+     "text": "mineral formations",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w436occ8",
+     "occs": [
+      "w436occ8",
+      "w1389occ8"
+     ],
+     "line": 140,
+     "text": "mineral formations",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     140,
+     140
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "foundation chamber",
+   "variants": [
+    {
+     "surface": "the Foundation Chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ188"
+    },
+    {
+     "surface": "Foundation Chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w2805"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2805",
+     "occs": [
+      "w2805",
+      "w4897"
+     ],
+     "line": 10,
+     "text": "Foundation Chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2805occ3",
+     "occs": [
+      "w2805occ3",
+      "w4897occ2"
+     ],
+     "line": 150,
+     "text": "Foundation Chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2805occ4",
+     "occs": [
+      "w2805occ4",
+      "w4897occ3"
+     ],
+     "line": 156,
+     "text": "Foundation Chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2805occ5",
+     "occs": [
+      "w2805occ5",
+      "w4897occ4"
+     ],
+     "line": 166,
+     "text": "Foundation Chamber",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     166,
+     166
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Foundation Chamber",
+     "status": "described",
+     "facts": 5
+    },
+    {
+     "surface": "Foundation Chamber",
+     "status": "described",
+     "facts": 13
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    10,
+    12,
+    150,
+    152,
+    156,
+    166
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 150,
+     "words": "Foundation Chamber",
+     "ref": "lessons_of_inheritance/stone_and_root#w2805occ3",
+     "place": "the Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 152,
+     "words": "stone walls",
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ18",
+     "place": "the Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 156,
+     "words": "living stone",
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ11",
+     "place": "the Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 156,
+     "words": "geological patience",
+     "ref": "lessons_of_inheritance/stone_and_root#w475occ10",
+     "place": "the Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 156,
+     "words": "surrounded by",
+     "ref": "lessons_of_inheritance/stone_and_root#w1242",
+     "place": "the Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "cavern",
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ2",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "stalactites",
+     "ref": "lessons_of_inheritance/stone_and_root#w12914",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "mineral formations",
+     "ref": "lessons_of_inheritance/stone_and_root#w436",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "perpetual becoming",
+     "ref": "lessons_of_inheritance/stone_and_root#w4539",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "cavern walls",
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ3",
+     "place": "Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "stone vibration",
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ4",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "harmonics",
+     "ref": "lessons_of_inheritance/stone_and_root#w998",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "symphony of geological music",
+     "ref": "lessons_of_inheritance/stone_and_root#w4481",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "living rock",
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ2",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "bark-smooth skin",
+     "ref": "lessons_of_inheritance/stone_and_root#w1395",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "eyes",
+     "ref": "lessons_of_inheritance/stone_and_root#w1180",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "limbs",
+     "ref": "lessons_of_inheritance/stone_and_root#w1319",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "through the cavern walls",
+     "ref": "lessons_of_inheritance/stone_and_root#w35occ2",
+     "place": "Foundation Chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "cavern walls",
+     "occ": [
+      "w7142occ3",
+      "w1114occ2"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "living rock",
+     "occ": [
+      "w470occ2",
+      "w632occ2"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 156,
+     "kind": "surroundings",
+     "words": "living stone",
+     "occ": [
+      "w470occ11",
+      "w340occ19"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ11",
+     "in_pass2": true
+    },
+    {
+     "line": 156,
+     "kind": "surroundings",
+     "words": "geological patience",
+     "occ": [
+      "w475occ10",
+      "w474occ3"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w475occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 156,
+     "kind": "surroundings",
+     "words": "surrounded by",
+     "occ": [
+      "w1242",
+      "w618occ9"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1242",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.0,
+    "truncated": false,
+    "prompt_tokens": 1420,
+    "generated_tokens": 162,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | yes\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\n10 | surroundings | cavern walls\n12 | surroundings | living rock\n156 | surroundings | living stone\n156 | surroundings | geological patience\n156 | surroundings | surrounded by"
+  },
+  {
+   "key": "planet",
+   "variants": [
+    {
+     "surface": "the planet",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ153"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268",
+     "occs": [
+      "w268"
+     ],
+     "line": 10,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ2",
+     "occs": [
+      "w268occ2"
+     ],
+     "line": 44,
+     "text": "planet",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ3",
+     "occs": [
+      "w268occ3"
+     ],
+     "line": 52,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ4",
+     "occs": [
+      "w268occ4"
+     ],
+     "line": 52,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ5",
+     "occs": [
+      "w268occ5"
+     ],
+     "line": 54,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ6",
+     "occs": [
+      "w268occ6"
+     ],
+     "line": 86,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ7",
+     "occs": [
+      "w268occ7"
+     ],
+     "line": 96,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ8",
+     "occs": [
+      "w268occ8"
+     ],
+     "line": 98,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ9",
+     "occs": [
+      "w268occ9"
+     ],
+     "line": 120,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ10",
+     "occs": [
+      "w268occ10"
+     ],
+     "line": 122,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ11",
+     "occs": [
+      "w268occ11"
+     ],
+     "line": 128,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ12",
+     "occs": [
+      "w268occ12"
+     ],
+     "line": 152,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ13",
+     "occs": [
+      "w268occ13"
+     ],
+     "line": 160,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w268occ14",
+     "occs": [
+      "w268occ14"
+     ],
+     "line": 162,
+     "text": "planet",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the planet",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    44,
+    52,
+    54,
+    86,
+    96,
+    98,
+    120,
+    122,
+    128,
+    152,
+    160,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 120,
+     "words": "cooling of the original molten surface",
+     "ref": "lessons_of_inheritance/stone_and_root#w2915",
+     "place": "the planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 120,
+     "words": "formation of oceans",
+     "ref": "lessons_of_inheritance/stone_and_root#w152occ6",
+     "place": "the planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 120,
+     "words": "emergence of life",
+     "ref": "lessons_of_inheritance/stone_and_root#w1163",
+     "place": "the planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 120,
+     "words": "primordial chemical reactions",
+     "ref": "lessons_of_inheritance/stone_and_root#w66",
+     "place": "the planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 120,
+     "words": "single-celled organisms",
+     "ref": "lessons_of_inheritance/stone_and_root#w1201occ4",
+     "place": "the planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 120,
+     "words": "multicellular life",
+     "ref": "lessons_of_inheritance/stone_and_root#w18412",
+     "place": "the planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 120,
+     "words": "consciousness emerged",
+     "ref": "lessons_of_inheritance/stone_and_root#w30occ31",
+     "place": "the planet",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "a symphony of geological music",
+     "occ": [
+      "w27occ3",
+      "w4481",
+      "w38occ5",
+      "w475occ2",
+      "w2562"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w27occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "Every root system shares information across vast distances",
+     "occ": [
+      "w1797occ4",
+      "w2648occ4",
+      "w382",
+      "w18396",
+      "w1799occ3",
+      "w84occ4",
+      "w2181occ4",
+      "w1965occ2"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1797occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "connecting to pathways that led to every corner of the planet",
+     "occ": [
+      "w5092",
+      "w71occ39",
+      "w122occ2",
+      "w60occ34",
+      "w529",
+      "w71occ40",
+      "w1116occ4",
+      "w7617",
+      "w38occ39",
+      "w20occ76",
+      "w268occ3"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w5092",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "the planet has been forced to operate without a translator",
+     "occ": [
+      "w20occ78",
+      "w268occ4",
+      "w126occ3",
+      "w244occ6",
+      "w1027",
+      "w71occ42",
+      "w4294",
+      "w356",
+      "w27occ17",
+      "w1460occ2"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ78",
+     "in_pass2": false
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "industrial civilization stripped its forests, poisoned its waters, and disrupted its carefully balanced systems",
+     "occ": [
+      "w15678",
+      "w709occ2",
+      "w3281",
+      "w265occ11",
+      "w2401occ2",
+      "p26occ63",
+      "w4064",
+      "w265occ12",
+      "w2741",
+      "p26occ64",
+      "w24occ19",
+      "w3784",
+      "w265occ13",
+      "w486",
+      "w5205",
+      "w2649occ3"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w15678",
+     "in_pass2": false
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "flowstone formations throughout the chamber pulse with harmonious light",
+     "occ": [
+      "w18391occ2",
+      "w1389occ6",
+      "w946occ2",
+      "w20occ119",
+      "w2662occ4",
+      "w1838occ3",
+      "w88occ25",
+      "w6688",
+      "w1136"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w18391occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "the network heal itself through her translation and coordination",
+     "occ": [
+      "w20occ133",
+      "w2800occ21",
+      "w3673occ2",
+      "w271occ9",
+      "w35occ22",
+      "w109occ42",
+      "w2301",
+      "w24occ32",
+      "w1551"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ133",
+     "in_pass2": false
+    },
+    {
+     "line": 98,
+     "kind": "surroundings",
+     "words": "root networks that spanned continents",
+     "occ": [
+      "w2648occ9",
+      "w37occ3",
+      "w60occ49",
+      "w2816occ3",
+      "w568occ4"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w2648occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 120,
+     "kind": "former_state",
+     "words": "the cooling of the original molten surface",
+     "occ": [
+      "w20occ154",
+      "w2915",
+      "w38occ76",
+      "w20occ155",
+      "w2227",
+      "w1681",
+      "w398occ8"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ154",
+     "in_pass2": true
+    },
+    {
+     "line": 120,
+     "kind": "former_state",
+     "words": "the first formation of oceans",
+     "occ": [
+      "w20occ156",
+      "w70occ6",
+      "w152occ6",
+      "w38occ77",
+      "w423occ2"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ156",
+     "in_pass2": true
+    },
+    {
+     "line": 120,
+     "kind": "former_state",
+     "words": "the emergence of life from primordial chemical reactions",
+     "occ": [
+      "w20occ157",
+      "w1163",
+      "w38occ78",
+      "w452occ2",
+      "w63occ18",
+      "w66",
+      "w1925occ4",
+      "w1751"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ157",
+     "in_pass2": true
+    },
+    {
+     "line": 120,
+     "kind": "former_state",
+     "words": "single-celled organisms learned to cooperate",
+     "occ": [
+      "w1201occ4",
+      "p189occ4",
+      "w18411",
+      "w13445occ2",
+      "w2134occ3",
+      "w71occ94",
+      "w4234"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1201occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 120,
+     "kind": "former_state",
+     "words": "multicellular life learned to adapt",
+     "occ": [
+      "w18412",
+      "w452occ3",
+      "w2134occ4",
+      "w71occ95",
+      "w538"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w18412",
+     "in_pass2": true
+    },
+    {
+     "line": 120,
+     "kind": "former_state",
+     "words": "consciousness emerged from the interaction of countless smaller intelligences",
+     "occ": [
+      "w30occ31",
+      "w1236occ3",
+      "w63occ19",
+      "w20occ159",
+      "w1048occ2",
+      "w38occ80",
+      "w852occ4",
+      "w1430occ4",
+      "w6719occ2"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w30occ31",
+     "in_pass2": true
+    },
+    {
+     "line": 122,
+     "kind": "surroundings",
+     "words": "Its roots extended through dimensions that human understanding couldn't quite grasp",
+     "occ": [
+      "w1403",
+      "w7780",
+      "w135occ3",
+      "w35occ30",
+      "w250occ2",
+      "w60occ54",
+      "w5447occ9",
+      "w638occ6",
+      "w78occ15",
+      "p395occ2",
+      "w1190occ3",
+      "w6131"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1403",
+     "in_pass2": false
+    },
+    {
+     "line": 128,
+     "kind": "surroundings",
+     "words": "a structure that would maintain her connection to the planetary network",
+     "occ": [
+      "w27occ47",
+      "w1594occ2",
+      "w60occ57",
+      "w704occ5",
+      "w676",
+      "w109occ65",
+      "w302occ4",
+      "w71occ104",
+      "w20occ166",
+      "w103occ15",
+      "w2800occ29"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w27occ47",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "the focusing crystal pulsing in harmony with her heartbeat",
+     "occ": [
+      "w20occ192",
+      "w5123occ3",
+      "w1113occ6",
+      "w2803",
+      "w19occ34",
+      "w720occ3",
+      "w88occ39",
+      "w109occ81",
+      "w1450occ3"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ192",
+     "in_pass2": false
+    },
+    {
+     "line": 160,
+     "kind": "surroundings",
+     "words": "The shadow of cosmic conflict was spreading across Earth",
+     "occ": [
+      "w10occ50",
+      "w799occ2",
+      "w38occ108",
+      "w58occ14",
+      "w1563occ2",
+      "w69occ43",
+      "w2926",
+      "w84occ10",
+      "w116occ8"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w10occ50",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "disturbances on the surface—conflicts and challenges",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 9.5,
+    "truncated": false,
+    "prompt_tokens": 2072,
+    "generated_tokens": 413,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\n10 | surroundings | a symphony of geological music\n44 | surroundings | Every root system shares information across vast distances\n52 | surroundings | connecting to pathways that led to every corner of the planet\n52 | surroundings | the planet has been forced to operate without a translator\n54 | surroundings | industrial civilization stripped its forests, poisoned its waters, and disrupted its carefully balanced systems\n86 | surroundings | flowstone formations throughout the chamber pulse with harmonious light\n96 | surroundings | the network heal itself through her translation and coordination\n98 | surroundings | root networks that spanned continents\n120 | former_state | the cooling of the original molten surface\n120 | former_state | the first formation of oceans\n120 | former_state | the emergence of life from primordial chemical reactions\n120 | former_state | single-celled organisms learned to cooperate\n120 | former_state | multicellular life learned to adapt\n120 | former_state | consciousness emerged from the interaction of countless smaller intelligences\n122 | surroundings | Its roots extended through dimensions that human understanding couldn't quite grasp\n128 | surroundings | a structure that would maintain her connection to the planetary network\n152 | surroundings | the focusing crystal pulsing in harmony with her heartbeat\n160 | surroundings | The shadow of cosmic conflict was spreading across Earth\n162 | surroundings | disturbances on the surface—conflicts and challenges"
+  },
+  {
+   "key": "wall",
+   "variants": [
+    {
+     "surface": "wall",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w1709"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1709",
+     "occs": [
+      "w1709"
+     ],
+     "line": 14,
+     "text": "wall",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1709occ2",
+     "occs": [
+      "w1709occ2"
+     ],
+     "line": 62,
+     "text": "wall",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "wall",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    14,
+    16,
+    62
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 12,
+     "words": "bark-smooth skin that shifted between mineral and organic textures",
+     "ref": "lessons_of_inheritance/stone_and_root#w1395",
+     "place": "wall",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "eyes that held the deep patience of geological ages",
+     "ref": "lessons_of_inheritance/stone_and_root#w1180",
+     "place": "wall",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "limbs that seemed to extend through the cavern walls in dimensions that eyes couldn't quite follow",
+     "ref": "lessons_of_inheritance/stone_and_root#w1319",
+     "place": "wall",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "stone",
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ6",
+     "place": "wall",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "crystal",
+     "ref": "lessons_of_inheritance/stone_and_root#w1113",
+     "place": "wall",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "mineral grain",
+     "ref": "lessons_of_inheritance/stone_and_root#w436occ3",
+     "place": "wall",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "ocean floor",
+     "ref": "lessons_of_inheritance/stone_and_root#w1255",
+     "place": "wall",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "tectonic plates",
+     "ref": "lessons_of_inheritance/stone_and_root#w431",
+     "place": "wall",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "seas that covered continents",
+     "ref": "lessons_of_inheritance/stone_and_root#w14389",
+     "place": "wall",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "water carving passages",
+     "ref": "lessons_of_inheritance/stone_and_root#w571occ2",
+     "place": "wall",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "impossible beauty",
+     "ref": "lessons_of_inheritance/stone_and_root#w802",
+     "place": "wall",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "nearest wall",
+     "occ": [
+      "w1398",
+      "w1709"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w1398",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 62,
+     "kind": "figurative",
+     "words": "gentle but immovable wall",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 1076,
+    "generated_tokens": 88,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n14 | surroundings | nearest wall\n62 | figurative | gentle but immovable wall"
+  },
+  {
+   "key": "ocean floor",
+   "variants": [
+    {
+     "surface": "ocean floor",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w1255"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1255",
+     "occs": [
+      "w1255",
+      "w3710"
+     ],
+     "line": 16,
+     "text": "ocean floor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ocean floor",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 667,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | ocean floor"
+  },
+  {
+   "key": "flowstone formations",
+   "variants": [
+    {
+     "surface": "flowstone formations",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w18391"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w18391",
+     "occs": [
+      "w18391",
+      "w1389occ3"
+     ],
+     "line": 18,
+     "text": "flowstone formations",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w18391occ2",
+     "occs": [
+      "w18391occ2",
+      "w1389occ6"
+     ],
+     "line": 86,
+     "text": "flowstone formations",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     18,
+     18
+    ],
+    [
+     86,
+     86
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "cavern floor",
+   "variants": [
+    {
+     "surface": "cavern floor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w7142occ7"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ7",
+     "occs": [
+      "w7142occ7",
+      "w3710occ2"
+     ],
+     "line": 24,
+     "text": "cavern floor",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w7142occ8",
+     "occs": [
+      "w7142occ8",
+      "w3710occ3"
+     ],
+     "line": 26,
+     "text": "cavern floor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     26,
+     26
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cavern floor",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    26
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 24,
+     "words": "directly into the cavern floor",
+     "ref": "lessons_of_inheritance/stone_and_root#w2272",
+     "place": "cavern floor",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "stone itself",
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ9",
+     "place": "cavern floor",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "living rock",
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ3",
+     "place": "cavern floor",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "soft earth",
+     "ref": "lessons_of_inheritance/stone_and_root#w1723",
+     "place": "cavern floor",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "a meditative posture that seemed to root them directly into the cavern floor",
+     "occ": [
+      "w27occ6",
+      "w18379",
+      "w2378",
+      "w60occ19",
+      "w780occ2",
+      "w71occ13",
+      "w2648occ2",
+      "w147",
+      "w2272",
+      "w65occ6",
+      "w20occ29",
+      "w7142occ7",
+      "w3710occ2"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w27occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "Keen lowered herself to the cavern floor, feeling the living rock adjust to accommodate her presence",
+     "occ": [
+      "w6613occ6",
+      "w2389",
+      "w766occ2",
+      "w71occ14",
+      "w20occ33",
+      "w7142occ8",
+      "w3710occ3",
+      "p26occ32",
+      "w1790",
+      "w20occ34",
+      "w470occ3",
+      "w632occ4",
+      "w2526",
+      "w71occ15",
+      "w2531",
+      "w109occ15",
+      "w863occ2"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w6613occ6",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 785,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\n24 | surroundings | a meditative posture that seemed to root them directly into the cavern floor\n26 | surroundings | Keen lowered herself to the cavern floor, feeling the living rock adjust to accommodate her presence"
+  },
+  {
+   "key": "immediate cavern",
+   "variants": [
+    {
+     "surface": "the immediate cavern",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ52"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w888",
+     "occs": [
+      "w888",
+      "w7142occ9"
+     ],
+     "line": 38,
+     "text": "immediate cavern",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the immediate cavern",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "the slow breath of living stone",
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ53",
+     "place": "the immediate cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "the patient growth of mineral formations",
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ54",
+     "place": "the immediate cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "ancient intelligence that pervaded every surface",
+     "ref": "lessons_of_inheritance/stone_and_root#w821",
+     "place": "the immediate cavern",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "immediate cavern",
+     "ref": "lessons_of_inheritance/stone_and_root#w888",
+     "place": "the immediate cavern",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "the slow breath of living stone, the patient growth of mineral formations, the ancient intelligence that pervaded every surface",
+     "occ": [
+      "w20occ53",
+      "w473occ5",
+      "w2163",
+      "w38occ25",
+      "w470occ5",
+      "w340occ15",
+      "p26occ48",
+      "w20occ54",
+      "w145occ4",
+      "w1997",
+      "w38occ26",
+      "w436occ4",
+      "w1389occ4",
+      "p26occ49",
+      "w20occ55",
+      "w821",
+      "w2173occ2",
+      "w60occ25",
+      "w18271occ2",
+      "w1116occ2",
+      "w398"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ53",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n38 | surroundings | the slow breath of living stone, the patient growth of mineral formations, the ancient intelligence that pervaded every surface"
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w116occ9"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 4,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 10,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 18,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ4",
+     "occs": [
+      "w1717occ4"
+     ],
+     "line": 20,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ5",
+     "occs": [
+      "w1717occ5"
+     ],
+     "line": 20,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ6",
+     "occs": [
+      "w1717occ6"
+     ],
+     "line": 26,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ7",
+     "occs": [
+      "w1717occ7"
+     ],
+     "line": 30,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ8",
+     "occs": [
+      "w1717occ8"
+     ],
+     "line": 34,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 40,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ9",
+     "occs": [
+      "w1717occ9"
+     ],
+     "line": 42,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 46,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ10",
+     "occs": [
+      "w1717occ10"
+     ],
+     "line": 60,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ11",
+     "occs": [
+      "w1717occ11"
+     ],
+     "line": 84,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ12",
+     "occs": [
+      "w1717occ12"
+     ],
+     "line": 84,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ13",
+     "occs": [
+      "w1717occ13"
+     ],
+     "line": 96,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ14",
+     "occs": [
+      "w1717occ14"
+     ],
+     "line": 98,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 100,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ15",
+     "occs": [
+      "w1717occ15"
+     ],
+     "line": 102,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ16",
+     "occs": [
+      "w1717occ16"
+     ],
+     "line": 126,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 132,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ17",
+     "occs": [
+      "w1717occ17"
+     ],
+     "line": 140,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w116occ5",
+     "occs": [
+      "w116occ5"
+     ],
+     "line": 142,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ18",
+     "occs": [
+      "w1717occ18"
+     ],
+     "line": 146,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w116occ6",
+     "occs": [
+      "w116occ6"
+     ],
+     "line": 146,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ19",
+     "occs": [
+      "w1717occ19"
+     ],
+     "line": 150,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w116occ7",
+     "occs": [
+      "w116occ7"
+     ],
+     "line": 150,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w116occ8",
+     "occs": [
+      "w116occ8"
+     ],
+     "line": 160,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1717occ20",
+     "occs": [
+      "w1717occ20"
+     ],
+     "line": 168,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w116occ9",
+     "occs": [
+      "w116occ9"
+     ],
+     "line": 170,
+     "text": "Earth",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     146,
+     146
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    10,
+    18,
+    20,
+    26,
+    30,
+    34,
+    40,
+    42,
+    46,
+    60,
+    84,
+    96,
+    98,
+    100,
+    102,
+    126,
+    132,
+    140,
+    142,
+    146,
+    150,
+    160,
+    168
+   ],
+   "unread_lines": [
+    170
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 4,
+     "kind": "figurative",
+     "words": "nature of earth itself",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 10,
+     "kind": "figurative",
+     "words": "first truth of earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 18,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 20,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 20,
+     "kind": "figurative",
+     "words": "earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 26,
+     "kind": "figurative",
+     "words": "soft earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 30,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 34,
+     "kind": "figurative",
+     "words": "earth's crust",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "figurative",
+     "words": "Earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 42,
+     "kind": "figurative",
+     "words": "earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 46,
+     "kind": "figurative",
+     "words": "Earth itself",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 60,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 84,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 84,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 96,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 98,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 100,
+     "kind": "figurative",
+     "words": "Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 102,
+     "kind": "figurative",
+     "words": "earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 126,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 132,
+     "kind": "figurative",
+     "words": "Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 140,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 142,
+     "kind": "figurative",
+     "words": "Earth itself",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 146,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 146,
+     "kind": "figurative",
+     "words": "Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 150,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 150,
+     "kind": "figurative",
+     "words": "Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 160,
+     "kind": "figurative",
+     "words": "Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 168,
+     "kind": "figurative",
+     "words": "earth magic",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 16.0,
+    "truncated": false,
+    "prompt_tokens": 3268,
+    "generated_tokens": 689,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative | nature of earth itself\no2 | figurative | first truth of earth magic\no3 | figurative | earth magic\no4 | figurative | earth magic\no5 | figurative | earth\no6 | figurative | soft earth\no7 | figurative | earth magic\no8 | figurative | earth's crust\no9 | figurative | Earth magic\no10 | figurative | earth\no11 | figurative | Earth itself\no12 | figurative | earth magic\no13 | figurative | earth magic\no14 | figurative | earth magic\no15 | figurative | earth magic\no16 | figurative | earth magic\no17 | figurative | Earth\no18 | figurative | earth\no19 | figurative | earth magic\no20 | figurative | Earth\no21 | figurative | earth magic\no22 | figurative | Earth itself\no23 | figurative | earth magic\no24 | figurative | Earth\no25 | figurative | earth magic\no26 | figurative | Earth\no27 | figurative | Earth\no28 | figurative | earth magic\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\nf19 | no\nf20 | no\nf21 | no\nf22 | no\nf23 | no\nf24 | no\nf25 | no\nf26 | no\nf27 | no\nf28 | no\n4 | figurative | nature of earth itself\n10 | figurative | first truth of earth magic\n18 | figurative | earth magic\n20 | figurative | earth magic\n20 | figurative | earth\n26 | figurative | soft earth\n30 | figurative | earth magic\n34 | figurative | earth's crust\n40 | figurative | Earth magic\n42 | figurative | earth\n46 | figurative | Earth itself\n60 | figurative | earth magic\n84 | figurative | earth magic\n84 | figurative | earth magic\n96 | figurative | earth magic\n98 | figurative | earth magic\n100 | figurative | Earth\n102 | figurative | earth\n126 | figurative | earth magic\n132 | figurative | Earth\n140 | figurative | earth magic\n142 | figurative | Earth itself\n146 | figurative | earth magic\n146 | figurative | Earth\n150 | figurative | earth magic\n150 | figurative | Earth\n160 | figurative | Earth\n168 | figurative | earth magic"
+  },
+  {
+   "key": "root systems",
+   "variants": [
+    {
+     "surface": "root systems",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w2648occ6"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2648occ3",
+     "occs": [
+      "w2648occ3",
+      "w2649"
+     ],
+     "line": 42,
+     "text": "root systems",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2648occ6",
+     "occs": [
+      "w2648occ6",
+      "w2649occ4"
+     ],
+     "line": 58,
+     "text": "root systems",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2648occ7",
+     "occs": [
+      "w2648occ7",
+      "w2649occ5"
+     ],
+     "line": 72,
+     "text": "root systems",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     72,
+     72
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "oceans",
+   "variants": [
+    {
+     "surface": "oceans",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w423occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w423",
+     "occs": [
+      "w423"
+     ],
+     "line": 42,
+     "text": "oceans",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w423occ2",
+     "occs": [
+      "w423occ2"
+     ],
+     "line": 120,
+     "text": "oceans",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "oceans",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42,
+    120
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "root systems that spanned oceans",
+     "occ": [
+      "w2648occ3",
+      "w2649",
+      "w60occ26",
+      "w2816occ2",
+      "w423"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w2648occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 120,
+     "kind": "former_state",
+     "words": "the first formation of oceans",
+     "occ": [
+      "w20occ156",
+      "w70occ6",
+      "w152occ6",
+      "w38occ77",
+      "w423occ2"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ156",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 795,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n42 | surroundings | root systems that spanned oceans\n120 | former_state | the first formation of oceans"
+  },
+  {
+   "key": "forests",
+   "variants": [
+    {
+     "surface": "forests",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w2401occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2401",
+     "occs": [
+      "w2401"
+     ],
+     "line": 42,
+     "text": "forests",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2401occ2",
+     "occs": [
+      "w2401occ2"
+     ],
+     "line": 54,
+     "text": "forests",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2401occ3",
+     "occs": [
+      "w2401occ3"
+     ],
+     "line": 136,
+     "text": "forests",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mountain ranges",
+   "variants": [
+    {
+     "surface": "mountain ranges",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w717occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w717",
+     "occs": [
+      "w717",
+      "w4558"
+     ],
+     "line": 42,
+     "text": "mountain ranges",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w717occ2",
+     "occs": [
+      "w717occ2",
+      "w4558occ2"
+     ],
+     "line": 156,
+     "text": "mountain ranges",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     156,
+     156
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain ranges",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42,
+    156
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 156,
+     "words": "weight of mountain ranges",
+     "ref": "lessons_of_inheritance/stone_and_root#w343occ7",
+     "place": "mountain ranges",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "forests across mountain ranges",
+     "occ": [
+      "w2401",
+      "w84occ2",
+      "w717",
+      "w4558"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w2401",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 156,
+     "kind": "figurative",
+     "words": "the weight of mountain ranges",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 813,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\nf1 | no\n42 | surroundings | forests across mountain ranges\n156 | figurative | the weight of mountain ranges"
+  },
+  {
+   "key": "every growing thing",
+   "variants": [
+    {
+     "surface": "Every growing thing",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w1797occ9"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1797",
+     "occs": [
+      "w1797",
+      "w1032occ3",
+      "w1271"
+     ],
+     "line": 42,
+     "text": "Every growing thing",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1797occ9",
+     "occs": [
+      "w1797occ9",
+      "w1032occ6",
+      "w1271occ3"
+     ],
+     "line": 104,
+     "text": "Every growing thing",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     104,
+     104
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "stone walls",
+   "variants": [
+    {
+     "surface": "the stone walls",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ194"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ17",
+     "occs": [
+      "w340occ17",
+      "w1114occ4"
+     ],
+     "line": 52,
+     "text": "stone walls",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w340occ18",
+     "occs": [
+      "w340occ18",
+      "w1114occ5"
+     ],
+     "line": 152,
+     "text": "stone walls",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "region of blight",
+   "variants": [
+    {
+     "surface": "a region of blight",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w27occ21"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w3072",
+     "occs": [
+      "w3072",
+      "w38occ44",
+      "w14101"
+     ],
+     "line": 58,
+     "text": "region of blight",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a region of blight",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "appearance",
+     "words": "a region of blight that spread through the root systems like a cancer eating through healthy tissue",
+     "occ": [
+      "w27occ21",
+      "w3072",
+      "w38occ44",
+      "w14101",
+      "w60occ37",
+      "w440",
+      "w35occ13",
+      "w20occ83",
+      "w2648occ6",
+      "w2649occ4",
+      "w32occ8",
+      "w27occ22",
+      "w15410",
+      "w13491",
+      "w35occ14",
+      "w3416",
+      "w3347"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w27occ21",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 654,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n58 | appearance | a region of blight that spread through the root systems like a cancer eating through healthy tissue"
+  },
+  {
+   "key": "sunlight through leaves",
+   "variants": [
+    {
+     "surface": "sunlight through leaves",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w1400occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1400",
+     "occs": [
+      "w1400",
+      "w35occ17",
+      "w5373occ2"
+     ],
+     "line": 72,
+     "text": "sunlight through leaves",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1400occ2",
+     "occs": [
+      "w1400occ2",
+      "w35occ29",
+      "w5373occ3"
+     ],
+     "line": 118,
+     "text": "sunlight through leaves",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ],
+    [
+     118,
+     118
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "bridge",
+   "variants": [
+    {
+     "surface": "The bridge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w10occ59"
+    },
+    {
+     "surface": "the bridge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ224"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283",
+     "occs": [
+      "w283"
+     ],
+     "line": 10,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ2",
+     "occs": [
+      "w283occ2"
+     ],
+     "line": 44,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ3",
+     "occs": [
+      "w283occ3"
+     ],
+     "line": 46,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ4",
+     "occs": [
+      "w283occ4"
+     ],
+     "line": 52,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ5",
+     "occs": [
+      "w283occ5"
+     ],
+     "line": 54,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ6",
+     "occs": [
+      "w283occ6"
+     ],
+     "line": 86,
+     "text": "bridge",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ7",
+     "occs": [
+      "w283occ7"
+     ],
+     "line": 98,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1448",
+     "occs": [
+      "w1448"
+     ],
+     "line": 100,
+     "text": "Bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ8",
+     "occs": [
+      "w283occ8"
+     ],
+     "line": 108,
+     "text": "bridge",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ9",
+     "occs": [
+      "w283occ9"
+     ],
+     "line": 118,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ10",
+     "occs": [
+      "w283occ10"
+     ],
+     "line": 128,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ11",
+     "occs": [
+      "w283occ11"
+     ],
+     "line": 132,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ12",
+     "occs": [
+      "w283occ12"
+     ],
+     "line": 138,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ13",
+     "occs": [
+      "w283occ13"
+     ],
+     "line": 150,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ14",
+     "occs": [
+      "w283occ14"
+     ],
+     "line": 154,
+     "text": "bridge",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1448occ2",
+     "occs": [
+      "w1448occ2"
+     ],
+     "line": 156,
+     "text": "Bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ15",
+     "occs": [
+      "w283occ15"
+     ],
+     "line": 160,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ16",
+     "occs": [
+      "w283occ16"
+     ],
+     "line": 164,
+     "text": "bridge",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ17",
+     "occs": [
+      "w283occ17"
+     ],
+     "line": 166,
+     "text": "bridge",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ18",
+     "occs": [
+      "w283occ18"
+     ],
+     "line": 168,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ19",
+     "occs": [
+      "w283occ19"
+     ],
+     "line": 170,
+     "text": "bridge",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w283occ20",
+     "occs": [
+      "w283occ20"
+     ],
+     "line": 172,
+     "text": "bridge",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     164,
+     164
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     170,
+     170
+    ],
+    [
+     172,
+     172
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The bridge",
+     "status": "described",
+     "facts": 1
+    },
+    {
+     "surface": "the bridge",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    44,
+    46,
+    52,
+    54,
+    86,
+    98,
+    100,
+    108,
+    118,
+    128,
+    132,
+    138,
+    150,
+    154,
+    156,
+    160,
+    164,
+    166,
+    168,
+    170,
+    172
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 172,
+     "words": "The bridge was built",
+     "ref": "lessons_of_inheritance/stone_and_root#w10occ59",
+     "place": "the bridge",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.9,
+    "truncated": false,
+    "prompt_tokens": 2887,
+    "generated_tokens": 149,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative\no7 | figurative\no8 | figurative\no9 | figurative\no10 | figurative\no11 | figurative\no12 | figurative\no13 | figurative\no14 | figurative\no15 | figurative\no16 | figurative\no17 | figurative\no18 | figurative\no19 | figurative\no20 | figurative\no21 | figurative\no22 | figurative\nf1 | yes"
+  },
+  {
+   "key": "every ecosystem on earth",
+   "variants": [
+    {
+     "surface": "every ecosystem on Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w1116occ16"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1116occ11",
+     "occs": [
+      "w1116occ11",
+      "w5668occ2",
+      "w605occ6",
+      "w116occ3"
+     ],
+     "line": 100,
+     "text": "every ecosystem on Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1116occ16",
+     "occs": [
+      "w1116occ16",
+      "w5668occ3",
+      "w605occ9",
+      "w116occ4"
+     ],
+     "line": 132,
+     "text": "every ecosystem on Earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     100,
+     100
+    ],
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "every ecosystem on Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    100,
+    132
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 100,
+     "kind": "surroundings",
+     "words": "pathways that connected to every ecosystem on Earth",
+     "occ": [
+      "w122occ4",
+      "w60occ51",
+      "w1007occ3",
+      "w71occ82",
+      "w1116occ11",
+      "w5668occ2",
+      "w605occ6",
+      "w116occ3"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w122occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 132,
+     "kind": "surroundings",
+     "words": "connections to every ecosystem on Earth",
+     "occ": [
+      "w7968occ8",
+      "w71occ106",
+      "w1116occ16",
+      "w5668occ3",
+      "w605occ9",
+      "w116occ4"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w7968occ8",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 770,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\n100 | surroundings | pathways that connected to every ecosystem on Earth\n132 | surroundings | connections to every ecosystem on Earth"
+  },
+  {
+   "key": "every mineral formation",
+   "variants": [
+    {
+     "surface": "every mineral formation",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w1116occ12"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1116occ12",
+     "occs": [
+      "w1116occ12",
+      "w436occ6",
+      "w152occ5"
+     ],
+     "line": 104,
+     "text": "every mineral formation",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     104,
+     104
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "underground river",
+   "variants": [
+    {
+     "surface": "underground river",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w2146occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2146occ2",
+     "occs": [
+      "w2146occ2",
+      "w1361"
+     ],
+     "line": 104,
+     "text": "underground river",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     104,
+     104
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground river",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    104
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 639,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | every underground river"
+  },
+  {
+   "key": "millions of trees",
+   "variants": [
+    {
+     "surface": "millions of trees",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w17460"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w17460",
+     "occs": [
+      "w17460",
+      "w38occ67",
+      "w1714occ5"
+     ],
+     "line": 106,
+     "text": "millions of trees",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     106,
+     106
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "countless bacterial communities",
+   "variants": [
+    {
+     "surface": "countless bacterial communities",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w852occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w852occ3",
+     "occs": [
+      "w852occ3",
+      "w18407occ2",
+      "w6341"
+     ],
+     "line": 106,
+     "text": "countless bacterial communities",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     106,
+     106
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "first tree",
+   "variants": [
+    {
+     "surface": "The First Tree",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w10occ30"
+    },
+    {
+     "surface": "the First Tree",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ148"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1678",
+     "occs": [
+      "w1678",
+      "w18410"
+     ],
+     "line": 116,
+     "text": "First Tree",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1678occ2",
+     "occs": [
+      "w1678occ2",
+      "w18410occ2"
+     ],
+     "line": 116,
+     "text": "First Tree",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1678occ3",
+     "occs": [
+      "w1678occ3",
+      "w18410occ3"
+     ],
+     "line": 118,
+     "text": "First Tree",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1678occ4",
+     "occs": [
+      "w1678occ4",
+      "w18410occ4"
+     ],
+     "line": 120,
+     "text": "First Tree",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1678occ5",
+     "occs": [
+      "w1678occ5",
+      "w18410occ5"
+     ],
+     "line": 122,
+     "text": "First Tree",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1678occ6",
+     "occs": [
+      "w1678occ6",
+      "w18410occ6"
+     ],
+     "line": 124,
+     "text": "First Tree",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1678occ7",
+     "occs": [
+      "w1678occ7",
+      "w18410occ7"
+     ],
+     "line": 162,
+     "text": "First Tree",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     116,
+     116
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "original molten surface",
+   "variants": [
+    {
+     "surface": "the original molten surface",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ155"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2227",
+     "occs": [
+      "w2227",
+      "w1681",
+      "w398occ8"
+     ],
+     "line": 120,
+     "text": "original molten surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     120,
+     120
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the original molten surface",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    120
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 120,
+     "words": "cooling of the original molten surface",
+     "ref": "lessons_of_inheritance/stone_and_root#w2915",
+     "place": "the original molten surface",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 120,
+     "kind": "former_state",
+     "words": "the cooling of the original molten surface",
+     "occ": [
+      "w20occ154",
+      "w2915",
+      "w38occ76",
+      "w20occ155",
+      "w2227",
+      "w1681",
+      "w398occ8"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w20occ154",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 685,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n120 | former_state | the cooling of the original molten surface"
+  },
+  {
+   "key": "single-celled organisms",
+   "variants": [
+    {
+     "surface": "single-celled organisms",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w1201occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1201occ4",
+     "occs": [
+      "w1201occ4",
+      "p189occ4",
+      "w18411",
+      "w13445occ2"
+     ],
+     "line": 120,
+     "text": "single-celled organisms",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     120,
+     120
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "multicellular life",
+   "variants": [
+    {
+     "surface": "multicellular life",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w18412"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w18412",
+     "occs": [
+      "w18412",
+      "w452occ3"
+     ],
+     "line": 120,
+     "text": "multicellular life",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     120,
+     120
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "other trees",
+   "variants": [
+    {
+     "surface": "other trees",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w199occ6"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w199occ6",
+     "occs": [
+      "w199occ6",
+      "w1714occ6"
+     ],
+     "line": 122,
+     "text": "other trees",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "structure",
+   "variants": [
+    {
+     "surface": "a structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w27occ47"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1594",
+     "occs": [
+      "w1594"
+     ],
+     "line": 102,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1594occ2",
+     "occs": [
+      "w1594occ2"
+     ],
+     "line": 128,
+     "text": "structure",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1594occ3",
+     "occs": [
+      "w1594occ3"
+     ],
+     "line": 130,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1594occ4",
+     "occs": [
+      "w1594occ4"
+     ],
+     "line": 132,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     102,
+     102
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a structure",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    102,
+    128,
+    130,
+    132
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 128,
+     "words": "a structure that would maintain her connection to the planetary network",
+     "ref": "lessons_of_inheritance/stone_and_root#w27occ47",
+     "place": "a structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 128,
+     "words": "crystallizing",
+     "ref": "lessons_of_inheritance/stone_and_root#w387occ2",
+     "place": "a structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 130,
+     "words": "crystalline structure",
+     "ref": "lessons_of_inheritance/stone_and_root#w36occ3",
+     "place": "a structure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 102,
+     "kind": "figurative",
+     "words": "structure",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 128,
+     "kind": "figurative",
+     "words": "structure",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 130,
+     "kind": "figurative",
+     "words": "structure",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 132,
+     "kind": "figurative",
+     "words": "structure",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 1006,
+    "generated_tokens": 75,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\no4 | figurative\nf1 | yes\nf2 | yes\nf3 | yes\n102 | figurative | structure\n128 | figurative | structure\n130 | figurative | structure\n132 | figurative | structure"
+  },
+  {
+   "key": "focusing crystal",
+   "variants": [
+    {
+     "surface": "The focusing crystal",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w10occ35"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w5123",
+     "occs": [
+      "w5123",
+      "w1113occ3"
+     ],
+     "line": 128,
+     "text": "focusing crystal",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w5123occ2",
+     "occs": [
+      "w5123occ2",
+      "w1113occ4"
+     ],
+     "line": 130,
+     "text": "focusing crystal",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w5123occ3",
+     "occs": [
+      "w5123occ3",
+      "w1113occ6"
+     ],
+     "line": 152,
+     "text": "focusing crystal",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     128,
+     128
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "living structure",
+   "variants": [
+    {
+     "surface": "a living structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w27occ52"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ9",
+     "occs": [
+      "w470occ9",
+      "w1594occ4"
+     ],
+     "line": 132,
+     "text": "living structure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a living structure",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    132
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 132,
+     "words": "beautiful beyond description",
+     "ref": "lessons_of_inheritance/stone_and_root#w1056",
+     "place": "a living structure",
+     "verdict": "no"
+    },
+    {
+     "line": 132,
+     "words": "not a simple geometric form",
+     "ref": "lessons_of_inheritance/stone_and_root#w51occ22",
+     "place": "a living structure",
+     "verdict": "no"
+    },
+    {
+     "line": 132,
+     "words": "pulsed with the same rhythm as the planetary network itself",
+     "ref": "lessons_of_inheritance/stone_and_root#w2167occ2",
+     "place": "a living structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 132,
+     "words": "living structure",
+     "ref": "lessons_of_inheritance/stone_and_root#w470occ9",
+     "place": "a living structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 132,
+     "words": "connections to every ecosystem on Earth",
+     "ref": "lessons_of_inheritance/stone_and_root#w7968occ8",
+     "place": "a living structure",
+     "verdict": "no"
+    },
+    {
+     "line": 132,
+     "words": "no matter where her journeys took her",
+     "ref": "lessons_of_inheritance/stone_and_root#w828occ3",
+     "place": "a living structure",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 132,
+     "kind": "appearance",
+     "words": "a living structure that pulsed with the same rhythm as the planetary network itself",
+     "occ": [
+      "w27occ52",
+      "w470occ9",
+      "w1594occ4",
+      "w60occ58",
+      "w2167occ2",
+      "w88occ34",
+      "w20occ171",
+      "w1018occ2",
+      "w2060occ5",
+      "w52occ34",
+      "w20occ172",
+      "w103occ17",
+      "w2800occ32",
+      "w271occ12"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w27occ52",
+     "in_pass2": true
+    },
+    {
+     "line": 132,
+     "kind": "function",
+     "words": "connections to every ecosystem on Earth",
+     "occ": [
+      "w7968occ8",
+      "w71occ106",
+      "w1116occ16",
+      "w5668occ3",
+      "w605occ9",
+      "w116occ4"
+     ],
+     "ref": "lessons_of_inheritance/stone_and_root#w7968occ8",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 743,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\n132 | appearance | a living structure that pulsed with the same rhythm as the planetary network itself\n132 | function | connections to every ecosystem on Earth"
+  },
+  {
+   "key": "grasslands",
+   "variants": [
+    {
+     "surface": "grasslands",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w18414"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w18414",
+     "occs": [
+      "w18414"
+     ],
+     "line": 136,
+     "text": "grasslands",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "coral reefs",
+   "variants": [
+    {
+     "surface": "coral reefs",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w1390"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w1390",
+     "occs": [
+      "w1390",
+      "w18415"
+     ],
+     "line": 136,
+     "text": "coral reefs",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "moon kingdom",
+   "variants": [
+    {
+     "surface": "the Moon Kingdom",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ225"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w16116",
+     "occs": [
+      "w16116",
+      "w16224"
+     ],
+     "line": 150,
+     "text": "Moon Kingdom",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w16116occ2",
+     "occs": [
+      "w16116occ2",
+      "w16224occ2"
+     ],
+     "line": 170,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     150,
+     150
+    ],
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Moon Kingdom",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    150,
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 788,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | unclear"
+  },
+  {
+   "key": "cosmic network",
+   "variants": [
+    {
+     "surface": "the cosmic network",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ226"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w58occ20",
+     "occs": [
+      "w58occ20",
+      "w2800occ43"
+     ],
+     "line": 170,
+     "text": "cosmic network",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cosmic network",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 170,
+     "kind": "other",
+     "words": "the cosmic network",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 665,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n170 | other | the cosmic network"
+  },
+  {
+   "key": "isolated worlds",
+   "variants": [
+    {
+     "surface": "the isolated worlds",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/stone_and_root#w20occ227"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2157occ2",
+     "occs": [
+      "w2157occ2",
+      "w3155occ6"
+     ],
+     "line": 150,
+     "text": "isolated worlds",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/stone_and_root#w2157occ3",
+     "occs": [
+      "w2157occ3",
+      "w3155occ9"
+     ],
+     "line": 170,
+     "text": "isolated worlds",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     150,
+     150
+    ],
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the isolated worlds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    150,
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 781,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | unclear"
+  }
+ ],
+ "counts": {
+  "subjects": 43,
+  "read": 24,
+  "occurrences": 180,
+  "pass1_model": 56,
+  "pass1_text match": 78,
+  "pass1_missing": 46,
+  "usage": {
+   "place": 59,
+   "figurative": 56,
+   "adjective": 0,
+   "other": 1,
+   "unclear": 0,
+   "null": 64
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 54,
+   "no": 53,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 3,
+   "surroundings": 52,
+   "spatial": 0,
+   "former_state": 9,
+   "function": 1,
+   "guardian": 0,
+   "inhabitant": 2,
+   "rule": 0,
+   "alias": 1
+  },
+  "missed_descriptions": 18,
+  "unverified": 48,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 71.3
+ },
+ "seconds_this_run": 71.8
+}

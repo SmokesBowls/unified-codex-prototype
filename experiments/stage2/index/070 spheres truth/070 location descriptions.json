@@ -1,0 +1,7915 @@
+{
+ "chapter": "forged_identity/spheres_truth",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "forged_identity/spheres_truth#w10579",
+   "surface": "stained glass windows",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    4
+   ],
+   "context_lines": [
+    4,
+    6
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 4,
+     "aspect": "light_atmosphere",
+     "words": "afternoon light that filtered through the stained glass windows",
+     "occ": [
+      "w1738",
+      "w1136",
+      "w60",
+      "w6852",
+      "w35",
+      "w20",
+      "w10579",
+      "w1227",
+      "w409"
+     ],
+     "ref": "forged_identity/spheres_truth#w1738"
+    },
+    {
+     "line": 4,
+     "aspect": "structure",
+     "words": "stained glass windows of Ironspire's Grand Library",
+     "occ": [
+      "w10579",
+      "w1227",
+      "w409",
+      "w38",
+      "w2635",
+      "p117",
+      "w4896",
+      "w8886"
+     ],
+     "ref": "forged_identity/spheres_truth#w10579"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 626,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w2635",
+   "surface": "Ironspire's Grand Library",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    4
+   ],
+   "context_lines": [
+    4,
+    6
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 4,
+     "aspect": "light_atmosphere",
+     "words": "afternoon light that filtered through the stained glass windows",
+     "occ": [
+      "w1738",
+      "w1136",
+      "w60",
+      "w6852",
+      "w35",
+      "w20",
+      "w10579",
+      "w1227",
+      "w409"
+     ],
+     "ref": "forged_identity/spheres_truth#w1738"
+    },
+    {
+     "line": 4,
+     "aspect": "structure",
+     "words": "stained glass windows",
+     "occ": [
+      "w10579",
+      "w1227",
+      "w409"
+     ],
+     "ref": "forged_identity/spheres_truth#w10579"
+    },
+    {
+     "line": 4,
+     "aspect": "light_atmosphere",
+     "words": "illumination",
+     "occ": [
+      "w5909"
+     ],
+     "ref": "forged_identity/spheres_truth#w5909"
+    },
+    {
+     "line": 4,
+     "aspect": "structure",
+     "words": "towering shelves",
+     "occ": [
+      "w2174",
+      "w4995"
+     ],
+     "ref": "forged_identity/spheres_truth#w2174"
+    },
+    {
+     "line": 4,
+     "aspect": "surroundings",
+     "words": "ancient texts",
+     "occ": [
+      "w821",
+      "w10252"
+     ],
+     "ref": "forged_identity/spheres_truth#w821"
+    },
+    {
+     "line": 6,
+     "aspect": "structure",
+     "words": "library's walls",
+     "occ": [
+      "w262",
+      "p117occ2",
+      "w1114"
+     ],
+     "ref": "forged_identity/spheres_truth#w262"
+    },
+    {
+     "line": 6,
+     "aspect": "shape_size",
+     "words": "vast collection",
+     "occ": [
+      "w2181",
+      "w1805"
+     ],
+     "ref": "forged_identity/spheres_truth#w2181"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 629,
+    "generated_tokens": 64,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w14716",
+   "surface": "Falcon Ridge",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    4,
+    56,
+    88,
+    236,
+    342,
+    366
+   ],
+   "context_lines": [
+    4,
+    6,
+    54,
+    56,
+    58,
+    86,
+    88,
+    90,
+    234,
+    236,
+    238,
+    342,
+    366
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1561,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w1717occ20",
+   "surface": "earth",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    308
+   ],
+   "context_lines": [
+    306,
+    308,
+    310
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 308,
+     "aspect": "new place",
+     "words": "moon",
+     "occ": [
+      "w269"
+     ],
+     "ref": "forged_identity/spheres_truth#w269"
+    },
+    {
+     "line": 308,
+     "aspect": "new place",
+     "words": "earth",
+     "occ": [
+      "w1717occ20"
+     ],
+     "ref": "forged_identity/spheres_truth#w1717occ20"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ53",
+   "surface": "the library",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    24,
+    26,
+    224
+   ],
+   "context_lines": [
+    22,
+    24,
+    26,
+    28,
+    222,
+    224,
+    226
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 24,
+     "aspect": "structure",
+     "words": "the library",
+     "occ": [
+      "w20occ53",
+      "w262occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ53"
+    },
+    {
+     "line": 26,
+     "aspect": "structure",
+     "words": "the library",
+     "occ": [
+      "w20occ61",
+      "w262occ9"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ61"
+    },
+    {
+     "line": 224,
+     "aspect": "structure",
+     "words": "the library",
+     "occ": [
+      "w20occ391",
+      "w262occ10"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ391"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 974,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w262",
+   "surface": "library's walls",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "material",
+     "words": "the library's walls",
+     "occ": [
+      "w20occ11",
+      "w262",
+      "p117occ2",
+      "w1114"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ11"
+    },
+    {
+     "line": 6,
+     "aspect": "shape_size",
+     "words": "the vast collection",
+     "occ": [
+      "w20occ13",
+      "w2181",
+      "w1805"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ13"
+    },
+    {
+     "line": 4,
+     "aspect": "light_atmosphere",
+     "words": "The afternoon light that filtered through the stained glass windows",
+     "occ": [
+      "w10",
+      "w1738",
+      "w1136",
+      "w60",
+      "w6852",
+      "w35",
+      "w20",
+      "w10579",
+      "w1227",
+      "w409"
+     ],
+     "ref": "forged_identity/spheres_truth#w10"
+    },
+    {
+     "line": 4,
+     "aspect": "structure",
+     "words": "towering shelves of carefully preserved volumes",
+     "occ": [
+      "w2174",
+      "w4995",
+      "w38occ5",
+      "w486",
+      "w4390",
+      "w9037"
+     ],
+     "ref": "forged_identity/spheres_truth#w2174"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "The sensation was overwhelming and intoxicating simultaneously, like standing at the confluence of rivers that carried not water but consciousness itself",
+     "occ": [
+      "w10occ3",
+      "w339",
+      "w69",
+      "w1198",
+      "w24occ8",
+      "w18218",
+      "w251",
+      "p26occ8",
+      "w32",
+      "w1529",
+      "w220occ2",
+      "w20occ18",
+      "w12281",
+      "w38occ14",
+      "w442",
+      "w60occ8",
+      "w331occ2",
+      "w51occ3",
+      "w571",
+      "w55occ4",
+      "w30occ2",
+      "w271"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ3"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Ironspire's Grand Library"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 724,
+    "generated_tokens": 91,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w262occ3",
+   "surface": "library's organization",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "structure",
+     "words": "library's organization",
+     "occ": [
+      "w262occ3",
+      "p117occ5",
+      "w6345"
+     ],
+     "ref": "forged_identity/spheres_truth#w262occ3"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 8,
+     "aspect": "spatial",
+     "words": "within the library's organization"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 661,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w3013",
+   "surface": "star systems",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 10,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716occ2",
+      "w11265occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w14716occ2"
+    },
+    {
+     "line": 10,
+     "aspect": "new place",
+     "words": "multiple star systems",
+     "occ": [
+      "w1860",
+      "w3013",
+      "w2649"
+     ],
+     "ref": "forged_identity/spheres_truth#w1860"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 645,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w262occ5",
+   "surface": "library's windows",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    12,
+    14,
+    16
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 14,
+     "aspect": "light_atmosphere",
+     "words": "shadows lengthened through the library's windows",
+     "occ": [
+      "w2068occ2",
+      "w18222",
+      "w35occ4",
+      "w20occ32",
+      "w262occ5",
+      "p117occ7",
+      "w409occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w2068occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "structure",
+     "words": "library's ornate doors",
+     "occ": [
+      "w262occ6",
+      "p117occ8",
+      "w6897",
+      "w10242"
+     ],
+     "ref": "forged_identity/spheres_truth#w262occ6"
+    },
+    {
+     "line": 16,
+     "aspect": "material",
+     "words": "heavy wooden panels",
+     "occ": [
+      "w4146",
+      "w11316",
+      "w13716"
+     ],
+     "ref": "forged_identity/spheres_truth#w4146"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 634,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w262occ6",
+   "surface": "library's ornate doors",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    16
+   ],
+   "context_lines": [
+    14,
+    16,
+    18
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 16,
+     "aspect": "structure",
+     "words": "library's ornate doors",
+     "occ": [
+      "w262occ6",
+      "p117occ8",
+      "w6897",
+      "w10242"
+     ],
+     "ref": "forged_identity/spheres_truth#w262occ6"
+    },
+    {
+     "line": 16,
+     "aspect": "material",
+     "words": "heavy wooden panels",
+     "occ": [
+      "w4146",
+      "w11316",
+      "w13716"
+     ],
+     "ref": "forged_identity/spheres_truth#w4146"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "ornate",
+     "occ": [
+      "w6897"
+     ],
+     "ref": "forged_identity/spheres_truth#w6897"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 16,
+     "aspect": "sound_atmosphere",
+     "words": "sounds that echoed through the sacred halls like thunder in a cathedral",
+     "occ": [
+      "w1704",
+      "w60occ23",
+      "w2236",
+      "w35occ6",
+      "w20occ41",
+      "w2875occ2",
+      "w2723",
+      "w32occ2",
+      "w1231",
+      "w19occ8",
+      "w27occ5",
+      "w2733"
+     ],
+     "ref": "forged_identity/spheres_truth#w1704"
+    }
+   ],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 601,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w2875occ2",
+   "surface": "sacred halls",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    16
+   ],
+   "context_lines": [
+    14,
+    16,
+    18
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 16,
+     "aspect": "structure",
+     "words": "ornate doors",
+     "occ": [
+      "w6897",
+      "w10242"
+     ],
+     "ref": "forged_identity/spheres_truth#w6897"
+    },
+    {
+     "line": 16,
+     "aspect": "light_atmosphere",
+     "words": "normally reverent space",
+     "occ": [
+      "w6707",
+      "w16229",
+      "w190"
+     ],
+     "ref": "forged_identity/spheres_truth#w6707"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 16,
+     "aspect": "light_atmosphere",
+     "words": "sacred atmosphere"
+    }
+   ],
+   "unauthorized": [
+    {
+     "line": 16,
+     "aspect": "sound",
+     "words": "sounds that echoed through the sacred halls like thunder in a cathedral",
+     "occ": [
+      "w1704",
+      "w60occ23",
+      "w2236",
+      "w35occ6",
+      "w20occ41",
+      "w2875occ2",
+      "w2723",
+      "w32occ2",
+      "w1231",
+      "w19occ8",
+      "w27occ5",
+      "w2733"
+     ],
+     "ref": "forged_identity/spheres_truth#w1704"
+    }
+   ],
+   "discovery_candidates": [
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "the library",
+     "occ": [
+      "w20occ38",
+      "w262occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ38"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 598,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w2438",
+   "surface": "territories surrounding Ironspire",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    20
+   ],
+   "context_lines": [
+    18,
+    20,
+    22
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 20,
+     "aspect": "new place",
+     "words": "territories surrounding Ironspire",
+     "occ": [
+      "w2438",
+      "w2685",
+      "w2635occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w2438"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 624,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w2635occ4",
+   "surface": "Ironspire",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    58,
+    120
+   ],
+   "context_lines": [
+    56,
+    58,
+    60,
+    118,
+    120,
+    122
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "skies that reflected the tension and urgency of their mission",
+     "occ": [
+      "w3554",
+      "w60occ179",
+      "w1653occ5",
+      "w20occ205",
+      "w967occ2",
+      "w24occ97",
+      "w2309occ5",
+      "w38occ132",
+      "w48occ27",
+      "w1106"
+     ],
+     "ref": "forged_identity/spheres_truth#w3554"
+    },
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "approaching sunset casting shadows that seemed to writhe with implications of dangers that lurked beyond the boundaries of normal perception",
+     "occ": [
+      "w168occ5",
+      "w1654occ4",
+      "w798",
+      "w2068occ3",
+      "w60occ180",
+      "w780occ8",
+      "w71occ155",
+      "w6026",
+      "w88occ39",
+      "w2789occ7",
+      "w38occ133",
+      "w17276occ5",
+      "w60occ181",
+      "w18224occ4",
+      "w378occ14",
+      "w20occ207",
+      "w432occ3",
+      "w38occ134",
+      "w5638occ14",
+      "w3112occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w168occ5"
+    },
+    {
+     "line": 120,
+     "aspect": "surroundings",
+     "words": "countryside surrounding Ironspire",
+     "occ": [
+      "w18261",
+      "w2685occ3",
+      "w2635occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w18261"
+    },
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "wrongness she'd sensed from the city",
+     "occ": [
+      "w2903occ2",
+      "w90occ32",
+      "p1772occ5",
+      "w389",
+      "w63occ19",
+      "w20occ209",
+      "w2632occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w2903occ2"
+    },
+    {
+     "line": 122,
+     "aspect": "terrain",
+     "words": "geological stability and natural harmony of the region",
+     "occ": [
+      "w475",
+      "w2646",
+      "w24occ99",
+      "w1888occ2",
+      "w720",
+      "w38occ138",
+      "w20occ214",
+      "w3072"
+     ],
+     "ref": "forged_identity/spheres_truth#w475"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 58,
+     "aspect": "new place",
+     "words": "Echo Temple"
+    },
+    {
+     "line": 58,
+     "aspect": "new place",
+     "words": "Falcon Ridge"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 927,
+    "generated_tokens": 115,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ55",
+   "surface": "the Iron Guard",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    24
+   ],
+   "context_lines": [
+    22,
+    24,
+    26
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 629,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w10occ13",
+   "surface": "The ruins",
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    38,
+    76
+   ],
+   "context_lines": [
+    36,
+    38,
+    40,
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "shape_size",
+     "words": "spread across several acres",
+     "occ": [
+      "w440",
+      "w84occ3",
+      "w1265",
+      "w18246"
+     ],
+     "ref": "forged_identity/spheres_truth#w440"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "Ancient stone circles",
+     "occ": [
+      "w3709occ2",
+      "w340",
+      "w1258"
+     ],
+     "ref": "forged_identity/spheres_truth#w3709occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "collapsed buildings",
+     "occ": [
+      "w1910",
+      "w9890"
+     ],
+     "ref": "forged_identity/spheres_truth#w1910"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "underground passages",
+     "occ": [
+      "w2146",
+      "w2737"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146"
+    },
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "structures that had been designed",
+     "occ": [
+      "w779occ2",
+      "w60occ122",
+      "w98occ48",
+      "w244occ14",
+      "w754occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w779occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 940,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w1110occ24",
+   "surface": "ruins",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    166,
+    178
+   ],
+   "context_lines": [
+    164,
+    166,
+    168,
+    176,
+    178,
+    180
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 168,
+     "aspect": "structure",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ3",
+      "w21occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ3"
+    },
+    {
+     "line": 176,
+     "aspect": "shape_size",
+     "words": "voids",
+     "occ": [
+      "w11162"
+     ],
+     "ref": "forged_identity/spheres_truth#w11162"
+    },
+    {
+     "line": 178,
+     "aspect": "structure",
+     "words": "standing stones",
+     "occ": [
+      "w1529occ2",
+      "w1886occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w1529occ2"
+    },
+    {
+     "line": 180,
+     "aspect": "material",
+     "words": "carved pillar",
+     "occ": [
+      "w443occ2",
+      "w2559"
+     ],
+     "ref": "forged_identity/spheres_truth#w443occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 166,
+     "aspect": "new place",
+     "words": "Echo Temple",
+     "occ": [
+      "w9131occ11",
+      "w9068occ11"
+     ],
+     "ref": "forged_identity/spheres_truth#w9131occ11"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 868,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w9131",
+   "surface": "Echo Temple",
+   "types": [
+    "region",
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    38,
+    46,
+    60,
+    88,
+    106,
+    126,
+    142,
+    144,
+    158,
+    166,
+    174,
+    202,
+    224,
+    232,
+    350,
+    390
+   ],
+   "context_lines": [
+    38,
+    46,
+    60,
+    88,
+    106,
+    126,
+    142,
+    144,
+    158,
+    166,
+    174,
+    202,
+    224,
+    232,
+    350,
+    390
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 126,
+     "aspect": "appearance",
+     "words": "cluster of ancient stone structures",
+     "occ": [
+      "w2013",
+      "w38occ144",
+      "w821occ8",
+      "w340occ2",
+      "w779occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w2013"
+    },
+    {
+     "line": 126,
+     "aspect": "shape_size",
+     "words": "alien geometry",
+     "occ": [
+      "w3010",
+      "w34"
+     ],
+     "ref": "forged_identity/spheres_truth#w3010"
+    },
+    {
+     "line": 142,
+     "aspect": "shape_size",
+     "words": "hollow spaces",
+     "occ": [
+      "w7604occ2",
+      "w21occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w7604occ2"
+    },
+    {
+     "line": 142,
+     "aspect": "surroundings",
+     "words": "geological foundations",
+     "occ": [
+      "w475occ5",
+      "w2611occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w475occ5"
+    },
+    {
+     "line": 144,
+     "aspect": "surroundings",
+     "words": "ground",
+     "occ": [
+      "w196occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w196occ4"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "Darkness",
+     "occ": [
+      "w2920"
+     ],
+     "ref": "forged_identity/spheres_truth#w2920"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "natural light",
+     "occ": [
+      "w1888occ8",
+      "w1136occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w1888occ8"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "shadows",
+     "occ": [
+      "w2068occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w2068occ4"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "temperature drop",
+     "occ": [
+      "w2912occ2",
+      "w8419"
+     ],
+     "ref": "forged_identity/spheres_truth#w2912occ2"
+    },
+    {
+     "line": 158,
+     "aspect": "surroundings",
+     "words": "sunset",
+     "occ": [
+      "w1654occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w1654occ6"
+    },
+    {
+     "line": 174,
+     "aspect": "appearance",
+     "words": "geometric cracks in the stone",
+     "occ": [
+      "w1175occ2",
+      "w629",
+      "w19occ78",
+      "w20occ313",
+      "w340occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w1175occ2"
+    },
+    {
+     "line": 174,
+     "aspect": "surroundings",
+     "words": "complex",
+     "occ": [
+      "w1313occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w1313occ8"
+    },
+    {
+     "line": 202,
+     "aspect": "surroundings",
+     "words": "moving ground",
+     "occ": [
+      "w789occ2",
+      "w196occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w789occ2"
+    },
+    {
+     "line": 202,
+     "aspect": "surroundings",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ7",
+      "w21occ11"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ7"
+    },
+    {
+     "line": 224,
+     "aspect": "surroundings",
+     "words": "underground symbols",
+     "occ": [
+      "w2146occ12",
+      "w6460occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ12"
+    },
+    {
+     "line": 232,
+     "aspect": "appearance",
+     "words": "rough stone passage",
+     "occ": [
+      "w1334occ2",
+      "w340occ14",
+      "w1718"
+     ],
+     "ref": "forged_identity/spheres_truth#w1334occ2"
+    },
+    {
+     "line": 232,
+     "aspect": "surroundings",
+     "words": "vast spaces",
+     "occ": [
+      "w2181occ3",
+      "w21occ13"
+     ],
+     "ref": "forged_identity/spheres_truth#w2181occ3"
+    },
+    {
+     "line": 232,
+     "aspect": "surroundings",
+     "words": "surface opening",
+     "occ": [
+      "w398occ7",
+      "w2418occ5"
+     ],
+     "ref": "forged_identity/spheres_truth#w398occ7"
+    },
+    {
+     "line": 390,
+     "aspect": "surroundings",
+     "words": "chamber",
+     "occ": [
+      "w2662occ23"
+     ],
+     "ref": "forged_identity/spheres_truth#w2662occ23"
+    },
+    {
+     "line": 390,
+     "aspect": "surroundings",
+     "words": "walls",
+     "occ": [
+      "w1114occ9"
+     ],
+     "ref": "forged_identity/spheres_truth#w1114occ9"
+    },
+    {
+     "line": 390,
+     "aspect": "surroundings",
+     "words": "ceiling",
+     "occ": [
+      "w4928occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w4928occ2"
+    },
+    {
+     "line": 390,
+     "aspect": "surroundings",
+     "words": "network of tunnels",
+     "occ": [
+      "w2800occ5",
+      "w38occ404",
+      "w4893"
+     ],
+     "ref": "forged_identity/spheres_truth#w2800occ5"
+    },
+    {
+     "line": 390,
+     "aspect": "surroundings",
+     "words": "hidden spaces",
+     "occ": [
+      "w2715occ6",
+      "w21occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w2715occ6"
+    },
+    {
+     "line": 390,
+     "aspect": "surroundings",
+     "words": "natural cave systems",
+     "occ": [
+      "w1888occ14",
+      "w4922",
+      "w2649occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w1888occ14"
+    },
+    {
+     "line": 390,
+     "aspect": "surroundings",
+     "words": "artificial modifications",
+     "occ": [
+      "w3780",
+      "w3190"
+     ],
+     "ref": "forged_identity/spheres_truth#w3780"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 174,
+     "aspect": "surroundings",
+     "words": "underground chamber"
+    },
+    {
+     "line": 224,
+     "aspect": "surroundings",
+     "words": "underground chamber"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 6.6,
+    "truncated": false,
+    "prompt_tokens": 1853,
+    "generated_tokens": 258,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w3709",
+   "surface": "Ancient ruins",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    48
+   ],
+   "context_lines": [
+    46,
+    48,
+    50
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 48,
+     "aspect": "spatial",
+     "words": "about an hour's ride north of the city",
+     "occ": [
+      "w937occ6",
+      "w1138occ4",
+      "w1545occ2",
+      "p117occ27",
+      "w6043",
+      "w6226",
+      "w38occ64",
+      "w20occ90",
+      "w2632"
+     ],
+     "ref": "forged_identity/spheres_truth#w937occ6"
+    },
+    {
+     "line": 48,
+     "aspect": "structure",
+     "words": "unstable structures",
+     "occ": [
+      "w4425",
+      "w779"
+     ],
+     "ref": "forged_identity/spheres_truth#w4425"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 642,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ90",
+   "surface": "the city",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    48,
+    76
+   ],
+   "context_lines": [
+    46,
+    48,
+    50,
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 48,
+     "aspect": "spatial",
+     "words": "north of the city",
+     "occ": [
+      "w6226",
+      "w38occ64",
+      "w20occ90",
+      "w2632"
+     ],
+     "ref": "forged_identity/spheres_truth#w6226"
+    },
+    {
+     "line": 76,
+     "aspect": "shape_size",
+     "words": "spread across several acres",
+     "occ": [
+      "w440",
+      "w84occ3",
+      "w1265",
+      "w18246"
+     ],
+     "ref": "forged_identity/spheres_truth#w440"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "Ancient stone circles, collapsed buildings, underground passages",
+     "occ": [
+      "w3709occ2",
+      "w340",
+      "w1258",
+      "p106occ19",
+      "w1910",
+      "w9890",
+      "p106occ20",
+      "w2146",
+      "w2737"
+     ],
+     "ref": "forged_identity/spheres_truth#w3709occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 909,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w779occ7",
+   "surface": "structures",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    190
+   ],
+   "context_lines": [
+    188,
+    190,
+    192
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "structures that became increasingly ancient and alien in design",
+     "occ": [
+      "w779occ7",
+      "w60occ295",
+      "w329occ3",
+      "w2014occ8",
+      "w821occ10",
+      "w24occ144",
+      "w3010occ2",
+      "w19occ85",
+      "w1897occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w779occ7"
+    },
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "symbols carved into the stones",
+     "occ": [
+      "w6460",
+      "w443occ3",
+      "w65occ14",
+      "w20occ338",
+      "w1886occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w6460"
+    },
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "stone",
+     "occ": [
+      "w340occ10"
+     ],
+     "ref": "forged_identity/spheres_truth#w340occ10"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 643,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ140",
+   "surface": "the place",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "shape_size",
+     "words": "spread across several acres",
+     "occ": [
+      "w440",
+      "w84occ3",
+      "w1265",
+      "w18246"
+     ],
+     "ref": "forged_identity/spheres_truth#w440"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "Ancient stone circles",
+     "occ": [
+      "w3709occ2",
+      "w340",
+      "w1258"
+     ],
+     "ref": "forged_identity/spheres_truth#w3709occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "collapsed buildings",
+     "occ": [
+      "w1910",
+      "w9890"
+     ],
+     "ref": "forged_identity/spheres_truth#w1910"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "underground passages",
+     "occ": [
+      "w2146",
+      "w2737"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146"
+    },
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "complex",
+     "occ": [
+      "w1313"
+     ],
+     "ref": "forged_identity/spheres_truth#w1313"
+    },
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "structures",
+     "occ": [
+      "w779occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w779occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 619,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ177",
+   "surface": "the ruins",
+   "types": [
+    "region",
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    98,
+    100,
+    116,
+    128,
+    130,
+    148,
+    156,
+    190,
+    244
+   ],
+   "context_lines": [
+    96,
+    98,
+    100,
+    102,
+    114,
+    116,
+    118,
+    128,
+    130,
+    148,
+    156,
+    190,
+    244
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 128,
+     "aspect": "appearance",
+     "words": "impressive",
+     "occ": [
+      "w3382"
+     ],
+     "ref": "forged_identity/spheres_truth#w3382"
+    },
+    {
+     "line": 128,
+     "aspect": "structure",
+     "words": "stone construction",
+     "occ": [
+      "w340occ3",
+      "w2668occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w340occ3"
+    },
+    {
+     "line": 128,
+     "aspect": "structure",
+     "words": "The structures",
+     "occ": [
+      "w10occ39",
+      "w779occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ39"
+    },
+    {
+     "line": 128,
+     "aspect": "spatial",
+     "words": "across the landscape",
+     "occ": [
+      "w84occ4",
+      "w20occ220",
+      "w782"
+     ],
+     "ref": "forged_identity/spheres_truth#w84occ4"
+    },
+    {
+     "line": 130,
+     "aspect": "appearance",
+     "words": "wrongness",
+     "occ": [
+      "w2903occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w2903occ3"
+    },
+    {
+     "line": 130,
+     "aspect": "light_atmosphere",
+     "words": "air around the ruins seemed to shimmer with heat distortion",
+     "occ": [
+      "w1245",
+      "w267occ2",
+      "w20occ224",
+      "w1110occ15",
+      "w780occ9",
+      "w71occ166",
+      "w1237",
+      "w88occ44",
+      "w536",
+      "w2143"
+     ],
+     "ref": "forged_identity/spheres_truth#w1245"
+    },
+    {
+     "line": 130,
+     "aspect": "light_atmosphere",
+     "words": "light itself appeared to bend and shift",
+     "occ": [
+      "w1136occ3",
+      "w271occ5",
+      "w1877occ3",
+      "w71occ167",
+      "w10699",
+      "w24occ107",
+      "w73"
+     ],
+     "ref": "forged_identity/spheres_truth#w1136occ3"
+    },
+    {
+     "line": 148,
+     "aspect": "terrain",
+     "words": "Cracks had appeared in what should have been solid stone",
+     "occ": [
+      "w16285",
+      "w98occ62",
+      "w1877occ4",
+      "w19occ66",
+      "w205occ15",
+      "w818occ3",
+      "w243occ7",
+      "w244occ20",
+      "w4777occ2",
+      "w340occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w16285"
+    },
+    {
+     "line": 148,
+     "aspect": "structure",
+     "words": "solid stone",
+     "occ": [
+      "w4777occ2",
+      "w340occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w4777occ2"
+    },
+    {
+     "line": 156,
+     "aspect": "structure",
+     "words": "carved stone",
+     "occ": [
+      "w443",
+      "w340occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w443"
+    },
+    {
+     "line": 156,
+     "aspect": "light_atmosphere",
+     "words": "whisper of wind",
+     "occ": [
+      "w1232",
+      "w38occ173",
+      "w579"
+     ],
+     "ref": "forged_identity/spheres_truth#w1232"
+    },
+    {
+     "line": 156,
+     "aspect": "structure",
+     "words": "structural elements",
+     "occ": [
+      "w2653occ3",
+      "w1748"
+     ],
+     "ref": "forged_identity/spheres_truth#w2653occ3"
+    },
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "structures",
+     "occ": [
+      "w779occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w779occ7"
+    },
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "The symbols carved into the stones",
+     "occ": [
+      "w10occ62",
+      "w6460",
+      "w443occ3",
+      "w65occ14",
+      "w20occ338",
+      "w1886occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ62"
+    },
+    {
+     "line": 190,
+     "aspect": "spatial",
+     "words": "deeper into the complex",
+     "occ": [
+      "w847occ4",
+      "w65occ13",
+      "w20occ335",
+      "w1313occ11"
+     ],
+     "ref": "forged_identity/spheres_truth#w847occ4"
+    },
+    {
+     "line": 190,
+     "aspect": "spatial",
+     "words": "toward the center",
+     "occ": [
+      "w174occ8",
+      "w20occ336",
+      "w2070"
+     ],
+     "ref": "forged_identity/spheres_truth#w174occ8"
+    },
+    {
+     "line": 244,
+     "aspect": "structure",
+     "words": "underground chamber",
+     "occ": [
+      "w2146occ16",
+      "w2662occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ16"
+    },
+    {
+     "line": 244,
+     "aspect": "spatial",
+     "words": "above",
+     "occ": [
+      "w1213"
+     ],
+     "ref": "forged_identity/spheres_truth#w1213"
+    },
+    {
+     "line": 244,
+     "aspect": "structure",
+     "words": "walls carved with the same flowing symbols",
+     "occ": [
+      "w1114occ4",
+      "w443occ7",
+      "w88occ71",
+      "w20occ421",
+      "w1018occ7",
+      "w94",
+      "w6460occ5"
+     ],
+     "ref": "forged_identity/spheres_truth#w1114occ4"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 116,
+     "aspect": "new place",
+     "words": "Echo Temple"
+    },
+    {
+     "line": 148,
+     "aspect": "spatial",
+     "words": "deeper into the complex"
+    },
+    {
+     "line": 148,
+     "aspect": "structure",
+     "words": "structures"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 98,
+     "aspect": "new place",
+     "words": "the sphere",
+     "occ": [
+      "w20occ176",
+      "w8647occ10"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ176"
+    },
+    {
+     "line": 100,
+     "aspect": "new place",
+     "words": "the chamber",
+     "occ": [
+      "w20occ183",
+      "w2662occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ183"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 6.4,
+    "truncated": false,
+    "prompt_tokens": 1563,
+    "generated_tokens": 261,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ137",
+   "surface": "the stables",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76,
+    94
+   ],
+   "context_lines": [
+    74,
+    76,
+    78,
+    92,
+    94,
+    96
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 94,
+     "aspect": "structure",
+     "words": "the stables",
+     "occ": [
+      "w20occ169",
+      "w18247occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ169"
+    },
+    {
+     "line": 94,
+     "aspect": "shape_size",
+     "words": "a massive destrier",
+     "occ": [
+      "w27occ21",
+      "w420",
+      "w18256"
+     ],
+     "ref": "forged_identity/spheres_truth#w27occ21"
+    },
+    {
+     "line": 94,
+     "aspect": "shape_size",
+     "words": "two smaller horses",
+     "occ": [
+      "w212occ2",
+      "w1430",
+      "w16761"
+     ],
+     "ref": "forged_identity/spheres_truth#w212occ2"
+    },
+    {
+     "line": 94,
+     "aspect": "terrain",
+     "words": "rough terrain",
+     "occ": [
+      "w1334",
+      "w3128"
+     ],
+     "ref": "forged_identity/spheres_truth#w1334"
+    },
+    {
+     "line": 94,
+     "aspect": "surroundings",
+     "words": "battlefield conditions",
+     "occ": [
+      "w5457",
+      "w752"
+     ],
+     "ref": "forged_identity/spheres_truth#w5457"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 76,
+     "aspect": "new place",
+     "words": "The ruins",
+     "occ": [
+      "w10occ24",
+      "w1110occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ24"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 903,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w3709occ2",
+   "surface": "Ancient stone circles",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "shape_size",
+     "words": "spread across several acres",
+     "occ": [
+      "w440",
+      "w84occ3",
+      "w1265",
+      "w18246"
+     ],
+     "ref": "forged_identity/spheres_truth#w440"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "Ancient stone circles",
+     "occ": [
+      "w3709occ2",
+      "w340",
+      "w1258"
+     ],
+     "ref": "forged_identity/spheres_truth#w3709occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "collapsed buildings",
+     "occ": [
+      "w1910",
+      "w9890"
+     ],
+     "ref": "forged_identity/spheres_truth#w1910"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "underground passages",
+     "occ": [
+      "w2146",
+      "w2737"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146"
+    },
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "complex that operated according to architectural principles",
+     "occ": [
+      "w1313",
+      "w60occ120",
+      "w3862occ8",
+      "w927occ6",
+      "w71occ95",
+      "w9104",
+      "w3863occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w1313"
+    },
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "structures that had been designed",
+     "occ": [
+      "w779occ2",
+      "w60occ122",
+      "w98occ48",
+      "w244occ14",
+      "w754occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w779occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 620,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w1910",
+   "surface": "collapsed buildings",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "shape_size",
+     "words": "spread across several acres",
+     "occ": [
+      "w440",
+      "w84occ3",
+      "w1265",
+      "w18246"
+     ],
+     "ref": "forged_identity/spheres_truth#w440"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "collapsed buildings",
+     "occ": [
+      "w1910",
+      "w9890"
+     ],
+     "ref": "forged_identity/spheres_truth#w1910"
+    },
+    {
+     "line": 76,
+     "aspect": "material",
+     "words": "Ancient stone circles",
+     "occ": [
+      "w3709occ2",
+      "w340",
+      "w1258"
+     ],
+     "ref": "forged_identity/spheres_truth#w3709occ2"
+    },
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "structures that had been designed",
+     "occ": [
+      "w779occ2",
+      "w60occ122",
+      "w98occ48",
+      "w244occ14",
+      "w754occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w779occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 619,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w2146",
+   "surface": "underground passages",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "underground passages",
+     "occ": [
+      "w2146",
+      "w2737"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146"
+    },
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "underground passages",
+     "occ": [
+      "w2146occ2",
+      "w2737occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 76,
+     "aspect": "new place",
+     "words": "the city",
+     "occ": [
+      "w20occ136",
+      "w2632occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ136"
+    },
+    {
+     "line": 76,
+     "aspect": "new place",
+     "words": "the stables",
+     "occ": [
+      "w20occ137",
+      "w18247"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ137"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 619,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w1313occ8",
+   "surface": "complex",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    174
+   ],
+   "context_lines": [
+    172,
+    174,
+    176
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 172,
+     "aspect": "structure",
+     "words": "temple complex",
+     "occ": [
+      "w9070occ6",
+      "w1313occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w9070occ6"
+    },
+    {
+     "line": 174,
+     "aspect": "structure",
+     "words": "complex",
+     "occ": [
+      "w1313occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w1313occ8"
+    },
+    {
+     "line": 174,
+     "aspect": "terrain",
+     "words": "geometric cracks in the stone",
+     "occ": [
+      "w1175occ2",
+      "w629",
+      "w19occ78",
+      "w20occ313",
+      "w340occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w1175occ2"
+    },
+    {
+     "line": 176,
+     "aspect": "structure",
+     "words": "solid stone",
+     "occ": [
+      "w4777occ3",
+      "w340occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w4777occ3"
+    },
+    {
+     "line": 176,
+     "aspect": "terrain",
+     "words": "voids",
+     "occ": [
+      "w11162"
+     ],
+     "ref": "forged_identity/spheres_truth#w11162"
+    },
+    {
+     "line": 176,
+     "aspect": "spatial",
+     "words": "three-dimensional space",
+     "occ": [
+      "w696occ2",
+      "p189occ8",
+      "w95occ3",
+      "w190occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w696occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 174,
+     "aspect": "terrain",
+     "words": "cracks ... had spread throughout the complex"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ586",
+   "surface": "the sphere",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    354
+   ],
+   "context_lines": [
+    352,
+    354,
+    356
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 354,
+     "aspect": "material",
+     "words": "crystal surface",
+     "occ": [
+      "w1113occ11",
+      "w398occ10"
+     ],
+     "ref": "forged_identity/spheres_truth#w1113occ11"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 553,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w27occ20",
+   "surface": "a hidden chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    82
+   ],
+   "context_lines": [
+    80,
+    82,
+    84
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 82,
+     "aspect": "spatial",
+     "words": "beneath the central temple",
+     "occ": [
+      "w341occ2",
+      "w20occ148",
+      "w2636",
+      "w9070"
+     ],
+     "ref": "forged_identity/spheres_truth#w341occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 82,
+     "aspect": "new place",
+     "words": "the central temple",
+     "occ": [
+      "w20occ148",
+      "w2636",
+      "w9070"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ148"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 625,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ148",
+   "surface": "the central temple",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    82
+   ],
+   "context_lines": [
+    80,
+    82,
+    84
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 625,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ149",
+   "surface": "the entire area",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    82
+   ],
+   "context_lines": [
+    80,
+    82,
+    84
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 625,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ465",
+   "surface": "the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    270,
+    282,
+    382,
+    390
+   ],
+   "context_lines": [
+    268,
+    270,
+    272,
+    280,
+    282,
+    284,
+    380,
+    382,
+    384,
+    388,
+    390,
+    392
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "underground complex",
+     "occ": [
+      "w2146occ21",
+      "w1313occ21"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ21"
+    },
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "library",
+     "occ": [
+      "w262occ11"
+     ],
+     "ref": "forged_identity/spheres_truth#w262occ11"
+    },
+    {
+     "line": 282,
+     "aspect": "light_atmosphere",
+     "words": "sphere's light",
+     "occ": [
+      "w8647occ28",
+      "p117occ116",
+      "w1136occ12"
+     ],
+     "ref": "forged_identity/spheres_truth#w8647occ28"
+    },
+    {
+     "line": 282,
+     "aspect": "spatial",
+     "words": "space around them",
+     "occ": [
+      "w190occ7",
+      "w267occ3",
+      "w147occ22"
+     ],
+     "ref": "forged_identity/spheres_truth#w190occ7"
+    },
+    {
+     "line": 284,
+     "aspect": "structure",
+     "words": "walls",
+     "occ": [
+      "w1114occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w1114occ8"
+    },
+    {
+     "line": 284,
+     "aspect": "spatial",
+     "words": "spaces between",
+     "occ": [
+      "w21occ15",
+      "w22occ23"
+     ],
+     "ref": "forged_identity/spheres_truth#w21occ15"
+    },
+    {
+     "line": 382,
+     "aspect": "structure",
+     "words": "chamber",
+     "occ": [
+      "w2662occ22"
+     ],
+     "ref": "forged_identity/spheres_truth#w2662occ22"
+    },
+    {
+     "line": 382,
+     "aspect": "light_atmosphere",
+     "words": "sphere",
+     "occ": [
+      "w8647occ43"
+     ],
+     "ref": "forged_identity/spheres_truth#w8647occ43"
+    },
+    {
+     "line": 390,
+     "aspect": "structure",
+     "words": "walls and ceiling",
+     "occ": [
+      "w1114occ9",
+      "w24occ312",
+      "w4928occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w1114occ9"
+    },
+    {
+     "line": 390,
+     "aspect": "spatial",
+     "words": "tunnels and hidden spaces",
+     "occ": [
+      "w4893",
+      "w24occ313",
+      "w2715occ6",
+      "w21occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w4893"
+    },
+    {
+     "line": 390,
+     "aspect": "spatial",
+     "words": "beneath Echo Temple",
+     "occ": [
+      "w341occ18",
+      "w9131occ21",
+      "w9068occ21"
+     ],
+     "ref": "forged_identity/spheres_truth#w341occ18"
+    },
+    {
+     "line": 390,
+     "aspect": "terrain",
+     "words": "natural cave systems",
+     "occ": [
+      "w1888occ14",
+      "w4922",
+      "w2649occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w1888occ14"
+    },
+    {
+     "line": 390,
+     "aspect": "structure",
+     "words": "artificial modifications",
+     "occ": [
+      "w3780",
+      "w3190"
+     ],
+     "ref": "forged_identity/spheres_truth#w3780"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 1399,
+    "generated_tokens": 126,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ165",
+   "surface": "the house",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    90
+   ],
+   "context_lines": [
+    88,
+    90,
+    92
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "the house",
+     "occ": [
+      "w20occ165",
+      "w4579"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ165"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 590,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ347",
+   "surface": "the gap",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    196
+   ],
+   "context_lines": [
+    194,
+    196,
+    198
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 196,
+     "aspect": "appearance",
+     "words": "partially collapsed section of the temple",
+     "occ": [
+      "w2548",
+      "w1910occ2",
+      "w4200occ2",
+      "w38occ209",
+      "w20occ344",
+      "w9070occ10"
+     ],
+     "ref": "forged_identity/spheres_truth#w2548"
+    },
+    {
+     "line": 196,
+     "aspect": "appearance",
+     "words": "fallen stones",
+     "occ": [
+      "w1374occ2",
+      "w1886occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w1374occ2"
+    },
+    {
+     "line": 196,
+     "aspect": "shape_size",
+     "words": "natural opening",
+     "occ": [
+      "w1888occ9",
+      "w2418"
+     ],
+     "ref": "forged_identity/spheres_truth#w1888occ9"
+    },
+    {
+     "line": 196,
+     "aspect": "structure",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ5",
+      "w21occ9"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ5"
+    },
+    {
+     "line": 196,
+     "aspect": "structure",
+     "words": "the gap",
+     "occ": [
+      "w20occ347",
+      "w834occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ347"
+    },
+    {
+     "line": 196,
+     "aspect": "shape_size",
+     "words": "opening that seemed barely adequate to accommodate his broad frame and military equipment",
+     "occ": [
+      "w2418occ2",
+      "w60occ304",
+      "w780occ16",
+      "w1249occ4",
+      "w3741occ2",
+      "w71occ243",
+      "w2531",
+      "w136occ59",
+      "w12056",
+      "w4840",
+      "w24occ149",
+      "w3049occ16",
+      "w7783occ5"
+     ],
+     "ref": "forged_identity/spheres_truth#w2418occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 551,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w1334",
+   "surface": "rough terrain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    94
+   ],
+   "context_lines": [
+    92,
+    94,
+    96
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 94,
+     "aspect": "terrain",
+     "words": "rough terrain",
+     "occ": [
+      "w1334",
+      "w3128"
+     ],
+     "ref": "forged_identity/spheres_truth#w1334"
+    },
+    {
+     "line": 94,
+     "aspect": "shape_size",
+     "words": "massive destrier",
+     "occ": [
+      "w420",
+      "w18256"
+     ],
+     "ref": "forged_identity/spheres_truth#w420"
+    },
+    {
+     "line": 94,
+     "aspect": "shape_size",
+     "words": "two smaller horses",
+     "occ": [
+      "w212occ2",
+      "w1430",
+      "w16761"
+     ],
+     "ref": "forged_identity/spheres_truth#w212occ2"
+    },
+    {
+     "line": 94,
+     "aspect": "surroundings",
+     "words": "stables",
+     "occ": [
+      "w18247occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w18247occ2"
+    },
+    {
+     "line": 94,
+     "aspect": "surroundings",
+     "words": "battlefield conditions",
+     "occ": [
+      "w5457",
+      "w752"
+     ],
+     "ref": "forged_identity/spheres_truth#w5457"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 635,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ187",
+   "surface": "the north",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    104
+   ],
+   "context_lines": [
+    102,
+    104,
+    106
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 104,
+     "aspect": "new place",
+     "words": "the north",
+     "occ": [
+      "w20occ187",
+      "w6226occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ187"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 572,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ204",
+   "surface": "the countryside",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    120
+   ],
+   "context_lines": [
+    118,
+    120,
+    122
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "skies that reflected the tension and urgency of their mission",
+     "occ": [
+      "w3554",
+      "w60occ179",
+      "w1653occ5",
+      "w20occ205",
+      "w967occ2",
+      "w24occ97",
+      "w2309occ5",
+      "w38occ132",
+      "w48occ27",
+      "w1106"
+     ],
+     "ref": "forged_identity/spheres_truth#w3554"
+    },
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "approaching sunset casting shadows that seemed to writhe with implications of dangers that lurked beyond the boundaries of normal perception",
+     "occ": [
+      "w168occ5",
+      "w1654occ4",
+      "w798",
+      "w2068occ3",
+      "w60occ180",
+      "w780occ8",
+      "w71occ155",
+      "w6026",
+      "w88occ39",
+      "w2789occ7",
+      "w38occ133",
+      "w17276occ5",
+      "w60occ181",
+      "w18224occ4",
+      "w378occ14",
+      "w20occ207",
+      "w432occ3",
+      "w38occ134",
+      "w5638occ14",
+      "w3112occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w168occ5"
+    },
+    {
+     "line": 120,
+     "aspect": "surroundings",
+     "words": "countryside surrounding Ironspire",
+     "occ": [
+      "w18261",
+      "w2685occ3",
+      "w2635occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w18261"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 122,
+     "aspect": "light_atmosphere",
+     "words": "fundamental disruption in the natural order"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 80,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w10occ41",
+   "surface": "The ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    134
+   ],
+   "context_lines": [
+    132,
+    134,
+    136
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 134,
+     "aspect": "new place",
+     "words": "the ruins",
+     "occ": [
+      "w20occ233",
+      "w1110occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ233"
+    },
+    {
+     "line": 134,
+     "aspect": "new place",
+     "words": "the territory surrounding them",
+     "occ": [
+      "w20occ234",
+      "w2710",
+      "w2685occ4",
+      "w147occ13"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ234"
+    },
+    {
+     "line": 136,
+     "aspect": "new place",
+     "words": "the entire region",
+     "occ": [
+      "w20occ239",
+      "w381occ2",
+      "w3072occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ239"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 562,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ235",
+   "surface": "the ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    134,
+    140,
+    160,
+    162
+   ],
+   "context_lines": [
+    132,
+    134,
+    136,
+    138,
+    140,
+    142,
+    158,
+    160,
+    162,
+    164
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 140,
+     "aspect": "shape_size",
+     "words": "hollow",
+     "occ": [
+      "w7604"
+     ],
+     "ref": "forged_identity/spheres_truth#w7604"
+    },
+    {
+     "line": 140,
+     "aspect": "shape_size",
+     "words": "empty space",
+     "occ": [
+      "w6677",
+      "w190occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w6677"
+    },
+    {
+     "line": 140,
+     "aspect": "shape_size",
+     "words": "solid rock",
+     "occ": [
+      "w4777",
+      "w632"
+     ],
+     "ref": "forged_identity/spheres_truth#w4777"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 160,
+     "aspect": "light_atmosphere",
+     "words": "Darkness"
+    },
+    {
+     "line": 160,
+     "aspect": "light_atmosphere",
+     "words": "natural light"
+    },
+    {
+     "line": 160,
+     "aspect": "light_atmosphere",
+     "words": "shadows"
+    },
+    {
+     "line": 160,
+     "aspect": "light_atmosphere",
+     "words": "daylight"
+    },
+    {
+     "line": 160,
+     "aspect": "light_atmosphere",
+     "words": "night"
+    },
+    {
+     "line": 160,
+     "aspect": "light_atmosphere",
+     "words": "temperature drop"
+    },
+    {
+     "line": 160,
+     "aspect": "new place",
+     "words": "Echo Temple"
+    },
+    {
+     "line": 162,
+     "aspect": "light_atmosphere",
+     "words": "Darkness"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 134,
+     "aspect": "new place",
+     "words": "the ruins",
+     "occ": [
+      "w20occ233",
+      "w1110occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ233"
+    },
+    {
+     "line": 134,
+     "aspect": "new place",
+     "words": "the territory surrounding them",
+     "occ": [
+      "w20occ234",
+      "w2710",
+      "w2685occ4",
+      "w147occ13"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ234"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.6,
+    "truncated": false,
+    "prompt_tokens": 1082,
+    "generated_tokens": 140,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ246",
+   "surface": "the entire complex",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    142
+   ],
+   "context_lines": [
+    140,
+    142,
+    144
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 140,
+     "aspect": "terrain",
+     "words": "empty space where there should be solid rock",
+     "occ": [
+      "w6677",
+      "w190occ2",
+      "w29occ12",
+      "w207occ9",
+      "w818occ2",
+      "w368occ17",
+      "w4777",
+      "w632"
+     ],
+     "ref": "forged_identity/spheres_truth#w6677"
+    },
+    {
+     "line": 140,
+     "aspect": "terrain",
+     "words": "ground beneath their feet",
+     "occ": [
+      "w196occ3",
+      "w341occ5",
+      "w48occ34",
+      "w342"
+     ],
+     "ref": "forged_identity/spheres_truth#w196occ3"
+    },
+    {
+     "line": 142,
+     "aspect": "terrain",
+     "words": "geological foundations that supported the entire complex",
+     "occ": [
+      "w475occ5",
+      "w2611occ2",
+      "w60occ214",
+      "w6338",
+      "w20occ246",
+      "w381occ3",
+      "w1313occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w475occ5"
+    },
+    {
+     "line": 142,
+     "aspect": "spatial",
+     "words": "affecting Echo Temple",
+     "occ": [
+      "w4054occ4",
+      "w9131occ8",
+      "w9068occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w4054occ4"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 142,
+     "aspect": "spatial",
+     "words": "affected area"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 142,
+     "aspect": "new place",
+     "words": "Echo Temple",
+     "occ": [
+      "w9131occ8",
+      "w9068occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w9131occ8"
+    },
+    {
+     "line": 142,
+     "aspect": "new place",
+     "words": "the entire complex",
+     "occ": [
+      "w20occ246",
+      "w381occ3",
+      "w1313occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ246"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 594,
+    "generated_tokens": 80,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ262",
+   "surface": "the temple complex",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    148,
+    150,
+    160,
+    192,
+    198,
+    200,
+    206,
+    216,
+    236
+   ],
+   "context_lines": [
+    146,
+    148,
+    150,
+    152,
+    158,
+    160,
+    162,
+    190,
+    192,
+    194,
+    198,
+    200,
+    206,
+    216,
+    236
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 148,
+     "aspect": "appearance",
+     "words": "evidence of the earth's distress became visible",
+     "occ": [
+      "w5434occ2",
+      "w38occ165",
+      "w20occ258",
+      "w1717occ9",
+      "p117occ74",
+      "w3619occ7",
+      "w329occ2",
+      "w1552occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w5434occ2"
+    },
+    {
+     "line": 148,
+     "aspect": "appearance",
+     "words": "Cracks had appeared in what should have been solid stone",
+     "occ": [
+      "w16285",
+      "w98occ62",
+      "w1877occ4",
+      "w19occ66",
+      "w205occ15",
+      "w818occ3",
+      "w243occ7",
+      "w244occ20",
+      "w4777occ2",
+      "w340occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w16285"
+    },
+    {
+     "line": 148,
+     "aspect": "shape_size",
+     "words": "running in geometric patterns",
+     "occ": [
+      "w1424",
+      "w19occ67",
+      "w1175",
+      "w97occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w1424"
+    },
+    {
+     "line": 148,
+     "aspect": "surroundings",
+     "words": "the temple complex",
+     "occ": [
+      "w20occ262",
+      "w9070occ2",
+      "w1313occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ262"
+    },
+    {
+     "line": 150,
+     "aspect": "shape_size",
+     "words": "Some of the smaller structures had begun to settle at odd angles",
+     "occ": [
+      "w1209",
+      "w38occ169",
+      "w20occ264",
+      "w1430occ2",
+      "w779occ5",
+      "w98occ63",
+      "w434occ3",
+      "w71occ186",
+      "w2904",
+      "w220occ13",
+      "w18236occ2",
+      "w2651"
+     ],
+     "ref": "forged_identity/spheres_truth#w1209"
+    },
+    {
+     "line": 150,
+     "aspect": "material",
+     "words": "stone construction",
+     "occ": [
+      "w340occ5",
+      "w2668occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w340occ5"
+    },
+    {
+     "line": 150,
+     "aspect": "surroundings",
+     "words": "the temple complex",
+     "occ": [
+      "w20occ268",
+      "w9070occ3",
+      "w1313occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ268"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "Darkness was gathering quickly now",
+     "occ": [
+      "w2920",
+      "w69occ64",
+      "w1084occ2",
+      "w4102",
+      "w362occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w2920"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "natural light faded",
+     "occ": [
+      "w1888occ8",
+      "w1136occ4",
+      "w7650"
+     ],
+     "ref": "forged_identity/spheres_truth#w1888occ8"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "shadows expanded",
+     "occ": [
+      "w2068occ4",
+      "w2483"
+     ],
+     "ref": "forged_identity/spheres_truth#w2068occ4"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "The approaching night appeared to be providing cover",
+     "occ": [
+      "w10occ53",
+      "w168occ8",
+      "w1683occ3",
+      "w1877occ5",
+      "w71occ193",
+      "w368occ19",
+      "w535occ5",
+      "w2505"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ53"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "whatever was wrong with Echo Temple seemed to be getting worse",
+     "occ": [
+      "w1836occ18",
+      "w69occ65",
+      "w1248occ2",
+      "w88occ47",
+      "w9131occ10",
+      "w9068occ10",
+      "w780occ11",
+      "w71occ191",
+      "w368occ18",
+      "w9999",
+      "w5058"
+     ],
+     "ref": "forged_identity/spheres_truth#w1836occ18"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "daylight had previously kept under observation",
+     "occ": [
+      "w2114occ3",
+      "w98occ65",
+      "w6402",
+      "w61",
+      "w976occ4",
+      "w137occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w2114occ3"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "while the temperature drop that accompanied sunset seemed to be accelerating",
+     "occ": [
+      "w312occ5",
+      "w20occ283",
+      "w2912occ2",
+      "w8419",
+      "w60occ246",
+      "w2423occ2",
+      "w1654occ6",
+      "w780occ12",
+      "w71occ195",
+      "w368occ20",
+      "w6067"
+     ],
+     "ref": "forged_identity/spheres_truth#w312occ5"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "whatever processes were responsible for the ongoing geological instability",
+     "occ": [
+      "w1836occ19",
+      "w5251occ2",
+      "w365occ46",
+      "w17466occ2",
+      "w324occ22",
+      "w20occ284",
+      "w3754occ4",
+      "w475occ9",
+      "w2489occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w1836occ19"
+    },
+    {
+     "line": 160,
+     "aspect": "surroundings",
+     "words": "the temple complex",
+     "occ": [
+      "w20occ289",
+      "w9070occ4",
+      "w1313occ5"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ289"
+    },
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "past structures that became increasingly ancient and alien in design",
+     "occ": [
+      "w2282occ2",
+      "w779occ7",
+      "w60occ295",
+      "w329occ3",
+      "w2014occ8",
+      "w821occ10",
+      "w24occ144",
+      "w3010occ2",
+      "w19occ85",
+      "w1897occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w2282occ2"
+    },
+    {
+     "line": 190,
+     "aspect": "surroundings",
+     "words": "the center of whatever power was affecting the ruins",
+     "occ": [
+      "w20occ336",
+      "w2070",
+      "w38occ204",
+      "w1836occ22",
+      "w2566occ9",
+      "w69occ83",
+      "w4054occ9",
+      "w20occ337",
+      "w1110occ27"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ336"
+    },
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "The symbols carved into the stones",
+     "occ": [
+      "w10occ62",
+      "w6460",
+      "w443occ3",
+      "w65occ14",
+      "w20occ338",
+      "w1886occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ62"
+    },
+    {
+     "line": 190,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ10"
+     ],
+     "ref": "forged_identity/spheres_truth#w340occ10"
+    },
+    {
+     "line": 192,
+     "aspect": "surroundings",
+     "words": "the temple complex",
+     "occ": [
+      "w20occ341",
+      "w9070occ9",
+      "w1313occ12"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ341"
+    },
+    {
+     "line": 198,
+     "aspect": "surroundings",
+     "words": "the temple complex",
+     "occ": [
+      "w20occ349",
+      "w9070occ11",
+      "w1313occ13"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ349"
+    },
+    {
+     "line": 200,
+     "aspect": "surroundings",
+     "words": "the temple complex",
+     "occ": [
+      "w20occ354",
+      "w9070occ12",
+      "w1313occ14"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ354"
+    },
+    {
+     "line": 206,
+     "aspect": "surroundings",
+     "words": "the temple complex",
+     "occ": [
+      "w20occ361",
+      "w9070occ13",
+      "w1313occ15"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ361"
+    },
+    {
+     "line": 206,
+     "aspect": "material",
+     "words": "whatever lay beneath the ruins",
+     "occ": [
+      "w1836occ24",
+      "w1355",
+      "w341occ11",
+      "w20occ362",
+      "w1110occ29"
+     ],
+     "ref": "forged_identity/spheres_truth#w1836occ24"
+    },
+    {
+     "line": 216,
+     "aspect": "surroundings",
+     "words": "the temple complex",
+     "occ": [
+      "w20occ369",
+      "w9070occ14",
+      "w1313occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ369"
+    },
+    {
+     "line": 216,
+     "aspect": "structure",
+     "words": "A chamber",
+     "occ": [
+      "w233occ2",
+      "w2662occ5"
+     ],
+     "ref": "forged_identity/spheres_truth#w233occ2"
+    },
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "There's light coming from somewhere",
+     "occ": [
+      "w4648occ3",
+      "p117occ98",
+      "w1136occ5",
+      "w2073occ6",
+      "w63occ35",
+      "w2106occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w4648occ3"
+    },
+    {
+     "line": 216,
+     "aspect": "material",
+     "words": "The stones themselves are glowing",
+     "occ": [
+      "w10occ69",
+      "w1886occ5",
+      "w705occ8",
+      "w119occ7",
+      "w1837"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ69"
+    },
+    {
+     "line": 236,
+     "aspect": "surroundings",
+     "words": "the temple complex",
+     "occ": [
+      "w20occ409",
+      "w9070occ15",
+      "w1313occ18"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ409"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 162,
+     "aspect": "surroundings",
+     "words": "the temple complex"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 9.4,
+    "truncated": false,
+    "prompt_tokens": 1640,
+    "generated_tokens": 412,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w9070occ5",
+   "surface": "temple complex",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    168
+   ],
+   "context_lines": [
+    166,
+    168,
+    170
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 168,
+     "aspect": "structure",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ3",
+      "w21occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ3"
+    },
+    {
+     "line": 168,
+     "aspect": "spatial",
+     "words": "beneath the surface structures",
+     "occ": [
+      "w341occ9",
+      "w20occ305",
+      "w398occ5",
+      "w779occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w341occ9"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "Echo Temple"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 590,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w1430occ2",
+   "surface": "smaller structures",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    150
+   ],
+   "context_lines": [
+    148,
+    150,
+    152
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 150,
+     "aspect": "shape_size",
+     "words": "smaller structures",
+     "occ": [
+      "w1430occ2",
+      "w779occ5"
+     ],
+     "ref": "forged_identity/spheres_truth#w1430occ2"
+    },
+    {
+     "line": 150,
+     "aspect": "material",
+     "words": "stone construction",
+     "occ": [
+      "w340occ5",
+      "w2668occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w340occ5"
+    },
+    {
+     "line": 150,
+     "aspect": "terrain",
+     "words": "foundations",
+     "occ": [
+      "w2611occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w2611occ3"
+    },
+    {
+     "line": 150,
+     "aspect": "spatial",
+     "words": "beneath the surface",
+     "occ": [
+      "w341occ6",
+      "w20occ266",
+      "w398occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w341occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 608,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w530occ6",
+   "surface": "this place",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    268,
+    278
+   ],
+   "context_lines": [
+    266,
+    268,
+    270,
+    276,
+    278,
+    280
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 266,
+     "aspect": "light_atmosphere",
+     "words": "symbols on the walls began to pulse faster, their light intensifying",
+     "occ": [
+      "w6460occ10",
+      "w605occ23",
+      "w20occ462",
+      "w1114occ7",
+      "w577occ2",
+      "w71occ318",
+      "w1838occ2",
+      "w1211occ2",
+      "p26occ199",
+      "w48occ52",
+      "w1136occ11",
+      "w8155"
+     ],
+     "ref": "forged_identity/spheres_truth#w6460occ10"
+    },
+    {
+     "line": 266,
+     "aspect": "structure",
+     "words": "walls",
+     "occ": [
+      "w1114occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w1114occ7"
+    },
+    {
+     "line": 268,
+     "aspect": "light_atmosphere",
+     "words": "growing radiance",
+     "occ": [
+      "w1032occ24",
+      "w1728occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w1032occ24"
+    },
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "chamber",
+     "occ": [
+      "w2662occ14"
+     ],
+     "ref": "forged_identity/spheres_truth#w2662occ14"
+    },
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "temple",
+     "occ": [
+      "w9070occ17"
+     ],
+     "ref": "forged_identity/spheres_truth#w9070occ17"
+    },
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "library",
+     "occ": [
+      "w262occ11"
+     ],
+     "ref": "forged_identity/spheres_truth#w262occ11"
+    },
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "underground complex",
+     "occ": [
+      "w2146occ21",
+      "w1313occ21"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ21"
+    },
+    {
+     "line": 278,
+     "aspect": "structure",
+     "words": "this place",
+     "occ": [
+      "w530occ8",
+      "w2711occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w530occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 906,
+    "generated_tokens": 86,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w2146occ3",
+   "surface": "underground spaces",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    168,
+    196,
+    202,
+    212
+   ],
+   "context_lines": [
+    166,
+    168,
+    170,
+    194,
+    196,
+    198,
+    200,
+    202,
+    204,
+    210,
+    212,
+    214
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 168,
+     "aspect": "spatial",
+     "words": "beneath the surface structures",
+     "occ": [
+      "w341occ9",
+      "w20occ305",
+      "w398occ5",
+      "w779occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w341occ9"
+    },
+    {
+     "line": 196,
+     "aspect": "material",
+     "words": "fallen stones",
+     "occ": [
+      "w1374occ2",
+      "w1886occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w1374occ2"
+    },
+    {
+     "line": 196,
+     "aspect": "structure",
+     "words": "stone",
+     "occ": [
+      "w340occ11"
+     ],
+     "ref": "forged_identity/spheres_truth#w340occ11"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "Echo Temple"
+    },
+    {
+     "line": 196,
+     "aspect": "spatial",
+     "words": "below"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "the temple complex",
+     "occ": [
+      "w20occ301",
+      "w9070occ5",
+      "w1313occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ301"
+    },
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "the ruins",
+     "occ": [
+      "w20occ303",
+      "w1110occ25"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ303"
+    },
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ3",
+      "w21occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ3"
+    },
+    {
+     "line": 196,
+     "aspect": "new place",
+     "words": "a partially collapsed section of the temple",
+     "occ": [
+      "w27occ34",
+      "w2548",
+      "w1910occ2",
+      "w4200occ2",
+      "w38occ209",
+      "w20occ344",
+      "w9070occ10"
+     ],
+     "ref": "forged_identity/spheres_truth#w27occ34"
+    },
+    {
+     "line": 196,
+     "aspect": "new place",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ5",
+      "w21occ9"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ5"
+    },
+    {
+     "line": 198,
+     "aspect": "new place",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ6",
+      "w21occ10"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ6"
+    },
+    {
+     "line": 202,
+     "aspect": "new place",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ7",
+      "w21occ11"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ7"
+    },
+    {
+     "line": 212,
+     "aspect": "new place",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ10",
+      "w21occ12"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ10"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 1211,
+    "generated_tokens": 132,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ335",
+   "surface": "the complex",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    190
+   ],
+   "context_lines": [
+    188,
+    190,
+    192
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "structures that became increasingly ancient and alien in design",
+     "occ": [
+      "w779occ7",
+      "w60occ295",
+      "w329occ3",
+      "w2014occ8",
+      "w821occ10",
+      "w24occ144",
+      "w3010occ2",
+      "w19occ85",
+      "w1897occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w779occ7"
+    },
+    {
+     "line": 190,
+     "aspect": "terrain",
+     "words": "ruins",
+     "occ": [
+      "w1110occ27"
+     ],
+     "ref": "forged_identity/spheres_truth#w1110occ27"
+    },
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "symbols carved into the stones",
+     "occ": [
+      "w6460",
+      "w443occ3",
+      "w65occ14",
+      "w20occ338",
+      "w1886occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w6460"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 192,
+     "aspect": "spatial",
+     "words": "deeper into the temple complex"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 644,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w11162",
+   "surface": "voids",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    176
+   ],
+   "context_lines": [
+    174,
+    176,
+    178
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 176,
+     "aspect": "shape_size",
+     "words": "gaps in existence itself",
+     "occ": [
+      "w991",
+      "w19occ79",
+      "w377occ3",
+      "w271occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w991"
+    },
+    {
+     "line": 176,
+     "aspect": "surroundings",
+     "words": "three-dimensional space",
+     "occ": [
+      "w696occ2",
+      "p189occ8",
+      "w95occ3",
+      "w190occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w696occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 176,
+     "aspect": "new place",
+     "words": "Echo Temple"
+    },
+    {
+     "line": 176,
+     "aspect": "new place",
+     "words": "standing stones"
+    },
+    {
+     "line": 176,
+     "aspect": "appearance",
+     "words": "geometric cracks in the stone"
+    },
+    {
+     "line": 176,
+     "aspect": "appearance",
+     "words": "patterns that hurt to look at directly"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 643,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w443occ2",
+   "surface": "carved pillar",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    180
+   ],
+   "context_lines": [
+    178,
+    180,
+    182
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 180,
+     "aspect": "appearance",
+     "words": "carved pillar",
+     "occ": [
+      "w443occ2",
+      "w2559"
+     ],
+     "ref": "forged_identity/spheres_truth#w443occ2"
+    },
+    {
+     "line": 180,
+     "aspect": "material",
+     "words": "stone chips",
+     "occ": [
+      "w340occ9",
+      "w12033"
+     ],
+     "ref": "forged_identity/spheres_truth#w340occ9"
+    },
+    {
+     "line": 180,
+     "aspect": "terrain",
+     "words": "unstable footing",
+     "occ": [
+      "w4425occ2",
+      "w10999"
+     ],
+     "ref": "forged_identity/spheres_truth#w4425occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 613,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ336",
+   "surface": "the center",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    190
+   ],
+   "context_lines": [
+    188,
+    190,
+    192
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "structures that became increasingly ancient and alien in design",
+     "occ": [
+      "w779occ7",
+      "w60occ295",
+      "w329occ3",
+      "w2014occ8",
+      "w821occ10",
+      "w24occ144",
+      "w3010occ2",
+      "w19occ85",
+      "w1897occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w779occ7"
+    },
+    {
+     "line": 190,
+     "aspect": "spatial",
+     "words": "center of whatever power was affecting the ruins",
+     "occ": [
+      "w2070",
+      "w38occ204",
+      "w1836occ22",
+      "w2566occ9",
+      "w69occ83",
+      "w4054occ9",
+      "w20occ337",
+      "w1110occ27"
+     ],
+     "ref": "forged_identity/spheres_truth#w2070"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 644,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w27occ34",
+   "surface": "a partially collapsed section of the temple",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    196
+   ],
+   "context_lines": [
+    194,
+    196,
+    198
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 196,
+     "aspect": "appearance",
+     "words": "partially collapsed section of the temple",
+     "occ": [
+      "w2548",
+      "w1910occ2",
+      "w4200occ2",
+      "w38occ209",
+      "w20occ344",
+      "w9070occ10"
+     ],
+     "ref": "forged_identity/spheres_truth#w2548"
+    },
+    {
+     "line": 196,
+     "aspect": "terrain",
+     "words": "fallen stones",
+     "occ": [
+      "w1374occ2",
+      "w1886occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w1374occ2"
+    },
+    {
+     "line": 196,
+     "aspect": "structure",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ5",
+      "w21occ9"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ5"
+    },
+    {
+     "line": 196,
+     "aspect": "structure",
+     "words": "opening",
+     "occ": [
+      "w2418"
+     ],
+     "ref": "forged_identity/spheres_truth#w2418"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 196,
+     "aspect": "spatial",
+     "words": "below the opening"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 556,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ359",
+   "surface": "the opening",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    206
+   ],
+   "context_lines": [
+    204,
+    206,
+    208
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 206,
+     "aspect": "appearance",
+     "words": "The wrongness she'd been sensing all day was focused here like heat from a forge",
+     "occ": [
+      "w10occ67",
+      "w2903occ5",
+      "w90occ52",
+      "p1772occ6",
+      "w244occ28",
+      "w6783",
+      "w148occ2",
+      "w792occ2",
+      "w69occ91",
+      "w404occ2",
+      "w675occ5",
+      "w32occ6",
+      "w536occ2",
+      "w63occ32",
+      "w27occ36",
+      "w4376"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ67"
+    },
+    {
+     "line": 206,
+     "aspect": "light_atmosphere",
+     "words": "heat from a forge",
+     "occ": [
+      "w536occ2",
+      "w63occ32",
+      "w27occ36",
+      "w4376"
+     ],
+     "ref": "forged_identity/spheres_truth#w536occ2"
+    },
+    {
+     "line": 206,
+     "aspect": "terrain",
+     "words": "whatever lay beneath the ruins",
+     "occ": [
+      "w1836occ24",
+      "w1355",
+      "w341occ11",
+      "w20occ362",
+      "w1110occ29"
+     ],
+     "ref": "forged_identity/spheres_truth#w1836occ24"
+    },
+    {
+     "line": 208,
+     "aspect": "terrain",
+     "words": "a wound in the earth itself",
+     "occ": [
+      "w27occ37",
+      "w3571",
+      "w19occ92",
+      "w20occ363",
+      "w1717occ13",
+      "w271occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w27occ37"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 578,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w2146occ8",
+   "surface": "underground chambers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    206
+   ],
+   "context_lines": [
+    204,
+    206,
+    208
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 206,
+     "aspect": "light_atmosphere",
+     "words": "wrongness",
+     "occ": [
+      "w2903occ5"
+     ],
+     "ref": "forged_identity/spheres_truth#w2903occ5"
+    },
+    {
+     "line": 206,
+     "aspect": "light_atmosphere",
+     "words": "heat from a forge",
+     "occ": [
+      "w536occ2",
+      "w63occ32",
+      "w27occ36",
+      "w4376"
+     ],
+     "ref": "forged_identity/spheres_truth#w536occ2"
+    },
+    {
+     "line": 206,
+     "aspect": "light_atmosphere",
+     "words": "intensity",
+     "occ": [
+      "w1657occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w1657occ3"
+    },
+    {
+     "line": 208,
+     "aspect": "terrain",
+     "words": "a wound in the earth itself",
+     "occ": [
+      "w27occ37",
+      "w3571",
+      "w19occ92",
+      "w20occ363",
+      "w1717occ13",
+      "w271occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w27occ37"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 206,
+     "aspect": "new place",
+     "words": "the temple complex",
+     "occ": [
+      "w20occ361",
+      "w9070occ13",
+      "w1313occ15"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ361"
+    },
+    {
+     "line": 206,
+     "aspect": "new place",
+     "words": "the ruins",
+     "occ": [
+      "w20occ362",
+      "w1110occ29"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ362"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 578,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w233occ2",
+   "surface": "A chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    216
+   ],
+   "context_lines": [
+    214,
+    216,
+    218
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 216,
+     "aspect": "appearance",
+     "words": "Ancient, but it looks like it was carved yesterday",
+     "occ": [
+      "w3709occ3",
+      "p106occ51",
+      "w55occ40",
+      "w281occ21",
+      "w1597",
+      "w32occ8",
+      "w281occ22",
+      "w69occ94",
+      "w443occ4",
+      "w7683"
+     ],
+     "ref": "forged_identity/spheres_truth#w3709occ3"
+    },
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "There's light coming from somewhere",
+     "occ": [
+      "w4648occ3",
+      "p117occ98",
+      "w1136occ5",
+      "w2073occ6",
+      "w63occ35",
+      "w2106occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w4648occ3"
+    },
+    {
+     "line": 216,
+     "aspect": "material",
+     "words": "The stones themselves are glowing",
+     "occ": [
+      "w10occ69",
+      "w1886occ5",
+      "w705occ8",
+      "w119occ7",
+      "w1837"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ69"
+    },
+    {
+     "line": 216,
+     "aspect": "structure",
+     "words": "beneath the temple complex",
+     "occ": [
+      "w341occ12",
+      "w20occ369",
+      "w9070occ14",
+      "w1313occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w341occ12"
+    },
+    {
+     "line": 218,
+     "aspect": "material",
+     "words": "self-illuminating stone construction",
+     "occ": [
+      "w994occ2",
+      "p189occ10",
+      "w3494",
+      "w340occ13",
+      "w2668occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w994occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 596,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w994occ2",
+   "surface": "self-illuminating stone construction",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    218
+   ],
+   "context_lines": [
+    216,
+    218,
+    220
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "light coming from somewhere",
+     "occ": [
+      "w1136occ5",
+      "w2073occ6",
+      "w63occ35",
+      "w2106occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w1136occ5"
+    },
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "stones themselves are glowing",
+     "occ": [
+      "w1886occ5",
+      "w705occ8",
+      "w119occ7",
+      "w1837"
+     ],
+     "ref": "forged_identity/spheres_truth#w1886occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 218,
+     "aspect": "new place",
+     "words": "self-illuminating stone construction",
+     "occ": [
+      "w994occ2",
+      "p189occ10",
+      "w3494",
+      "w340occ13",
+      "w2668occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w994occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 624,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w821occ11",
+   "surface": "ancient chambers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    218
+   ],
+   "context_lines": [
+    216,
+    218,
+    220
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 216,
+     "aspect": "appearance",
+     "words": "slightly muffled by distance and the acoustic properties of stone",
+     "occ": [
+      "w2860",
+      "w11172",
+      "w618occ19",
+      "w1516occ3",
+      "w24occ157",
+      "w20occ368",
+      "w2657occ5",
+      "w2658occ9",
+      "w38occ218",
+      "w340occ12"
+     ],
+     "ref": "forged_identity/spheres_truth#w2860"
+    },
+    {
+     "line": 216,
+     "aspect": "appearance",
+     "words": "looks like it was carved yesterday",
+     "occ": [
+      "w1597",
+      "w32occ8",
+      "w281occ22",
+      "w69occ94",
+      "w443occ4",
+      "w7683"
+     ],
+     "ref": "forged_identity/spheres_truth#w1597"
+    },
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "light coming from somewhere",
+     "occ": [
+      "w1136occ5",
+      "w2073occ6",
+      "w63occ35",
+      "w2106occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w1136occ5"
+    },
+    {
+     "line": 216,
+     "aspect": "material",
+     "words": "stones themselves are glowing",
+     "occ": [
+      "w1886occ5",
+      "w705occ8",
+      "w119occ7",
+      "w1837"
+     ],
+     "ref": "forged_identity/spheres_truth#w1886occ5"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 218,
+     "aspect": "new place",
+     "words": "temple complex"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 218,
+     "aspect": "new place",
+     "words": "current human understanding",
+     "occ": [
+      "w580occ11",
+      "w5447occ8",
+      "w638occ31"
+     ],
+     "ref": "forged_identity/spheres_truth#w580occ11"
+    },
+    {
+     "line": 220,
+     "aspect": "new place",
+     "words": "sphere",
+     "occ": [
+      "w8647occ14"
+     ],
+     "ref": "forged_identity/spheres_truth#w8647occ14"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 619,
+    "generated_tokens": 86,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ401",
+   "surface": "the underground chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    232,
+    284
+   ],
+   "context_lines": [
+    230,
+    232,
+    234,
+    282,
+    284,
+    286
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 232,
+     "aspect": "terrain",
+     "words": "rough stone passage",
+     "occ": [
+      "w1334occ2",
+      "w340occ14",
+      "w1718"
+     ],
+     "ref": "forged_identity/spheres_truth#w1334occ2"
+    },
+    {
+     "line": 232,
+     "aspect": "structure",
+     "words": "surface opening",
+     "occ": [
+      "w398occ7",
+      "w2418occ5"
+     ],
+     "ref": "forged_identity/spheres_truth#w398occ7"
+    },
+    {
+     "line": 232,
+     "aspect": "spatial",
+     "words": "beneath Echo Temple",
+     "occ": [
+      "w341occ14",
+      "w9131occ18",
+      "w9068occ18"
+     ],
+     "ref": "forged_identity/spheres_truth#w341occ14"
+    },
+    {
+     "line": 234,
+     "aspect": "structure",
+     "words": "ancient walls",
+     "occ": [
+      "w821occ13",
+      "w1114occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w821occ13"
+    },
+    {
+     "line": 282,
+     "aspect": "light_atmosphere",
+     "words": "sphere's light",
+     "occ": [
+      "w8647occ28",
+      "p117occ116",
+      "w1136occ12"
+     ],
+     "ref": "forged_identity/spheres_truth#w8647occ28"
+    },
+    {
+     "line": 284,
+     "aspect": "structure",
+     "words": "glowing symbols on the walls",
+     "occ": [
+      "w1837occ3",
+      "w6460occ12",
+      "w605occ25",
+      "w20occ489",
+      "w1114occ8"
+     ],
+     "ref": "forged_identity/spheres_truth#w1837occ3"
+    },
+    {
+     "line": 284,
+     "aspect": "spatial",
+     "words": "spaces between what was real and what was preserved memory",
+     "occ": [
+      "w21occ15",
+      "w22occ23",
+      "w205occ32",
+      "w69occ114",
+      "w2053occ7",
+      "w24occ205",
+      "w205occ33",
+      "w69occ115",
+      "w4390occ8",
+      "w768occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w21occ15"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 871,
+    "generated_tokens": 80,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w2146occ23",
+   "surface": "underground chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    290
+   ],
+   "context_lines": [
+    288,
+    290,
+    292
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 575,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ404",
+   "surface": "the surface opening",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    232
+   ],
+   "context_lines": [
+    230,
+    232,
+    234
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 232,
+     "aspect": "spatial",
+     "words": "from the surface opening",
+     "occ": [
+      "w63occ36",
+      "w20occ404",
+      "w398occ7",
+      "w2418occ5"
+     ],
+     "ref": "forged_identity/spheres_truth#w63occ36"
+    },
+    {
+     "line": 232,
+     "aspect": "terrain",
+     "words": "rough stone passage",
+     "occ": [
+      "w1334occ2",
+      "w340occ14",
+      "w1718"
+     ],
+     "ref": "forged_identity/spheres_truth#w1334occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 623,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w2146occ20",
+   "surface": "underground complex",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    266
+   ],
+   "context_lines": [
+    264,
+    266,
+    268
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 266,
+     "aspect": "structure",
+     "words": "symbols on the walls",
+     "occ": [
+      "w6460occ10",
+      "w605occ23",
+      "w20occ462",
+      "w1114occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w6460occ10"
+    },
+    {
+     "line": 266,
+     "aspect": "light_atmosphere",
+     "words": "light intensifying",
+     "occ": [
+      "w1136occ11",
+      "w8155"
+     ],
+     "ref": "forged_identity/spheres_truth#w1136occ11"
+    },
+    {
+     "line": 266,
+     "aspect": "spatial",
+     "words": "underground complex",
+     "occ": [
+      "w2146occ20",
+      "w1313occ20"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ20"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 586,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w27occ42",
+   "surface": "a vast underground chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    244
+   ],
+   "context_lines": [
+    242,
+    244,
+    246
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 244,
+     "aspect": "shape_size",
+     "words": "a vast underground chamber",
+     "occ": [
+      "w27occ42",
+      "w2181occ4",
+      "w2146occ16",
+      "w2662occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w27occ42"
+    },
+    {
+     "line": 244,
+     "aspect": "shape_size",
+     "words": "The space was enormous",
+     "occ": [
+      "w10occ77",
+      "w190occ5",
+      "w69occ105",
+      "w823"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ77"
+    },
+    {
+     "line": 244,
+     "aspect": "structure",
+     "words": "walls carved with the same flowing symbols",
+     "occ": [
+      "w1114occ4",
+      "w443occ7",
+      "w88occ71",
+      "w20occ421",
+      "w1018occ7",
+      "w94",
+      "w6460occ5"
+     ],
+     "ref": "forged_identity/spheres_truth#w1114occ4"
+    },
+    {
+     "line": 246,
+     "aspect": "light_atmosphere",
+     "words": "glowing with soft, warm light",
+     "occ": [
+      "w1837occ2",
+      "w88occ72",
+      "w1723",
+      "p26occ181",
+      "w2261",
+      "w1136occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w1837occ2"
+    },
+    {
+     "line": 246,
+     "aspect": "light_atmosphere",
+     "words": "emanated from the stone itself",
+     "occ": [
+      "w7463",
+      "w63occ37",
+      "w20occ425",
+      "w340occ15",
+      "w271occ9"
+     ],
+     "ref": "forged_identity/spheres_truth#w7463"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ449",
+   "surface": "the ceiling",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    260
+   ],
+   "context_lines": [
+    258,
+    260,
+    262
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 260,
+     "aspect": "appearance",
+     "words": "Stone dust rained from the ceiling",
+     "occ": [
+      "w2395",
+      "w2508",
+      "w12782",
+      "w63occ38",
+      "w20occ449",
+      "w4928"
+     ],
+     "ref": "forged_identity/spheres_truth#w2395"
+    },
+    {
+     "line": 262,
+     "aspect": "structure",
+     "words": "ancient structure",
+     "occ": [
+      "w821occ15",
+      "w1594"
+     ],
+     "ref": "forged_identity/spheres_truth#w821occ15"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 260,
+     "aspect": "structure",
+     "words": "underground chamber"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 609,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ451",
+   "surface": "the floor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    260
+   ],
+   "context_lines": [
+    258,
+    260,
+    262
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 260,
+     "aspect": "terrain",
+     "words": "cracks appeared in the floor",
+     "occ": [
+      "w629occ4",
+      "w1877occ9",
+      "w19occ110",
+      "w20occ451",
+      "w3710occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w629occ4"
+    },
+    {
+     "line": 260,
+     "aspect": "material",
+     "words": "Stone dust rained from the ceiling",
+     "occ": [
+      "w2395",
+      "w2508",
+      "w12782",
+      "w63occ38",
+      "w20occ449",
+      "w4928"
+     ],
+     "ref": "forged_identity/spheres_truth#w2395"
+    },
+    {
+     "line": 262,
+     "aspect": "structure",
+     "words": "ancient structure",
+     "occ": [
+      "w821occ15",
+      "w1594"
+     ],
+     "ref": "forged_identity/spheres_truth#w821occ15"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 260,
+     "aspect": "structure",
+     "words": "underground chamber"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 609,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ452",
+   "surface": "the entire chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    262
+   ],
+   "context_lines": [
+    260,
+    262,
+    264
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 260,
+     "aspect": "appearance",
+     "words": "Stone dust rained from the ceiling",
+     "occ": [
+      "w2395",
+      "w2508",
+      "w12782",
+      "w63occ38",
+      "w20occ449",
+      "w4928"
+     ],
+     "ref": "forged_identity/spheres_truth#w2395"
+    },
+    {
+     "line": 260,
+     "aspect": "terrain",
+     "words": "cracks appeared in the floor",
+     "occ": [
+      "w629occ4",
+      "w1877occ9",
+      "w19occ110",
+      "w20occ451",
+      "w3710occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w629occ4"
+    },
+    {
+     "line": 260,
+     "aspect": "structure",
+     "words": "underground space",
+     "occ": [
+      "w2146occ19",
+      "w190occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ19"
+    },
+    {
+     "line": 260,
+     "aspect": "surroundings",
+     "words": "cosmic forces",
+     "occ": [
+      "w58occ17",
+      "w476occ64"
+     ],
+     "ref": "forged_identity/spheres_truth#w58occ17"
+    },
+    {
+     "line": 262,
+     "aspect": "appearance",
+     "words": "the entire chamber shook",
+     "occ": [
+      "w20occ452",
+      "w381occ4",
+      "w2662occ12",
+      "w1329"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ452"
+    },
+    {
+     "line": 262,
+     "aspect": "structure",
+     "words": "ancient structure",
+     "occ": [
+      "w821occ15",
+      "w1594"
+     ],
+     "ref": "forged_identity/spheres_truth#w821occ15"
+    },
+    {
+     "line": 262,
+     "aspect": "light_atmosphere",
+     "words": "light emanating from the symbols on the walls",
+     "occ": [
+      "w1136occ10",
+      "w12532",
+      "w63occ39",
+      "w20occ456",
+      "w6460occ9",
+      "w605occ22",
+      "w20occ457",
+      "w1114occ6"
+     ],
+     "ref": "forged_identity/spheres_truth#w1136occ10"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 262,
+     "aspect": "light_atmosphere",
+     "words": "light ... pulsed with increasing intensity"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 588,
+    "generated_tokens": 100,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w27occ49",
+   "surface": "a temple",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    270
+   ],
+   "context_lines": [
+    268,
+    270,
+    272
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "a temple",
+     "occ": [
+      "w27occ49",
+      "w9070occ17"
+     ],
+     "ref": "forged_identity/spheres_truth#w27occ49"
+    },
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "a library",
+     "occ": [
+      "w27occ51",
+      "w262occ11"
+     ],
+     "ref": "forged_identity/spheres_truth#w27occ51"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "a chamber"
+    },
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "an underground complex"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w27occ51",
+   "surface": "a library",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    270,
+    410
+   ],
+   "context_lines": [
+    268,
+    270,
+    272,
+    408,
+    410,
+    412
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "underground complex",
+     "occ": [
+      "w2146occ21",
+      "w1313occ21"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ21"
+    },
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "chamber",
+     "occ": [
+      "w2662occ14"
+     ],
+     "ref": "forged_identity/spheres_truth#w2662occ14"
+    },
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "library",
+     "occ": [
+      "w262occ11"
+     ],
+     "ref": "forged_identity/spheres_truth#w262occ11"
+    },
+    {
+     "line": 410,
+     "aspect": "structure",
+     "words": "vast repository of knowledge",
+     "occ": [
+      "w2181occ17",
+      "w8938occ3",
+      "w38occ432",
+      "w270occ31"
+     ],
+     "ref": "forged_identity/spheres_truth#w2181occ17"
+    },
+    {
+     "line": 410,
+     "aspect": "structure",
+     "words": "library",
+     "occ": [
+      "w262occ13"
+     ],
+     "ref": "forged_identity/spheres_truth#w262occ13"
+    },
+    {
+     "line": 412,
+     "aspect": "structure",
+     "words": "infinite library",
+     "occ": [
+      "w1203occ3",
+      "w262occ14"
+     ],
+     "ref": "forged_identity/spheres_truth#w1203occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 949,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w6634",
+   "surface": "doorways",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    272
+   ],
+   "context_lines": [
+    270,
+    272,
+    274
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 272,
+     "aspect": "new place",
+     "words": "dimensions",
+     "occ": [
+      "w250occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w250occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 660,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w530occ7",
+   "surface": "this chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    272
+   ],
+   "context_lines": [
+    270,
+    272,
+    274
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "underground complex",
+     "occ": [
+      "w2146occ21",
+      "w1313occ21"
+     ],
+     "ref": "forged_identity/spheres_truth#w2146occ21"
+    },
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "library",
+     "occ": [
+      "w262occ11"
+     ],
+     "ref": "forged_identity/spheres_truth#w262occ11"
+    },
+    {
+     "line": 272,
+     "aspect": "structure",
+     "words": "this chamber",
+     "occ": [
+      "w530occ7",
+      "w2662occ15"
+     ],
+     "ref": "forged_identity/spheres_truth#w530occ7"
+    },
+    {
+     "line": 274,
+     "aspect": "structure",
+     "words": "The chamber",
+     "occ": [
+      "w10occ85",
+      "w2662occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ85"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 660,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w27occ52",
+   "surface": "a vast network",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    272
+   ],
+   "context_lines": [
+    270,
+    272,
+    274
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 272,
+     "aspect": "new place",
+     "words": "a vast network",
+     "occ": [
+      "w27occ52",
+      "w2181occ8",
+      "w2800occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w27occ52"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 661,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w270occ12",
+   "surface": "knowledge repositories",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    274
+   ],
+   "context_lines": [
+    272,
+    274,
+    276
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 274,
+     "aspect": "new place",
+     "words": "realities",
+     "occ": [
+      "w8104occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w8104occ2"
+    },
+    {
+     "line": 274,
+     "aspect": "new place",
+     "words": "The chamber",
+     "occ": [
+      "w10occ85",
+      "w2662occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ85"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 616,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w17436occ2",
+   "surface": "repositories",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    290
+   ],
+   "context_lines": [
+    288,
+    290,
+    292
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 574,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w10occ85",
+   "surface": "The chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    274
+   ],
+   "context_lines": [
+    272,
+    274,
+    276
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 616,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w10920occ3",
+   "surface": "galaxies",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    356
+   ],
+   "context_lines": [
+    354,
+    356,
+    358
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 356,
+     "aspect": "new place",
+     "words": "entire galaxies",
+     "occ": [
+      "w381occ8",
+      "w10920occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w381occ8"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 626,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w58occ20",
+   "surface": "cosmic upheaval",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    290
+   ],
+   "context_lines": [
+    288,
+    290,
+    292
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 576,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w6343",
+   "surface": "civilizational destruction",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    290
+   ],
+   "context_lines": [
+    288,
+    290,
+    292
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 576,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w212occ3",
+   "surface": "two worlds",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    308
+   ],
+   "context_lines": [
+    306,
+    308,
+    310
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 308,
+     "aspect": "new place",
+     "words": "earth",
+     "occ": [
+      "w1717occ20"
+     ],
+     "ref": "forged_identity/spheres_truth#w1717occ20"
+    },
+    {
+     "line": 308,
+     "aspect": "new place",
+     "words": "moon",
+     "occ": [
+      "w269"
+     ],
+     "ref": "forged_identity/spheres_truth#w269"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 633,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w3155occ3",
+   "surface": "worlds",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    356
+   ],
+   "context_lines": [
+    354,
+    356,
+    358
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 356,
+     "aspect": "new place",
+     "words": "entire galaxies",
+     "occ": [
+      "w381occ8",
+      "w10920occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w381occ8"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 626,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w269",
+   "surface": "moon",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    308
+   ],
+   "context_lines": [
+    306,
+    308,
+    310
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 308,
+     "aspect": "new place",
+     "words": "earth",
+     "occ": [
+      "w1717occ20"
+     ],
+     "ref": "forged_identity/spheres_truth#w1717occ20"
+    },
+    {
+     "line": 308,
+     "aspect": "new place",
+     "words": "moon",
+     "occ": [
+      "w269"
+     ],
+     "ref": "forged_identity/spheres_truth#w269"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ619",
+   "surface": "the ancient chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    374
+   ],
+   "context_lines": [
+    372,
+    374,
+    376
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 374,
+     "aspect": "terrain",
+     "words": "stone floor",
+     "occ": [
+      "w340occ18",
+      "w3710occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w340occ18"
+    },
+    {
+     "line": 374,
+     "aspect": "structure",
+     "words": "ancient chamber",
+     "occ": [
+      "w821occ18",
+      "w2662occ21"
+     ],
+     "ref": "forged_identity/spheres_truth#w821occ18"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 628,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w4893",
+   "surface": "tunnels",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    390
+   ],
+   "context_lines": [
+    388,
+    390,
+    392
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 390,
+     "aspect": "shape_size",
+     "words": "chamber around them",
+     "occ": [
+      "w2662occ23",
+      "w267occ6",
+      "w147occ26"
+     ],
+     "ref": "forged_identity/spheres_truth#w2662occ23"
+    },
+    {
+     "line": 390,
+     "aspect": "structure",
+     "words": "walls and ceiling",
+     "occ": [
+      "w1114occ9",
+      "w24occ312",
+      "w4928occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w1114occ9"
+    },
+    {
+     "line": 390,
+     "aspect": "spatial",
+     "words": "beneath Echo Temple",
+     "occ": [
+      "w341occ18",
+      "w9131occ21",
+      "w9068occ21"
+     ],
+     "ref": "forged_identity/spheres_truth#w341occ18"
+    },
+    {
+     "line": 390,
+     "aspect": "shape_size",
+     "words": "vast network of tunnels and hidden spaces",
+     "occ": [
+      "w2181occ15",
+      "w2800occ5",
+      "w38occ404",
+      "w4893",
+      "w24occ313",
+      "w2715occ6",
+      "w21occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w2181occ15"
+    },
+    {
+     "line": 390,
+     "aspect": "structure",
+     "words": "artificial modifications",
+     "occ": [
+      "w3780",
+      "w3190"
+     ],
+     "ref": "forged_identity/spheres_truth#w3780"
+    },
+    {
+     "line": 390,
+     "aspect": "terrain",
+     "words": "natural cave systems",
+     "occ": [
+      "w1888occ14",
+      "w4922",
+      "w2649occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w1888occ14"
+    },
+    {
+     "line": 390,
+     "aspect": "surroundings",
+     "words": "geological forces",
+     "occ": [
+      "w475occ15",
+      "w476occ81"
+     ],
+     "ref": "forged_identity/spheres_truth#w475occ15"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 390,
+     "aspect": "new place",
+     "words": "Echo Temple",
+     "occ": [
+      "w9131occ21",
+      "w9068occ21"
+     ],
+     "ref": "forged_identity/spheres_truth#w9131occ21"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 588,
+    "generated_tokens": 84,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w2715occ6",
+   "surface": "hidden spaces",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    390
+   ],
+   "context_lines": [
+    388,
+    390,
+    392
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 390,
+     "aspect": "shape_size",
+     "words": "chamber around them",
+     "occ": [
+      "w2662occ23",
+      "w267occ6",
+      "w147occ26"
+     ],
+     "ref": "forged_identity/spheres_truth#w2662occ23"
+    },
+    {
+     "line": 390,
+     "aspect": "structure",
+     "words": "walls and ceiling",
+     "occ": [
+      "w1114occ9",
+      "w24occ312",
+      "w4928occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w1114occ9"
+    },
+    {
+     "line": 390,
+     "aspect": "spatial",
+     "words": "beneath Echo Temple",
+     "occ": [
+      "w341occ18",
+      "w9131occ21",
+      "w9068occ21"
+     ],
+     "ref": "forged_identity/spheres_truth#w341occ18"
+    },
+    {
+     "line": 390,
+     "aspect": "structure",
+     "words": "tunnels",
+     "occ": [
+      "w4893"
+     ],
+     "ref": "forged_identity/spheres_truth#w4893"
+    },
+    {
+     "line": 390,
+     "aspect": "terrain",
+     "words": "natural cave systems",
+     "occ": [
+      "w1888occ14",
+      "w4922",
+      "w2649occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w1888occ14"
+    },
+    {
+     "line": 390,
+     "aspect": "structure",
+     "words": "artificial modifications",
+     "occ": [
+      "w3780",
+      "w3190"
+     ],
+     "ref": "forged_identity/spheres_truth#w3780"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 390,
+     "aspect": "new place",
+     "words": "Echo Temple",
+     "occ": [
+      "w9131occ21",
+      "w9068occ21"
+     ],
+     "ref": "forged_identity/spheres_truth#w9131occ21"
+    },
+    {
+     "line": 390,
+     "aspect": "new place",
+     "words": "network of tunnels",
+     "occ": [
+      "w2800occ5",
+      "w38occ404",
+      "w4893"
+     ],
+     "ref": "forged_identity/spheres_truth#w2800occ5"
+    },
+    {
+     "line": 390,
+     "aspect": "new place",
+     "words": "hidden spaces",
+     "occ": [
+      "w2715occ6",
+      "w21occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w2715occ6"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 589,
+    "generated_tokens": 89,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w530occ16",
+   "surface": "this region",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    390
+   ],
+   "context_lines": [
+    388,
+    390,
+    392
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 390,
+     "aspect": "shape_size",
+     "words": "vast network of tunnels and hidden spaces",
+     "occ": [
+      "w2181occ15",
+      "w2800occ5",
+      "w38occ404",
+      "w4893",
+      "w24occ313",
+      "w2715occ6",
+      "w21occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w2181occ15"
+    },
+    {
+     "line": 390,
+     "aspect": "structure",
+     "words": "walls and ceiling",
+     "occ": [
+      "w1114occ9",
+      "w24occ312",
+      "w4928occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w1114occ9"
+    },
+    {
+     "line": 390,
+     "aspect": "terrain",
+     "words": "natural cave systems",
+     "occ": [
+      "w1888occ14",
+      "w4922",
+      "w2649occ7"
+     ],
+     "ref": "forged_identity/spheres_truth#w1888occ14"
+    },
+    {
+     "line": 390,
+     "aspect": "surroundings",
+     "words": "geological forces",
+     "occ": [
+      "w475occ15",
+      "w476occ81"
+     ],
+     "ref": "forged_identity/spheres_truth#w475occ15"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 589,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w148occ11",
+   "surface": "all realities",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    410,
+    440
+   ],
+   "context_lines": [
+    408,
+    410,
+    412,
+    438,
+    440,
+    442
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 410,
+     "aspect": "spatial",
+     "words": "at the intersection of all realities",
+     "occ": [
+      "w220occ27",
+      "w20occ647",
+      "w2358",
+      "w38occ433",
+      "w148occ11",
+      "w8104occ3"
+     ],
+     "ref": "forged_identity/spheres_truth#w220occ27"
+    },
+    {
+     "line": 412,
+     "aspect": "spatial",
+     "words": "at the heart of all paths",
+     "occ": [
+      "w220occ28",
+      "w20occ651",
+      "w1922",
+      "w38occ437",
+      "w148occ12",
+      "w917"
+     ],
+     "ref": "forged_identity/spheres_truth#w220occ28"
+    },
+    {
+     "line": 440,
+     "aspect": "spatial",
+     "words": "that connected all realities",
+     "occ": [
+      "w60occ598",
+      "w1007occ11",
+      "w148occ13",
+      "w8104occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w60occ598"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 410,
+     "aspect": "new place",
+     "words": "The Akashic Records",
+     "occ": [
+      "w10occ118",
+      "w259",
+      "w260"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ118"
+    },
+    {
+     "line": 440,
+     "aspect": "new place",
+     "words": "the Akashic Records",
+     "occ": [
+      "w20occ685",
+      "w259occ2",
+      "w260occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ685"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 854,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ650",
+   "surface": "the infinite library",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    412
+   ],
+   "context_lines": [
+    410,
+    412,
+    414
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 412,
+     "aspect": "spatial",
+     "words": "at the heart of all paths",
+     "occ": [
+      "w220occ28",
+      "w20occ651",
+      "w1922",
+      "w38occ437",
+      "w148occ12",
+      "w917"
+     ],
+     "ref": "forged_identity/spheres_truth#w220occ28"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 412,
+     "aspect": "new place",
+     "words": "the infinite library",
+     "occ": [
+      "w20occ650",
+      "w1203occ3",
+      "w262occ14"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ650"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 624,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w148occ12",
+   "surface": "all paths",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    412
+   ],
+   "context_lines": [
+    410,
+    412,
+    414
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 412,
+     "aspect": "spatial",
+     "words": "at the heart of all paths",
+     "occ": [
+      "w220occ28",
+      "w20occ651",
+      "w1922",
+      "w38occ437",
+      "w148occ12",
+      "w917"
+     ],
+     "ref": "forged_identity/spheres_truth#w220occ28"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 623,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ671",
+   "surface": "the chamber of Echo Temple",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    434
+   ],
+   "context_lines": [
+    432,
+    434,
+    436
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 434,
+     "aspect": "new place",
+     "words": "distant places"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 434,
+     "aspect": "new place",
+     "words": "seven great repositories",
+     "occ": [
+      "w2006",
+      "w261occ2",
+      "w17436occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w2006"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 606,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ676",
+   "surface": "the world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    434
+   ],
+   "context_lines": [
+    432,
+    434,
+    436
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 434,
+     "aspect": "spatial",
+     "words": "hidden across the world",
+     "occ": [
+      "w2715occ7",
+      "w84occ17",
+      "w20occ676",
+      "w510occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w2715occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 434,
+     "aspect": "new place",
+     "words": "the chamber of Echo Temple",
+     "occ": [
+      "w20occ671",
+      "w2662occ24",
+      "w38occ455",
+      "w9131occ22",
+      "w9068occ22"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ671"
+    },
+    {
+     "line": 434,
+     "aspect": "new place",
+     "words": "normal reality",
+     "occ": [
+      "w5638occ67",
+      "w62occ23"
+     ],
+     "ref": "forged_identity/spheres_truth#w5638occ67"
+    },
+    {
+     "line": 434,
+     "aspect": "new place",
+     "words": "The earth",
+     "occ": [
+      "w10occ121",
+      "w1717occ28"
+     ],
+     "ref": "forged_identity/spheres_truth#w10occ121"
+    },
+    {
+     "line": 434,
+     "aspect": "new place",
+     "words": "seven great repositories",
+     "occ": [
+      "w2006",
+      "w261occ2",
+      "w17436occ4"
+     ],
+     "ref": "forged_identity/spheres_truth#w2006"
+    },
+    {
+     "line": 436,
+     "aspect": "new place",
+     "words": "distant places",
+     "occ": [
+      "w1707occ2",
+      "w951occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w1707occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 603,
+    "generated_tokens": 65,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ685",
+   "surface": "the Akashic Records",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    440
+   ],
+   "context_lines": [
+    438,
+    440,
+    442
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 440,
+     "aspect": "structure",
+     "words": "infinite library",
+     "occ": [
+      "w1203occ8",
+      "w262occ16"
+     ],
+     "ref": "forged_identity/spheres_truth#w1203occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 440,
+     "aspect": "new place",
+     "words": "the Akashic Records",
+     "occ": [
+      "w20occ685",
+      "w259occ2",
+      "w260occ2"
+     ],
+     "ref": "forged_identity/spheres_truth#w20occ685"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 555,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "forged_identity/spheres_truth#w17249occ19",
+   "surface": "Isla",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w1114occ7",
+   "surface": "walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w58",
+   "surface": "cosmic forces",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w10occ113",
+   "surface": "The earth",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w340occ9",
+   "surface": "stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ363",
+   "surface": "the earth",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ269",
+   "surface": "the ancient stones",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w443",
+   "surface": "carved stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w1529occ2",
+   "surface": "standing stones",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w821occ13",
+   "surface": "ancient walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ430",
+   "surface": "the stone floor",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w20occ637",
+   "surface": "the Aeon Keeper",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w58occ69",
+   "surface": "cosmic knowledge",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w27occ70",
+   "surface": "a vast repository",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w10occ118",
+   "surface": "The Akashic Records",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "forged_identity/spheres_truth#w60occ570",
+   "surface": "that cosmic repository",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "moon",
+   "seen_in": [
+    "forged_identity/spheres_truth#w1717occ20",
+    "forged_identity/spheres_truth#w212occ3",
+    "forged_identity/spheres_truth#w269"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w269",
+    "forged_identity/spheres_truth#w269",
+    "forged_identity/spheres_truth#w269"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "earth",
+   "seen_in": [
+    "forged_identity/spheres_truth#w1717occ20",
+    "forged_identity/spheres_truth#w212occ3",
+    "forged_identity/spheres_truth#w269"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w1717occ20",
+    "forged_identity/spheres_truth#w1717occ20",
+    "forged_identity/spheres_truth#w1717occ20"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Falcon Ridge",
+   "seen_in": [
+    "forged_identity/spheres_truth#w3013"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w14716occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "multiple star systems",
+   "seen_in": [
+    "forged_identity/spheres_truth#w3013"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w1860"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the library",
+   "seen_in": [
+    "forged_identity/spheres_truth#w2875occ2"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ38"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "territories surrounding Ironspire",
+   "seen_in": [
+    "forged_identity/spheres_truth#w2438"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w2438"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Echo Temple",
+   "seen_in": [
+    "forged_identity/spheres_truth#w1110occ24",
+    "forged_identity/spheres_truth#w20occ246",
+    "forged_identity/spheres_truth#w4893",
+    "forged_identity/spheres_truth#w2715occ6"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w9131occ11",
+    "forged_identity/spheres_truth#w9131occ8",
+    "forged_identity/spheres_truth#w9131occ21",
+    "forged_identity/spheres_truth#w9131occ21"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the sphere",
+   "seen_in": [
+    "forged_identity/spheres_truth#w20occ177"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ176"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the chamber",
+   "seen_in": [
+    "forged_identity/spheres_truth#w20occ177"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ183"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The ruins",
+   "seen_in": [
+    "forged_identity/spheres_truth#w20occ137"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w10occ24"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the city",
+   "seen_in": [
+    "forged_identity/spheres_truth#w2146"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ136"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the stables",
+   "seen_in": [
+    "forged_identity/spheres_truth#w2146"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ137"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the central temple",
+   "seen_in": [
+    "forged_identity/spheres_truth#w27occ20"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ148"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the north",
+   "seen_in": [
+    "forged_identity/spheres_truth#w20occ187"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ187"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the ruins",
+   "seen_in": [
+    "forged_identity/spheres_truth#w10occ41",
+    "forged_identity/spheres_truth#w20occ235",
+    "forged_identity/spheres_truth#w2146occ3",
+    "forged_identity/spheres_truth#w2146occ8"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ233",
+    "forged_identity/spheres_truth#w20occ233",
+    "forged_identity/spheres_truth#w20occ303",
+    "forged_identity/spheres_truth#w20occ362"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the territory surrounding them",
+   "seen_in": [
+    "forged_identity/spheres_truth#w10occ41",
+    "forged_identity/spheres_truth#w20occ235"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ234",
+    "forged_identity/spheres_truth#w20occ234"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the entire region",
+   "seen_in": [
+    "forged_identity/spheres_truth#w10occ41"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ239"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the entire complex",
+   "seen_in": [
+    "forged_identity/spheres_truth#w20occ246"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ246"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the temple complex",
+   "seen_in": [
+    "forged_identity/spheres_truth#w2146occ3",
+    "forged_identity/spheres_truth#w2146occ8"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ301",
+    "forged_identity/spheres_truth#w20occ361"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "underground spaces",
+   "seen_in": [
+    "forged_identity/spheres_truth#w2146occ3",
+    "forged_identity/spheres_truth#w2146occ3",
+    "forged_identity/spheres_truth#w2146occ3",
+    "forged_identity/spheres_truth#w2146occ3",
+    "forged_identity/spheres_truth#w2146occ3"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w2146occ3",
+    "forged_identity/spheres_truth#w2146occ5",
+    "forged_identity/spheres_truth#w2146occ6",
+    "forged_identity/spheres_truth#w2146occ7",
+    "forged_identity/spheres_truth#w2146occ10"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "a partially collapsed section of the temple",
+   "seen_in": [
+    "forged_identity/spheres_truth#w2146occ3"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w27occ34"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "self-illuminating stone construction",
+   "seen_in": [
+    "forged_identity/spheres_truth#w994occ2"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w994occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "current human understanding",
+   "seen_in": [
+    "forged_identity/spheres_truth#w821occ11"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w580occ11"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "sphere",
+   "seen_in": [
+    "forged_identity/spheres_truth#w821occ11"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w8647occ14"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "dimensions",
+   "seen_in": [
+    "forged_identity/spheres_truth#w6634"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w250occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a vast network",
+   "seen_in": [
+    "forged_identity/spheres_truth#w27occ52"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w27occ52"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "realities",
+   "seen_in": [
+    "forged_identity/spheres_truth#w270occ12"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w8104occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The chamber",
+   "seen_in": [
+    "forged_identity/spheres_truth#w270occ12"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w10occ85"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "entire galaxies",
+   "seen_in": [
+    "forged_identity/spheres_truth#w10920occ3",
+    "forged_identity/spheres_truth#w3155occ3"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w381occ8",
+    "forged_identity/spheres_truth#w381occ8"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "network of tunnels",
+   "seen_in": [
+    "forged_identity/spheres_truth#w2715occ6"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w2800occ5"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "hidden spaces",
+   "seen_in": [
+    "forged_identity/spheres_truth#w2715occ6"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w2715occ6"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Akashic Records",
+   "seen_in": [
+    "forged_identity/spheres_truth#w148occ11"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w10occ118"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Akashic Records",
+   "seen_in": [
+    "forged_identity/spheres_truth#w148occ11",
+    "forged_identity/spheres_truth#w20occ685"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ685",
+    "forged_identity/spheres_truth#w20occ685"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the infinite library",
+   "seen_in": [
+    "forged_identity/spheres_truth#w20occ650"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ650"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "seven great repositories",
+   "seen_in": [
+    "forged_identity/spheres_truth#w20occ671",
+    "forged_identity/spheres_truth#w20occ676"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w2006",
+    "forged_identity/spheres_truth#w2006"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the chamber of Echo Temple",
+   "seen_in": [
+    "forged_identity/spheres_truth#w20occ676"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w20occ671"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "normal reality",
+   "seen_in": [
+    "forged_identity/spheres_truth#w20occ676"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w5638occ67"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The earth",
+   "seen_in": [
+    "forged_identity/spheres_truth#w20occ676"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w10occ121"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "distant places",
+   "seen_in": [
+    "forged_identity/spheres_truth#w20occ676"
+   ],
+   "refs": [
+    "forged_identity/spheres_truth#w1707occ2"
+   ],
+   "already_discovered": false
+  }
+ ],
+ "counts": {
+  "places": 87,
+  "skipped": 16,
+  "described": 65,
+  "no description": 21,
+  "unresolved": 1,
+  "incomplete": 0,
+  "facts": 305,
+  "unverified": 38,
+  "unauthorized": 2,
+  "unparsed_lines": 0,
+  "new_candidates": 12,
+  "model_seconds": 134.0
+ },
+ "seconds_total": 134.8,
+ "chapter_number": "070",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "e371cac655e7"
+ },
+ "source": {
+  "path": "book_12_forged_identity/070_spheres_truth.md",
+  "sha256": "976da94fb3d97c7f93601d4876ef2891066afccff2f22dcdf048b51ced22d652"
+ },
+ "discovery": {
+  "file": "070 locations.json",
+  "sha256": "e371cac655e7c1b76023af7bbbe507aa077a61d9f72774966ad6d8312d985a19",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

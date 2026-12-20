@@ -1,0 +1,2639 @@
+{
+ "chapter": "the_ragnarok/bounty_hunter",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w6541occ5",
+   "surface": "compound",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    115,
+    191,
+    217
+   ],
+   "context_lines": [
+    113,
+    115,
+    117,
+    189,
+    191,
+    193,
+    215,
+    217,
+    219
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 191,
+     "aspect": "structure",
+     "words": "Guards posted at perimeters",
+     "occ": [
+      "w7526",
+      "w10025",
+      "w220occ8",
+      "w10026"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w7526"
+    },
+    {
+     "line": 191,
+     "aspect": "structure",
+     "words": "compound",
+     "occ": [
+      "w6541occ6"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w6541occ6"
+    },
+    {
+     "line": 217,
+     "aspect": "spatial",
+     "words": "compound's center",
+     "occ": [
+      "w6541occ7",
+      "p117occ13",
+      "w2070occ3"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w6541occ7"
+    },
+    {
+     "line": 217,
+     "aspect": "spatial",
+     "words": "between both facilities",
+     "occ": [
+      "w22occ5",
+      "w689occ4",
+      "w3097occ2"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w22occ5"
+    },
+    {
+     "line": 217,
+     "aspect": "spatial",
+     "words": "in space where five hundred freed slaves had gathered for training",
+     "occ": [
+      "w19occ12",
+      "w190occ4",
+      "w29occ4",
+      "w1670occ13",
+      "w297occ28",
+      "w8012occ11",
+      "w3584occ8",
+      "w98occ14",
+      "w866occ3",
+      "w324occ15",
+      "w3387occ14"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w19occ12"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 115,
+     "aspect": "new place",
+     "words": "entire compound",
+     "occ": [
+      "w381",
+      "w6541occ5"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w381"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 716,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w20occ3",
+   "surface": "the space between facilities",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    9
+   ],
+   "context_lines": [
+    7,
+    9,
+    11
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 9,
+     "aspect": "spatial",
+     "words": "between facilities",
+     "occ": [
+      "w22",
+      "w3097"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w22"
+    },
+    {
+     "line": 9,
+     "aspect": "structure",
+     "words": "impromptu command center",
+     "occ": [
+      "w9940",
+      "w892",
+      "w2070"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w9940"
+    },
+    {
+     "line": 9,
+     "aspect": "structure",
+     "words": "training ground",
+     "occ": [
+      "w3387",
+      "w196"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w3387"
+    },
+    {
+     "line": 9,
+     "aspect": "structure",
+     "words": "living proof",
+     "occ": [
+      "w470",
+      "w2429"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w470"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w2070occ3",
+   "surface": "center",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    217
+   ],
+   "context_lines": [
+    215,
+    217,
+    219
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 217,
+     "aspect": "spatial",
+     "words": "between both facilities",
+     "occ": [
+      "w22occ5",
+      "w689occ4",
+      "w3097occ2"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w22occ5"
+    },
+    {
+     "line": 217,
+     "aspect": "spatial",
+     "words": "in space where five hundred freed slaves had gathered for training",
+     "occ": [
+      "w19occ12",
+      "w190occ4",
+      "w29occ4",
+      "w1670occ13",
+      "w297occ28",
+      "w8012occ11",
+      "w3584occ8",
+      "w98occ14",
+      "w866occ3",
+      "w324occ15",
+      "w3387occ14"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w19occ12"
+    },
+    {
+     "line": 217,
+     "aspect": "structure",
+     "words": "compound's center",
+     "occ": [
+      "w6541occ7",
+      "p117occ13",
+      "w2070occ3"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w6541occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w196occ4",
+   "surface": "ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    430
+   ],
+   "context_lines": [
+    428,
+    430,
+    432
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 430,
+     "aspect": "terrain",
+     "words": "ground that continued liquefying",
+     "occ": [
+      "w196occ4",
+      "w60occ191",
+      "w659occ4",
+      "w5215"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w196occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 456,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w5508occ3",
+   "surface": "galaxy",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    87
+   ],
+   "context_lines": [
+    85,
+    87,
+    89
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 87,
+     "aspect": "new place",
+     "words": "galaxy",
+     "occ": [
+      "w5508occ3"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w5508occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 411,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w185occ5",
+   "surface": "assembly",
+   "types": [
+    "region",
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    75,
+    81,
+    480
+   ],
+   "context_lines": [
+    73,
+    75,
+    77,
+    79,
+    81,
+    83,
+    478,
+    480,
+    482
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 75,
+     "aspect": "surroundings",
+     "words": "meeting eyes across the assembly",
+     "occ": [
+      "w1954",
+      "w1180occ2",
+      "w84occ2",
+      "w20occ12",
+      "w185occ5"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w1954"
+    },
+    {
+     "line": 81,
+     "aspect": "appearance",
+     "words": "erupted—not in coordinated cheer but in complex mixture of voices",
+     "occ": [
+      "w3694",
+      "p9occ16",
+      "w51occ4",
+      "w19occ5",
+      "w2099occ2",
+      "w9975",
+      "w55occ7",
+      "w19occ6",
+      "w1313",
+      "w9957occ2",
+      "w38occ15",
+      "w2284occ2"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w3694"
+    },
+    {
+     "line": 81,
+     "aspect": "light_atmosphere",
+     "words": "complex mixture of voices expressing agreement, concern, determination, fear, and ultimately commitment",
+     "occ": [
+      "w1313",
+      "w9957occ2",
+      "w38occ15",
+      "w2284occ2",
+      "w1727",
+      "w1665",
+      "p26occ25",
+      "w3729",
+      "p26occ26",
+      "w735occ2",
+      "p26occ27",
+      "w1397occ2",
+      "p26occ28",
+      "w24occ16",
+      "w4287",
+      "w6507occ2"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w1313"
+    },
+    {
+     "line": 83,
+     "aspect": "shape_size",
+     "words": "Five hundred people",
+     "occ": [
+      "w2023occ5",
+      "w297occ18",
+      "w3259occ8"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w2023occ5"
+    },
+    {
+     "line": 480,
+     "aspect": "appearance",
+     "words": "five hundred faces showing mixture of fear and determination",
+     "occ": [
+      "w1670occ23",
+      "w297occ37",
+      "w773occ2",
+      "w1633occ4",
+      "w9957occ3",
+      "w38occ71",
+      "w1397occ4",
+      "w24occ60",
+      "w735occ4"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w1670occ23"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 724,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w7907occ12",
+   "surface": "Applicator",
+   "types": [
+    "ambiguous"
+   ],
+   "named": true,
+   "anchor_lines": [
+    292,
+    306,
+    308,
+    316,
+    322
+   ],
+   "context_lines": [
+    290,
+    292,
+    294,
+    304,
+    306,
+    308,
+    310,
+    314,
+    316,
+    318,
+    320,
+    322,
+    324
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 933,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10occ4",
+   "surface": "The assembly",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    39
+   ],
+   "context_lines": [
+    37,
+    39,
+    41
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 488,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w9789occ4",
+   "surface": "compounds",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    125
+   ],
+   "context_lines": [
+    123,
+    125,
+    127
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 125,
+     "aspect": "structure",
+     "words": "compounds",
+     "occ": [
+      "w9789occ4"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w9789occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w7457occ4",
+   "surface": "armor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    65
+   ],
+   "context_lines": [
+    63,
+    65,
+    67
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 65,
+     "aspect": "material",
+     "words": "Forge armor from materials we control",
+     "occ": [
+      "w9970",
+      "w7457occ4",
+      "w63occ8",
+      "w3174",
+      "w309occ5",
+      "w687"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w9970"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w20occ7",
+   "surface": "the assembly",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    61
+   ],
+   "context_lines": [
+    59,
+    61,
+    63
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 61,
+     "aspect": "appearance",
+     "words": "massive reptilian presence",
+     "occ": [
+      "w420",
+      "w6990",
+      "w863"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w420"
+    },
+    {
+     "line": 61,
+     "aspect": "structure",
+     "words": "the assembly",
+     "occ": [
+      "w20occ7",
+      "w185occ4"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w20occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 506,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w2683",
+   "surface": "remaining compounds",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    77
+   ],
+   "context_lines": [
+    75,
+    77,
+    79
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 472,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10occ10",
+   "surface": "The Crucible",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    93
+   ],
+   "context_lines": [
+    91,
+    93,
+    95
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 95,
+     "aspect": "terrain",
+     "words": "open spaces",
+     "occ": [
+      "w4455",
+      "w21"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w4455"
+    },
+    {
+     "line": 95,
+     "aspect": "terrain",
+     "words": "rock had been extracted",
+     "occ": [
+      "w632",
+      "w98occ8",
+      "w244occ3",
+      "w4288"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w632"
+    },
+    {
+     "line": 95,
+     "aspect": "structure",
+     "words": "systematic building of capabilities",
+     "occ": [
+      "w4474occ2",
+      "w899",
+      "w38occ16",
+      "w1740"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w4474occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 93,
+     "aspect": "new place",
+     "words": "The Crucible",
+     "occ": [
+      "w10occ10",
+      "w5018"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w10occ10"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 421,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w3387occ7",
+   "surface": "training grounds",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    95
+   ],
+   "context_lines": [
+    93,
+    95,
+    97
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 95,
+     "aspect": "appearance",
+     "words": "open spaces where rock had been extracted",
+     "occ": [
+      "w4455",
+      "w21",
+      "w29occ2",
+      "w632",
+      "w98occ8",
+      "w244occ3",
+      "w4288"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w4455"
+    },
+    {
+     "line": 95,
+     "aspect": "structure",
+     "words": "tactical exercises, and systematic building of capabilities",
+     "occ": [
+      "w2992occ4",
+      "w2016",
+      "p26occ30",
+      "w24occ17",
+      "w4474occ2",
+      "w899",
+      "w38occ16",
+      "w1740"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w2992occ4"
+    },
+    {
+     "line": 97,
+     "aspect": "structure",
+     "words": "Oreck organized the structure with military precision",
+     "occ": [
+      "w8879occ2",
+      "w129",
+      "w20occ14",
+      "w1594",
+      "w88occ7",
+      "w3049occ2",
+      "w153"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w8879occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 465,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w7046",
+   "surface": "mining operations",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    95
+   ],
+   "context_lines": [
+    93,
+    95,
+    97
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 95,
+     "aspect": "terrain",
+     "words": "open spaces where rock had been extracted",
+     "occ": [
+      "w4455",
+      "w21",
+      "w29occ2",
+      "w632",
+      "w98occ8",
+      "w244occ3",
+      "w4288"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w4455"
+    },
+    {
+     "line": 95,
+     "aspect": "structure",
+     "words": "systematic building of capabilities",
+     "occ": [
+      "w4474occ2",
+      "w899",
+      "w38occ16",
+      "w1740"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w4474occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 95,
+     "aspect": "new place",
+     "words": "The Crucible"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 465,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w4455",
+   "surface": "open spaces",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    95
+   ],
+   "context_lines": [
+    93,
+    95,
+    97
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 95,
+     "aspect": "appearance",
+     "words": "open spaces where rock had been extracted",
+     "occ": [
+      "w4455",
+      "w21",
+      "w29occ2",
+      "w632",
+      "w98occ8",
+      "w244occ3",
+      "w4288"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w4455"
+    },
+    {
+     "line": 95,
+     "aspect": "terrain",
+     "words": "open spaces where rock had been extracted",
+     "occ": [
+      "w4455",
+      "w21",
+      "w29occ2",
+      "w632",
+      "w98occ8",
+      "w244occ3",
+      "w4288"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w4455"
+    },
+    {
+     "line": 95,
+     "aspect": "structure",
+     "words": "tactical exercises, and systematic building of capabilities",
+     "occ": [
+      "w2992occ4",
+      "w2016",
+      "p26occ30",
+      "w24occ17",
+      "w4474occ2",
+      "w899",
+      "w38occ16",
+      "w1740"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w2992occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 465,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w1594",
+   "surface": "structure",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    97
+   ],
+   "context_lines": [
+    95,
+    97,
+    99
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 97,
+     "aspect": "structure",
+     "words": "Oreck organized the structure",
+     "occ": [
+      "w8879occ2",
+      "w129",
+      "w20occ14",
+      "w1594"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w8879occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 524,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w3387occ8",
+   "surface": "training area",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    101
+   ],
+   "context_lines": [
+    99,
+    101,
+    103
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 101,
+     "aspect": "structure",
+     "words": "training area",
+     "occ": [
+      "w3387occ8",
+      "w4198"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w3387occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 523,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w5874",
+   "surface": "environment",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    109
+   ],
+   "context_lines": [
+    107,
+    109,
+    111
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 109,
+     "aspect": "light_atmosphere",
+     "words": "environment is being manipulated against you",
+     "occ": [
+      "w5874",
+      "w237occ6",
+      "w80occ4",
+      "w1953",
+      "w197occ4",
+      "w1279occ4"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w5874"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w2800",
+   "surface": "network",
+   "types": [
+    "ambiguous",
+    "not_place"
+   ],
+   "named": false,
+   "anchor_lines": [
+    111,
+    261
+   ],
+   "context_lines": [
+    109,
+    111,
+    113,
+    259,
+    261,
+    263
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 111,
+     "aspect": "new place",
+     "words": "swarm",
+     "occ": [
+      "w9986"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w9986"
+    },
+    {
+     "line": 111,
+     "aspect": "new place",
+     "words": "distributed intelligence",
+     "occ": [
+      "w82",
+      "w2173"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w82"
+    },
+    {
+     "line": 261,
+     "aspect": "new place",
+     "words": "hive-mind protocols",
+     "occ": [
+      "w7857",
+      "p189occ22",
+      "w1750",
+      "w3057occ3"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w7857"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10026",
+   "surface": "perimeters",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    191
+   ],
+   "context_lines": [
+    189,
+    191,
+    193
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 191,
+     "aspect": "structure",
+     "words": "Guards posted at perimeters",
+     "occ": [
+      "w7526",
+      "w10025",
+      "w220occ8",
+      "w10026"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w7526"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 431,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w20occ22",
+   "surface": "the sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    195
+   ],
+   "context_lines": [
+    193,
+    195,
+    197
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 195,
+     "aspect": "appearance",
+     "words": "the sky... folded",
+     "occ": [
+      "w20occ22",
+      "w445",
+      "p7occ119",
+      "p7occ120",
+      "p7occ121",
+      "w6890occ2"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w20occ22"
+    },
+    {
+     "line": 197,
+     "aspect": "appearance",
+     "words": "light refracting",
+     "occ": [
+      "w1136",
+      "w9829"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w1136"
+    },
+    {
+     "line": 197,
+     "aspect": "light_atmosphere",
+     "words": "space compressing",
+     "occ": [
+      "w190occ2",
+      "w1159"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w190occ2"
+    },
+    {
+     "line": 197,
+     "aspect": "light_atmosphere",
+     "words": "dimensional barriers becoming negotiable",
+     "occ": [
+      "w95",
+      "w3608",
+      "w1204occ4",
+      "w7945"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w95"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 423,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w3608occ2",
+   "surface": "barriers",
+   "types": [
+    "ambiguous"
+   ],
+   "named": false,
+   "anchor_lines": [
+    320
+   ],
+   "context_lines": [
+    318,
+    320,
+    322
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 320,
+     "aspect": "new place",
+     "words": "The barriers",
+     "occ": [
+      "w10occ34",
+      "w3608occ2"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w10occ34"
+    },
+    {
+     "line": 322,
+     "aspect": "new place",
+     "words": "walls",
+     "occ": [
+      "w1114"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w1114"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 444,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10051occ2",
+   "surface": "Chrono-Sigil",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    281
+   ],
+   "context_lines": [
+    279,
+    281,
+    283
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 281,
+     "aspect": "shape_size",
+     "words": "spear",
+     "occ": [
+      "w3616occ3"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w3616occ3"
+    },
+    {
+     "line": 281,
+     "aspect": "appearance",
+     "words": "distorted time",
+     "occ": [
+      "w7053occ2",
+      "w328occ5"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w7053occ2"
+    },
+    {
+     "line": 281,
+     "aspect": "structure",
+     "words": "The Chrono-Sigil rose",
+     "occ": [
+      "w10occ27",
+      "w10051occ2",
+      "p189occ24",
+      "w10052occ2",
+      "w422"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w10occ27"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 467,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10032occ5",
+   "surface": "Sath'rak's thousand eyes",
+   "types": [
+    "ambiguous"
+   ],
+   "named": false,
+   "anchor_lines": [
+    259
+   ],
+   "context_lines": [
+    257,
+    259,
+    261
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 259,
+     "aspect": "new place",
+     "words": "Sath'rak's thousand eyes",
+     "occ": [
+      "w10032occ5",
+      "p10033occ5",
+      "p763occ4",
+      "w8714occ4",
+      "w143occ4",
+      "w1180occ5"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w10032occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 523,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w9130",
+   "surface": "Ušumgallu's gift",
+   "types": [
+    "ambiguous"
+   ],
+   "named": true,
+   "anchor_lines": [
+    267
+   ],
+   "context_lines": [
+    265,
+    267,
+    269
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 502,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10occ29",
+   "surface": "The Resistance",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    288
+   ],
+   "context_lines": [
+    285,
+    288,
+    290
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 400,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w7457occ16",
+   "surface": "armor-consciousness",
+   "types": [
+    "ambiguous"
+   ],
+   "named": false,
+   "anchor_lines": [
+    300
+   ],
+   "context_lines": [
+    298,
+    300,
+    302
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 300,
+     "aspect": "light_atmosphere",
+     "words": "blazed with fury",
+     "occ": [
+      "w7083occ2",
+      "w88occ28",
+      "w4809occ3"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w7083occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 451,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10101",
+   "surface": "APPLICATOR",
+   "types": [
+    "ambiguous"
+   ],
+   "named": true,
+   "anchor_lines": [
+    302
+   ],
+   "context_lines": [
+    300,
+    302,
+    304
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 472,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10152",
+   "surface": "Environment",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    400
+   ],
+   "context_lines": [
+    398,
+    400,
+    402
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 400,
+     "aspect": "new place",
+     "words": "being who'd descended expecting simple reclamation operation",
+     "occ": [
+      "w80occ25",
+      "w81occ22",
+      "p1772occ29",
+      "w2155occ3",
+      "w1568",
+      "w985occ15",
+      "w9414",
+      "w3760occ3"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w80occ25"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 525,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10occ51",
+   "surface": "The ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    424
+   ],
+   "context_lines": [
+    422,
+    424,
+    426
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 424,
+     "aspect": "terrain",
+     "words": "The ground beneath Sath'rak liquefied",
+     "occ": [
+      "w10occ51",
+      "w196occ3",
+      "w341occ2",
+      "w10032occ18",
+      "p10033occ18",
+      "w5152"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w10occ51"
+    },
+    {
+     "line": 424,
+     "aspect": "terrain",
+     "words": "sand transmuting through rapid vibration into flowing medium",
+     "occ": [
+      "w1312occ4",
+      "w10160",
+      "w35occ60",
+      "w2120",
+      "w1473",
+      "w65occ17",
+      "w94",
+      "w1955"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w1312occ4"
+    },
+    {
+     "line": 424,
+     "aspect": "light_atmosphere",
+     "words": "couldn't support weight",
+     "occ": [
+      "w78occ24",
+      "p395occ36",
+      "w2349",
+      "w343occ7"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w78occ24"
+    },
+    {
+     "line": 424,
+     "aspect": "light_atmosphere",
+     "words": "dragged hunter downward",
+     "occ": [
+      "w6998",
+      "w9481occ18",
+      "w1004"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w6998"
+    },
+    {
+     "line": 424,
+     "aspect": "light_atmosphere",
+     "words": "preventing stable platform",
+     "occ": [
+      "w7845",
+      "w159",
+      "w2842occ2"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w7845"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 481,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w9288",
+   "surface": "Wing-mounts",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    430
+   ],
+   "context_lines": [
+    428,
+    430,
+    432
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 430,
+     "aspect": "structure",
+     "words": "Wing-mounts",
+     "occ": [
+      "w9288",
+      "p189occ39",
+      "w8926occ4"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w9288"
+    },
+    {
+     "line": 430,
+     "aspect": "material",
+     "words": "defensive shields",
+     "occ": [
+      "w2081occ5",
+      "w9578occ3"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w2081occ5"
+    },
+    {
+     "line": 430,
+     "aspect": "material",
+     "words": "grappling tools",
+     "occ": [
+      "w10161",
+      "w2862"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w10161"
+    },
+    {
+     "line": 430,
+     "aspect": "spatial",
+     "words": "toward ground",
+     "occ": [
+      "w174occ12",
+      "w196occ4"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w174occ12"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 458,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w5152occ3",
+   "surface": "liquefied ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    450
+   ],
+   "context_lines": [
+    448,
+    450,
+    452
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 450,
+     "aspect": "terrain",
+     "words": "liquefied ground",
+     "occ": [
+      "w5152occ3",
+      "w196occ6"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w5152occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 450,
+     "aspect": "new place",
+     "words": "Federation database",
+     "occ": [
+      "w7822occ8",
+      "w9667"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w7822occ8"
+    },
+    {
+     "line": 450,
+     "aspect": "new place",
+     "words": "Ragnarok",
+     "occ": [
+      "w8560occ9"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w8560occ9"
+    },
+    {
+     "line": 450,
+     "aspect": "new place",
+     "words": "End of worlds",
+     "occ": [
+      "w9566",
+      "w38occ65",
+      "w3155"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w9566"
+    },
+    {
+     "line": 450,
+     "aspect": "new place",
+     "words": "Twilight of gods",
+     "occ": [
+      "w9567",
+      "w38occ66",
+      "w3287occ2"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w9567"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w6541occ12",
+   "surface": "compound center",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    468
+   ],
+   "context_lines": [
+    466,
+    468,
+    470
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 468,
+     "aspect": "spatial",
+     "words": "compound center",
+     "occ": [
+      "w6541occ12",
+      "w2070occ4"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w6541occ12"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w116",
+   "surface": "Earth",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    484
+   ],
+   "context_lines": [
+    482,
+    484,
+    486
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 484,
+     "aspect": "new place",
+     "words": "Sath'rak"
+    },
+    {
+     "line": 484,
+     "aspect": "new place",
+     "words": "Anunnaki"
+    },
+    {
+     "line": 484,
+     "aspect": "new place",
+     "words": "Federation"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 484,
+     "aspect": "new place",
+     "words": "entire planet",
+     "occ": [
+      "w381occ2",
+      "w268"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w381occ2"
+    },
+    {
+     "line": 486,
+     "aspect": "new place",
+     "words": "entire world",
+     "occ": [
+      "w381occ3",
+      "w510occ2"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w381occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 491,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w381occ3",
+   "surface": "entire world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    486
+   ],
+   "context_lines": [
+    484,
+    486,
+    488
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 484,
+     "aspect": "new place",
+     "words": "Earth",
+     "occ": [
+      "w116"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w116"
+    },
+    {
+     "line": 486,
+     "aspect": "new place",
+     "words": "entire world",
+     "occ": [
+      "w381occ3",
+      "w510occ2"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w381occ3"
+    },
+    {
+     "line": 488,
+     "aspect": "new place",
+     "words": "their world",
+     "occ": [
+      "w48occ12",
+      "w510occ3"
+     ],
+     "ref": "the_ragnarok/bounty_hunter#w48occ12"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 466,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w2023occ5",
+   "surface": "Five hundred people",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w6822occ6",
+   "surface": "Geralt",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w190occ2",
+   "surface": "space",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w3387occ6",
+   "surface": "training",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w6012occ11",
+   "surface": "liberation",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w2713occ4",
+   "surface": "population",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w8012occ7",
+   "surface": "freed slaves",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w1670occ17",
+   "surface": "five hundred beings",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w325occ5",
+   "surface": "beings",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w1670occ10",
+   "surface": "five hundred people",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w8917occ7",
+   "surface": "Zaron",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w2976occ4",
+   "surface": "Anunnaki",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w476occ4",
+   "surface": "forces",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w1252occ2",
+   "surface": "newly freed population",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w8140occ2",
+   "surface": "stolen Anunnaki weapons",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w3174",
+   "surface": "materials",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w45",
+   "surface": "Aeon Keeper components",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w2976occ3",
+   "surface": "Anunnaki forces",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w649occ2",
+   "surface": "everything",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w696occ5",
+   "surface": "three divisions",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w7783occ2",
+   "surface": "equipment manufacturing",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w659occ2",
+   "surface": "continued liberation operations",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w8560",
+   "surface": "Ragnarok",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w7607occ2",
+   "surface": "enslavement",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w9976",
+   "surface": "forging",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w632",
+   "surface": "rock",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w9979",
+   "surface": "squads",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w4769",
+   "surface": "Combat",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w1549occ2",
+   "surface": "assembled squad leaders",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w9743",
+   "surface": "Dren",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w9986",
+   "surface": "swarm",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w2486",
+   "surface": "vertical pupils",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w7502",
+   "surface": "enslaving conscious beings",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w1535",
+   "surface": "gesture-language",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w1674",
+   "surface": "dawn",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w9784",
+   "surface": "midday",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w2889",
+   "surface": "evening",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w1683",
+   "surface": "night",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w9481occ7",
+   "surface": "hunter",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w1136",
+   "surface": "light",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w95",
+   "surface": "dimensional barriers",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w1312",
+   "surface": "sand",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w9591occ2",
+   "surface": "ZARON",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w9086occ2",
+   "surface": "symbiote",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w4886",
+   "surface": "nightmare",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10occ26",
+   "surface": "The Five",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10090",
+   "surface": "HOST",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w7980",
+   "surface": "parasite",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10116",
+   "surface": "bastard",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10occ36",
+   "surface": "The sand around Sath'rak",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w5888",
+   "surface": "Fractal structures",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w6114",
+   "surface": "Crystalline formations",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w10045occ6",
+   "surface": "photonic sheets",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/bounty_hunter#w2218",
+   "surface": "Sand",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "entire compound",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w6541occ5"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w381"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "galaxy",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w5508occ3"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w5508occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Crucible",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w10occ10"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w10occ10"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "swarm",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w2800"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w9986"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "distributed intelligence",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w2800"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w82"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "hive-mind protocols",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w2800"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w7857"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The barriers",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w3608occ2"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w10occ34"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "walls",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w3608occ2"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w1114"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Sath'rak's thousand eyes",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w10032occ5"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w10032occ5"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "being who'd descended expecting simple reclamation operation",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w10152"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w80occ25"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Federation database",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w5152occ3"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w7822occ8"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Ragnarok",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w5152occ3"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w8560occ9"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "End of worlds",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w5152occ3"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w9566"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Twilight of gods",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w5152occ3"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w9567"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "entire planet",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w116"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w381occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "entire world",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w116",
+    "the_ragnarok/bounty_hunter#w381occ3"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w381occ3",
+    "the_ragnarok/bounty_hunter#w381occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Earth",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w381occ3"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w116"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "their world",
+   "seen_in": [
+    "the_ragnarok/bounty_hunter#w381occ3"
+   ],
+   "refs": [
+    "the_ragnarok/bounty_hunter#w48occ12"
+   ],
+   "already_discovered": false
+  }
+ ],
+ "counts": {
+  "places": 36,
+  "skipped": 54,
+  "described": 23,
+  "no description": 12,
+  "unresolved": 1,
+  "incomplete": 0,
+  "facts": 56,
+  "unverified": 4,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 11,
+  "model_seconds": 28.4
+ },
+ "seconds_total": 28.5,
+ "chapter_number": "029",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "2d7c037c4a0d"
+ },
+ "source": {
+  "path": "book_06_the_ragnarok/029_bounty_hunter.md",
+  "sha256": "4b5ce54782073269b4ef2edd16cf00ae5cb6be3724963616211c0e12abee887f"
+ },
+ "discovery": {
+  "file": "029 locations.json",
+  "sha256": "2d7c037c4a0daa51c8f9dd8cabb773ed12ffcd69480238867607c0063347a406",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

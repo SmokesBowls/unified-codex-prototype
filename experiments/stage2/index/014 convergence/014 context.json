@@ -1,0 +1,1340 @@
+{
+ "chapter": "the_reckoning/convergence",
+ "chapter_number": "014",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "d7563fed7b5f",
+  "descriptions_sha": "9951cca14dd2"
+ },
+ "source": {
+  "path": "book_03_the_reckoning/014_convergence.md",
+  "sha256": "1915b8caa72e6960c62dcb00c53aab56527062f91a3520b5da0195153cc304d2"
+ },
+ "subjects": [
+  {
+   "key": "central valley ritual grounds",
+   "variants": [
+    {
+     "surface": "Central Valley Ritual Grounds",
+     "types": [
+      "region",
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Central Valley Ritual Grounds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "subterranean",
+   "variants": [
+    {
+     "surface": "Subterranean",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/convergence#w4155occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w4155",
+     "occs": [
+      "w4155"
+     ],
+     "line": 17,
+     "text": "Subterranean",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/convergence#w4155occ2",
+     "occs": [
+      "w4155occ2"
+     ],
+     "line": 43,
+     "text": "Subterranean",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/convergence#w4155occ3",
+     "occs": [
+      "w4155occ3"
+     ],
+     "line": 134,
+     "text": "Subterranean",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ],
+    [
+     43,
+     43
+    ],
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Subterranean",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    17,
+    43,
+    134
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 818,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | excavated chambers\no2 | place | deep-earth\no3 | place | deep-earth\nf1 | no\nf2 | no\nf3 | no"
+  },
+  {
+   "key": "glacial cold",
+   "variants": [
+    {
+     "surface": "glacial cold",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w2172occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w2172occ2",
+     "occs": [
+      "w2172occ2",
+      "w2268occ2"
+     ],
+     "line": 55,
+     "text": "glacial cold",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/convergence#w2172occ3",
+     "occs": [
+      "w2172occ3",
+      "w2268occ3"
+     ],
+     "line": 106,
+     "text": "glacial cold",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     55,
+     55
+    ],
+    [
+     106,
+     106
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "central valley",
+   "variants": [
+    {
+     "surface": "The central valley",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w10occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w2636",
+     "occs": [
+      "w2636",
+      "w2643"
+     ],
+     "line": 17,
+     "text": "central valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The central valley",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    17
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 17,
+     "words": "lowest depression where water naturally pooled",
+     "ref": "the_reckoning/convergence#w5193",
+     "place": "The central valley",
+     "verdict": "no"
+    },
+    {
+     "line": 17,
+     "words": "elevated ridges",
+     "ref": "the_reckoning/convergence#w4443",
+     "place": "The central valley",
+     "verdict": "no"
+    },
+    {
+     "line": 17,
+     "words": "excavated chambers",
+     "ref": "the_reckoning/convergence#w2782",
+     "place": "The central valley",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 17,
+     "kind": "former_state",
+     "words": "had been transformed",
+     "occ": [
+      "w98",
+      "w244",
+      "w483"
+     ],
+     "ref": "the_reckoning/convergence#w98",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 688,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n17 | former_state | had been transformed"
+  },
+  {
+   "key": "lowest depression",
+   "variants": [
+    {
+     "surface": "the lowest depression",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w20occ6"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w5193",
+     "occs": [
+      "w5193",
+      "w5194"
+     ],
+     "line": 17,
+     "text": "lowest depression",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lowest depression",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    17
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 17,
+     "words": "lowest depression",
+     "ref": "the_reckoning/convergence#w5193",
+     "place": "the lowest depression",
+     "verdict": "yes"
+    },
+    {
+     "line": 17,
+     "words": "where water naturally pooled",
+     "ref": "the_reckoning/convergence#w29",
+     "place": "the lowest depression",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 17,
+     "kind": "surroundings",
+     "words": "where water naturally pooled",
+     "occ": [
+      "w29",
+      "w571",
+      "w2906",
+      "w5195"
+     ],
+     "ref": "the_reckoning/convergence#w29",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 694,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n17 | surroundings | where water naturally pooled"
+  },
+  {
+   "key": "elevated ridges",
+   "variants": [
+    {
+     "surface": "elevated ridges",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w4443"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w4443",
+     "occs": [
+      "w4443",
+      "w5196"
+     ],
+     "line": 17,
+     "text": "elevated ridges",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "elevated ridges",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    17
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 17,
+     "words": "lowest depression where water naturally pooled",
+     "ref": "the_reckoning/convergence#w5193",
+     "place": "elevated ridges",
+     "verdict": "no"
+    },
+    {
+     "line": 17,
+     "words": "elevated ridges where heat would concentrate most intensely",
+     "ref": "the_reckoning/convergence#w4443",
+     "place": "elevated ridges",
+     "verdict": "yes"
+    },
+    {
+     "line": 17,
+     "words": "precisely calculated altitudes",
+     "ref": "the_reckoning/convergence#w832",
+     "place": "elevated ridges",
+     "verdict": "no"
+    },
+    {
+     "line": 17,
+     "words": "excavated chambers",
+     "ref": "the_reckoning/convergence#w2782",
+     "place": "elevated ridges",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 17,
+     "kind": "surroundings",
+     "words": "where heat would concentrate most intensely",
+     "occ": [
+      "w29occ2",
+      "w536",
+      "w704",
+      "w2675",
+      "w183",
+      "w5197"
+     ],
+     "ref": "the_reckoning/convergence#w29occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 719,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\n17 | surroundings | where heat would concentrate most intensely"
+  },
+  {
+   "key": "excavated chambers",
+   "variants": [
+    {
+     "surface": "excavated chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w2782"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w2782",
+     "occs": [
+      "w2782",
+      "w2656"
+     ],
+     "line": 17,
+     "text": "excavated chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "excavated chambers",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    17
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 17,
+     "words": "lowest depression where water naturally pooled",
+     "ref": "the_reckoning/convergence#w5193",
+     "place": "excavated chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 17,
+     "words": "elevated ridges",
+     "ref": "the_reckoning/convergence#w4443",
+     "place": "excavated chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 17,
+     "words": "excavated chambers",
+     "ref": "the_reckoning/convergence#w2782",
+     "place": "excavated chambers",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 17,
+     "kind": "place",
+     "words": "excavated chambers that would experience maximum gravitational flux",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 697,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\n17 | place | excavated chambers that would experience maximum gravitational flux"
+  },
+  {
+   "key": "valley",
+   "variants": [
+    {
+     "surface": "the valley",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w20occ46"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w2643",
+     "occs": [
+      "w2643"
+     ],
+     "line": 17,
+     "text": "valley",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/convergence#w2643occ2",
+     "occs": [
+      "w2643occ2"
+     ],
+     "line": 23,
+     "text": "valley",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/convergence#w2643occ3",
+     "occs": [
+      "w2643occ3"
+     ],
+     "line": 35,
+     "text": "valley",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/convergence#w2643occ4",
+     "occs": [
+      "w2643occ4"
+     ],
+     "line": 63,
+     "text": "valley",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/convergence#w2643occ5",
+     "occs": [
+      "w2643occ5"
+     ],
+     "line": 136,
+     "text": "valley",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ],
+    [
+     23,
+     23
+    ],
+    [
+     35,
+     35
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the valley",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    17,
+    23,
+    35,
+    63,
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 63,
+     "words": "quantum foam surrounding the valley",
+     "ref": "the_reckoning/convergence#w150occ2",
+     "place": "the valley",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 17,
+     "kind": "former_state",
+     "words": "had been transformed",
+     "occ": [
+      "w98",
+      "w244",
+      "w483"
+     ],
+     "ref": "the_reckoning/convergence#w98",
+     "in_pass2": false
+    },
+    {
+     "line": 23,
+     "kind": "surroundings",
+     "words": "carrying across the valley through consciousness-channels",
+     "occ": [
+      "w163",
+      "w84occ2",
+      "w20occ15",
+      "w2643occ2",
+      "w35",
+      "w30occ4",
+      "p189occ7",
+      "w138"
+     ],
+     "ref": "the_reckoning/convergence#w163",
+     "in_pass2": false
+    },
+    {
+     "line": 35,
+     "kind": "surroundings",
+     "words": "environmental extremes manifested simultaneously across the valley",
+     "occ": [
+      "w3421",
+      "w5147",
+      "w701",
+      "w251",
+      "w84occ3",
+      "w20occ22",
+      "w2643occ3"
+     ],
+     "ref": "the_reckoning/convergence#w3421",
+     "in_pass2": false
+    },
+    {
+     "line": 63,
+     "kind": "surroundings",
+     "words": "In the quantum foam surrounding the valley",
+     "occ": [
+      "w379",
+      "w20occ45",
+      "w150occ2",
+      "w1013occ2",
+      "w2685",
+      "w20occ46",
+      "w2643occ4"
+     ],
+     "ref": "the_reckoning/convergence#w379",
+     "in_pass2": true
+    },
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "And through the valley",
+     "occ": [
+      "w658occ3",
+      "w35occ16",
+      "w20occ94",
+      "w2643occ5"
+     ],
+     "ref": "the_reckoning/convergence#w658occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 1003,
+    "generated_tokens": 91,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | yes\n17 | former_state | had been transformed\n23 | surroundings | carrying across the valley through consciousness-channels\n35 | surroundings | environmental extremes manifested simultaneously across the valley\n63 | surroundings | In the quantum foam surrounding the valley\n136 | surroundings | And through the valley"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w340"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 37,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/convergence#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 37,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/convergence#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 41,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/convergence#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 53,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/convergence#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 116,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     37,
+     37
+    ],
+    [
+     41,
+     41
+    ],
+    [
+     53,
+     53
+    ],
+    [
+     116,
+     116
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "Water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w208"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 17,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/convergence#w208",
+     "occs": [
+      "w208"
+     ],
+     "line": 39,
+     "text": "Water",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/convergence#w571occ2",
+     "occs": [
+      "w571occ2"
+     ],
+     "line": 53,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_reckoning/convergence#w571occ3",
+     "occs": [
+      "w571occ3"
+     ],
+     "line": 84,
+     "text": "water",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ],
+    [
+     39,
+     39
+    ],
+    [
+     53,
+     53
+    ],
+    [
+     84,
+     84
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ice",
+   "variants": [
+    {
+     "surface": "ice",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w1030"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w1030",
+     "occs": [
+      "w1030"
+     ],
+     "line": 39,
+     "text": "ice",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     39,
+     39
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "deep-earth",
+   "variants": [
+    {
+     "surface": "deep-earth",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w494"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w494",
+     "occs": [
+      "w494",
+      "p189occ12",
+      "w1717occ2"
+     ],
+     "line": 43,
+     "text": "deep-earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     43,
+     43
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "deep-earth",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    43
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 43,
+     "words": "orientation becoming meaningless as \"down\" lost stable definition",
+     "ref": "the_reckoning/convergence#w5224",
+     "place": "deep-earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 43,
+     "kind": "other",
+     "words": "deep-earth forces",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 653,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n43 | other | deep-earth forces"
+  },
+  {
+   "key": "quantum foam surrounding the valley",
+   "variants": [
+    {
+     "surface": "the quantum foam surrounding the valley",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w20occ45"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w150occ2",
+     "occs": [
+      "w150occ2",
+      "w1013occ2",
+      "w2685",
+      "w20occ46",
+      "w2643occ4"
+     ],
+     "line": 63,
+     "text": "quantum foam surrounding the valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     63,
+     63
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the quantum foam surrounding the valley",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    63
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 63,
+     "words": "Dark and light Ethereal forces mixing",
+     "ref": "the_reckoning/convergence#w5250",
+     "place": "the quantum foam surrounding the valley",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "coalescing",
+     "ref": "the_reckoning/convergence#w4533occ2",
+     "place": "the quantum foam surrounding the valley",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "surrounding the valley",
+     "ref": "the_reckoning/convergence#w2685",
+     "place": "the quantum foam surrounding the valley",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 63,
+     "kind": "surroundings",
+     "words": "the quantum foam surrounding the valley",
+     "occ": [
+      "w20occ45",
+      "w150occ2",
+      "w1013occ2",
+      "w2685",
+      "w20occ46",
+      "w2643occ4"
+     ],
+     "ref": "the_reckoning/convergence#w20occ45",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 671,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\n63 | surroundings | the quantum foam surrounding the valley"
+  },
+  {
+   "key": "distributed purification sites",
+   "variants": [
+    {
+     "surface": "distributed purification sites",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "distributed purification sites",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "mountains",
+   "variants": [
+    {
+     "surface": "mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/convergence#w2184"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/convergence#w2184",
+     "occs": [
+      "w2184"
+     ],
+     "line": 116,
+     "text": "mountains",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     116,
+     116
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountains",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    116
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 116,
+     "words": "stone-flesh",
+     "ref": "the_reckoning/convergence#w340occ5",
+     "place": "mountains",
+     "verdict": "no"
+    },
+    {
+     "line": 116,
+     "words": "mountains",
+     "ref": "the_reckoning/convergence#w2184",
+     "place": "mountains",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 116,
+     "kind": "adjective",
+     "words": "stone-flesh",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n116 | adjective | stone-flesh"
+  }
+ ],
+ "counts": {
+  "subjects": 15,
+  "read": 9,
+  "occurrences": 27,
+  "pass1_model": 15,
+  "pass1_text match": 8,
+  "pass1_missing": 4,
+  "usage": {
+   "place": 15,
+   "figurative": 0,
+   "adjective": 0,
+   "other": 0,
+   "unclear": 0,
+   "null": 12
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 7,
+   "no": 12,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 0,
+   "surroundings": 7,
+   "spatial": 0,
+   "former_state": 2,
+   "function": 0,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 0
+  },
+  "missed_descriptions": 3,
+  "unverified": 3,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 2,
+  "model_seconds": 8.9
+ },
+ "seconds_this_run": 8.9
+}

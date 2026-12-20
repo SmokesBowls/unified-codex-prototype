@@ -1,0 +1,6446 @@
+{
+ "chapter": "lessons_of_inheritance/sunbound",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w95",
+   "surface": "dimensional space",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "reality folded around them like origami made of starlight and shadow",
+     "occ": [
+      "w62",
+      "w6890",
+      "w267",
+      "w147",
+      "w32",
+      "w15916",
+      "w393",
+      "w38",
+      "w2749",
+      "w24",
+      "w799"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w62"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "blazing heart",
+     "occ": [
+      "w5582",
+      "w1922"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5582"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "surface writhing with prominence and solar flares",
+     "occ": [
+      "w398",
+      "w5603",
+      "w88",
+      "w10362",
+      "w24occ2",
+      "w3083occ2",
+      "w16505"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w398"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "patterns too beautiful and terrible for human eyes to safely perceive",
+     "occ": [
+      "w97",
+      "w2041",
+      "w1056",
+      "w24occ3",
+      "w2697",
+      "w324",
+      "w5447",
+      "w1180",
+      "w71occ2",
+      "w6519",
+      "w115"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w97"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the Moon Kingdom"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "dimensional space",
+     "occ": [
+      "w95",
+      "w190"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w95"
+    },
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the asteroid field",
+     "occ": [
+      "w20",
+      "w16113",
+      "w125"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20"
+    },
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the solar system",
+     "occ": [
+      "w20occ3",
+      "w3083",
+      "w382"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ3"
+    },
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the Sun",
+     "occ": [
+      "w20occ5",
+      "w13764"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 563,
+    "generated_tokens": 111,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20",
+   "surface": "the asteroid field",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the asteroid field",
+     "occ": [
+      "w20",
+      "w16113",
+      "w125"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 564,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ3",
+   "surface": "the solar system",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6,
+    204
+   ],
+   "context_lines": [
+    4,
+    6,
+    8,
+    202,
+    204,
+    206
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "spatial",
+     "words": "from the asteroid field toward the blazing heart of the solar system",
+     "occ": [
+      "w63",
+      "w20",
+      "w16113",
+      "w125",
+      "w174",
+      "w20occ2",
+      "w5582",
+      "w1922",
+      "w38occ2",
+      "w20occ3",
+      "w3083",
+      "w382"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w63"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "reality folded around them like origami made of starlight and shadow",
+     "occ": [
+      "w62",
+      "w6890",
+      "w267",
+      "w147",
+      "w32",
+      "w15916",
+      "w393",
+      "w38",
+      "w2749",
+      "w24",
+      "w799"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w62"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "the Sun grew from distant star to cosmic furnace",
+     "occ": [
+      "w20occ5",
+      "w13764",
+      "w954",
+      "w63occ2",
+      "w1707",
+      "w3013",
+      "w71",
+      "w58",
+      "w11879"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ5"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "its surface writhing with prominence and solar flares",
+     "occ": [
+      "w265",
+      "w398",
+      "w5603",
+      "w88",
+      "w10362",
+      "w24occ2",
+      "w3083occ2",
+      "w16505"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w265"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "patterns too beautiful and terrible for human eyes to safely perceive",
+     "occ": [
+      "w97",
+      "w2041",
+      "w1056",
+      "w24occ3",
+      "w2697",
+      "w324",
+      "w5447",
+      "w1180",
+      "w71occ2",
+      "w6519",
+      "w115"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w97"
+    },
+    {
+     "line": 204,
+     "aspect": "light_atmosphere",
+     "words": "The sunburst patterns blazed with blinding intensity",
+     "occ": [
+      "w10occ64",
+      "w18423occ9",
+      "w97occ16",
+      "w7083occ4",
+      "w88occ48",
+      "w4848occ2",
+      "w1657occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10occ64"
+    },
+    {
+     "line": 206,
+     "aspect": "light_atmosphere",
+     "words": "Born of its fire, child of its light",
+     "occ": [
+      "w6627",
+      "w38occ100",
+      "w265occ43",
+      "w3135occ20",
+      "p106occ46",
+      "w3410occ2",
+      "w38occ101",
+      "w265occ44",
+      "w1136occ15"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w6627"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 723,
+    "generated_tokens": 132,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ5",
+   "surface": "the Sun",
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    6,
+    14,
+    22,
+    48,
+    62,
+    70,
+    80,
+    300
+   ],
+   "context_lines": [
+    4,
+    6,
+    8,
+    12,
+    14,
+    16,
+    20,
+    22,
+    24,
+    46,
+    48,
+    50,
+    60,
+    62,
+    64,
+    68,
+    70,
+    72,
+    80,
+    300
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "appearance",
+     "words": "blazing heart of the solar system",
+     "occ": [
+      "w5582",
+      "w1922",
+      "w38occ2",
+      "w20occ3",
+      "w3083",
+      "w382"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5582"
+    },
+    {
+     "line": 6,
+     "aspect": "appearance",
+     "words": "surface writhing with prominence and solar flares",
+     "occ": [
+      "w398",
+      "w5603",
+      "w88",
+      "w10362",
+      "w24occ2",
+      "w3083occ2",
+      "w16505"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w398"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "electromagnetic spectrum",
+     "occ": [
+      "w5706",
+      "w6786"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5706"
+    },
+    {
+     "line": 6,
+     "aspect": "appearance",
+     "words": "patterns too beautiful and terrible",
+     "occ": [
+      "w97",
+      "w2041",
+      "w1056",
+      "w24occ3",
+      "w2697"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w97"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "solar winds",
+     "occ": [
+      "w3083occ3",
+      "w5557"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ3"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "solar winds carried more than heat and radiation",
+     "occ": [
+      "w3083occ4",
+      "w5557occ2",
+      "w331occ2",
+      "w359occ2",
+      "w253occ2",
+      "w536",
+      "w24occ5",
+      "w7723"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ4"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "dreams and nightmares of a star",
+     "occ": [
+      "w5886",
+      "w24occ6",
+      "w7997",
+      "w38occ7",
+      "w27occ2",
+      "w3013occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5886"
+    },
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "blazing inferno",
+     "occ": [
+      "w5582occ2",
+      "w18422"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5582occ2"
+    },
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "wall of living fire",
+     "occ": [
+      "w1709",
+      "w38occ8",
+      "w470",
+      "w3135"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1709"
+    },
+    {
+     "line": 14,
+     "aspect": "light_atmosphere",
+     "words": "solar flares",
+     "occ": [
+      "w3083occ5",
+      "w16505occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ5"
+    },
+    {
+     "line": 16,
+     "aspect": "light_atmosphere",
+     "words": "electromagnetic radiation streaming from the Sun's surface",
+     "occ": [
+      "w5706occ2",
+      "w7723occ2",
+      "w6464",
+      "w63occ4",
+      "w20occ28",
+      "w13764occ4",
+      "p117occ5",
+      "w398occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5706occ2"
+    },
+    {
+     "line": 24,
+     "aspect": "appearance",
+     "words": "crust of cooled material",
+     "occ": [
+      "w11497",
+      "w38occ13",
+      "w7051",
+      "w2725"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w11497"
+    },
+    {
+     "line": 24,
+     "aspect": "terrain",
+     "words": "temporary islands",
+     "occ": [
+      "w2437",
+      "w18425"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2437"
+    },
+    {
+     "line": 24,
+     "aspect": "appearance",
+     "words": "chaos of plasma storms",
+     "occ": [
+      "w67",
+      "w38occ12",
+      "w10801",
+      "w5761"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w67"
+    },
+    {
+     "line": 48,
+     "aspect": "light_atmosphere",
+     "words": "Shadow and light",
+     "occ": [
+      "w4417",
+      "w24occ17",
+      "w1136occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w4417"
+    },
+    {
+     "line": 50,
+     "aspect": "appearance",
+     "words": "crystallized magma",
+     "occ": [
+      "w471occ3",
+      "w4489"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w471occ3"
+    },
+    {
+     "line": 50,
+     "aspect": "terrain",
+     "words": "pools of liquid fire",
+     "occ": [
+      "w232",
+      "w38occ26",
+      "w33",
+      "w3135occ5"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w232"
+    },
+    {
+     "line": 50,
+     "aspect": "appearance",
+     "words": "beings that had adapted to exist in conditions",
+     "occ": [
+      "w325",
+      "w60occ31",
+      "w98occ12",
+      "w520occ2",
+      "w71occ25",
+      "w660",
+      "w19occ13",
+      "w752occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w325"
+    },
+    {
+     "line": 50,
+     "aspect": "appearance",
+     "words": "golems formed from compressed plasma",
+     "occ": [
+      "w13881",
+      "w419occ3",
+      "w63occ10",
+      "w127",
+      "w10801occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w13881"
+    },
+    {
+     "line": 50,
+     "aspect": "light_atmosphere",
+     "words": "radiating heat that distorted the air",
+     "occ": [
+      "w1367",
+      "w536occ3",
+      "w60occ33",
+      "w7053",
+      "w20occ67",
+      "w1245"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1367"
+    },
+    {
+     "line": 50,
+     "aspect": "appearance",
+     "words": "serpents made of living flame",
+     "occ": [
+      "w11293",
+      "w393occ2",
+      "w38occ28",
+      "w470occ3",
+      "w5258occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w11293"
+    },
+    {
+     "line": 50,
+     "aspect": "terrain",
+     "words": "flowing through the magma",
+     "occ": [
+      "w94",
+      "w35occ8",
+      "w20occ68",
+      "w4489occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w94"
+    },
+    {
+     "line": 60,
+     "aspect": "appearance",
+     "words": "nuclear fire surrounding them",
+     "occ": [
+      "w17119occ4",
+      "w3135occ7",
+      "w2685occ4",
+      "w147occ14"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w17119occ4"
+    },
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "artificial life forms",
+     "occ": [
+      "w3780occ3",
+      "w452occ4",
+      "w456occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3780occ3"
+    },
+    {
+     "line": 62,
+     "aspect": "light_atmosphere",
+     "words": "nuclear fusion",
+     "occ": [
+      "w17119occ5",
+      "w7914occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w17119occ5"
+    },
+    {
+     "line": 68,
+     "aspect": "appearance",
+     "words": "solar environment",
+     "occ": [
+      "w3083occ18",
+      "w5874occ7"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ18"
+    },
+    {
+     "line": 68,
+     "aspect": "terrain",
+     "words": "solidify magma into platforms",
+     "occ": [
+      "w1531",
+      "w4489occ4",
+      "w65occ5",
+      "w7470"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1531"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "chaos of the solar surface",
+     "occ": [
+      "w67occ4",
+      "w38occ40",
+      "w20occ89",
+      "w3083occ19",
+      "w398occ6"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w67occ4"
+    },
+    {
+     "line": 70,
+     "aspect": "light_atmosphere",
+     "words": "Fed by the Sun's power",
+     "occ": [
+      "w18436",
+      "w618occ4",
+      "w20occ93",
+      "w13764occ11",
+      "p117occ27",
+      "w2566occ5"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w18436"
+    },
+    {
+     "line": 80,
+     "aspect": "appearance",
+     "words": "stellar environment",
+     "occ": [
+      "w3071occ6",
+      "w5874occ9"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3071occ6"
+    },
+    {
+     "line": 80,
+     "aspect": "appearance",
+     "words": "solar structures",
+     "occ": [
+      "w3083occ21",
+      "w779occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ21"
+    },
+    {
+     "line": 300,
+     "aspect": "appearance",
+     "words": "stellar furnace",
+     "occ": [
+      "w3071occ16",
+      "w11879occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3071occ16"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 22,
+     "aspect": "appearance",
+     "words": "ocean of nuclear fire"
+    },
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "crystallized fire armor"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 8.8,
+    "truncated": false,
+    "prompt_tokens": 1769,
+    "generated_tokens": 382,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w13764occ33",
+   "surface": "Sun",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    256
+   ],
+   "context_lines": [
+    254,
+    256,
+    258
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 254,
+     "aspect": "surroundings",
+     "words": "Sun's embrace",
+     "occ": [
+      "w13764occ32",
+      "p117occ74",
+      "w9397"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w13764occ32"
+    },
+    {
+     "line": 256,
+     "aspect": "light_atmosphere",
+     "words": "extreme conditions",
+     "occ": [
+      "w5235occ3",
+      "w752occ5"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5235occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 539,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ7",
+   "surface": "the Moon Kingdom vessel",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "structure",
+     "words": "Moon Kingdom vessel",
+     "occ": [
+      "w16116",
+      "w16224",
+      "w2960occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w16116"
+    },
+    {
+     "line": 8,
+     "aspect": "material",
+     "words": "ship's systems",
+     "occ": [
+      "w7448",
+      "p117occ3",
+      "w2649"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w7448"
+    },
+    {
+     "line": 8,
+     "aspect": "surroundings",
+     "words": "solar winds",
+     "occ": [
+      "w3083occ3",
+      "w5557"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ3"
+    },
+    {
+     "line": 8,
+     "aspect": "surroundings",
+     "words": "Sun's corona",
+     "occ": [
+      "w13764occ2",
+      "p117occ4",
+      "w15655"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w13764occ2"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "outer corona",
+     "occ": [
+      "w12468",
+      "w15655occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w12468"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "temperature outside",
+     "occ": [
+      "w2912",
+      "w3299"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2912"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 603,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w16116occ5",
+   "surface": "Moon Kingdom",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    214
+   ],
+   "context_lines": [
+    212,
+    214,
+    216
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 214,
+     "aspect": "new place",
+     "words": "Swami'Pai",
+     "occ": [
+      "w18452occ3",
+      "p18453occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w18452occ3"
+    },
+    {
+     "line": 214,
+     "aspect": "new place",
+     "words": "Solar Throne",
+     "occ": [
+      "w17116occ3",
+      "w17765"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w17116occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 538,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ8",
+   "surface": "the ship",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "structure",
+     "words": "Moon Kingdom vessel",
+     "occ": [
+      "w16116",
+      "w16224",
+      "w2960occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w16116"
+    },
+    {
+     "line": 8,
+     "aspect": "material",
+     "words": "shadow magic",
+     "occ": [
+      "w799occ2",
+      "w288"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w799occ2"
+    },
+    {
+     "line": 8,
+     "aspect": "structure",
+     "words": "shields",
+     "occ": [
+      "w9578"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w9578"
+    },
+    {
+     "line": 8,
+     "aspect": "structure",
+     "words": "systems",
+     "occ": [
+      "w2649"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2649"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "temperature outside",
+     "occ": [
+      "w2912",
+      "w3299"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2912"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 601,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ15",
+   "surface": "the outer corona",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "temperature outside is... beyond measurement",
+     "occ": [
+      "w2912",
+      "w3299",
+      "w237",
+      "p123",
+      "p123occ2",
+      "p123occ3",
+      "w378",
+      "w6369"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2912"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "realm where conventional physics became merely suggestions",
+     "occ": [
+      "w5106",
+      "w29",
+      "w5174occ2",
+      "w2997",
+      "w329",
+      "w742",
+      "w7558"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5106"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "fundamental forces that governed reality took on characteristics that belonged more to myth than science",
+     "occ": [
+      "w755",
+      "w476occ2",
+      "w60occ6",
+      "w3023",
+      "w62occ2",
+      "w988",
+      "w605occ2",
+      "w739",
+      "w60occ7",
+      "w5502",
+      "w359",
+      "w71occ4",
+      "w15544",
+      "w253",
+      "w15328"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w755"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "solar winds carried more than heat and radiation",
+     "occ": [
+      "w3083occ4",
+      "w5557occ2",
+      "w331occ2",
+      "w359occ2",
+      "w253occ2",
+      "w536",
+      "w24occ5",
+      "w7723"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ4"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "dreams and nightmares of a star",
+     "occ": [
+      "w5886",
+      "w24occ6",
+      "w7997",
+      "w38occ7",
+      "w27occ2",
+      "w3013occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5886"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 598,
+    "generated_tokens": 87,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w27",
+   "surface": "a realm",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    12
+   ],
+   "context_lines": [
+    10,
+    12,
+    14
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "conventional physics became merely suggestions",
+     "occ": [
+      "w5174occ2",
+      "w2997",
+      "w329",
+      "w742",
+      "w7558"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5174occ2"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "fundamental forces that governed reality took on characteristics that belonged more to myth than science",
+     "occ": [
+      "w755",
+      "w476occ2",
+      "w60occ6",
+      "w3023",
+      "w62occ2",
+      "w988",
+      "w605occ2",
+      "w739",
+      "w60occ7",
+      "w5502",
+      "w359",
+      "w71occ4",
+      "w15544",
+      "w253",
+      "w15328"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w755"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "solar winds carried more than heat and radiation",
+     "occ": [
+      "w3083occ4",
+      "w5557occ2",
+      "w331occ2",
+      "w359occ2",
+      "w253occ2",
+      "w536",
+      "w24occ5",
+      "w7723"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ4"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "carried the dreams and nightmares of a star",
+     "occ": [
+      "w331occ3",
+      "w20occ20",
+      "w5886",
+      "w24occ6",
+      "w7997",
+      "w38occ7",
+      "w27occ2",
+      "w3013occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w331occ3"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "burning since before life had emerged on any world in the galaxy",
+     "occ": [
+      "w4858",
+      "w140",
+      "w326",
+      "w452",
+      "w98occ5",
+      "w1236",
+      "w605occ3",
+      "w254",
+      "w510",
+      "w19occ2",
+      "w20occ21",
+      "w5508"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w4858"
+    },
+    {
+     "line": 14,
+     "aspect": "light_atmosphere",
+     "words": "blazing inferno that filled their viewport like a wall of living fire",
+     "occ": [
+      "w5582occ2",
+      "w18422",
+      "w60occ9",
+      "w2924",
+      "w48occ4",
+      "w11948occ2",
+      "w32occ2",
+      "w27occ3",
+      "w1709",
+      "w38occ8",
+      "w470",
+      "w3135"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5582occ2"
+    },
+    {
+     "line": 14,
+     "aspect": "light_atmosphere",
+     "words": "sunburst patterns on his shoulders pulsed in rhythm with solar flares millions of kilometers below",
+     "occ": [
+      "w18423",
+      "w97occ2",
+      "w605occ5",
+      "w136occ2",
+      "w1391",
+      "w2167",
+      "w19occ3",
+      "w2060",
+      "w88occ3",
+      "w3083occ5",
+      "w16505occ2",
+      "w17460occ2",
+      "w38occ9",
+      "w3165occ2",
+      "w416"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w18423"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 602,
+    "generated_tokens": 142,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ58",
+   "surface": "the galaxy",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    40,
+    306
+   ],
+   "context_lines": [
+    38,
+    40,
+    42,
+    304,
+    306,
+    308
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "light_atmosphere",
+     "words": "absorbing sensations that had no equivalent in any other environment in the galaxy",
+     "occ": [
+      "w10145",
+      "w10902",
+      "w60occ23",
+      "w98occ10",
+      "w828",
+      "w5113",
+      "w19occ7",
+      "w254occ3",
+      "w199occ2",
+      "w5874occ3",
+      "w19occ8",
+      "w20occ58",
+      "w5508occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10145"
+    },
+    {
+     "line": 40,
+     "aspect": "light_atmosphere",
+     "words": "sunburst patterns spread across his entire body, pulsing with solar flares that erupted millions of kilometers above them",
+     "occ": [
+      "w18423occ4",
+      "w97occ5",
+      "w440",
+      "w84occ4",
+      "w136occ9",
+      "w381occ2",
+      "w565occ2",
+      "p26occ36",
+      "w2803",
+      "w88occ10",
+      "w3083occ13",
+      "w16505occ3",
+      "w60occ24",
+      "w3694",
+      "w17460occ3",
+      "w38occ18",
+      "w3165occ3",
+      "w1213",
+      "w147occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w18423occ4"
+    },
+    {
+     "line": 40,
+     "aspect": "light_atmosphere",
+     "words": "inner fire that matched the nuclear furnace surrounding them",
+     "occ": [
+      "w5954",
+      "w3135occ4",
+      "w60occ25",
+      "w2831occ2",
+      "w20occ59",
+      "w17119occ3",
+      "w11879occ2",
+      "w2685occ3",
+      "w147occ9"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5954"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 306,
+     "aspect": "new place",
+     "words": "the galaxy",
+     "occ": [
+      "w20occ372",
+      "w5508occ9"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ372"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ52",
+   "surface": "the star",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    36
+   ],
+   "context_lines": [
+    34,
+    36,
+    38
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 36,
+     "aspect": "structure",
+     "words": "structures built from crystallized plasma and magnetic fields",
+     "occ": [
+      "w779",
+      "w772",
+      "w63occ7",
+      "w471",
+      "w10801occ3",
+      "w24occ13",
+      "w6028",
+      "w3303occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w779"
+    },
+    {
+     "line": 36,
+     "aspect": "material",
+     "words": "crystallized plasma and magnetic fields",
+     "occ": [
+      "w471",
+      "w10801occ3",
+      "w24occ13",
+      "w6028",
+      "w3303occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w471"
+    },
+    {
+     "line": 36,
+     "aspect": "terrain",
+     "words": "solid surfaces",
+     "occ": [
+      "w4777occ2",
+      "w1380"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w4777occ2"
+    },
+    {
+     "line": 36,
+     "aspect": "light_atmosphere",
+     "words": "heart of nuclear fusion",
+     "occ": [
+      "w1922occ2",
+      "w38occ16",
+      "w17119occ2",
+      "w7914"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1922occ2"
+    },
+    {
+     "line": 38,
+     "aspect": "material",
+     "words": "crystallized surface",
+     "occ": [
+      "w471occ2",
+      "w398occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w471occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 580,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ28",
+   "surface": "the Sun's surface",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    16
+   ],
+   "context_lines": [
+    14,
+    16,
+    18
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "blazing inferno",
+     "occ": [
+      "w5582occ2",
+      "w18422"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5582occ2"
+    },
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "wall of living fire",
+     "occ": [
+      "w1709",
+      "w38occ8",
+      "w470",
+      "w3135"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1709"
+    },
+    {
+     "line": 16,
+     "aspect": "light_atmosphere",
+     "words": "electromagnetic radiation streaming from the Sun's surface",
+     "occ": [
+      "w5706occ2",
+      "w7723occ2",
+      "w6464",
+      "w63occ4",
+      "w20occ28",
+      "w13764occ4",
+      "p117occ5",
+      "w398occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5706occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 578,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ31",
+   "surface": "the vessel",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    18
+   ],
+   "context_lines": [
+    16,
+    18,
+    20
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 18,
+     "aspect": "appearance",
+     "words": "hull began to glow with heat",
+     "occ": [
+      "w3818",
+      "w577",
+      "w71occ7",
+      "w1791",
+      "w88occ5",
+      "w536occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3818"
+    },
+    {
+     "line": 18,
+     "aspect": "material",
+     "words": "vessel's hull",
+     "occ": [
+      "w2960occ4",
+      "p117occ6",
+      "w3818"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2960occ4"
+    },
+    {
+     "line": 18,
+     "aspect": "light_atmosphere",
+     "words": "heat that should have vaporized them instantly",
+     "occ": [
+      "w536occ2",
+      "w60occ12",
+      "w818occ3",
+      "w243",
+      "w10980",
+      "w147occ3",
+      "w5212"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w536occ2"
+    },
+    {
+     "line": 20,
+     "aspect": "surroundings",
+     "words": "energy fields surrounding them",
+     "occ": [
+      "w375occ2",
+      "w3303occ2",
+      "w2685",
+      "w147occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w375occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w530occ2",
+   "surface": "this place",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    20
+   ],
+   "context_lines": [
+    18,
+    20,
+    22
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 20,
+     "aspect": "light_atmosphere",
+     "words": "energy fields surrounding them",
+     "occ": [
+      "w375occ2",
+      "w3303occ2",
+      "w2685",
+      "w147occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w375occ2"
+    },
+    {
+     "line": 20,
+     "aspect": "structure",
+     "words": "shields",
+     "occ": [
+      "w9578occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w9578occ2"
+    },
+    {
+     "line": 22,
+     "aspect": "light_atmosphere",
+     "words": "solar fire",
+     "occ": [
+      "w3083occ7",
+      "w3135occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ7"
+    },
+    {
+     "line": 22,
+     "aspect": "water",
+     "words": "parting around them like water",
+     "occ": [
+      "w6014",
+      "w267occ3",
+      "w147occ5",
+      "w32occ4",
+      "w571"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w6014"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 543,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w27occ10",
+   "surface": "a region of the solar surface",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    24
+   ],
+   "context_lines": [
+    22,
+    24,
+    26
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 24,
+     "aspect": "appearance",
+     "words": "a crust of cooled material",
+     "occ": [
+      "w27occ11",
+      "w11497",
+      "w38occ13",
+      "w7051",
+      "w2725"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w27occ11"
+    },
+    {
+     "line": 24,
+     "aspect": "appearance",
+     "words": "something that almost resembled solid ground",
+     "occ": [
+      "w128occ2",
+      "w60occ15",
+      "w1080",
+      "w1394",
+      "w4777",
+      "w196"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w128occ2"
+    },
+    {
+     "line": 24,
+     "aspect": "shape_size",
+     "words": "temporary islands",
+     "occ": [
+      "w2437",
+      "w18425"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2437"
+    },
+    {
+     "line": 24,
+     "aspect": "surroundings",
+     "words": "ocean of nuclear fire",
+     "occ": [
+      "w1255",
+      "w38occ14",
+      "w17119",
+      "w3135occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1255"
+    },
+    {
+     "line": 24,
+     "aspect": "light_atmosphere",
+     "words": "sunburst patterns blazed so brightly",
+     "occ": [
+      "w18423occ2",
+      "w97occ3",
+      "w7083",
+      "w559",
+      "w11722"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w18423occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 555,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ37",
+   "surface": "the solar surface",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    24,
+    44,
+    290
+   ],
+   "context_lines": [
+    22,
+    24,
+    26,
+    42,
+    44,
+    46,
+    288,
+    290,
+    292
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 24,
+     "aspect": "appearance",
+     "words": "a crust of cooled material",
+     "occ": [
+      "w27occ11",
+      "w11497",
+      "w38occ13",
+      "w7051",
+      "w2725"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w27occ11"
+    },
+    {
+     "line": 24,
+     "aspect": "appearance",
+     "words": "ocean of nuclear fire",
+     "occ": [
+      "w1255",
+      "w38occ14",
+      "w17119",
+      "w3135occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1255"
+    },
+    {
+     "line": 24,
+     "aspect": "shape_size",
+     "words": "temporary islands",
+     "occ": [
+      "w2437",
+      "w18425"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2437"
+    },
+    {
+     "line": 24,
+     "aspect": "terrain",
+     "words": "a region of the solar surface",
+     "occ": [
+      "w27occ10",
+      "w3072",
+      "w38occ11",
+      "w20occ37",
+      "w3083occ8",
+      "w398occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w27occ10"
+    },
+    {
+     "line": 24,
+     "aspect": "light_atmosphere",
+     "words": "blazed so brightly",
+     "occ": [
+      "w7083",
+      "w559",
+      "w11722"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w7083"
+    },
+    {
+     "line": 44,
+     "aspect": "light_atmosphere",
+     "words": "infinite light",
+     "occ": [
+      "w1203",
+      "w1136"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1203"
+    },
+    {
+     "line": 290,
+     "aspect": "appearance",
+     "words": "nuclear furnace",
+     "occ": [
+      "w17119occ10",
+      "w11879occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w17119occ10"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 24,
+     "aspect": "light_atmosphere",
+     "words": "infinite light"
+    },
+    {
+     "line": 290,
+     "aspect": "spatial",
+     "words": "above the solar surface (implied by \"lifted off from\")"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 892,
+    "generated_tokens": 107,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w10occ10",
+   "surface": "The sensors",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    30
+   ],
+   "context_lines": [
+    28,
+    30,
+    32
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 30,
+     "aspect": "structure",
+     "words": "artificial structure beneath the natural phenomena"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 462,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ47",
+   "surface": "the solar environment",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    34,
+    58,
+    68
+   ],
+   "context_lines": [
+    32,
+    34,
+    36,
+    56,
+    58,
+    60,
+    66,
+    68,
+    70
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 34,
+     "aspect": "light_atmosphere",
+     "words": "electromagnetic chaos surrounding them",
+     "occ": [
+      "w5706occ4",
+      "w67occ3",
+      "w2685occ2",
+      "w147occ6"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5706occ4"
+    },
+    {
+     "line": 34,
+     "aspect": "light_atmosphere",
+     "words": "plasma storms",
+     "occ": [
+      "w10801occ2",
+      "w5761occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10801occ2"
+    },
+    {
+     "line": 36,
+     "aspect": "structure",
+     "words": "structures built from crystallized plasma and magnetic fields",
+     "occ": [
+      "w779",
+      "w772",
+      "w63occ7",
+      "w471",
+      "w10801occ3",
+      "w24occ13",
+      "w6028",
+      "w3303occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w779"
+    },
+    {
+     "line": 36,
+     "aspect": "structure",
+     "words": "solid surfaces",
+     "occ": [
+      "w4777occ2",
+      "w1380"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w4777occ2"
+    },
+    {
+     "line": 56,
+     "aspect": "water",
+     "words": "hidden pools of magma",
+     "occ": [
+      "w2715",
+      "w232occ2",
+      "w38occ30",
+      "w4489occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2715"
+    },
+    {
+     "line": 56,
+     "aspect": "light_atmosphere",
+     "words": "fire so pure it seemed solid",
+     "occ": [
+      "w3135occ6",
+      "w559occ2",
+      "w39",
+      "w281occ2",
+      "w780occ2",
+      "w4777occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3135occ6"
+    },
+    {
+     "line": 56,
+     "aspect": "light_atmosphere",
+     "words": "superheated plasma",
+     "occ": [
+      "w12771",
+      "w10801occ5"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w12771"
+    },
+    {
+     "line": 56,
+     "aspect": "light_atmosphere",
+     "words": "frozen lightning",
+     "occ": [
+      "w1921",
+      "w6078"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1921"
+    },
+    {
+     "line": 58,
+     "aspect": "light_atmosphere",
+     "words": "solar environment",
+     "occ": [
+      "w3083occ17",
+      "w5874occ6"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ17"
+    },
+    {
+     "line": 60,
+     "aspect": "structure",
+     "words": "this place",
+     "occ": [
+      "w530occ3",
+      "w2711occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w530occ3"
+    },
+    {
+     "line": 66,
+     "aspect": "structure",
+     "words": "plasma armor",
+     "occ": [
+      "w10801occ6",
+      "w7457"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10801occ6"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "solar environment",
+     "occ": [
+      "w3083occ18",
+      "w5874occ7"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ18"
+    },
+    {
+     "line": 70,
+     "aspect": "spatial",
+     "words": "on the Moon",
+     "occ": [
+      "w605occ10",
+      "w20occ92",
+      "w16116occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w605occ10"
+    },
+    {
+     "line": 70,
+     "aspect": "light_atmosphere",
+     "words": "Fed by the Sun's power",
+     "occ": [
+      "w18436",
+      "w618occ4",
+      "w20occ93",
+      "w13764occ11",
+      "p117occ27",
+      "w2566occ5"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w18436"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 66,
+     "aspect": "light_atmosphere",
+     "words": "nuclear fire"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.9,
+    "truncated": false,
+    "prompt_tokens": 960,
+    "generated_tokens": 169,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w2206occ3",
+   "surface": "corridors",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    234,
+    286
+   ],
+   "context_lines": [
+    232,
+    234,
+    236,
+    284,
+    286,
+    288
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 234,
+     "aspect": "appearance",
+     "words": "corridors that pulsed with energy patterns",
+     "occ": [
+      "w2206occ3",
+      "w60occ138",
+      "w2167occ3",
+      "w88occ53",
+      "w375occ26",
+      "w97occ17"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2206occ3"
+    },
+    {
+     "line": 234,
+     "aspect": "spatial",
+     "words": "to the fortress's heart",
+     "occ": [
+      "w71occ118",
+      "w20occ267",
+      "w12526occ9",
+      "p117occ70",
+      "w1922occ7"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w71occ118"
+    },
+    {
+     "line": 286,
+     "aspect": "appearance",
+     "words": "corridors that were beginning to collapse",
+     "occ": [
+      "w2206occ4",
+      "w60occ162",
+      "w365occ31",
+      "w859occ10",
+      "w71occ142",
+      "w2479"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2206occ4"
+    },
+    {
+     "line": 286,
+     "aspect": "spatial",
+     "words": "to their ship",
+     "occ": [
+      "w71occ141",
+      "w48occ38",
+      "w7448occ6"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w71occ141"
+    },
+    {
+     "line": 286,
+     "aspect": "surroundings",
+     "words": "as the fortress's systems responded to the breach of their central prison",
+     "occ": [
+      "w52occ62",
+      "w20occ334",
+      "w12526occ11",
+      "p117occ85",
+      "w2649occ5",
+      "w347occ3",
+      "w71occ143",
+      "w20occ335",
+      "w4599",
+      "w38occ130",
+      "w48occ39",
+      "w2636",
+      "w3307occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w52occ62"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 751,
+    "generated_tokens": 69,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ48",
+   "surface": "the plasma storms",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    34
+   ],
+   "context_lines": [
+    32,
+    34,
+    36
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 34,
+     "aspect": "light_atmosphere",
+     "words": "electromagnetic chaos surrounding them",
+     "occ": [
+      "w5706occ4",
+      "w67occ3",
+      "w2685occ2",
+      "w147occ6"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5706occ4"
+    },
+    {
+     "line": 34,
+     "aspect": "light_atmosphere",
+     "words": "plasma storms",
+     "occ": [
+      "w10801occ2",
+      "w5761occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10801occ2"
+    },
+    {
+     "line": 36,
+     "aspect": "structure",
+     "words": "structures built from crystallized plasma and magnetic fields",
+     "occ": [
+      "w779",
+      "w772",
+      "w63occ7",
+      "w471",
+      "w10801occ3",
+      "w24occ13",
+      "w6028",
+      "w3303occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w779"
+    },
+    {
+     "line": 36,
+     "aspect": "terrain",
+     "words": "solid surfaces in the heart of nuclear fusion",
+     "occ": [
+      "w4777occ2",
+      "w1380",
+      "w19occ6",
+      "w20occ53",
+      "w1922occ2",
+      "w38occ16",
+      "w17119occ2",
+      "w7914"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w4777occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ50",
+   "surface": "the Sun's atmosphere",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    36
+   ],
+   "context_lines": [
+    34,
+    36,
+    38
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 36,
+     "aspect": "structure",
+     "words": "structures built from crystallized plasma and magnetic fields",
+     "occ": [
+      "w779",
+      "w772",
+      "w63occ7",
+      "w471",
+      "w10801occ3",
+      "w24occ13",
+      "w6028",
+      "w3303occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w779"
+    },
+    {
+     "line": 36,
+     "aspect": "material",
+     "words": "crystallized plasma and magnetic fields",
+     "occ": [
+      "w471",
+      "w10801occ3",
+      "w24occ13",
+      "w6028",
+      "w3303occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w471"
+    },
+    {
+     "line": 36,
+     "aspect": "terrain",
+     "words": "solid surfaces",
+     "occ": [
+      "w4777occ2",
+      "w1380"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w4777occ2"
+    },
+    {
+     "line": 36,
+     "aspect": "light_atmosphere",
+     "words": "heart of nuclear fusion",
+     "occ": [
+      "w1922occ2",
+      "w38occ16",
+      "w17119occ2",
+      "w7914"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1922occ2"
+    },
+    {
+     "line": 38,
+     "aspect": "material",
+     "words": "crystallized surface",
+     "occ": [
+      "w471occ2",
+      "w398occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w471occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 582,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w779",
+   "surface": "structures",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    36,
+    88
+   ],
+   "context_lines": [
+    34,
+    36,
+    38,
+    86,
+    88,
+    90
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 36,
+     "aspect": "structure",
+     "words": "structures built from crystallized plasma and magnetic fields",
+     "occ": [
+      "w779",
+      "w772",
+      "w63occ7",
+      "w471",
+      "w10801occ3",
+      "w24occ13",
+      "w6028",
+      "w3303occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w779"
+    },
+    {
+     "line": 36,
+     "aspect": "structure",
+     "words": "solid surfaces",
+     "occ": [
+      "w4777occ2",
+      "w1380"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w4777occ2"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "Buildings constructed from magnetic fields and plasma",
+     "occ": [
+      "w2790",
+      "w3699",
+      "w63occ18",
+      "w6028occ2",
+      "w3303occ4",
+      "w24occ24",
+      "w10801occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2790"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "walkways",
+     "occ": [
+      "w7154"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w7154"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "towers",
+     "occ": [
+      "w7706"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w7706"
+    },
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "fortress-like construction",
+     "occ": [
+      "w12526",
+      "p189occ6",
+      "w32occ10",
+      "w2668occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w12526"
+    },
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "carved from a single massive crystal of concentrated solar energy",
+     "occ": [
+      "w443",
+      "w63occ19",
+      "w27occ27",
+      "w1201",
+      "w420",
+      "w1113",
+      "w38occ45",
+      "w1362",
+      "w3083occ22",
+      "w375occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w443"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 782,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ54",
+   "surface": "the crystallized surface",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    38,
+    88
+   ],
+   "context_lines": [
+    36,
+    38,
+    40,
+    86,
+    88,
+    90
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 38,
+     "aspect": "material",
+     "words": "crystallized surface",
+     "occ": [
+      "w471occ2",
+      "w398occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w471occ2"
+    },
+    {
+     "line": 88,
+     "aspect": "material",
+     "words": "crystallized surface",
+     "occ": [
+      "w471occ5",
+      "w398occ7"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w471occ5"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "structures that defied both physics and imagination",
+     "occ": [
+      "w779occ3",
+      "w60occ49",
+      "w5763",
+      "w689occ3",
+      "w2997occ2",
+      "w24occ23",
+      "w5216"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w779occ3"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "Buildings constructed from magnetic fields and plasma",
+     "occ": [
+      "w2790",
+      "w3699",
+      "w63occ18",
+      "w6028occ2",
+      "w3303occ4",
+      "w24occ24",
+      "w10801occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2790"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "walkways that spanned chasms of nuclear fire",
+     "occ": [
+      "w7154",
+      "w60occ50",
+      "w2816",
+      "w9695",
+      "w38occ44",
+      "w17119occ6",
+      "w3135occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w7154"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "towers that reached toward the Sun's core",
+     "occ": [
+      "w7706",
+      "w60occ51",
+      "w2612",
+      "w174occ10",
+      "w20occ110",
+      "w13764occ14",
+      "p117occ29",
+      "w104"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w7706"
+    },
+    {
+     "line": 88,
+     "aspect": "terrain",
+     "words": "chasms of nuclear fire",
+     "occ": [
+      "w9695",
+      "w38occ44",
+      "w17119occ6",
+      "w3135occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w9695"
+    },
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "fortress-like construction that seemed to be carved from a single massive crystal of concentrated solar energy",
+     "occ": [
+      "w12526",
+      "p189occ6",
+      "w32occ10",
+      "w2668occ2",
+      "w60occ53",
+      "w780occ3",
+      "w71occ49",
+      "w368occ4",
+      "w443",
+      "w63occ19",
+      "w27occ27",
+      "w1201",
+      "w420",
+      "w1113",
+      "w38occ45",
+      "w1362",
+      "w3083occ22",
+      "w375occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w12526"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 803,
+    "generated_tokens": 111,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ92",
+   "surface": "the Moon",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    68,
+    70,
+    72
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "the Moon",
+     "occ": [
+      "w20occ92",
+      "w16116occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ92"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 562,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ342",
+   "surface": "the nuclear furnace",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    290
+   ],
+   "context_lines": [
+    288,
+    290,
+    292
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 290,
+     "aspect": "appearance",
+     "words": "nuclear furnace",
+     "occ": [
+      "w17119occ10",
+      "w11879occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w17119occ10"
+    },
+    {
+     "line": 290,
+     "aspect": "spatial",
+     "words": "solar surface",
+     "occ": [
+      "w3083occ40",
+      "w398occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ40"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 524,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ102",
+   "surface": "the solar structures",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    80
+   ],
+   "context_lines": [
+    78,
+    80,
+    82
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 80,
+     "aspect": "structure",
+     "words": "solar structures",
+     "occ": [
+      "w3083occ21",
+      "w779occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3083occ21"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 80,
+     "aspect": "new place",
+     "words": "the Sun",
+     "occ": [
+      "w20occ100",
+      "w13764occ12"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ100"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 512,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w7154",
+   "surface": "walkways",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    88,
+    114
+   ],
+   "context_lines": [
+    86,
+    88,
+    90,
+    112,
+    114,
+    116
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 88,
+     "aspect": "terrain",
+     "words": "chasms of nuclear fire",
+     "occ": [
+      "w9695",
+      "w38occ44",
+      "w17119occ6",
+      "w3135occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w9695"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "structures that defied both physics and imagination",
+     "occ": [
+      "w779occ3",
+      "w60occ49",
+      "w5763",
+      "w689occ3",
+      "w2997occ2",
+      "w24occ23",
+      "w5216"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w779occ3"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "Buildings constructed from magnetic fields and plasma",
+     "occ": [
+      "w2790",
+      "w3699",
+      "w63occ18",
+      "w6028occ2",
+      "w3303occ4",
+      "w24occ24",
+      "w10801occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2790"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "walkways that spanned chasms of nuclear fire",
+     "occ": [
+      "w7154",
+      "w60occ50",
+      "w2816",
+      "w9695",
+      "w38occ44",
+      "w17119occ6",
+      "w3135occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w7154"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "towers that reached toward the Sun's core",
+     "occ": [
+      "w7706",
+      "w60occ51",
+      "w2612",
+      "w174occ10",
+      "w20occ110",
+      "w13764occ14",
+      "p117occ29",
+      "w104"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w7706"
+    },
+    {
+     "line": 88,
+     "aspect": "light_atmosphere",
+     "words": "pressures and temperatures could compress matter into forms that existed nowhere else in the universe",
+     "occ": [
+      "w5858",
+      "w24occ25",
+      "w2833",
+      "w78occ10",
+      "w1689",
+      "w1042occ2",
+      "w65occ11",
+      "w456occ4",
+      "w60occ52",
+      "w18",
+      "w6064",
+      "w524",
+      "w19occ24",
+      "w20occ111",
+      "w3472"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5858"
+    },
+    {
+     "line": 114,
+     "aspect": "structure",
+     "words": "crystallized plasma formations created a network of walkways",
+     "occ": [
+      "w471occ6",
+      "w10801occ9",
+      "w1389",
+      "w661occ4",
+      "w27occ41",
+      "w2800",
+      "w38occ56",
+      "w7154occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w471occ6"
+    },
+    {
+     "line": 114,
+     "aspect": "terrain",
+     "words": "chasms of nuclear fire",
+     "occ": [
+      "w9695occ2",
+      "w38occ57",
+      "w17119occ7",
+      "w3135occ12"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w9695occ2"
+    },
+    {
+     "line": 114,
+     "aspect": "light_atmosphere",
+     "words": "swirling vortex of solar energy",
+     "occ": [
+      "w6856",
+      "w1942",
+      "w38occ58",
+      "w3083occ25",
+      "w375occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w6856"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 764,
+    "generated_tokens": 139,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w9695",
+   "surface": "chasms",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    88,
+    114
+   ],
+   "context_lines": [
+    86,
+    88,
+    90,
+    112,
+    114,
+    116
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "structures that defied both physics and imagination",
+     "occ": [
+      "w779occ3",
+      "w60occ49",
+      "w5763",
+      "w689occ3",
+      "w2997occ2",
+      "w24occ23",
+      "w5216"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w779occ3"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "Buildings constructed from magnetic fields and plasma",
+     "occ": [
+      "w2790",
+      "w3699",
+      "w63occ18",
+      "w6028occ2",
+      "w3303occ4",
+      "w24occ24",
+      "w10801occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2790"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "walkways that spanned chasms of nuclear fire",
+     "occ": [
+      "w7154",
+      "w60occ50",
+      "w2816",
+      "w9695",
+      "w38occ44",
+      "w17119occ6",
+      "w3135occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w7154"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "towers that reached toward the Sun's core",
+     "occ": [
+      "w7706",
+      "w60occ51",
+      "w2612",
+      "w174occ10",
+      "w20occ110",
+      "w13764occ14",
+      "p117occ29",
+      "w104"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w7706"
+    },
+    {
+     "line": 88,
+     "aspect": "terrain",
+     "words": "chasms of nuclear fire",
+     "occ": [
+      "w9695",
+      "w38occ44",
+      "w17119occ6",
+      "w3135occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w9695"
+    },
+    {
+     "line": 114,
+     "aspect": "structure",
+     "words": "vast spherical chamber",
+     "occ": [
+      "w2181",
+      "w15668",
+      "w2662"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2181"
+    },
+    {
+     "line": 114,
+     "aspect": "structure",
+     "words": "crystallized plasma formations created a network of walkways",
+     "occ": [
+      "w471occ6",
+      "w10801occ9",
+      "w1389",
+      "w661occ4",
+      "w27occ41",
+      "w2800",
+      "w38occ56",
+      "w7154occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w471occ6"
+    },
+    {
+     "line": 114,
+     "aspect": "terrain",
+     "words": "chasms of nuclear fire",
+     "occ": [
+      "w9695occ2",
+      "w38occ57",
+      "w17119occ7",
+      "w3135occ12"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w9695occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 765,
+    "generated_tokens": 110,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w7706",
+   "surface": "towers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    88
+   ],
+   "context_lines": [
+    86,
+    88,
+    90
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "structures that defied both physics and imagination",
+     "occ": [
+      "w779occ3",
+      "w60occ49",
+      "w5763",
+      "w689occ3",
+      "w2997occ2",
+      "w24occ23",
+      "w5216"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w779occ3"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "Buildings constructed from magnetic fields and plasma",
+     "occ": [
+      "w2790",
+      "w3699",
+      "w63occ18",
+      "w6028occ2",
+      "w3303occ4",
+      "w24occ24",
+      "w10801occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2790"
+    },
+    {
+     "line": 88,
+     "aspect": "structure",
+     "words": "towers that reached toward the Sun's core",
+     "occ": [
+      "w7706",
+      "w60occ51",
+      "w2612",
+      "w174occ10",
+      "w20occ110",
+      "w13764occ14",
+      "p117occ29",
+      "w104"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w7706"
+    },
+    {
+     "line": 88,
+     "aspect": "light_atmosphere",
+     "words": "nuclear fire",
+     "occ": [
+      "w17119occ6",
+      "w3135occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w17119occ6"
+    },
+    {
+     "line": 88,
+     "aspect": "terrain",
+     "words": "chasms of nuclear fire",
+     "occ": [
+      "w9695",
+      "w38occ44",
+      "w17119occ6",
+      "w3135occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w9695"
+    },
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "largest structure",
+     "occ": [
+      "w1422occ2",
+      "w1594occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1422occ2"
+    },
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "fortress-like construction",
+     "occ": [
+      "w12526",
+      "p189occ6",
+      "w32occ10",
+      "w2668occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w12526"
+    },
+    {
+     "line": 90,
+     "aspect": "material",
+     "words": "carved from a single massive crystal of concentrated solar energy",
+     "occ": [
+      "w443",
+      "w63occ19",
+      "w27occ27",
+      "w1201",
+      "w420",
+      "w1113",
+      "w38occ45",
+      "w1362",
+      "w3083occ22",
+      "w375occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w443"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 88,
+     "aspect": "light_atmosphere",
+     "words": "pressures and temperatures could compress matter into forms that existed nowhere in the universe"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 554,
+    "generated_tokens": 120,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ112",
+   "surface": "the largest structure",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    90
+   ],
+   "context_lines": [
+    88,
+    90,
+    92
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 90,
+     "aspect": "shape_size",
+     "words": "largest structure",
+     "occ": [
+      "w1422occ2",
+      "w1594occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1422occ2"
+    },
+    {
+     "line": 90,
+     "aspect": "material",
+     "words": "carved from a single massive crystal of concentrated solar energy",
+     "occ": [
+      "w443",
+      "w63occ19",
+      "w27occ27",
+      "w1201",
+      "w420",
+      "w1113",
+      "w38occ45",
+      "w1362",
+      "w3083occ22",
+      "w375occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w443"
+    },
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "fortress-like construction",
+     "occ": [
+      "w12526",
+      "p189occ6",
+      "w32occ10",
+      "w2668occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w12526"
+    },
+    {
+     "line": 92,
+     "aspect": "structure",
+     "words": "crystalline fortress",
+     "occ": [
+      "w36occ2",
+      "w12526occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w27occ26",
+   "surface": "a fortress-like construction",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    90
+   ],
+   "context_lines": [
+    88,
+    90,
+    92
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 90,
+     "aspect": "shape_size",
+     "words": "largest structure",
+     "occ": [
+      "w1422occ2",
+      "w1594occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1422occ2"
+    },
+    {
+     "line": 90,
+     "aspect": "material",
+     "words": "carved from a single massive crystal of concentrated solar energy",
+     "occ": [
+      "w443",
+      "w63occ19",
+      "w27occ27",
+      "w1201",
+      "w420",
+      "w1113",
+      "w38occ45",
+      "w1362",
+      "w3083occ22",
+      "w375occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w443"
+    },
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "fortress-like construction",
+     "occ": [
+      "w12526",
+      "p189occ6",
+      "w32occ10",
+      "w2668occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w12526"
+    },
+    {
+     "line": 92,
+     "aspect": "structure",
+     "words": "crystalline fortress",
+     "occ": [
+      "w36occ2",
+      "w12526occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w12526occ9",
+   "surface": "fortress",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    234
+   ],
+   "context_lines": [
+    232,
+    234,
+    236
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 234,
+     "aspect": "structure",
+     "words": "fortress",
+     "occ": [
+      "w12526occ9"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w12526occ9"
+    },
+    {
+     "line": 234,
+     "aspect": "structure",
+     "words": "corridors",
+     "occ": [
+      "w2206occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2206occ3"
+    },
+    {
+     "line": 236,
+     "aspect": "shape_size",
+     "words": "sphere",
+     "occ": [
+      "w8647"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w8647"
+    },
+    {
+     "line": 236,
+     "aspect": "material",
+     "words": "crystal",
+     "occ": [
+      "w1113occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1113occ2"
+    },
+    {
+     "line": 236,
+     "aspect": "surroundings",
+     "words": "void",
+     "occ": [
+      "w1123"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1123"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 522,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ134",
+   "surface": "the crystalline fortress",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    106,
+    284
+   ],
+   "context_lines": [
+    104,
+    106,
+    108,
+    282,
+    284,
+    286
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 106,
+     "aspect": "structure",
+     "words": "the crystalline fortress",
+     "occ": [
+      "w20occ134",
+      "w36occ3",
+      "w12526occ5"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ134"
+    },
+    {
+     "line": 108,
+     "aspect": "structure",
+     "words": "The interior of the structure",
+     "occ": [
+      "w10occ28",
+      "w2062",
+      "w38occ51",
+      "w20occ135",
+      "w1594occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10occ28"
+    },
+    {
+     "line": 108,
+     "aspect": "structure",
+     "words": "Corridors stretched through spaces",
+     "occ": [
+      "w18440",
+      "w1020",
+      "w35occ21",
+      "w21"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w18440"
+    },
+    {
+     "line": 108,
+     "aspect": "structure",
+     "words": "their walls",
+     "occ": [
+      "w48occ22",
+      "w1114"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w48occ22"
+    },
+    {
+     "line": 108,
+     "aspect": "light_atmosphere",
+     "words": "energy patterns",
+     "occ": [
+      "w375occ10",
+      "w97occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w375occ10"
+    },
+    {
+     "line": 108,
+     "aspect": "light_atmosphere",
+     "words": "The air itself",
+     "occ": [
+      "w10occ29",
+      "w1245occ5",
+      "w271occ6"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10occ29"
+    },
+    {
+     "line": 284,
+     "aspect": "structure",
+     "words": "the crystalline fortress",
+     "occ": [
+      "w20occ332",
+      "w36occ12",
+      "w12526occ10"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ332"
+    },
+    {
+     "line": 286,
+     "aspect": "structure",
+     "words": "corridors",
+     "occ": [
+      "w2206occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2206occ4"
+    },
+    {
+     "line": 286,
+     "aspect": "structure",
+     "words": "the fortress's systems",
+     "occ": [
+      "w20occ334",
+      "w12526occ11",
+      "p117occ85",
+      "w2649occ5"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ334"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 106,
+     "aspect": "new place",
+     "words": "the solar landscape",
+     "occ": [
+      "w20occ133",
+      "w3083occ24",
+      "w782"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ133"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 749,
+    "generated_tokens": 111,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w27occ30",
+   "surface": "a base",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    92
+   ],
+   "context_lines": [
+    90,
+    92,
+    94
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "fortress-like construction",
+     "occ": [
+      "w12526",
+      "p189occ6",
+      "w32occ10",
+      "w2668occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w12526"
+    },
+    {
+     "line": 90,
+     "aspect": "material",
+     "words": "carved from a single massive crystal",
+     "occ": [
+      "w443",
+      "w63occ19",
+      "w27occ27",
+      "w1201",
+      "w420",
+      "w1113"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w443"
+    },
+    {
+     "line": 90,
+     "aspect": "light_atmosphere",
+     "words": "concentrated solar energy",
+     "occ": [
+      "w1362",
+      "w3083occ22",
+      "w375occ8"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1362"
+    },
+    {
+     "line": 92,
+     "aspect": "structure",
+     "words": "crystalline fortress",
+     "occ": [
+      "w36occ2",
+      "w12526occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ2"
+    },
+    {
+     "line": 94,
+     "aspect": "spatial",
+     "words": "entrance",
+     "occ": [
+      "w3573"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3573"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 92,
+     "aspect": "new place",
+     "words": "the Sun"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 535,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ116",
+   "surface": "the entrance",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    94
+   ],
+   "context_lines": [
+    92,
+    94,
+    96
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 94,
+     "aspect": "spatial",
+     "words": "where the strongest pull was drawing him forward like a tether connected to something within the fortress",
+     "occ": [
+      "w29occ7",
+      "w20occ117",
+      "w8107",
+      "w1857",
+      "w69occ15",
+      "w1012",
+      "w3149occ6",
+      "w1994occ3",
+      "w32occ11",
+      "w27occ31",
+      "w13987",
+      "w1007",
+      "w71occ51",
+      "w128occ9",
+      "w258occ3",
+      "w20occ118",
+      "w12526occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w29occ7"
+    },
+    {
+     "line": 94,
+     "aspect": "light_atmosphere",
+     "words": "The calling he had felt since their approach to the Sun was reaching crescendo, resonating through his awakening abilities with urgency that bordered on desperation",
+     "occ": [
+      "w10occ24",
+      "w3447occ2",
+      "w161occ16",
+      "w98occ21",
+      "w1077",
+      "w140occ3",
+      "w48occ20",
+      "w560occ2",
+      "w71occ52",
+      "w20occ119",
+      "w13764occ15",
+      "w69occ16",
+      "w767",
+      "w13143",
+      "p26occ81",
+      "w1442",
+      "w35occ19",
+      "w136occ24",
+      "w6039occ2",
+      "w593occ4",
+      "w88occ21",
+      "w2309",
+      "w60occ57",
+      "w6251",
+      "w605occ13",
+      "w4403"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10occ24"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ118",
+   "surface": "the fortress",
+   "types": [
+    "region",
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    94,
+    142
+   ],
+   "context_lines": [
+    92,
+    94,
+    96,
+    140,
+    142,
+    144
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 92,
+     "aspect": "appearance",
+     "words": "crystalline fortress",
+     "occ": [
+      "w36occ2",
+      "w12526occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ2"
+    },
+    {
+     "line": 92,
+     "aspect": "structure",
+     "words": "stronghold",
+     "occ": [
+      "w18438"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w18438"
+    },
+    {
+     "line": 94,
+     "aspect": "spatial",
+     "words": "entrance",
+     "occ": [
+      "w3573"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3573"
+    },
+    {
+     "line": 142,
+     "aspect": "structure",
+     "words": "crystalline walls",
+     "occ": [
+      "w36occ7",
+      "w1114occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ7"
+    },
+    {
+     "line": 142,
+     "aspect": "water",
+     "words": "streams of energy",
+     "occ": [
+      "w528",
+      "w38occ72",
+      "w375occ19"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w528"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ133",
+   "surface": "the solar landscape",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    106
+   ],
+   "context_lines": [
+    104,
+    106,
+    108
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 106,
+     "aspect": "surroundings",
+     "words": "the solar landscape they were leaving behind",
+     "occ": [
+      "w20occ133",
+      "w3083occ24",
+      "w782",
+      "w139occ21",
+      "w365occ20",
+      "w1715occ2",
+      "w2506occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ133"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w10occ28",
+   "surface": "The interior of the structure",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    108
+   ],
+   "context_lines": [
+    106,
+    108,
+    110
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 108,
+     "aspect": "appearance",
+     "words": "defied conventional architecture",
+     "occ": [
+      "w5763occ2",
+      "w5174occ6",
+      "w1186"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5763occ2"
+    },
+    {
+     "line": 108,
+     "aspect": "shape_size",
+     "words": "spaces that seemed larger than the building that contained them",
+     "occ": [
+      "w21",
+      "w60occ64",
+      "w780occ5",
+      "w1452occ2",
+      "w253occ9",
+      "w20occ136",
+      "w899",
+      "w60occ65",
+      "w2655",
+      "w147occ24"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w21"
+    },
+    {
+     "line": 108,
+     "aspect": "material",
+     "words": "walls pulsing with energy patterns",
+     "occ": [
+      "w1114",
+      "w2803occ2",
+      "w88occ23",
+      "w375occ10",
+      "w97occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1114"
+    },
+    {
+     "line": 108,
+     "aspect": "surroundings",
+     "words": "air itself was conscious",
+     "occ": [
+      "w1245occ5",
+      "w271occ6",
+      "w69occ20",
+      "w2317occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1245occ5"
+    },
+    {
+     "line": 108,
+     "aspect": "light_atmosphere",
+     "words": "currents that seemed to carry information and intent",
+     "occ": [
+      "w93",
+      "w60occ67",
+      "w780occ6",
+      "w71occ60",
+      "w2728",
+      "w1799",
+      "w24occ27",
+      "w3915"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w93"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 106,
+     "aspect": "new place",
+     "words": "the solar landscape",
+     "occ": [
+      "w20occ133",
+      "w3083occ24",
+      "w782"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ133"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 82,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w18440",
+   "surface": "Corridors",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    108
+   ],
+   "context_lines": [
+    106,
+    108,
+    110
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 108,
+     "aspect": "shape_size",
+     "words": "stretched through spaces that seemed larger than the building that contained them",
+     "occ": [
+      "w1020",
+      "w35occ21",
+      "w21",
+      "w60occ64",
+      "w780occ5",
+      "w1452occ2",
+      "w253occ9",
+      "w20occ136",
+      "w899",
+      "w60occ65",
+      "w2655",
+      "w147occ24"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1020"
+    },
+    {
+     "line": 108,
+     "aspect": "material",
+     "words": "walls pulsing with energy patterns",
+     "occ": [
+      "w1114",
+      "w2803occ2",
+      "w88occ23",
+      "w375occ10",
+      "w97occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1114"
+    },
+    {
+     "line": 108,
+     "aspect": "light_atmosphere",
+     "words": "air itself was conscious",
+     "occ": [
+      "w1245occ5",
+      "w271occ6",
+      "w69occ20",
+      "w2317occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1245occ5"
+    },
+    {
+     "line": 108,
+     "aspect": "light_atmosphere",
+     "words": "currents that seemed to carry information and intent",
+     "occ": [
+      "w93",
+      "w60occ67",
+      "w780occ6",
+      "w71occ60",
+      "w2728",
+      "w1799",
+      "w24occ27",
+      "w3915"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w93"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 110,
+     "aspect": "new place",
+     "words": "the applicator technology"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 106,
+     "aspect": "new place",
+     "words": "the solar landscape",
+     "occ": [
+      "w20occ133",
+      "w3083occ24",
+      "w782"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ133"
+    },
+    {
+     "line": 106,
+     "aspect": "new place",
+     "words": "the crystalline fortress",
+     "occ": [
+      "w20occ134",
+      "w36occ3",
+      "w12526occ5"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ134"
+    },
+    {
+     "line": 110,
+     "aspect": "new place",
+     "words": "The fortress",
+     "occ": [
+      "w10occ30",
+      "w12526occ6"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10occ30"
+    },
+    {
+     "line": 110,
+     "aspect": "new place",
+     "words": "the Sun",
+     "occ": [
+      "w20occ141",
+      "w13764occ18"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ141"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 534,
+    "generated_tokens": 120,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w27occ40",
+   "surface": "a vast spherical chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    114
+   ],
+   "context_lines": [
+    112,
+    114,
+    116
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 114,
+     "aspect": "appearance",
+     "words": "vast spherical chamber",
+     "occ": [
+      "w2181",
+      "w15668",
+      "w2662"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2181"
+    },
+    {
+     "line": 114,
+     "aspect": "structure",
+     "words": "network of walkways suspended over chasms",
+     "occ": [
+      "w2800",
+      "w38occ56",
+      "w7154occ2",
+      "w2491",
+      "w490occ2",
+      "w9695occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2800"
+    },
+    {
+     "line": 114,
+     "aspect": "water",
+     "words": "chasms of nuclear fire",
+     "occ": [
+      "w9695occ2",
+      "w38occ57",
+      "w17119occ7",
+      "w3135occ12"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w9695occ2"
+    },
+    {
+     "line": 114,
+     "aspect": "light_atmosphere",
+     "words": "crystallized plasma formations",
+     "occ": [
+      "w471occ6",
+      "w10801occ9",
+      "w1389"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w471occ6"
+    },
+    {
+     "line": 114,
+     "aspect": "light_atmosphere",
+     "words": "swirling vortex of solar energy",
+     "occ": [
+      "w6856",
+      "w1942",
+      "w38occ58",
+      "w3083occ25",
+      "w375occ11"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w6856"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 563,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ150",
+   "surface": "the crystalline chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    118,
+    132,
+    268
+   ],
+   "context_lines": [
+    116,
+    118,
+    120,
+    130,
+    132,
+    134,
+    266,
+    268,
+    270
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 118,
+     "aspect": "light_atmosphere",
+     "words": "temperature increases",
+     "occ": [
+      "w2912occ2",
+      "w9930"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2912occ2"
+    },
+    {
+     "line": 118,
+     "aspect": "structure",
+     "words": "crystalline chamber",
+     "occ": [
+      "w36occ4",
+      "w2662occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ4"
+    },
+    {
+     "line": 132,
+     "aspect": "structure",
+     "words": "crystalline chamber",
+     "occ": [
+      "w36occ6",
+      "w2662occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ6"
+    },
+    {
+     "line": 268,
+     "aspect": "light_atmosphere",
+     "words": "crystalline chamber ring like a cosmic bell",
+     "occ": [
+      "w36occ11",
+      "w2662occ15",
+      "w5898occ3",
+      "w32occ20",
+      "w27occ72",
+      "w58occ17",
+      "w7089occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ11"
+    },
+    {
+     "line": 268,
+     "aspect": "structure",
+     "words": "crystalline chamber",
+     "occ": [
+      "w36occ11",
+      "w2662occ15"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ11"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 915,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w36occ10",
+   "surface": "crystalline chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    214
+   ],
+   "context_lines": [
+    212,
+    214,
+    216
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 214,
+     "aspect": "structure",
+     "words": "crystalline chamber",
+     "occ": [
+      "w36occ10",
+      "w2662occ12"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ10"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 539,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w2715occ2",
+   "surface": "hidden passages",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    142
+   ],
+   "context_lines": [
+    140,
+    142,
+    144
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 142,
+     "aspect": "terrain",
+     "words": "crystalline walls",
+     "occ": [
+      "w36occ7",
+      "w1114occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ7"
+    },
+    {
+     "line": 142,
+     "aspect": "spatial",
+     "words": "deeper in the fortress",
+     "occ": [
+      "w847occ3",
+      "w19occ34",
+      "w20occ181",
+      "w12526occ7"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w847occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 142,
+     "aspect": "new place",
+     "words": "the fortress",
+     "occ": [
+      "w20occ181",
+      "w12526occ7"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ181"
+    },
+    {
+     "line": 142,
+     "aspect": "new place",
+     "words": "hidden passages",
+     "occ": [
+      "w2715occ2",
+      "w2737"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2715occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ183",
+   "surface": "the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    146,
+    170,
+    186,
+    188
+   ],
+   "context_lines": [
+    144,
+    146,
+    148,
+    168,
+    170,
+    172,
+    184,
+    186,
+    188,
+    190
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 146,
+     "aspect": "surroundings",
+     "words": "deeper into the structure",
+     "occ": [
+      "w847occ4",
+      "w65occ18",
+      "w20occ186",
+      "w1594occ6"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w847occ4"
+    },
+    {
+     "line": 170,
+     "aspect": "structure",
+     "words": "the chamber",
+     "occ": [
+      "w20occ211",
+      "w2662occ7"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ211"
+    },
+    {
+     "line": 184,
+     "aspect": "shape_size",
+     "words": "spherical space",
+     "occ": [
+      "w15668occ2",
+      "w190occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w15668occ2"
+    },
+    {
+     "line": 184,
+     "aspect": "surroundings",
+     "words": "its own gravitational field",
+     "occ": [
+      "w265occ36",
+      "w928occ7",
+      "w4124",
+      "w125occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w265occ36"
+    },
+    {
+     "line": 184,
+     "aspect": "surroundings",
+     "words": "a mass of pure energy",
+     "occ": [
+      "w27occ53",
+      "w2496",
+      "w38occ91",
+      "w39occ6",
+      "w375occ23"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w27occ53"
+    },
+    {
+     "line": 186,
+     "aspect": "surroundings",
+     "words": "the chamber",
+     "occ": [
+      "w20occ225",
+      "w2662occ10"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ225"
+    },
+    {
+     "line": 186,
+     "aspect": "surroundings",
+     "words": "crystalline walls",
+     "occ": [
+      "w36occ9",
+      "w1114occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ9"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 170,
+     "aspect": "structure",
+     "words": "crystalline walls"
+    },
+    {
+     "line": 186,
+     "aspect": "light_atmosphere",
+     "words": "hypnotic light displays"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 940,
+    "generated_tokens": 96,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w10occ42",
+   "surface": "The second chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    152
+   ],
+   "context_lines": [
+    150,
+    152,
+    154
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 152,
+     "aspect": "appearance",
+     "words": "maze of lava channels and crystalline bridges",
+     "occ": [
+      "w10484",
+      "w38occ76",
+      "w4590",
+      "w138",
+      "w24occ35",
+      "w36occ8",
+      "w1611"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10484"
+    },
+    {
+     "line": 152,
+     "aspect": "terrain",
+     "words": "flowing magma",
+     "occ": [
+      "w94occ2",
+      "w4489occ5"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w94occ2"
+    },
+    {
+     "line": 152,
+     "aspect": "light_atmosphere",
+     "words": "white-hot intensity",
+     "occ": [
+      "w2131occ3",
+      "p189occ9",
+      "w1168occ3",
+      "w1657occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2131occ3"
+    },
+    {
+     "line": 152,
+     "aspect": "structure",
+     "words": "crystalline bridges",
+     "occ": [
+      "w36occ8",
+      "w1611"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 152,
+     "aspect": "new place",
+     "words": "Ignis",
+     "occ": [
+      "w18444"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w18444"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 526,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w4590",
+   "surface": "lava channels",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    152,
+    176
+   ],
+   "context_lines": [
+    150,
+    152,
+    154,
+    174,
+    176,
+    178
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 152,
+     "aspect": "appearance",
+     "words": "maze of lava channels",
+     "occ": [
+      "w10484",
+      "w38occ76",
+      "w4590",
+      "w138"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10484"
+    },
+    {
+     "line": 152,
+     "aspect": "appearance",
+     "words": "flowing magma created patterns",
+     "occ": [
+      "w94occ2",
+      "w4489occ5",
+      "w661occ5",
+      "w97occ14"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w94occ2"
+    },
+    {
+     "line": 152,
+     "aspect": "structure",
+     "words": "crystalline bridges",
+     "occ": [
+      "w36occ8",
+      "w1611"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ8"
+    },
+    {
+     "line": 176,
+     "aspect": "spatial",
+     "words": "fed the chamber's construction",
+     "occ": [
+      "w3419occ2",
+      "w20occ222",
+      "w2662occ8",
+      "p117occ55",
+      "w2668occ5"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3419occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 696,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w36occ8",
+   "surface": "crystalline bridges",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    152
+   ],
+   "context_lines": [
+    150,
+    152,
+    154
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 152,
+     "aspect": "terrain",
+     "words": "lava channels",
+     "occ": [
+      "w4590",
+      "w138"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w4590"
+    },
+    {
+     "line": 152,
+     "aspect": "structure",
+     "words": "crystalline bridges",
+     "occ": [
+      "w36occ8",
+      "w1611"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ8"
+    },
+    {
+     "line": 152,
+     "aspect": "water",
+     "words": "flowing magma",
+     "occ": [
+      "w94occ2",
+      "w4489occ5"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w94occ2"
+    },
+    {
+     "line": 152,
+     "aspect": "light_atmosphere",
+     "words": "white-hot intensity",
+     "occ": [
+      "w2131occ3",
+      "p189occ9",
+      "w1168occ3",
+      "w1657occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2131occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 526,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w530occ6",
+   "surface": "this domain",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    164
+   ],
+   "context_lines": [
+    162,
+    164,
+    166
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 164,
+     "aspect": "new place",
+     "words": "The applicators",
+     "occ": [
+      "w10occ47",
+      "w16027occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w10occ47"
+    },
+    {
+     "line": 164,
+     "aspect": "new place",
+     "words": "the prisoner",
+     "occ": [
+      "w20occ202",
+      "w12980occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ202"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 517,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w1164occ2",
+   "surface": "cocoon",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    236
+   ],
+   "context_lines": [
+    234,
+    236,
+    238
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 236,
+     "aspect": "shape_size",
+     "words": "a sphere",
+     "occ": [
+      "w27occ64",
+      "w8647"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w27occ64"
+    },
+    {
+     "line": 236,
+     "aspect": "material",
+     "words": "perfect crystal",
+     "occ": [
+      "w585",
+      "w1113occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w585"
+    },
+    {
+     "line": 236,
+     "aspect": "spatial",
+     "words": "suspended in a void",
+     "occ": [
+      "w2491occ2",
+      "w19occ52",
+      "w27occ65",
+      "w1123"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2491occ2"
+    },
+    {
+     "line": 236,
+     "aspect": "appearance",
+     "words": "sphere of perfect crystal",
+     "occ": [
+      "w8647",
+      "w38occ113",
+      "w585",
+      "w1113occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w8647"
+    },
+    {
+     "line": 236,
+     "aspect": "water",
+     "words": "void",
+     "occ": [
+      "w1123"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1123"
+    },
+    {
+     "line": 236,
+     "aspect": "light_atmosphere",
+     "words": "outside normal space-time",
+     "occ": [
+      "w3299occ2",
+      "w5638occ2",
+      "w190occ5",
+      "p189occ12",
+      "w328"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3299occ2"
+    },
+    {
+     "line": 236,
+     "aspect": "appearance",
+     "words": "cocoon of golden energy",
+     "occ": [
+      "w1164occ2",
+      "w38occ114",
+      "w3008occ8",
+      "w375occ27"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1164occ2"
+    },
+    {
+     "line": 236,
+     "aspect": "light_atmosphere",
+     "words": "pulsed with the rhythm of a stellar heartbeat",
+     "occ": [
+      "w2167occ4",
+      "w88occ54",
+      "w20occ269",
+      "w2060occ2",
+      "w38occ115",
+      "w27occ67",
+      "w3071occ14",
+      "w1450"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2167occ4"
+    },
+    {
+     "line": 238,
+     "aspect": "structure",
+     "words": "staff",
+     "occ": [
+      "w12596occ7"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w12596occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 537,
+    "generated_tokens": 102,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w10occ57",
+   "surface": "The final chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    184
+   ],
+   "context_lines": [
+    182,
+    184,
+    186
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 184,
+     "aspect": "shape_size",
+     "words": "spherical space",
+     "occ": [
+      "w15668occ2",
+      "w190occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w15668occ2"
+    },
+    {
+     "line": 184,
+     "aspect": "appearance",
+     "words": "vast beyond comprehension",
+     "occ": [
+      "w2181occ2",
+      "w378occ5",
+      "w2935"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2181occ2"
+    },
+    {
+     "line": 184,
+     "aspect": "surroundings",
+     "words": "seemed to contain its own gravitational field",
+     "occ": [
+      "w780occ8",
+      "w71occ93",
+      "w1656",
+      "w265occ36",
+      "w928occ7",
+      "w4124",
+      "w125occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w780occ8"
+    },
+    {
+     "line": 186,
+     "aspect": "structure",
+     "words": "crystalline walls",
+     "occ": [
+      "w36occ9",
+      "w1114occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ9"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 523,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w17116occ3",
+   "surface": "Solar Throne",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    214
+   ],
+   "context_lines": [
+    212,
+    214,
+    216
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 214,
+     "aspect": "structure",
+     "words": "crystalline chamber",
+     "occ": [
+      "w36occ10",
+      "w2662occ12"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w36occ10"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 214,
+     "aspect": "new place",
+     "words": "Moon Kingdom",
+     "occ": [
+      "w16116occ5",
+      "w16224occ4"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w16116occ5"
+    },
+    {
+     "line": 214,
+     "aspect": "new place",
+     "words": "Swami'Pai",
+     "occ": [
+      "w18452occ3",
+      "p18453occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w18452occ3"
+    },
+    {
+     "line": 214,
+     "aspect": "new place",
+     "words": "Solar Throne",
+     "occ": [
+      "w17116occ3",
+      "w17765"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w17116occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 538,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w13764occ28",
+   "surface": "Sun's heart",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    228
+   ],
+   "context_lines": [
+    226,
+    228,
+    230
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 228,
+     "aspect": "light_atmosphere",
+     "words": "extreme environment",
+     "occ": [
+      "w5235occ2",
+      "w5874occ14"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5235occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 228,
+     "aspect": "new place",
+     "words": "the Sun's heart",
+     "occ": [
+      "w20occ262",
+      "w13764occ28",
+      "p117occ69",
+      "w1922occ6"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ262"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w10occ94",
+   "surface": "The Sun",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    310
+   ],
+   "context_lines": [
+    308,
+    310,
+    312
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 310,
+     "aspect": "light_atmosphere",
+     "words": "its light",
+     "occ": [
+      "w265occ50",
+      "w1136occ19"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w265occ50"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 312,
+     "aspect": "new place",
+     "words": "end of chapter 074-sunbound",
+     "occ": [
+      "w1091",
+      "w38occ147",
+      "w1092occ2",
+      "w18418occ2",
+      "p189occ13",
+      "w18419occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w1091"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 428,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w8647",
+   "surface": "sphere",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    236
+   ],
+   "context_lines": [
+    234,
+    236,
+    238
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 236,
+     "aspect": "shape_size",
+     "words": "a sphere",
+     "occ": [
+      "w27occ64",
+      "w8647"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w27occ64"
+    },
+    {
+     "line": 236,
+     "aspect": "material",
+     "words": "perfect crystal",
+     "occ": [
+      "w585",
+      "w1113occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w585"
+    },
+    {
+     "line": 236,
+     "aspect": "spatial",
+     "words": "suspended in a void",
+     "occ": [
+      "w2491occ2",
+      "w19occ52",
+      "w27occ65",
+      "w1123"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2491occ2"
+    },
+    {
+     "line": 236,
+     "aspect": "light_atmosphere",
+     "words": "outside normal space-time",
+     "occ": [
+      "w3299occ2",
+      "w5638occ2",
+      "w190occ5",
+      "p189occ12",
+      "w328"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w3299occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w1123",
+   "surface": "void",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    236
+   ],
+   "context_lines": [
+    234,
+    236,
+    238
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 236,
+     "aspect": "shape_size",
+     "words": "a sphere",
+     "occ": [
+      "w27occ64",
+      "w8647"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w27occ64"
+    },
+    {
+     "line": 236,
+     "aspect": "material",
+     "words": "perfect crystal",
+     "occ": [
+      "w585",
+      "w1113occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w585"
+    },
+    {
+     "line": 236,
+     "aspect": "spatial",
+     "words": "suspended in a void",
+     "occ": [
+      "w2491occ2",
+      "w19occ52",
+      "w27occ65",
+      "w1123"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w2491occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 236,
+     "aspect": "new place",
+     "words": "normal space-time",
+     "occ": [
+      "w5638occ2",
+      "w190occ5",
+      "p189occ12",
+      "w328"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w5638occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w4535",
+   "surface": "Dragon Wane",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    256
+   ],
+   "context_lines": [
+    254,
+    256,
+    258
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w116",
+   "surface": "Earth",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    260
+   ],
+   "context_lines": [
+    258,
+    260,
+    262
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 521,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ301",
+   "surface": "the cottage",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    262
+   ],
+   "context_lines": [
+    260,
+    262,
+    264
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 262,
+     "aspect": "appearance",
+     "words": "secluded, safe",
+     "occ": [
+      "w18463",
+      "p106occ69",
+      "w2408"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w18463"
+    },
+    {
+     "line": 262,
+     "aspect": "structure",
+     "words": "the cottage",
+     "occ": [
+      "w20occ301",
+      "w17176"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ301"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 527,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ305",
+   "surface": "the Sun's heart",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    264
+   ],
+   "context_lines": [
+    262,
+    264,
+    266
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 264,
+     "aspect": "spatial",
+     "words": "separated the Sun's heart from Earth's surface",
+     "occ": [
+      "w851occ2",
+      "w20occ305",
+      "w13764occ34",
+      "p117occ78",
+      "w1922occ8",
+      "w63occ36",
+      "w116occ2",
+      "p117occ79",
+      "w398occ9"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w851occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 542,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w116occ2",
+   "surface": "Earth's surface",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    264
+   ],
+   "context_lines": [
+    262,
+    264,
+    266
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 264,
+     "aspect": "new place",
+     "words": "Earth's surface",
+     "occ": [
+      "w116occ2",
+      "p117occ79",
+      "w398occ9"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w116occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ315",
+   "surface": "the boundary between worlds",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    270
+   ],
+   "context_lines": [
+    268,
+    270,
+    272
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 270,
+     "aspect": "new place",
+     "words": "the boundary between worlds",
+     "occ": [
+      "w20occ315",
+      "w1047occ2",
+      "w22occ13",
+      "w3155occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ315"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 526,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ316",
+   "surface": "the gateway",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    272
+   ],
+   "context_lines": [
+    270,
+    272,
+    274
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 272,
+     "aspect": "structure",
+     "words": "gateway",
+     "occ": [
+      "w8896"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w8896"
+    },
+    {
+     "line": 272,
+     "aspect": "light_atmosphere",
+     "words": "cosmic shadow forming a protective barrier",
+     "occ": [
+      "w58occ19",
+      "w799occ26",
+      "w120occ2",
+      "w27occ74",
+      "w6053occ4",
+      "w1240"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w58occ19"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 272,
+     "aspect": "light_atmosphere",
+     "words": "shimmer in the air"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ328",
+   "surface": "the dimensional pathway",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    280
+   ],
+   "context_lines": [
+    278,
+    280,
+    282
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 280,
+     "aspect": "appearance",
+     "words": "ethereal",
+     "occ": [
+      "w191occ6"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w191occ6"
+    },
+    {
+     "line": 280,
+     "aspect": "spatial",
+     "words": "dimensional pathway that would carry him to safety on Earth",
+     "occ": [
+      "w95occ4",
+      "w5136occ2",
+      "w60occ160",
+      "w704occ10",
+      "w2728occ2",
+      "w3149occ20",
+      "w71occ135",
+      "w1065occ2",
+      "w605occ22",
+      "w116occ3"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w95occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 502,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ338",
+   "surface": "the Moon Kingdom",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    288
+   ],
+   "context_lines": [
+    286,
+    288,
+    290
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 288,
+     "aspect": "structure",
+     "words": "the Moon Kingdom engineering",
+     "occ": [
+      "w20occ338",
+      "w16116occ6",
+      "w16224occ5",
+      "w2716occ2"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ338"
+    },
+    {
+     "line": 288,
+     "aspect": "surroundings",
+     "words": "the crystalline surface",
+     "occ": [
+      "w20occ336",
+      "w36occ13",
+      "w398occ10"
+     ],
+     "ref": "lessons_of_inheritance/sunbound#w20occ336"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 571,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ82",
+   "surface": "the sunburst patterns",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ40",
+   "surface": "the electromagnetic interference",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ41",
+   "surface": "the chaos",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w1136occ19",
+   "surface": "light",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w471occ3",
+   "surface": "crystallized magma",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w232",
+   "surface": "pools of liquid fire",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w20occ83",
+   "surface": "the air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w2715",
+   "surface": "hidden pools of magma",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w471occ6",
+   "surface": "crystallized plasma formations",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w36occ5",
+   "surface": "crystalline formations",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w3135occ15",
+   "surface": "fire walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w36occ9",
+   "surface": "crystalline walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w4590occ2",
+   "surface": "lava",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w58occ28",
+   "surface": "cosmic shadow",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w3071occ17",
+   "surface": "stellar fire",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "lessons_of_inheritance/sunbound#w49occ2",
+   "surface": "eternal darkness",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "dimensional space",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w95"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w95"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the asteroid field",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w95",
+    "lessons_of_inheritance/sunbound#w20"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w20",
+    "lessons_of_inheritance/sunbound#w20"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the solar system",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w95"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w20occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Sun",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w95",
+    "lessons_of_inheritance/sunbound#w20occ102",
+    "lessons_of_inheritance/sunbound#w18440"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w20occ5",
+    "lessons_of_inheritance/sunbound#w20occ100",
+    "lessons_of_inheritance/sunbound#w20occ141"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Swami'Pai",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w16116occ5",
+    "lessons_of_inheritance/sunbound#w17116occ3"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w18452occ3",
+    "lessons_of_inheritance/sunbound#w18452occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Solar Throne",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w16116occ5",
+    "lessons_of_inheritance/sunbound#w17116occ3"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w17116occ3",
+    "lessons_of_inheritance/sunbound#w17116occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the galaxy",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w20occ58"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w20occ372"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Moon",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w20occ92"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w20occ92"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the solar landscape",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w20occ134",
+    "lessons_of_inheritance/sunbound#w10occ28",
+    "lessons_of_inheritance/sunbound#w18440"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w20occ133",
+    "lessons_of_inheritance/sunbound#w20occ133",
+    "lessons_of_inheritance/sunbound#w20occ133"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the crystalline fortress",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w18440"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w20occ134"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The fortress",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w18440"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w10occ30"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the fortress",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w2715occ2"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w20occ181"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "hidden passages",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w2715occ2"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w2715occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Ignis",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w10occ42"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w18444"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The applicators",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w530occ6"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w10occ47"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the prisoner",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w530occ6"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w20occ202"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Moon Kingdom",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w17116occ3"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w16116occ5"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Sun's heart",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w13764occ28"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w20occ262"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "end of chapter 074-sunbound",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w10occ94"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w1091"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "normal space-time",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w1123"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w5638occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Earth's surface",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w116occ2"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w116occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the boundary between worlds",
+   "seen_in": [
+    "lessons_of_inheritance/sunbound#w20occ315"
+   ],
+   "refs": [
+    "lessons_of_inheritance/sunbound#w20occ315"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 65,
+  "skipped": 16,
+  "described": 56,
+  "no description": 8,
+  "unresolved": 1,
+  "incomplete": 0,
+  "facts": 278,
+  "unverified": 13,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 6,
+  "model_seconds": 96.9
+ },
+ "seconds_total": 96.8,
+ "chapter_number": "074",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "c3d79eed76cc"
+ },
+ "source": {
+  "path": "book_14_lessons_of_inheritance/074_sunbound.md",
+  "sha256": "6730c67c2224f3ef45fef676aadeff1e7dd950eb04a8721cf99a975367a33bff"
+ },
+ "discovery": {
+  "file": "074 locations.json",
+  "sha256": "c3d79eed76ccade31dbd3b473ad5837350efdd6ba1f081d67c2f99d141bea21a",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

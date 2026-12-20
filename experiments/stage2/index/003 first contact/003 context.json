@@ -1,0 +1,3132 @@
+{
+ "chapter": "book_of_genesis/first_contact",
+ "chapter_number": "003",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "47fdee56f5f7",
+  "descriptions_sha": "b2d3ee975276"
+ },
+ "source": {
+  "path": "book_01_book_of_genesis/003_first_contact.md",
+  "sha256": "8da065dbf77ff91fded1430907d7319d841dbf2d8f42a7cf208bc84b52e976d4"
+ },
+ "subjects": [
+  {
+   "key": "ocean",
+   "variants": [
+    {
+     "surface": "the ocean",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w20occ5"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1255",
+     "occs": [
+      "w1255"
+     ],
+     "line": 6,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1255occ2",
+     "occs": [
+      "w1255occ2"
+     ],
+     "line": 100,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1255occ3",
+     "occs": [
+      "w1255occ3"
+     ],
+     "line": 108,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "adjective"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     108,
+     108
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ocean",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    100,
+    108
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "darkness was a thing",
+     "ref": "book_of_genesis/first_contact#w1694occ2",
+     "place": "the ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "An absence that pressed against their new eyes",
+     "ref": "book_of_genesis/first_contact#w1702",
+     "place": "the ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "the ocean sounds",
+     "ref": "book_of_genesis/first_contact#w20occ5",
+     "place": "the ocean",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "the distant tree line",
+     "ref": "book_of_genesis/first_contact#w20occ6",
+     "place": "the ocean",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "An absence that pressed against their new eyes",
+     "occ": [
+      "w1702",
+      "w1703",
+      "w60occ4",
+      "w952",
+      "w197",
+      "w48occ2",
+      "w523",
+      "w1180"
+     ],
+     "ref": "book_of_genesis/first_contact#w1702",
+     "in_pass2": true
+    },
+    {
+     "line": 100,
+     "kind": "surroundings",
+     "words": "beneath ocean's surface",
+     "occ": [
+      "w341occ2",
+      "w1255occ2",
+      "p117occ4",
+      "w398occ2"
+     ],
+     "ref": "book_of_genesis/first_contact#w341occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 108,
+     "kind": "guardian",
+     "words": "deep ocean-colored eyes",
+     "occ": [
+      "w494",
+      "w1255occ3",
+      "p189occ15",
+      "w1885occ2",
+      "w1180occ2"
+     ],
+     "ref": "book_of_genesis/first_contact#w494",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 913,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | adjective\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\n6 | surroundings | An absence that pressed against their new eyes\n100 | surroundings | beneath ocean's surface\n108 | guardian | deep ocean-colored eyes"
+  },
+  {
+   "key": "tree line",
+   "variants": [
+    {
+     "surface": "tree line",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w1371occ6"
+    },
+    {
+     "surface": "the tree line",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w20occ32"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1371",
+     "occs": [
+      "w1371",
+      "w1372"
+     ],
+     "line": 6,
+     "text": "tree line",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1371occ2",
+     "occs": [
+      "w1371occ2",
+      "w1372occ2"
+     ],
+     "line": 36,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1371occ3",
+     "occs": [
+      "w1371occ3",
+      "w1372occ3"
+     ],
+     "line": 53,
+     "text": "tree line",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1371occ4",
+     "occs": [
+      "w1371occ4",
+      "w1372occ4"
+     ],
+     "line": 72,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1371occ5",
+     "occs": [
+      "w1371occ5",
+      "w1372occ5"
+     ],
+     "line": 85,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1371occ6",
+     "occs": [
+      "w1371occ6",
+      "w1372occ6"
+     ],
+     "line": 147,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     53,
+     53
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     85,
+     85
+    ],
+    [
+     147,
+     147
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "tree line",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "the tree line",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    36,
+    53,
+    72,
+    85,
+    147
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 147,
+     "words": "the burnt-red one",
+     "ref": "book_of_genesis/first_contact#w20occ89",
+     "place": "tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 147,
+     "words": "several charcoal-grey forms",
+     "ref": "book_of_genesis/first_contact#w1265",
+     "place": "tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 147,
+     "words": "a few whose coloration mixed green and brown like forest growth",
+     "ref": "book_of_genesis/first_contact#w27occ16",
+     "place": "tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 147,
+     "words": "Other Giants watched from the tree line",
+     "ref": "book_of_genesis/first_contact#w1412",
+     "place": "tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 36,
+     "words": "darkness",
+     "ref": "book_of_genesis/first_contact#w1694occ4",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 36,
+     "words": "forty-foot-tall",
+     "ref": "book_of_genesis/first_contact#w467",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 36,
+     "words": "living stone",
+     "ref": "book_of_genesis/first_contact#w470occ2",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "twenty yards of the tree line",
+     "ref": "book_of_genesis/first_contact#w465",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 85,
+     "words": "near the tree line",
+     "ref": "book_of_genesis/first_contact#w1226",
+     "place": "the tree line",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "distant tree line",
+     "occ": [
+      "w1707",
+      "w1371",
+      "w1372"
+     ],
+     "ref": "book_of_genesis/first_contact#w1707",
+     "in_pass2": false
+    },
+    {
+     "line": 36,
+     "kind": "surroundings",
+     "words": "tree line where the Giants had disappeared",
+     "occ": [
+      "w1371occ2",
+      "w1372occ2",
+      "w29",
+      "w20occ33",
+      "w1378occ4",
+      "w98occ14",
+      "w1831"
+     ],
+     "ref": "book_of_genesis/first_contact#w1371occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 53,
+     "kind": "surroundings",
+     "words": "approach the tree line at first light",
+     "occ": [
+      "w560",
+      "w20occ36",
+      "w1371occ3",
+      "w1372occ3",
+      "w220",
+      "w70occ2",
+      "w1136occ3"
+     ],
+     "ref": "book_of_genesis/first_contact#w560",
+     "in_pass2": false
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "twenty yards of the tree line",
+     "occ": [
+      "w465",
+      "w1561occ3",
+      "w38occ17",
+      "w20occ45",
+      "w1371occ4",
+      "w1372occ4"
+     ],
+     "ref": "book_of_genesis/first_contact#w465",
+     "in_pass2": true
+    },
+    {
+     "line": 85,
+     "kind": "surroundings",
+     "words": "near the tree line",
+     "occ": [
+      "w1226",
+      "w20occ47",
+      "w1371occ5",
+      "w1372occ5"
+     ],
+     "ref": "book_of_genesis/first_contact#w1226",
+     "in_pass2": true
+    },
+    {
+     "line": 147,
+     "kind": "surroundings",
+     "words": "Other Giants watched from the tree line",
+     "occ": [
+      "w1412",
+      "w1378occ7",
+      "w555occ2",
+      "w63occ14",
+      "w20occ88",
+      "w1371occ6",
+      "w1372occ6"
+     ],
+     "ref": "book_of_genesis/first_contact#w1412",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.6,
+    "truncated": false,
+    "prompt_tokens": 1332,
+    "generated_tokens": 145,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n6 | surroundings | distant tree line\n36 | surroundings | tree line where the Giants had disappeared\n53 | surroundings | approach the tree line at first light\n72 | surroundings | twenty yards of the tree line\n85 | surroundings | near the tree line\n147 | surroundings | Other Giants watched from the tree line"
+  },
+  {
+   "key": "forest",
+   "variants": [
+    {
+     "surface": "the forest",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w20occ38"
+    },
+    {
+     "surface": "forest",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w1413occ6"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1413",
+     "occs": [
+      "w1413"
+     ],
+     "line": 8,
+     "text": "forest",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1413occ2",
+     "occs": [
+      "w1413occ2"
+     ],
+     "line": 55,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1413occ3",
+     "occs": [
+      "w1413occ3"
+     ],
+     "line": 55,
+     "text": "forest",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1413occ4",
+     "occs": [
+      "w1413occ4"
+     ],
+     "line": 102,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1413occ5",
+     "occs": [
+      "w1413occ5"
+     ],
+     "line": 124,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1413occ6",
+     "occs": [
+      "w1413occ6"
+     ],
+     "line": 147,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1413occ7",
+     "occs": [
+      "w1413occ7"
+     ],
+     "line": 147,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     55,
+     55
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     147,
+     147
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the forest",
+     "status": "described",
+     "facts": 9
+    },
+    {
+     "surface": "forest",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    55,
+    102,
+    124,
+    147
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 55,
+     "words": "burnt-red coloration",
+     "ref": "book_of_genesis/first_contact#w1385",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 55,
+     "words": "stone-flesh",
+     "ref": "book_of_genesis/first_contact#w340occ2",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 55,
+     "words": "the entire forest",
+     "ref": "book_of_genesis/first_contact#w20occ41",
+     "place": "the forest",
+     "verdict": "yes"
+    },
+    {
+     "line": 55,
+     "words": "Trees",
+     "ref": "book_of_genesis/first_contact#w1858",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 55,
+     "words": "birds",
+     "ref": "book_of_genesis/first_contact#w1862",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "jade-green Giant",
+     "ref": "book_of_genesis/first_contact#w1384occ2",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "sand",
+     "ref": "book_of_genesis/first_contact#w1312occ4",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "vegetation",
+     "ref": "book_of_genesis/first_contact#w433",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "where sand met vegetation",
+     "ref": "book_of_genesis/first_contact#w29occ2",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 147,
+     "words": "the tree line",
+     "ref": "book_of_genesis/first_contact#w20occ88",
+     "place": "forest",
+     "verdict": "no"
+    },
+    {
+     "line": 147,
+     "words": "forest growth",
+     "ref": "book_of_genesis/first_contact#w1413occ7",
+     "place": "forest",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "trees that barely came to its shoulders",
+     "occ": [
+      "w1714",
+      "w60occ7",
+      "w1249",
+      "w849",
+      "w71occ5",
+      "w265occ3",
+      "w1391"
+     ],
+     "ref": "book_of_genesis/first_contact#w1714",
+     "in_pass2": false
+    },
+    {
+     "line": 55,
+     "kind": "surroundings",
+     "words": "Trees swayed as multiple Giants retreated simultaneously",
+     "occ": [
+      "w1858",
+      "w1859",
+      "w52occ8",
+      "w1860",
+      "w1378occ5",
+      "w546occ3",
+      "w251"
+     ],
+     "ref": "book_of_genesis/first_contact#w1858",
+     "in_pass2": true
+    },
+    {
+     "line": 55,
+     "kind": "surroundings",
+     "words": "birds scattering into the dawn sky",
+     "occ": [
+      "w1862",
+      "w1863",
+      "w65occ6",
+      "w20occ42",
+      "w1674",
+      "w445"
+     ],
+     "ref": "book_of_genesis/first_contact#w1862",
+     "in_pass2": true
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "sand met vegetation",
+     "occ": [
+      "w1312occ4",
+      "w461",
+      "w433"
+     ],
+     "ref": "book_of_genesis/first_contact#w1312occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 124,
+     "kind": "surroundings",
+     "words": "Kyreth remained kneeling in the shallows",
+     "occ": [
+      "w1846occ11",
+      "w286occ3",
+      "w1956",
+      "w19occ16",
+      "w20occ76",
+      "w1354occ4"
+     ],
+     "ref": "book_of_genesis/first_contact#w1846occ11",
+     "in_pass2": false
+    },
+    {
+     "line": 147,
+     "kind": "surroundings",
+     "words": "Other Giants watched from the tree line",
+     "occ": [
+      "w1412",
+      "w1378occ7",
+      "w555occ2",
+      "w63occ14",
+      "w20occ88",
+      "w1371occ6",
+      "w1372occ6"
+     ],
+     "ref": "book_of_genesis/first_contact#w1412",
+     "in_pass2": true
+    },
+    {
+     "line": 147,
+     "kind": "surroundings",
+     "words": "charcoal-grey forms, a few whose coloration mixed green and brown like forest growth",
+     "occ": [
+      "w1387",
+      "p189occ22",
+      "w1388",
+      "w456occ3",
+      "p26occ80",
+      "w27occ16",
+      "w1514occ2",
+      "w131occ4",
+      "w1854occ2",
+      "w1996",
+      "w1119occ3",
+      "w24occ18",
+      "w1120",
+      "w32",
+      "w1413occ7",
+      "w1997"
+     ],
+     "ref": "book_of_genesis/first_contact#w1387",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.5,
+    "truncated": false,
+    "prompt_tokens": 1268,
+    "generated_tokens": 194,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | figurative\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n8 | surroundings | trees that barely came to its shoulders\n55 | surroundings | Trees swayed as multiple Giants retreated simultaneously\n55 | surroundings | birds scattering into the dawn sky\n102 | surroundings | sand met vegetation\n124 | surroundings | Kyreth remained kneeling in the shallows\n147 | surroundings | Other Giants watched from the tree line\n147 | surroundings | charcoal-grey forms, a few whose coloration mixed green and brown like forest growth"
+  },
+  {
+   "key": "nephoretti",
+   "variants": [
+    {
+     "surface": "Nephoretti",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/first_contact#w688occ11"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w688",
+     "occs": [
+      "w688"
+     ],
+     "line": 10,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w688occ2",
+     "occs": [
+      "w688occ2"
+     ],
+     "line": 20,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w688occ3",
+     "occs": [
+      "w688occ3"
+     ],
+     "line": 22,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w688occ4",
+     "occs": [
+      "w688occ4"
+     ],
+     "line": 34,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w688occ5",
+     "occs": [
+      "w688occ5"
+     ],
+     "line": 53,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w688occ6",
+     "occs": [
+      "w688occ6"
+     ],
+     "line": 57,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w688occ7",
+     "occs": [
+      "w688occ7"
+     ],
+     "line": 126,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w688occ8",
+     "occs": [
+      "w688occ8"
+     ],
+     "line": 151,
+     "text": "Nephoretti",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w688occ9",
+     "occs": [
+      "w688occ9"
+     ],
+     "line": 164,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w688occ10",
+     "occs": [
+      "w688occ10"
+     ],
+     "line": 166,
+     "text": "Nephoretti",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w688occ11",
+     "occs": [
+      "w688occ11"
+     ],
+     "line": 166,
+     "text": "Nephoretti",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w688occ12",
+     "occs": [
+      "w688occ12"
+     ],
+     "line": 178,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     53,
+     53
+    ],
+    [
+     57,
+     57
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     151,
+     151
+    ],
+    [
+     164,
+     164
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     178,
+     178
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "beach",
+   "variants": [
+    {
+     "surface": "the beach",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w20occ12"
+    },
+    {
+     "surface": "beach",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w1342occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1342",
+     "occs": [
+      "w1342"
+     ],
+     "line": 10,
+     "text": "beach",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1342occ2",
+     "occs": [
+      "w1342occ2"
+     ],
+     "line": 59,
+     "text": "beach",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1342occ3",
+     "occs": [
+      "w1342occ3"
+     ],
+     "line": 149,
+     "text": "beach",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     59,
+     59
+    ],
+    [
+     149,
+     149
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the beach",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "beach",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    59,
+    149
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "bioluminescent skin",
+     "ref": "book_of_genesis/first_contact#w1720",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "only light beyond starshine",
+     "ref": "book_of_genesis/first_contact#w507occ2",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "Like living auroras scattered across sand",
+     "ref": "book_of_genesis/first_contact#w639",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "sand",
+     "ref": "book_of_genesis/first_contact#w1312",
+     "place": "the beach",
+     "verdict": "yes"
+    },
+    {
+     "line": 149,
+     "words": "wet sand",
+     "ref": "book_of_genesis/first_contact#w1152",
+     "place": "beach",
+     "verdict": "yes"
+    },
+    {
+     "line": 149,
+     "words": "dry",
+     "ref": "book_of_genesis/first_contact#w2001",
+     "place": "beach",
+     "verdict": "yes"
+    },
+    {
+     "line": 149,
+     "words": "sunlight",
+     "ref": "book_of_genesis/first_contact#w1400occ2",
+     "place": "beach",
+     "verdict": "yes"
+    },
+    {
+     "line": 149,
+     "words": "stone-flesh",
+     "ref": "book_of_genesis/first_contact#w340occ4",
+     "place": "beach",
+     "verdict": "no"
+    },
+    {
+     "line": 149,
+     "words": "twenty-five feet tall",
+     "ref": "book_of_genesis/first_contact#w465occ2",
+     "place": "beach",
+     "verdict": "no"
+    },
+    {
+     "line": 149,
+     "words": "copper-toned",
+     "ref": "book_of_genesis/first_contact#w1386",
+     "place": "beach",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "appearance",
+     "words": "bioluminescent skin",
+     "occ": [
+      "w1720",
+      "w1045"
+     ],
+     "ref": "book_of_genesis/first_contact#w1720",
+     "in_pass2": true
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "scattered across sand",
+     "occ": [
+      "w783",
+      "w84",
+      "w1312"
+     ],
+     "ref": "book_of_genesis/first_contact#w783",
+     "in_pass2": true
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "starshine",
+     "occ": [
+      "w1721"
+     ],
+     "ref": "book_of_genesis/first_contact#w1721",
+     "in_pass2": true
+    },
+    {
+     "line": 59,
+     "kind": "surroundings",
+     "words": "returned to the beach",
+     "occ": [
+      "w272",
+      "w71occ15",
+      "w20occ44",
+      "w1342occ2"
+     ],
+     "ref": "book_of_genesis/first_contact#w272",
+     "in_pass2": false
+    },
+    {
+     "line": 149,
+     "kind": "surroundings",
+     "words": "further up the beach",
+     "occ": [
+      "w607",
+      "w1006",
+      "w20occ90",
+      "w1342occ3"
+     ],
+     "ref": "book_of_genesis/first_contact#w607",
+     "in_pass2": false
+    },
+    {
+     "line": 149,
+     "kind": "surroundings",
+     "words": "wet sand met dry",
+     "occ": [
+      "w1152",
+      "w1312occ5",
+      "w461occ2",
+      "w2001"
+     ],
+     "ref": "book_of_genesis/first_contact#w1152",
+     "in_pass2": true
+    },
+    {
+     "line": 149,
+     "kind": "surroundings",
+     "words": "sunlight",
+     "occ": [
+      "w1400occ2"
+     ],
+     "ref": "book_of_genesis/first_contact#w1400occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 977,
+    "generated_tokens": 134,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | no\nf9 | no\nf10 | no\n10 | appearance | bioluminescent skin\n10 | surroundings | scattered across sand\n10 | surroundings | starshine\n59 | surroundings | returned to the beach\n149 | surroundings | further up the beach\n149 | surroundings | wet sand met dry\n149 | surroundings | sunlight"
+  },
+  {
+   "key": "sand",
+   "variants": [
+    {
+     "surface": "sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w1312occ4"
+    },
+    {
+     "surface": "the sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w20occ18"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1312",
+     "occs": [
+      "w1312"
+     ],
+     "line": 10,
+     "text": "sand",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1312occ2",
+     "occs": [
+      "w1312occ2"
+     ],
+     "line": 18,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1312occ3",
+     "occs": [
+      "w1312occ3"
+     ],
+     "line": 34,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1312occ4",
+     "occs": [
+      "w1312occ4"
+     ],
+     "line": 102,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1312occ5",
+     "occs": [
+      "w1312occ5"
+     ],
+     "line": 149,
+     "text": "sand",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1312occ6",
+     "occs": [
+      "w1312occ6"
+     ],
+     "line": 149,
+     "text": "sand",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1312occ7",
+     "occs": [
+      "w1312occ7"
+     ],
+     "line": 166,
+     "text": "sand",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     149,
+     149
+    ],
+    [
+     166,
+     166
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "shelter",
+   "variants": [
+    {
+     "surface": "shelter",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w1734"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1734",
+     "occs": [
+      "w1734"
+     ],
+     "line": 14,
+     "text": "shelter",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1749",
+     "occs": [
+      "w1749"
+     ],
+     "line": 16,
+     "text": "Shelter",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "shelter",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "function",
+     "words": "establish shelter",
+     "occ": [
+      "w504",
+      "w1734"
+     ],
+     "ref": "book_of_genesis/first_contact#w504",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 16,
+     "kind": "figurative",
+     "words": "Shelter might seem threatening",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 708,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | no\n14 | function | establish shelter\n16 | figurative | Shelter might seem threatening"
+  },
+  {
+   "key": "earth coastline landing beach",
+   "variants": [
+    {
+     "surface": "Earth coastline landing beach",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Earth coastline landing beach",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "treeline boundary",
+   "variants": [
+    {
+     "surface": "treeline boundary",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "treeline boundary",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "treeline",
+   "variants": [
+    {
+     "surface": "the treeline",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "the treeline",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "dawn sky",
+   "variants": [
+    {
+     "surface": "the dawn sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w20occ42"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1674",
+     "occs": [
+      "w1674",
+      "w445"
+     ],
+     "line": 55,
+     "text": "dawn sky",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     55,
+     55
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the dawn sky",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    55
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 55,
+     "words": "dawn sky",
+     "ref": "book_of_genesis/first_contact#w1674",
+     "place": "the dawn sky",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 55,
+     "kind": "surroundings",
+     "words": "the dawn sky",
+     "occ": [
+      "w20occ42",
+      "w1674",
+      "w445"
+     ],
+     "ref": "book_of_genesis/first_contact#w20occ42",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 668,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n55 | surroundings | the dawn sky"
+  },
+  {
+   "key": "earth coastline shallows",
+   "variants": [
+    {
+     "surface": "Earth coastline shallows",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Earth coastline shallows",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "shallows",
+   "variants": [
+    {
+     "surface": "the shallows",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w20occ49"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1354",
+     "occs": [
+      "w1354"
+     ],
+     "line": 100,
+     "text": "shallows",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1354occ2",
+     "occs": [
+      "w1354occ2"
+     ],
+     "line": 110,
+     "text": "shallows",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1354occ3",
+     "occs": [
+      "w1354occ3"
+     ],
+     "line": 118,
+     "text": "shallows",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1354occ4",
+     "occs": [
+      "w1354occ4"
+     ],
+     "line": 124,
+     "text": "shallows",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1354occ5",
+     "occs": [
+      "w1354occ5"
+     ],
+     "line": 147,
+     "text": "shallows",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     100,
+     100
+    ],
+    [
+     110,
+     110
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     147,
+     147
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the shallows",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    100,
+    110,
+    118,
+    120,
+    124,
+    147
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 100,
+     "words": "ocean's surface",
+     "ref": "book_of_genesis/first_contact#w1255occ2",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 100,
+     "words": "already in motion",
+     "ref": "book_of_genesis/first_contact#w858occ2",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 100,
+     "words": "already flowing",
+     "ref": "book_of_genesis/first_contact#w858occ3",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 118,
+     "words": "liquid form",
+     "ref": "book_of_genesis/first_contact#w33",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 118,
+     "words": "currents",
+     "ref": "book_of_genesis/first_contact#w93occ2",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 118,
+     "words": "flows",
+     "ref": "book_of_genesis/first_contact#w358",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 120,
+     "words": "spinning in a slow vortex",
+     "ref": "book_of_genesis/first_contact#w1121",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 120,
+     "words": "caught sunlight",
+     "ref": "book_of_genesis/first_contact#w1652",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 120,
+     "words": "scattered it into rainbow fragments",
+     "ref": "book_of_genesis/first_contact#w783occ3",
+     "place": "the shallows",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 100,
+     "kind": "surroundings",
+     "words": "beneath ocean's surface",
+     "occ": [
+      "w341occ2",
+      "w1255occ2",
+      "p117occ4",
+      "w398occ2"
+     ],
+     "ref": "book_of_genesis/first_contact#w341occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 100,
+     "kind": "surroundings",
+     "words": "already in motion",
+     "occ": [
+      "w858occ2",
+      "w19occ11",
+      "w1861occ2"
+     ],
+     "ref": "book_of_genesis/first_contact#w858occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 100,
+     "kind": "surroundings",
+     "words": "already flowing",
+     "occ": [
+      "w858occ3",
+      "w94occ2"
+     ],
+     "ref": "book_of_genesis/first_contact#w858occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 118,
+     "kind": "surroundings",
+     "words": "liquid form",
+     "occ": [
+      "w33",
+      "w25occ3"
+     ],
+     "ref": "book_of_genesis/first_contact#w33",
+     "in_pass2": true
+    },
+    {
+     "line": 118,
+     "kind": "surroundings",
+     "words": "currents",
+     "occ": [
+      "w93occ2"
+     ],
+     "ref": "book_of_genesis/first_contact#w93occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 118,
+     "kind": "surroundings",
+     "words": "flows",
+     "occ": [
+      "w358"
+     ],
+     "ref": "book_of_genesis/first_contact#w358",
+     "in_pass2": true
+    },
+    {
+     "line": 120,
+     "kind": "surroundings",
+     "words": "spinning in a slow vortex",
+     "occ": [
+      "w1121",
+      "w19occ14",
+      "w27occ15",
+      "w473",
+      "w1942"
+     ],
+     "ref": "book_of_genesis/first_contact#w1121",
+     "in_pass2": true
+    },
+    {
+     "line": 120,
+     "kind": "surroundings",
+     "words": "caught sunlight",
+     "occ": [
+      "w1652",
+      "w1400"
+     ],
+     "ref": "book_of_genesis/first_contact#w1652",
+     "in_pass2": true
+    },
+    {
+     "line": 120,
+     "kind": "surroundings",
+     "words": "scattered it into rainbow fragments",
+     "occ": [
+      "w783occ3",
+      "w281occ7",
+      "w65occ10",
+      "w1949",
+      "w1950"
+     ],
+     "ref": "book_of_genesis/first_contact#w783occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.7,
+    "truncated": false,
+    "prompt_tokens": 1205,
+    "generated_tokens": 158,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n100 | surroundings | beneath ocean's surface\n100 | surroundings | already in motion\n100 | surroundings | already flowing\n118 | surroundings | liquid form\n118 | surroundings | currents\n118 | surroundings | flows\n120 | surroundings | spinning in a slow vortex\n120 | surroundings | caught sunlight\n120 | surroundings | scattered it into rainbow fragments"
+  },
+  {
+   "key": "ocean's surface",
+   "variants": [
+    {
+     "surface": "ocean's surface",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w1255occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1255occ2",
+     "occs": [
+      "w1255occ2",
+      "p117occ4",
+      "w398occ2"
+     ],
+     "line": 100,
+     "text": "ocean's surface",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "The water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w10occ12"
+    },
+    {
+     "surface": "the water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w20occ71"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 100,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w571occ2",
+     "occs": [
+      "w571occ2"
+     ],
+     "line": 104,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w571occ3",
+     "occs": [
+      "w571occ3"
+     ],
+     "line": 108,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w571occ4",
+     "occs": [
+      "w571occ4"
+     ],
+     "line": 116,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w571occ5",
+     "occs": [
+      "w571occ5"
+     ],
+     "line": 116,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w571occ6",
+     "occs": [
+      "w571occ6"
+     ],
+     "line": 120,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w571occ7",
+     "occs": [
+      "w571occ7"
+     ],
+     "line": 120,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w571occ8",
+     "occs": [
+      "w571occ8"
+     ],
+     "line": 122,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w571occ9",
+     "occs": [
+      "w571occ9"
+     ],
+     "line": 147,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w571occ10",
+     "occs": [
+      "w571occ10"
+     ],
+     "line": 149,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w571occ11",
+     "occs": [
+      "w571occ11"
+     ],
+     "line": 166,
+     "text": "water",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     100,
+     100
+    ],
+    [
+     102,
+     106
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     116,
+     116
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     147,
+     147
+    ],
+    [
+     149,
+     149
+    ],
+    [
+     166,
+     166
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "boundary",
+   "variants": [
+    {
+     "surface": "the boundary",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w20occ54"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1047",
+     "occs": [
+      "w1047"
+     ],
+     "line": 102,
+     "text": "boundary",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w1047occ2",
+     "occs": [
+      "w1047occ2"
+     ],
+     "line": 149,
+     "text": "boundary",
+     "pass1": "text match",
+     "usage": null
+    }
+   ],
+   "paragraphs": [
+    [
+     102,
+     102
+    ],
+    [
+     149,
+     149
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the boundary",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    102,
+    149
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 102,
+     "words": "sand",
+     "ref": "book_of_genesis/first_contact#w1312occ4",
+     "place": "the boundary",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "vegetation",
+     "ref": "book_of_genesis/first_contact#w433",
+     "place": "the boundary",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "massive body",
+     "ref": "book_of_genesis/first_contact#w420occ4",
+     "place": "the boundary",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "where sand met vegetation",
+     "ref": "book_of_genesis/first_contact#w29occ2",
+     "place": "the boundary",
+     "verdict": "yes"
+    },
+    {
+     "line": 102,
+     "words": "within forty feet",
+     "ref": "book_of_genesis/first_contact#w258occ2",
+     "place": "the boundary",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "where sand met vegetation",
+     "occ": [
+      "w29occ2",
+      "w1312occ4",
+      "w461",
+      "w433"
+     ],
+     "ref": "book_of_genesis/first_contact#w29occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 149,
+     "kind": "function",
+     "words": "shaping the boundary",
+     "occ": [
+      "w2002",
+      "w20occ91",
+      "w1047occ2"
+     ],
+     "ref": "book_of_genesis/first_contact#w2002",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 840,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\n102 | surroundings | where sand met vegetation\n149 | function | shaping the boundary"
+  },
+  {
+   "key": "vegetation",
+   "variants": [
+    {
+     "surface": "vegetation",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w433"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w433",
+     "occs": [
+      "w433"
+     ],
+     "line": 102,
+     "text": "vegetation",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     102,
+     102
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "water's edge",
+   "variants": [
+    {
+     "surface": "the water's edge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w20occ64"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w571occ4",
+     "occs": [
+      "w571occ4",
+      "p117occ6",
+      "w561"
+     ],
+     "line": 116,
+     "text": "water's edge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     116,
+     116
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the water's edge",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    116,
+    118
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 116,
+     "words": "the water's edge",
+     "ref": "book_of_genesis/first_contact#w20occ64",
+     "place": "the water's edge",
+     "verdict": "yes"
+    },
+    {
+     "line": 116,
+     "words": "Not close enough to touch the Giant's hand. But close enough that their vrill-manipulation might reach the same water.",
+     "ref": "book_of_genesis/first_contact#w1028occ4",
+     "place": "the water's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 118,
+     "words": "the shallows",
+     "ref": "book_of_genesis/first_contact#w20occ67",
+     "place": "the water's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 118,
+     "words": "the currents",
+     "ref": "book_of_genesis/first_contact#w20occ68",
+     "place": "the water's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 118,
+     "words": "the flows",
+     "ref": "book_of_genesis/first_contact#w20occ69",
+     "place": "the water's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 118,
+     "words": "the quantum potential within liquid form",
+     "ref": "book_of_genesis/first_contact#w20occ70",
+     "place": "the water's edge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 116,
+     "kind": "surroundings",
+     "words": "Not close enough to touch the Giant's hand. But close enough that their vrill-manipulation might reach the same water.",
+     "occ": [
+      "w1028occ4",
+      "w1937",
+      "w370",
+      "w71occ23",
+      "w597occ2",
+      "w20occ65",
+      "w1399occ6",
+      "p117occ7",
+      "w1919occ2",
+      "p7occ94",
+      "w285occ7",
+      "w1937occ2",
+      "w370occ2",
+      "w60occ18",
+      "w48occ16",
+      "w92occ3",
+      "p189occ17",
+      "w904occ2",
+      "w242occ3",
+      "w1938",
+      "w20occ66",
+      "w1018occ2",
+      "w571occ5",
+      "p7occ95"
+     ],
+     "ref": "book_of_genesis/first_contact#w1028occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 775,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n116 | surroundings | Not close enough to touch the Giant's hand. But close enough that their vrill-manipulation might reach the same water."
+  },
+  {
+   "key": "assembled community",
+   "variants": [
+    {
+     "surface": "the assembled community",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w20occ79"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1549occ3",
+     "occs": [
+      "w1549occ3",
+      "w1967"
+     ],
+     "line": 126,
+     "text": "assembled community",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the assembled community",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 126,
+     "kind": "surroundings",
+     "words": "the assembled community",
+     "occ": [
+      "w20occ79",
+      "w1549occ3",
+      "w1967"
+     ],
+     "ref": "book_of_genesis/first_contact#w20occ79",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 624,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n126 | surroundings | the assembled community"
+  },
+  {
+   "key": "earth coastline shallows and beach",
+   "variants": [
+    {
+     "surface": "Earth coastline shallows and beach",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Earth coastline shallows and beach",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "wet sand",
+   "variants": [
+    {
+     "surface": "wet sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w1152"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1152",
+     "occs": [
+      "w1152",
+      "w1312occ5"
+     ],
+     "line": 149,
+     "text": "wet sand",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     149,
+     149
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "dry",
+   "variants": [
+    {
+     "surface": "dry",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w2001"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w2001",
+     "occs": [
+      "w2001"
+     ],
+     "line": 149,
+     "text": "dry",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     149,
+     149
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nephoretti assembly",
+   "variants": [
+    {
+     "surface": "Nephoretti assembly",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/first_contact#w688occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w688occ8",
+     "occs": [
+      "w688occ8",
+      "w185"
+     ],
+     "line": 151,
+     "text": "Nephoretti assembly",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     151,
+     151
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Nephoretti assembly",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    151
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 151,
+     "kind": "surroundings",
+     "words": "watching from the Nephoretti assembly",
+     "occ": [
+      "w1453occ3",
+      "w63occ15",
+      "w20occ93",
+      "w688occ8",
+      "w185"
+     ],
+     "ref": "book_of_genesis/first_contact#w1453occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 626,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n151 | surroundings | watching from the Nephoretti assembly"
+  },
+  {
+   "key": "earth coastline beach and shallows",
+   "variants": [
+    {
+     "surface": "Earth coastline beach and shallows",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Earth coastline beach and shallows",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "nephoretti cluster",
+   "variants": [
+    {
+     "surface": "Nephoretti cluster",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/first_contact#w688occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w688occ10",
+     "occs": [
+      "w688occ10",
+      "w2013"
+     ],
+     "line": 166,
+     "text": "Nephoretti cluster",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     166,
+     166
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Nephoretti cluster",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    166
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 166,
+     "words": "at the edge of the Nephoretti cluster",
+     "ref": "book_of_genesis/first_contact#w220occ5",
+     "place": "Nephoretti cluster",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 166,
+     "kind": "surroundings",
+     "words": "Senareth stood at the edge of the Nephoretti cluster",
+     "occ": [
+      "w1097occ16",
+      "w464occ5",
+      "w220occ5",
+      "w20occ97",
+      "w561occ2",
+      "w38occ26",
+      "w20occ98",
+      "w688occ10",
+      "w2013"
+     ],
+     "ref": "book_of_genesis/first_contact#w1097occ16",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n166 | surroundings | Senareth stood at the edge of the Nephoretti cluster"
+  },
+  {
+   "key": "garden",
+   "variants": [
+    {
+     "surface": "Garden",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/first_contact#w1677"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w1677",
+     "occs": [
+      "w1677"
+     ],
+     "line": 170,
+     "text": "Garden",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Garden",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 170,
+     "words": "Five hundred years",
+     "ref": "book_of_genesis/first_contact#w2023",
+     "place": "Garden",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 170,
+     "kind": "former_state",
+     "words": "would need to reach its peak",
+     "occ": [
+      "w704occ3",
+      "w537occ4",
+      "w71occ30",
+      "w1938occ2",
+      "w265occ5",
+      "w2025"
+     ],
+     "ref": "book_of_genesis/first_contact#w704occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 648,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n170 | former_state | would need to reach its peak"
+  },
+  {
+   "key": "rome",
+   "variants": [
+    {
+     "surface": "Rome",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/first_contact#w2031"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/first_contact#w2031",
+     "occs": [
+      "w2031"
+     ],
+     "line": 174,
+     "text": "Rome",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/first_contact#w2031occ2",
+     "occs": [
+      "w2031occ2"
+     ],
+     "line": 176,
+     "text": "Rome",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     174,
+     174
+    ],
+    [
+     176,
+     176
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Rome",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    174,
+    176
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 174,
+     "words": "Rome wasn't built in a day",
+     "ref": "book_of_genesis/first_contact#w2031",
+     "place": "Rome",
+     "verdict": "no"
+    },
+    {
+     "line": 176,
+     "words": "Great works",
+     "ref": "book_of_genesis/first_contact#w2033",
+     "place": "Rome",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 174,
+     "kind": "other",
+     "words": "Rome wasn't built in a day",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 176,
+     "kind": "other",
+     "words": "Great works took time",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 733,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\nf1 | no\nf2 | no\n174 | other | Rome wasn't built in a day\n176 | other | Great works took time"
+  }
+ ],
+ "counts": {
+  "subjects": 27,
+  "read": 14,
+  "occurrences": 70,
+  "pass1_model": 34,
+  "pass1_text match": 26,
+  "pass1_missing": 10,
+  "usage": {
+   "place": 29,
+   "figurative": 5,
+   "adjective": 1,
+   "other": 0,
+   "unclear": 0,
+   "null": 35
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 11,
+   "no": 48,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 1,
+   "surroundings": 36,
+   "spatial": 0,
+   "former_state": 1,
+   "function": 2,
+   "guardian": 1,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 0
+  },
+  "missed_descriptions": 10,
+  "unverified": 3,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 6,
+  "model_seconds": 24.8
+ },
+ "seconds_this_run": 25.0
+}

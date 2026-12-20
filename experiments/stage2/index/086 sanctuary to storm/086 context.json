@@ -1,0 +1,7437 @@
+{
+ "chapter": "fragmented_beginning/sanctuary_to_storm",
+ "chapter_number": "086",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "49f1073819e8",
+  "descriptions_sha": "c44393d7208b"
+ },
+ "source": {
+  "path": "book_16_fragmented_beginning/086_sanctuary_to_storm.md",
+  "sha256": "4c21c2ff5fed1a60e65dd0bac4483ca7c17770070dc90b8f9a39792e6d928f59"
+ },
+ "subjects": [
+  {
+   "key": "kavurn's echo",
+   "variants": [
+    {
+     "surface": "Kavurn's Echo",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w18767"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w18767",
+     "occs": [
+      "w18767",
+      "p117",
+      "w9131"
+     ],
+     "line": 6,
+     "text": "Kavurn's Echo",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w18767occ2",
+     "occs": [
+      "w18767occ2",
+      "p117occ16",
+      "w9131occ2"
+     ],
+     "line": 46,
+     "text": "Kavurn's Echo",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w18767occ3",
+     "occs": [
+      "w18767occ3",
+      "p117occ25",
+      "w9131occ3"
+     ],
+     "line": 58,
+     "text": "Kavurn's Echo",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w18767occ4",
+     "occs": [
+      "w18767occ4",
+      "p117occ53",
+      "w9131occ4"
+     ],
+     "line": 208,
+     "text": "Kavurn's Echo",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     208,
+     208
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Kavurn's Echo",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    46,
+    58,
+    208
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "crystalline formations",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w36",
+     "place": "Kavurn's Echo",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "first light of dawn",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w70",
+     "place": "Kavurn's Echo",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "prismatic cascades",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2132",
+     "place": "Kavurn's Echo",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "sanctuary's entrance",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ2",
+     "place": "Kavurn's Echo",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "below them",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w416",
+     "place": "Kavurn's Echo",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "crystalline sails",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w36occ5",
+     "place": "Kavurn's Echo",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "landscape",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w782occ2",
+     "place": "Kavurn's Echo",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "crystalline formations surrounding Kavurn's Echo",
+     "occ": [
+      "w36",
+      "w1389",
+      "w2685",
+      "w18767",
+      "p117",
+      "w9131"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w36",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "sanctuary's entrance",
+     "occ": [
+      "w4884occ2",
+      "p117occ2",
+      "w3573"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "his sanctuary",
+     "occ": [
+      "w136occ21",
+      "w4884occ7"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w136occ21",
+     "in_pass2": false
+    },
+    {
+     "line": 58,
+     "kind": "spatial",
+     "words": "below them",
+     "occ": [
+      "w416",
+      "w147occ5"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w416",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "landscape",
+     "occ": [
+      "w782occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w782occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 208,
+     "kind": "surroundings",
+     "words": "their courtyard",
+     "occ": [
+      "w48occ26",
+      "w11996occ5"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w48occ26",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 1092,
+    "generated_tokens": 108,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\nf7 | no\n6 | surroundings | crystalline formations surrounding Kavurn's Echo\n6 | surroundings | sanctuary's entrance\n46 | surroundings | his sanctuary\n58 | spatial | below them\n58 | surroundings | landscape\n208 | surroundings | their courtyard"
+  },
+  {
+   "key": "sanctuary",
+   "variants": [
+    {
+     "surface": "the sanctuary",
+     "types": [
+      "region",
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ3"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884",
+     "occs": [
+      "w4884"
+     ],
+     "line": 2,
+     "text": "sanctuary",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6173",
+     "occs": [
+      "w6173"
+     ],
+     "line": 4,
+     "text": "Sanctuary",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ2",
+     "occs": [
+      "w4884occ2"
+     ],
+     "line": 6,
+     "text": "sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ3",
+     "occs": [
+      "w4884occ3"
+     ],
+     "line": 16,
+     "text": "sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ4",
+     "occs": [
+      "w4884occ4"
+     ],
+     "line": 18,
+     "text": "sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ5",
+     "occs": [
+      "w4884occ5"
+     ],
+     "line": 26,
+     "text": "sanctuary",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ6",
+     "occs": [
+      "w4884occ6"
+     ],
+     "line": 28,
+     "text": "sanctuary",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ7",
+     "occs": [
+      "w4884occ7"
+     ],
+     "line": 46,
+     "text": "sanctuary",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ8",
+     "occs": [
+      "w4884occ8"
+     ],
+     "line": 48,
+     "text": "sanctuary",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ9",
+     "occs": [
+      "w4884occ9"
+     ],
+     "line": 60,
+     "text": "sanctuary",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ10",
+     "occs": [
+      "w4884occ10"
+     ],
+     "line": 122,
+     "text": "sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ11",
+     "occs": [
+      "w4884occ11"
+     ],
+     "line": 212,
+     "text": "sanctuary",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ12",
+     "occs": [
+      "w4884occ12"
+     ],
+     "line": 312,
+     "text": "sanctuary",
+     "pass1": "missing",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     6
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     212,
+     212
+    ],
+    [
+     310,
+     312
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the sanctuary",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    4,
+    6,
+    16,
+    18,
+    26,
+    28,
+    46,
+    48,
+    60,
+    122,
+    212,
+    310,
+    312
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "crystalline formations surrounding Kavurn's Echo",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w36",
+     "place": "the sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "first light of dawn",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w70",
+     "place": "the sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "prismatic cascades",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2132",
+     "place": "the sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "sanctuary's entrance",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ2",
+     "place": "the sanctuary",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "Since their arrival at the sanctuary",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w304",
+     "place": "the sanctuary",
+     "verdict": "yes"
+    },
+    {
+     "line": 122,
+     "words": "during her time in the sanctuary",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w533",
+     "place": "the sanctuary",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "crystalline formations surrounding Kavurn's Echo",
+     "occ": [
+      "w36",
+      "w1389",
+      "w2685",
+      "w18767",
+      "p117",
+      "w9131"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w36",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "first light of dawn",
+     "occ": [
+      "w70",
+      "w1136",
+      "w38",
+      "w1674"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w70",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "prismatic cascades",
+     "occ": [
+      "w2132",
+      "w5481"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2132",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "appearance",
+     "words": "sanctuary's entrance",
+     "occ": [
+      "w4884occ2",
+      "p117occ2",
+      "w3573"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "chamber",
+     "occ": [
+      "w2662occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2662occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "Crimson Blood carrier",
+     "occ": [
+      "w2984",
+      "w7258",
+      "w13975"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2984",
+     "in_pass2": false
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "Mikas",
+     "occ": [
+      "w14874"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w14874",
+     "in_pass2": false
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "dragon mail fragments",
+     "occ": [
+      "w9129",
+      "w19027",
+      "w1950"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w9129",
+     "in_pass2": false
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "cosmic pull",
+     "occ": [
+      "w58occ2",
+      "w1857"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w58occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "research materials",
+     "occ": [
+      "w6302",
+      "w3174"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6302",
+     "in_pass2": false
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "waterproof satchel",
+     "occ": [
+      "w19028",
+      "w14170"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19028",
+     "in_pass2": false
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "scholar",
+     "occ": [
+      "w12528"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w12528",
+     "in_pass2": false
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "Giant tribes",
+     "occ": [
+      "w1399",
+      "w4393"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1399",
+     "in_pass2": false
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "Nephilim ritual",
+     "occ": [
+      "w3771",
+      "w4089"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w3771",
+     "in_pass2": false
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "traditions",
+     "occ": [
+      "w3601"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w3601",
+     "in_pass2": false
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "requirements",
+     "occ": [
+      "w3164"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w3164",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "wall",
+     "occ": [
+      "w1709occ3"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1709occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "guardian",
+     "occ": [
+      "w9114"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w9114",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "guarded",
+     "occ": [
+      "w9156"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w9156",
+     "in_pass2": false
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "Earth Giant settlement",
+     "occ": [
+      "w116occ2",
+      "w1399occ2",
+      "w10750"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "ground",
+     "occ": [
+      "w196"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w196",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "Kavurn's Echo",
+     "occ": [
+      "w18767occ2",
+      "p117occ16",
+      "w9131occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w18767occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "hermit",
+     "occ": [
+      "w19043"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19043",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "vril energy",
+     "occ": [
+      "w18942",
+      "w375occ3"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w18942",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "artifact",
+     "occ": [
+      "w9256"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w9256",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "early days",
+     "occ": [
+      "w2642",
+      "w2003occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2642",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "trusted traders",
+     "occ": [
+      "w4361",
+      "w7731"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4361",
+     "in_pass2": false
+    },
+    {
+     "line": 60,
+     "kind": "surroundings",
+     "words": "bow",
+     "occ": [
+      "w10624"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10624",
+     "in_pass2": false
+    },
+    {
+     "line": 60,
+     "kind": "surroundings",
+     "words": "Void Spire resonance key",
+     "occ": [
+      "w5570occ5",
+      "w11128occ4",
+      "w496occ9",
+      "w2604occ3"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5570occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 60,
+     "kind": "surroundings",
+     "words": "greater network",
+     "occ": [
+      "w2201",
+      "w2800occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2201",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "surroundings",
+     "words": "Rongtai's shadows",
+     "occ": [
+      "w17130occ7",
+      "p117occ35",
+      "w2068"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w17130occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "surroundings",
+     "words": "shadow-light magic",
+     "occ": [
+      "w799occ3",
+      "p189occ9",
+      "w1136occ6",
+      "w288occ4"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w799occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "surroundings",
+     "words": "darkness",
+     "occ": [
+      "w1694occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1694occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "surroundings",
+     "words": "illumination",
+     "occ": [
+      "w5909occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5909occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 212,
+     "kind": "surroundings",
+     "words": "sanctuary",
+     "occ": [
+      "w4884occ11"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ11",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 8.9,
+    "truncated": false,
+    "prompt_tokens": 1807,
+    "generated_tokens": 396,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | other\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | other\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | yes\nf6 | yes\n6 | surroundings | crystalline formations surrounding Kavurn's Echo\n6 | surroundings | first light of dawn\n6 | surroundings | prismatic cascades\n6 | appearance | sanctuary's entrance\n16 | surroundings | chamber\n16 | surroundings | Crimson Blood carrier\n16 | surroundings | Mikas\n16 | surroundings | dragon mail fragments\n16 | surroundings | cosmic pull\n18 | surroundings | research materials\n18 | surroundings | waterproof satchel\n18 | surroundings | scholar\n18 | surroundings | Giant tribes\n18 | surroundings | Nephilim ritual\n18 | surroundings | traditions\n18 | surroundings | requirements\n26 | surroundings | wall\n26 | surroundings | guardian\n26 | surroundings | guarded\n28 | surroundings | Earth Giant settlement\n28 | surroundings | ground\n46 | surroundings | Kavurn's Echo\n46 | surroundings | hermit\n48 | surroundings | vril energy\n48 | surroundings | artifact\n48 | surroundings | early days\n48 | surroundings | trusted traders\n60 | surroundings | bow\n60 | surroundings | Void Spire resonance key\n60 | surroundings | greater network\n122 | surroundings | Rongtai's shadows\n122 | surroundings | shadow-light magic\n122 | surroundings | darkness\n122 | surroundings | illumination\n212 | surroundings | sanctuary"
+  },
+  {
+   "key": "sun's core",
+   "variants": [
+    {
+     "surface": "the Sun's core",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ9"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w13764",
+     "occs": [
+      "w13764",
+      "p117occ3",
+      "w104"
+     ],
+     "line": 8,
+     "text": "Sun's core",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Sun's core",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 8,
+     "kind": "figurative",
+     "words": "like the crushing depths of the Sun's core",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 661,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n8 | figurative | like the crushing depths of the Sun's core"
+  },
+  {
+   "key": "resonance chamber",
+   "variants": [
+    {
+     "surface": "The resonance chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w496",
+     "occs": [
+      "w496",
+      "w2662"
+     ],
+     "line": 10,
+     "text": "resonance chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The resonance chamber",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 634,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | The resonance chamber"
+  },
+  {
+   "key": "shadow-light magic",
+   "variants": [
+    {
+     "surface": "shadow-light magic",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w799occ6"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w799",
+     "occs": [
+      "w799",
+      "p189occ2",
+      "w1136occ2",
+      "w288"
+     ],
+     "line": 12,
+     "text": "shadow-light magic",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w799occ2",
+     "occs": [
+      "w799occ2",
+      "p189occ5",
+      "w1136occ4",
+      "w288occ2"
+     ],
+     "line": 62,
+     "text": "shadow-light magic",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w799occ3",
+     "occs": [
+      "w799occ3",
+      "p189occ9",
+      "w1136occ6",
+      "w288occ4"
+     ],
+     "line": 122,
+     "text": "shadow-light magic",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w799occ4",
+     "occs": [
+      "w799occ4",
+      "p189occ38",
+      "w1136occ12",
+      "w288occ14"
+     ],
+     "line": 228,
+     "text": "shadow-light magic",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w799occ6",
+     "occs": [
+      "w799occ6",
+      "p189occ44",
+      "w1136occ13",
+      "w288occ15"
+     ],
+     "line": 306,
+     "text": "shadow-light magic",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     228,
+     228
+    ],
+    [
+     306,
+     306
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "tidecallers",
+   "variants": [
+    {
+     "surface": "The Tidecallers",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ44"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2692",
+     "occs": [
+      "w2692"
+     ],
+     "line": 20,
+     "text": "Tidecallers",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2692occ2",
+     "occs": [
+      "w2692occ2"
+     ],
+     "line": 76,
+     "text": "Tidecallers",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2692occ3",
+     "occs": [
+      "w2692occ3"
+     ],
+     "line": 88,
+     "text": "Tidecallers",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2692occ4",
+     "occs": [
+      "w2692occ4"
+     ],
+     "line": 100,
+     "text": "Tidecallers",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Tidecallers",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    76,
+    88,
+    100
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "A figure of flowing water appeared",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w233occ2",
+     "place": "The Tidecallers",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "its form constantly shifting",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w265occ6",
+     "place": "The Tidecallers",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "The Tidecallers offer the Breath of the Deep",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ44",
+     "place": "The Tidecallers",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1059,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | place\no4 | figurative\nf1 | no\nf2 | no\nf3 | yes"
+  },
+  {
+   "key": "highland giants",
+   "variants": [
+    {
+     "surface": "The Highland Giants",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ45"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023",
+     "occs": [
+      "w4023",
+      "w1378"
+     ],
+     "line": 20,
+     "text": "Highland Giants",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023occ3",
+     "occs": [
+      "w4023occ3",
+      "w1378occ5"
+     ],
+     "line": 56,
+     "text": "Highland Giants",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023occ4",
+     "occs": [
+      "w4023occ4",
+      "w1378occ6"
+     ],
+     "line": 76,
+     "text": "Highland Giants",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023occ5",
+     "occs": [
+      "w4023occ5",
+      "w1378occ8"
+     ],
+     "line": 90,
+     "text": "Highland Giants",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023occ6",
+     "occs": [
+      "w4023occ6",
+      "w1378occ12"
+     ],
+     "line": 100,
+     "text": "Highland Giants",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023occ7",
+     "occs": [
+      "w4023occ7",
+      "w1378occ14"
+     ],
+     "line": 214,
+     "text": "Highland Giants",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023occ8",
+     "occs": [
+      "w4023occ8",
+      "w1378occ16"
+     ],
+     "line": 232,
+     "text": "Highland Giants",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023occ9",
+     "occs": [
+      "w4023occ9",
+      "w1378occ17"
+     ],
+     "line": 236,
+     "text": "Highland Giants",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023occ10",
+     "occs": [
+      "w4023occ10",
+      "w1378occ18"
+     ],
+     "line": 238,
+     "text": "Highland Giants",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     214,
+     214
+    ],
+    [
+     232,
+     232
+    ],
+    [
+     236,
+     236
+    ],
+    [
+     238,
+     238
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Highland Giants",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    56,
+    76,
+    90,
+    100,
+    214,
+    232,
+    236,
+    238
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 90,
+     "words": "swirling winds and barely contained storms",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6856",
+     "place": "The Highland Giants",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 90,
+     "kind": "appearance",
+     "words": "composed of swirling winds and barely contained storms",
+     "occ": [
+      "w469",
+      "w38occ42",
+      "w6856",
+      "w5557occ2",
+      "w24occ30",
+      "w1249occ3",
+      "w2655",
+      "w5761"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w469",
+     "in_pass2": true
+    },
+    {
+     "line": 90,
+     "kind": "function",
+     "words": "communication and unity",
+     "occ": [
+      "w996",
+      "w24occ29",
+      "w2431"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w996",
+     "in_pass2": false
+    },
+    {
+     "line": 90,
+     "kind": "rule",
+     "words": "distance means nothing to those who master the currents of air and thought",
+     "occ": [
+      "w1516occ3",
+      "w842occ4",
+      "w574occ2",
+      "w71occ33",
+      "w407occ2",
+      "w81occ5",
+      "w154",
+      "w20occ101",
+      "w93occ2",
+      "w38occ43",
+      "w1245occ4",
+      "w24occ31",
+      "w23"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1516occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 236,
+     "kind": "rule",
+     "words": "see all who can't naturally fly as bound to the earth's limitations",
+     "occ": [
+      "w1118occ6",
+      "w148occ11",
+      "w81occ9",
+      "w641occ2",
+      "p2088occ3",
+      "w2906",
+      "w9632",
+      "w52occ26",
+      "w2650",
+      "w71occ78",
+      "w20occ222",
+      "w1717occ2",
+      "p117occ58",
+      "w6003"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1118occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 238,
+     "kind": "rule",
+     "words": "remember the old agreements",
+     "occ": [
+      "w819occ2",
+      "w20occ225",
+      "w2286occ3",
+      "w17762"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w819occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 238,
+     "kind": "rule",
+     "words": "choose isolation over involvement",
+     "occ": [
+      "w916",
+      "w4161occ3",
+      "w490occ8",
+      "w10586"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w916",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 1515,
+    "generated_tokens": 135,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\nf1 | no\n90 | appearance | composed of swirling winds and barely contained storms\n90 | function | communication and unity\n90 | rule | distance means nothing to those who master the currents of air and thought\n236 | rule | see all who can't naturally fly as bound to the earth's limitations\n238 | rule | remember the old agreements\n238 | rule | choose isolation over involvement"
+  },
+  {
+   "key": "forest giants",
+   "variants": [
+    {
+     "surface": "The Forest Giants",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ46"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2444",
+     "occs": [
+      "w2444",
+      "w1378occ2"
+     ],
+     "line": 20,
+     "text": "Forest Giants",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2444occ2",
+     "occs": [
+      "w2444occ2",
+      "w1378occ9"
+     ],
+     "line": 92,
+     "text": "Forest Giants",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2444occ3",
+     "occs": [
+      "w2444occ3",
+      "w1378occ13"
+     ],
+     "line": 100,
+     "text": "Forest Giants",
+     "pass1": "missing",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Forest Giants",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    92,
+    100
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 92,
+     "words": "figure of intertwined roots and branches",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6896occ4",
+     "place": "The Forest Giants",
+     "verdict": "yes"
+    },
+    {
+     "line": 92,
+     "words": "pulsing with verdant energy",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2803",
+     "place": "The Forest Giants",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 20,
+     "kind": "other",
+     "words": "The Forest Giants... well, they have their own tests.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 92,
+     "kind": "place",
+     "words": "The Forest Giants guard the Veins of Green—growth and renewal.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 100,
+     "kind": "other",
+     "words": "Convinced the Highland Giants that the Forest Giants would chain the winds with their roots.",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 923,
+    "generated_tokens": 88,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | place\no3 | other\nf1 | yes\nf2 | yes\n20 | other | The Forest Giants... well, they have their own tests.\n92 | place | The Forest Giants guard the Veins of Green—growth and renewal.\n100 | other | Convinced the Highland Giants that the Forest Giants would chain the winds with their roots."
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w116occ9"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 22,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 28,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 32,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 36,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 42,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ5",
+     "occs": [
+      "w116occ5"
+     ],
+     "line": 42,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ6",
+     "occs": [
+      "w116occ6"
+     ],
+     "line": 58,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ7",
+     "occs": [
+      "w116occ7"
+     ],
+     "line": 86,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ8",
+     "occs": [
+      "w116occ8"
+     ],
+     "line": 100,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 236,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ9",
+     "occs": [
+      "w116occ9"
+     ],
+     "line": 294,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     236,
+     236
+    ],
+    [
+     294,
+     294
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22,
+    28,
+    32,
+    36,
+    42,
+    58,
+    86,
+    100,
+    236,
+    294
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [
+    "f"
+   ],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 60.6,
+    "truncated": true,
+    "prompt_tokens": 1690,
+    "generated_tokens": 3000,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | figurative\no5 | place\no6 | adjective\no7 | place\no8 | figurative\no9 | figurative\no10 | figurative\no11 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\nf19 | no\nf20 | no\nf21 | no\nf22 | no\nf23 | no\nf24 | no\nf25 | no\nf26 | no\nf27 | no\nf28 | no\nf29 | no\nf30 | no\nf31 | no\nf32 | no\nf33 | no\nf34 | no\nf35 | no\nf36 | no\nf37 | no\nf38 | no\nf39 | no\nf40 | no\nf41 | no\nf42 | no\nf43 | no\nf44 | no\nf45 | no\nf46 | no\nf47 | no\nf48 | no\nf49 | no\nf50 | no\nf51 | no\nf52 | no\nf53 | no\nf54 | no\nf55 | no\nf56 | no\nf57 | no\nf58 | no\nf59 | no\nf60 | no\nf61 | no\nf62 | no\nf63 | no\nf64 | no\nf65 | no\nf66 | no\nf67 | no\nf68 | no\nf69 | no\nf70 | no\nf71 | no\nf72 | no\nf73 | no\nf74 | no\nf75 | no\nf76 | no\nf77 | no\nf78 | no\nf79 | no\nf80 | no\nf81 | no\nf82 | no\nf83 | no\nf84 | no\nf85 | no\nf86 | no\nf87 | no\nf88 | no\nf89 | no\nf90 | no\nf91 | no\nf92 | no\nf93 | no\nf94 | no\nf95 | no\nf96 | no\nf97 | no\nf98 | no\nf99 | no\nf100 | no\nf101 | no\nf102 | no\nf103 | no\nf104 | no\nf105 | no\nf106 | no\nf107 | no\nf108 | no\nf109 | no\nf110 | no\nf111 | no\nf112 | no\nf113 | no\nf114 | no\nf115 | no\nf116 | no\nf117 | no\nf118 | no\nf119 | no\nf120 | no\nf121 | no\nf122 | no\nf123 | no\nf124 | no\nf125 | no\nf126 | no\nf127 | no\nf128 | no\nf129 | no\nf130 | no\nf131 | no\nf132 | no\nf133 | no\nf134 | no\nf135 | no\nf136 | no\nf137 | no\nf138 | no\nf139 | no\nf140 | no\nf141 | no\nf142 | no\nf143 | no\nf144 | no\nf145 | no\nf146 | no\nf147 | no\nf148 | no\nf149 | no\nf150 | no\nf151 | no\nf152 | no\nf153 | no\nf154 | no\nf155 | no\nf156 | no\nf157 | no\nf158 | no\nf159 | no\nf160 | no\nf161 | no\nf162 | no\nf163 | no\nf164 | no\nf165 | no\nf166 | no\nf167 | no\nf168 | no\nf169 | no\nf170 | no\nf171 | no\nf172 | no\nf173 | no\nf174 | no\nf175 | no\nf176 | no\nf177 | no\nf178 | no\nf179 | no\nf180 | no\nf181 | no\nf182 | no\nf183 | no\nf184 | no\nf185 | no\nf186 | no\nf187 | no\nf188 | no\nf189 | no\nf190 | no\nf191 | no\nf192 | no\nf193 | no\nf194 | no\nf195 | no\nf196 | no\nf197 | no\nf198 | no\nf199 | no\nf200 | no\nf201 | no\nf202 | no\nf203 | no\nf204 | no\nf205 | no\nf206 | no\nf207 | no\nf208 | no\nf209 | no\nf210 | no\nf211 | no\nf212 | no\nf213 | no\nf214 | no\nf215 | no\nf216 | no\nf217 | no\nf218 | no\nf219 | no\nf220 | no\nf221 | no\nf222 | no\nf223 | no\nf224 | no\nf225 | no\nf226 | no\nf227 | no\nf228 | no\nf229 | no\nf230 | no\nf231 | no\nf232 | no\nf233 | no\nf234 | no\nf235 | no\nf236 | no\nf237 | no\nf238 | no\nf239 | no\nf240 | no\nf241 | no\nf242 | no\nf243 | no\nf244 | no\nf245 | no\nf246 | no\nf247 | no\nf248 | no\nf249 | no\nf250 | no\nf251 | no\nf252 | no\nf253 | no\nf254 | no\nf255 | no\nf256 | no\nf257 | no\nf258 | no\nf259 | no\nf260 | no\nf261 | no\nf262 | no\nf263 | no\nf264 | no\nf265 | no\nf266 | no\nf267 | no\nf268 | no\nf269 | no\nf270 | no\nf271 | no\nf272 | no\nf273 | no\nf274 | no\nf275 | no\nf276 | no\nf277 | no\nf278 | no\nf279 | no\nf280 | no\nf281 | no\nf282 | no\nf283 | no\nf284 | no\nf285 | no\nf286 | no\nf287 | no\nf288 | no\nf289 | no\nf290 | no\nf291 | no\nf292 | no\nf293 | no\nf294 | no\nf295 | no\nf296 | no\nf297 | no\nf298 | no\nf299 | no\nf300 | no\nf301 | no\nf302 | no\nf303 | no\nf304 | no\nf305 | no\nf306 | no\nf307 | no\nf308 | no\nf309 | no\nf310 | no\nf311 | no\nf312 | no\nf313 | no\nf314 | no\nf315 | no\nf316 | no\nf317 | no\nf318 | no\nf319 | no\nf320 | no\nf321 | no\nf322 | no\nf323 | no\nf324 | no\nf325 | no\nf326 | no\nf327 | no\nf328 | no\nf329 | no\nf330 | no\nf331 | no\nf332 | no\nf333 | no\nf334 | no\nf335 | no\nf336 | no\nf337 | no\nf338 | no\nf339 | no\nf340 | no\nf341 | no\nf342 | no\nf343 | no\nf344 | no\nf345 | no\nf346 | no\nf347 | no\nf348 | no\nf349 | no\nf350 | no\nf351 | no\nf352 | no\nf353 | no\nf354 | no\nf355 | no\nf356 | no\nf357 | no\nf358 | no\nf359 | no\nf360 | no\nf361 | no\nf362 | no\nf363 | no\nf364 | no\nf365 | no\nf366 | no\nf367 | no\nf368 | no\nf369 | no\nf370 | no\nf371 | no\nf372 | no\nf373 | no\nf374 | no\nf375 | no\nf376 | no\nf377 | no\nf378 | no\nf379 | no\nf380 | no\nf381 | no\nf382 | no\nf383 | no\nf384 | no\nf385 | no\nf386 | no\nf387 | no\nf388 | no\nf389 | no\nf390 | no\nf391 | no\nf392 | no\nf393 | no\nf394 | no\nf395 | no\nf396 | no\nf397 | no\nf398 | no\nf399 | no\nf400 | no\nf401 | no\nf402 | no\nf403 | no\nf404 | no\nf405 | no\nf406 | no\nf407 | no\nf408 | no\nf409 | no\nf410 | no\nf411 | no\nf412 | no\nf413 | no\nf414 | no\nf415 | no\nf416 | no\nf417 | no\nf418 | no\nf419 | no\nf420 | no\nf421 | no\nf422 | no\nf423 | no\nf424 | no\nf425 | no\nf426 | no\nf427 | no\nf428 | no\nf429 | no\nf430 | no\nf431 | no\nf432 | no\nf433 | no\nf434 | no\nf435 | no\nf"
+  },
+  {
+   "key": "earth giant settlement",
+   "variants": [
+    {
+     "surface": "The Earth Giant settlement",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ17"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ2",
+     "occs": [
+      "w116occ2",
+      "w1399occ2",
+      "w10750"
+     ],
+     "line": 28,
+     "text": "Earth Giant settlement",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Earth Giant settlement",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "The Earth Giant settlement",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ17",
+     "place": "The Earth Giant settlement",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "sanctuary",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4884occ6",
+     "place": "The Earth Giant settlement",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "ground",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w196",
+     "place": "The Earth Giant settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "canopy",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w12120",
+     "place": "The Earth Giant settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "tree line",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1371",
+     "place": "The Earth Giant settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "moss",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2150",
+     "place": "The Earth Giant settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "lichen",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w17540",
+     "place": "The Earth Giant settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "small saplings",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1634",
+     "place": "The Earth Giant settlement",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "former_state",
+     "words": "had been their sanctuary",
+     "occ": [
+      "w98occ6",
+      "w244occ3",
+      "w48occ6",
+      "w4884occ6"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w98occ6",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 793,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n28 | former_state | had been their sanctuary"
+  },
+  {
+   "key": "canopy",
+   "variants": [
+    {
+     "surface": "the canopy",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ43"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w12120",
+     "occs": [
+      "w12120"
+     ],
+     "line": 30,
+     "text": "canopy",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the canopy",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 30,
+     "words": "Birds erupted from the canopy in great clouds",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w17657",
+     "place": "the canopy",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "the tree line",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ44",
+     "place": "the canopy",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "Birds erupted from the canopy in great clouds",
+     "occ": [
+      "w17657",
+      "w3694",
+      "w63occ5",
+      "w20occ43",
+      "w12120",
+      "w19occ10",
+      "w261",
+      "w1144"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w17657",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 693,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n30 | surroundings | Birds erupted from the canopy in great clouds"
+  },
+  {
+   "key": "tree line",
+   "variants": [
+    {
+     "surface": "the tree line",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ44"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1371",
+     "occs": [
+      "w1371",
+      "w1372"
+     ],
+     "line": 30,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the tree line",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 30,
+     "words": "canopy",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w12120",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "tree line",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1371",
+     "place": "the tree line",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "moss and lichen growing across his stone-like skin",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2150",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "small saplings sprouting from the crevices of his joints",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1634",
+     "place": "the tree line",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "Birds erupted from the canopy",
+     "occ": [
+      "w17657",
+      "w3694",
+      "w63occ5",
+      "w20occ43",
+      "w12120"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w17657",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "smaller creatures scurried to safety",
+     "occ": [
+      "w1430",
+      "w1436",
+      "w19033",
+      "w71occ16",
+      "w1065"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1430",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "moss and lichen growing across his stone-like skin",
+     "occ": [
+      "w2150",
+      "w24occ11",
+      "w17540",
+      "w1032occ2",
+      "w84occ2",
+      "w136occ14",
+      "w340",
+      "p189occ3",
+      "w32occ4",
+      "w1045occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2150",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "small saplings sprouting from the crevices of his joints",
+     "occ": [
+      "w1634",
+      "w17011",
+      "w2153",
+      "w63occ7",
+      "w20occ46",
+      "w2151",
+      "w38occ16",
+      "w136occ15",
+      "w1320"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1634",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 30,
+     "kind": "place",
+     "words": "emerged from the tree line",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 729,
+    "generated_tokens": 95,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\n30 | surroundings | birds erupted from the canopy\n30 | surroundings | smaller creatures scurried to safety\n30 | place | emerged from the tree line\n30 | appearance | moss and lichen growing across his stone-like skin\n30 | surroundings | small saplings sprouting from the crevices of his joints"
+  },
+  {
+   "key": "void spire",
+   "variants": [
+    {
+     "surface": "The Void Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ36"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5570",
+     "occs": [
+      "w5570",
+      "w11128"
+     ],
+     "line": 10,
+     "text": "Void Spire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5570occ3",
+     "occs": [
+      "w5570occ3",
+      "w11128occ2"
+     ],
+     "line": 22,
+     "text": "Void Spire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5570occ4",
+     "occs": [
+      "w5570occ4",
+      "w11128occ3"
+     ],
+     "line": 32,
+     "text": "Void Spire",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5570occ5",
+     "occs": [
+      "w5570occ5",
+      "w11128occ4"
+     ],
+     "line": 60,
+     "text": "Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5570occ6",
+     "occs": [
+      "w5570occ6",
+      "w11128occ5"
+     ],
+     "line": 130,
+     "text": "Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5570occ7",
+     "occs": [
+      "w5570occ7",
+      "w11128occ6"
+     ],
+     "line": 140,
+     "text": "Void Spire",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     140,
+     140
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Void Spire",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    22,
+    32,
+    60,
+    130,
+    140
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 130,
+     "words": "crystallized solar energy",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w471",
+     "place": "The Void Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 130,
+     "words": "absorb light only to radiate it back in different spectrums",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5220",
+     "place": "The Void Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 140,
+     "words": "The Void Spire resonance",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ62",
+     "place": "The Void Spire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 10,
+     "kind": "place",
+     "words": "the true Void Spire resonance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 22,
+     "kind": "place",
+     "words": "the true Void Spire resonance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 32,
+     "kind": "figurative",
+     "words": "The Void Spire resonance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 60,
+     "kind": "place",
+     "words": "The Void Spire resonance key",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 130,
+     "kind": "place",
+     "words": "The Void Spire resonance key",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 140,
+     "kind": "figurative",
+     "words": "The Void Spire resonance",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 1257,
+    "generated_tokens": 121,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | place\no5 | place\no6 | figurative\nf1 | no\nf2 | no\nf3 | yes\n10 | place | the true Void Spire resonance\n22 | place | the true Void Spire resonance\n32 | figurative | The Void Spire resonance\n60 | place | The Void Spire resonance key\n130 | place | The Void Spire resonance key\n140 | figurative | The Void Spire resonance"
+  },
+  {
+   "key": "earth giants",
+   "variants": [
+    {
+     "surface": "The Earth Giants",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ42"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ3",
+     "occs": [
+      "w116occ3",
+      "w1378occ3"
+     ],
+     "line": 36,
+     "text": "Earth Giants",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ4",
+     "occs": [
+      "w116occ4",
+      "w1378occ4"
+     ],
+     "line": 42,
+     "text": "Earth Giants",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ7",
+     "occs": [
+      "w116occ7",
+      "w1378occ7"
+     ],
+     "line": 86,
+     "text": "Earth Giants",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w116occ8",
+     "occs": [
+      "w116occ8",
+      "w1378occ11"
+     ],
+     "line": 100,
+     "text": "Earth Giants",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     36,
+     36
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Earth Giants",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    36,
+    42,
+    86,
+    100
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 1062,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place"
+  },
+  {
+   "key": "harbor",
+   "variants": [
+    {
+     "surface": "the harbor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ56"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w18720",
+     "occs": [
+      "w18720"
+     ],
+     "line": 42,
+     "text": "harbor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the harbor",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42,
+    44
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "the harbor",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ56",
+     "place": "the harbor",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "The windship awaiting them",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ25",
+     "place": "the harbor",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "Its hull",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1403",
+     "place": "the harbor",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "carved from a single enormous tree",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w443",
+     "place": "the harbor",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "treated with Earth Giant methods",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w3428",
+     "place": "the harbor",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "the wood",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ59",
+     "place": "the harbor",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "Crystalline sails",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6114",
+     "place": "the harbor",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "their surface inscribed with navigation runes",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w48occ12",
+     "place": "the harbor",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "The ship's captain",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ26",
+     "place": "the harbor",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "the gangplank",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ60",
+     "place": "the harbor",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "harsh elements of sky travel",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6145",
+     "place": "the harbor",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "the Earth Giants maintained for trade with the smaller races",
+     "occ": [
+      "w20occ57",
+      "w116occ4",
+      "w1378occ4",
+      "w47",
+      "w324occ5",
+      "w5391",
+      "w88occ9",
+      "w20occ58",
+      "w1430occ2",
+      "w19039"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ57",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 883,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n42 | surroundings | the Earth Giants maintained for trade with the smaller races"
+  },
+  {
+   "key": "windship",
+   "variants": [
+    {
+     "surface": "The windship",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ25"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19040",
+     "occs": [
+      "w19040"
+     ],
+     "line": 42,
+     "text": "windship",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19040occ2",
+     "occs": [
+      "w19040occ2"
+     ],
+     "line": 58,
+     "text": "windship",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19040occ3",
+     "occs": [
+      "w19040occ3"
+     ],
+     "line": 120,
+     "text": "windship",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19040occ4",
+     "occs": [
+      "w19040occ4"
+     ],
+     "line": 134,
+     "text": "windship",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19040occ5",
+     "occs": [
+      "w19040occ5"
+     ],
+     "line": 138,
+     "text": "windship",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19040occ6",
+     "occs": [
+      "w19040occ6"
+     ],
+     "line": 262,
+     "text": "windship",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     134,
+     134
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     262,
+     262
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The windship",
+     "status": "described",
+     "facts": 12
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42,
+    58,
+    120,
+    134,
+    138,
+    262
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "The windship awaiting them was a marvel of hybrid engineering—human ingenuity merged with Giant craftsmanship",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ25",
+     "place": "The windship",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "Its hull was carved from a single enormous tree",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1403",
+     "place": "The windship",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "Crystalline sails",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6114",
+     "place": "The windship",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "navigation runes",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5680",
+     "place": "The windship",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "harbor the Earth Giants maintained for trade with the smaller races",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w18720",
+     "place": "The windship",
+     "verdict": "no"
+    },
+    {
+     "line": 120,
+     "words": "The windship began its descent",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ53",
+     "place": "The windship",
+     "verdict": "yes"
+    },
+    {
+     "line": 120,
+     "words": "crosswinds",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19077",
+     "place": "The windship",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "The windship banked sharply",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ58",
+     "place": "The windship",
+     "verdict": "yes"
+    },
+    {
+     "line": 134,
+     "words": "magical artillery fire erupted from below",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w374occ3",
+     "place": "The windship",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "A bolt of sickly green energy",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w233occ4",
+     "place": "The windship",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "smoke and chaos",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w7928occ3",
+     "place": "The windship",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "clouds",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1144occ2",
+     "place": "The windship",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "appearance",
+     "words": "a marvel of hybrid engineering—human ingenuity merged with Giant craftsmanship",
+     "occ": [
+      "w27occ22",
+      "w14680",
+      "w38occ19",
+      "w5838",
+      "w2716",
+      "p9occ9",
+      "w5447occ4",
+      "w17953",
+      "w850",
+      "w88occ10",
+      "w1399occ7",
+      "w8928"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w27occ22",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "appearance",
+     "words": "Its hull was carved from a single enormous tree",
+     "occ": [
+      "w1403",
+      "w3818",
+      "w69occ11",
+      "w443",
+      "w63occ9",
+      "w27occ23",
+      "w1201",
+      "w823",
+      "w1371occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1403",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "appearance",
+     "words": "Crystalline sails",
+     "occ": [
+      "w6114",
+      "w14559"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6114",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "appearance",
+     "words": "navigation runes",
+     "occ": [
+      "w5680",
+      "w7461"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5680",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "harbor the Earth Giants maintained for trade with the smaller races",
+     "occ": [
+      "w18720",
+      "w20occ57",
+      "w116occ4",
+      "w1378occ4",
+      "w47",
+      "w324occ5",
+      "w5391",
+      "w88occ9",
+      "w20occ58",
+      "w1430occ2",
+      "w19039"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w18720",
+     "in_pass2": true
+    },
+    {
+     "line": 120,
+     "kind": "function",
+     "words": "catch crosswinds",
+     "occ": [
+      "w7729",
+      "w19077"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w7729",
+     "in_pass2": true
+    },
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "smoke and chaos",
+     "occ": [
+      "w7928occ3",
+      "w24occ41",
+      "w67"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w7928occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "clouds",
+     "occ": [
+      "w1144occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1144occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 138,
+     "kind": "appearance",
+     "words": "The crystalline sails shattered",
+     "occ": [
+      "w10occ60",
+      "w36occ7",
+      "w14559occ4",
+      "w307"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ60",
+     "in_pass2": false
+    },
+    {
+     "line": 138,
+     "kind": "surroundings",
+     "words": "battle",
+     "occ": [
+      "w5483"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5483",
+     "in_pass2": false
+    },
+    {
+     "line": 262,
+     "kind": "former_state",
+     "words": "somewhat damaged",
+     "occ": [
+      "w10620",
+      "w4366occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10620",
+     "in_pass2": false
+    },
+    {
+     "line": 262,
+     "kind": "surroundings",
+     "words": "wreckage in the courtyard",
+     "occ": [
+      "w2529occ2",
+      "w19occ50",
+      "w20occ237",
+      "w11996occ7"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2529occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.3,
+    "truncated": false,
+    "prompt_tokens": 1338,
+    "generated_tokens": 233,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | yes\nf7 | no\nf8 | yes\nf9 | no\nf10 | no\nf11 | no\nf12 | no\n42 | appearance | a marvel of hybrid engineering—human ingenuity merged with Giant craftsmanship\n42 | appearance | Its hull was carved from a single enormous tree\n42 | appearance | Crystalline sails\n42 | appearance | navigation runes\n42 | surroundings | harbor the Earth Giants maintained for trade with the smaller races\n120 | function | catch crosswinds\n134 | surroundings | smoke and chaos\n134 | surroundings | clouds\n138 | appearance | The crystalline sails shattered\n138 | surroundings | battle\n262 | former_state | somewhat damaged\n262 | surroundings | wreckage in the courtyard"
+  },
+  {
+   "key": "its hull",
+   "variants": [
+    {
+     "surface": "Its hull",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w1403"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1403",
+     "occs": [
+      "w1403",
+      "w3818"
+     ],
+     "line": 42,
+     "text": "Its hull",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystalline sails",
+   "variants": [
+    {
+     "surface": "Crystalline sails",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w6114"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6114",
+     "occs": [
+      "w6114",
+      "w14559"
+     ],
+     "line": 42,
+     "text": "Crystalline sails",
+     "pass1": "model"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w36occ5",
+     "occs": [
+      "w36occ5",
+      "w14559occ2"
+     ],
+     "line": 58,
+     "text": "crystalline sails",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w36occ6",
+     "occs": [
+      "w36occ6",
+      "w14559occ3"
+     ],
+     "line": 120,
+     "text": "crystalline sails",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w36occ7",
+     "occs": [
+      "w36occ7",
+      "w14559occ4"
+     ],
+     "line": 138,
+     "text": "crystalline sails",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     138,
+     138
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "his sanctuary",
+   "variants": [
+    {
+     "surface": "his sanctuary",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w136occ21"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w136occ21",
+     "occs": [
+      "w136occ21",
+      "w4884occ7"
+     ],
+     "line": 46,
+     "text": "his sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w136occ22",
+     "occs": [
+      "w136occ22",
+      "w4884occ8"
+     ],
+     "line": 48,
+     "text": "his sanctuary",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w136occ25",
+     "occs": [
+      "w136occ25",
+      "w4884occ9"
+     ],
+     "line": 60,
+     "text": "his sanctuary",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     60,
+     60
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "his sanctuary",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    48,
+    60
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 48,
+     "words": "his sanctuary",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w136occ22",
+     "place": "his sanctuary",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "from the early days of his sanctuary",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w63occ10",
+     "place": "his sanctuary",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "The hermit of Kavurn's Echo",
+     "occ": [
+      "w10occ27",
+      "w19043",
+      "w38occ25",
+      "w18767occ2",
+      "p117occ16",
+      "w9131occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ27",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "function",
+     "words": "an artifact from the early days of his sanctuary",
+     "occ": [
+      "w1138occ5",
+      "w9256",
+      "w63occ10",
+      "w20occ67",
+      "w2642",
+      "w2003occ2",
+      "w38occ27",
+      "w136occ22",
+      "w4884occ8"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1138occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 60,
+     "kind": "appearance",
+     "words": "watching his sanctuary disappear",
+     "occ": [
+      "w1453",
+      "w136occ25",
+      "w4884occ9",
+      "w1713"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1453",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 906,
+    "generated_tokens": 65,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\nf1 | yes\nf2 | yes\n46 | surroundings | the hermit of Kavurn's Echo\n48 | function | an artifact from the early days of his sanctuary\n60 | appearance | watching his sanctuary disappear"
+  },
+  {
+   "key": "ironwater",
+   "variants": [
+    {
+     "surface": "Ironwater",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w19048occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19048",
+     "occs": [
+      "w19048"
+     ],
+     "line": 52,
+     "text": "Ironwater",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19048occ2",
+     "occs": [
+      "w19048occ2"
+     ],
+     "line": 106,
+     "text": "Ironwater",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19048occ3",
+     "occs": [
+      "w19048occ3"
+     ],
+     "line": 108,
+     "text": "Ironwater",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     108,
+     108
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironwater",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52,
+    106,
+    108
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 108,
+     "words": "on the horizon",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w605occ4",
+     "place": "Ironwater",
+     "verdict": "yes"
+    },
+    {
+     "line": 108,
+     "words": "city of Ironwater",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2632",
+     "place": "Ironwater",
+     "verdict": "yes"
+    },
+    {
+     "line": 108,
+     "words": "dark columns rose from several districts",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1698occ2",
+     "place": "Ironwater",
+     "verdict": "no"
+    },
+    {
+     "line": 108,
+     "words": "flashes of light",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10610",
+     "place": "Ironwater",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 878,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no"
+  },
+  {
+   "key": "ironspire",
+   "variants": [
+    {
+     "surface": "Ironspire",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w2635"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2635",
+     "occs": [
+      "w2635"
+     ],
+     "line": 52,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2635occ2",
+     "occs": [
+      "w2635occ2"
+     ],
+     "line": 54,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2635occ3",
+     "occs": [
+      "w2635occ3"
+     ],
+     "line": 300,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     300,
+     300
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52,
+    54,
+    300
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 849,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | other\no3 | place\nf1 | no"
+  },
+  {
+   "key": "guild",
+   "variants": [
+    {
+     "surface": "The Guild",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ101"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135",
+     "occs": [
+      "w16135"
+     ],
+     "line": 52,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ2",
+     "occs": [
+      "w16135occ2"
+     ],
+     "line": 56,
+     "text": "Guild",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ3",
+     "occs": [
+      "w16135occ3"
+     ],
+     "line": 112,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ4",
+     "occs": [
+      "w16135occ4"
+     ],
+     "line": 118,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ5",
+     "occs": [
+      "w16135occ5"
+     ],
+     "line": 140,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ6",
+     "occs": [
+      "w16135occ6"
+     ],
+     "line": 158,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ7",
+     "occs": [
+      "w16135occ7"
+     ],
+     "line": 226,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ8",
+     "occs": [
+      "w16135occ8"
+     ],
+     "line": 230,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ9",
+     "occs": [
+      "w16135occ9"
+     ],
+     "line": 240,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ10",
+     "occs": [
+      "w16135occ10"
+     ],
+     "line": 264,
+     "text": "Guild",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ11",
+     "occs": [
+      "w16135occ11"
+     ],
+     "line": 286,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ12",
+     "occs": [
+      "w16135occ12"
+     ],
+     "line": 296,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ13",
+     "occs": [
+      "w16135occ13"
+     ],
+     "line": 300,
+     "text": "Guild",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     112,
+     112
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     226,
+     226
+    ],
+    [
+     230,
+     230
+    ],
+    [
+     240,
+     240
+    ],
+    [
+     264,
+     264
+    ],
+    [
+     286,
+     286
+    ],
+    [
+     296,
+     296
+    ],
+    [
+     300,
+     300
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Guild",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52,
+    56,
+    112,
+    118,
+    140,
+    158,
+    226,
+    230,
+    240,
+    264,
+    286,
+    296,
+    300
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [
+    "f"
+   ],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 60.6,
+    "truncated": true,
+    "prompt_tokens": 1661,
+    "generated_tokens": 3000,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\nf19 | no\nf20 | no\nf21 | no\nf22 | no\nf23 | no\nf24 | no\nf25 | no\nf26 | no\nf27 | no\nf28 | no\nf29 | no\nf30 | no\nf31 | no\nf32 | no\nf33 | no\nf34 | no\nf35 | no\nf36 | no\nf37 | no\nf38 | no\nf39 | no\nf40 | no\nf41 | no\nf42 | no\nf43 | no\nf44 | no\nf45 | no\nf46 | no\nf47 | no\nf48 | no\nf49 | no\nf50 | no\nf51 | no\nf52 | no\nf53 | no\nf54 | no\nf55 | no\nf56 | no\nf57 | no\nf58 | no\nf59 | no\nf60 | no\nf61 | no\nf62 | no\nf63 | no\nf64 | no\nf65 | no\nf66 | no\nf67 | no\nf68 | no\nf69 | no\nf70 | no\nf71 | no\nf72 | no\nf73 | no\nf74 | no\nf75 | no\nf76 | no\nf77 | no\nf78 | no\nf79 | no\nf80 | no\nf81 | no\nf82 | no\nf83 | no\nf84 | no\nf85 | no\nf86 | no\nf87 | no\nf88 | no\nf89 | no\nf90 | no\nf91 | no\nf92 | no\nf93 | no\nf94 | no\nf95 | no\nf96 | no\nf97 | no\nf98 | no\nf99 | no\nf100 | no\nf101 | no\nf102 | no\nf103 | no\nf104 | no\nf105 | no\nf106 | no\nf107 | no\nf108 | no\nf109 | no\nf110 | no\nf111 | no\nf112 | no\nf113 | no\nf114 | no\nf115 | no\nf116 | no\nf117 | no\nf118 | no\nf119 | no\nf120 | no\nf121 | no\nf122 | no\nf123 | no\nf124 | no\nf125 | no\nf126 | no\nf127 | no\nf128 | no\nf129 | no\nf130 | no\nf131 | no\nf132 | no\nf133 | no\nf134 | no\nf135 | no\nf136 | no\nf137 | no\nf138 | no\nf139 | no\nf140 | no\nf141 | no\nf142 | no\nf143 | no\nf144 | no\nf145 | no\nf146 | no\nf147 | no\nf148 | no\nf149 | no\nf150 | no\nf151 | no\nf152 | no\nf153 | no\nf154 | no\nf155 | no\nf156 | no\nf157 | no\nf158 | no\nf159 | no\nf160 | no\nf161 | no\nf162 | no\nf163 | no\nf164 | no\nf165 | no\nf166 | no\nf167 | no\nf168 | no\nf169 | no\nf170 | no\nf171 | no\nf172 | no\nf173 | no\nf174 | no\nf175 | no\nf176 | no\nf177 | no\nf178 | no\nf179 | no\nf180 | no\nf181 | no\nf182 | no\nf183 | no\nf184 | no\nf185 | no\nf186 | no\nf187 | no\nf188 | no\nf189 | no\nf190 | no\nf191 | no\nf192 | no\nf193 | no\nf194 | no\nf195 | no\nf196 | no\nf197 | no\nf198 | no\nf199 | no\nf200 | no\nf201 | no\nf202 | no\nf203 | no\nf204 | no\nf205 | no\nf206 | no\nf207 | no\nf208 | no\nf209 | no\nf210 | no\nf211 | no\nf212 | no\nf213 | no\nf214 | no\nf215 | no\nf216 | no\nf217 | no\nf218 | no\nf219 | no\nf220 | no\nf221 | no\nf222 | no\nf223 | no\nf224 | no\nf225 | no\nf226 | no\nf227 | no\nf228 | no\nf229 | no\nf230 | no\nf231 | no\nf232 | no\nf233 | no\nf234 | no\nf235 | no\nf236 | no\nf237 | no\nf238 | no\nf239 | no\nf240 | no\nf241 | no\nf242 | no\nf243 | no\nf244 | no\nf245 | no\nf246 | no\nf247 | no\nf248 | no\nf249 | no\nf250 | no\nf251 | no\nf252 | no\nf253 | no\nf254 | no\nf255 | no\nf256 | no\nf257 | no\nf258 | no\nf259 | no\nf260 | no\nf261 | no\nf262 | no\nf263 | no\nf264 | no\nf265 | no\nf266 | no\nf267 | no\nf268 | no\nf269 | no\nf270 | no\nf271 | no\nf272 | no\nf273 | no\nf274 | no\nf275 | no\nf276 | no\nf277 | no\nf278 | no\nf279 | no\nf280 | no\nf281 | no\nf282 | no\nf283 | no\nf284 | no\nf285 | no\nf286 | no\nf287 | no\nf288 | no\nf289 | no\nf290 | no\nf291 | no\nf292 | no\nf293 | no\nf294 | no\nf295 | no\nf296 | no\nf297 | no\nf298 | no\nf299 | no\nf300 | no\nf301 | no\nf302 | no\nf303 | no\nf304 | no\nf305 | no\nf306 | no\nf307 | no\nf308 | no\nf309 | no\nf310 | no\nf311 | no\nf312 | no\nf313 | no\nf314 | no\nf315 | no\nf316 | no\nf317 | no\nf318 | no\nf319 | no\nf320 | no\nf321 | no\nf322 | no\nf323 | no\nf324 | no\nf325 | no\nf326 | no\nf327 | no\nf328 | no\nf329 | no\nf330 | no\nf331 | no\nf332 | no\nf333 | no\nf334 | no\nf335 | no\nf336 | no\nf337 | no\nf338 | no\nf339 | no\nf340 | no\nf341 | no\nf342 | no\nf343 | no\nf344 | no\nf345 | no\nf346 | no\nf347 | no\nf348 | no\nf349 | no\nf350 | no\nf351 | no\nf352 | no\nf353 | no\nf354 | no\nf355 | no\nf356 | no\nf357 | no\nf358 | no\nf359 | no\nf360 | no\nf361 | no\nf362 | no\nf363 | no\nf364 | no\nf365 | no\nf366 | no\nf367 | no\nf368 | no\nf369 | no\nf370 | no\nf371 | no\nf372 | no\nf373 | no\nf374 | no\nf375 | no\nf376 | no\nf377 | no\nf378 | no\nf379 | no\nf380 | no\nf381 | no\nf382 | no\nf383 | no\nf384 | no\nf385 | no\nf386 | no\nf387 | no\nf388 | no\nf389 | no\nf390 | no\nf391 | no\nf392 | no\nf393 | no\nf394 | no\nf395 | no\nf396 | no\nf397 | no\nf398 | no\nf399 | no\nf400 | no\nf401 | no\nf402 | no\nf403 | no\nf404 | no\nf405 | no\nf406 | no\nf407 | no\nf408 | no\nf409 | no\nf410 | no\nf411 | no\nf412 | no\nf413 | no\nf414 | no\nf415 | no\nf416 | no\nf417 | no\nf418 | no\nf419 | no\nf420 | no\nf421 | no\nf422 | no\nf423 | no\nf424 | no\nf425 | no\nf426 | no\nf427 | no\nf428 | no\nf429 | no\nf430 | no\nf431 | no\nf432 | no\nf433 | no\nf434 | no\nf"
+  },
+  {
+   "key": "rail",
+   "variants": [
+    {
+     "surface": "the rail",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ80"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19053",
+     "occs": [
+      "w19053"
+     ],
+     "line": 62,
+     "text": "rail",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the rail",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 62,
+     "words": "the rail",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ80",
+     "place": "the rail",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "The wind whipped her dark hair around her face",
+     "occ": [
+      "w10occ37",
+      "w579occ4",
+      "w12620",
+      "w109occ7",
+      "w1698",
+      "w10811",
+      "w267occ3",
+      "w109occ8",
+      "w625occ3"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ37",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 638,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n62 | surroundings | The wind whipped her dark hair around her face"
+  },
+  {
+   "key": "ship's small library",
+   "variants": [
+    {
+     "surface": "the ship's small library",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ85"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w7448occ3",
+     "occs": [
+      "w7448occ3",
+      "p117occ28",
+      "w1634occ3",
+      "w262"
+     ],
+     "line": 72,
+     "text": "ship's small library",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ship's small library",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    72
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "the ship's small library",
+     "occ": [
+      "w20occ85",
+      "w7448occ3",
+      "p117occ28",
+      "w1634occ3",
+      "w262"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ85",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 627,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n72 | surroundings | the ship's small library"
+  },
+  {
+   "key": "table",
+   "variants": [
+    {
+     "surface": "a table",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w27occ32"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10197",
+     "occs": [
+      "w10197"
+     ],
+     "line": 74,
+     "text": "table",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     74,
+     74
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a table",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    74
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 74,
+     "words": "covered in scrolls and books",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w3180",
+     "place": "a table",
+     "verdict": "yes"
+    },
+    {
+     "line": 74,
+     "words": "some clearly ancient, others more recent transcriptions",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w544occ2",
+     "place": "a table",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 74,
+     "kind": "surroundings",
+     "words": "covered in scrolls and books",
+     "occ": [
+      "w3180",
+      "w19occ20",
+      "w15227",
+      "w24occ25",
+      "w8899"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w3180",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 644,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n74 | surroundings | covered in scrolls and books"
+  },
+  {
+   "key": "highland giants' wind-speech",
+   "variants": [
+    {
+     "surface": "The Highland Giants' wind-speech",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ40"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023occ4",
+     "occs": [
+      "w4023occ4",
+      "w1378occ6",
+      "p763",
+      "w579occ5",
+      "p176occ2",
+      "w3866occ2"
+     ],
+     "line": 76,
+     "text": "Highland Giants' wind-speech",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "tidecallers' deep-tongue",
+   "variants": [
+    {
+     "surface": "the Tidecallers' deep-tongue",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ87"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2692occ2",
+     "occs": [
+      "w2692occ2",
+      "p763occ2",
+      "w494occ3",
+      "p176occ3",
+      "w6956"
+     ],
+     "line": 76,
+     "text": "Tidecallers' deep-tongue",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "deck",
+   "variants": [
+    {
+     "surface": "deck",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10953"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10953",
+     "occs": [
+      "w10953"
+     ],
+     "line": 84,
+     "text": "deck",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     84,
+     84
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "deck",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    84
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 84,
+     "words": "deck",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10953",
+     "place": "deck",
+     "verdict": "yes"
+    },
+    {
+     "line": 84,
+     "words": "morning progressed into afternoon",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1671occ3",
+     "place": "deck",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 84,
+     "kind": "surroundings",
+     "words": "As the morning progressed into afternoon",
+     "occ": [
+      "w764occ4",
+      "w20occ95",
+      "w1671occ3",
+      "w6488",
+      "w65occ6",
+      "w1738"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w764occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 636,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n84 | surroundings | As the morning progressed into afternoon"
+  },
+  {
+   "key": "foundation",
+   "variants": [
+    {
+     "surface": "the Foundation",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ97"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2805",
+     "occs": [
+      "w2805"
+     ],
+     "line": 86,
+     "text": "Foundation",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     86,
+     86
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Foundation",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    86
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 86,
+     "words": "The Earth Giants provide the Foundation",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ42",
+     "place": "the Foundation",
+     "verdict": "yes"
+    },
+    {
+     "line": 86,
+     "words": "earthen figure",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4857",
+     "place": "the Foundation",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "deep brown energy",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w494occ4",
+     "place": "the Foundation",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "stability and permanence",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2646",
+     "place": "the Foundation",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "Without it, any working would collapse under its own weight",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5856",
+     "place": "the Foundation",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 86,
+     "kind": "function",
+     "words": "provide the Foundation—stability and permanence",
+     "occ": [
+      "w727occ2",
+      "w20occ97",
+      "w2805",
+      "p740occ4",
+      "w2646",
+      "w24occ27",
+      "w6839"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w727occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 711,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n86 | function | provide the Foundation—stability and permanence"
+  },
+  {
+   "key": "breath of the deep",
+   "variants": [
+    {
+     "surface": "the Breath of the Deep",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ98"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6874",
+     "occs": [
+      "w6874",
+      "w38occ39",
+      "w20occ99",
+      "w4156"
+     ],
+     "line": 88,
+     "text": "Breath of the Deep",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Breath of the Deep",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "figure of flowing water",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6896occ2",
+     "place": "the Breath of the Deep",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "form constantly shifting",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w25occ4",
+     "place": "the Breath of the Deep",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "flowing water",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w94",
+     "place": "the Breath of the Deep",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 88,
+     "kind": "other",
+     "words": "life force and adaptation",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 661,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n88 | other | life force and adaptation"
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w571occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 88,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w571occ2",
+     "occs": [
+      "w571occ2"
+     ],
+     "line": 308,
+     "text": "water",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ],
+    [
+     308,
+     308
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "voice of air",
+   "variants": [
+    {
+     "surface": "the Voice of Air",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ100"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w8690",
+     "occs": [
+      "w8690",
+      "w38occ41",
+      "w6845"
+     ],
+     "line": 90,
+     "text": "Voice of Air",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     90,
+     90
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Voice of Air",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    90
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 90,
+     "words": "swirling winds",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6856",
+     "place": "the Voice of Air",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "barely contained storms",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1249occ3",
+     "place": "the Voice of Air",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 90,
+     "kind": "appearance",
+     "words": "composed of swirling winds and barely contained storms",
+     "occ": [
+      "w469",
+      "w38occ42",
+      "w6856",
+      "w5557occ2",
+      "w24occ30",
+      "w1249occ3",
+      "w2655",
+      "w5761"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w469",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n90 | appearance | composed of swirling winds and barely contained storms"
+  },
+  {
+   "key": "veins of green",
+   "variants": [
+    {
+     "surface": "the Veins of Green",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ102"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19064",
+     "occs": [
+      "w19064",
+      "w38occ44",
+      "w2149"
+     ],
+     "line": 92,
+     "text": "Veins of Green",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     92,
+     92
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Veins of Green",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    92
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 92,
+     "words": "intertwined roots and branches",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w12311occ2",
+     "place": "the Veins of Green",
+     "verdict": "no"
+    },
+    {
+     "line": 92,
+     "words": "verdant energy",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w13655",
+     "place": "the Veins of Green",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 92,
+     "kind": "guardian",
+     "words": "The Forest Giants guard the Veins of Green",
+     "occ": [
+      "w10occ46",
+      "w2444occ2",
+      "w1378occ9",
+      "w3614occ2",
+      "w20occ102",
+      "w19064",
+      "w38occ44",
+      "w2149"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10occ46",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 654,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n92 | guardian | The Forest Giants guard the Veins of Green"
+  },
+  {
+   "key": "volcanic giants",
+   "variants": [
+    {
+     "surface": "the Volcanic Giants",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ103"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w223",
+     "occs": [
+      "w223",
+      "w1378occ10"
+     ],
+     "line": 94,
+     "text": "Volcanic Giants",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     94,
+     94
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Volcanic Giants",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    94
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 94,
+     "words": "blazed with inner fire",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w7083",
+     "place": "the Volcanic Giants",
+     "verdict": "yes"
+    },
+    {
+     "line": 94,
+     "words": "form suggesting barely contained explosive force",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w25occ5",
+     "place": "the Volcanic Giants",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 94,
+     "kind": "function",
+     "words": "keep the Heart of Flame",
+     "occ": [
+      "w4026",
+      "w20occ104",
+      "w11917",
+      "w38occ46",
+      "w5263"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4026",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n94 | function | keep the Heart of Flame"
+  },
+  {
+   "key": "heart of flame",
+   "variants": [
+    {
+     "surface": "the Heart of Flame",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ104"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w11917",
+     "occs": [
+      "w11917",
+      "w38occ46",
+      "w5263"
+     ],
+     "line": 94,
+     "text": "Heart of Flame",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     94,
+     94
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Heart of Flame",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    94
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 94,
+     "words": "blazed with inner fire",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w7083",
+     "place": "the Heart of Flame",
+     "verdict": "no"
+    },
+    {
+     "line": 94,
+     "words": "barely contained explosive force",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1249occ4",
+     "place": "the Heart of Flame",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 94,
+     "kind": "function",
+     "words": "the Volcanic Giants keep the Heart of Flame",
+     "occ": [
+      "w20occ103",
+      "w223",
+      "w1378occ10",
+      "w4026",
+      "w20occ104",
+      "w11917",
+      "w38occ46",
+      "w5263"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ103",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 654,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n94 | function | the Volcanic Giants keep the Heart of Flame"
+  },
+  {
+   "key": "city of ironwater",
+   "variants": [
+    {
+     "surface": "the city of Ironwater",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ119"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2632",
+     "occs": [
+      "w2632",
+      "w38occ51",
+      "w19048occ3"
+     ],
+     "line": 108,
+     "text": "city of Ironwater",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     108,
+     108
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the city of Ironwater",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    108
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 108,
+     "words": "dark columns rose from several districts",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1698occ2",
+     "place": "the city of Ironwater",
+     "verdict": "no"
+    },
+    {
+     "line": 108,
+     "words": "flashes of light",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10610",
+     "place": "the city of Ironwater",
+     "verdict": "no"
+    },
+    {
+     "line": 108,
+     "words": "on the horizon",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w605occ4",
+     "place": "the city of Ironwater",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 108,
+     "kind": "surroundings",
+     "words": "dark columns rose from several districts",
+     "occ": [
+      "w1698occ2",
+      "w14325",
+      "w422occ2",
+      "w63occ16",
+      "w1265",
+      "w17971"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1698occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 108,
+     "kind": "surroundings",
+     "words": "flashes of light",
+     "occ": [
+      "w10610",
+      "w38occ54",
+      "w1136occ5"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10610",
+     "in_pass2": true
+    },
+    {
+     "line": 108,
+     "kind": "spatial",
+     "words": "on the horizon",
+     "occ": [
+      "w605occ4",
+      "w20occ120",
+      "w1613"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w605occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 683,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\n108 | surroundings | dark columns rose from several districts\n108 | surroundings | flashes of light\n108 | spatial | on the horizon"
+  },
+  {
+   "key": "sun",
+   "variants": [
+    {
+     "surface": "the Sun",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ131"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w13764",
+     "occs": [
+      "w13764"
+     ],
+     "line": 8,
+     "text": "Sun",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w13764occ2",
+     "occs": [
+      "w13764occ2"
+     ],
+     "line": 130,
+     "text": "Sun",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w13764occ3",
+     "occs": [
+      "w13764occ3"
+     ],
+     "line": 148,
+     "text": "Sun",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w13764occ4",
+     "occs": [
+      "w13764occ4"
+     ],
+     "line": 238,
+     "text": "Sun",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     148,
+     148
+    ],
+    [
+     238,
+     238
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Sun",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    130,
+    132,
+    148,
+    238
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 130,
+     "words": "crystallized solar energy",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w471",
+     "place": "the Sun",
+     "verdict": "no"
+    },
+    {
+     "line": 130,
+     "words": "scorch marks",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10147",
+     "place": "the Sun",
+     "verdict": "no"
+    },
+    {
+     "line": 130,
+     "words": "absorb light",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5220",
+     "place": "the Sun",
+     "verdict": "no"
+    },
+    {
+     "line": 130,
+     "words": "radiate it back in different spectrums",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w6918",
+     "place": "the Sun",
+     "verdict": "no"
+    },
+    {
+     "line": 132,
+     "words": "heat waves rising",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w536",
+     "place": "the Sun",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 8,
+     "kind": "other",
+     "words": "the crushing depths of the Sun's core",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 130,
+     "kind": "other",
+     "words": "crystallized solar energy",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 130,
+     "kind": "other",
+     "words": "scorch marks from his time within the Sun",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 130,
+     "kind": "other",
+     "words": "absorb light",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 130,
+     "kind": "other",
+     "words": "radiate it back in different spectrums",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 132,
+     "kind": "other",
+     "words": "heat waves rising",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 148,
+     "kind": "other",
+     "words": "Solar energy erupted from his form",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 148,
+     "kind": "other",
+     "words": "raw stellar fusion contained within a mortal frame",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 238,
+     "kind": "other",
+     "words": "My time in the Sun taught me much about navigating three-dimensional space",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.9,
+    "truncated": false,
+    "prompt_tokens": 1114,
+    "generated_tokens": 172,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\no4 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n8 | other | the crushing depths of the Sun's core\n130 | other | crystallized solar energy\n130 | other | scorch marks from his time within the Sun\n130 | other | absorb light\n130 | other | radiate it back in different spectrums\n132 | other | heat waves rising\n148 | other | Solar energy erupted from his form\n148 | other | raw stellar fusion contained within a mortal frame\n238 | other | My time in the Sun taught me much about navigating three-dimensional space"
+  },
+  {
+   "key": "clouds",
+   "variants": [
+    {
+     "surface": "the clouds",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ134"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1144",
+     "occs": [
+      "w1144"
+     ],
+     "line": 30,
+     "text": "clouds",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1144occ2",
+     "occs": [
+      "w1144occ2"
+     ],
+     "line": 134,
+     "text": "clouds",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ],
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the clouds",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30,
+    134
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 134,
+     "words": "dissipate in the clouds",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4914",
+     "place": "the clouds",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 30,
+     "kind": "place",
+     "words": "great clouds",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 134,
+     "kind": "place",
+     "words": "the clouds",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 792,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n30 | place | great clouds\n134 | place | the clouds"
+  },
+  {
+   "key": "guild's courtyard",
+   "variants": [
+    {
+     "surface": "the Guild's courtyard",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ138"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ5",
+     "occs": [
+      "w16135occ5",
+      "p117occ38",
+      "w11996"
+     ],
+     "line": 140,
+     "text": "Guild's courtyard",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     140,
+     140
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Guild's courtyard",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    140,
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 140,
+     "words": "the Guild's courtyard",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ138",
+     "place": "the Guild's courtyard",
+     "verdict": "yes"
+    },
+    {
+     "line": 142,
+     "words": "ancient stones",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w821occ7",
+     "place": "the Guild's courtyard",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "magical burn marks",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w374occ4",
+     "place": "the Guild's courtyard",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "ancient stones",
+     "occ": [
+      "w821occ7",
+      "w1886"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w821occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "magical burn marks",
+     "occ": [
+      "w374occ4",
+      "w3247occ2",
+      "w6902occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w374occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 140,
+     "kind": "place",
+     "words": "the Guild's courtyard",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 755,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n140 | place | the Guild's courtyard\n142 | surroundings | ancient stones\n142 | surroundings | magical burn marks"
+  },
+  {
+   "key": "wreckage",
+   "variants": [
+    {
+     "surface": "the wreckage",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ236"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2529",
+     "occs": [
+      "w2529"
+     ],
+     "line": 142,
+     "text": "wreckage",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2529occ2",
+     "occs": [
+      "w2529occ2"
+     ],
+     "line": 262,
+     "text": "wreckage",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ],
+    [
+     262,
+     262
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the wreckage",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    142,
+    262
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 262,
+     "words": "the wreckage",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ236",
+     "place": "the wreckage",
+     "verdict": "yes"
+    },
+    {
+     "line": 262,
+     "words": "in the courtyard",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19occ50",
+     "place": "the wreckage",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "the middle of the battle",
+     "occ": [
+      "w20occ140",
+      "w5189",
+      "w38occ61",
+      "w20occ141",
+      "w5483occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ140",
+     "in_pass2": false
+    },
+    {
+     "line": 262,
+     "kind": "surroundings",
+     "words": "in the courtyard",
+     "occ": [
+      "w19occ50",
+      "w20occ237",
+      "w11996occ7"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19occ50",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 739,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n142 | surroundings | the middle of the battle\n262 | surroundings | in the courtyard"
+  },
+  {
+   "key": "courtyard",
+   "variants": [
+    {
+     "surface": "The courtyard",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ63"
+    },
+    {
+     "surface": "the courtyard",
+     "types": [
+      "structure",
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ162"
+    }
+   ],
+   "types": [
+    "structure",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w11996",
+     "occs": [
+      "w11996"
+     ],
+     "line": 140,
+     "text": "courtyard",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w11996occ2",
+     "occs": [
+      "w11996occ2"
+     ],
+     "line": 142,
+     "text": "courtyard",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w11996occ3",
+     "occs": [
+      "w11996occ3"
+     ],
+     "line": 168,
+     "text": "courtyard",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w11996occ4",
+     "occs": [
+      "w11996occ4"
+     ],
+     "line": 202,
+     "text": "courtyard",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w11996occ5",
+     "occs": [
+      "w11996occ5"
+     ],
+     "line": 208,
+     "text": "courtyard",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w11996occ6",
+     "occs": [
+      "w11996occ6"
+     ],
+     "line": 226,
+     "text": "courtyard",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w11996occ7",
+     "occs": [
+      "w11996occ7"
+     ],
+     "line": 262,
+     "text": "courtyard",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     140,
+     140
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     202,
+     202
+    ],
+    [
+     208,
+     208
+    ],
+    [
+     226,
+     226
+    ],
+    [
+     262,
+     262
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The courtyard",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "the courtyard",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    140,
+    142,
+    168,
+    202,
+    208,
+    226,
+    262
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 140,
+     "words": "the Guild's courtyard",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ138",
+     "place": "The courtyard",
+     "verdict": "yes"
+    },
+    {
+     "line": 142,
+     "words": "ancient stones",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w821occ7",
+     "place": "The courtyard",
+     "verdict": "yes"
+    },
+    {
+     "line": 142,
+     "words": "littered with wounded",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w15500",
+     "place": "The courtyard",
+     "verdict": "yes"
+    },
+    {
+     "line": 142,
+     "words": "magical burn marks",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w374occ4",
+     "place": "The courtyard",
+     "verdict": "yes"
+    },
+    {
+     "line": 168,
+     "words": "the courtyard",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ162",
+     "place": "the courtyard",
+     "verdict": "yes"
+    },
+    {
+     "line": 168,
+     "words": "half the courtyard",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1208",
+     "place": "the courtyard",
+     "verdict": "yes"
+    },
+    {
+     "line": 202,
+     "words": "in the courtyard",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19occ42",
+     "place": "the courtyard",
+     "verdict": "yes"
+    },
+    {
+     "line": 226,
+     "words": "destruction around the Guild",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w553occ2",
+     "place": "the courtyard",
+     "verdict": "no"
+    },
+    {
+     "line": 226,
+     "words": "Scorch marks, blood, and the lingering ozone smell",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w11870",
+     "place": "the courtyard",
+     "verdict": "yes"
+    },
+    {
+     "line": 262,
+     "words": "wreckage in the courtyard",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2529occ2",
+     "place": "the courtyard",
+     "verdict": "yes"
+    },
+    {
+     "line": 262,
+     "words": "where their vessel had crash-landed",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w29occ8",
+     "place": "the courtyard",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 140,
+     "kind": "surroundings",
+     "words": "a bubble of altered physics",
+     "occ": [
+      "w27occ41",
+      "w10584",
+      "w38occ60",
+      "w5895",
+      "w2997"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w27occ41",
+     "in_pass2": false
+    },
+    {
+     "line": 142,
+     "kind": "appearance",
+     "words": "ancient stones",
+     "occ": [
+      "w821occ7",
+      "w1886"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w821occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "littered with wounded",
+     "occ": [
+      "w15500",
+      "w88occ29",
+      "w1538"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w15500",
+     "in_pass2": true
+    },
+    {
+     "line": 142,
+     "kind": "appearance",
+     "words": "magical burn marks",
+     "occ": [
+      "w374occ4",
+      "w3247occ2",
+      "w6902occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w374occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 168,
+     "kind": "spatial",
+     "words": "half the courtyard",
+     "occ": [
+      "w1208",
+      "w20occ162",
+      "w11996occ3"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1208",
+     "in_pass2": true
+    },
+    {
+     "line": 202,
+     "kind": "surroundings",
+     "words": "the wounded",
+     "occ": [
+      "w20occ198",
+      "w1538occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ198",
+     "in_pass2": false
+    },
+    {
+     "line": 208,
+     "kind": "surroundings",
+     "words": "stellar energy still crackling around his form",
+     "occ": [
+      "w3071occ12",
+      "w375occ17",
+      "w428occ4",
+      "w5605",
+      "w267occ9",
+      "w136occ50",
+      "w25occ15"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w3071occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 226,
+     "kind": "surroundings",
+     "words": "destruction around the Guild",
+     "occ": [
+      "w553occ2",
+      "w267occ11",
+      "w20occ210",
+      "w16135occ7"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w553occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 226,
+     "kind": "appearance",
+     "words": "Scorch marks, blood, and the lingering ozone smell",
+     "occ": [
+      "w11870",
+      "w6902occ3",
+      "p26occ175",
+      "w3611",
+      "p26occ176",
+      "w24occ55",
+      "w20occ211",
+      "w1712",
+      "w9894",
+      "w10882"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w11870",
+     "in_pass2": true
+    },
+    {
+     "line": 262,
+     "kind": "surroundings",
+     "words": "wreckage in the courtyard",
+     "occ": [
+      "w2529occ2",
+      "w19occ50",
+      "w20occ237",
+      "w11996occ7"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w2529occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.9,
+    "truncated": false,
+    "prompt_tokens": 1383,
+    "generated_tokens": 208,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | no\nf9 | yes\nf10 | yes\nf11 | yes\n140 | surroundings | a bubble of altered physics\n142 | appearance | ancient stones\n142 | surroundings | littered with wounded\n142 | appearance | magical burn marks\n168 | spatial | half the courtyard\n202 | surroundings | the wounded\n208 | surroundings | stellar energy still crackling around his form\n226 | surroundings | destruction around the Guild\n226 | appearance | Scorch marks, blood, and the lingering ozone smell\n262 | surroundings | wreckage in the courtyard"
+  },
+  {
+   "key": "ancient stones",
+   "variants": [
+    {
+     "surface": "the ancient stones",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ142"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w821occ7",
+     "occs": [
+      "w821occ7",
+      "w1886"
+     ],
+     "line": 142,
+     "text": "ancient stones",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "stones",
+   "variants": [
+    {
+     "surface": "The stones",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ66"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1886",
+     "occs": [
+      "w1886"
+     ],
+     "line": 142,
+     "text": "stones",
+     "pass1": "missing"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1886occ2",
+     "occs": [
+      "w1886occ2"
+     ],
+     "line": 148,
+     "text": "stones",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ],
+    [
+     148,
+     148
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "guild tower",
+   "variants": [
+    {
+     "surface": "the Guild tower",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ156"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ6",
+     "occs": [
+      "w16135occ6",
+      "w3501"
+     ],
+     "line": 158,
+     "text": "Guild tower",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     158,
+     158
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Guild tower",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    158
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 158,
+     "words": "Guild tower",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ6",
+     "place": "the Guild tower",
+     "verdict": "yes"
+    },
+    {
+     "line": 158,
+     "words": "above",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1213",
+     "place": "the Guild tower",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 158,
+     "kind": "surroundings",
+     "words": "from the Guild tower",
+     "occ": [
+      "w63occ25",
+      "w20occ156",
+      "w16135occ6",
+      "w3501"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w63occ25",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 665,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n158 | surroundings | from the Guild tower"
+  },
+  {
+   "key": "merchant quarter",
+   "variants": [
+    {
+     "surface": "the merchant quarter",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ185"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w7761",
+     "occs": [
+      "w7761",
+      "w18928"
+     ],
+     "line": 186,
+     "text": "merchant quarter",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     186,
+     186
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the merchant quarter",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    186
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 186,
+     "kind": "place",
+     "words": "the merchant quarter",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 612,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n186 | place | the merchant quarter"
+  },
+  {
+   "key": "tower",
+   "variants": [
+    {
+     "surface": "the tower",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ201"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w3501",
+     "occs": [
+      "w3501"
+     ],
+     "line": 158,
+     "text": "tower",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w3501occ2",
+     "occs": [
+      "w3501occ2"
+     ],
+     "line": 210,
+     "text": "tower",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w3501occ3",
+     "occs": [
+      "w3501occ3"
+     ],
+     "line": 264,
+     "text": "tower",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     158,
+     158
+    ],
+    [
+     210,
+     210
+    ],
+    [
+     264,
+     264
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the tower",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    158,
+    210,
+    264
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 210,
+     "words": "the tower",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ201",
+     "place": "the tower",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 158,
+     "kind": "surroundings",
+     "words": "Guild tower",
+     "occ": [
+      "w16135occ6",
+      "w3501"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 210,
+     "kind": "surroundings",
+     "words": "the tower",
+     "occ": [
+      "w20occ201",
+      "w3501occ2"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ201",
+     "in_pass2": true
+    },
+    {
+     "line": 264,
+     "kind": "surroundings",
+     "words": "our tower",
+     "occ": [
+      "w315occ8",
+      "w3501occ3"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w315occ8",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 823,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\n158 | surroundings | Guild tower\n210 | surroundings | the tower\n264 | surroundings | our tower"
+  },
+  {
+   "key": "guild's lower levels",
+   "variants": [
+    {
+     "surface": "the Guild's lower levels",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ216"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ8",
+     "occs": [
+      "w16135occ8",
+      "p117occ56",
+      "w194",
+      "w4055"
+     ],
+     "line": 230,
+     "text": "Guild's lower levels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     230,
+     230
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Guild's lower levels",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    230
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 230,
+     "words": "the Guild's lower levels",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ216",
+     "place": "the Guild's lower levels",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 230,
+     "kind": "place",
+     "words": "the Guild's lower levels",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 649,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n230 | place | the Guild's lower levels"
+  },
+  {
+   "key": "highland giants' territory",
+   "variants": [
+    {
+     "surface": "the Highland Giants' territory",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ218"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023occ8",
+     "occs": [
+      "w4023occ8",
+      "w1378occ16",
+      "p763occ4",
+      "w2710"
+     ],
+     "line": 232,
+     "text": "Highland Giants' territory",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     232,
+     232
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Highland Giants' territory",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    232
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 649,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the Highland Giants' territory"
+  },
+  {
+   "key": "hangars",
+   "variants": [
+    {
+     "surface": "the hangars",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ238"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16256",
+     "occs": [
+      "w16256"
+     ],
+     "line": 264,
+     "text": "hangars",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     264,
+     264
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the hangars",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    264
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 264,
+     "kind": "place",
+     "words": "the hangars",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 619,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n264 | place | the hangars"
+  },
+  {
+   "key": "windcutter",
+   "variants": [
+    {
+     "surface": "The Windcutter",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w10occ103"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w19121",
+     "occs": [
+      "w19121"
+     ],
+     "line": 278,
+     "text": "Windcutter",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     278,
+     278
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Windcutter",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    278
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 278,
+     "kind": "function",
+     "words": "fastest ship in our fleet",
+     "occ": [
+      "w18244",
+      "w7448occ7",
+      "w19occ53",
+      "w315occ9",
+      "w4249"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w18244",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 637,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n278 | function | fastest ship in our fleet"
+  },
+  {
+   "key": "highland giant territory",
+   "variants": [
+    {
+     "surface": "Highland Giant territory",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w4023occ12"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4023occ12",
+     "occs": [
+      "w4023occ12",
+      "w1399occ19",
+      "w2710occ2"
+     ],
+     "line": 278,
+     "text": "Highland Giant territory",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     278,
+     278
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Highland Giant territory",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    278
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 621,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Highland Giant territory"
+  },
+  {
+   "key": "guild's medical wing",
+   "variants": [
+    {
+     "surface": "the Guild's medical wing",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ252"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16135occ11",
+     "occs": [
+      "w16135occ11",
+      "p117occ65",
+      "w3422",
+      "w3184"
+     ],
+     "line": 286,
+     "text": "Guild's medical wing",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     286,
+     286
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Guild's medical wing",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    286
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 286,
+     "words": "the Guild's medical wing",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w20occ252",
+     "place": "the Guild's medical wing",
+     "verdict": "yes"
+    },
+    {
+     "line": 286,
+     "words": "healers worked frantically",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16361",
+     "place": "the Guild's medical wing",
+     "verdict": "no"
+    },
+    {
+     "line": 286,
+     "words": "wounded",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1538occ4",
+     "place": "the Guild's medical wing",
+     "verdict": "no"
+    },
+    {
+     "line": 286,
+     "words": "Lyra",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w10622occ21",
+     "place": "the Guild's medical wing",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 286,
+     "kind": "surroundings",
+     "words": "healers worked frantically to tend the wounded while Lyra assisted",
+     "occ": [
+      "w16361",
+      "w765",
+      "w7554",
+      "w71occ90",
+      "w6747",
+      "w20occ253",
+      "w1538occ4",
+      "w312occ7",
+      "w10622occ21",
+      "w1530"
+     ],
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16361",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 679,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n286 | surroundings | healers worked frantically to tend the wounded while Lyra assisted"
+  },
+  {
+   "key": "mars",
+   "variants": [
+    {
+     "surface": "Mars",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w13002"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w13002",
+     "occs": [
+      "w13002"
+     ],
+     "line": 294,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     294,
+     294
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mars",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    294
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 644,
+    "generated_tokens": 7,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Mars"
+  },
+  {
+   "key": "moon",
+   "variants": [
+    {
+     "surface": "the Moon",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w20occ261"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w16116",
+     "occs": [
+      "w16116"
+     ],
+     "line": 294,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     294,
+     294
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Moon",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    294
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 645,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the Moon"
+  },
+  {
+   "key": "quiet corner",
+   "variants": [
+    {
+     "surface": "a quiet corner",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w27occ80"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1783occ2",
+     "occs": [
+      "w1783occ2",
+      "w7617"
+     ],
+     "line": 306,
+     "text": "quiet corner",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     306,
+     306
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a quiet corner",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    306
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 306,
+     "words": "a quiet corner",
+     "ref": "fragmented_beginning/sanctuary_to_storm#w27occ80",
+     "place": "a quiet corner",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 306,
+     "kind": "place",
+     "words": "a quiet corner",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 629,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n306 | place | a quiet corner"
+  },
+  {
+   "key": "steam",
+   "variants": [
+    {
+     "surface": "steam",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w1553"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1553",
+     "occs": [
+      "w1553"
+     ],
+     "line": 308,
+     "text": "steam",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     308,
+     308
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "end of chapter 086-sanctuary",
+   "variants": [
+    {
+     "surface": "end of chapter 086-sanctuary",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w1091"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w1091",
+     "occs": [
+      "w1091",
+      "w38occ98",
+      "w1092occ2",
+      "w19025occ2",
+      "p189occ45",
+      "w4884occ12"
+     ],
+     "line": 312,
+     "text": "end of chapter 086-sanctuary",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     310,
+     312
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "end of chapter 086-sanctuary",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    310,
+    312
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 312,
+     "kind": "other",
+     "words": "end of chapter 086-sanctuary to storm",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 600,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\nf1 | unclear\n312 | other | end of chapter 086-sanctuary to storm"
+  },
+  {
+   "key": "storm",
+   "variants": [
+    {
+     "surface": "storm",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/sanctuary_to_storm#w4716occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4716",
+     "occs": [
+      "w4716"
+     ],
+     "line": 2,
+     "text": "storm",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5821",
+     "occs": [
+      "w5821"
+     ],
+     "line": 4,
+     "text": "Storm",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w5821occ2",
+     "occs": [
+      "w5821occ2"
+     ],
+     "line": 50,
+     "text": "Storm",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "fragmented_beginning/sanctuary_to_storm#w4716occ2",
+     "occs": [
+      "w4716occ2"
+     ],
+     "line": 312,
+     "text": "storm",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     6
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     310,
+     312
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "storm",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    4,
+    6,
+    50,
+    310,
+    312
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 866,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | adjective\no4 | figurative"
+  }
+ ],
+ "counts": {
+  "subjects": 58,
+  "read": 49,
+  "occurrences": 152,
+  "pass1_model": 71,
+  "pass1_text match": 32,
+  "pass1_missing": 49,
+  "usage": {
+   "place": 105,
+   "figurative": 19,
+   "adjective": 3,
+   "other": 7,
+   "unclear": 0,
+   "null": 18
+  },
+  "type_conflicts": 2,
+  "pass2_judged": {
+   "yes": 51,
+   "no": 69,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 13,
+   "surroundings": 71,
+   "spatial": 3,
+   "former_state": 2,
+   "function": 7,
+   "guardian": 1,
+   "inhabitant": 0,
+   "rule": 4,
+   "alias": 0
+  },
+  "missed_descriptions": 48,
+  "unverified": 29,
+  "unparsed": 2,
+  "truncated": 2,
+  "failures": 0,
+  "model_seconds": 189.0
+ },
+ "seconds_this_run": 190.0
+}

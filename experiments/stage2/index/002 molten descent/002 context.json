@@ -1,0 +1,5041 @@
+{
+ "chapter": "book_of_genesis/molten_descent",
+ "chapter_number": "002",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "524fe6493b0f",
+  "descriptions_sha": "fed49b901f16"
+ },
+ "source": {
+  "path": "book_01_book_of_genesis/002_molten_descent.md",
+  "sha256": "4e4ee8c029a7529e1ce6989a86d62841a256af788db47b7067a345717fd54a2d"
+ },
+ "subjects": [
+  {
+   "key": "akashic records",
+   "variants": [
+    {
+     "surface": "The Akashic Records",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/molten_descent#w10occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w259",
+     "occs": [
+      "w259",
+      "w260"
+     ],
+     "line": 8,
+     "text": "Akashic Records",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Akashic Records",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "library carved from living crystal",
+     "ref": "book_of_genesis/molten_descent#w262",
+     "place": "The Akashic Records",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "walls containing every moment of existence simultaneously",
+     "ref": "book_of_genesis/molten_descent#w1114",
+     "place": "The Akashic Records",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "below—blue and green and brown, spinning slowly through the void",
+     "ref": "book_of_genesis/molten_descent#w416",
+     "place": "The Akashic Records",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "continents rising like the backs of sleeping giants from primordial oceans",
+     "ref": "book_of_genesis/molten_descent#w568",
+     "place": "The Akashic Records",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "a library carved from living crystal",
+     "occ": [
+      "w27occ2",
+      "w262",
+      "w443",
+      "w63occ2",
+      "w470",
+      "w1113"
+     ],
+     "ref": "book_of_genesis/molten_descent#w27occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "its walls containing every moment of existence simultaneously",
+     "occ": [
+      "w265",
+      "w1114",
+      "w1115",
+      "w1116",
+      "w573",
+      "w38occ3",
+      "w377",
+      "w251"
+     ],
+     "ref": "book_of_genesis/molten_descent#w265",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "below—blue and green and brown, spinning slowly through the void",
+     "occ": [
+      "w416",
+      "p9occ3",
+      "w449",
+      "w24occ2",
+      "w1119",
+      "w24occ3",
+      "w1120",
+      "p26occ9",
+      "w1121",
+      "w1122",
+      "w35occ2",
+      "w20occ9",
+      "w1123"
+     ],
+     "ref": "book_of_genesis/molten_descent#w416",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "continents rising like the backs of sleeping giants from primordial oceans",
+     "occ": [
+      "w568",
+      "w1124",
+      "w32occ3",
+      "w20occ10",
+      "w424",
+      "w38occ4",
+      "w1125",
+      "w1126",
+      "w63occ3",
+      "w66",
+      "w423"
+     ],
+     "ref": "book_of_genesis/molten_descent#w568",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 717,
+    "generated_tokens": 83,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\n8 | appearance | a library carved from living crystal\n8 | surroundings | its walls containing every moment of existence simultaneously\n8 | surroundings | below—blue and green and brown, spinning slowly through the void\n8 | surroundings | continents rising like the backs of sleeping giants from primordial oceans"
+  },
+  {
+   "key": "crystal",
+   "variants": [
+    {
+     "surface": "crystal",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w1113occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1113",
+     "occs": [
+      "w1113"
+     ],
+     "line": 8,
+     "text": "crystal",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1113occ2",
+     "occs": [
+      "w1113occ2"
+     ],
+     "line": 62,
+     "text": "crystal",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/molten_descent#w116"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 8,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "blue and green and brown",
+     "ref": "book_of_genesis/molten_descent#w449",
+     "place": "Earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "spinning slowly",
+     "ref": "book_of_genesis/molten_descent#w1121",
+     "place": "Earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "void",
+     "ref": "book_of_genesis/molten_descent#w1123",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "continents",
+     "ref": "book_of_genesis/molten_descent#w568",
+     "place": "Earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "primordial oceans",
+     "ref": "book_of_genesis/molten_descent#w66",
+     "place": "Earth",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "blue and green and brown",
+     "occ": [
+      "w449",
+      "w24occ2",
+      "w1119",
+      "w24occ3",
+      "w1120"
+     ],
+     "ref": "book_of_genesis/molten_descent#w449",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "function",
+     "words": "spinning slowly",
+     "occ": [
+      "w1121",
+      "w1122"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1121",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "void",
+     "occ": [
+      "w1123"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1123",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "inhabitant",
+     "words": "continents",
+     "occ": [
+      "w568"
+     ],
+     "ref": "book_of_genesis/molten_descent#w568",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "primordial oceans",
+     "occ": [
+      "w66",
+      "w423"
+     ],
+     "ref": "book_of_genesis/molten_descent#w66",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 706,
+    "generated_tokens": 67,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | yes\nf5 | yes\n8 | appearance | blue and green and brown\n8 | function | spinning slowly\n8 | surroundings | void\n8 | inhabitant | continents\n8 | surroundings | primordial oceans"
+  },
+  {
+   "key": "void",
+   "variants": [
+    {
+     "surface": "the void",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ13"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1123",
+     "occs": [
+      "w1123"
+     ],
+     "line": 8,
+     "text": "void",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1123occ2",
+     "occs": [
+      "w1123occ2"
+     ],
+     "line": 14,
+     "text": "void",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     14,
+     14
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the void",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    14
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "a thousand points of light",
+     "ref": "book_of_genesis/molten_descent#w27occ5",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "eternal, impossible moment",
+     "ref": "book_of_genesis/molten_descent#w49",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "sensation of falling",
+     "ref": "book_of_genesis/molten_descent#w339",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "layers of reality",
+     "ref": "book_of_genesis/molten_descent#w1029",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "crystalline geometries",
+     "ref": "book_of_genesis/molten_descent#w36",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "quantum foam",
+     "ref": "book_of_genesis/molten_descent#w150",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "mathematical certainties",
+     "ref": "book_of_genesis/molten_descent#w590",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "probability clouds",
+     "ref": "book_of_genesis/molten_descent#w85",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "pure thought",
+     "ref": "book_of_genesis/molten_descent#w39occ2",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "something denser, heavier, more substantial",
+     "ref": "book_of_genesis/molten_descent#w128occ2",
+     "place": "the void",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "spinning slowly through the void",
+     "occ": [
+      "w1121",
+      "w1122",
+      "w35occ2",
+      "w20occ9",
+      "w1123"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1121",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 14,
+     "kind": "place",
+     "words": "into the void beyond",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 921,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\n8 | surroundings | spinning slowly through the void\n14 | place | into the void beyond"
+  },
+  {
+   "key": "primordial oceans",
+   "variants": [
+    {
+     "surface": "primordial oceans",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w66"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w66",
+     "occs": [
+      "w66",
+      "w423"
+     ],
+     "line": 8,
+     "text": "primordial oceans",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "primordial oceans",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "primordial oceans",
+     "ref": "book_of_genesis/molten_descent#w66",
+     "place": "primordial oceans",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 8,
+     "kind": "figurative",
+     "words": "continents rising like the backs of sleeping giants from primordial oceans",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 673,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n8 | figurative | continents rising like the backs of sleeping giants from primordial oceans"
+  },
+  {
+   "key": "library",
+   "variants": [
+    {
+     "surface": "the library",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ12"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w262",
+     "occs": [
+      "w262"
+     ],
+     "line": 8,
+     "text": "library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w262occ2",
+     "occs": [
+      "w262occ2"
+     ],
+     "line": 14,
+     "text": "library",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     14,
+     14
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the library",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    14
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "the library",
+     "ref": "book_of_genesis/molten_descent#w20occ12",
+     "place": "the library",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "a library carved from living crystal",
+     "occ": [
+      "w27occ2",
+      "w262",
+      "w443",
+      "w63occ2",
+      "w470",
+      "w1113"
+     ],
+     "ref": "book_of_genesis/molten_descent#w27occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "function",
+     "words": "containing every moment of existence simultaneously",
+     "occ": [
+      "w1115",
+      "w1116",
+      "w573",
+      "w38occ3",
+      "w377",
+      "w251"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1115",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "Through the observation windows",
+     "occ": [
+      "w1117",
+      "w20occ8",
+      "w137",
+      "w409"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1117",
+     "in_pass2": false
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "from the library's edge into the void beyond",
+     "occ": [
+      "w63occ4",
+      "w20occ12",
+      "w262occ2",
+      "p117occ2",
+      "w561occ2",
+      "w65occ3",
+      "w20occ13",
+      "w1123occ2",
+      "w378"
+     ],
+     "ref": "book_of_genesis/molten_descent#w63occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 812,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n8 | appearance | a library carved from living crystal\n8 | function | containing every moment of existence simultaneously\n8 | surroundings | through the observation windows\n14 | surroundings | from the library's edge into the void beyond"
+  },
+  {
+   "key": "veil",
+   "variants": [
+    {
+     "surface": "the Veil",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/molten_descent#w20occ15"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w187",
+     "occs": [
+      "w187"
+     ],
+     "line": 16,
+     "text": "Veil",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     18
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Veil",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    16,
+    18
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 18,
+     "words": "friction was immediate and absolute",
+     "ref": "book_of_genesis/molten_descent#w188",
+     "place": "the Veil",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "Higher frequency consciousness grinding against lower frequency reality",
+     "ref": "book_of_genesis/molten_descent#w1014",
+     "place": "the Veil",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "each trying to occupy the same dimensional coordinates",
+     "ref": "book_of_genesis/molten_descent#w198occ2",
+     "place": "the Veil",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "Senareth felt their thought-pattern shudder, stretch, begin to tear apart under the stress of transformation",
+     "ref": "book_of_genesis/molten_descent#w1097occ3",
+     "place": "the Veil",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "The grinding sensation was almost sound—a wet, organic noise like matter remembering how to coalesce",
+     "ref": "book_of_genesis/molten_descent#w10occ6",
+     "place": "the Veil",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "Zoup. Reality folding around consciousness, compressing it, forcing it into configurations that could survive in physical space",
+     "ref": "book_of_genesis/molten_descent#w1156",
+     "place": "the Veil",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 16,
+     "kind": "place",
+     "words": "the Veil",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 898,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n16 | place | the Veil"
+  },
+  {
+   "key": "physical space",
+   "variants": [
+    {
+     "surface": "physical space",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w192occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w192occ2",
+     "occs": [
+      "w192occ2",
+      "w190occ3"
+     ],
+     "line": 18,
+     "text": "physical space",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w192occ12",
+     "occs": [
+      "w192occ12",
+      "w190occ6"
+     ],
+     "line": 128,
+     "text": "physical space",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     18,
+     18
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "physical space",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    18,
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 18,
+     "words": "friction was immediate and absolute",
+     "ref": "book_of_genesis/molten_descent#w188",
+     "place": "physical space",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "Higher frequency consciousness grinding against lower frequency reality",
+     "ref": "book_of_genesis/molten_descent#w1014",
+     "place": "physical space",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "each trying to occupy the same dimensional coordinates",
+     "ref": "book_of_genesis/molten_descent#w198occ2",
+     "place": "physical space",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "Senareth felt their thought-pattern shudder, stretch, begin to tear apart under the stress of transformation",
+     "ref": "book_of_genesis/molten_descent#w1097occ3",
+     "place": "physical space",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "The grinding sensation was almost sound—a wet, organic noise like matter remembering how to coalesce",
+     "ref": "book_of_genesis/molten_descent#w10occ6",
+     "place": "physical space",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "Zoup. Reality folding around consciousness, compressing it, forcing it into configurations that could survive in physical space",
+     "ref": "book_of_genesis/molten_descent#w1156",
+     "place": "physical space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 18,
+     "kind": "place",
+     "words": "physical space",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 128,
+     "kind": "place",
+     "words": "physical space",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 897,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n18 | place | physical space\n128 | place | physical space"
+  },
+  {
+   "key": "dimensions",
+   "variants": [
+    {
+     "surface": "dimensions",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w250occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w250",
+     "occs": [
+      "w250"
+     ],
+     "line": 2,
+     "text": "dimensions",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w250occ2",
+     "occs": [
+      "w250occ2"
+     ],
+     "line": 24,
+     "text": "dimensions",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w250occ3",
+     "occs": [
+      "w250occ3"
+     ],
+     "line": 72,
+     "text": "dimensions",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     2,
+     2
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     72,
+     72
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "dimensions",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    2,
+    24,
+    72
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 24,
+     "words": "dimensions that physical eyes couldn't perceive",
+     "ref": "book_of_genesis/molten_descent#w250occ2",
+     "place": "dimensions",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 2,
+     "kind": "surroundings",
+     "words": "The thousand thought-seeds hovered in the space between dimensions",
+     "occ": [
+      "w10",
+      "w143",
+      "w23",
+      "p189",
+      "w760",
+      "w1093",
+      "w19",
+      "w20",
+      "w190",
+      "w22",
+      "w250"
+     ],
+     "ref": "book_of_genesis/molten_descent#w10",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "geometric lines of crystallized vrill that sketched the outline of humanoid form in dimensions that physical eyes couldn't perceive",
+     "occ": [
+      "w1175",
+      "w1176",
+      "w38occ9",
+      "w471",
+      "w92",
+      "w60occ9",
+      "w1177",
+      "w20occ18",
+      "w1178",
+      "w38occ10",
+      "w1179",
+      "w25occ2",
+      "w19occ6",
+      "w250occ2",
+      "w60occ10",
+      "w192occ3",
+      "w1180",
+      "w78occ4",
+      "p395occ4",
+      "w115"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1175",
+     "in_pass2": true
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "The Aeon Keepers, reaching across dimensions to designate role and responsibility",
+     "occ": [
+      "w10occ24",
+      "w45",
+      "w46",
+      "p26occ81",
+      "w767",
+      "w84occ4",
+      "w250occ3",
+      "w71occ26",
+      "w1443",
+      "w1444",
+      "w24occ19",
+      "w295"
+     ],
+     "ref": "book_of_genesis/molten_descent#w10occ24",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 873,
+    "generated_tokens": 85,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\n2 | surroundings | The thousand thought-seeds hovered in the space between dimensions\n24 | surroundings | geometric lines of crystallized vrill that sketched the outline of humanoid form in dimensions that physical eyes couldn't perceive\n72 | surroundings | The Aeon Keepers, reaching across dimensions to designate role and responsibility"
+  },
+  {
+   "key": "hundreds of feet above the surface",
+   "variants": [
+    {
+     "surface": "hundreds of feet above the surface",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w713"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w713",
+     "occs": [
+      "w713",
+      "w38occ15",
+      "w342",
+      "w1213",
+      "w20occ22",
+      "w398"
+     ],
+     "line": 30,
+     "text": "hundreds of feet above the surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "hundreds of feet above the surface",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 30,
+     "words": "hundreds of feet above the surface",
+     "ref": "book_of_genesis/molten_descent#w713",
+     "place": "hundreds of feet above the surface",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "hundreds of feet above the surface",
+     "occ": [
+      "w713",
+      "w38occ15",
+      "w342",
+      "w1213",
+      "w20occ22",
+      "w398"
+     ],
+     "ref": "book_of_genesis/molten_descent#w713",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 712,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n30 | surroundings | hundreds of feet above the surface"
+  },
+  {
+   "key": "actual atmosphere",
+   "variants": [
+    {
+     "surface": "actual atmosphere",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w1243"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1243",
+     "occs": [
+      "w1243",
+      "w1244"
+     ],
+     "line": 34,
+     "text": "actual atmosphere",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sandy soil",
+   "variants": [
+    {
+     "surface": "sandy soil",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w1253"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1253",
+     "occs": [
+      "w1253",
+      "w1254"
+     ],
+     "line": 38,
+     "text": "sandy soil",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ocean",
+   "variants": [
+    {
+     "surface": "ocean",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w1255"
+    },
+    {
+     "surface": "the ocean",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ85"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1255",
+     "occs": [
+      "w1255"
+     ],
+     "line": 38,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1255occ2",
+     "occs": [
+      "w1255occ2"
+     ],
+     "line": 46,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1255occ3",
+     "occs": [
+      "w1255occ3"
+     ],
+     "line": 54,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1255occ4",
+     "occs": [
+      "w1255occ4"
+     ],
+     "line": 66,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1255occ5",
+     "occs": [
+      "w1255occ5"
+     ],
+     "line": 86,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1255occ6",
+     "occs": [
+      "w1255occ6"
+     ],
+     "line": 126,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ocean",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "the ocean",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38,
+    46,
+    54,
+    66,
+    86,
+    88,
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "sandy soil",
+     "ref": "book_of_genesis/molten_descent#w1253",
+     "place": "ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "ocean",
+     "ref": "book_of_genesis/molten_descent#w1255",
+     "place": "ocean",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "Steam rose from the impact site",
+     "ref": "book_of_genesis/molten_descent#w1259",
+     "place": "ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "atmosphere",
+     "ref": "book_of_genesis/molten_descent#w1244occ2",
+     "place": "ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "the ocean",
+     "ref": "book_of_genesis/molten_descent#w20occ85",
+     "place": "the ocean",
+     "verdict": "yes"
+    },
+    {
+     "line": 86,
+     "words": "jade-green bodies",
+     "ref": "book_of_genesis/molten_descent#w1384occ2",
+     "place": "the ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "burnt-red forms",
+     "ref": "book_of_genesis/molten_descent#w1385occ2",
+     "place": "the ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "charcoal-grey Giants",
+     "ref": "book_of_genesis/molten_descent#w1387occ3",
+     "place": "the ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "desert stone",
+     "ref": "book_of_genesis/molten_descent#w1508",
+     "place": "the ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "volcanic rock",
+     "ref": "book_of_genesis/molten_descent#w1511",
+     "place": "the ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "from the beach",
+     "ref": "book_of_genesis/molten_descent#w63occ24",
+     "place": "the ocean",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "sandy soil near where ocean met land",
+     "occ": [
+      "w1253",
+      "w1254",
+      "w1226occ2",
+      "w29",
+      "w1255",
+      "w461",
+      "w460"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1253",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "concentrated in the places where the two great continental masses met ocean",
+     "occ": [
+      "w1362",
+      "w19occ18",
+      "w20occ50",
+      "w951",
+      "w29occ6",
+      "w20occ51",
+      "w212",
+      "w261",
+      "w217",
+      "w218",
+      "w461occ3",
+      "w1255occ3"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1362",
+     "in_pass2": false
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "from the beach",
+     "occ": [
+      "w63occ24",
+      "w20occ90",
+      "w1342occ5"
+     ],
+     "ref": "book_of_genesis/molten_descent#w63occ24",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 46,
+     "kind": "figurative",
+     "words": "Salt from the ocean",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 66,
+     "kind": "figurative",
+     "words": "blue-green of deep ocean",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 86,
+     "kind": "figurative",
+     "words": "jade-green bodies that seemed to resonate with the ocean",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 86,
+     "kind": "figurative",
+     "words": "burnt-red forms that carried the weathered appearance of desert stone",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 86,
+     "kind": "figurative",
+     "words": "charcoal-grey Giants whose surfaces bore the texture of volcanic rock",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 126,
+     "kind": "figurative",
+     "words": "deep pools that seemed to contain ocean depths",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.3,
+    "truncated": false,
+    "prompt_tokens": 1412,
+    "generated_tokens": 224,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | figurative\no5 | figurative\no6 | figurative\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n38 | surroundings | sandy soil near where ocean met land\n46 | figurative | Salt from the ocean\n54 | surroundings | concentrated in the places where the two great continental masses met ocean\n66 | figurative | blue-green of deep ocean\n86 | figurative | jade-green bodies that seemed to resonate with the ocean\n86 | figurative | burnt-red forms that carried the weathered appearance of desert stone\n86 | figurative | charcoal-grey Giants whose surfaces bore the texture of volcanic rock\n88 | surroundings | from the beach\n126 | figurative | deep pools that seemed to contain ocean depths"
+  },
+  {
+   "key": "land",
+   "variants": [
+    {
+     "surface": "land",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w460"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w460",
+     "occs": [
+      "w460"
+     ],
+     "line": 38,
+     "text": "land",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "land",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "sandy soil",
+     "ref": "book_of_genesis/molten_descent#w1253",
+     "place": "land",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "ocean",
+     "ref": "book_of_genesis/molten_descent#w1255",
+     "place": "land",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "Steam rose",
+     "ref": "book_of_genesis/molten_descent#w1259",
+     "place": "land",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "atmosphere",
+     "ref": "book_of_genesis/molten_descent#w1244occ2",
+     "place": "land",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "crater",
+     "ref": "book_of_genesis/molten_descent#w1256",
+     "place": "land",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "sandy soil near where ocean met land",
+     "occ": [
+      "w1253",
+      "w1254",
+      "w1226occ2",
+      "w29",
+      "w1255",
+      "w461",
+      "w460"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1253",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 719,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n38 | surroundings | sandy soil near where ocean met land"
+  },
+  {
+   "key": "ethereal realm",
+   "variants": [
+    {
+     "surface": "the Ethereal Realm",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/molten_descent#w20occ34"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w11",
+     "occs": [
+      "w11",
+      "w14"
+     ],
+     "line": 40,
+     "text": "Ethereal Realm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w11occ3",
+     "occs": [
+      "w11occ3",
+      "w14occ2"
+     ],
+     "line": 58,
+     "text": "Ethereal Realm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ],
+    [
+     58,
+     58
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Ethereal Realm",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38,
+    40,
+    42,
+    58
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 40,
+     "words": "a single point in space",
+     "ref": "book_of_genesis/molten_descent#w27occ16",
+     "place": "the Ethereal Realm",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "sandy soil",
+     "ref": "book_of_genesis/molten_descent#w1253",
+     "place": "the Ethereal Realm",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "crater",
+     "ref": "book_of_genesis/molten_descent#w1256",
+     "place": "the Ethereal Realm",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "Steam rose",
+     "ref": "book_of_genesis/molten_descent#w1259",
+     "place": "the Ethereal Realm",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "atmosphere",
+     "ref": "book_of_genesis/molten_descent#w1244occ2",
+     "place": "the Ethereal Realm",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "sun",
+     "ref": "book_of_genesis/molten_descent#w797",
+     "place": "the Ethereal Realm",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "shadow",
+     "ref": "book_of_genesis/molten_descent#w799",
+     "place": "the Ethereal Realm",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "tree line",
+     "ref": "book_of_genesis/molten_descent#w1371",
+     "place": "the Ethereal Realm",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "Massive forms—twenty, thirty, forty feet tall",
+     "ref": "book_of_genesis/molten_descent#w455",
+     "place": "the Ethereal Realm",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 1026,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no"
+  },
+  {
+   "key": "shore",
+   "variants": [
+    {
+     "surface": "shore",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w1300"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1300",
+     "occs": [
+      "w1300"
+     ],
+     "line": 44,
+     "text": "shore",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     44,
+     44
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "shore",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    44,
+    46
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 44,
+     "words": "Waves crashing against shore",
+     "ref": "book_of_genesis/molten_descent#w583",
+     "place": "shore",
+     "verdict": "yes"
+    },
+    {
+     "line": 44,
+     "words": "shore",
+     "ref": "book_of_genesis/molten_descent#w1300",
+     "place": "shore",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "sand",
+     "ref": "book_of_genesis/molten_descent#w1312",
+     "place": "shore",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "growing things",
+     "ref": "book_of_genesis/molten_descent#w1032occ2",
+     "place": "shore",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "Sound. Wind moving through air. Waves crashing against shore.",
+     "occ": [
+      "w1297",
+      "p7occ75",
+      "w1298",
+      "w789",
+      "w35occ8",
+      "w1245occ2",
+      "p7occ76",
+      "w583",
+      "w1299",
+      "w197occ2",
+      "w1300",
+      "p7occ77"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1297",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "Salt from the ocean. Minerals from the sand.",
+     "occ": [
+      "w1310",
+      "w63occ10",
+      "w20occ38",
+      "w1255occ2",
+      "p7occ81",
+      "w1311",
+      "w63occ11",
+      "w20occ39",
+      "w1312",
+      "p7occ82"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1310",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 708,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\n44 | surroundings | Sound. Wind moving through air. Waves crashing against shore.\n46 | surroundings | Salt from the ocean. Minerals from the sand."
+  },
+  {
+   "key": "sand",
+   "variants": [
+    {
+     "surface": "The sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w10occ15"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1312",
+     "occs": [
+      "w1312"
+     ],
+     "line": 46,
+     "text": "sand",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1312occ2",
+     "occs": [
+      "w1312occ2"
+     ],
+     "line": 50,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1312occ3",
+     "occs": [
+      "w1312occ3"
+     ],
+     "line": 66,
+     "text": "sand",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "beach",
+   "variants": [
+    {
+     "surface": "the beach",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ45"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1342",
+     "occs": [
+      "w1342"
+     ],
+     "line": 52,
+     "text": "beach",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1342occ2",
+     "occs": [
+      "w1342occ2"
+     ],
+     "line": 58,
+     "text": "beach",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1342occ3",
+     "occs": [
+      "w1342occ3"
+     ],
+     "line": 66,
+     "text": "beach",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1342occ4",
+     "occs": [
+      "w1342occ4"
+     ],
+     "line": 68,
+     "text": "beach",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1342occ5",
+     "occs": [
+      "w1342occ5"
+     ],
+     "line": 88,
+     "text": "beach",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1342occ6",
+     "occs": [
+      "w1342occ6"
+     ],
+     "line": 92,
+     "text": "beach",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1342occ7",
+     "occs": [
+      "w1342occ7"
+     ],
+     "line": 96,
+     "text": "beach",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     96,
+     96
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the beach",
+     "status": "described",
+     "facts": 18
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    50,
+    52,
+    54,
+    58,
+    66,
+    68,
+    86,
+    88,
+    92,
+    96
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 50,
+     "words": "sand",
+     "ref": "book_of_genesis/molten_descent#w1312occ2",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 50,
+     "words": "rough",
+     "ref": "book_of_genesis/molten_descent#w1334",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "beach",
+     "ref": "book_of_genesis/molten_descent#w1342",
+     "place": "the beach",
+     "verdict": "yes"
+    },
+    {
+     "line": 52,
+     "words": "shallows",
+     "ref": "book_of_genesis/molten_descent#w1354",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "coastlines",
+     "ref": "book_of_genesis/molten_descent#w784",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "river valleys",
+     "ref": "book_of_genesis/molten_descent#w1361",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "ocean",
+     "ref": "book_of_genesis/molten_descent#w1255occ3",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "water",
+     "ref": "book_of_genesis/molten_descent#w571occ2",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "mist",
+     "ref": "book_of_genesis/molten_descent#w1363",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "atmosphere",
+     "ref": "book_of_genesis/molten_descent#w1244occ3",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "sun-baked",
+     "ref": "book_of_genesis/molten_descent#w797occ2",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 66,
+     "words": "beach",
+     "ref": "book_of_genesis/molten_descent#w1342occ3",
+     "place": "the beach",
+     "verdict": "yes"
+    },
+    {
+     "line": 66,
+     "words": "sunlight",
+     "ref": "book_of_genesis/molten_descent#w1400",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "tree line",
+     "ref": "book_of_genesis/molten_descent#w1371occ3",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "forest",
+     "ref": "book_of_genesis/molten_descent#w1413occ2",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "beach",
+     "ref": "book_of_genesis/molten_descent#w1342occ5",
+     "place": "the beach",
+     "verdict": "yes"
+    },
+    {
+     "line": 96,
+     "words": "water's edge",
+     "ref": "book_of_genesis/molten_descent#w571occ3",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 96,
+     "words": "beach",
+     "ref": "book_of_genesis/molten_descent#w1342occ7",
+     "place": "the beach",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "sprawled across the beach",
+     "occ": [
+      "w1341",
+      "w84occ2",
+      "w20occ45",
+      "w1342"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1341",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "coastlines and river valleys",
+     "occ": [
+      "w784",
+      "w24occ16",
+      "w1361",
+      "w441"
+     ],
+     "ref": "book_of_genesis/molten_descent#w784",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "ocean",
+     "occ": [
+      "w1255occ3"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1255occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "water",
+     "occ": [
+      "w571occ2"
+     ],
+     "ref": "book_of_genesis/molten_descent#w571occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "mist",
+     "occ": [
+      "w1363"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1363",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "atmosphere",
+     "occ": [
+      "w1244occ3"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1244occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "sun-baked",
+     "occ": [
+      "w797occ2",
+      "p189occ19",
+      "w1368"
+     ],
+     "ref": "book_of_genesis/molten_descent#w797occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 66,
+     "kind": "surroundings",
+     "words": "beach",
+     "occ": [
+      "w1342occ3"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1342occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 66,
+     "kind": "surroundings",
+     "words": "sunlight",
+     "occ": [
+      "w1400"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1400",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "surroundings",
+     "words": "tree line",
+     "occ": [
+      "w1371occ3",
+      "w1372occ2"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1371occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "forest",
+     "occ": [
+      "w1413occ2"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1413occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "beach",
+     "occ": [
+      "w1342occ5"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1342occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 92,
+     "kind": "surroundings",
+     "words": "beach",
+     "occ": [
+      "w1342occ6"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1342occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "water's edge",
+     "occ": [
+      "w571occ3",
+      "p117occ10",
+      "w561occ3"
+     ],
+     "ref": "book_of_genesis/molten_descent#w571occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "beach",
+     "occ": [
+      "w1342occ7"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1342occ7",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.1,
+    "truncated": false,
+    "prompt_tokens": 1807,
+    "generated_tokens": 252,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | yes\nf13 | no\nf14 | no\nf15 | no\nf16 | yes\nf17 | no\nf18 | yes\n52 | surroundings | sprawled across the beach\n54 | surroundings | coastlines and river valleys\n54 | surroundings | ocean\n54 | surroundings | water\n54 | surroundings | mist\n54 | surroundings | atmosphere\n54 | surroundings | sun-baked\n66 | surroundings | beach\n66 | surroundings | sunlight\n68 | surroundings | tree line\n86 | surroundings | forest\n88 | surroundings | beach\n92 | surroundings | beach\n96 | surroundings | water's edge\n96 | surroundings | beach"
+  },
+  {
+   "key": "shallows",
+   "variants": [
+    {
+     "surface": "the shallows",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ48"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1354",
+     "occs": [
+      "w1354"
+     ],
+     "line": 52,
+     "text": "shallows",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1354occ2",
+     "occs": [
+      "w1354occ2"
+     ],
+     "line": 102,
+     "text": "shallows",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     102,
+     102
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the shallows",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52,
+    54,
+    102
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "half-submerged",
+     "ref": "book_of_genesis/molten_descent#w1208occ2",
+     "place": "the shallows",
+     "verdict": "yes"
+    },
+    {
+     "line": 52,
+     "words": "coughing water",
+     "ref": "book_of_genesis/molten_descent#w1357",
+     "place": "the shallows",
+     "verdict": "yes"
+    },
+    {
+     "line": 54,
+     "words": "along coastlines and river valleys",
+     "ref": "book_of_genesis/molten_descent#w430",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "craters scattered",
+     "ref": "book_of_genesis/molten_descent#w1360",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "over the water",
+     "ref": "book_of_genesis/molten_descent#w490occ2",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "Steam rose",
+     "ref": "book_of_genesis/molten_descent#w1259occ2",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "mist that hung low",
+     "ref": "book_of_genesis/molten_descent#w1363",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "air itself seemed to shimmer",
+     "ref": "book_of_genesis/molten_descent#w1245occ4",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "vrill-energy still dissipating into atmosphere",
+     "ref": "book_of_genesis/molten_descent#w92occ7",
+     "place": "the shallows",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "like heat radiating from sun-baked stone",
+     "ref": "book_of_genesis/molten_descent#w32occ12",
+     "place": "the shallows",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "Around them",
+     "occ": [
+      "w1207occ2",
+      "w147occ6"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1207occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "appearance",
+     "words": "half-submerged",
+     "occ": [
+      "w1208occ2",
+      "p189occ17",
+      "w1356"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1208occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "inhabitant",
+     "words": "One Nephoretti",
+     "occ": [
+      "w621occ2",
+      "w688"
+     ],
+     "ref": "book_of_genesis/molten_descent#w621occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "function",
+     "words": "coughing water",
+     "occ": [
+      "w1357",
+      "w571"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1357",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "from lungs",
+     "occ": [
+      "w63occ12",
+      "w1358"
+     ],
+     "ref": "book_of_genesis/molten_descent#w63occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "Behind Senareth",
+     "occ": [
+      "w1578",
+      "w1097occ26"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1578",
+     "in_pass2": false
+    },
+    {
+     "line": 102,
+     "kind": "appearance",
+     "words": "moved with the careful precision",
+     "occ": [
+      "w457occ3",
+      "w88occ15",
+      "w20occ105",
+      "w1580",
+      "w153"
+     ],
+     "ref": "book_of_genesis/molten_descent#w457occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 102,
+     "kind": "inhabitant",
+     "words": "the Nephoretti",
+     "occ": [
+      "w20occ103",
+      "w688occ11"
+     ],
+     "ref": "book_of_genesis/molten_descent#w20occ103",
+     "in_pass2": false
+    },
+    {
+     "line": 102,
+     "kind": "function",
+     "words": "learning to trust their newly-formed legs",
+     "occ": [
+      "w1581",
+      "w71occ38",
+      "w1582",
+      "w48occ21",
+      "w1252occ4",
+      "p189occ38",
+      "w419occ7",
+      "w1220occ4"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1581",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.6,
+    "truncated": false,
+    "prompt_tokens": 1020,
+    "generated_tokens": 156,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\n52 | surroundings | Around them\n52 | appearance | half-submerged\n52 | inhabitant | One Nephoretti\n52 | function | coughing water\n52 | surroundings | from lungs\n102 | surroundings | Behind Senareth\n102 | appearance | moved with the careful precision\n102 | inhabitant | the Nephoretti\n102 | function | learning to trust their newly-formed legs"
+  },
+  {
+   "key": "landscape",
+   "variants": [
+    {
+     "surface": "the landscape",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ49"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w782",
+     "occs": [
+      "w782"
+     ],
+     "line": 54,
+     "text": "landscape",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w782occ2",
+     "occs": [
+      "w782occ2"
+     ],
+     "line": 94,
+     "text": "landscape",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ],
+    [
+     94,
+     94
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the landscape",
+     "status": "described",
+     "facts": 12
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    54,
+    94
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 54,
+     "words": "coastlines and river valleys",
+     "ref": "book_of_genesis/molten_descent#w784",
+     "place": "the landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "two great continental masses",
+     "ref": "book_of_genesis/molten_descent#w212",
+     "place": "the landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "ocean",
+     "ref": "book_of_genesis/molten_descent#w1255occ3",
+     "place": "the landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "Steam rose",
+     "ref": "book_of_genesis/molten_descent#w1259occ2",
+     "place": "the landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "mist that hung low over the water",
+     "ref": "book_of_genesis/molten_descent#w1363",
+     "place": "the landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "air itself seemed to shimmer",
+     "ref": "book_of_genesis/molten_descent#w1245occ4",
+     "place": "the landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "vrill-energy still dissipating into atmosphere",
+     "ref": "book_of_genesis/molten_descent#w92occ7",
+     "place": "the landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "heat radiating from sun-baked stone",
+     "ref": "book_of_genesis/molten_descent#w536",
+     "place": "the landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 94,
+     "words": "landscape",
+     "ref": "book_of_genesis/molten_descent#w782occ2",
+     "place": "the landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 94,
+     "words": "rising steam",
+     "ref": "book_of_genesis/molten_descent#w1124occ2",
+     "place": "the landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 94,
+     "words": "shimmer-distortions",
+     "ref": "book_of_genesis/molten_descent#w1237occ3",
+     "place": "the landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 94,
+     "words": "vrill-energy still dissipated into atmosphere",
+     "ref": "book_of_genesis/molten_descent#w92occ8",
+     "place": "the landscape",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "craters scattered along coastlines and river valleys",
+     "occ": [
+      "w1360",
+      "w783",
+      "w430",
+      "w784",
+      "w24occ16",
+      "w1361",
+      "w441"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1360",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "two great continental masses met ocean",
+     "occ": [
+      "w212",
+      "w261",
+      "w217",
+      "w218",
+      "w461occ3",
+      "w1255occ3"
+     ],
+     "ref": "book_of_genesis/molten_descent#w212",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "Steam rose from a thousand impact points",
+     "occ": [
+      "w1259occ2",
+      "w422occ2",
+      "w63occ13",
+      "w27occ21",
+      "w143occ3",
+      "w534occ3",
+      "w950occ2"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1259occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "mist that hung low over the water",
+     "occ": [
+      "w1363",
+      "w60occ29",
+      "w1364",
+      "w1365",
+      "w490occ2",
+      "w20occ52",
+      "w571occ2"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1363",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "air itself seemed to shimmer",
+     "occ": [
+      "w1245occ4",
+      "w271occ4",
+      "w780occ2",
+      "w71occ16",
+      "w1237occ2"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1245occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "vrill-energy still dissipating into atmosphere",
+     "occ": [
+      "w92occ7",
+      "p189occ18",
+      "w375occ5",
+      "w428occ4",
+      "w1366",
+      "w65occ15",
+      "w1244occ3"
+     ],
+     "ref": "book_of_genesis/molten_descent#w92occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "heat radiating from sun-baked stone",
+     "occ": [
+      "w536",
+      "w1367",
+      "w63occ14",
+      "w797occ2",
+      "p189occ19",
+      "w1368",
+      "w340"
+     ],
+     "ref": "book_of_genesis/molten_descent#w536",
+     "in_pass2": true
+    },
+    {
+     "line": 94,
+     "kind": "surroundings",
+     "words": "The others remained scattered across the landscape",
+     "occ": [
+      "w10occ33",
+      "w114occ7",
+      "w286occ2",
+      "w783occ3",
+      "w84occ6",
+      "w20occ98",
+      "w782occ2"
+     ],
+     "ref": "book_of_genesis/molten_descent#w10occ33",
+     "in_pass2": true
+    },
+    {
+     "line": 94,
+     "kind": "surroundings",
+     "words": "rising steam and shimmer-distortions where vrill-energy still dissipated into atmosphere",
+     "occ": [
+      "w1124occ2",
+      "w1553",
+      "w24occ24",
+      "w1237occ3",
+      "p189occ35",
+      "w1554",
+      "w29occ9",
+      "w92occ8",
+      "p189occ36",
+      "w375occ6",
+      "w428occ9",
+      "w1555",
+      "w65occ22",
+      "w1244occ4"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1124occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.4,
+    "truncated": false,
+    "prompt_tokens": 941,
+    "generated_tokens": 200,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | yes\nf10 | no\nf11 | no\nf12 | no\n54 | surroundings | craters scattered along coastlines and river valleys\n54 | surroundings | two great continental masses met ocean\n54 | surroundings | Steam rose from a thousand impact points\n54 | surroundings | mist that hung low over the water\n54 | surroundings | air itself seemed to shimmer\n54 | surroundings | vrill-energy still dissipating into atmosphere\n54 | surroundings | heat radiating from sun-baked stone\n94 | surroundings | The others remained scattered across the landscape\n94 | surroundings | rising steam and shimmer-distortions where vrill-energy still dissipated into atmosphere"
+  },
+  {
+   "key": "coastlines",
+   "variants": [
+    {
+     "surface": "coastlines",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w784"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w784",
+     "occs": [
+      "w784"
+     ],
+     "line": 54,
+     "text": "coastlines",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "coastlines",
+     "status": "described",
+     "facts": 13
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52,
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "beach",
+     "ref": "book_of_genesis/molten_descent#w1342",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "shallows",
+     "ref": "book_of_genesis/molten_descent#w1354",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "water",
+     "ref": "book_of_genesis/molten_descent#w571",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "craters",
+     "ref": "book_of_genesis/molten_descent#w1360",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "coastlines",
+     "ref": "book_of_genesis/molten_descent#w784",
+     "place": "coastlines",
+     "verdict": "yes"
+    },
+    {
+     "line": 54,
+     "words": "river valleys",
+     "ref": "book_of_genesis/molten_descent#w1361",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "places where the two great continental masses met ocean",
+     "ref": "book_of_genesis/molten_descent#w951",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "ocean",
+     "ref": "book_of_genesis/molten_descent#w1255occ3",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "Steam rose",
+     "ref": "book_of_genesis/molten_descent#w1259occ2",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "mist that hung low over the water",
+     "ref": "book_of_genesis/molten_descent#w1363",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "air itself seemed to shimmer",
+     "ref": "book_of_genesis/molten_descent#w1245occ4",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "vrill-energy still dissipating into atmosphere",
+     "ref": "book_of_genesis/molten_descent#w92occ7",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "heat radiating from sun-baked stone",
+     "ref": "book_of_genesis/molten_descent#w536",
+     "place": "coastlines",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "craters scattered along coastlines and river valleys, concentrated in the places where the two great continental masses met ocean",
+     "occ": [
+      "w1360",
+      "w783",
+      "w430",
+      "w784",
+      "w24occ16",
+      "w1361",
+      "w441",
+      "p26occ64",
+      "w1362",
+      "w19occ18",
+      "w20occ50",
+      "w951",
+      "w29occ6",
+      "w20occ51",
+      "w212",
+      "w261",
+      "w217",
+      "w218",
+      "w461occ3",
+      "w1255occ3"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1360",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 935,
+    "generated_tokens": 102,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\n54 | surroundings | craters scattered along coastlines and river valleys, concentrated in the places where the two great continental masses met ocean"
+  },
+  {
+   "key": "river valleys",
+   "variants": [
+    {
+     "surface": "river valleys",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w1361"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1361",
+     "occs": [
+      "w1361",
+      "w441"
+     ],
+     "line": 54,
+     "text": "river valleys",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "river valleys",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 54,
+     "words": "coastlines",
+     "ref": "book_of_genesis/molten_descent#w784",
+     "place": "river valleys",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "river valleys",
+     "ref": "book_of_genesis/molten_descent#w1361",
+     "place": "river valleys",
+     "verdict": "yes"
+    },
+    {
+     "line": 54,
+     "words": "where the two great continental masses met ocean",
+     "ref": "book_of_genesis/molten_descent#w29occ6",
+     "place": "river valleys",
+     "verdict": "yes"
+    },
+    {
+     "line": 54,
+     "words": "water",
+     "ref": "book_of_genesis/molten_descent#w571occ2",
+     "place": "river valleys",
+     "verdict": "yes"
+    },
+    {
+     "line": 54,
+     "words": "Steam rose",
+     "ref": "book_of_genesis/molten_descent#w1259occ2",
+     "place": "river valleys",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "mist that hung low over the water",
+     "ref": "book_of_genesis/molten_descent#w1363",
+     "place": "river valleys",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "The air itself seemed to shimmer",
+     "ref": "book_of_genesis/molten_descent#w10occ17",
+     "place": "river valleys",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "vrill-energy still dissipating into atmosphere",
+     "ref": "book_of_genesis/molten_descent#w92occ7",
+     "place": "river valleys",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "like heat radiating from sun-baked stone",
+     "ref": "book_of_genesis/molten_descent#w32occ12",
+     "place": "river valleys",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "craters scattered along coastlines and river valleys, concentrated in the places where the two great continental masses met ocean",
+     "occ": [
+      "w1360",
+      "w783",
+      "w430",
+      "w784",
+      "w24occ16",
+      "w1361",
+      "w441",
+      "p26occ64",
+      "w1362",
+      "w19occ18",
+      "w20occ50",
+      "w951",
+      "w29occ6",
+      "w20occ51",
+      "w212",
+      "w261",
+      "w217",
+      "w218",
+      "w461occ3",
+      "w1255occ3"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1360",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 779,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n54 | surroundings | craters scattered along coastlines and river valleys, concentrated in the places where the two great continental masses met ocean"
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "the water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ52"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 52,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w571occ2",
+     "occs": [
+      "w571occ2"
+     ],
+     "line": 54,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w571occ3",
+     "occs": [
+      "w571occ3"
+     ],
+     "line": 96,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w571occ4",
+     "occs": [
+      "w571occ4"
+     ],
+     "line": 106,
+     "text": "water",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     104,
+     108
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sun-baked stone",
+   "variants": [
+    {
+     "surface": "sun-baked stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w797occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w797occ2",
+     "occs": [
+      "w797occ2",
+      "p189occ19",
+      "w1368",
+      "w340"
+     ],
+     "line": 54,
+     "text": "sun-baked stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "tree line",
+   "variants": [
+    {
+     "surface": "the tree line",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ54"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1371",
+     "occs": [
+      "w1371",
+      "w1372"
+     ],
+     "line": 58,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1371occ3",
+     "occs": [
+      "w1371occ3",
+      "w1372occ2"
+     ],
+     "line": 68,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1371occ4",
+     "occs": [
+      "w1371occ4",
+      "w1372occ3"
+     ],
+     "line": 80,
+     "text": "tree line",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1371occ5",
+     "occs": [
+      "w1371occ5",
+      "w1372occ4"
+     ],
+     "line": 116,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     116,
+     116
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the tree line",
+     "status": "described",
+     "facts": 12
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58,
+    68,
+    80,
+    116
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "twenty, thirty, forty feet tall",
+     "ref": "book_of_genesis/molten_descent#w465",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "the tree line",
+     "ref": "book_of_genesis/molten_descent#w20occ54",
+     "place": "the tree line",
+     "verdict": "yes"
+    },
+    {
+     "line": 68,
+     "words": "the tree line",
+     "ref": "book_of_genesis/molten_descent#w20occ67",
+     "place": "the tree line",
+     "verdict": "yes"
+    },
+    {
+     "line": 68,
+     "words": "massive bodies",
+     "ref": "book_of_genesis/molten_descent#w420occ2",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "stone-flesh",
+     "ref": "book_of_genesis/molten_descent#w340occ3",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "veins of what looked like copper",
+     "ref": "book_of_genesis/molten_descent#w1423",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "charcoal",
+     "ref": "book_of_genesis/molten_descent#w1387occ2",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 116,
+     "words": "The sun was lowering toward the horizon",
+     "ref": "book_of_genesis/molten_descent#w10occ40",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 116,
+     "words": "painting the sky in shades of orange and purple",
+     "ref": "book_of_genesis/molten_descent#w1614",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 116,
+     "words": "dying light",
+     "ref": "book_of_genesis/molten_descent#w1620",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 116,
+     "words": "at the tree line",
+     "ref": "book_of_genesis/molten_descent#w220occ8",
+     "place": "the tree line",
+     "verdict": "yes"
+    },
+    {
+     "line": 116,
+     "words": "silhouettes",
+     "ref": "book_of_genesis/molten_descent#w1619",
+     "place": "the tree line",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "Massive forms—twenty, thirty, forty feet tall—turning toward the beach",
+     "occ": [
+      "w455",
+      "w456occ2",
+      "p9occ21",
+      "w465",
+      "p26occ67",
+      "w466",
+      "p26occ68",
+      "w467",
+      "w342occ2",
+      "w468",
+      "p9occ22",
+      "w1373",
+      "w174occ2",
+      "w20occ55",
+      "w1342occ2"
+     ],
+     "ref": "book_of_genesis/molten_descent#w455",
+     "in_pass2": true
+    },
+    {
+     "line": 68,
+     "kind": "surroundings",
+     "words": "they formed a loose semicircle at the tree line",
+     "occ": [
+      "w139occ11",
+      "w419occ5",
+      "w27occ26",
+      "w1416",
+      "w1417",
+      "w220occ3",
+      "w20occ67",
+      "w1371occ3",
+      "w1372occ2"
+     ],
+     "ref": "book_of_genesis/molten_descent#w139occ11",
+     "in_pass2": true
+    },
+    {
+     "line": 80,
+     "kind": "surroundings",
+     "words": "gesturing toward the Giants at the tree line",
+     "occ": [
+      "w1480",
+      "w174occ5",
+      "w20occ78",
+      "w1378occ4",
+      "w220occ4",
+      "w20occ79",
+      "w1371occ4",
+      "w1372occ3"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1480",
+     "in_pass2": false
+    },
+    {
+     "line": 116,
+     "kind": "surroundings",
+     "words": "The Giants remained at the tree line, silhouettes against the dying light",
+     "occ": [
+      "w10occ41",
+      "w1378occ12",
+      "w286occ4",
+      "w220occ8",
+      "w20occ116",
+      "w1371occ5",
+      "w1372occ4",
+      "p26occ115",
+      "w1619",
+      "w197occ4",
+      "w20occ117",
+      "w1620",
+      "w1136occ3"
+     ],
+     "ref": "book_of_genesis/molten_descent#w10occ41",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.7,
+    "truncated": false,
+    "prompt_tokens": 1144,
+    "generated_tokens": 159,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | yes\nf12 | no\n58 | surroundings | Massive forms—twenty, thirty, forty feet tall—turning toward the beach\n68 | surroundings | they formed a loose semicircle at the tree line\n80 | surroundings | gesturing toward the Giants at the tree line\n116 | surroundings | The Giants remained at the tree line, silhouettes against the dying light"
+  },
+  {
+   "key": "living stone",
+   "variants": [
+    {
+     "surface": "living stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w470occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w470occ2",
+     "occs": [
+      "w470occ2",
+      "w340occ2"
+     ],
+     "line": 62,
+     "text": "living stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ground",
+   "variants": [
+    {
+     "surface": "the ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ63"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w196",
+     "occs": [
+      "w196"
+     ],
+     "line": 66,
+     "text": "ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ground",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66,
+    68
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 66,
+     "words": "blue-green of deep ocean touched by sunlight",
+     "ref": "book_of_genesis/molten_descent#w449occ2",
+     "place": "the ground",
+     "verdict": "no"
+    },
+    {
+     "line": 66,
+     "words": "sand",
+     "ref": "book_of_genesis/molten_descent#w1312occ3",
+     "place": "the ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 66,
+     "words": "sunlight",
+     "ref": "book_of_genesis/molten_descent#w1400",
+     "place": "the ground",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "forest",
+     "ref": "book_of_genesis/molten_descent#w1413",
+     "place": "the ground",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "tree line",
+     "ref": "book_of_genesis/molten_descent#w1371occ3",
+     "place": "the ground",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "stone-flesh carried veins of what looked like copper running through charcoal",
+     "ref": "book_of_genesis/molten_descent#w340occ3",
+     "place": "the ground",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 66,
+     "kind": "surroundings",
+     "words": "sand beneath Senareth",
+     "occ": [
+      "w1312occ3",
+      "w341occ3",
+      "w1097occ13"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1312occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 66,
+     "kind": "place",
+     "words": "the ground itself",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 827,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n66 | place | the ground itself\n66 | surroundings | sand beneath Senareth"
+  },
+  {
+   "key": "forest",
+   "variants": [
+    {
+     "surface": "the forest",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ65"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1413",
+     "occs": [
+      "w1413"
+     ],
+     "line": 68,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1413occ2",
+     "occs": [
+      "w1413occ2"
+     ],
+     "line": 86,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1413occ3",
+     "occs": [
+      "w1413occ3"
+     ],
+     "line": 86,
+     "text": "forest",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     68,
+     68
+    ],
+    [
+     86,
+     86
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the forest",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    68,
+    86
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 86,
+     "words": "jade-green bodies",
+     "ref": "book_of_genesis/molten_descent#w1384occ2",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "burnt-red forms",
+     "ref": "book_of_genesis/molten_descent#w1385occ2",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "charcoal-grey Giants",
+     "ref": "book_of_genesis/molten_descent#w1387occ3",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "weathered appearance",
+     "ref": "book_of_genesis/molten_descent#w1396occ2",
+     "place": "the forest",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "texture of volcanic rock",
+     "ref": "book_of_genesis/molten_descent#w1510",
+     "place": "the forest",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 873,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no"
+  },
+  {
+   "key": "desert",
+   "variants": [
+    {
+     "surface": "desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w1508"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1508",
+     "occs": [
+      "w1508"
+     ],
+     "line": 86,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     86,
+     86
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    86,
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 86,
+     "words": "burnt-red forms that carried the weathered appearance of desert stone",
+     "ref": "book_of_genesis/molten_descent#w1385occ2",
+     "place": "desert",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "charcoal-grey Giants whose surfaces bore the texture of volcanic rock",
+     "ref": "book_of_genesis/molten_descent#w1387occ3",
+     "place": "desert",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "distance from the beach",
+     "ref": "book_of_genesis/molten_descent#w1516",
+     "place": "desert",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 770,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\nf3 | no"
+  },
+  {
+   "key": "volcanic rock",
+   "variants": [
+    {
+     "surface": "volcanic rock",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w1511"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1511",
+     "occs": [
+      "w1511",
+      "w632"
+     ],
+     "line": 86,
+     "text": "volcanic rock",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     86,
+     86
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "water's edge",
+   "variants": [
+    {
+     "surface": "the water's edge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ100"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w571occ3",
+     "occs": [
+      "w571occ3",
+      "p117occ10",
+      "w561occ3"
+     ],
+     "line": 96,
+     "text": "water's edge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w571occ4",
+     "occs": [
+      "w571occ4",
+      "p117occ11",
+      "w561occ4"
+     ],
+     "line": 106,
+     "text": "water's edge",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     96,
+     96
+    ],
+    [
+     104,
+     108
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the water's edge",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    96,
+    104,
+    106,
+    108
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 96,
+     "words": "jade-green",
+     "ref": "book_of_genesis/molten_descent#w1384occ4",
+     "place": "the water's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 96,
+     "words": "at the water's edge",
+     "ref": "book_of_genesis/molten_descent#w220occ5",
+     "place": "the water's edge",
+     "verdict": "yes"
+    },
+    {
+     "line": 96,
+     "words": "beach",
+     "ref": "book_of_genesis/molten_descent#w1342occ7",
+     "place": "the water's edge",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "beach",
+     "occ": [
+      "w1342occ7"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1342occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 106,
+     "kind": "surroundings",
+     "words": "at the water's edge",
+     "occ": [
+      "w220occ7",
+      "w20occ107",
+      "w571occ4",
+      "p117occ11",
+      "w561occ4"
+     ],
+     "ref": "book_of_genesis/molten_descent#w220occ7",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 845,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\nf3 | yes\n96 | surroundings | beach\n106 | surroundings | at the water's edge"
+  },
+  {
+   "key": "horizon",
+   "variants": [
+    {
+     "surface": "the horizon",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ114"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1613",
+     "occs": [
+      "w1613"
+     ],
+     "line": 116,
+     "text": "horizon",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     116,
+     116
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the horizon",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    116
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 116,
+     "words": "sun was lowering toward the horizon",
+     "ref": "book_of_genesis/molten_descent#w797occ3",
+     "place": "the horizon",
+     "verdict": "no"
+    },
+    {
+     "line": 116,
+     "words": "painting the sky in shades of orange and purple",
+     "ref": "book_of_genesis/molten_descent#w1614",
+     "place": "the horizon",
+     "verdict": "no"
+    },
+    {
+     "line": 116,
+     "words": "dying light",
+     "ref": "book_of_genesis/molten_descent#w1620",
+     "place": "the horizon",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 116,
+     "kind": "surroundings",
+     "words": "painting the sky in shades of orange and purple",
+     "occ": [
+      "w1614",
+      "w20occ115",
+      "w445",
+      "w19occ31",
+      "w1615",
+      "w38occ57",
+      "w1616",
+      "w24occ26",
+      "w1617"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1614",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 681,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n116 | surroundings | painting the sky in shades of orange and purple"
+  },
+  {
+   "key": "sky",
+   "variants": [
+    {
+     "surface": "the sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ115"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w445",
+     "occs": [
+      "w445"
+     ],
+     "line": 116,
+     "text": "sky",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w445occ2",
+     "occs": [
+      "w445occ2"
+     ],
+     "line": 118,
+     "text": "sky",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     116,
+     116
+    ],
+    [
+     118,
+     118
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the sky",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    116,
+    118
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 116,
+     "words": "sun was lowering toward the horizon",
+     "ref": "book_of_genesis/molten_descent#w797occ3",
+     "place": "the sky",
+     "verdict": "no"
+    },
+    {
+     "line": 116,
+     "words": "painting the sky in shades of orange and purple",
+     "ref": "book_of_genesis/molten_descent#w1614",
+     "place": "the sky",
+     "verdict": "yes"
+    },
+    {
+     "line": 116,
+     "words": "dying light",
+     "ref": "book_of_genesis/molten_descent#w1620",
+     "place": "the sky",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 116,
+     "kind": "surroundings",
+     "words": "painting the sky in shades of orange and purple",
+     "occ": [
+      "w1614",
+      "w20occ115",
+      "w445",
+      "w19occ31",
+      "w1615",
+      "w38occ57",
+      "w1616",
+      "w24occ26",
+      "w1617"
+     ],
+     "ref": "book_of_genesis/molten_descent#w1614",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 118,
+     "kind": "figurative",
+     "words": "fell from the sky",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 783,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | no\nf2 | yes\nf3 | no\n116 | surroundings | painting the sky in shades of orange and purple\n118 | figurative | fell from the sky"
+  },
+  {
+   "key": "further inland",
+   "variants": [
+    {
+     "surface": "further inland",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w607occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w607occ2",
+     "occs": [
+      "w607occ2",
+      "w608"
+     ],
+     "line": 130,
+     "text": "further inland",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     130,
+     130
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "further inland",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    130
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 130,
+     "words": "further inland",
+     "ref": "book_of_genesis/molten_descent#w607occ2",
+     "place": "further inland",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 130,
+     "kind": "place",
+     "words": "further inland",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 670,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n130 | place | further inland"
+  },
+  {
+   "key": "coast",
+   "variants": [
+    {
+     "surface": "the coast",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ129"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1667",
+     "occs": [
+      "w1667"
+     ],
+     "line": 130,
+     "text": "coast",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     130,
+     130
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the coast",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    130
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 130,
+     "words": "toward the coast",
+     "ref": "book_of_genesis/molten_descent#w174occ7",
+     "place": "the coast",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 130,
+     "kind": "surroundings",
+     "words": "further inland",
+     "occ": [
+      "w607occ2",
+      "w608"
+     ],
+     "ref": "book_of_genesis/molten_descent#w607occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 666,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n130 | surroundings | further inland"
+  },
+  {
+   "key": "garden",
+   "variants": [
+    {
+     "surface": "The Garden",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/molten_descent#w10occ44"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1677",
+     "occs": [
+      "w1677"
+     ],
+     "line": 136,
+     "text": "Garden",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Garden",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 136,
+     "words": "The Garden",
+     "ref": "book_of_genesis/molten_descent#w10occ44",
+     "place": "The Garden",
+     "verdict": "yes"
+    },
+    {
+     "line": 136,
+     "words": "soil",
+     "ref": "book_of_genesis/molten_descent#w1254occ2",
+     "place": "The Garden",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [
+    "The Garden | place | The Garden wasn't built in a day. First, they had to learn to exist in the soil where it would someday grow."
+   ],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 624,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nThe Garden | place | The Garden wasn't built in a day. First, they had to learn to exist in the soil where it would someday grow."
+  },
+  {
+   "key": "soil",
+   "variants": [
+    {
+     "surface": "the soil",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/molten_descent#w20occ134"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/molten_descent#w1254",
+     "occs": [
+      "w1254"
+     ],
+     "line": 38,
+     "text": "soil",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/molten_descent#w1254occ2",
+     "occs": [
+      "w1254occ2"
+     ],
+     "line": 136,
+     "text": "soil",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ],
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  }
+ ],
+ "counts": {
+  "subjects": 37,
+  "read": 28,
+  "occurrences": 70,
+  "pass1_model": 46,
+  "pass1_text match": 15,
+  "pass1_missing": 9,
+  "usage": {
+   "place": 47,
+   "figurative": 7,
+   "adjective": 0,
+   "other": 0,
+   "unclear": 0,
+   "null": 16
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 33,
+   "no": 132,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 5,
+   "surroundings": 57,
+   "spatial": 0,
+   "former_state": 0,
+   "function": 4,
+   "guardian": 0,
+   "inhabitant": 3,
+   "rule": 0,
+   "alias": 0
+  },
+  "missed_descriptions": 14,
+  "unverified": 14,
+  "unparsed": 1,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 54.9
+ },
+ "seconds_this_run": 55.1
+}

@@ -1,0 +1,558 @@
+{
+ "qwen3-8b t0.7": {
+  "settings": {
+   "model": "qwen3:8b",
+   "options": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "batch": 40,
+   "think": false,
+   "prompt_sha": "6cc85df27f62",
+   "vocabulary_sha": "f4e89f209c34",
+   "method": "context-qualifier-v1"
+  },
+  "spatial": {
+   "regressions": [
+    [
+     54,
+     "left",
+     false,
+     "departure / physical"
+    ],
+    [
+     10,
+     "through",
+     false,
+     "none"
+    ],
+    [
+     22,
+     "through",
+     false,
+     "none"
+    ],
+    [
+     56,
+     "northward",
+     true,
+     "direction / mental"
+    ]
+   ],
+   "unclassified": 44,
+   "unparsed": 44,
+   "unauthorized": {
+    "label:means": 4,
+    "label:landing": 1,
+    "label:between": 1,
+    "context:other": 3,
+    "label:into": 12,
+    "label:enter": 1,
+    "label:across": 1,
+    "context:movement": 8,
+    "label:beneath": 2,
+    "context:position": 6,
+    "label:through": 1,
+    "label:towards": 2,
+    "context:direction": 7,
+    "label:ahead": 1,
+    "context:distance": 1,
+    "label:turned": 1,
+    "label:back": 2,
+    "label:before": 1,
+    "label:descending": 1,
+    "label:behind": 1,
+    "label:descended": 1,
+    "label:around": 1,
+    "label:beside": 1,
+    "label:downward": 1,
+    "label:transformation": 6,
+    "label:descent": 1,
+    "label:collision": 1
+   },
+   "key_labels": "30/46",
+   "key_contexts": "24/41",
+   "truncated": 0,
+   "calls": 11,
+   "model_seconds": 105.9,
+   "thinking_chars": 0,
+   "contexts": {
+    "physical": 305,
+    "figurative": 2,
+    "mental": 49,
+    "temporal": 21,
+    "means": 5,
+    "ambiguous": 2
+   }
+  },
+  "locations": {
+   "entries": 161,
+   "model_mentions": 187,
+   "text_matches": 191,
+   "unverified": 46,
+   "unparsed": 0,
+   "rejected": 1,
+   "unauthorized": {},
+   "scored": 144,
+   "wrong": [
+    "the mirror (structure, key not_place)",
+    "the mirror's surface (material, key not_place)",
+    "the Aeon Keepers (region, key not_place)",
+    "the path (not_place, key place)",
+    "dragon armor (material, key not_place)",
+    "The path (not_place, key place)",
+    "the dragon armor (structure, key not_place)",
+    "dragon-scale pattern (material, key not_place)",
+    "pauldron (structure, key not_place)",
+    "hide stool (structure, key not_place)",
+    "dented pot (structure, key not_place)",
+    "Akashic records (not_place, key place)",
+    "a mountain beast (material, key not_place)",
+    "The climb (terrain, key not_place)",
+    "an invisible platform of solidified mist (material, key place)",
+    "Althurion (structure, key not_place)",
+    "a plinth of flawless blue ice (material, key place)",
+    "a sphere of swirling, captured storm-light (material, key not_place)",
+    "A sigil on the dais (structure, key not_place)",
+    "the applicator’s fractured shell (material, key not_place)",
+    "the icy floor of the Heartpeak cavern (material, key place)",
+    "The Light Aspect (structure, key not_place)",
+    "the Light Aspect (structure, key not_place)",
+    "The Star Needle applicator (structure, key not_place)",
+    "the Star Needle applicator (structure, key not_place)"
+   ],
+   "non_place_as_place": [
+    "the mirror (structure, key not_place)",
+    "the mirror's surface (material, key not_place)",
+    "the Aeon Keepers (region, key not_place)",
+    "dragon armor (material, key not_place)",
+    "the dragon armor (structure, key not_place)",
+    "dragon-scale pattern (material, key not_place)",
+    "pauldron (structure, key not_place)",
+    "hide stool (structure, key not_place)",
+    "dented pot (structure, key not_place)",
+    "a mountain beast (material, key not_place)",
+    "The climb (terrain, key not_place)",
+    "Althurion (structure, key not_place)",
+    "a sphere of swirling, captured storm-light (material, key not_place)",
+    "A sigil on the dais (structure, key not_place)",
+    "the applicator’s fractured shell (material, key not_place)",
+    "The Light Aspect (structure, key not_place)",
+    "the Light Aspect (structure, key not_place)",
+    "The Star Needle applicator (structure, key not_place)",
+    "the Star Needle applicator (structure, key not_place)"
+   ],
+   "place_as_not_place": [
+    "the path (not_place, key place)",
+    "The path (not_place, key place)",
+    "Akashic records (not_place, key place)"
+   ],
+   "incomplete": [
+    [
+     140,
+     140
+    ]
+   ],
+   "truncated": 1,
+   "calls": 11,
+   "model_seconds": 201.8,
+   "thinking_chars": 0
+  }
+ },
+ "qwen3-8b t0": {
+  "settings": {
+   "model": "qwen3:8b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "batch": 40,
+   "think": false,
+   "prompt_sha": "6cc85df27f62",
+   "vocabulary_sha": "f4e89f209c34",
+   "method": "context-qualifier-v1"
+  },
+  "spatial": {
+   "regressions": [
+    [
+     54,
+     "left",
+     false,
+     "departure / physical"
+    ],
+    [
+     10,
+     "through",
+     false,
+     "none"
+    ],
+    [
+     22,
+     "through",
+     false,
+     "none"
+    ],
+    [
+     56,
+     "northward",
+     false,
+     "direction / physical"
+    ]
+   ],
+   "unclassified": 17,
+   "unparsed": 17,
+   "unauthorized": {
+    "label:means": 3,
+    "label:within": 3,
+    "label:landing": 1,
+    "label:between": 1,
+    "context:other": 2,
+    "label:entry": 1,
+    "label:ahead": 1,
+    "context:direction": 1,
+    "label:focus": 1,
+    "label:transformation": 5,
+    "label:descent": 1
+   },
+   "key_labels": "30/46",
+   "key_contexts": "25/41",
+   "truncated": 0,
+   "calls": 11,
+   "model_seconds": 167.2,
+   "thinking_chars": 0,
+   "contexts": {
+    "physical": 358,
+    "figurative": 1,
+    "mental": 31,
+    "temporal": 20,
+    "means": 1,
+    "ambiguous": 0
+   }
+  },
+  "locations": {
+   "entries": 134,
+   "model_mentions": 169,
+   "text_matches": 186,
+   "unverified": 218,
+   "unparsed": 1,
+   "rejected": 0,
+   "unauthorized": {},
+   "scored": 116,
+   "wrong": [
+    "the mirror (structure, key not_place)",
+    "the path (not_place, key place)",
+    "The applicator (material, key not_place)",
+    "The path (not_place, key place)",
+    "Sharpened stakes (structure, key not_place)",
+    "the dragon armor (structure, key not_place)",
+    "Smoked meat (material, key not_place)",
+    "sharpened stakes (structure, key not_place)",
+    "the Akashic records (not_place, key place)",
+    "the applicator (material, key not_place)",
+    "a mountain beast (material, key not_place)",
+    "the Star Needle emblem (material, key not_place)",
+    "an invisible platform of solidified mist (material, key place)",
+    "Althurion (structure, key not_place)",
+    "the Giant’s harmonic structure (material, key not_place)",
+    "Xal'Zirith (region, key not_place)",
+    "The mist-platforms (material, key place)",
+    "a plinth of flawless blue ice (material, key place)",
+    "a sphere of swirling, captured storm-light (material, key not_place)",
+    "the icy floor of the Heartpeak cavern (material, key place)",
+    "the Akashic Records (material, key place)",
+    "Luminara (structure, key not_place)",
+    "the Light Aspect (structure, key not_place)",
+    "the Catalyst (material, key not_place)",
+    "the Sound Half (material, key not_place)",
+    "The Star Needle applicator (structure, key not_place)",
+    "the low hum (material, key not_place)",
+    "the Star Needle applicator (structure, key not_place)",
+    "the press of her body against his (material, key not_place)",
+    "the gathered warriors (region, key not_place)",
+    "the Tower’s psychic residue (material, key not_place)"
+   ],
+   "non_place_as_place": [
+    "the mirror (structure, key not_place)",
+    "The applicator (material, key not_place)",
+    "Sharpened stakes (structure, key not_place)",
+    "the dragon armor (structure, key not_place)",
+    "Smoked meat (material, key not_place)",
+    "sharpened stakes (structure, key not_place)",
+    "the applicator (material, key not_place)",
+    "a mountain beast (material, key not_place)",
+    "the Star Needle emblem (material, key not_place)",
+    "Althurion (structure, key not_place)",
+    "the Giant’s harmonic structure (material, key not_place)",
+    "Xal'Zirith (region, key not_place)",
+    "a sphere of swirling, captured storm-light (material, key not_place)",
+    "Luminara (structure, key not_place)",
+    "the Light Aspect (structure, key not_place)",
+    "the Catalyst (material, key not_place)",
+    "the Sound Half (material, key not_place)",
+    "The Star Needle applicator (structure, key not_place)",
+    "the low hum (material, key not_place)",
+    "the Star Needle applicator (structure, key not_place)",
+    "the press of her body against his (material, key not_place)",
+    "the gathered warriors (region, key not_place)",
+    "the Tower’s psychic residue (material, key not_place)"
+   ],
+   "place_as_not_place": [
+    "the path (not_place, key place)",
+    "The path (not_place, key place)",
+    "the Akashic records (not_place, key place)"
+   ],
+   "incomplete": [
+    [
+     142,
+     142
+    ]
+   ],
+   "truncated": 1,
+   "calls": 11,
+   "model_seconds": 236.1,
+   "thinking_chars": 0
+  }
+ },
+ "qwen3.5-9b t0": {
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "batch": 40,
+   "think": false,
+   "prompt_sha": "6cc85df27f62",
+   "vocabulary_sha": "f4e89f209c34",
+   "method": "context-qualifier-v1"
+  },
+  "spatial": {
+   "regressions": [
+    [
+     54,
+     "left",
+     false,
+     "departure / physical"
+    ],
+    [
+     10,
+     "through",
+     true,
+     "movement / figurative"
+    ],
+    [
+     22,
+     "through",
+     false,
+     "none"
+    ],
+    [
+     56,
+     "northward",
+     true,
+     "direction / mental"
+    ]
+   ],
+   "unclassified": 2,
+   "unparsed": 2,
+   "unauthorized": {
+    "label:means": 2
+   },
+   "key_labels": "36/46",
+   "key_contexts": "33/41",
+   "truncated": 0,
+   "calls": 11,
+   "model_seconds": 99.3,
+   "thinking_chars": 0,
+   "contexts": {
+    "physical": 254,
+    "figurative": 137,
+    "mental": 20,
+    "temporal": 15,
+    "means": 0,
+    "ambiguous": 0
+   }
+  },
+  "locations": {
+   "entries": 128,
+   "model_mentions": 151,
+   "text_matches": 82,
+   "unverified": 18,
+   "unparsed": 0,
+   "rejected": 1,
+   "unauthorized": {},
+   "scored": 114,
+   "wrong": [
+    "a single, immense mirror (structure, key not_place)",
+    "Sharpened stakes (structure, key not_place)",
+    "the dragon armor (material, key not_place)",
+    "a hide stool (structure, key not_place)",
+    "a weapon unlike any Geralt had seen (structure, key not_place)",
+    "a bow taller than Jorik himself (structure, key not_place)",
+    "the icy floor (material, key place)",
+    "obsidian depths (material, key place)"
+   ],
+   "non_place_as_place": [
+    "a single, immense mirror (structure, key not_place)",
+    "Sharpened stakes (structure, key not_place)",
+    "the dragon armor (material, key not_place)",
+    "a hide stool (structure, key not_place)",
+    "a weapon unlike any Geralt had seen (structure, key not_place)",
+    "a bow taller than Jorik himself (structure, key not_place)"
+   ],
+   "place_as_not_place": [],
+   "incomplete": [
+    [
+     54,
+     54
+    ]
+   ],
+   "truncated": 1,
+   "calls": 11,
+   "model_seconds": 195.5,
+   "thinking_chars": 0
+  }
+ },
+ "deepseek-r1 t0": {
+  "settings": {
+   "model": "deepseek-r1:latest",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "batch": 40,
+   "think": false,
+   "prompt_sha": "6cc85df27f62",
+   "vocabulary_sha": "f4e89f209c34",
+   "method": "context-qualifier-v1"
+  },
+  "spatial": {
+   "regressions": [
+    [
+     54,
+     "left",
+     false,
+     "departure / physical"
+    ],
+    [
+     10,
+     "through",
+     true,
+     "containment / figurative"
+    ],
+    [
+     22,
+     "through",
+     false,
+     "none"
+    ],
+    [
+     56,
+     "northward",
+     true,
+     "direction / mental"
+    ]
+   ],
+   "unclassified": 50,
+   "unparsed": 10,
+   "unauthorized": {
+    "label:means": 4,
+    "context:other": 6
+   },
+   "key_labels": "24/46",
+   "key_contexts": "24/41",
+   "truncated": 1,
+   "calls": 11,
+   "model_seconds": 540.4,
+   "thinking_chars": 66392,
+   "contexts": {
+    "physical": 250,
+    "figurative": 30,
+    "mental": 36,
+    "temporal": 17,
+    "means": 3,
+    "ambiguous": 42
+   }
+  },
+  "locations": {
+   "entries": 88,
+   "model_mentions": 104,
+   "text_matches": 269,
+   "unverified": 122,
+   "unparsed": 0,
+   "rejected": 1,
+   "unauthorized": {
+    "type:no place": 1
+   },
+   "scored": 75,
+   "wrong": [
+    "the shadowed throat (material, key place)",
+    "the mirror (structure, key not_place)",
+    "Aeon Keepers (region, key not_place)",
+    "armor (structure, key not_place)",
+    "obsidian eyes (material, key not_place)",
+    "The applicator (material, key not_place)",
+    "the Star Needle emblem (structure, key not_place)",
+    "invisible platform of solidified mist (material, key place)",
+    "Althurion, First Speaker (structure, key not_place)",
+    "the icy floor of the Heartpeak cavern (material, key place)",
+    "Luminara (structure, key not_place)",
+    "the Legion (region, key not_place)"
+   ],
+   "non_place_as_place": [
+    "the mirror (structure, key not_place)",
+    "Aeon Keepers (region, key not_place)",
+    "armor (structure, key not_place)",
+    "obsidian eyes (material, key not_place)",
+    "The applicator (material, key not_place)",
+    "the Star Needle emblem (structure, key not_place)",
+    "Althurion, First Speaker (structure, key not_place)",
+    "Luminara (structure, key not_place)",
+    "the Legion (region, key not_place)"
+   ],
+   "place_as_not_place": [],
+   "incomplete": [
+    [
+     34,
+     52
+    ],
+    [
+     54,
+     60
+    ],
+    [
+     70,
+     78
+    ],
+    [
+     96,
+     113
+    ],
+    [
+     146,
+     146
+    ]
+   ],
+   "truncated": 5,
+   "calls": 11,
+   "model_seconds": 586.8,
+   "thinking_chars": 81169
+  }
+ }
+}

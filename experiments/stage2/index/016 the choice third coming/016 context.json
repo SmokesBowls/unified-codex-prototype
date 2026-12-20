@@ -1,0 +1,1892 @@
+{
+ "chapter": "sage_saga/the_choice_third_coming",
+ "chapter_number": "016",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "d592270a1d41",
+  "descriptions_sha": "7b8fe72b6d4e"
+ },
+ "source": {
+  "path": "book_04_sage_saga/016_the_choice_third_coming.md",
+  "sha256": "6eb82af7d8bcaaa6d4b39027dee178be6ef1bf9354e06dbcf0347aa017f33eb0"
+ },
+ "subjects": [
+  {
+   "key": "computational chambers of eridu",
+   "variants": [
+    {
+     "surface": "Computational Chambers of Eridu",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    },
+    {
+     "surface": "computational chambers of Eridu",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/the_choice_third_coming#w5479"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w5479",
+     "occs": [
+      "w5479",
+      "w2656",
+      "w38occ2",
+      "w5477occ2"
+     ],
+     "line": 20,
+     "text": "computational chambers of Eridu",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Computational Chambers of Eridu",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "computational chambers of Eridu",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "hummed with desperate mathematics",
+     "ref": "sage_saga/the_choice_third_coming#w2680",
+     "place": "computational chambers of Eridu",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "crystalline calculation matrix",
+     "ref": "sage_saga/the_choice_third_coming#w36",
+     "place": "computational chambers of Eridu",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "dimensions of light",
+     "ref": "sage_saga/the_choice_third_coming#w250",
+     "place": "computational chambers of Eridu",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "of Eridu",
+     "ref": "sage_saga/the_choice_third_coming#w38occ2",
+     "place": "computational chambers of Eridu",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "hummed with desperate mathematics",
+     "occ": [
+      "w2680",
+      "w88",
+      "w2402",
+      "w2474"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w2680",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 685,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n20 | surroundings | hummed with desperate mathematics"
+  },
+  {
+   "key": "eridu",
+   "variants": [
+    {
+     "surface": "Eridu",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w5477",
+     "occs": [
+      "w5477"
+     ],
+     "line": 18,
+     "text": "Eridu",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w5477occ2",
+     "occs": [
+      "w5477occ2"
+     ],
+     "line": 20,
+     "text": "Eridu",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     11,
+     18
+    ],
+    [
+     20,
+     20
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Eridu",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 956,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no"
+  },
+  {
+   "key": "quantum foam",
+   "variants": [
+    {
+     "surface": "quantum foam",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w150occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w150",
+     "occs": [
+      "w150",
+      "w1013"
+     ],
+     "line": 18,
+     "text": "quantum foam",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w150occ2",
+     "occs": [
+      "w150occ2",
+      "w1013occ2"
+     ],
+     "line": 54,
+     "text": "quantum foam",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w150occ3",
+     "occs": [
+      "w150occ3",
+      "w1013occ3"
+     ],
+     "line": 72,
+     "text": "quantum foam",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w150occ4",
+     "occs": [
+      "w150occ4",
+      "w1013occ4"
+     ],
+     "line": 76,
+     "text": "quantum foam",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     11,
+     18
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     76,
+     76
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "quantum foam",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    54,
+    72,
+    76
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 76,
+     "words": "quantum foam",
+     "ref": "sage_saga/the_choice_third_coming#w150occ4",
+     "place": "quantum foam",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 1202,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes"
+  },
+  {
+   "key": "crystalline calculation matrix",
+   "variants": [
+    {
+     "surface": "crystalline calculation matrix",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w36"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w36",
+     "occs": [
+      "w36",
+      "w3464",
+      "w5100"
+     ],
+     "line": 20,
+     "text": "crystalline calculation matrix",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w2662"
+    },
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w10occ19"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 24,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 26,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 32,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 42,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 60,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w2662occ6",
+     "occs": [
+      "w2662occ6"
+     ],
+     "line": 74,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     74,
+     74
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "chamber",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    26,
+    32,
+    42,
+    60,
+    74
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 24,
+     "words": "chamber",
+     "ref": "sage_saga/the_choice_third_coming#w2662",
+     "place": "chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "geometric acoustics",
+     "ref": "sage_saga/the_choice_third_coming#w1175",
+     "place": "chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "chamber",
+     "ref": "sage_saga/the_choice_third_coming#w2662occ2",
+     "place": "chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 60,
+     "words": "The chamber",
+     "ref": "sage_saga/the_choice_third_coming#w10occ19",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 60,
+     "words": "controlled chaos",
+     "ref": "sage_saga/the_choice_third_coming#w3197",
+     "place": "The chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "geometric acoustics",
+     "occ": [
+      "w1175",
+      "w5487"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w1175",
+     "in_pass2": true
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Around the chamber",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w2662occ3"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w1207",
+     "in_pass2": false
+    },
+    {
+     "line": 42,
+     "kind": "function",
+     "words": "save for the gentle harmonics of the calculation matrix",
+     "occ": [
+      "w807",
+      "w324occ3",
+      "w20occ29",
+      "w2718",
+      "w998",
+      "w38occ19",
+      "w20occ30",
+      "w3464occ2",
+      "w5100occ3"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w807",
+     "in_pass2": false
+    },
+    {
+     "line": 60,
+     "kind": "function",
+     "words": "erupted into controlled chaos",
+     "occ": [
+      "w3694",
+      "w65occ2",
+      "w3197",
+      "w67occ2"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w3694",
+     "in_pass2": true
+    },
+    {
+     "line": 74,
+     "kind": "surroundings",
+     "words": "through the chamber's defenses",
+     "occ": [
+      "w35occ10",
+      "w20occ72",
+      "w2662occ6",
+      "p117occ9",
+      "w3707"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w35occ10",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 26,
+     "kind": "figurative",
+     "words": "like a physical blow",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 1193,
+    "generated_tokens": 123,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\n24 | surroundings | geometric acoustics\n26 | figurative | like a physical blow\n32 | surroundings | Around the chamber\n42 | function | save for the gentle harmonics of the calculation matrix\n60 | function | erupted into controlled chaos\n74 | surroundings | through the chamber's defenses"
+  },
+  {
+   "key": "underground chambers",
+   "variants": [
+    {
+     "surface": "underground chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w2146"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w2146",
+     "occs": [
+      "w2146",
+      "w2656occ2"
+     ],
+     "line": 32,
+     "text": "underground chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     32,
+     32
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground chambers",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    32
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 32,
+     "words": "underground chambers",
+     "ref": "sage_saga/the_choice_third_coming#w2146",
+     "place": "underground chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 32,
+     "words": "soft glow of Igigi consciousness",
+     "ref": "sage_saga/the_choice_third_coming#w1723",
+     "place": "underground chambers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 697,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no"
+  },
+  {
+   "key": "probability matrix",
+   "variants": [
+    {
+     "surface": "probability matrix",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w85occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w85occ3",
+     "occs": [
+      "w85occ3",
+      "w5100occ2"
+     ],
+     "line": 36,
+     "text": "probability matrix",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     36,
+     36
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "galactic periphery",
+   "variants": [
+    {
+     "surface": "galactic periphery",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w3018"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w3018",
+     "occs": [
+      "w3018",
+      "w5527"
+     ],
+     "line": 38,
+     "text": "galactic periphery",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "galactic periphery",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "the galactic periphery",
+     "occ": [
+      "w20occ25",
+      "w3018",
+      "w5527"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w20occ25",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n38 | surroundings | the galactic periphery"
+  },
+  {
+   "key": "mathematical space",
+   "variants": [
+    {
+     "surface": "mathematical space",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w590occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w590occ4",
+     "occs": [
+      "w590occ4",
+      "w190"
+     ],
+     "line": 44,
+     "text": "mathematical space",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w590occ8",
+     "occs": [
+      "w590occ8",
+      "w190occ3"
+     ],
+     "line": 76,
+     "text": "mathematical space",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     44,
+     44
+    ],
+    [
+     76,
+     76
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "their worlds",
+   "variants": [
+    {
+     "surface": "Their worlds",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w293occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w48occ9",
+     "occs": [
+      "w48occ9",
+      "w3155occ2"
+     ],
+     "line": 46,
+     "text": "their worlds",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w293occ4",
+     "occs": [
+      "w293occ4",
+      "w3155occ3"
+     ],
+     "line": 50,
+     "text": "Their worlds",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Their worlds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    50
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "their worlds",
+     "occ": [
+      "w48occ9",
+      "w3155occ2"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w48occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "Their worlds are ash",
+     "occ": [
+      "w293occ4",
+      "w3155occ3",
+      "w119occ4",
+      "w447"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w293occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 779,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\n46 | surroundings | their worlds\n50 | surroundings | Their worlds are ash"
+  },
+  {
+   "key": "ash",
+   "variants": [
+    {
+     "surface": "ash",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w447"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w447",
+     "occs": [
+      "w447"
+     ],
+     "line": 50,
+     "text": "ash",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "galactic winds",
+   "variants": [
+    {
+     "surface": "galactic winds",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w3018occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w3018occ3",
+     "occs": [
+      "w3018occ3",
+      "w5557"
+     ],
+     "line": 52,
+     "text": "galactic winds",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "galactic winds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 52,
+     "kind": "figurative",
+     "words": "galactic winds",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 644,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | unclear\n52 | figurative | galactic winds"
+  },
+  {
+   "key": "calculation matrix",
+   "variants": [
+    {
+     "surface": "The calculation matrix",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w10occ17"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w3464",
+     "occs": [
+      "w3464",
+      "w5100"
+     ],
+     "line": 20,
+     "text": "calculation matrix",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w3464occ2",
+     "occs": [
+      "w3464occ2",
+      "w5100occ3"
+     ],
+     "line": 42,
+     "text": "calculation matrix",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w3464occ3",
+     "occs": [
+      "w3464occ3",
+      "w5100occ4"
+     ],
+     "line": 56,
+     "text": "calculation matrix",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_choice_third_coming#w3464occ4",
+     "occs": [
+      "w3464occ4",
+      "w5100occ5"
+     ],
+     "line": 74,
+     "text": "calculation matrix",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     74,
+     74
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The calculation matrix",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    42,
+    56,
+    74
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 56,
+     "words": "pulsed with a soft harmonic tone",
+     "ref": "sage_saga/the_choice_third_coming#w2167occ2",
+     "place": "The calculation matrix",
+     "verdict": "yes"
+    },
+    {
+     "line": 56,
+     "words": "crystalline lattice",
+     "ref": "sage_saga/the_choice_third_coming#w36occ3",
+     "place": "The calculation matrix",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "computational chambers of Eridu",
+     "occ": [
+      "w5479",
+      "w2656",
+      "w38occ2",
+      "w5477occ2"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w5479",
+     "in_pass2": false
+    },
+    {
+     "line": 20,
+     "kind": "appearance",
+     "words": "crystalline",
+     "occ": [
+      "w36"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w36",
+     "in_pass2": false
+    },
+    {
+     "line": 20,
+     "kind": "function",
+     "words": "watching probability cascades spiral through dimensions of light",
+     "occ": [
+      "w1453",
+      "w85",
+      "w5481",
+      "w1906",
+      "w35",
+      "w250",
+      "w38occ3",
+      "w1136"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w1453",
+     "in_pass2": false
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "chamber",
+     "occ": [
+      "w2662occ4"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w2662occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 56,
+     "kind": "appearance",
+     "words": "crystalline lattice",
+     "occ": [
+      "w36occ3",
+      "w406"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w36occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 56,
+     "kind": "function",
+     "words": "pulsed with a soft harmonic tone",
+     "occ": [
+      "w2167occ2",
+      "w88occ12",
+      "w27occ7",
+      "w1723occ2",
+      "w112",
+      "w2377"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w2167occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 56,
+     "kind": "function",
+     "words": "processing information streams",
+     "occ": [
+      "w2074occ2",
+      "w1799",
+      "w528"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w2074occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 74,
+     "kind": "appearance",
+     "words": "exploded in a cascade of light",
+     "occ": [
+      "w2498",
+      "w19occ11",
+      "w27occ11",
+      "w871",
+      "w38occ43",
+      "w1136occ2"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w2498",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 932,
+    "generated_tokens": 115,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\n20 | surroundings | computational chambers of Eridu\n20 | appearance | crystalline\n20 | function | watching probability cascades spiral through dimensions of light\n42 | surroundings | chamber\n56 | appearance | crystalline lattice\n56 | function | pulsed with a soft harmonic tone\n56 | function | processing information streams\n74 | appearance | exploded in a cascade of light"
+  },
+  {
+   "key": "crystalline lattice",
+   "variants": [
+    {
+     "surface": "crystalline lattice",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w36occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w36occ3",
+     "occs": [
+      "w36occ3",
+      "w406"
+     ],
+     "line": 56,
+     "text": "crystalline lattice",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     56
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "location",
+   "variants": [
+    {
+     "surface": "this location",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w530occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w5048",
+     "occs": [
+      "w5048"
+     ],
+     "line": 58,
+     "text": "location",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "this location",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "Battle-forms are converging on this location",
+     "occ": [
+      "w5563",
+      "p176occ3",
+      "w456occ3",
+      "w119occ5",
+      "w180",
+      "w605occ4",
+      "w530occ3",
+      "w5048"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w5563",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n58 | surroundings | Battle-forms are converging on this location"
+  },
+  {
+   "key": "hidden transport pods",
+   "variants": [
+    {
+     "surface": "hidden transport pods",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w2715"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w2715",
+     "occs": [
+      "w2715",
+      "w3094",
+      "w3116"
+     ],
+     "line": 60,
+     "text": "hidden transport pods",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     60,
+     60
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "hidden transport pods",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    60
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 60,
+     "words": "hidden transport pods",
+     "ref": "sage_saga/the_choice_third_coming#w2715",
+     "place": "hidden transport pods",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 60,
+     "kind": "place",
+     "words": "hidden transport pods",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 650,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n60 | place | hidden transport pods"
+  },
+  {
+   "key": "void-spawn",
+   "variants": [
+    {
+     "surface": "the Void-Spawn",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/the_choice_third_coming#w20occ57"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w5570",
+     "occs": [
+      "w5570",
+      "p176occ7",
+      "w5571"
+     ],
+     "line": 62,
+     "text": "Void-Spawn",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "probability space",
+   "variants": [
+    {
+     "surface": "probability space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w85occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w85occ4",
+     "occs": [
+      "w85occ4",
+      "w190occ2"
+     ],
+     "line": 66,
+     "text": "probability space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "probability space",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 66,
+     "words": "perfect balance",
+     "ref": "sage_saga/the_choice_third_coming#w585occ2",
+     "place": "probability space",
+     "verdict": "no"
+    },
+    {
+     "line": 66,
+     "words": "darkness",
+     "ref": "sage_saga/the_choice_third_coming#w1694",
+     "place": "probability space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 66,
+     "kind": "surroundings",
+     "words": "probability space",
+     "occ": [
+      "w85occ4",
+      "w190occ2"
+     ],
+     "ref": "sage_saga/the_choice_third_coming#w85occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 638,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n66 | surroundings | probability space"
+  },
+  {
+   "key": "small blue world",
+   "variants": [
+    {
+     "surface": "a small blue world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w27occ13"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w1634",
+     "occs": [
+      "w1634",
+      "w449occ2",
+      "w510"
+     ],
+     "line": 76,
+     "text": "small blue world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a small blue world",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    76
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 649,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | a small blue world circling an unremarkable star"
+  },
+  {
+   "key": "unremarkable star",
+   "variants": [
+    {
+     "surface": "an unremarkable star",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_choice_third_coming#w1138"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_choice_third_coming#w5585",
+     "occs": [
+      "w5585",
+      "w3013occ2"
+     ],
+     "line": 76,
+     "text": "unremarkable star",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "an unremarkable star",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    76
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 76,
+     "words": "In the mathematical space between stars",
+     "ref": "sage_saga/the_choice_third_coming#w379occ5",
+     "place": "an unremarkable star",
+     "verdict": "no"
+    },
+    {
+     "line": 76,
+     "words": "quantum foam",
+     "ref": "sage_saga/the_choice_third_coming#w150occ4",
+     "place": "an unremarkable star",
+     "verdict": "no"
+    },
+    {
+     "line": 76,
+     "words": "scattered across the quantum foam",
+     "ref": "sage_saga/the_choice_third_coming#w783occ3",
+     "place": "an unremarkable star",
+     "verdict": "no"
+    },
+    {
+     "line": 76,
+     "words": "circling an unremarkable star",
+     "ref": "sage_saga/the_choice_third_coming#w5584",
+     "place": "an unremarkable star",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 76,
+     "kind": "place",
+     "words": "an unremarkable star",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 693,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n76 | place | an unremarkable star"
+  }
+ ],
+ "counts": {
+  "subjects": 20,
+  "read": 14,
+  "occurrences": 34,
+  "pass1_model": 21,
+  "pass1_text match": 10,
+  "pass1_missing": 3,
+  "usage": {
+   "place": 25,
+   "figurative": 2,
+   "adjective": 0,
+   "other": 0,
+   "unclear": 0,
+   "null": 7
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 11,
+   "no": 10,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 3,
+   "surroundings": 11,
+   "spatial": 0,
+   "former_state": 0,
+   "function": 5,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 0
+  },
+  "missed_descriptions": 11,
+  "unverified": 4,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 14.4
+ },
+ "seconds_this_run": 14.4
+}

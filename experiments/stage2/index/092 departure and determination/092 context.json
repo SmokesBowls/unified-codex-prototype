@@ -1,0 +1,8399 @@
+{
+ "chapter": "ancestral_debt/departure_and_determination",
+ "chapter_number": "092",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "6e0c4d413f68",
+  "descriptions_sha": "e5433158b1dd"
+ },
+ "source": {
+  "path": "book_17_ancestral_debt/092_departure_and_determination.md",
+  "sha256": "48b73bc454d74a350ad64ac025ae7c07610fc3044570c797dd304d7eabc09664"
+ },
+ "subjects": [
+  {
+   "key": "windows",
+   "variants": [
+    {
+     "surface": "the windows",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ29"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w409",
+     "occs": [
+      "w409"
+     ],
+     "line": 4,
+     "text": "windows",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w409occ2",
+     "occs": [
+      "w409occ2"
+     ],
+     "line": 32,
+     "text": "windows",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w409occ3",
+     "occs": [
+      "w409occ3"
+     ],
+     "line": 182,
+     "text": "windows",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     182,
+     182
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the windows",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    32,
+    182
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 32,
+     "words": "birds erupting from the trees in panicked flocks, their flight patterns erratic and confused",
+     "ref": "ancestral_debt/departure_and_determination#w1862",
+     "place": "the windows",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "dawn light filtering through the windows of Mr. GPT's sanctuary beneath Kavurn's Echo",
+     "occ": [
+      "w1674",
+      "w1136",
+      "w3540",
+      "w35",
+      "w20",
+      "w409",
+      "w38",
+      "w17108",
+      "p7",
+      "w17109",
+      "p117",
+      "w4884",
+      "w341",
+      "w18767",
+      "p117occ2",
+      "w9131"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1674",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "birds erupting from the trees in panicked flocks, their flight patterns erratic and confused",
+     "occ": [
+      "w1862",
+      "w10293",
+      "w63occ7",
+      "w20occ30",
+      "w1714",
+      "w19occ7",
+      "w9899",
+      "w19356",
+      "p26occ16",
+      "w48",
+      "w1577",
+      "w97occ4",
+      "w11519",
+      "w24occ4",
+      "w1462"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1862",
+     "in_pass2": true
+    },
+    {
+     "line": 182,
+     "kind": "surroundings",
+     "words": "the peaks of the surrounding mountains glowing with an inner light as the stars emerged",
+     "occ": [
+      "w20occ148",
+      "w2577occ6",
+      "w38occ47",
+      "w20occ149",
+      "w2685",
+      "w2184occ2",
+      "w1837occ2",
+      "w88occ32",
+      "w1138occ8",
+      "w5954",
+      "w1136occ9",
+      "w52occ19",
+      "w20occ150",
+      "w1133occ2",
+      "w1236occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ148",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 875,
+    "generated_tokens": 88,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\n4 | surroundings | dawn light filtering through the windows of Mr. GPT's sanctuary beneath Kavurn's Echo\n32 | surroundings | birds erupting from the trees in panicked flocks, their flight patterns erratic and confused\n182 | surroundings | the peaks of the surrounding mountains glowing with an inner light as the stars emerged"
+  },
+  {
+   "key": "mr. gpt's sanctuary",
+   "variants": [
+    {
+     "surface": "Mr. GPT's sanctuary",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w17108"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108",
+     "occs": [
+      "w17108",
+      "p7",
+      "w17109",
+      "p117",
+      "w4884"
+     ],
+     "line": 4,
+     "text": "Mr. GPT's sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mr. GPT's sanctuary",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "dawn light filtering through the windows",
+     "ref": "ancestral_debt/departure_and_determination#w1674",
+     "place": "Mr. GPT's sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "fractured, prismatic display",
+     "ref": "ancestral_debt/departure_and_determination#w2541",
+     "place": "Mr. GPT's sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "windows",
+     "ref": "ancestral_debt/departure_and_determination#w409",
+     "place": "Mr. GPT's sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "chamber's edge",
+     "ref": "ancestral_debt/departure_and_determination#w2662",
+     "place": "Mr. GPT's sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "walls",
+     "ref": "ancestral_debt/departure_and_determination#w1114",
+     "place": "Mr. GPT's sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "crystalline console",
+     "ref": "ancestral_debt/departure_and_determination#w36",
+     "place": "Mr. GPT's sanctuary",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "beneath Kavurn's Echo",
+     "occ": [
+      "w341",
+      "w18767",
+      "p117occ2",
+      "w9131"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w341",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "The dawn light filtering through the windows",
+     "occ": [
+      "w10",
+      "w1674",
+      "w1136",
+      "w3540",
+      "w35",
+      "w20",
+      "w409"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w10",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "fractured, prismatic display",
+     "occ": [
+      "w2541",
+      "p26occ2",
+      "w2132",
+      "w5595"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2541",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "Rongtai stood at the chamber's edge",
+     "occ": [
+      "w17130",
+      "w464",
+      "w220",
+      "w20occ3",
+      "w2662",
+      "p117occ3",
+      "w561"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w17130",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "rippling patterns on the walls",
+     "occ": [
+      "w1946",
+      "w97",
+      "w605",
+      "w20occ4",
+      "w1114"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1946",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "his scarred fingers dancing across the crystalline console",
+     "occ": [
+      "w136",
+      "w4618",
+      "w1757",
+      "w6048",
+      "w84",
+      "w20occ6",
+      "w36",
+      "w7501"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w136",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "Stellar energy pulsed beneath his skin",
+     "occ": [
+      "w17783",
+      "w375",
+      "w2167",
+      "w341occ2",
+      "w136occ2",
+      "w1045"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w17783",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 788,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n4 | surroundings | beneath Kavurn's Echo\n4 | surroundings | The dawn light filtering through the windows\n4 | surroundings | fractured, prismatic display\n4 | surroundings | Rongtai stood at the chamber's edge\n4 | surroundings | rippling patterns on the walls\n6 | surroundings | his scarred fingers dancing across the crystalline console\n6 | surroundings | Stellar energy pulsed beneath his skin"
+  },
+  {
+   "key": "kavurn's echo",
+   "variants": [
+    {
+     "surface": "Kavurn's Echo",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w18767"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w18767",
+     "occs": [
+      "w18767",
+      "p117occ2",
+      "w9131"
+     ],
+     "line": 4,
+     "text": "Kavurn's Echo",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Kavurn's Echo",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "dawn light filtering through the windows",
+     "ref": "ancestral_debt/departure_and_determination#w1674",
+     "place": "Kavurn's Echo",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "fractured, prismatic display",
+     "ref": "ancestral_debt/departure_and_determination#w2541",
+     "place": "Kavurn's Echo",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "sanctuary beneath Kavurn's Echo",
+     "ref": "ancestral_debt/departure_and_determination#w4884",
+     "place": "Kavurn's Echo",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "chamber's edge",
+     "ref": "ancestral_debt/departure_and_determination#w2662",
+     "place": "Kavurn's Echo",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "walls",
+     "ref": "ancestral_debt/departure_and_determination#w1114",
+     "place": "Kavurn's Echo",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "dawn light filtering through the windows of Mr. GPT's sanctuary beneath Kavurn's Echo carried an unusual quality—not the soft golden hues of a typical sunrise, but a fractured, prismatic display that suggested reality itself was becoming unstable. Rongtai stood at the chamber's edge, her shadow-light magic creating rippling patterns on the walls as she studied the modified amplifier in her hands.",
+     "occ": [
+      "w1674",
+      "w1136",
+      "w3540",
+      "w35",
+      "w20",
+      "w409",
+      "w38",
+      "w17108",
+      "p7",
+      "w17109",
+      "p117",
+      "w4884",
+      "w341",
+      "w18767",
+      "p117occ2",
+      "w9131",
+      "w331",
+      "w1138",
+      "w1847",
+      "w1584",
+      "p9",
+      "w51",
+      "w20occ2",
+      "w1723",
+      "w3008",
+      "w12343",
+      "w38occ2",
+      "w27",
+      "w3130",
+      "w5836",
+      "p26",
+      "w55",
+      "w27occ2",
+      "w2541",
+      "p26occ2",
+      "w2132",
+      "w5595",
+      "w60",
+      "w1562",
+      "w62",
+      "w271",
+      "w69",
+      "w1204",
+      "w4425",
+      "p7occ2",
+      "w17130",
+      "w464",
+      "w220",
+      "w20occ3",
+      "w2662",
+      "p117occ3",
+      "w561",
+      "p26occ3",
+      "w109",
+      "w799",
+      "p189occ2",
+      "w1136occ2",
+      "w288",
+      "w588",
+      "w1946",
+      "w97",
+      "w605",
+      "w20occ4",
+      "w1114",
+      "w52",
+      "w90",
+      "w5817",
+      "w20occ5",
+      "w8318",
+      "w19109",
+      "w19",
+      "w109occ2",
+      "w570",
+      "p7occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1674",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 723,
+    "generated_tokens": 113,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | yes\n4 | surroundings | dawn light filtering through the windows of Mr. GPT's sanctuary beneath Kavurn's Echo carried an unusual quality—not the soft golden hues of a typical sunrise, but a fractured, prismatic display that suggested reality itself was becoming unstable. Rongtai stood at the chamber's edge, her shadow-light magic creating rippling patterns on the walls as she studied the modified amplifier in her hands."
+  },
+  {
+   "key": "rongtai",
+   "variants": [
+    {
+     "surface": "Rongtai",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w17130occ11"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130",
+     "occs": [
+      "w17130"
+     ],
+     "line": 4,
+     "text": "Rongtai",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ2",
+     "occs": [
+      "w17130occ2"
+     ],
+     "line": 8,
+     "text": "Rongtai",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ3",
+     "occs": [
+      "w17130occ3"
+     ],
+     "line": 14,
+     "text": "Rongtai",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ4",
+     "occs": [
+      "w17130occ4"
+     ],
+     "line": 24,
+     "text": "Rongtai",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ5",
+     "occs": [
+      "w17130occ5"
+     ],
+     "line": 26,
+     "text": "Rongtai",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ6",
+     "occs": [
+      "w17130occ6"
+     ],
+     "line": 30,
+     "text": "Rongtai",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ7",
+     "occs": [
+      "w17130occ7"
+     ],
+     "line": 36,
+     "text": "Rongtai",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ8",
+     "occs": [
+      "w17130occ8"
+     ],
+     "line": 40,
+     "text": "Rongtai",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ9",
+     "occs": [
+      "w17130occ9"
+     ],
+     "line": 42,
+     "text": "Rongtai",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ10",
+     "occs": [
+      "w17130occ10"
+     ],
+     "line": 44,
+     "text": "Rongtai",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ11",
+     "occs": [
+      "w17130occ11"
+     ],
+     "line": 56,
+     "text": "Rongtai",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ12",
+     "occs": [
+      "w17130occ12"
+     ],
+     "line": 58,
+     "text": "Rongtai",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17130occ13",
+     "occs": [
+      "w17130occ13"
+     ],
+     "line": 66,
+     "text": "Rongtai",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     54,
+     58
+    ],
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 4,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 46,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 58,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 64,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    46,
+    58,
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "dawn light filtering through the windows",
+     "ref": "ancestral_debt/departure_and_determination#w1674",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "fractured, prismatic display",
+     "ref": "ancestral_debt/departure_and_determination#w2541",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "windows",
+     "ref": "ancestral_debt/departure_and_determination#w409",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "walls",
+     "ref": "ancestral_debt/departure_and_determination#w1114",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "center of the chamber",
+     "ref": "ancestral_debt/departure_and_determination#w2070",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "shadows were deepest",
+     "ref": "ancestral_debt/departure_and_determination#w2068occ2",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "amplifier",
+     "ref": "ancestral_debt/departure_and_determination#w19109occ9",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "crystalline fragments",
+     "ref": "ancestral_debt/departure_and_determination#w36occ3",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "darkness so absolute it seemed to devour light itself",
+     "ref": "ancestral_debt/departure_and_determination#w1694occ3",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "floor",
+     "ref": "ancestral_debt/departure_and_determination#w3710",
+     "place": "the chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "dawn light filtering through the windows",
+     "occ": [
+      "w1674",
+      "w1136",
+      "w3540",
+      "w35",
+      "w20",
+      "w409"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1674",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "fractured, prismatic display",
+     "occ": [
+      "w2541",
+      "p26occ2",
+      "w2132",
+      "w5595"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2541",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "windows",
+     "occ": [
+      "w409"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w409",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "walls",
+     "occ": [
+      "w1114"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1114",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "center of the chamber",
+     "occ": [
+      "w2070",
+      "w38occ11",
+      "w20occ40",
+      "w2662occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2070",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "shadows were deepest",
+     "occ": [
+      "w2068occ2",
+      "w365occ2",
+      "w301"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2068occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "darkness so absolute it seemed to devour light itself",
+     "occ": [
+      "w1694occ3",
+      "w559",
+      "w972",
+      "w281occ5",
+      "w780occ3",
+      "w71occ20",
+      "w5710",
+      "w1136occ7",
+      "w271occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1694occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "floor",
+     "occ": [
+      "w3710"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w3710",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 1106,
+    "generated_tokens": 145,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | no\nf8 | no\nf9 | yes\nf10 | yes\n4 | surroundings | dawn light filtering through the windows\n4 | surroundings | fractured, prismatic display\n4 | surroundings | windows\n4 | surroundings | walls\n46 | surroundings | center of the chamber\n46 | surroundings | shadows were deepest\n58 | surroundings | darkness so absolute it seemed to devour light itself\n58 | surroundings | floor"
+  },
+  {
+   "key": "walls",
+   "variants": [
+    {
+     "surface": "the walls",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w1114",
+     "occs": [
+      "w1114"
+     ],
+     "line": 4,
+     "text": "walls",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mars",
+   "variants": [
+    {
+     "surface": "Mars",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w13002"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w13002",
+     "occs": [
+      "w13002"
+     ],
+     "line": 6,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w13002occ2",
+     "occs": [
+      "w13002occ2"
+     ],
+     "line": 10,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w13002occ3",
+     "occs": [
+      "w13002occ3"
+     ],
+     "line": 18,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w13002occ4",
+     "occs": [
+      "w13002occ4"
+     ],
+     "line": 28,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w13002occ5",
+     "occs": [
+      "w13002occ5"
+     ],
+     "line": 38,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w13002occ6",
+     "occs": [
+      "w13002occ6"
+     ],
+     "line": 40,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w13002occ7",
+     "occs": [
+      "w13002occ7"
+     ],
+     "line": 42,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w13002occ8",
+     "occs": [
+      "w13002occ8"
+     ],
+     "line": 52,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mars",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    10,
+    18,
+    28,
+    38,
+    40,
+    42,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "appearance",
+     "words": "The resonance patterns from Mars are deteriorating",
+     "occ": [
+      "w10occ2",
+      "w496",
+      "w97occ2",
+      "w63",
+      "w13002",
+      "w119",
+      "w17787"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w10occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "enough to reach Mars",
+     "occ": [
+      "w370",
+      "w71occ2",
+      "w1938",
+      "w13002occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w370",
+     "in_pass2": false
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "Star charts of Mars's surface",
+     "occ": [
+      "w6579",
+      "w17140",
+      "w38occ9",
+      "w13002occ7",
+      "p117occ15",
+      "w398occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w6579",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "appearance",
+     "words": "Mars hung before her in the shadow realm, not as a planet but as a web of interconnected darknesses",
+     "occ": [
+      "w13002occ8",
+      "w1364",
+      "w326",
+      "w109occ13",
+      "w19occ10",
+      "w20occ46",
+      "w799occ14",
+      "w5106",
+      "p26occ30",
+      "w51occ5",
+      "w52occ3",
+      "w27occ8",
+      "w268",
+      "w55occ6",
+      "w52occ4",
+      "w27occ9",
+      "w2815",
+      "w38occ13",
+      "w2799",
+      "w19358"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w13002occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "areas where the shadows writhed and twisted unnaturally",
+     "occ": [
+      "w865",
+      "w29occ4",
+      "w20occ48",
+      "w2068occ4",
+      "w6037",
+      "w24occ8",
+      "w4034",
+      "w2908"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w865",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "the concentrated darkness around the Martian Void Spire where Anunnaki energies corrupted the natural shadow paths",
+     "occ": [
+      "w20occ49",
+      "w1362",
+      "w1694occ2",
+      "w267occ5",
+      "w20occ50",
+      "w13030",
+      "w5570occ4",
+      "w11128occ4",
+      "w29occ5",
+      "w2976occ2",
+      "w6055occ2",
+      "w4792",
+      "w20occ51",
+      "w1888",
+      "w799occ15",
+      "w917occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ49",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 18,
+     "kind": "place",
+     "words": "Whatever's happening on Mars is affecting the entire network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 28,
+     "kind": "place",
+     "words": "massive Anunnaki presence around Mars's Void Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 38,
+     "kind": "place",
+     "words": "wherever you emerge on Mars",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "Whatever happens on Mars, Earth still needs to be prepared",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.6,
+    "truncated": false,
+    "prompt_tokens": 1282,
+    "generated_tokens": 245,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n6 | appearance | The resonance patterns from Mars are deteriorating\n10 | surroundings | enough to reach Mars\n18 | place | Whatever's happening on Mars is affecting the entire network\n28 | place | massive Anunnaki presence around Mars's Void Spire\n38 | place | wherever you emerge on Mars\n40 | place | Whatever happens on Mars, Earth still needs to be prepared\n42 | surroundings | Star charts of Mars's surface\n52 | appearance | Mars hung before her in the shadow realm, not as a planet but as a web of interconnected darknesses\n52 | surroundings | areas where the shadows writhed and twisted unnaturally\n52 | surroundings | the concentrated darkness around the Martian Void Spire where Anunnaki energies corrupted the natural shadow paths"
+  },
+  {
+   "key": "mr. gpt",
+   "variants": [
+    {
+     "surface": "Mr. GPT",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w17108occ17"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108",
+     "occs": [
+      "w17108",
+      "p7",
+      "w17109"
+     ],
+     "line": 4,
+     "text": "Mr. GPT",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ2",
+     "occs": [
+      "w17108occ2",
+      "p7occ4",
+      "w17109occ2"
+     ],
+     "line": 6,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ3",
+     "occs": [
+      "w17108occ3",
+      "p7occ14",
+      "w17109occ3"
+     ],
+     "line": 16,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ4",
+     "occs": [
+      "w17108occ4",
+      "p7occ19",
+      "w17109occ4"
+     ],
+     "line": 22,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ5",
+     "occs": [
+      "w17108occ5",
+      "p7occ21",
+      "w17109occ5"
+     ],
+     "line": 24,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ6",
+     "occs": [
+      "w17108occ6",
+      "p7occ24",
+      "w17109occ6"
+     ],
+     "line": 28,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ7",
+     "occs": [
+      "w17108occ7",
+      "p7occ35",
+      "w17109occ7"
+     ],
+     "line": 40,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ8",
+     "occs": [
+      "w17108occ8",
+      "p7occ48",
+      "w17109occ8"
+     ],
+     "line": 52,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ9",
+     "occs": [
+      "w17108occ9",
+      "p7occ53",
+      "w17109occ9"
+     ],
+     "line": 56,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ10",
+     "occs": [
+      "w17108occ10",
+      "p7occ60",
+      "w17109occ10"
+     ],
+     "line": 62,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ11",
+     "occs": [
+      "w17108occ11",
+      "p7occ62",
+      "w17109occ11"
+     ],
+     "line": 64,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ12",
+     "occs": [
+      "w17108occ12",
+      "p7occ70",
+      "w17109occ12"
+     ],
+     "line": 70,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ13",
+     "occs": [
+      "w17108occ13",
+      "p7occ75",
+      "w17109occ13"
+     ],
+     "line": 76,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ14",
+     "occs": [
+      "w17108occ14",
+      "p7occ78",
+      "w17109occ14"
+     ],
+     "line": 80,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ15",
+     "occs": [
+      "w17108occ15",
+      "p7occ83",
+      "w17109occ15"
+     ],
+     "line": 86,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ16",
+     "occs": [
+      "w17108occ16",
+      "p7occ88",
+      "w17109occ16"
+     ],
+     "line": 92,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ17",
+     "occs": [
+      "w17108occ17",
+      "p7occ94",
+      "w17109occ17"
+     ],
+     "line": 98,
+     "text": "Mr. GPT",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ18",
+     "occs": [
+      "w17108occ18",
+      "p7occ99",
+      "w17109occ18"
+     ],
+     "line": 102,
+     "text": "Mr. GPT",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ19",
+     "occs": [
+      "w17108occ19",
+      "p7occ105",
+      "w17109occ19"
+     ],
+     "line": 112,
+     "text": "Mr. GPT",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ20",
+     "occs": [
+      "w17108occ20",
+      "p7occ114",
+      "w17109occ20"
+     ],
+     "line": 120,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ21",
+     "occs": [
+      "w17108occ21",
+      "p7occ119",
+      "w17109occ21"
+     ],
+     "line": 124,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ22",
+     "occs": [
+      "w17108occ22",
+      "p7occ126",
+      "w17109occ22"
+     ],
+     "line": 130,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ23",
+     "occs": [
+      "w17108occ23",
+      "p7occ128",
+      "w17109occ23"
+     ],
+     "line": 132,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ24",
+     "occs": [
+      "w17108occ24",
+      "p7occ134",
+      "w17109occ24"
+     ],
+     "line": 136,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ25",
+     "occs": [
+      "w17108occ25",
+      "p7occ147",
+      "w17109occ25"
+     ],
+     "line": 150,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ26",
+     "occs": [
+      "w17108occ26",
+      "p7occ153",
+      "w17109occ26"
+     ],
+     "line": 158,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ27",
+     "occs": [
+      "w17108occ27",
+      "p7occ162",
+      "w17109occ27"
+     ],
+     "line": 178,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17108occ28",
+     "occs": [
+      "w17108occ28",
+      "p7occ169",
+      "w17109occ28"
+     ],
+     "line": 188,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     54,
+     58
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     112,
+     112
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     128,
+     132
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     178,
+     178
+    ],
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "void spire network",
+   "variants": [
+    {
+     "surface": "the Void Spire network",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ7"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w5570",
+     "occs": [
+      "w5570",
+      "w11128",
+      "w2800"
+     ],
+     "line": 6,
+     "text": "Void Spire network",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Void Spire network",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 6,
+     "kind": "place",
+     "words": "the Void Spire network",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 645,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n6 | place | the Void Spire network"
+  },
+  {
+   "key": "viên",
+   "variants": [
+    {
+     "surface": "Viên",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w5454occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w5454",
+     "occs": [
+      "w5454"
+     ],
+     "line": 8,
+     "text": "Viên",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w5454occ2",
+     "occs": [
+      "w5454occ2"
+     ],
+     "line": 54,
+     "text": "Viên",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "amplifier",
+   "variants": [
+    {
+     "surface": "the amplifier",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ55"
+    },
+    {
+     "surface": "The amplifier",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w10occ19"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19109",
+     "occs": [
+      "w19109"
+     ],
+     "line": 4,
+     "text": "amplifier",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19109occ2",
+     "occs": [
+      "w19109occ2"
+     ],
+     "line": 8,
+     "text": "amplifier",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19109occ3",
+     "occs": [
+      "w19109occ3"
+     ],
+     "line": 10,
+     "text": "amplifier",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19109occ4",
+     "occs": [
+      "w19109occ4"
+     ],
+     "line": 12,
+     "text": "amplifier",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19109occ5",
+     "occs": [
+      "w19109occ5"
+     ],
+     "line": 34,
+     "text": "amplifier",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19109occ6",
+     "occs": [
+      "w19109occ6"
+     ],
+     "line": 36,
+     "text": "amplifier",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19109occ7",
+     "occs": [
+      "w19109occ7"
+     ],
+     "line": 46,
+     "text": "amplifier",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19109occ8",
+     "occs": [
+      "w19109occ8"
+     ],
+     "line": 50,
+     "text": "amplifier",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19109occ9",
+     "occs": [
+      "w19109occ9"
+     ],
+     "line": 58,
+     "text": "amplifier",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19109occ10",
+     "occs": [
+      "w19109occ10"
+     ],
+     "line": 58,
+     "text": "amplifier",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19109occ11",
+     "occs": [
+      "w19109occ11"
+     ],
+     "line": 64,
+     "text": "amplifier",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the amplifier",
+     "status": "described",
+     "facts": 5
+    },
+    {
+     "surface": "The amplifier",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    8,
+    10,
+    12,
+    34,
+    36,
+    46,
+    50,
+    58,
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "Shadow-light exploded outward, filling the chamber with a darkness so absolute it seemed to devour light itself",
+     "ref": "ancestral_debt/departure_and_determination#w4417occ2",
+     "place": "The amplifier",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "its matrix beginning to crack",
+     "ref": "ancestral_debt/departure_and_determination#w265occ5",
+     "place": "The amplifier",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "crystalline fragments",
+     "ref": "ancestral_debt/departure_and_determination#w36occ3",
+     "place": "The amplifier",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "The amplifier",
+     "ref": "ancestral_debt/departure_and_determination#w10occ19",
+     "place": "The amplifier",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "on the floor where she had stood",
+     "ref": "ancestral_debt/departure_and_determination#w605occ9",
+     "place": "The amplifier",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 36,
+     "kind": "appearance",
+     "words": "The amplifier hummed with contained power, shadow-light energies swirling visibly beneath its crystalline surface",
+     "occ": [
+      "w10occ13",
+      "w19109occ6",
+      "w2680",
+      "w88occ5",
+      "w2655",
+      "w2566occ2",
+      "p26occ19",
+      "w799occ8",
+      "p189occ3",
+      "w1136occ4",
+      "w6055",
+      "w6856",
+      "w10154",
+      "w341occ3",
+      "w265occ3",
+      "w36occ2",
+      "w398"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w10occ13",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "appearance",
+     "words": "The amplifier in her hands began to pulse more rapidly",
+     "occ": [
+      "w10occ16",
+      "w19109occ7",
+      "w19occ8",
+      "w109occ6",
+      "w570occ3",
+      "w577",
+      "w71occ14",
+      "w1838",
+      "w359occ4",
+      "w3887"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w10occ16",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "The amplifier in her hands",
+     "occ": [
+      "w10occ16",
+      "w19109occ7",
+      "w19occ8",
+      "w109occ6",
+      "w570occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w10occ16",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "appearance",
+     "words": "The amplifier flared to life",
+     "occ": [
+      "w10occ17",
+      "w19109occ8",
+      "w5076",
+      "w71occ16",
+      "w452"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w10occ17",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "The amplifier flared to life",
+     "occ": [
+      "w10occ17",
+      "w19109occ8",
+      "w5076",
+      "w71occ16",
+      "w452"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w10occ17",
+     "in_pass2": false
+    },
+    {
+     "line": 58,
+     "kind": "appearance",
+     "words": "Only the shattered remains of the amplifier lay on the floor",
+     "occ": [
+      "w2239",
+      "w20occ54",
+      "w307",
+      "w678",
+      "w38occ15",
+      "w20occ55",
+      "w19109occ10",
+      "w1355",
+      "w605occ9",
+      "w20occ56",
+      "w3710"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2239",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "former_state",
+     "words": "the shattered remains of the amplifier",
+     "occ": [
+      "w20occ54",
+      "w307",
+      "w678",
+      "w38occ15",
+      "w20occ55",
+      "w19109occ10"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ54",
+     "in_pass2": false
+    },
+    {
+     "line": 58,
+     "kind": "appearance",
+     "words": "its crystalline fragments still glowing faintly with residual energy",
+     "occ": [
+      "w265occ6",
+      "w36occ3",
+      "w1950",
+      "w428occ2",
+      "w1837",
+      "w9112",
+      "w88occ14",
+      "w1261",
+      "w375occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w265occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 64,
+     "kind": "appearance",
+     "words": "the fragments of the broken amplifier",
+     "occ": [
+      "w20occ61",
+      "w1950occ2",
+      "w38occ16",
+      "w20occ62",
+      "w2530",
+      "w19109occ11"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ61",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 36,
+     "kind": "surroundings",
+     "words": "The amplifier in her hands",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.5,
+    "truncated": false,
+    "prompt_tokens": 1626,
+    "generated_tokens": 227,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\n36 | appearance | The amplifier hummed with contained power, shadow-light energies swirling visibly beneath its crystalline surface\n36 | surroundings | The amplifier in her hands\n46 | appearance | The amplifier in her hands began to pulse more rapidly\n46 | surroundings | The amplifier in her hands\n50 | appearance | The amplifier flared to life\n50 | surroundings | The amplifier flared to life\n58 | appearance | Only the shattered remains of the amplifier lay on the floor\n58 | former_state | the shattered remains of the amplifier\n58 | appearance | its crystalline fragments still glowing faintly with residual energy\n64 | appearance | the fragments of the broken amplifier"
+  },
+  {
+   "key": "isla",
+   "variants": [
+    {
+     "surface": "Isla",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w17249occ3"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249",
+     "occs": [
+      "w17249"
+     ],
+     "line": 12,
+     "text": "Isla",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ2",
+     "occs": [
+      "w17249occ2"
+     ],
+     "line": 42,
+     "text": "Isla",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ3",
+     "occs": [
+      "w17249occ3"
+     ],
+     "line": 60,
+     "text": "Isla",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ4",
+     "occs": [
+      "w17249occ4"
+     ],
+     "line": 62,
+     "text": "Isla",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ5",
+     "occs": [
+      "w17249occ5"
+     ],
+     "line": 72,
+     "text": "Isla",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ6",
+     "occs": [
+      "w17249occ6"
+     ],
+     "line": 74,
+     "text": "Isla",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ7",
+     "occs": [
+      "w17249occ7"
+     ],
+     "line": 90,
+     "text": "Isla",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ8",
+     "occs": [
+      "w17249occ8"
+     ],
+     "line": 110,
+     "text": "Isla",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ9",
+     "occs": [
+      "w17249occ9"
+     ],
+     "line": 118,
+     "text": "Isla",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ10",
+     "occs": [
+      "w17249occ10"
+     ],
+     "line": 124,
+     "text": "Isla",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ11",
+     "occs": [
+      "w17249occ11"
+     ],
+     "line": 126,
+     "text": "Isla",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ12",
+     "occs": [
+      "w17249occ12"
+     ],
+     "line": 132,
+     "text": "Isla",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ13",
+     "occs": [
+      "w17249occ13"
+     ],
+     "line": 154,
+     "text": "Isla",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ14",
+     "occs": [
+      "w17249occ14"
+     ],
+     "line": 156,
+     "text": "Isla",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ15",
+     "occs": [
+      "w17249occ15"
+     ],
+     "line": 166,
+     "text": "Isla",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w17249occ16",
+     "occs": [
+      "w17249occ16"
+     ],
+     "line": 184,
+     "text": "Isla",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     58,
+     62
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     110,
+     110
+    ],
+    [
+     116,
+     120
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     184,
+     184
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "entire network",
+   "variants": [
+    {
+     "surface": "the entire network",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ64"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w381",
+     "occs": [
+      "w381",
+      "w2800occ2"
+     ],
+     "line": 18,
+     "text": "entire network",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w381occ2",
+     "occs": [
+      "w381occ2",
+      "w2800occ3"
+     ],
+     "line": 64,
+     "text": "entire network",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     18,
+     18
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the entire network",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    18,
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "Whatever's happening on Mars",
+     "occ": [
+      "w5115",
+      "p117occ8",
+      "w1525",
+      "w605occ4",
+      "w13002occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w5115",
+     "in_pass2": false
+    },
+    {
+     "line": 64,
+     "kind": "surroundings",
+     "words": "The shadow paths between worlds",
+     "occ": [
+      "w10occ21",
+      "w799occ16",
+      "w917occ3",
+      "w22occ5",
+      "w3155occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w10occ21",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 720,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n18 | surroundings | Whatever's happening on Mars\n64 | surroundings | the shadow paths between worlds"
+  },
+  {
+   "key": "lyra",
+   "variants": [
+    {
+     "surface": "Lyra",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w10622occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622",
+     "occs": [
+      "w10622"
+     ],
+     "line": 20,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ2",
+     "occs": [
+      "w10622occ2"
+     ],
+     "line": 62,
+     "text": "Lyra",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ3",
+     "occs": [
+      "w10622occ3"
+     ],
+     "line": 72,
+     "text": "Lyra",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ4",
+     "occs": [
+      "w10622occ4"
+     ],
+     "line": 78,
+     "text": "Lyra",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ5",
+     "occs": [
+      "w10622occ5"
+     ],
+     "line": 84,
+     "text": "Lyra",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ6",
+     "occs": [
+      "w10622occ6"
+     ],
+     "line": 96,
+     "text": "Lyra",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ7",
+     "occs": [
+      "w10622occ7"
+     ],
+     "line": 100,
+     "text": "Lyra",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ8",
+     "occs": [
+      "w10622occ8"
+     ],
+     "line": 104,
+     "text": "Lyra",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ9",
+     "occs": [
+      "w10622occ9"
+     ],
+     "line": 108,
+     "text": "Lyra",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ10",
+     "occs": [
+      "w10622occ10"
+     ],
+     "line": 120,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ11",
+     "occs": [
+      "w10622occ11"
+     ],
+     "line": 122,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ12",
+     "occs": [
+      "w10622occ12"
+     ],
+     "line": 132,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ13",
+     "occs": [
+      "w10622occ13"
+     ],
+     "line": 138,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ14",
+     "occs": [
+      "w10622occ14"
+     ],
+     "line": 140,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ15",
+     "occs": [
+      "w10622occ15"
+     ],
+     "line": 156,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ16",
+     "occs": [
+      "w10622occ16"
+     ],
+     "line": 158,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ17",
+     "occs": [
+      "w10622occ17"
+     ],
+     "line": 168,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ18",
+     "occs": [
+      "w10622occ18"
+     ],
+     "line": 172,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ19",
+     "occs": [
+      "w10622occ19"
+     ],
+     "line": 180,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w10622occ20",
+     "occs": [
+      "w10622occ20"
+     ],
+     "line": 186,
+     "text": "Lyra",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     76,
+     80
+    ],
+    [
+     82,
+     86
+    ],
+    [
+     94,
+     98
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     102,
+     110
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     170,
+     174
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     184,
+     188
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "highland giants",
+   "variants": [
+    {
+     "surface": "the Highland Giants",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ22"
+    },
+    {
+     "surface": "The Highland Giants",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w10occ20"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4023",
+     "occs": [
+      "w4023",
+      "w1378"
+     ],
+     "line": 22,
+     "text": "Highland Giants",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4023occ2",
+     "occs": [
+      "w4023occ2",
+      "w1378occ3"
+     ],
+     "line": 62,
+     "text": "Highland Giants",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4023occ3",
+     "occs": [
+      "w4023occ3",
+      "w1378occ4"
+     ],
+     "line": 70,
+     "text": "Highland Giants",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4023occ5",
+     "occs": [
+      "w4023occ5",
+      "w1378occ5"
+     ],
+     "line": 80,
+     "text": "Highland Giants",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4023occ6",
+     "occs": [
+      "w4023occ6",
+      "w1378occ6"
+     ],
+     "line": 92,
+     "text": "Highland Giants",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4023occ7",
+     "occs": [
+      "w4023occ7",
+      "w1378occ7"
+     ],
+     "line": 110,
+     "text": "Highland Giants",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4023occ11",
+     "occs": [
+      "w4023occ11",
+      "w1378occ8"
+     ],
+     "line": 184,
+     "text": "Highland Giants",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     110,
+     110
+    ],
+    [
+     184,
+     184
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Highland Giants",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "The Highland Giants",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22,
+    62,
+    70,
+    80,
+    82,
+    92,
+    110,
+    184
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 80,
+     "words": "in the mountains",
+     "ref": "ancestral_debt/departure_and_determination#w19occ15",
+     "place": "The Highland Giants",
+     "verdict": "yes"
+    },
+    {
+     "line": 80,
+     "words": "The peaks",
+     "ref": "ancestral_debt/departure_and_determination#w10occ25",
+     "place": "The Highland Giants",
+     "verdict": "yes"
+    },
+    {
+     "line": 82,
+     "words": "cliff face",
+     "ref": "ancestral_debt/departure_and_determination#w624",
+     "place": "The Highland Giants",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "stones arranging themselves into steps",
+     "ref": "ancestral_debt/departure_and_determination#w1886",
+     "place": "The Highland Giants",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 1221,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no"
+  },
+  {
+   "key": "shadow paths between worlds",
+   "variants": [
+    {
+     "surface": "The shadow paths between worlds",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w10occ21"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w799occ5",
+     "occs": [
+      "w799occ5",
+      "w917",
+      "w22occ2",
+      "w3155"
+     ],
+     "line": 24,
+     "text": "shadow paths between worlds",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w799occ16",
+     "occs": [
+      "w799occ16",
+      "w917occ3",
+      "w22occ5",
+      "w3155occ2"
+     ],
+     "line": 64,
+     "text": "shadow paths between worlds",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The shadow paths between worlds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 735,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | unclear"
+  },
+  {
+   "key": "sanctuary",
+   "variants": [
+    {
+     "surface": "the sanctuary",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ28"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4884",
+     "occs": [
+      "w4884"
+     ],
+     "line": 4,
+     "text": "sanctuary",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4884occ2",
+     "occs": [
+      "w4884occ2"
+     ],
+     "line": 16,
+     "text": "sanctuary",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4884occ3",
+     "occs": [
+      "w4884occ3"
+     ],
+     "line": 32,
+     "text": "sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     32,
+     32
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the sanctuary",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    16,
+    32
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 32,
+     "words": "the sanctuary",
+     "ref": "ancestral_debt/departure_and_determination#w20occ28",
+     "place": "the sanctuary",
+     "verdict": "yes"
+    },
+    {
+     "line": 32,
+     "words": "Books fell from shelves",
+     "ref": "ancestral_debt/departure_and_determination#w19355",
+     "place": "the sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "delicate instruments",
+     "ref": "ancestral_debt/departure_and_determination#w384",
+     "place": "the sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "Through the windows",
+     "ref": "ancestral_debt/departure_and_determination#w1117",
+     "place": "the sanctuary",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "trees",
+     "ref": "ancestral_debt/departure_and_determination#w1714",
+     "place": "the sanctuary",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "beneath Kavurn's Echo",
+     "occ": [
+      "w341",
+      "w18767",
+      "p117occ2",
+      "w9131"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w341",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "appearance",
+     "words": "fractured, prismatic display",
+     "occ": [
+      "w2541",
+      "p26occ2",
+      "w2132",
+      "w5595"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2541",
+     "in_pass2": false
+    },
+    {
+     "line": 16,
+     "kind": "function",
+     "words": "a vibration that seemed to originate from somewhere far deeper than the building's foundations",
+     "occ": [
+      "w27occ3",
+      "w1473",
+      "w60occ3",
+      "w780",
+      "w71occ4",
+      "w10989",
+      "w63occ4",
+      "w2106",
+      "w2165",
+      "w847",
+      "w253",
+      "w20occ17",
+      "w899",
+      "p117occ6",
+      "w2611"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w27occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Books fell from shelves",
+     "occ": [
+      "w19355",
+      "w584",
+      "w63occ6",
+      "w4995"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w19355",
+     "in_pass2": true
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "delicate instruments",
+     "occ": [
+      "w384",
+      "w4513"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w384",
+     "in_pass2": true
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Through the windows",
+     "occ": [
+      "w1117",
+      "w20occ29",
+      "w409occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1117",
+     "in_pass2": true
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "trees",
+     "occ": [
+      "w1714"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1714",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 883,
+    "generated_tokens": 115,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n4 | surroundings | beneath Kavurn's Echo\n4 | appearance | fractured, prismatic display\n16 | function | a vibration that seemed to originate from somewhere far deeper than the building's foundations\n32 | surroundings | Books fell from shelves\n32 | surroundings | delicate instruments\n32 | surroundings | Through the windows\n32 | surroundings | trees"
+  },
+  {
+   "key": "trees",
+   "variants": [
+    {
+     "surface": "the trees",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ30"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w1714",
+     "occs": [
+      "w1714"
+     ],
+     "line": 32,
+     "text": "trees",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     32,
+     32
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "center of the chamber",
+   "variants": [
+    {
+     "surface": "the center of the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ39"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2070",
+     "occs": [
+      "w2070",
+      "w38occ11",
+      "w20occ40",
+      "w2662occ2"
+     ],
+     "line": 46,
+     "text": "center of the chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the center of the chamber",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 46,
+     "words": "center of the chamber",
+     "ref": "ancestral_debt/departure_and_determination#w2070",
+     "place": "the center of the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "shadows were deepest",
+     "ref": "ancestral_debt/departure_and_determination#w2068occ2",
+     "place": "the center of the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "Shadow-light erupted around her",
+     "ref": "ancestral_debt/departure_and_determination#w4417",
+     "place": "the center of the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "opened into corridors",
+     "ref": "ancestral_debt/departure_and_determination#w1407",
+     "place": "the center of the chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "where the shadows were deepest",
+     "occ": [
+      "w29occ3",
+      "w20occ41",
+      "w2068occ2",
+      "w365occ2",
+      "w301"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w29occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 706,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n46 | surroundings | where the shadows were deepest"
+  },
+  {
+   "key": "earth's dimensional space",
+   "variants": [
+    {
+     "surface": "Earth's dimensional space",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w116occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w116occ3",
+     "occs": [
+      "w116occ3",
+      "p117occ16",
+      "w95occ3",
+      "w190"
+     ],
+     "line": 50,
+     "text": "Earth's dimensional space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth's dimensional space",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    50
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 50,
+     "words": "threads of darkness",
+     "ref": "ancestral_debt/departure_and_determination#w5093",
+     "place": "Earth's dimensional space",
+     "verdict": "no"
+    },
+    {
+     "line": 50,
+     "words": "across unimaginable distances",
+     "ref": "ancestral_debt/departure_and_determination#w84occ4",
+     "place": "Earth's dimensional space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "shadow corridors around her",
+     "occ": [
+      "w799occ11",
+      "w2206occ2",
+      "w267occ4",
+      "w109occ12"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w799occ11",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "pathways within Earth's dimensional space",
+     "occ": [
+      "w122occ2",
+      "w258",
+      "w116occ3",
+      "p117occ16",
+      "w95occ3",
+      "w190"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w122occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "routes that stretched across the cosmic void",
+     "occ": [
+      "w3377",
+      "w60occ7",
+      "w1020",
+      "w84occ3",
+      "w20occ45",
+      "w58",
+      "w1123"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w3377",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "threads of darkness that connected shadow to shadow",
+     "occ": [
+      "w5093",
+      "w38occ12",
+      "w1694",
+      "w60occ8",
+      "w1007",
+      "w799occ12",
+      "w71occ17",
+      "w799occ13"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w5093",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 667,
+    "generated_tokens": 64,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n50 | surroundings | shadow corridors around her\n50 | surroundings | pathways within Earth's dimensional space\n50 | surroundings | routes that stretched across the cosmic void\n50 | surroundings | threads of darkness that connected shadow to shadow"
+  },
+  {
+   "key": "cosmic void",
+   "variants": [
+    {
+     "surface": "the cosmic void",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ45"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w58",
+     "occs": [
+      "w58",
+      "w1123"
+     ],
+     "line": 50,
+     "text": "cosmic void",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cosmic void",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    50
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 50,
+     "words": "threads of darkness",
+     "ref": "ancestral_debt/departure_and_determination#w5093",
+     "place": "the cosmic void",
+     "verdict": "no"
+    },
+    {
+     "line": 50,
+     "words": "across unimaginable distances",
+     "ref": "ancestral_debt/departure_and_determination#w84occ4",
+     "place": "the cosmic void",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "routes that stretched across the cosmic void",
+     "occ": [
+      "w3377",
+      "w60occ7",
+      "w1020",
+      "w84occ3",
+      "w20occ45",
+      "w58",
+      "w1123"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w3377",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 666,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n50 | surroundings | routes that stretched across the cosmic void"
+  },
+  {
+   "key": "shadow realm",
+   "variants": [
+    {
+     "surface": "the shadow realm",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ46"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w799occ14",
+     "occs": [
+      "w799occ14",
+      "w5106"
+     ],
+     "line": 52,
+     "text": "shadow realm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the shadow realm",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "a web of interconnected darknesses",
+     "ref": "ancestral_debt/departure_and_determination#w27occ9",
+     "place": "the shadow realm",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "areas where the shadows writhed and twisted unnaturally",
+     "ref": "ancestral_debt/departure_and_determination#w865",
+     "place": "the shadow realm",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "concentrated darkness",
+     "ref": "ancestral_debt/departure_and_determination#w1362",
+     "place": "the shadow realm",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "the natural shadow paths",
+     "ref": "ancestral_debt/departure_and_determination#w20occ51",
+     "place": "the shadow realm",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 52,
+     "kind": "appearance",
+     "words": "a web of interconnected darknesses",
+     "occ": [
+      "w27occ9",
+      "w2815",
+      "w38occ13",
+      "w2799",
+      "w19358"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w27occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "areas where the shadows writhed and twisted unnaturally",
+     "occ": [
+      "w865",
+      "w29occ4",
+      "w20occ48",
+      "w2068occ4",
+      "w6037",
+      "w24occ8",
+      "w4034",
+      "w2908"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w865",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "concentrated darkness around the Martian Void Spire",
+     "occ": [
+      "w1362",
+      "w1694occ2",
+      "w267occ5",
+      "w20occ50",
+      "w13030",
+      "w5570occ4",
+      "w11128occ4"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1362",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "the natural shadow paths",
+     "occ": [
+      "w20occ51",
+      "w1888",
+      "w799occ15",
+      "w917occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ51",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 712,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n52 | appearance | a web of interconnected darknesses\n52 | surroundings | areas where the shadows writhed and twisted unnaturally\n52 | surroundings | concentrated darkness around the Martian Void Spire\n52 | surroundings | the natural shadow paths"
+  },
+  {
+   "key": "areas where the shadows writhed and twisted unnaturally",
+   "variants": [
+    {
+     "surface": "areas where the shadows writhed and twisted unnaturally",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w865"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w865",
+     "occs": [
+      "w865",
+      "w29occ4",
+      "w20occ48",
+      "w2068occ4",
+      "w6037",
+      "w24occ8",
+      "w4034",
+      "w2908"
+     ],
+     "line": 52,
+     "text": "areas where the shadows writhed and twisted unnaturally",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "areas where the shadows writhed and twisted unnaturally",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "concentrated darkness",
+     "ref": "ancestral_debt/departure_and_determination#w1362",
+     "place": "areas where the shadows writhed and twisted unnaturally",
+     "verdict": "yes"
+    },
+    {
+     "line": 52,
+     "words": "areas where the shadows writhed and twisted unnaturally",
+     "ref": "ancestral_debt/departure_and_determination#w865",
+     "place": "areas where the shadows writhed and twisted unnaturally",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 52,
+     "kind": "place",
+     "words": "areas where the shadows writhed and twisted unnaturally",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 715,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n52 | place | areas where the shadows writhed and twisted unnaturally"
+  },
+  {
+   "key": "martian void spire",
+   "variants": [
+    {
+     "surface": "the Martian Void Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ50"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w13030",
+     "occs": [
+      "w13030",
+      "w5570occ4",
+      "w11128occ4"
+     ],
+     "line": 52,
+     "text": "Martian Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w13030occ2",
+     "occs": [
+      "w13030occ2",
+      "w5570occ5",
+      "w11128occ5"
+     ],
+     "line": 64,
+     "text": "Martian Void Spire",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Martian Void Spire",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52,
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "a web of interconnected darknesses",
+     "ref": "ancestral_debt/departure_and_determination#w27occ9",
+     "place": "the Martian Void Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "concentrated darkness",
+     "ref": "ancestral_debt/departure_and_determination#w1362",
+     "place": "the Martian Void Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "areas where the shadows writhed and twisted unnaturally",
+     "ref": "ancestral_debt/departure_and_determination#w865",
+     "place": "the Martian Void Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "the Martian Void Spire",
+     "ref": "ancestral_debt/departure_and_determination#w20occ50",
+     "place": "the Martian Void Spire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "Mars hung before her in the shadow realm",
+     "occ": [
+      "w13002occ8",
+      "w1364",
+      "w326",
+      "w109occ13",
+      "w19occ10",
+      "w20occ46",
+      "w799occ14",
+      "w5106"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w13002occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "areas where the shadows writhed and twisted unnaturally",
+     "occ": [
+      "w865",
+      "w29occ4",
+      "w20occ48",
+      "w2068occ4",
+      "w6037",
+      "w24occ8",
+      "w4034",
+      "w2908"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w865",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "the concentrated darkness around the Martian Void Spire",
+     "occ": [
+      "w20occ49",
+      "w1362",
+      "w1694occ2",
+      "w267occ5",
+      "w20occ50",
+      "w13030",
+      "w5570occ4",
+      "w11128occ4"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ49",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "where Anunnaki energies corrupted the natural shadow paths",
+     "occ": [
+      "w29occ5",
+      "w2976occ2",
+      "w6055occ2",
+      "w4792",
+      "w20occ51",
+      "w1888",
+      "w799occ15",
+      "w917occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w29occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 64,
+     "kind": "surroundings",
+     "words": "The shadow paths between worlds",
+     "occ": [
+      "w10occ21",
+      "w799occ16",
+      "w917occ3",
+      "w22occ5",
+      "w3155occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w10occ21",
+     "in_pass2": false
+    },
+    {
+     "line": 64,
+     "kind": "surroundings",
+     "words": "the entire network",
+     "occ": [
+      "w20occ64",
+      "w381occ2",
+      "w2800occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ64",
+     "in_pass2": false
+    },
+    {
+     "line": 64,
+     "kind": "surroundings",
+     "words": "Anunnaki forces controlling the Martian Void Spire",
+     "occ": [
+      "w2976occ3",
+      "w476",
+      "w3451",
+      "w20occ65",
+      "w13030occ2",
+      "w5570occ5",
+      "w11128occ5"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2976occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 811,
+    "generated_tokens": 128,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n52 | surroundings | Mars hung before her in the shadow realm\n52 | surroundings | areas where the shadows writhed and twisted unnaturally\n52 | surroundings | the concentrated darkness around the Martian Void Spire\n52 | surroundings | where Anunnaki energies corrupted the natural shadow paths\n64 | surroundings | the shadow paths between worlds\n64 | surroundings | the entire network\n64 | surroundings | Anunnaki forces controlling the Martian Void Spire"
+  },
+  {
+   "key": "keen's resonance",
+   "variants": [
+    {
+     "surface": "Keen's resonance",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w6613occ3"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w6613occ3",
+     "occs": [
+      "w6613occ3",
+      "p117occ17",
+      "w496occ4"
+     ],
+     "line": 54,
+     "text": "Keen's resonance",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "floor",
+   "variants": [
+    {
+     "surface": "the floor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ56"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w3710",
+     "occs": [
+      "w3710"
+     ],
+     "line": 58,
+     "text": "floor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the floor",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "darkness so absolute it seemed to devour light itself",
+     "ref": "ancestral_debt/departure_and_determination#w1694occ3",
+     "place": "the floor",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "the shattered remains of the amplifier",
+     "ref": "ancestral_debt/departure_and_determination#w20occ54",
+     "place": "the floor",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "where she had stood",
+     "ref": "ancestral_debt/departure_and_determination#w29occ6",
+     "place": "the floor",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a chamber",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 703,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\n58 | surroundings | a chamber"
+  },
+  {
+   "key": "anunnaki forces",
+   "variants": [
+    {
+     "surface": "Anunnaki forces",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w2976occ3"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2976occ3",
+     "occs": [
+      "w2976occ3",
+      "w476"
+     ],
+     "line": 64,
+     "text": "Anunnaki forces",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mountain air",
+   "variants": [
+    {
+     "surface": "The mountain air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w10occ22"
+    },
+    {
+     "surface": "the mountain air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ95"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w717",
+     "occs": [
+      "w717",
+      "w1245"
+     ],
+     "line": 70,
+     "text": "mountain air",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w717occ3",
+     "occs": [
+      "w717occ3",
+      "w1245occ5"
+     ],
+     "line": 114,
+     "text": "mountain air",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ],
+    [
+     114,
+     114
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "territory of the highland giants",
+   "variants": [
+    {
+     "surface": "the territory of the Highland Giants",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ66"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2710",
+     "occs": [
+      "w2710",
+      "w38occ17",
+      "w20occ67",
+      "w4023occ3",
+      "w1378occ4"
+     ],
+     "line": 70,
+     "text": "territory of the Highland Giants",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the territory of the Highland Giants",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "mountain air bit with crystalline sharpness",
+     "ref": "ancestral_debt/departure_and_determination#w717",
+     "place": "the territory of the Highland Giants",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "thin atmosphere of the upper peaks",
+     "ref": "ancestral_debt/departure_and_determination#w955",
+     "place": "the territory of the Highland Giants",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "cold",
+     "ref": "ancestral_debt/departure_and_determination#w2268",
+     "place": "the territory of the Highland Giants",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "mountain air bit with crystalline sharpness",
+     "occ": [
+      "w717",
+      "w1245",
+      "w11306",
+      "w88occ16",
+      "w36occ4",
+      "w8831"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w717",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "thin atmosphere of the upper peaks",
+     "occ": [
+      "w955",
+      "w1244",
+      "w38occ18",
+      "w20occ70",
+      "w2535",
+      "w2577"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w955",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "cold",
+     "occ": [
+      "w2268"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2268",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n70 | surroundings | mountain air bit with crystalline sharpness\n70 | surroundings | thin atmosphere of the upper peaks\n70 | surroundings | cold"
+  },
+  {
+   "key": "upper peaks",
+   "variants": [
+    {
+     "surface": "the upper peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ70"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2535",
+     "occs": [
+      "w2535",
+      "w2577"
+     ],
+     "line": 70,
+     "text": "upper peaks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the upper peaks",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70,
+    72
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "mountain air bit with crystalline sharpness",
+     "ref": "ancestral_debt/departure_and_determination#w717",
+     "place": "the upper peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "thin atmosphere",
+     "ref": "ancestral_debt/departure_and_determination#w955",
+     "place": "the upper peaks",
+     "verdict": "yes"
+    },
+    {
+     "line": 70,
+     "words": "cold",
+     "ref": "ancestral_debt/departure_and_determination#w2268",
+     "place": "the upper peaks",
+     "verdict": "yes"
+    },
+    {
+     "line": 70,
+     "words": "stellar fusion provided its own warmth",
+     "ref": "ancestral_debt/departure_and_determination#w3071occ2",
+     "place": "the upper peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "thin air",
+     "ref": "ancestral_debt/departure_and_determination#w955occ2",
+     "place": "the upper peaks",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "mountain air bit with crystalline sharpness",
+     "occ": [
+      "w717",
+      "w1245",
+      "w11306",
+      "w88occ16",
+      "w36occ4",
+      "w8831"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w717",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "cold affected him",
+     "occ": [
+      "w2268",
+      "w10332",
+      "w3149occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2268",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "thin atmosphere of the upper peaks",
+     "occ": [
+      "w955",
+      "w1244",
+      "w38occ18",
+      "w20occ70",
+      "w2535",
+      "w2577"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w955",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "stellar fusion provided its own warmth",
+     "occ": [
+      "w3071occ2",
+      "w7914",
+      "w887",
+      "w265occ7",
+      "w928occ2",
+      "w1744"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w3071occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 765,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\n70 | surroundings | mountain air bit with crystalline sharpness\n70 | surroundings | cold affected him\n70 | surroundings | thin atmosphere of the upper peaks\n70 | surroundings | stellar fusion provided its own warmth"
+  },
+  {
+   "key": "conditioning herbs",
+   "variants": [
+    {
+     "surface": "the conditioning herbs",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ72"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w8398",
+     "occs": [
+      "w8398",
+      "w13915"
+     ],
+     "line": 72,
+     "text": "conditioning herbs",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "aetherhold",
+   "variants": [
+    {
+     "surface": "The Aetherhold",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w10occ23"
+    },
+    {
+     "surface": "Aetherhold",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w12174occ5"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w12174",
+     "occs": [
+      "w12174"
+     ],
+     "line": 76,
+     "text": "Aetherhold",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w12174occ2",
+     "occs": [
+      "w12174occ2"
+     ],
+     "line": 86,
+     "text": "Aetherhold",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w12174occ3",
+     "occs": [
+      "w12174occ3"
+     ],
+     "line": 106,
+     "text": "Aetherhold",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w12174occ4",
+     "occs": [
+      "w12174occ4"
+     ],
+     "line": 148,
+     "text": "Aetherhold",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w12174occ5",
+     "occs": [
+      "w12174occ5"
+     ],
+     "line": 182,
+     "text": "Aetherhold",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     148,
+     148
+    ],
+    [
+     182,
+     182
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Aetherhold",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "Aetherhold",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    76,
+    86,
+    106,
+    148,
+    182
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 76,
+     "words": "just beyond that ridge",
+     "ref": "ancestral_debt/departure_and_determination#w1079occ2",
+     "place": "The Aetherhold",
+     "verdict": "no"
+    },
+    {
+     "line": 76,
+     "words": "peaks that seemed to scrape the sky itself",
+     "ref": "ancestral_debt/departure_and_determination#w2577occ2",
+     "place": "The Aetherhold",
+     "verdict": "no"
+    },
+    {
+     "line": 76,
+     "words": "Highland Giant territory",
+     "ref": "ancestral_debt/departure_and_determination#w4023occ4",
+     "place": "The Aetherhold",
+     "verdict": "no"
+    },
+    {
+     "line": 182,
+     "words": "Somewhere among those peaks",
+     "ref": "ancestral_debt/departure_and_determination#w1832",
+     "place": "Aetherhold",
+     "verdict": "yes"
+    },
+    {
+     "line": 182,
+     "words": "the lodge's massive windows",
+     "ref": "ancestral_debt/departure_and_determination#w20occ147",
+     "place": "Aetherhold",
+     "verdict": "no"
+    },
+    {
+     "line": 182,
+     "words": "glowing with an inner light",
+     "ref": "ancestral_debt/departure_and_determination#w1837occ2",
+     "place": "Aetherhold",
+     "verdict": "no"
+    },
+    {
+     "line": 182,
+     "words": "as the stars emerged",
+     "ref": "ancestral_debt/departure_and_determination#w52occ19",
+     "place": "Aetherhold",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 76,
+     "kind": "surroundings",
+     "words": "peaks that seemed to scrape the sky itself",
+     "occ": [
+      "w2577occ2",
+      "w60occ11",
+      "w780occ5",
+      "w71occ25",
+      "w12924",
+      "w20occ74",
+      "w445",
+      "w271occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2577occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 76,
+     "kind": "surroundings",
+     "words": "Highland Giant territory",
+     "occ": [
+      "w4023occ4",
+      "w1399",
+      "w2710occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w4023occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "wandering the peaks",
+     "occ": [
+      "w5791",
+      "w20occ78",
+      "w2577occ4"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w5791",
+     "in_pass2": false
+    },
+    {
+     "line": 106,
+     "kind": "surroundings",
+     "words": "the gap",
+     "occ": [
+      "w20occ88",
+      "w834occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ88",
+     "in_pass2": false
+    },
+    {
+     "line": 148,
+     "kind": "surroundings",
+     "words": "initial threshold",
+     "occ": [
+      "w552",
+      "w2052"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w552",
+     "in_pass2": false
+    },
+    {
+     "line": 182,
+     "kind": "surroundings",
+     "words": "peaks of the surrounding mountains",
+     "occ": [
+      "w2577occ6",
+      "w38occ47",
+      "w20occ149",
+      "w2685",
+      "w2184occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2577occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 182,
+     "kind": "surroundings",
+     "words": "the lodge's massive windows",
+     "occ": [
+      "w20occ147",
+      "w19379",
+      "p117occ38",
+      "w420occ2",
+      "w409occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ147",
+     "in_pass2": true
+    },
+    {
+     "line": 182,
+     "kind": "surroundings",
+     "words": "glowing with an inner light",
+     "occ": [
+      "w1837occ2",
+      "w88occ32",
+      "w1138occ8",
+      "w5954",
+      "w1136occ9"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1837occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 182,
+     "kind": "surroundings",
+     "words": "as the stars emerged",
+     "occ": [
+      "w52occ19",
+      "w20occ150",
+      "w1133occ2",
+      "w1236occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w52occ19",
+     "in_pass2": true
+    },
+    {
+     "line": 182,
+     "kind": "spatial",
+     "words": "Somewhere among those peaks",
+     "occ": [
+      "w1832",
+      "w666",
+      "w407occ6",
+      "w2577occ7"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1832",
+     "in_pass2": true
+    },
+    {
+     "line": 182,
+     "kind": "spatial",
+     "words": "within it",
+     "occ": [
+      "w258occ4",
+      "w281occ18"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w258occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.1,
+    "truncated": false,
+    "prompt_tokens": 1099,
+    "generated_tokens": 178,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\n76 | surroundings | peaks that seemed to scrape the sky itself\n76 | surroundings | Highland Giant territory\n86 | surroundings | wandering the peaks\n106 | surroundings | the gap\n148 | surroundings | initial threshold\n182 | surroundings | peaks of the surrounding mountains\n182 | surroundings | the lodge's massive windows\n182 | surroundings | glowing with an inner light\n182 | surroundings | as the stars emerged\n182 | spatial | Somewhere among those peaks\n182 | spatial | within it"
+  },
+  {
+   "key": "series of peaks",
+   "variants": [
+    {
+     "surface": "a series of peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w27occ13"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w9800",
+     "occs": [
+      "w9800",
+      "w38occ19",
+      "w2577occ2"
+     ],
+     "line": 76,
+     "text": "series of peaks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a series of peaks",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    76
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 76,
+     "words": "seemed to scrape the sky itself",
+     "ref": "ancestral_debt/departure_and_determination#w780occ5",
+     "place": "a series of peaks",
+     "verdict": "yes"
+    },
+    {
+     "line": 76,
+     "words": "beyond that ridge",
+     "ref": "ancestral_debt/departure_and_determination#w378occ2",
+     "place": "a series of peaks",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 76,
+     "kind": "appearance",
+     "words": "a series of peaks that seemed to scrape the sky itself",
+     "occ": [
+      "w27occ13",
+      "w9800",
+      "w38occ19",
+      "w2577occ2",
+      "w60occ11",
+      "w780occ5",
+      "w71occ25",
+      "w12924",
+      "w20occ74",
+      "w445",
+      "w271occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w27occ13",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 671,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n76 | appearance | a series of peaks that seemed to scrape the sky itself"
+  },
+  {
+   "key": "sky",
+   "variants": [
+    {
+     "surface": "the sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ159"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w445",
+     "occs": [
+      "w445"
+     ],
+     "line": 76,
+     "text": "sky",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w445occ2",
+     "occs": [
+      "w445occ2"
+     ],
+     "line": 146,
+     "text": "sky",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w445occ3",
+     "occs": [
+      "w445occ3"
+     ],
+     "line": 192,
+     "text": "sky",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ],
+    [
+     146,
+     146
+    ],
+    [
+     192,
+     192
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the sky",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    76,
+    146,
+    192
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 192,
+     "words": "the sky itself",
+     "ref": "ancestral_debt/departure_and_determination#w20occ159",
+     "place": "the sky",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 76,
+     "kind": "surroundings",
+     "words": "scrape the sky itself",
+     "occ": [
+      "w12924",
+      "w20occ74",
+      "w445",
+      "w271occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w12924",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 146,
+     "kind": "figurative",
+     "words": "pale color of winter sky",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 192,
+     "kind": "figurative",
+     "words": "judgment of the sky itself",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 804,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\nf1 | yes\n76 | surroundings | scrape the sky itself\n146 | figurative | pale color of winter sky\n192 | figurative | judgment of the sky itself"
+  },
+  {
+   "key": "highland giant territory",
+   "variants": [
+    {
+     "surface": "Highland Giant territory",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w4023occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4023occ4",
+     "occs": [
+      "w4023occ4",
+      "w1399",
+      "w2710occ2"
+     ],
+     "line": 76,
+     "text": "Highland Giant territory",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w4023occ10",
+     "occs": [
+      "w4023occ10",
+      "w1399occ3",
+      "w2710occ3"
+     ],
+     "line": 162,
+     "text": "Highland Giant territory",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Highland Giant territory",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    76,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 752,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | unclear"
+  },
+  {
+   "key": "mountains",
+   "variants": [
+    {
+     "surface": "the mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ76"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2184",
+     "occs": [
+      "w2184"
+     ],
+     "line": 80,
+     "text": "mountains",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2184occ2",
+     "occs": [
+      "w2184occ2"
+     ],
+     "line": 182,
+     "text": "mountains",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     80,
+     80
+    ],
+    [
+     182,
+     182
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountains",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    80,
+    82,
+    182
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 82,
+     "words": "cliff face",
+     "ref": "ancestral_debt/departure_and_determination#w624",
+     "place": "the mountains",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 80,
+     "kind": "inhabitant",
+     "words": "The Highland Giants don't just live in the mountains",
+     "occ": [
+      "w10occ24",
+      "w4023occ5",
+      "w1378occ5",
+      "w879occ2",
+      "p395occ3",
+      "w1079occ4",
+      "w3411",
+      "w19occ15",
+      "w20occ76",
+      "w2184"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w10occ24",
+     "in_pass2": false
+    },
+    {
+     "line": 82,
+     "kind": "surroundings",
+     "words": "stones arranging themselves into steps that hadn't existed moments before",
+     "occ": [
+      "w1886",
+      "w1820",
+      "w705",
+      "w65occ7",
+      "w1401",
+      "w60occ12",
+      "w98occ8",
+      "p395occ4",
+      "w18occ3",
+      "w1488",
+      "w326occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1886",
+     "in_pass2": false
+    },
+    {
+     "line": 182,
+     "kind": "appearance",
+     "words": "peaks of the surrounding mountains glowing with an inner light",
+     "occ": [
+      "w2577occ6",
+      "w38occ47",
+      "w20occ149",
+      "w2685",
+      "w2184occ2",
+      "w1837occ2",
+      "w88occ32",
+      "w1138occ8",
+      "w5954",
+      "w1136occ9"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2577occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 182,
+     "kind": "surroundings",
+     "words": "Somewhere among those peaks was Aetherhold",
+     "occ": [
+      "w1832",
+      "w666",
+      "w407occ6",
+      "w2577occ7",
+      "w69occ10",
+      "w12174occ5"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1832",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 794,
+    "generated_tokens": 82,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\n80 | inhabitant | The Highland Giants don't just live in the mountains\n82 | surroundings | stones arranging themselves into steps that hadn't existed moments before\n182 | appearance | peaks of the surrounding mountains glowing with an inner light\n182 | surroundings | Somewhere among those peaks was Aetherhold"
+  },
+  {
+   "key": "path ahead",
+   "variants": [
+    {
+     "surface": "the path ahead",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ77"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w5188occ2",
+     "occs": [
+      "w5188occ2",
+      "w1807"
+     ],
+     "line": 82,
+     "text": "path ahead",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     82
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the path ahead",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    82
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 82,
+     "words": "narrow trail",
+     "ref": "ancestral_debt/departure_and_determination#w7153",
+     "place": "the path ahead",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "proper road",
+     "ref": "ancestral_debt/departure_and_determination#w273",
+     "place": "the path ahead",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "cliff face",
+     "ref": "ancestral_debt/departure_and_determination#w624",
+     "place": "the path ahead",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "steps",
+     "ref": "ancestral_debt/departure_and_determination#w1401",
+     "place": "the path ahead",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "stones",
+     "ref": "ancestral_debt/departure_and_determination#w1886",
+     "place": "the path ahead",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 82,
+     "kind": "former_state",
+     "words": "What had been a narrow trail along a cliff face widened into a proper road",
+     "occ": [
+      "w411",
+      "w98occ7",
+      "w244occ4",
+      "w27occ14",
+      "w7153",
+      "w11288",
+      "w430",
+      "w27occ15",
+      "w624",
+      "w625",
+      "w1943",
+      "w65occ6",
+      "w27occ16",
+      "w273",
+      "w14154"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w411",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 669,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n82 | former_state | What had been a narrow trail along a cliff face widened into a proper road"
+  },
+  {
+   "key": "narrow trail along a cliff face",
+   "variants": [
+    {
+     "surface": "a narrow trail along a cliff face",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w27occ14"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w7153",
+     "occs": [
+      "w7153",
+      "w11288",
+      "w430",
+      "w27occ15",
+      "w624",
+      "w625"
+     ],
+     "line": 82,
+     "text": "narrow trail along a cliff face",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     82
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a narrow trail along a cliff face",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    82
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 82,
+     "words": "narrow trail",
+     "ref": "ancestral_debt/departure_and_determination#w7153",
+     "place": "a narrow trail along a cliff face",
+     "verdict": "yes"
+    },
+    {
+     "line": 82,
+     "words": "along a cliff face",
+     "ref": "ancestral_debt/departure_and_determination#w430",
+     "place": "a narrow trail along a cliff face",
+     "verdict": "yes"
+    },
+    {
+     "line": 82,
+     "words": "widened into a proper road",
+     "ref": "ancestral_debt/departure_and_determination#w1943",
+     "place": "a narrow trail along a cliff face",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "stones",
+     "ref": "ancestral_debt/departure_and_determination#w1886",
+     "place": "a narrow trail along a cliff face",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "steps",
+     "ref": "ancestral_debt/departure_and_determination#w1401",
+     "place": "a narrow trail along a cliff face",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 82,
+     "kind": "former_state",
+     "words": "a narrow trail along a cliff face",
+     "occ": [
+      "w27occ14",
+      "w7153",
+      "w11288",
+      "w430",
+      "w27occ15",
+      "w624",
+      "w625"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w27occ14",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 688,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n82 | former_state | a narrow trail along a cliff face"
+  },
+  {
+   "key": "proper road",
+   "variants": [
+    {
+     "surface": "a proper road",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w27occ16"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w273",
+     "occs": [
+      "w273",
+      "w14154"
+     ],
+     "line": 82,
+     "text": "proper road",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     82
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a proper road",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    82
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 82,
+     "words": "stones arranging themselves into steps",
+     "ref": "ancestral_debt/departure_and_determination#w1886",
+     "place": "a proper road",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "widened into a proper road",
+     "ref": "ancestral_debt/departure_and_determination#w1943",
+     "place": "a proper road",
+     "verdict": "yes"
+    },
+    {
+     "line": 82,
+     "words": "along a cliff face",
+     "ref": "ancestral_debt/departure_and_determination#w430",
+     "place": "a proper road",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 82,
+     "kind": "former_state",
+     "words": "What had been a narrow trail along a cliff face widened into a proper road",
+     "occ": [
+      "w411",
+      "w98occ7",
+      "w244occ4",
+      "w27occ14",
+      "w7153",
+      "w11288",
+      "w430",
+      "w27occ15",
+      "w624",
+      "w625",
+      "w1943",
+      "w65occ6",
+      "w27occ16",
+      "w273",
+      "w14154"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w411",
+     "in_pass2": true
+    },
+    {
+     "line": 82,
+     "kind": "appearance",
+     "words": "stones arranging themselves into steps that hadn't existed moments before",
+     "occ": [
+      "w1886",
+      "w1820",
+      "w705",
+      "w65occ7",
+      "w1401",
+      "w60occ12",
+      "w98occ8",
+      "p395occ4",
+      "w18occ3",
+      "w1488",
+      "w326occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1886",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 666,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\n82 | former_state | What had been a narrow trail along a cliff face widened into a proper road\n82 | appearance | stones arranging themselves into steps that hadn't existed moments before"
+  },
+  {
+   "key": "stones arranging themselves into steps",
+   "variants": [
+    {
+     "surface": "stones arranging themselves into steps",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w1886"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w1886",
+     "occs": [
+      "w1886",
+      "w1820",
+      "w705",
+      "w65occ7",
+      "w1401"
+     ],
+     "line": 82,
+     "text": "stones arranging themselves into steps",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     82
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "stones arranging themselves into steps",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    82
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 82,
+     "words": "stones arranging themselves into steps",
+     "ref": "ancestral_debt/departure_and_determination#w1886",
+     "place": "stones arranging themselves into steps",
+     "verdict": "yes"
+    },
+    {
+     "line": 82,
+     "words": "hadn't existed moments before",
+     "ref": "ancestral_debt/departure_and_determination#w98occ8",
+     "place": "stones arranging themselves into steps",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 82,
+     "kind": "appearance",
+     "words": "stones arranging themselves into steps",
+     "occ": [
+      "w1886",
+      "w1820",
+      "w705",
+      "w65occ7",
+      "w1401"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1886",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n82 | appearance | stones arranging themselves into steps"
+  },
+  {
+   "key": "peaks",
+   "variants": [
+    {
+     "surface": "the peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ78"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2577",
+     "occs": [
+      "w2577"
+     ],
+     "line": 70,
+     "text": "peaks",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2577occ2",
+     "occs": [
+      "w2577occ2"
+     ],
+     "line": 76,
+     "text": "peaks",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2577occ3",
+     "occs": [
+      "w2577occ3"
+     ],
+     "line": 80,
+     "text": "peaks",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2577occ4",
+     "occs": [
+      "w2577occ4"
+     ],
+     "line": 86,
+     "text": "peaks",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2577occ5",
+     "occs": [
+      "w2577occ5"
+     ],
+     "line": 162,
+     "text": "peaks",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2577occ6",
+     "occs": [
+      "w2577occ6"
+     ],
+     "line": 182,
+     "text": "peaks",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2577occ7",
+     "occs": [
+      "w2577occ7"
+     ],
+     "line": 182,
+     "text": "peaks",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2577occ8",
+     "occs": [
+      "w2577occ8"
+     ],
+     "line": 188,
+     "text": "peaks",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     162,
+     162
+    ],
+    [
+     182,
+     182
+    ],
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the peaks",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70,
+    76,
+    80,
+    86,
+    88,
+    162,
+    164,
+    182,
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 86,
+     "words": "the peaks",
+     "ref": "ancestral_debt/departure_and_determination#w20occ78",
+     "place": "the peaks",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "A sound drifted down from the higher slopes",
+     "ref": "ancestral_debt/departure_and_determination#w233",
+     "place": "the peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "something musical",
+     "ref": "ancestral_debt/departure_and_determination#w128",
+     "place": "the peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "Notes that seemed carved from the air itself",
+     "ref": "ancestral_debt/departure_and_determination#w19364",
+     "place": "the peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "forming melodies that bypassed the ears and resonated directly in their bones",
+     "ref": "ancestral_debt/departure_and_determination#w120",
+     "place": "the peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "around them",
+     "ref": "ancestral_debt/departure_and_determination#w267occ7",
+     "place": "the peaks",
+     "verdict": "yes"
+    },
+    {
+     "line": 162,
+     "words": "the peaks around them began to glow with the light of the setting sun",
+     "ref": "ancestral_debt/departure_and_determination#w20occ137",
+     "place": "the peaks",
+     "verdict": "yes"
+    },
+    {
+     "line": 164,
+     "words": "Threshold Lodge",
+     "ref": "ancestral_debt/departure_and_determination#w6611occ2",
+     "place": "the peaks",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "thin atmosphere of the upper peaks",
+     "occ": [
+      "w955",
+      "w1244",
+      "w38occ18",
+      "w20occ70",
+      "w2535",
+      "w2577"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w955",
+     "in_pass2": false
+    },
+    {
+     "line": 76,
+     "kind": "appearance",
+     "words": "a series of peaks that seemed to scrape the sky itself",
+     "occ": [
+      "w27occ13",
+      "w9800",
+      "w38occ19",
+      "w2577occ2",
+      "w60occ11",
+      "w780occ5",
+      "w71occ25",
+      "w12924",
+      "w20occ74",
+      "w445",
+      "w271occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w27occ13",
+     "in_pass2": false
+    },
+    {
+     "line": 80,
+     "kind": "function",
+     "words": "The peaks respond to their will",
+     "occ": [
+      "w10occ25",
+      "w2577occ3",
+      "w1569",
+      "w71occ26",
+      "w48occ3",
+      "w872occ4"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w10occ25",
+     "in_pass2": false
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "wandering the peaks",
+     "occ": [
+      "w5791",
+      "w20occ78",
+      "w2577occ4"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w5791",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "the peaks around them began to glow with the light of the setting sun",
+     "occ": [
+      "w20occ137",
+      "w2577occ5",
+      "w267occ7",
+      "w147occ9",
+      "w577occ10",
+      "w71occ53",
+      "w1791",
+      "w88occ29",
+      "w20occ138",
+      "w1136occ8",
+      "w38occ40",
+      "w20occ139",
+      "w9580",
+      "w797"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ137",
+     "in_pass2": true
+    },
+    {
+     "line": 182,
+     "kind": "appearance",
+     "words": "the peaks of the surrounding mountains glowing with an inner light",
+     "occ": [
+      "w20occ148",
+      "w2577occ6",
+      "w38occ47",
+      "w20occ149",
+      "w2685",
+      "w2184occ2",
+      "w1837occ2",
+      "w88occ32",
+      "w1138occ8",
+      "w5954",
+      "w1136occ9"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ148",
+     "in_pass2": false
+    },
+    {
+     "line": 182,
+     "kind": "spatial",
+     "words": "Somewhere among those peaks was Aetherhold",
+     "occ": [
+      "w1832",
+      "w666",
+      "w407occ6",
+      "w2577occ7",
+      "w69occ10",
+      "w12174occ5"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1832",
+     "in_pass2": false
+    },
+    {
+     "line": 188,
+     "kind": "spatial",
+     "words": "the distant peaks where his companions would soon face a trial",
+     "occ": [
+      "w20occ154",
+      "w1707",
+      "w2577occ8",
+      "w29occ9",
+      "w136occ16",
+      "w3461",
+      "w704occ3",
+      "w3478occ3",
+      "w625occ3",
+      "w27occ36",
+      "w2601occ4"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ154",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.9,
+    "truncated": false,
+    "prompt_tokens": 1468,
+    "generated_tokens": 203,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | yes\nf7 | yes\nf8 | no\n70 | surroundings | thin atmosphere of the upper peaks\n76 | appearance | a series of peaks that seemed to scrape the sky itself\n80 | function | The peaks respond to their will\n86 | surroundings | wandering the peaks\n162 | surroundings | the peaks around them began to glow with the light of the setting sun\n182 | appearance | the peaks of the surrounding mountains glowing with an inner light\n182 | spatial | Somewhere among those peaks was Aetherhold\n188 | spatial | the distant peaks where his companions would soon face a trial"
+  },
+  {
+   "key": "higher slopes",
+   "variants": [
+    {
+     "surface": "the higher slopes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ79"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w193",
+     "occs": [
+      "w193",
+      "w438"
+     ],
+     "line": 88,
+     "text": "higher slopes",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the higher slopes",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "something musical",
+     "ref": "ancestral_debt/departure_and_determination#w128",
+     "place": "the higher slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "Notes that seemed carved from the air itself",
+     "ref": "ancestral_debt/departure_and_determination#w19364",
+     "place": "the higher slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "forming melodies that bypassed the ears and resonated directly in their bones",
+     "ref": "ancestral_debt/departure_and_determination#w120",
+     "place": "the higher slopes",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "A sound drifted down from the higher slopes",
+     "occ": [
+      "w233",
+      "w567",
+      "w2899",
+      "w402",
+      "w63occ9",
+      "w20occ79",
+      "w193",
+      "w438"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w233",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 665,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n88 | surroundings | a sound drifted down from the higher slopes"
+  },
+  {
+   "key": "voice of air",
+   "variants": [
+    {
+     "surface": "The Voice of Air",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w10occ27"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w8690",
+     "occs": [
+      "w8690",
+      "w38occ21",
+      "w6845"
+     ],
+     "line": 90,
+     "text": "Voice of Air",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w8690occ2",
+     "occs": [
+      "w8690occ2",
+      "w38occ37",
+      "w6845occ2"
+     ],
+     "line": 152,
+     "text": "Voice of Air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w8690occ3",
+     "occs": [
+      "w8690occ3",
+      "w38occ43",
+      "w6845occ3"
+     ],
+     "line": 166,
+     "text": "Voice of Air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w8690occ4",
+     "occs": [
+      "w8690occ4",
+      "w38occ44",
+      "w6845occ4"
+     ],
+     "line": 170,
+     "text": "Voice of Air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w8690occ5",
+     "occs": [
+      "w8690occ5",
+      "w38occ48",
+      "w6845occ5"
+     ],
+     "line": 182,
+     "text": "Voice of Air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w8690occ6",
+     "occs": [
+      "w8690occ6",
+      "w38occ51",
+      "w6845occ6"
+     ],
+     "line": 192,
+     "text": "Voice of Air",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     90,
+     90
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     170,
+     170
+    ],
+    [
+     182,
+     182
+    ],
+    [
+     192,
+     192
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "few groundwalkers",
+   "variants": [
+    {
+     "surface": "Few groundwalkers",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w12082"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w12082",
+     "occs": [
+      "w12082",
+      "w19113"
+     ],
+     "line": 92,
+     "text": "Few groundwalkers",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     92,
+     92
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mountain path",
+   "variants": [
+    {
+     "surface": "the mountain path",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ82"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w717occ2",
+     "occs": [
+      "w717occ2",
+      "w5188occ3"
+     ],
+     "line": 94,
+     "text": "mountain path",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w717occ4",
+     "occs": [
+      "w717occ4",
+      "w5188occ6"
+     ],
+     "line": 162,
+     "text": "mountain path",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     94,
+     94
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountain path",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    94,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 94,
+     "words": "winding upward toward structures that seemed to be carved from cloud as much as stone",
+     "ref": "ancestral_debt/departure_and_determination#w11421",
+     "place": "the mountain path",
+     "verdict": "no"
+    },
+    {
+     "line": 94,
+     "words": "Across the gap, perhaps fifty meters away",
+     "ref": "ancestral_debt/departure_and_determination#w3113",
+     "place": "the mountain path",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "up the mountain path",
+     "ref": "ancestral_debt/departure_and_determination#w1006occ5",
+     "place": "the mountain path",
+     "verdict": "yes"
+    },
+    {
+     "line": 162,
+     "words": "as the day waned and the peaks around them began to glow with the light of the setting sun",
+     "ref": "ancestral_debt/departure_and_determination#w52occ17",
+     "place": "the mountain path",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 94,
+     "kind": "surroundings",
+     "words": "a chasm that hadn't been there seconds before",
+     "occ": [
+      "w27occ17",
+      "w11882",
+      "w60occ16",
+      "w98occ9",
+      "p395occ5",
+      "w244occ5",
+      "w207occ5",
+      "w8417occ2",
+      "w326occ4"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w27occ17",
+     "in_pass2": false
+    },
+    {
+     "line": 94,
+     "kind": "surroundings",
+     "words": "structures that seemed to be carved from cloud as much as stone",
+     "occ": [
+      "w779",
+      "w60occ17",
+      "w780occ7",
+      "w71occ29",
+      "w368occ8",
+      "w443occ2",
+      "w63occ11",
+      "w7942",
+      "w52occ8",
+      "w812occ2",
+      "w52occ9",
+      "w340"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w779",
+     "in_pass2": true
+    },
+    {
+     "line": 94,
+     "kind": "spatial",
+     "words": "Across the gap, perhaps fifty meters away",
+     "occ": [
+      "w3113",
+      "w20occ84",
+      "w834",
+      "p26occ65",
+      "w839",
+      "w2485",
+      "w3161",
+      "w1264occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w3113",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "deeper into Highland Giant territory",
+     "occ": [
+      "w847occ2",
+      "w65occ11",
+      "w4023occ10",
+      "w1399occ3",
+      "w2710occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w847occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "the peaks around them began to glow with the light of the setting sun",
+     "occ": [
+      "w20occ137",
+      "w2577occ5",
+      "w267occ7",
+      "w147occ9",
+      "w577occ10",
+      "w71occ53",
+      "w1791",
+      "w88occ29",
+      "w20occ138",
+      "w1136occ8",
+      "w38occ40",
+      "w20occ139",
+      "w9580",
+      "w797"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ137",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "spatial",
+     "words": "up the mountain path",
+     "occ": [
+      "w1006occ5",
+      "w20occ135",
+      "w717occ4",
+      "w5188occ6"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1006occ5",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 841,
+    "generated_tokens": 122,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\n94 | surroundings | a chasm that hadn't been there seconds before\n94 | surroundings | structures that seemed to be carved from cloud as much as stone\n94 | spatial | Across the gap, perhaps fifty meters away\n162 | surroundings | deeper into Highland Giant territory\n162 | surroundings | the peaks around them began to glow with the light of the setting sun\n162 | spatial | up the mountain path"
+  },
+  {
+   "key": "chasm",
+   "variants": [
+    {
+     "surface": "a chasm",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w27occ17"
+    },
+    {
+     "surface": "the chasm",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ94"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w11882",
+     "occs": [
+      "w11882"
+     ],
+     "line": 94,
+     "text": "chasm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w11882occ2",
+     "occs": [
+      "w11882occ2"
+     ],
+     "line": 114,
+     "text": "chasm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w11882occ3",
+     "occs": [
+      "w11882occ3"
+     ],
+     "line": 116,
+     "text": "chasm",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w11882occ4",
+     "occs": [
+      "w11882occ4"
+     ],
+     "line": 122,
+     "text": "chasm",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w11882occ5",
+     "occs": [
+      "w11882occ5"
+     ],
+     "line": 142,
+     "text": "chasm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     94,
+     94
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     116,
+     116
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a chasm",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "the chasm",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    94,
+    114,
+    116,
+    122,
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 94,
+     "words": "abruptness that left them standing at the edge of a chasm",
+     "ref": "ancestral_debt/departure_and_determination#w8165",
+     "place": "a chasm",
+     "verdict": "no"
+    },
+    {
+     "line": 94,
+     "words": "Across the gap, perhaps fifty meters away",
+     "ref": "ancestral_debt/departure_and_determination#w3113",
+     "place": "a chasm",
+     "verdict": "no"
+    },
+    {
+     "line": 94,
+     "words": "structures that seemed to be carved from cloud as much as stone",
+     "ref": "ancestral_debt/departure_and_determination#w779",
+     "place": "a chasm",
+     "verdict": "no"
+    },
+    {
+     "line": 94,
+     "words": "winding upward toward structures",
+     "ref": "ancestral_debt/departure_and_determination#w11421",
+     "place": "a chasm",
+     "verdict": "no"
+    },
+    {
+     "line": 114,
+     "words": "stellar energy gathering subtly around his form",
+     "ref": "ancestral_debt/departure_and_determination#w3071occ3",
+     "place": "the chasm",
+     "verdict": "no"
+    },
+    {
+     "line": 114,
+     "words": "mountain air",
+     "ref": "ancestral_debt/departure_and_determination#w717occ3",
+     "place": "the chasm",
+     "verdict": "no"
+    },
+    {
+     "line": 116,
+     "words": "currents of wind formed patterns",
+     "ref": "ancestral_debt/departure_and_determination#w93",
+     "place": "the chasm",
+     "verdict": "no"
+    },
+    {
+     "line": 116,
+     "words": "between the two sides of the gap",
+     "ref": "ancestral_debt/departure_and_determination#w22occ7",
+     "place": "the chasm",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "a permanent bridge of solidified air",
+     "ref": "ancestral_debt/departure_and_determination#w27occ24",
+     "place": "the chasm",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 94,
+     "kind": "surroundings",
+     "words": "Across the gap, perhaps fifty meters away",
+     "occ": [
+      "w3113",
+      "w20occ84",
+      "w834",
+      "p26occ65",
+      "w839",
+      "w2485",
+      "w3161",
+      "w1264occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w3113",
+     "in_pass2": true
+    },
+    {
+     "line": 94,
+     "kind": "surroundings",
+     "words": "structures that seemed to be carved from cloud as much as stone",
+     "occ": [
+      "w779",
+      "w60occ17",
+      "w780occ7",
+      "w71occ29",
+      "w368occ8",
+      "w443occ2",
+      "w63occ11",
+      "w7942",
+      "w52occ8",
+      "w812occ2",
+      "w52occ9",
+      "w340"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w779",
+     "in_pass2": true
+    },
+    {
+     "line": 94,
+     "kind": "surroundings",
+     "words": "winding upward toward structures",
+     "occ": [
+      "w11421",
+      "w1135",
+      "w174occ2",
+      "w779"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w11421",
+     "in_pass2": true
+    },
+    {
+     "line": 114,
+     "kind": "surroundings",
+     "words": "stellar energy gathering subtly around his form",
+     "occ": [
+      "w3071occ3",
+      "w375occ4",
+      "w1084occ2",
+      "w4564",
+      "w267occ6",
+      "w136occ10",
+      "w25occ5"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w3071occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 114,
+     "kind": "surroundings",
+     "words": "mountain air",
+     "occ": [
+      "w717occ3",
+      "w1245occ5"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w717occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 116,
+     "kind": "surroundings",
+     "words": "currents of wind formed patterns",
+     "occ": [
+      "w93",
+      "w38occ25",
+      "w579occ4",
+      "w419",
+      "w97occ5"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w93",
+     "in_pass2": true
+    },
+    {
+     "line": 116,
+     "kind": "surroundings",
+     "words": "between the two sides of the gap",
+     "occ": [
+      "w22occ7",
+      "w20occ97",
+      "w212",
+      "w3671",
+      "w38occ26",
+      "w20occ98",
+      "w834occ6"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w22occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 122,
+     "kind": "surroundings",
+     "words": "wind currents that now bridged the chasm",
+     "occ": [
+      "w579occ7",
+      "w93occ2",
+      "w60occ21",
+      "w362occ6",
+      "w1197",
+      "w20occ103",
+      "w11882occ4"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w579occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "the chasm behind them didn't close",
+     "occ": [
+      "w20occ116",
+      "w11882occ5",
+      "w2506",
+      "w147occ6",
+      "w695occ2",
+      "p395occ12",
+      "w1937"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ116",
+     "in_pass2": false
+    },
+    {
+     "line": 142,
+     "kind": "function",
+     "words": "a permanent bridge of solidified air",
+     "occ": [
+      "w27occ24",
+      "w942",
+      "w283occ3",
+      "w38occ30",
+      "w1210occ2",
+      "w1245occ9"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w27occ24",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 94,
+     "kind": "place",
+     "words": "a chasm that hadn't been there seconds before",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 116,
+     "kind": "figurative",
+     "words": "seeming to emanate from the chasm itself",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.4,
+    "truncated": false,
+    "prompt_tokens": 1180,
+    "generated_tokens": 240,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n94 | place | a chasm that hadn't been there seconds before\n94 | surroundings | Across the gap, perhaps fifty meters away\n94 | surroundings | structures that seemed to be carved from cloud as much as stone\n94 | surroundings | winding upward toward structures\n114 | surroundings | stellar energy gathering subtly around his form\n114 | surroundings | mountain air\n116 | figurative | seeming to emanate from the chasm itself\n116 | surroundings | currents of wind formed patterns\n116 | surroundings | between the two sides of the gap\n122 | surroundings | wind currents that now bridged the chasm\n142 | surroundings | the chasm behind them didn't close\n142 | function | a permanent bridge of solidified air"
+  },
+  {
+   "key": "path continued",
+   "variants": [
+    {
+     "surface": "the path continued",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ85"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w5188occ4",
+     "occs": [
+      "w5188occ4",
+      "w659"
+     ],
+     "line": 94,
+     "text": "path continued",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     94,
+     94
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the path continued",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    94
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 94,
+     "words": "winding upward toward structures that seemed to be carved from cloud as much as stone",
+     "ref": "ancestral_debt/departure_and_determination#w11421",
+     "place": "the path continued",
+     "verdict": "yes"
+    },
+    {
+     "line": 94,
+     "words": "Across the gap, perhaps fifty meters away",
+     "ref": "ancestral_debt/departure_and_determination#w3113",
+     "place": "the path continued",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 94,
+     "kind": "surroundings",
+     "words": "structures that seemed to be carved from cloud as much as stone",
+     "occ": [
+      "w779",
+      "w60occ17",
+      "w780occ7",
+      "w71occ29",
+      "w368occ8",
+      "w443occ2",
+      "w63occ11",
+      "w7942",
+      "w52occ8",
+      "w812occ2",
+      "w52occ9",
+      "w340"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w779",
+     "in_pass2": true
+    },
+    {
+     "line": 94,
+     "kind": "spatial",
+     "words": "Across the gap, perhaps fifty meters away",
+     "occ": [
+      "w3113",
+      "w20occ84",
+      "w834",
+      "p26occ65",
+      "w839",
+      "w2485",
+      "w3161",
+      "w1264occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w3113",
+     "in_pass2": true
+    },
+    {
+     "line": 94,
+     "kind": "former_state",
+     "words": "hadn't been there seconds before",
+     "occ": [
+      "w98occ9",
+      "p395occ5",
+      "w244occ5",
+      "w207occ5",
+      "w8417occ2",
+      "w326occ4"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w98occ9",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 696,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n94 | surroundings | structures that seemed to be carved from cloud as much as stone\n94 | spatial | Across the gap, perhaps fifty meters away\n94 | former_state | hadn't been there seconds before"
+  },
+  {
+   "key": "structures that seemed to be carved from cloud as much as stone",
+   "variants": [
+    {
+     "surface": "structures that seemed to be carved from cloud as much as stone",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w779"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w779",
+     "occs": [
+      "w779",
+      "w60occ17",
+      "w780occ7",
+      "w71occ29",
+      "w368occ8",
+      "w443occ2",
+      "w63occ11",
+      "w7942",
+      "w52occ8",
+      "w812occ2",
+      "w52occ9",
+      "w340"
+     ],
+     "line": 94,
+     "text": "structures that seemed to be carved from cloud as much as stone",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     94,
+     94
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "structures that seemed to be carved from cloud as much as stone",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    94
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 94,
+     "words": "structures that seemed to be carved from cloud as much as stone",
+     "ref": "ancestral_debt/departure_and_determination#w779",
+     "place": "structures that seemed to be carved from cloud as much as stone",
+     "verdict": "yes"
+    },
+    {
+     "line": 94,
+     "words": "Across the gap, perhaps fifty meters away",
+     "ref": "ancestral_debt/departure_and_determination#w3113",
+     "place": "structures that seemed to be carved from cloud as much as stone",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 94,
+     "kind": "surroundings",
+     "words": "a chasm that hadn't been there seconds before",
+     "occ": [
+      "w27occ17",
+      "w11882",
+      "w60occ16",
+      "w98occ9",
+      "p395occ5",
+      "w244occ5",
+      "w207occ5",
+      "w8417occ2",
+      "w326occ4"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w27occ17",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 698,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n94 | surroundings | a chasm that hadn't been there seconds before"
+  },
+  {
+   "key": "magnificent eagle",
+   "variants": [
+    {
+     "surface": "a magnificent eagle",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w27occ18"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w1379",
+     "occs": [
+      "w1379",
+      "w19365"
+     ],
+     "line": 100,
+     "text": "magnificent eagle",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "permanent bridge of solidified air",
+   "variants": [
+    {
+     "surface": "a permanent bridge of solidified air",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w27occ24"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w942",
+     "occs": [
+      "w942",
+      "w283occ3",
+      "w38occ30",
+      "w1210occ2",
+      "w1245occ9"
+     ],
+     "line": 142,
+     "text": "permanent bridge of solidified air",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a permanent bridge of solidified air",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 142,
+     "words": "a permanent bridge of solidified air",
+     "ref": "ancestral_debt/departure_and_determination#w27occ24",
+     "place": "a permanent bridge of solidified air",
+     "verdict": "yes"
+    },
+    {
+     "line": 142,
+     "words": "solidified air",
+     "ref": "ancestral_debt/departure_and_determination#w1210occ2",
+     "place": "a permanent bridge of solidified air",
+     "verdict": "yes"
+    },
+    {
+     "line": 142,
+     "words": "behind them",
+     "ref": "ancestral_debt/departure_and_determination#w2506",
+     "place": "a permanent bridge of solidified air",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 142,
+     "kind": "place",
+     "words": "a permanent bridge of solidified air formed, a path for future travelers who might prove themselves worthy",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\n142 | place | a permanent bridge of solidified air formed, a path for future travelers who might prove themselves worthy"
+  },
+  {
+   "key": "threshold lodge",
+   "variants": [
+    {
+     "surface": "the Threshold Lodge",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ131"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w6611",
+     "occs": [
+      "w6611",
+      "w19374"
+     ],
+     "line": 160,
+     "text": "Threshold Lodge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w6611occ2",
+     "occs": [
+      "w6611occ2",
+      "w19374occ2"
+     ],
+     "line": 164,
+     "text": "Threshold Lodge",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     160,
+     160
+    ],
+    [
+     164,
+     164
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Threshold Lodge",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    160,
+    164
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 712,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | unclear"
+  },
+  {
+   "key": "lodge's massive windows",
+   "variants": [
+    {
+     "surface": "the lodge's massive windows",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ147"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w19379",
+     "occs": [
+      "w19379",
+      "p117occ38",
+      "w420occ2",
+      "w409occ3"
+     ],
+     "line": 182,
+     "text": "lodge's massive windows",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     182,
+     182
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lodge's massive windows",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    182
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 182,
+     "words": "the lodge's massive windows",
+     "ref": "ancestral_debt/departure_and_determination#w20occ147",
+     "place": "the lodge's massive windows",
+     "verdict": "yes"
+    },
+    {
+     "line": 182,
+     "words": "massive windows",
+     "ref": "ancestral_debt/departure_and_determination#w420occ2",
+     "place": "the lodge's massive windows",
+     "verdict": "yes"
+    },
+    {
+     "line": 182,
+     "words": "the peaks of the surrounding mountains",
+     "ref": "ancestral_debt/departure_and_determination#w20occ148",
+     "place": "the lodge's massive windows",
+     "verdict": "no"
+    },
+    {
+     "line": 182,
+     "words": "glowing with an inner light",
+     "ref": "ancestral_debt/departure_and_determination#w1837occ2",
+     "place": "the lodge's massive windows",
+     "verdict": "no"
+    },
+    {
+     "line": 182,
+     "words": "as the stars emerged",
+     "ref": "ancestral_debt/departure_and_determination#w52occ19",
+     "place": "the lodge's massive windows",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 182,
+     "kind": "surroundings",
+     "words": "the peaks of the surrounding mountains glowing with an inner light as the stars emerged",
+     "occ": [
+      "w20occ148",
+      "w2577occ6",
+      "w38occ47",
+      "w20occ149",
+      "w2685",
+      "w2184occ2",
+      "w1837occ2",
+      "w88occ32",
+      "w1138occ8",
+      "w5954",
+      "w1136occ9",
+      "w52occ19",
+      "w20occ150",
+      "w1133occ2",
+      "w1236occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w20occ148",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 700,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n182 | surroundings | the peaks of the surrounding mountains glowing with an inner light as the stars emerged"
+  },
+  {
+   "key": "peaks of the surrounding mountains",
+   "variants": [
+    {
+     "surface": "the peaks of the surrounding mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ148"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w2577occ6",
+     "occs": [
+      "w2577occ6",
+      "w38occ47",
+      "w20occ149",
+      "w2685",
+      "w2184occ2"
+     ],
+     "line": 182,
+     "text": "peaks of the surrounding mountains",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     182,
+     182
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the peaks of the surrounding mountains",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    182
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 182,
+     "words": "glowing with an inner light",
+     "ref": "ancestral_debt/departure_and_determination#w1837occ2",
+     "place": "the peaks of the surrounding mountains",
+     "verdict": "yes"
+    },
+    {
+     "line": 182,
+     "words": "as the stars emerged",
+     "ref": "ancestral_debt/departure_and_determination#w52occ19",
+     "place": "the peaks of the surrounding mountains",
+     "verdict": "no"
+    },
+    {
+     "line": 182,
+     "words": "surrounding mountains",
+     "ref": "ancestral_debt/departure_and_determination#w2685",
+     "place": "the peaks of the surrounding mountains",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 182,
+     "kind": "appearance",
+     "words": "glowing with an inner light",
+     "occ": [
+      "w1837occ2",
+      "w88occ32",
+      "w1138occ8",
+      "w5954",
+      "w1136occ9"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w1837occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 182,
+     "kind": "surroundings",
+     "words": "as the stars emerged",
+     "occ": [
+      "w52occ19",
+      "w20occ150",
+      "w1133occ2",
+      "w1236occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w52occ19",
+     "in_pass2": true
+    },
+    {
+     "line": 182,
+     "kind": "surroundings",
+     "words": "surrounding mountains",
+     "occ": [
+      "w2685",
+      "w2184occ2"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w2685",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 683,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | yes\n182 | appearance | glowing with an inner light\n182 | surroundings | as the stars emerged\n182 | surroundings | surrounding mountains"
+  },
+  {
+   "key": "mountain",
+   "variants": [
+    {
+     "surface": "the mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/departure_and_determination#w20occ157"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/departure_and_determination#w717",
+     "occs": [
+      "w717"
+     ],
+     "line": 70,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w717occ2",
+     "occs": [
+      "w717occ2"
+     ],
+     "line": 94,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w717occ3",
+     "occs": [
+      "w717occ3"
+     ],
+     "line": 114,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w717occ4",
+     "occs": [
+      "w717occ4"
+     ],
+     "line": 162,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/departure_and_determination#w717occ5",
+     "occs": [
+      "w717occ5"
+     ],
+     "line": 190,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ],
+    [
+     94,
+     94
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     162,
+     162
+    ],
+    [
+     190,
+     190
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountain",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70,
+    94,
+    114,
+    162,
+    190,
+    192
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 190,
+     "words": "As the night deepened",
+     "ref": "ancestral_debt/departure_and_determination#w764occ4",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 190,
+     "words": "mountain winds sang their eternal song",
+     "ref": "ancestral_debt/departure_and_determination#w717occ5",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 192,
+     "words": "judgment of the sky itself",
+     "ref": "ancestral_debt/departure_and_determination#w5341",
+     "place": "the mountain",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "crystalline sharpness",
+     "occ": [
+      "w36occ4",
+      "w8831"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w36occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 94,
+     "kind": "surroundings",
+     "words": "chasm",
+     "occ": [
+      "w11882"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w11882",
+     "in_pass2": false
+    },
+    {
+     "line": 114,
+     "kind": "surroundings",
+     "words": "mountain air",
+     "occ": [
+      "w717occ3",
+      "w1245occ5"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w717occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "Highland Giant territory",
+     "occ": [
+      "w4023occ10",
+      "w1399occ3",
+      "w2710occ3"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w4023occ10",
+     "in_pass2": false
+    },
+    {
+     "line": 190,
+     "kind": "surroundings",
+     "words": "mountain winds",
+     "occ": [
+      "w717occ5",
+      "w5557"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w717occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 192,
+     "kind": "surroundings",
+     "words": "sky itself",
+     "occ": [
+      "w445occ3",
+      "w271occ13"
+     ],
+     "ref": "ancestral_debt/departure_and_determination#w445occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 1106,
+    "generated_tokens": 95,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | adjective\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | no\n70 | surroundings | crystalline sharpness\n94 | surroundings | chasm\n114 | surroundings | mountain air\n162 | surroundings | Highland Giant territory\n190 | surroundings | mountain winds\n192 | surroundings | sky itself"
+  }
+ ],
+ "counts": {
+  "subjects": 54,
+  "read": 40,
+  "occurrences": 192,
+  "pass1_model": 79,
+  "pass1_text match": 91,
+  "pass1_missing": 22,
+  "usage": {
+   "place": 93,
+   "figurative": 4,
+   "adjective": 1,
+   "other": 0,
+   "unclear": 0,
+   "null": 94
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 48,
+   "no": 85,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 17,
+   "surroundings": 95,
+   "spatial": 7,
+   "former_state": 5,
+   "function": 3,
+   "guardian": 0,
+   "inhabitant": 1,
+   "rule": 0,
+   "alias": 0
+  },
+  "missed_descriptions": 53,
+  "unverified": 13,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 80.9
+ },
+ "seconds_this_run": 80.8
+}

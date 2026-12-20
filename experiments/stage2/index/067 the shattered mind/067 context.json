@@ -1,0 +1,4759 @@
+{
+ "chapter": "forged_identity/the_shattered_mind",
+ "chapter_number": "067",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "47cc139ced7e",
+  "descriptions_sha": "91aa6faee309"
+ },
+ "source": {
+  "path": "book_12_forged_identity/067_the_shattered_mind.md",
+  "sha256": "c8f618a03c3c44614c096690c032e6fdfbf13fed2bdd28ee185fafa8d744100a"
+ },
+ "subjects": [
+  {
+   "key": "void",
+   "variants": [
+    {
+     "surface": "void",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w1123occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w1123",
+     "occs": [
+      "w1123"
+     ],
+     "line": 4,
+     "text": "void",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w5570",
+     "occs": [
+      "w5570"
+     ],
+     "line": 14,
+     "text": "Void",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w1123occ2",
+     "occs": [
+      "w1123occ2"
+     ],
+     "line": 18,
+     "text": "void",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w5570occ2",
+     "occs": [
+      "w5570occ2"
+     ],
+     "line": 22,
+     "text": "Void",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w5570occ3",
+     "occs": [
+      "w5570occ3"
+     ],
+     "line": 112,
+     "text": "Void",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w1123occ3",
+     "occs": [
+      "w1123occ3"
+     ],
+     "line": 136,
+     "text": "void",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     112,
+     112
+    ],
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "void",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    14,
+    18,
+    22,
+    112,
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 1317,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | other\no3 | place\no4 | place\no5 | other\no6 | place"
+  },
+  {
+   "key": "spaces",
+   "variants": [
+    {
+     "surface": "spaces",
+     "types": [
+      "ambiguous"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w21occ7"
+    }
+   ],
+   "types": [
+    "ambiguous"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w21",
+     "occs": [
+      "w21"
+     ],
+     "line": 4,
+     "text": "spaces",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w21occ2",
+     "occs": [
+      "w21occ2"
+     ],
+     "line": 24,
+     "text": "spaces",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w21occ3",
+     "occs": [
+      "w21occ3"
+     ],
+     "line": 34,
+     "text": "spaces",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w21occ4",
+     "occs": [
+      "w21occ4"
+     ],
+     "line": 64,
+     "text": "spaces",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w21occ5",
+     "occs": [
+      "w21occ5"
+     ],
+     "line": 66,
+     "text": "spaces",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w21occ6",
+     "occs": [
+      "w21occ6"
+     ],
+     "line": 72,
+     "text": "spaces",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w21occ7",
+     "occs": [
+      "w21occ7"
+     ],
+     "line": 114,
+     "text": "spaces",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w21occ8",
+     "occs": [
+      "w21occ8"
+     ],
+     "line": 144,
+     "text": "spaces",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w21occ9",
+     "occs": [
+      "w21occ9"
+     ],
+     "line": 148,
+     "text": "spaces",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w21occ10",
+     "occs": [
+      "w21occ10"
+     ],
+     "line": 152,
+     "text": "spaces",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     148,
+     148
+    ],
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "spaces",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    24,
+    34,
+    64,
+    66,
+    72,
+    114,
+    144,
+    148,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 1813,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | place\no5 | place\no6 | figurative\no7 | place\no8 | place\no9 | figurative\no10 | figurative"
+  },
+  {
+   "key": "network",
+   "variants": [
+    {
+     "surface": "the Network",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/the_shattered_mind#w20occ69"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w3171",
+     "occs": [
+      "w3171"
+     ],
+     "line": 4,
+     "text": "Network",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w3171occ2",
+     "occs": [
+      "w3171occ2"
+     ],
+     "line": 10,
+     "text": "Network",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w3171occ3",
+     "occs": [
+      "w3171occ3"
+     ],
+     "line": 16,
+     "text": "Network",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w3171occ4",
+     "occs": [
+      "w3171occ4"
+     ],
+     "line": 16,
+     "text": "Network",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w3171occ5",
+     "occs": [
+      "w3171occ5"
+     ],
+     "line": 42,
+     "text": "Network",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w2800",
+     "occs": [
+      "w2800"
+     ],
+     "line": 72,
+     "text": "network",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w3171occ6",
+     "occs": [
+      "w3171occ6"
+     ],
+     "line": 88,
+     "text": "Network",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Network",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    10,
+    16,
+    42,
+    72,
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 1314,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative\no7 | figurative"
+  },
+  {
+   "key": "fragment of rock and metal",
+   "variants": [
+    {
+     "surface": "a fragment of rock and metal",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w27occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w975",
+     "occs": [
+      "w975",
+      "w38occ10",
+      "w632",
+      "w24occ8",
+      "w6899"
+     ],
+     "line": 12,
+     "text": "fragment of rock and metal",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w975occ4",
+     "occs": [
+      "w975occ4",
+      "w38occ65",
+      "w632occ2",
+      "w24occ42",
+      "w6899occ2"
+     ],
+     "line": 64,
+     "text": "fragment of rock and metal",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a fragment of rock and metal",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 12,
+     "words": "fragment of rock and metal",
+     "ref": "forged_identity/the_shattered_mind#w975",
+     "place": "a fragment of rock and metal",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "debris field",
+     "ref": "forged_identity/the_shattered_mind#w124",
+     "place": "a fragment of rock and metal",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "drifting in the cold vacuum between worlds",
+     "ref": "forged_identity/the_shattered_mind#w263",
+     "place": "a fragment of rock and metal",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "pebbles",
+     "ref": "forged_identity/the_shattered_mind#w16867",
+     "place": "a fragment of rock and metal",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "massive fragments",
+     "ref": "forged_identity/the_shattered_mind#w420",
+     "place": "a fragment of rock and metal",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "caught starlight",
+     "ref": "forged_identity/the_shattered_mind#w1652",
+     "place": "a fragment of rock and metal",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "orbital patterns",
+     "ref": "forged_identity/the_shattered_mind#w2977",
+     "place": "a fragment of rock and metal",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "a debris field that stretched beyond the limits of enhanced vision",
+     "occ": [
+      "w27occ4",
+      "w124",
+      "w125",
+      "w60occ12",
+      "w1020occ2",
+      "w378",
+      "w20occ19",
+      "w5217",
+      "w38occ11",
+      "w3189occ2",
+      "w2717"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "pebbles that caught starlight like scattered gems",
+     "occ": [
+      "w16867",
+      "w60occ13",
+      "w1652",
+      "w2749",
+      "w32occ2",
+      "w783",
+      "w11222"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w16867",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "massive fragments that could have housed entire cities",
+     "occ": [
+      "w420",
+      "w1950",
+      "w60occ14",
+      "w78occ2",
+      "w243occ2",
+      "w2453",
+      "w381",
+      "w718"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w420",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "orbital patterns that seemed to possess an underlying logic",
+     "occ": [
+      "w2977",
+      "w97occ2",
+      "w60occ15",
+      "w780",
+      "w71occ15",
+      "w652",
+      "w1138",
+      "w5999",
+      "w929"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w2977",
+     "in_pass2": true
+    },
+    {
+     "line": 64,
+     "kind": "former_state",
+     "words": "a simple fragment of rock and metal",
+     "occ": [
+      "w27occ23",
+      "w985occ4",
+      "w975occ4",
+      "w38occ65",
+      "w632occ2",
+      "w24occ42",
+      "w6899occ2"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ23",
+     "in_pass2": false
+    },
+    {
+     "line": 64,
+     "kind": "surroundings",
+     "words": "honeycombed with chambers and passages",
+     "occ": [
+      "w18121",
+      "w88occ20",
+      "w2656",
+      "w24occ43",
+      "w2737"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w18121",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 874,
+    "generated_tokens": 135,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | yes\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n12 | surroundings | a debris field that stretched beyond the limits of enhanced vision\n12 | surroundings | pebbles that caught starlight like scattered gems\n12 | surroundings | massive fragments that could have housed entire cities\n12 | surroundings | orbital patterns that seemed to possess an underlying logic\n64 | former_state | a simple fragment of rock and metal\n64 | surroundings | honeycombed with chambers and passages"
+  },
+  {
+   "key": "cold vacuum",
+   "variants": [
+    {
+     "surface": "the cold vacuum",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w20occ18"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w2268",
+     "occs": [
+      "w2268",
+      "w13054"
+     ],
+     "line": 12,
+     "text": "cold vacuum",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "debris field",
+   "variants": [
+    {
+     "surface": "a debris field",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w27occ4"
+    },
+    {
+     "surface": "debris field",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w124occ11"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w124",
+     "occs": [
+      "w124",
+      "w125"
+     ],
+     "line": 12,
+     "text": "debris field",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w124occ2",
+     "occs": [
+      "w124occ2",
+      "w125occ2"
+     ],
+     "line": 22,
+     "text": "debris field",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w124occ4",
+     "occs": [
+      "w124occ4",
+      "w125occ3"
+     ],
+     "line": 26,
+     "text": "debris field",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w124occ5",
+     "occs": [
+      "w124occ5",
+      "w125occ4"
+     ],
+     "line": 32,
+     "text": "debris field",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w124occ6",
+     "occs": [
+      "w124occ6",
+      "w125occ6"
+     ],
+     "line": 36,
+     "text": "debris field",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w124occ10",
+     "occs": [
+      "w124occ10",
+      "w125occ11"
+     ],
+     "line": 60,
+     "text": "debris field",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w124occ11",
+     "occs": [
+      "w124occ11",
+      "w125occ16"
+     ],
+     "line": 132,
+     "text": "debris field",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a debris field",
+     "status": "described",
+     "facts": 5
+    },
+    {
+     "surface": "debris field",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    22,
+    26,
+    32,
+    36,
+    60,
+    132
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 12,
+     "words": "fragment of rock and metal drifting in the cold vacuum",
+     "ref": "forged_identity/the_shattered_mind#w975",
+     "place": "a debris field",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "debris field that stretched beyond the limits of enhanced vision",
+     "ref": "forged_identity/the_shattered_mind#w124",
+     "place": "a debris field",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "pebbles that caught starlight like scattered gems",
+     "ref": "forged_identity/the_shattered_mind#w16867",
+     "place": "a debris field",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "massive fragments that could have housed entire cities",
+     "ref": "forged_identity/the_shattered_mind#w420",
+     "place": "a debris field",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "following orbital patterns",
+     "ref": "forged_identity/the_shattered_mind#w2362",
+     "place": "a debris field",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "a fragment of rock and metal drifting in the cold vacuum between worlds",
+     "occ": [
+      "w27occ3",
+      "w975",
+      "w38occ10",
+      "w632",
+      "w24occ8",
+      "w6899",
+      "w263",
+      "w19occ7",
+      "w20occ18",
+      "w2268",
+      "w13054",
+      "w22occ2",
+      "w3155"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "surrounded by a debris field that stretched beyond the limits of enhanced vision",
+     "occ": [
+      "w1242",
+      "w618",
+      "w27occ4",
+      "w124",
+      "w125",
+      "w60occ12",
+      "w1020occ2",
+      "w378",
+      "w20occ19",
+      "w5217",
+      "w38occ11",
+      "w3189occ2",
+      "w2717"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w1242",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "appearance",
+     "words": "The individual pieces ranged in size from pebbles that caught starlight like scattered gems to massive fragments that could have housed entire cities",
+     "occ": [
+      "w10occ5",
+      "w1336",
+      "w1228",
+      "w1383",
+      "w19occ8",
+      "w1502",
+      "w63occ6",
+      "w16867",
+      "w60occ13",
+      "w1652",
+      "w2749",
+      "w32occ2",
+      "w783",
+      "w11222",
+      "w71occ14",
+      "w420",
+      "w1950",
+      "w60occ14",
+      "w78occ2",
+      "w243occ2",
+      "w2453",
+      "w381",
+      "w718"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w10occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "rule",
+     "words": "all of them following orbital patterns that seemed to possess an underlying logic despite their apparently chaotic distribution",
+     "occ": [
+      "w148",
+      "w38occ12",
+      "w147occ5",
+      "w2362",
+      "w2977",
+      "w97occ2",
+      "w60occ15",
+      "w780",
+      "w71occ15",
+      "w652",
+      "w1138",
+      "w5999",
+      "w929",
+      "w2100",
+      "w48occ10",
+      "w6316",
+      "w1911",
+      "w861"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w148",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "the cosmic debris field that surrounded them in all directions",
+     "occ": [
+      "w20occ36",
+      "w58occ4",
+      "w124occ2",
+      "w125occ2",
+      "w60occ31",
+      "w1242occ2",
+      "w147occ7",
+      "w19occ12",
+      "w148occ3",
+      "w1308"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w20occ36",
+     "in_pass2": false
+    },
+    {
+     "line": 22,
+     "kind": "appearance",
+     "words": "its patterns suggesting intelligence but expressing that intelligence through forms that bore no resemblance to anything in her previous experience",
+     "occ": [
+      "w265",
+      "w97occ4",
+      "w4103",
+      "w2173occ2",
+      "w55occ3",
+      "w1727",
+      "w60occ32",
+      "w2173occ3",
+      "w35occ5",
+      "w456occ2",
+      "w60occ33",
+      "w1509occ2",
+      "w828occ4",
+      "w17419occ2",
+      "w71occ25",
+      "w3654",
+      "w19occ13",
+      "w109occ7",
+      "w6268",
+      "w769"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w265",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "guardian",
+     "words": "forces that held the debris field in its intricate dance of balance and purpose",
+     "occ": [
+      "w476occ5",
+      "w60occ41",
+      "w2243",
+      "w20occ47",
+      "w124occ4",
+      "w125occ3",
+      "w19occ16",
+      "w265occ3",
+      "w4742",
+      "w4836",
+      "w38occ30",
+      "w178",
+      "w24occ17",
+      "w292occ2"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w476occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "rule",
+     "words": "a language that used gravity itself as its medium of expression",
+     "occ": [
+      "w27occ8",
+      "w645occ2",
+      "w60occ42",
+      "w1026",
+      "w1274",
+      "w271",
+      "w52occ5",
+      "w265occ4",
+      "w1955",
+      "w38occ31",
+      "w1756"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "appearance",
+     "words": "patterns of movement and relationship that created meaning through their arrangement and interaction",
+     "occ": [
+      "w97occ5",
+      "w38occ34",
+      "w1276occ2",
+      "w24occ19",
+      "w884",
+      "w60occ47",
+      "w661occ2",
+      "w1131occ2",
+      "w35occ12",
+      "w48occ15",
+      "w5357",
+      "w24occ20",
+      "w1048occ2"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w97occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 36,
+     "kind": "appearance",
+     "words": "patterns of movement and interaction that revealed the true scope of what they were dealing with",
+     "occ": [
+      "w97occ6",
+      "w38occ39",
+      "w1276occ3",
+      "w24occ22",
+      "w1048occ3",
+      "w60occ52",
+      "w6032",
+      "w20occ59",
+      "w923",
+      "w6051",
+      "w38occ40",
+      "w205occ5",
+      "w139occ6",
+      "w365occ4",
+      "w10676",
+      "w88occ13"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w97occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 36,
+     "kind": "inhabitant",
+     "words": "consciousness that had become the asteroid field, awareness that had chosen to exist in distributed form rather than maintaining the conventional boundaries that defined individual identity",
+     "occ": [
+      "w30occ5",
+      "w60occ54",
+      "w98occ13",
+      "w363",
+      "w20occ61",
+      "w16113occ3",
+      "w125occ8",
+      "p26occ29",
+      "w83occ3",
+      "w60occ55",
+      "w98occ14",
+      "w918",
+      "w71occ37",
+      "w660occ3",
+      "w19occ23",
+      "w82occ3",
+      "w25occ2",
+      "w252occ4",
+      "w253occ5",
+      "w264",
+      "w20occ62",
+      "w5174occ3",
+      "w432occ2",
+      "w60occ56",
+      "w4344",
+      "w1336occ2",
+      "w986"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w30occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 60,
+     "kind": "function",
+     "words": "the debris field they were navigating",
+     "occ": [
+      "w20occ90",
+      "w124occ10",
+      "w125occ11",
+      "w139occ14",
+      "w365occ8",
+      "w6326"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w20occ90",
+     "in_pass2": false
+    },
+    {
+     "line": 132,
+     "kind": "function",
+     "words": "components of the debris field began to move in patterns that created something new without destroying the essential characteristics that made each fragment unique and valuable",
+     "occ": [
+      "w9291",
+      "w38occ135",
+      "w20occ200",
+      "w124occ11",
+      "w125occ16",
+      "w577occ6",
+      "w71occ120",
+      "w578",
+      "w19occ48",
+      "w97occ12",
+      "w60occ187",
+      "w661occ8",
+      "w128occ13",
+      "w523occ3",
+      "w356occ6",
+      "w4293occ2",
+      "w20occ201",
+      "w6202",
+      "w739occ6",
+      "w60occ188",
+      "w393occ5",
+      "w198occ4",
+      "w975occ5",
+      "w738occ3",
+      "w24occ81",
+      "w1806"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w9291",
+     "in_pass2": false
+    },
+    {
+     "line": 132,
+     "kind": "rule",
+     "words": "cooperation, harmony that enhanced rather than diminished the qualities that each piece contributed to the greater whole",
+     "occ": [
+      "w931occ9",
+      "p26occ91",
+      "w720occ5",
+      "w60occ189",
+      "w3189occ6",
+      "w252occ16",
+      "w253occ24",
+      "w2161occ2",
+      "w20occ202",
+      "w6518occ3",
+      "w60occ190",
+      "w198occ5",
+      "w2553occ2",
+      "w2606",
+      "w71occ121",
+      "w20occ203",
+      "w2201occ5",
+      "w2524occ5"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w931occ9",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 8.3,
+    "truncated": false,
+    "prompt_tokens": 1447,
+    "generated_tokens": 378,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n12 | surroundings | a fragment of rock and metal drifting in the cold vacuum between worlds\n12 | surroundings | surrounded by a debris field that stretched beyond the limits of enhanced vision\n12 | appearance | The individual pieces ranged in size from pebbles that caught starlight like scattered gems to massive fragments that could have housed entire cities\n12 | rule | all of them following orbital patterns that seemed to possess an underlying logic despite their apparently chaotic distribution\n22 | surroundings | the cosmic debris field that surrounded them in all directions\n22 | appearance | its patterns suggesting intelligence but expressing that intelligence through forms that bore no resemblance to anything in her previous experience\n26 | guardian | forces that held the debris field in its intricate dance of balance and purpose\n26 | rule | a language that used gravity itself as its medium of expression\n32 | appearance | patterns of movement and relationship that created meaning through their arrangement and interaction\n36 | appearance | patterns of movement and interaction that revealed the true scope of what they were dealing with\n36 | inhabitant | consciousness that had become the asteroid field, awareness that had chosen to exist in distributed form rather than maintaining the conventional boundaries that defined individual identity\n60 | function | the debris field they were navigating\n132 | function | components of the debris field began to move in patterns that created something new without destroying the essential characteristics that made each fragment unique and valuable\n132 | rule | cooperation, harmony that enhanced rather than diminished the qualities that each piece contributed to the greater whole"
+  },
+  {
+   "key": "asteroid field",
+   "variants": [
+    {
+     "surface": "The Asteroid Field",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/the_shattered_mind#w10occ6"
+    },
+    {
+     "surface": "asteroid field",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w16113occ10"
+    },
+    {
+     "surface": "The asteroid field",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w10occ21"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w16318",
+     "occs": [
+      "w16318",
+      "w7689"
+     ],
+     "line": 14,
+     "text": "Asteroid Field",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w16113",
+     "occs": [
+      "w16113",
+      "w125occ5"
+     ],
+     "line": 34,
+     "text": "asteroid field",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w16113occ2",
+     "occs": [
+      "w16113occ2",
+      "w125occ7"
+     ],
+     "line": 36,
+     "text": "asteroid field",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w16113occ3",
+     "occs": [
+      "w16113occ3",
+      "w125occ8"
+     ],
+     "line": 36,
+     "text": "asteroid field",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w16113occ4",
+     "occs": [
+      "w16113occ4",
+      "w125occ10"
+     ],
+     "line": 50,
+     "text": "asteroid field",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w16113occ10",
+     "occs": [
+      "w16113occ10",
+      "w125occ13"
+     ],
+     "line": 110,
+     "text": "asteroid field",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w16113occ12",
+     "occs": [
+      "w16113occ12",
+      "w125occ14"
+     ],
+     "line": 128,
+     "text": "asteroid field",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w16113occ13",
+     "occs": [
+      "w16113occ13",
+      "w125occ15"
+     ],
+     "line": 130,
+     "text": "asteroid field",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w16113occ14",
+     "occs": [
+      "w16113occ14",
+      "w125occ17"
+     ],
+     "line": 134,
+     "text": "asteroid field",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w16113occ15",
+     "occs": [
+      "w16113occ15",
+      "w125occ18"
+     ],
+     "line": 148,
+     "text": "asteroid field",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     110,
+     110
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     134,
+     134
+    ],
+    [
+     148,
+     148
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Asteroid Field",
+     "status": "described",
+     "facts": 8
+    },
+    {
+     "surface": "asteroid field",
+     "status": "unresolved",
+     "facts": 0
+    },
+    {
+     "surface": "The asteroid field",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    14,
+    34,
+    36,
+    50,
+    110,
+    128,
+    130,
+    134,
+    148
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 12,
+     "words": "fragment of rock and metal drifting in the cold vacuum",
+     "ref": "forged_identity/the_shattered_mind#w975",
+     "place": "The Asteroid Field",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "debris field",
+     "ref": "forged_identity/the_shattered_mind#w124",
+     "place": "The Asteroid Field",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "pebbles that caught starlight like scattered gems",
+     "ref": "forged_identity/the_shattered_mind#w16867",
+     "place": "The Asteroid Field",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "massive fragments",
+     "ref": "forged_identity/the_shattered_mind#w420",
+     "place": "The Asteroid Field",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "could have housed entire cities",
+     "ref": "forged_identity/the_shattered_mind#w78occ2",
+     "place": "The Asteroid Field",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "orbital patterns",
+     "ref": "forged_identity/the_shattered_mind#w2977",
+     "place": "The Asteroid Field",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "cold vacuum",
+     "ref": "forged_identity/the_shattered_mind#w2268",
+     "place": "The Asteroid Field",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "starlight",
+     "ref": "forged_identity/the_shattered_mind#w2749",
+     "place": "The Asteroid Field",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "a fragment of rock and metal drifting in the cold vacuum",
+     "occ": [
+      "w27occ3",
+      "w975",
+      "w38occ10",
+      "w632",
+      "w24occ8",
+      "w6899",
+      "w263",
+      "w19occ7",
+      "w20occ18",
+      "w2268",
+      "w13054"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "a debris field",
+     "occ": [
+      "w27occ4",
+      "w124",
+      "w125"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "appearance",
+     "words": "pebbles that caught starlight like scattered gems",
+     "occ": [
+      "w16867",
+      "w60occ13",
+      "w1652",
+      "w2749",
+      "w32occ2",
+      "w783",
+      "w11222"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w16867",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "appearance",
+     "words": "massive fragments",
+     "occ": [
+      "w420",
+      "w1950"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w420",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "appearance",
+     "words": "could have housed entire cities",
+     "occ": [
+      "w78occ2",
+      "w243occ2",
+      "w2453",
+      "w381",
+      "w718"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w78occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "rule",
+     "words": "orbital patterns",
+     "occ": [
+      "w2977",
+      "w97occ2"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w2977",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "cold vacuum",
+     "occ": [
+      "w2268",
+      "w13054"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w2268",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "appearance",
+     "words": "starlight",
+     "occ": [
+      "w2749"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w2749",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "alias",
+     "words": "The Asteroid Field",
+     "occ": [
+      "w10occ6",
+      "w16318",
+      "w7689"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w10occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "the entire asteroid field",
+     "occ": [
+      "w20occ55",
+      "w381occ2",
+      "w16113",
+      "w125occ5"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w20occ55",
+     "in_pass2": false
+    },
+    {
+     "line": 36,
+     "kind": "surroundings",
+     "words": "the asteroid field",
+     "occ": [
+      "w20occ60",
+      "w16113occ2",
+      "w125occ7"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w20occ60",
+     "in_pass2": false
+    },
+    {
+     "line": 36,
+     "kind": "alias",
+     "words": "the asteroid field",
+     "occ": [
+      "w20occ60",
+      "w16113occ2",
+      "w125occ7"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w20occ60",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "what surrounded them",
+     "occ": [
+      "w205occ9",
+      "w1242occ3",
+      "w147occ11"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w205occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "rule",
+     "words": "not random debris from some ancient catastrophe",
+     "occ": [
+      "w51occ11",
+      "w2320",
+      "w124occ9",
+      "w63occ15",
+      "w544",
+      "w821occ3",
+      "w43"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w51occ11",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "rule",
+     "words": "a living system",
+     "occ": [
+      "w27occ20",
+      "w470",
+      "w382occ2"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ20",
+     "in_pass2": false
+    },
+    {
+     "line": 110,
+     "kind": "surroundings",
+     "words": "what had been preserved within the asteroid field",
+     "occ": [
+      "w205occ17",
+      "w98occ37",
+      "w244occ13",
+      "w4390occ3",
+      "w258occ4",
+      "w20occ163",
+      "w16113occ10",
+      "w125occ13"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w205occ17",
+     "in_pass2": false
+    },
+    {
+     "line": 128,
+     "kind": "surroundings",
+     "words": "the asteroid field that had served as both testing ground and launching point",
+     "occ": [
+      "w20occ193",
+      "w16113occ12",
+      "w125occ14",
+      "w60occ182",
+      "w98occ44",
+      "w881occ2",
+      "w52occ26",
+      "w689occ6",
+      "w9292occ4",
+      "w196occ2",
+      "w24occ77",
+      "w1137",
+      "w279occ5"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w20occ193",
+     "in_pass2": false
+    },
+    {
+     "line": 130,
+     "kind": "surroundings",
+     "words": "the asteroid field",
+     "occ": [
+      "w20occ198",
+      "w16113occ13",
+      "w125occ15"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w20occ198",
+     "in_pass2": false
+    },
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "the asteroid field",
+     "occ": [
+      "w20occ204",
+      "w16113occ14",
+      "w125occ17"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w20occ204",
+     "in_pass2": false
+    },
+    {
+     "line": 148,
+     "kind": "surroundings",
+     "words": "the asteroid field they left behind",
+     "occ": [
+      "w20occ236",
+      "w16113occ15",
+      "w125occ18",
+      "w139occ31",
+      "w1064",
+      "w2506"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w20occ236",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.3,
+    "truncated": false,
+    "prompt_tokens": 1792,
+    "generated_tokens": 313,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\n12 | surroundings | a fragment of rock and metal drifting in the cold vacuum\n12 | surroundings | a debris field\n12 | appearance | pebbles that caught starlight like scattered gems\n12 | appearance | massive fragments\n12 | appearance | could have housed entire cities\n12 | rule | orbital patterns\n12 | surroundings | cold vacuum\n12 | appearance | starlight\n14 | alias | The Asteroid Field\n34 | surroundings | the entire asteroid field\n36 | surroundings | the asteroid field\n36 | alias | the asteroid field\n50 | surroundings | what surrounded them\n50 | rule | not random debris from some ancient catastrophe\n50 | rule | a living system\n110 | surroundings | what had been preserved within the asteroid field\n128 | surroundings | the asteroid field that had served as both testing ground and launching point\n130 | surroundings | the asteroid field\n134 | surroundings | the asteroid field\n148 | surroundings | the asteroid field they left behind"
+  },
+  {
+   "key": "void spire",
+   "variants": [
+    {
+     "surface": "The Void Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/the_shattered_mind#w10occ42"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w5570",
+     "occs": [
+      "w5570",
+      "w11128"
+     ],
+     "line": 14,
+     "text": "Void Spire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w5570occ2",
+     "occs": [
+      "w5570occ2",
+      "w11128occ2"
+     ],
+     "line": 22,
+     "text": "Void Spire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w5570occ3",
+     "occs": [
+      "w5570occ3",
+      "w11128occ3"
+     ],
+     "line": 112,
+     "text": "Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     112,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Void Spire",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    22,
+    112
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "function",
+     "words": "should have guided us to a safe landing point",
+     "occ": [
+      "w818",
+      "w243occ3",
+      "w732",
+      "w361",
+      "w71occ16",
+      "w27occ5",
+      "w2408",
+      "w1251",
+      "w279"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w818",
+     "in_pass2": false
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "cosmic debris field that surrounded them in all directions",
+     "occ": [
+      "w58occ4",
+      "w124occ2",
+      "w125occ2",
+      "w60occ31",
+      "w1242occ2",
+      "w147occ7",
+      "w19occ12",
+      "w148occ3",
+      "w1308"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w58occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 112,
+     "kind": "function",
+     "words": "will be reactivated",
+     "occ": [
+      "w872occ3",
+      "w368occ15",
+      "w10080"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w872occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 887,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\n14 | function | should have guided us to a safe landing point\n22 | surroundings | cosmic debris field that surrounded them in all directions\n112 | function | will be reactivated"
+  },
+  {
+   "key": "void between the asteroids",
+   "variants": [
+    {
+     "surface": "The void between the asteroids",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w10occ10"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w1123occ2",
+     "occs": [
+      "w1123occ2",
+      "w22occ3",
+      "w20occ30",
+      "w16479"
+     ],
+     "line": 18,
+     "text": "void between the asteroids",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     18,
+     18
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The void between the asteroids",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    18
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 18,
+     "words": "not empty in any conventional sense",
+     "ref": "forged_identity/the_shattered_mind#w51occ3",
+     "place": "The void between the asteroids",
+     "verdict": "yes"
+    },
+    {
+     "line": 18,
+     "words": "pulsed with energies",
+     "ref": "forged_identity/the_shattered_mind#w2167",
+     "place": "The void between the asteroids",
+     "verdict": "yes"
+    },
+    {
+     "line": 18,
+     "words": "The void between the asteroids",
+     "ref": "forged_identity/the_shattered_mind#w10occ10",
+     "place": "The void between the asteroids",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [
+    "The void between the asteroids | place | The void between the asteroids"
+   ],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 724,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nThe void between the asteroids | place | The void between the asteroids"
+  },
+  {
+   "key": "cosmic debris field",
+   "variants": [
+    {
+     "surface": "the cosmic debris field",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w20occ36"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w58occ4",
+     "occs": [
+      "w58occ4",
+      "w124occ2",
+      "w125occ2"
+     ],
+     "line": 22,
+     "text": "cosmic debris field",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cosmic debris field",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22,
+    24
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 22,
+     "words": "the cosmic debris field that surrounded them in all directions",
+     "ref": "forged_identity/the_shattered_mind#w20occ36",
+     "place": "the cosmic debris field",
+     "verdict": "yes"
+    },
+    {
+     "line": 22,
+     "words": "its patterns suggesting intelligence but expressing that intelligence through forms that bore no resemblance to anything in her previous experience",
+     "ref": "forged_identity/the_shattered_mind#w265",
+     "place": "the cosmic debris field",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "currents that possessed their own language and meaning",
+     "ref": "forged_identity/the_shattered_mind#w93occ2",
+     "place": "the cosmic debris field",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "surrounded them in all directions",
+     "occ": [
+      "w1242occ2",
+      "w147occ7",
+      "w19occ12",
+      "w148occ3",
+      "w1308"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w1242occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "appearance",
+     "words": "its patterns suggesting intelligence but expressing that intelligence through forms that bore no resemblance to anything in her previous experience",
+     "occ": [
+      "w265",
+      "w97occ4",
+      "w4103",
+      "w2173occ2",
+      "w55occ3",
+      "w1727",
+      "w60occ32",
+      "w2173occ3",
+      "w35occ5",
+      "w456occ2",
+      "w60occ33",
+      "w1509occ2",
+      "w828occ4",
+      "w17419occ2",
+      "w71occ25",
+      "w3654",
+      "w19occ13",
+      "w109occ7",
+      "w6268",
+      "w769"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w265",
+     "in_pass2": true
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "movement of debris following currents that possessed their own language and meaning",
+     "occ": [
+      "w1276",
+      "w38occ25",
+      "w124occ3",
+      "w2362occ2",
+      "w93occ2",
+      "w60occ36",
+      "w2414occ3",
+      "w48occ13",
+      "w928occ2",
+      "w645",
+      "w24occ14",
+      "w1131"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w1276",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 853,
+    "generated_tokens": 75,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\n22 | surroundings | surrounded them in all directions\n22 | appearance | its patterns suggesting intelligence but expressing that intelligence through forms that bore no resemblance to anything in her previous experience\n24 | surroundings | movement of debris following currents that possessed their own language and meaning"
+  },
+  {
+   "key": "bridge of smaller debris",
+   "variants": [
+    {
+     "surface": "a bridge of smaller debris",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w27occ11"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w283",
+     "occs": [
+      "w283",
+      "w38occ41",
+      "w1430",
+      "w124occ7"
+     ],
+     "line": 38,
+     "text": "bridge of smaller debris",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a bridge of smaller debris",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "a bridge of smaller debris",
+     "ref": "forged_identity/the_shattered_mind#w27occ11",
+     "place": "a bridge of smaller debris",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "between their landing point and a larger fragment",
+     "ref": "forged_identity/the_shattered_mind#w22occ7",
+     "place": "a bridge of smaller debris",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "elegant",
+     "ref": "forged_identity/the_shattered_mind#w3177",
+     "place": "a bridge of smaller debris",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "pulsed with energies",
+     "ref": "forged_identity/the_shattered_mind#w2167occ2",
+     "place": "a bridge of smaller debris",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "appearance",
+     "words": "a bridge of smaller debris",
+     "occ": [
+      "w27occ11",
+      "w283",
+      "w38occ41",
+      "w1430",
+      "w124occ7"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ11",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "between their landing point and a larger fragment",
+     "occ": [
+      "w22occ7",
+      "w48occ16",
+      "w1251occ2",
+      "w279occ3",
+      "w24occ24",
+      "w27occ12",
+      "w1452",
+      "w975occ2"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w22occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "appearance",
+     "words": "elegant",
+     "occ": [
+      "w3177"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w3177",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "function",
+     "words": "not simply functional but elegant",
+     "occ": [
+      "w51occ7",
+      "w837occ3",
+      "w3179",
+      "w55occ5",
+      "w3177"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w51occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "pulsed with energies",
+     "occ": [
+      "w2167occ2",
+      "w88occ14",
+      "w6055occ3"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w2167occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 735,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n38 | appearance | a bridge of smaller debris\n38 | surroundings | between their landing point and a larger fragment\n38 | appearance | elegant\n38 | function | not simply functional but elegant\n38 | surroundings | pulsed with energies"
+  },
+  {
+   "key": "their landing point",
+   "variants": [
+    {
+     "surface": "their landing point",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w48occ16"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w48occ16",
+     "occs": [
+      "w48occ16",
+      "w1251occ2",
+      "w279occ3"
+     ],
+     "line": 38,
+     "text": "their landing point",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their landing point",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "a bridge of smaller debris",
+     "ref": "forged_identity/the_shattered_mind#w27occ11",
+     "place": "their landing point",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "between their landing point and a larger fragment",
+     "ref": "forged_identity/the_shattered_mind#w22occ7",
+     "place": "their landing point",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "pulsed with energies",
+     "ref": "forged_identity/the_shattered_mind#w2167occ2",
+     "place": "their landing point",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "a bridge of smaller debris between their landing point and a larger fragment that pulsed with energies",
+     "occ": [
+      "w27occ11",
+      "w283",
+      "w38occ41",
+      "w1430",
+      "w124occ7",
+      "w22occ7",
+      "w48occ16",
+      "w1251occ2",
+      "w279occ3",
+      "w24occ24",
+      "w27occ12",
+      "w1452",
+      "w975occ2",
+      "w60occ58",
+      "w2167occ2",
+      "w88occ14",
+      "w6055occ3"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ11",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 721,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\n38 | surroundings | a bridge of smaller debris between their landing point and a larger fragment that pulsed with energies"
+  },
+  {
+   "key": "larger fragment",
+   "variants": [
+    {
+     "surface": "a larger fragment",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w27occ12"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w1452",
+     "occs": [
+      "w1452",
+      "w975occ2"
+     ],
+     "line": 38,
+     "text": "larger fragment",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a larger fragment",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "larger fragment",
+     "ref": "forged_identity/the_shattered_mind#w1452",
+     "place": "a larger fragment",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "pulsed with energies",
+     "ref": "forged_identity/the_shattered_mind#w2167occ2",
+     "place": "a larger fragment",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "between their landing point and a larger fragment",
+     "ref": "forged_identity/the_shattered_mind#w22occ7",
+     "place": "a larger fragment",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "a bridge of smaller debris between their landing point and a larger fragment that pulsed with energies suggesting greater significance than its size would normally indicate",
+     "occ": [
+      "w27occ11",
+      "w283",
+      "w38occ41",
+      "w1430",
+      "w124occ7",
+      "w22occ7",
+      "w48occ16",
+      "w1251occ2",
+      "w279occ3",
+      "w24occ24",
+      "w27occ12",
+      "w1452",
+      "w975occ2",
+      "w60occ58",
+      "w2167occ2",
+      "w88occ14",
+      "w6055occ3",
+      "w4103occ2",
+      "w2201",
+      "w10878",
+      "w253occ6",
+      "w265occ6",
+      "w1502occ2",
+      "w704occ2",
+      "w6707",
+      "w18119"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ11",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 715,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n38 | surroundings | a bridge of smaller debris between their landing point and a larger fragment that pulsed with energies suggesting greater significance than its size would normally indicate"
+  },
+  {
+   "key": "bridge",
+   "variants": [
+    {
+     "surface": "the bridge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w20occ67"
+    },
+    {
+     "surface": "The bridge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w10occ17"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w283",
+     "occs": [
+      "w283"
+     ],
+     "line": 38,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w283occ2",
+     "occs": [
+      "w283occ2"
+     ],
+     "line": 40,
+     "text": "bridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w283occ3",
+     "occs": [
+      "w283occ3"
+     ],
+     "line": 44,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w283occ4",
+     "occs": [
+      "w283occ4"
+     ],
+     "line": 46,
+     "text": "bridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w283occ5",
+     "occs": [
+      "w283occ5"
+     ],
+     "line": 52,
+     "text": "bridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w283occ6",
+     "occs": [
+      "w283occ6"
+     ],
+     "line": 56,
+     "text": "bridge",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w283occ7",
+     "occs": [
+      "w283occ7"
+     ],
+     "line": 148,
+     "text": "bridge",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     148,
+     148
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the bridge",
+     "status": "described",
+     "facts": 7
+    },
+    {
+     "surface": "The bridge",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    52,
+    54,
+    56,
+    148
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 40,
+     "words": "the bridge itself",
+     "ref": "forged_identity/the_shattered_mind#w20occ67",
+     "place": "the bridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 40,
+     "words": "particles of cosmic dust arranged themselves into patterns",
+     "ref": "forged_identity/the_shattered_mind#w15384",
+     "place": "the bridge",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "waystation or transfer point",
+     "ref": "forged_identity/the_shattered_mind#w18120",
+     "place": "the bridge",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "the bridge that Claude had created for them",
+     "ref": "forged_identity/the_shattered_mind#w20occ77",
+     "place": "the bridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 52,
+     "words": "Thang's phoenix fire provided stability and structural reinforcement",
+     "ref": "forged_identity/the_shattered_mind#w17125occ8",
+     "place": "the bridge",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "Rongtai's shadow magic created temporary platforms",
+     "ref": "forged_identity/the_shattered_mind#w17130occ4",
+     "place": "the bridge",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "carefully constructed pathway",
+     "ref": "forged_identity/the_shattered_mind#w486occ2",
+     "place": "the bridge",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "debris bridge",
+     "ref": "forged_identity/the_shattered_mind#w124occ8",
+     "place": "The bridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "structure that was actually stronger and more stable than any single unified construction could have achieved",
+     "ref": "forged_identity/the_shattered_mind#w1594",
+     "place": "The bridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "Each piece existed in perfect harmonic relationship with every other component",
+     "ref": "forged_identity/the_shattered_mind#w1051occ2",
+     "place": "The bridge",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "The whole field. Everything here is arranged with purpose.",
+     "ref": "forged_identity/the_shattered_mind#w10occ19",
+     "place": "The bridge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "appearance",
+     "words": "a bridge of smaller debris",
+     "occ": [
+      "w27occ11",
+      "w283",
+      "w38occ41",
+      "w1430",
+      "w124occ7"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ11",
+     "in_pass2": false
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "the voice now emerging from the bridge itself",
+     "occ": [
+      "w20occ66",
+      "w1472occ6",
+      "w362",
+      "w219",
+      "w63occ13",
+      "w20occ67",
+      "w283occ2",
+      "w271occ3"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w20occ66",
+     "in_pass2": true
+    },
+    {
+     "line": 44,
+     "kind": "appearance",
+     "words": "debris bridge",
+     "occ": [
+      "w124occ8",
+      "w283occ3"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w124occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "appearance",
+     "words": "a collection of fragments held together by gravitational manipulation",
+     "occ": [
+      "w27occ16",
+      "w1805",
+      "w38occ49",
+      "w1950occ2",
+      "w2243occ2",
+      "w1230",
+      "w618occ4",
+      "w4124occ4",
+      "w904"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ16",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "function",
+     "words": "creating a structure that was actually stronger and more stable than any single unified construction could have achieved",
+     "occ": [
+      "w588occ3",
+      "w27occ17",
+      "w1594",
+      "w60occ68",
+      "w69occ16",
+      "w4033",
+      "w3471",
+      "w24occ30",
+      "w359occ2",
+      "w159",
+      "w253occ8",
+      "w254occ4",
+      "w1201occ2",
+      "w870",
+      "w2668occ2",
+      "w78occ6",
+      "w243occ5",
+      "w2754"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w588occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "rule",
+     "words": "Each piece existed in perfect harmonic relationship with every other component",
+     "occ": [
+      "w1051occ2",
+      "w2553",
+      "w18occ3",
+      "w19occ27",
+      "w585",
+      "w112",
+      "w884occ2",
+      "w88occ17",
+      "w1116occ2",
+      "w199",
+      "w5934"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w1051occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "the bridge that Claude had created for them",
+     "occ": [
+      "w20occ77",
+      "w283occ5",
+      "w60occ74",
+      "w16353occ3",
+      "w98occ17",
+      "w661occ4",
+      "w324occ3",
+      "w147occ12"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w20occ77",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "function",
+     "words": "Thang's phoenix fire provided stability and structural reinforcement",
+     "occ": [
+      "w17125occ8",
+      "p117occ7",
+      "w17355occ6",
+      "w3135occ6",
+      "w887",
+      "w2646occ2",
+      "w24occ35",
+      "w2653occ2",
+      "w9642"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w17125occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "Rongtai's shadow magic created temporary platforms",
+     "occ": [
+      "w17130occ4",
+      "p117occ8",
+      "w799occ2",
+      "w288occ2",
+      "w661occ5",
+      "w2437",
+      "w7470"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w17130occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "carefully constructed pathway",
+     "occ": [
+      "w486occ2",
+      "w3699",
+      "w5136occ2"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w486occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 148,
+     "kind": "figurative",
+     "words": "serving as bridge between what had been lost and what might yet be achieved",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.2,
+    "truncated": false,
+    "prompt_tokens": 1727,
+    "generated_tokens": 259,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | figurative\no7 | figurative\nf1 | yes\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | yes\nf9 | yes\nf10 | no\nf11 | no\n38 | appearance | a bridge of smaller debris\n40 | surroundings | the voice now emerging from the bridge itself\n44 | appearance | debris bridge\n46 | appearance | a collection of fragments held together by gravitational manipulation\n46 | function | creating a structure that was actually stronger and more stable than any single unified construction could have achieved\n46 | rule | Each piece existed in perfect harmonic relationship with every other component\n52 | surroundings | the bridge that Claude had created for them\n52 | function | Thang's phoenix fire provided stability and structural reinforcement\n52 | surroundings | Rongtai's shadow magic created temporary platforms\n54 | surroundings | carefully constructed pathway\n148 | figurative | serving as bridge between what had been lost and what might yet be achieved"
+  },
+  {
+   "key": "waystation",
+   "variants": [
+    {
+     "surface": "a waystation",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w27occ14"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w18120",
+     "occs": [
+      "w18120"
+     ],
+     "line": 42,
+     "text": "waystation",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a waystation",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 42,
+     "kind": "other",
+     "words": "not merely a waystation or transfer point within the Network's operation",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 658,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n42 | other | not merely a waystation or transfer point within the Network's operation"
+  },
+  {
+   "key": "debris bridge",
+   "variants": [
+    {
+     "surface": "the debris bridge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w20occ71"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w124occ8",
+     "occs": [
+      "w124occ8",
+      "w283occ3"
+     ],
+     "line": 44,
+     "text": "debris bridge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     44,
+     44
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the debris bridge",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    44,
+    46
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 44,
+     "words": "debris bridge",
+     "ref": "forged_identity/the_shattered_mind#w124occ8",
+     "place": "the debris bridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 44,
+     "words": "debris",
+     "ref": "forged_identity/the_shattered_mind#w124occ8",
+     "place": "the debris bridge",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "bridge",
+     "ref": "forged_identity/the_shattered_mind#w283occ4",
+     "place": "the debris bridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "fragments",
+     "ref": "forged_identity/the_shattered_mind#w1950occ2",
+     "place": "the debris bridge",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "structure",
+     "ref": "forged_identity/the_shattered_mind#w1594",
+     "place": "the debris bridge",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 44,
+     "kind": "function",
+     "words": "tested the debris bridge with one foot",
+     "occ": [
+      "w8074",
+      "w20occ71",
+      "w124occ8",
+      "w283occ3",
+      "w88occ15",
+      "w556occ3",
+      "w1574"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w8074",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "not simply a collection of fragments held together by gravitational manipulation",
+     "occ": [
+      "w51occ10",
+      "w837occ4",
+      "w27occ16",
+      "w1805",
+      "w38occ49",
+      "w1950occ2",
+      "w2243occ2",
+      "w1230",
+      "w618occ4",
+      "w4124occ4",
+      "w904"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w51occ10",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 757,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | no\nf5 | yes\n44 | function | tested the debris bridge with one foot\n46 | surroundings | not simply a collection of fragments held together by gravitational manipulation"
+  },
+  {
+   "key": "chambers",
+   "variants": [
+    {
+     "surface": "chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w2656"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w2656",
+     "occs": [
+      "w2656"
+     ],
+     "line": 64,
+     "text": "chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "chambers",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 64,
+     "words": "honeycombed with chambers",
+     "ref": "forged_identity/the_shattered_mind#w18121",
+     "place": "chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 64,
+     "words": "passages",
+     "ref": "forged_identity/the_shattered_mind#w2737",
+     "place": "chambers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 64,
+     "kind": "surroundings",
+     "words": "honeycombed with chambers and passages that spoke of intelligent design and purposeful construction",
+     "occ": [
+      "w18121",
+      "w88occ20",
+      "w2656",
+      "w24occ43",
+      "w2737",
+      "w60occ90",
+      "w2216occ6",
+      "w38occ66",
+      "w516",
+      "w1897",
+      "w24occ44",
+      "w4945occ2",
+      "w2668occ3"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w18121",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 680,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n64 | surroundings | honeycombed with chambers and passages that spoke of intelligent design and purposeful construction"
+  },
+  {
+   "key": "passages",
+   "variants": [
+    {
+     "surface": "passages",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w2737"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w2737",
+     "occs": [
+      "w2737"
+     ],
+     "line": 64,
+     "text": "passages",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w2737occ2",
+     "occs": [
+      "w2737occ2"
+     ],
+     "line": 66,
+     "text": "passages",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     64,
+     64
+    ],
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "passages",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    64,
+    66
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 64,
+     "words": "honeycombed with chambers and passages",
+     "ref": "forged_identity/the_shattered_mind#w18121",
+     "place": "passages",
+     "verdict": "yes"
+    },
+    {
+     "line": 64,
+     "words": "spaces that had been carved",
+     "ref": "forged_identity/the_shattered_mind#w21occ4",
+     "place": "passages",
+     "verdict": "yes"
+    },
+    {
+     "line": 66,
+     "words": "deeper into the asteroid's interior",
+     "ref": "forged_identity/the_shattered_mind#w847",
+     "place": "passages",
+     "verdict": "no"
+    },
+    {
+     "line": 66,
+     "words": "between the passages themselves",
+     "ref": "forged_identity/the_shattered_mind#w22occ10",
+     "place": "passages",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 64,
+     "kind": "appearance",
+     "words": "honeycombed with chambers and passages",
+     "occ": [
+      "w18121",
+      "w88occ20",
+      "w2656",
+      "w24occ43",
+      "w2737"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w18121",
+     "in_pass2": true
+    },
+    {
+     "line": 64,
+     "kind": "function",
+     "words": "for the accommodation of consciousness",
+     "occ": [
+      "w324occ6",
+      "w20occ94",
+      "w18122",
+      "w38occ67",
+      "w30occ9"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w324occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 66,
+     "kind": "surroundings",
+     "words": "in the spaces between the passages themselves",
+     "occ": [
+      "w19occ33",
+      "w20occ96",
+      "w21occ5",
+      "w22occ10",
+      "w20occ97",
+      "w2737occ2",
+      "w705occ6"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w19occ33",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 828,
+    "generated_tokens": 67,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | yes\n64 | appearance | honeycombed with chambers and passages\n64 | function | for the accommodation of consciousness\n66 | surroundings | in the spaces between the passages themselves"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w10occ27"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 70,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 72,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 94,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 94,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     94,
+     94
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70,
+    72,
+    94
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "at the heart of the asteroid's structure",
+     "ref": "forged_identity/the_shattered_mind#w220occ9",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 70,
+     "words": "a space that defied normal geometric principles",
+     "ref": "forged_identity/the_shattered_mind#w27occ24",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 70,
+     "words": "environment that could accommodate multiple forms of consciousness simultaneously",
+     "ref": "forged_identity/the_shattered_mind#w5874occ2",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 70,
+     "words": "partially phased into dimensions that existed beyond normal perception",
+     "ref": "forged_identity/the_shattered_mind#w2548",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 70,
+     "words": "outline of something that possessed characteristics suggesting both technological sophistication and biological complexity",
+     "ref": "forged_identity/the_shattered_mind#w1178",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "chamber walls",
+     "ref": "forged_identity/the_shattered_mind#w2662occ2",
+     "place": "The chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "at the heart of the asteroid's structure",
+     "occ": [
+      "w220occ9",
+      "w20occ101",
+      "w1922",
+      "w38occ71",
+      "w20occ102",
+      "w16113occ8",
+      "p117occ14",
+      "w1594occ2"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w220occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "a space that defied normal geometric principles",
+     "occ": [
+      "w27occ24",
+      "w190occ4",
+      "w60occ97",
+      "w5763occ3",
+      "w5638occ7",
+      "w1175",
+      "w3863occ6"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ24",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "environment that could accommodate multiple forms of consciousness simultaneously",
+     "occ": [
+      "w5874occ2",
+      "w60occ98",
+      "w78occ11",
+      "w2531occ2",
+      "w1860occ3",
+      "w456occ3",
+      "w38occ72",
+      "w30occ11",
+      "w251occ4"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w5874occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "partially phased into dimensions that existed beyond normal perception",
+     "occ": [
+      "w2548",
+      "w11741",
+      "w65occ5",
+      "w250occ4",
+      "w60occ99",
+      "w18occ7",
+      "w378occ7",
+      "w5638occ8",
+      "w3112occ3"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w2548",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "outline of something that possessed characteristics suggesting both technological sophistication and biological complexity",
+     "occ": [
+      "w1178",
+      "w38occ73",
+      "w128occ7",
+      "w60occ100",
+      "w2414occ6",
+      "w739occ4",
+      "w4103occ4",
+      "w689occ3",
+      "w3007occ2",
+      "w653occ2",
+      "w24occ47",
+      "w1040occ3",
+      "w974"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w1178",
+     "in_pass2": true
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "chamber walls themselves",
+     "occ": [
+      "w2662occ2",
+      "w1114",
+      "w705occ7"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w2662occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 977,
+    "generated_tokens": 136,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | yes\n70 | surroundings | at the heart of the asteroid's structure\n70 | surroundings | a space that defied normal geometric principles\n70 | surroundings | environment that could accommodate multiple forms of consciousness simultaneously\n70 | surroundings | partially phased into dimensions that existed beyond normal perception\n70 | surroundings | outline of something that possessed characteristics suggesting both technological sophistication and biological complexity\n72 | surroundings | chamber walls themselves"
+  },
+  {
+   "key": "asteroid's structure",
+   "variants": [
+    {
+     "surface": "the asteroid's structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w20occ102"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w16113occ8",
+     "occs": [
+      "w16113occ8",
+      "p117occ14",
+      "w1594occ2"
+     ],
+     "line": 70,
+     "text": "asteroid's structure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the asteroid's structure",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70,
+    72
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "at the heart of the asteroid's structure",
+     "ref": "forged_identity/the_shattered_mind#w220occ9",
+     "place": "the asteroid's structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 70,
+     "words": "a space that defied normal geometric principles",
+     "ref": "forged_identity/the_shattered_mind#w27occ24",
+     "place": "the asteroid's structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 70,
+     "words": "an environment that could accommodate multiple forms of consciousness simultaneously",
+     "ref": "forged_identity/the_shattered_mind#w1138occ4",
+     "place": "the asteroid's structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 70,
+     "words": "outline of something that possessed characteristics suggesting both technological sophistication and biological complexity",
+     "ref": "forged_identity/the_shattered_mind#w1178",
+     "place": "the asteroid's structure",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "chamber walls",
+     "ref": "forged_identity/the_shattered_mind#w2662occ2",
+     "place": "the asteroid's structure",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "at the heart of the asteroid's structure",
+     "occ": [
+      "w220occ9",
+      "w20occ101",
+      "w1922",
+      "w38occ71",
+      "w20occ102",
+      "w16113occ8",
+      "p117occ14",
+      "w1594occ2"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w220occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "a space that defied normal geometric principles",
+     "occ": [
+      "w27occ24",
+      "w190occ4",
+      "w60occ97",
+      "w5763occ3",
+      "w5638occ7",
+      "w1175",
+      "w3863occ6"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w27occ24",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "function",
+     "words": "creating an environment that could accommodate multiple forms of consciousness simultaneously",
+     "occ": [
+      "w588occ6",
+      "w1138occ4",
+      "w5874occ2",
+      "w60occ98",
+      "w78occ11",
+      "w2531occ2",
+      "w1860occ3",
+      "w456occ3",
+      "w38occ72",
+      "w30occ11",
+      "w251occ4"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w588occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "appearance",
+     "words": "outline of something that possessed characteristics suggesting both technological sophistication and biological complexity",
+     "occ": [
+      "w1178",
+      "w38occ73",
+      "w128occ7",
+      "w60occ100",
+      "w2414occ6",
+      "w739occ4",
+      "w4103occ4",
+      "w689occ3",
+      "w3007occ2",
+      "w653occ2",
+      "w24occ47",
+      "w1040occ3",
+      "w974"
+     ],
+     "ref": "forged_identity/the_shattered_mind#w1178",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 800,
+    "generated_tokens": 94,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\n70 | surroundings | at the heart of the asteroid's structure\n70 | surroundings | a space that defied normal geometric principles\n70 | function | creating an environment that could accommodate multiple forms of consciousness simultaneously\n70 | appearance | outline of something that possessed characteristics suggesting both technological sophistication and biological complexity"
+  },
+  {
+   "key": "stellar realms",
+   "variants": [
+    {
+     "surface": "stellar realms",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w3071occ13"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w3071occ5",
+     "occs": [
+      "w3071occ5",
+      "w284"
+     ],
+     "line": 98,
+     "text": "stellar realms",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w3071occ8",
+     "occs": [
+      "w3071occ8",
+      "w284occ2"
+     ],
+     "line": 118,
+     "text": "stellar realms",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w3071occ12",
+     "occs": [
+      "w3071occ12",
+      "w284occ3"
+     ],
+     "line": 128,
+     "text": "stellar realms",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w3071occ13",
+     "occs": [
+      "w3071occ13",
+      "w284occ4"
+     ],
+     "line": 136,
+     "text": "stellar realms",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w3071occ14",
+     "occs": [
+      "w3071occ14",
+      "w284occ5"
+     ],
+     "line": 138,
+     "text": "stellar realms",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w3071occ15",
+     "occs": [
+      "w3071occ15",
+      "w284occ6"
+     ],
+     "line": 146,
+     "text": "stellar realms",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w3071occ16",
+     "occs": [
+      "w3071occ16",
+      "w284occ7"
+     ],
+     "line": 152,
+     "text": "stellar realms",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     98,
+     98
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     146,
+     146
+    ],
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "stellar realms",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    98,
+    118,
+    128,
+    136,
+    138,
+    146,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 1441,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place"
+  },
+  {
+   "key": "galaxy",
+   "variants": [
+    {
+     "surface": "galaxy",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w5508occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w5508",
+     "occs": [
+      "w5508"
+     ],
+     "line": 100,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w5508occ2",
+     "occs": [
+      "w5508occ2"
+     ],
+     "line": 150,
+     "text": "galaxy",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     100,
+     100
+    ],
+    [
+     150,
+     150
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "galaxy",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    100,
+    150,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 150,
+     "words": "cosmic evolution",
+     "ref": "forged_identity/the_shattered_mind#w58occ26",
+     "place": "galaxy",
+     "verdict": "no"
+    },
+    {
+     "line": 150,
+     "words": "all possible forms of awareness throughout the galaxy",
+     "ref": "forged_identity/the_shattered_mind#w148occ4",
+     "place": "galaxy",
+     "verdict": "no"
+    },
+    {
+     "line": 152,
+     "words": "stellar realms awaited them",
+     "ref": "forged_identity/the_shattered_mind#w3071occ16",
+     "place": "galaxy",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 945,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no"
+  },
+  {
+   "key": "networks spanning multiple galaxies",
+   "variants": [
+    {
+     "surface": "networks spanning multiple galaxies",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w37occ4"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w37",
+     "occs": [
+      "w37",
+      "w5881occ2",
+      "w1860occ4",
+      "w10920"
+     ],
+     "line": 110,
+     "text": "networks spanning multiple galaxies",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w37occ4",
+     "occs": [
+      "w37occ4",
+      "w5881occ3",
+      "w1860occ7",
+      "w10920occ3"
+     ],
+     "line": 148,
+     "text": "networks spanning multiple galaxies",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     110,
+     110
+    ],
+    [
+     148,
+     148
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "echo of the departed dawn",
+   "variants": [
+    {
+     "surface": "Echo of the Departed Dawn",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/the_shattered_mind#w9131occ3"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w9131",
+     "occs": [
+      "w9131",
+      "w38occ122",
+      "w20occ170",
+      "w18136",
+      "w6949"
+     ],
+     "line": 116,
+     "text": "Echo of the Departed Dawn",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w9131occ2",
+     "occs": [
+      "w9131occ2",
+      "w38occ131",
+      "w20occ192",
+      "w18136occ2",
+      "w6949occ2"
+     ],
+     "line": 126,
+     "text": "Echo of the Departed Dawn",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/the_shattered_mind#w9131occ3",
+     "occs": [
+      "w9131occ3",
+      "w38occ154",
+      "w20occ237",
+      "w18136occ3",
+      "w6949occ3"
+     ],
+     "line": 148,
+     "text": "Echo of the Departed Dawn",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     116,
+     116
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     148,
+     148
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "heart of solar fire",
+   "variants": [
+    {
+     "surface": "heart of solar fire",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w1922occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w1922occ2",
+     "occs": [
+      "w1922occ2",
+      "w38occ139",
+      "w3083",
+      "w3135occ11"
+     ],
+     "line": 138,
+     "text": "heart of solar fire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     138,
+     138
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "heart of solar fire",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    138
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 138,
+     "words": "in the heart of solar fire itself",
+     "ref": "forged_identity/the_shattered_mind#w19occ51",
+     "place": "heart of solar fire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 138,
+     "kind": "place",
+     "words": "the heart of solar fire itself",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 658,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n138 | place | the heart of solar fire itself"
+  },
+  {
+   "key": "scattered fragments of ancient alliance",
+   "variants": [
+    {
+     "surface": "scattered fragments of ancient alliance",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w783occ8"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w783occ8",
+     "occs": [
+      "w783occ8",
+      "w1950occ5",
+      "w38occ140",
+      "w821occ8",
+      "w2045occ2"
+     ],
+     "line": 140,
+     "text": "scattered fragments of ancient alliance",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     140,
+     140
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "navigation interfaces",
+   "variants": [
+    {
+     "surface": "navigation interfaces",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w5680occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w5680occ2",
+     "occs": [
+      "w5680occ2",
+      "w410"
+     ],
+     "line": 142,
+     "text": "navigation interfaces",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "navigation interfaces",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 142,
+     "words": "navigation interfaces",
+     "ref": "forged_identity/the_shattered_mind#w5680occ2",
+     "place": "navigation interfaces",
+     "verdict": "yes"
+    },
+    {
+     "line": 142,
+     "words": "systems that had been dormant for eons",
+     "ref": "forged_identity/the_shattered_mind#w2649occ7",
+     "place": "navigation interfaces",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 142,
+     "kind": "place",
+     "words": "navigation interfaces",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n142 | place | navigation interfaces"
+  },
+  {
+   "key": "spaces between stars",
+   "variants": [
+    {
+     "surface": "spaces between stars",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/the_shattered_mind#w21occ8"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/the_shattered_mind#w21occ8",
+     "occs": [
+      "w21occ8",
+      "w22occ20",
+      "w1133occ2"
+     ],
+     "line": 144,
+     "text": "spaces between stars",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     144,
+     144
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "spaces between stars",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    144
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 144,
+     "words": "pulsed with energies",
+     "ref": "forged_identity/the_shattered_mind#w2167occ3",
+     "place": "spaces between stars",
+     "verdict": "yes"
+    },
+    {
+     "line": 144,
+     "words": "spaces between stars",
+     "ref": "forged_identity/the_shattered_mind#w21occ8",
+     "place": "spaces between stars",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 144,
+     "kind": "place",
+     "words": "spaces between stars",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 689,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n144 | place | spaces between stars"
+  }
+ ],
+ "counts": {
+  "subjects": 28,
+  "read": 24,
+  "occurrences": 86,
+  "pass1_model": 40,
+  "pass1_text match": 33,
+  "pass1_missing": 13,
+  "usage": {
+   "place": 62,
+   "figurative": 15,
+   "adjective": 0,
+   "other": 2,
+   "unclear": 0,
+   "null": 7
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 49,
+   "no": 28,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 16,
+   "surroundings": 41,
+   "spatial": 0,
+   "former_state": 1,
+   "function": 10,
+   "guardian": 1,
+   "inhabitant": 1,
+   "rule": 7,
+   "alias": 2
+  },
+  "missed_descriptions": 16,
+  "unverified": 5,
+  "unparsed": 1,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 53.6
+ },
+ "seconds_this_run": 54.0
+}

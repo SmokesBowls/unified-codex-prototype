@@ -1,0 +1,5924 @@
+{
+ "chapter": "blood_and_legacy/secrets_of_the_deep",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w1175",
+   "surface": "geometric water channels",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "appearance",
+     "words": "geometric water channels",
+     "occ": [
+      "w1175",
+      "w571",
+      "w138"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1175"
+    },
+    {
+     "line": 6,
+     "aspect": "shape_size",
+     "words": "stretched across the landscape",
+     "occ": [
+      "w1020",
+      "w84",
+      "w20occ3",
+      "w782"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1020"
+    },
+    {
+     "line": 6,
+     "aspect": "terrain",
+     "words": "carved into the hillside",
+     "occ": [
+      "w443",
+      "w65",
+      "w20occ5",
+      "w14726"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w443"
+    },
+    {
+     "line": 6,
+     "aspect": "structure",
+     "words": "stonework",
+     "occ": [
+      "w776"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w776"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716",
+      "w11265"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w14716"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 480,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w782",
+   "surface": "landscape",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "terrain",
+     "words": "hillside",
+     "occ": [
+      "w14726"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w14726"
+    },
+    {
+     "line": 6,
+     "aspect": "structure",
+     "words": "stonework",
+     "occ": [
+      "w776"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w776"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716",
+      "w11265"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w14716"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w14716",
+   "surface": "Falcon Ridge",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    6,
+    230,
+    444
+   ],
+   "context_lines": [
+    4,
+    6,
+    8,
+    228,
+    230,
+    232,
+    442,
+    444,
+    446
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716",
+      "w11265"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w14716"
+    },
+    {
+     "line": 230,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716occ3",
+      "w11265occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w14716occ3"
+    },
+    {
+     "line": 444,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716occ5",
+      "w11265occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w14716occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 847,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w14726",
+   "surface": "hillside",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "terrain",
+     "words": "hillside",
+     "occ": [
+      "w14726"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w14726"
+    },
+    {
+     "line": 6,
+     "aspect": "structure",
+     "words": "stonework",
+     "occ": [
+      "w776"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w776"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716",
+      "w11265"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w14716"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 479,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w821",
+   "surface": "ancient pathways",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "geometric lines",
+     "occ": [
+      "w1175occ2",
+      "w1176occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1175occ2"
+    },
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "ancient pathways",
+     "occ": [
+      "w821",
+      "w122"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w821"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "crimson blood heating to temperatures that should have been lethal",
+     "occ": [
+      "w7797",
+      "w3611occ2",
+      "w17034",
+      "w71occ6",
+      "w2833",
+      "w60occ7",
+      "w818",
+      "w243",
+      "w244",
+      "w3624"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w7797"
+    },
+    {
+     "line": 12,
+     "aspect": "surroundings",
+     "words": "strange phenomena manifested around them",
+     "occ": [
+      "w1546",
+      "w5998",
+      "w701",
+      "w267",
+      "w147occ4"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1546"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "miniature aurora displays",
+     "occ": [
+      "w2306",
+      "w5961",
+      "w12948"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2306"
+    },
+    {
+     "line": 12,
+     "aspect": "surroundings",
+     "words": "shadow moved independently",
+     "occ": [
+      "w799",
+      "w457",
+      "w5643"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w799"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 528,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w2800",
+   "surface": "network",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    16
+   ],
+   "context_lines": [
+    14,
+    16,
+    18
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 16,
+     "aspect": "structure",
+     "words": "channels",
+     "occ": [
+      "w138occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w138occ3"
+    },
+    {
+     "line": 16,
+     "aspect": "structure",
+     "words": "network",
+     "occ": [
+      "w2800"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2800"
+    },
+    {
+     "line": 18,
+     "aspect": "shape_size",
+     "words": "geometric precision",
+     "occ": [
+      "w1175occ3",
+      "w153"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1175occ3"
+    },
+    {
+     "line": 18,
+     "aspect": "structure",
+     "words": "pathways",
+     "occ": [
+      "w122occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w122occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w5483",
+   "surface": "battle at Falcon Ridge",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    18
+   ],
+   "context_lines": [
+    16,
+    18,
+    20
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 18,
+     "aspect": "new place",
+     "words": "the battle at Falcon Ridge",
+     "occ": [
+      "w20occ16",
+      "w5483",
+      "w220occ2",
+      "w14716occ2",
+      "w11265occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ16"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 582,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w1313occ2",
+   "surface": "complex",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    40
+   ],
+   "context_lines": [
+    38,
+    40,
+    42
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "the entire complex",
+     "occ": [
+      "w20occ41",
+      "w381",
+      "w1313occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ41"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "stonework",
+     "occ": [
+      "w776occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w776occ2"
+    },
+    {
+     "line": 40,
+     "aspect": "shape_size",
+     "words": "Each block",
+     "occ": [
+      "w1051occ2",
+      "w2481"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1051occ2"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "structural stability",
+     "occ": [
+      "w2653",
+      "w2646"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2653"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 40,
+     "aspect": "material",
+     "words": "stone"
+    },
+    {
+     "line": 40,
+     "aspect": "spatial",
+     "words": "beneath his feet"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 526,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w17804",
+   "surface": "mandala",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    22
+   ],
+   "context_lines": [
+    20,
+    22,
+    24
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 22,
+     "aspect": "structure",
+     "words": "complex mandala carved into solid bedrock",
+     "occ": [
+      "w1313",
+      "w17804",
+      "w443occ2",
+      "w65occ2",
+      "w4777",
+      "w350"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1313"
+    },
+    {
+     "line": 22,
+     "aspect": "terrain",
+     "words": "stone beneath their feet",
+     "occ": [
+      "w340",
+      "w341occ2",
+      "w48occ7",
+      "w342occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340"
+    },
+    {
+     "line": 22,
+     "aspect": "shape_size",
+     "words": "seven different geometric patterns",
+     "occ": [
+      "w2006",
+      "w390",
+      "w1175occ4",
+      "w97occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2006"
+    },
+    {
+     "line": 22,
+     "aspect": "light_atmosphere",
+     "words": "perfect mathematical harmony",
+     "occ": [
+      "w585occ2",
+      "w590",
+      "w720"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w585occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 531,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w2358",
+   "surface": "intersection",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    26
+   ],
+   "context_lines": [
+    24,
+    26,
+    28
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 26,
+     "aspect": "spatial",
+     "words": "at the intersection",
+     "occ": [
+      "w220occ3",
+      "w20occ25",
+      "w2358"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w220occ3"
+    },
+    {
+     "line": 26,
+     "aspect": "light_atmosphere",
+     "words": "mathematical equations blazing in the air around them",
+     "occ": [
+      "w590occ2",
+      "w3454",
+      "w5582",
+      "w19occ10",
+      "w20occ26",
+      "w1245",
+      "w267occ2",
+      "w147occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w590occ2"
+    },
+    {
+     "line": 28,
+     "aspect": "material",
+     "words": "The stone itself",
+     "occ": [
+      "w10occ7",
+      "w340occ2",
+      "w271occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ7"
+    },
+    {
+     "line": 28,
+     "aspect": "light_atmosphere",
+     "words": "microscopic inscriptions that seemed to writhe",
+     "occ": [
+      "w2561",
+      "w17191",
+      "w60occ19",
+      "w780occ3",
+      "w71occ18",
+      "w6026"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2561"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 514,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w8194",
+   "surface": "circular depression",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    32
+   ],
+   "context_lines": [
+    30,
+    32,
+    34
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 32,
+     "aspect": "appearance",
+     "words": "simple circular depression",
+     "occ": [
+      "w985",
+      "w8194",
+      "w5194"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w985"
+    },
+    {
+     "line": 32,
+     "aspect": "surroundings",
+     "words": "centuries of accumulated debris",
+     "occ": [
+      "w2340occ2",
+      "w38occ18",
+      "w2043",
+      "w124"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2340occ2"
+    },
+    {
+     "line": 32,
+     "aspect": "vegetation",
+     "words": "fallen leaves",
+     "occ": [
+      "w1374",
+      "w5373"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1374"
+    },
+    {
+     "line": 32,
+     "aspect": "spatial",
+     "words": "center of the convergence",
+     "occ": [
+      "w2070occ2",
+      "w38occ17",
+      "w20occ30",
+      "w949"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2070occ2"
+    },
+    {
+     "line": 34,
+     "aspect": "appearance",
+     "words": "carefully crafted seal",
+     "occ": [
+      "w486",
+      "w759",
+      "w8120"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w486"
+    },
+    {
+     "line": 34,
+     "aspect": "surroundings",
+     "words": "inscriptions",
+     "occ": [
+      "w17191occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w17191occ2"
+    },
+    {
+     "line": 34,
+     "aspect": "light_atmosphere",
+     "words": "strange light",
+     "occ": [
+      "w1546occ2",
+      "w1136"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1546occ2"
+    },
+    {
+     "line": 34,
+     "aspect": "light_atmosphere",
+     "words": "internal illumination",
+     "occ": [
+      "w2116",
+      "w5909"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2116"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 34,
+     "aspect": "material",
+     "words": "rock"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 531,
+    "generated_tokens": 83,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w445",
+   "surface": "sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    34
+   ],
+   "context_lines": [
+    32,
+    34,
+    36
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 34,
+     "aspect": "light_atmosphere",
+     "words": "strange light cast by Nibiru's continued presence in the sky above them",
+     "occ": [
+      "w1546occ2",
+      "w1136",
+      "w5711",
+      "w618occ2",
+      "w4120",
+      "p117occ6",
+      "w659",
+      "w863occ2",
+      "w19occ15",
+      "w20occ35",
+      "w445",
+      "w1213",
+      "w147occ6"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1546occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 598,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w548",
+   "surface": "caves",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    36
+   ],
+   "context_lines": [
+    34,
+    36,
+    38
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 36,
+     "aspect": "structure",
+     "words": "stone steps",
+     "occ": [
+      "w340occ3",
+      "w1401"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340occ3"
+    },
+    {
+     "line": 36,
+     "aspect": "shape_size",
+     "words": "depths that seemed to extend far beyond what the local geology should have been able to accommodate",
+     "occ": [
+      "w1088",
+      "w60occ25",
+      "w780occ5",
+      "w71occ25",
+      "w380",
+      "w2165occ3",
+      "w378occ2",
+      "w205occ2",
+      "w20occ39",
+      "w5624",
+      "w15545",
+      "w818occ2",
+      "w243occ2",
+      "w244occ5",
+      "w5803",
+      "w71occ26",
+      "w2531"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1088"
+    },
+    {
+     "line": 36,
+     "aspect": "material",
+     "words": "walls",
+     "occ": [
+      "w1114"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114"
+    },
+    {
+     "line": 36,
+     "aspect": "appearance",
+     "words": "geometric patterns",
+     "occ": [
+      "w1175occ5",
+      "w97occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1175occ5"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 36,
+     "aspect": "new place",
+     "words": "Nibiru"
+    },
+    {
+     "line": 36,
+     "aspect": "appearance",
+     "words": "inscriptions that seemed to writhe and shift"
+    },
+    {
+     "line": 36,
+     "aspect": "light_atmosphere",
+     "words": "strange light"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 84,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w340occ3",
+   "surface": "stone steps",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    36
+   ],
+   "context_lines": [
+    34,
+    36,
+    38
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 36,
+     "aspect": "structure",
+     "words": "stone steps",
+     "occ": [
+      "w340occ3",
+      "w1401"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340occ3"
+    },
+    {
+     "line": 36,
+     "aspect": "shape_size",
+     "words": "depths that seemed to extend far beyond what the local geology should have been able to accommodate",
+     "occ": [
+      "w1088",
+      "w60occ25",
+      "w780occ5",
+      "w71occ25",
+      "w380",
+      "w2165occ3",
+      "w378occ2",
+      "w205occ2",
+      "w20occ39",
+      "w5624",
+      "w15545",
+      "w818occ2",
+      "w243occ2",
+      "w244occ5",
+      "w5803",
+      "w71occ26",
+      "w2531"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1088"
+    },
+    {
+     "line": 36,
+     "aspect": "surroundings",
+     "words": "walls that bore geometric patterns too precise for erosion, too ancient for human craft, too sophisticated for any civilization represented in conventional historical records",
+     "occ": [
+      "w1114",
+      "w60occ26",
+      "w1509occ2",
+      "w1175occ5",
+      "w97occ3",
+      "w2041",
+      "w699occ2",
+      "w324occ3",
+      "w2185",
+      "p26occ26",
+      "w2041occ2",
+      "w821occ2",
+      "w324occ4",
+      "w5447",
+      "w734",
+      "p26occ27",
+      "w2041occ3",
+      "w983",
+      "w324occ5",
+      "w254occ2",
+      "w709",
+      "w3742",
+      "w19occ16",
+      "w5174occ2",
+      "w6188",
+      "w4391"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 542,
+    "generated_tokens": 65,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w1114",
+   "surface": "walls",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    36,
+    304
+   ],
+   "context_lines": [
+    34,
+    36,
+    38,
+    302,
+    304,
+    306
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 36,
+     "aspect": "appearance",
+     "words": "bore geometric patterns too precise for erosion, too ancient for human craft, too sophisticated for any civilization represented in conventional historical records",
+     "occ": [
+      "w1509occ2",
+      "w1175occ5",
+      "w97occ3",
+      "w2041",
+      "w699occ2",
+      "w324occ3",
+      "w2185",
+      "p26occ26",
+      "w2041occ2",
+      "w821occ2",
+      "w324occ4",
+      "w5447",
+      "w734",
+      "p26occ27",
+      "w2041occ3",
+      "w983",
+      "w324occ5",
+      "w254occ2",
+      "w709",
+      "w3742",
+      "w19occ16",
+      "w5174occ2",
+      "w6188",
+      "w4391"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1509occ2"
+    },
+    {
+     "line": 36,
+     "aspect": "shape_size",
+     "words": "revealed stone steps leading down into depths that seemed to extend far beyond what the local geology should have been able to accommodate",
+     "occ": [
+      "w6032occ2",
+      "w340occ3",
+      "w1401",
+      "w6523",
+      "w402",
+      "w65occ3",
+      "w1088",
+      "w60occ25",
+      "w780occ5",
+      "w71occ25",
+      "w380",
+      "w2165occ3",
+      "w378occ2",
+      "w205occ2",
+      "w20occ39",
+      "w5624",
+      "w15545",
+      "w818occ2",
+      "w243occ2",
+      "w244occ5",
+      "w5803",
+      "w71occ26",
+      "w2531"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w6032occ2"
+    },
+    {
+     "line": 36,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340occ3"
+    },
+    {
+     "line": 304,
+     "aspect": "appearance",
+     "words": "carved from the living rock of the chamber",
+     "occ": [
+      "w443occ6",
+      "w63occ25",
+      "w20occ401",
+      "w470occ5",
+      "w632occ3",
+      "w38occ277",
+      "w20occ402",
+      "w2662occ16"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w443occ6"
+    },
+    {
+     "line": 304,
+     "aspect": "material",
+     "words": "living rock",
+     "occ": [
+      "w470occ5",
+      "w632occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w470occ5"
+    },
+    {
+     "line": 304,
+     "aspect": "surroundings",
+     "words": "walls and ceiling",
+     "occ": [
+      "w1114occ7",
+      "w24occ124",
+      "w4928occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 726,
+    "generated_tokens": 102,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w7141",
+   "surface": "corridor configurations",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    42
+   ],
+   "context_lines": [
+    40,
+    42,
+    44
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 42,
+     "aspect": "new place",
+     "words": "corridor configurations",
+     "occ": [
+      "w7141",
+      "w160"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w7141"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 573,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w10occ10",
+   "surface": "The walls",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    44
+   ],
+   "context_lines": [
+    42,
+    44,
+    46
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 44,
+     "aspect": "appearance",
+     "words": "seemed to breathe",
+     "occ": [
+      "w780occ6",
+      "w71occ34",
+      "w6755"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w780occ6"
+    },
+    {
+     "line": 44,
+     "aspect": "shape_size",
+     "words": "expanding and contracting",
+     "occ": [
+      "w2177",
+      "w24occ16",
+      "w7626"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2177"
+    },
+    {
+     "line": 44,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340occ5"
+    },
+    {
+     "line": 44,
+     "aspect": "surroundings",
+     "words": "entire complex",
+     "occ": [
+      "w381occ2",
+      "w1313occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w381occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 44,
+     "aspect": "light_atmosphere",
+     "words": "dimming to barely visible embers"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 505,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ49",
+   "surface": "the steps",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    48
+   ],
+   "context_lines": [
+    46,
+    48,
+    50
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 50,
+     "aspect": "structure",
+     "words": "The tunnels",
+     "occ": [
+      "w10occ11",
+      "w4893"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ11"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 48,
+     "aspect": "new place",
+     "words": "the Star Needle",
+     "occ": [
+      "w20occ51",
+      "w6579",
+      "w3448"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ51"
+    },
+    {
+     "line": 48,
+     "aspect": "new place",
+     "words": "Sundrift",
+     "occ": [
+      "w11361"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w11361"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 538,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ51",
+   "surface": "the Star Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    48
+   ],
+   "context_lines": [
+    46,
+    48,
+    50
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 539,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w11361",
+   "surface": "Sundrift",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    48
+   ],
+   "context_lines": [
+    46,
+    48,
+    50
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 538,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w10occ11",
+   "surface": "The tunnels",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    50
+   ],
+   "context_lines": [
+    48,
+    50,
+    52
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 50,
+     "aspect": "material",
+     "words": "carved not by human hands",
+     "occ": [
+      "w443occ4",
+      "w51occ7",
+      "w618occ3",
+      "w5447occ2",
+      "w570"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w443occ4"
+    },
+    {
+     "line": 50,
+     "aspect": "structure",
+     "words": "The tunnels",
+     "occ": [
+      "w10occ11",
+      "w4893"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ11"
+    },
+    {
+     "line": 52,
+     "aspect": "spatial",
+     "words": "within the confines of the ancient passageways",
+     "occ": [
+      "w258",
+      "w20occ58",
+      "w17206",
+      "w38occ33",
+      "w20occ59",
+      "w821occ3",
+      "w17807"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w258"
+    },
+    {
+     "line": 52,
+     "aspect": "structure",
+     "words": "The walls",
+     "occ": [
+      "w10occ14",
+      "w1114occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ14"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 50,
+     "aspect": "new place",
+     "words": "Sundrift"
+    },
+    {
+     "line": 50,
+     "aspect": "new place",
+     "words": "the Star Needle"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 594,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w116occ2",
+   "surface": "Earth",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    200
+   ],
+   "context_lines": [
+    198,
+    200,
+    202
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 200,
+     "aspect": "new place",
+     "words": "Earth",
+     "occ": [
+      "w116occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w116occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 581,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ59",
+   "surface": "the ancient passageways",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    52
+   ],
+   "context_lines": [
+    50,
+    52,
+    54
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 52,
+     "aspect": "shape_size",
+     "words": "descent continued for what felt like hours",
+     "occ": [
+      "w1682",
+      "w659occ2",
+      "w324occ6",
+      "w205occ5",
+      "w1077occ5",
+      "w32occ4",
+      "w1693"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1682"
+    },
+    {
+     "line": 52,
+     "aspect": "surroundings",
+     "words": "walls around them",
+     "occ": [
+      "w1114occ3",
+      "w267occ3",
+      "w147occ7"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114occ3"
+    },
+    {
+     "line": 52,
+     "aspect": "structure",
+     "words": "structures capable of channeling and focusing energies",
+     "occ": [
+      "w779occ3",
+      "w3241",
+      "w38occ36",
+      "w3837",
+      "w24occ17",
+      "w5123",
+      "w6055occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w779occ3"
+    },
+    {
+     "line": 54,
+     "aspect": "material",
+     "words": "very stone around them",
+     "occ": [
+      "w1593",
+      "w340occ6",
+      "w267occ4",
+      "w147occ9"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1593"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 589,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ60",
+   "surface": "the complex",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    54,
+    252,
+    430
+   ],
+   "context_lines": [
+    52,
+    54,
+    56,
+    250,
+    252,
+    254,
+    428,
+    430,
+    432
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 54,
+     "aspect": "light_atmosphere",
+     "words": "presence that seemed to permeate the very stone around them",
+     "occ": [
+      "w863occ3",
+      "w60occ39",
+      "w780occ8",
+      "w71occ41",
+      "w17808",
+      "w20occ61",
+      "w1593",
+      "w340occ6",
+      "w267occ4",
+      "w147occ9"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w863occ3"
+    },
+    {
+     "line": 54,
+     "aspect": "shape_size",
+     "words": "vast beyond easy comprehension",
+     "occ": [
+      "w2181occ3",
+      "w378occ3",
+      "w6693",
+      "w2935"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2181occ3"
+    },
+    {
+     "line": 54,
+     "aspect": "light_atmosphere",
+     "words": "ancient beyond their ability to fully process",
+     "occ": [
+      "w821occ4",
+      "w378occ4",
+      "w48occ13",
+      "w825",
+      "w71occ42",
+      "w2867",
+      "w698"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w821occ4"
+    },
+    {
+     "line": 54,
+     "aspect": "surroundings",
+     "words": "familiar in ways that suggested connection to experiences that existed beyond the boundaries of their current incarnation",
+     "occ": [
+      "w2932",
+      "w19occ22",
+      "w1196occ2",
+      "w60occ40",
+      "w1562occ2",
+      "w302",
+      "w71occ43",
+      "w6190",
+      "w60occ41",
+      "w18occ2",
+      "w378occ5",
+      "w20occ62",
+      "w432",
+      "w38occ39",
+      "w48occ14",
+      "w580occ4",
+      "w11777"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2932"
+    },
+    {
+     "line": 252,
+     "aspect": "structure",
+     "words": "chamber around them",
+     "occ": [
+      "w2662occ11",
+      "w267occ11",
+      "w147occ28"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2662occ11"
+    },
+    {
+     "line": 252,
+     "aspect": "light_atmosphere",
+     "words": "harmonics that suggested the awakening of forces",
+     "occ": [
+      "w998occ4",
+      "w60occ223",
+      "w1562occ8",
+      "w20occ340",
+      "w6039occ8",
+      "w38occ234",
+      "w476occ15"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w998occ4"
+    },
+    {
+     "line": 430,
+     "aspect": "spatial",
+     "words": "deeper into the complex",
+     "occ": [
+      "w847occ6",
+      "w65occ25",
+      "w20occ528",
+      "w1313occ11"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w847occ6"
+    },
+    {
+     "line": 430,
+     "aspect": "structure",
+     "words": "Forge of First Making",
+     "occ": [
+      "w9970occ4",
+      "w38occ381",
+      "w1678occ3",
+      "w8772occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w9970occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 903,
+    "generated_tokens": 120,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ65",
+   "surface": "the stone steps",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    58
+   ],
+   "context_lines": [
+    56,
+    58,
+    60
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 58,
+     "aspect": "appearance",
+     "words": "shadow of a sleeping mountain",
+     "occ": [
+      "w799occ2",
+      "w38occ40",
+      "w27occ11",
+      "w1125occ2",
+      "w717"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w799occ2"
+    },
+    {
+     "line": 58,
+     "aspect": "shape_size",
+     "words": "immense",
+     "occ": [
+      "w4882"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w4882"
+    },
+    {
+     "line": 58,
+     "aspect": "light_atmosphere",
+     "words": "crimson fire flickered low",
+     "occ": [
+      "w7797occ4",
+      "w3135occ3",
+      "w2048occ2",
+      "w1365"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w7797occ4"
+    },
+    {
+     "line": 58,
+     "aspect": "structure",
+     "words": "walls themselves seemed to glow faintly",
+     "occ": [
+      "w1114occ4",
+      "w705occ3",
+      "w780occ9",
+      "w71occ44",
+      "w1791occ2",
+      "w9112"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114occ4"
+    },
+    {
+     "line": 58,
+     "aspect": "structure",
+     "words": "stone steps reformed themselves",
+     "occ": [
+      "w340occ7",
+      "w1401occ3",
+      "w313",
+      "w705occ4"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340occ7"
+    },
+    {
+     "line": 60,
+     "aspect": "structure",
+     "words": "ancient architecture",
+     "occ": [
+      "w821occ5",
+      "w1186occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w821occ5"
+    },
+    {
+     "line": 60,
+     "aspect": "material",
+     "words": "consciousness made manifest in matter",
+     "occ": [
+      "w30occ3",
+      "w393occ3",
+      "w692occ2",
+      "w19occ25",
+      "w1042occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w30occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 504,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w27occ13",
+   "surface": "a vast chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    64
+   ],
+   "context_lines": [
+    62,
+    64,
+    66
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "The ceiling disappeared into darkness that seemed to extend infinitely upward",
+     "occ": [
+      "w10occ18",
+      "w4928",
+      "w1831",
+      "w65occ6",
+      "w1694",
+      "w60occ43",
+      "w780occ10",
+      "w71occ47",
+      "w380occ2",
+      "w7139",
+      "w1135"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ18"
+    },
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "the floor stretched away from them in all directions",
+     "occ": [
+      "w20occ67",
+      "w3710",
+      "w1020occ3",
+      "w1264occ2",
+      "w63occ4",
+      "w147occ10",
+      "w19occ26",
+      "w148",
+      "w1308"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ67"
+    },
+    {
+     "line": 64,
+     "aspect": "shape_size",
+     "words": "a vast chamber whose proportions challenged their understanding of what was possible",
+     "occ": [
+      "w27occ13",
+      "w2181occ4",
+      "w2662",
+      "w131occ2",
+      "w2575",
+      "w2864",
+      "w48occ18",
+      "w638occ5",
+      "w38occ41",
+      "w205occ6",
+      "w69occ8",
+      "w238"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w27occ13"
+    },
+    {
+     "line": 64,
+     "aspect": "structure",
+     "words": "normal three-dimensional space",
+     "occ": [
+      "w5638",
+      "w696occ2",
+      "p189occ4",
+      "w95",
+      "w190"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5638"
+    },
+    {
+     "line": 64,
+     "aspect": "structure",
+     "words": "normal limitations of physical architecture",
+     "occ": [
+      "w5638occ2",
+      "w6003",
+      "w38occ43",
+      "w192occ2",
+      "w1186occ4"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5638occ2"
+    },
+    {
+     "line": 66,
+     "aspect": "surroundings",
+     "words": "concentric circles of symbols that pulsed with gentle luminescence",
+     "occ": [
+      "w1257",
+      "w1258",
+      "w38occ45",
+      "w6460occ2",
+      "w60occ45",
+      "w2167occ2",
+      "w88occ18",
+      "w2718",
+      "w7451"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1257"
+    },
+    {
+     "line": 66,
+     "aspect": "appearance",
+     "words": "a simple crystalline formation",
+     "occ": [
+      "w27occ14",
+      "w985occ2",
+      "w36",
+      "w152occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w27occ14"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 525,
+    "generated_tokens": 102,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w2662occ8",
+   "surface": "chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    194,
+    322,
+    338
+   ],
+   "context_lines": [
+    192,
+    194,
+    196,
+    320,
+    322,
+    324,
+    336,
+    338,
+    340
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 194,
+     "aspect": "light_atmosphere",
+     "words": "subtle shifts in the chamber's atmosphere",
+     "occ": [
+      "w1451occ3",
+      "w3445",
+      "w19occ67",
+      "w20occ275",
+      "w2662occ8",
+      "p117occ32",
+      "w1244"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1451occ3"
+    },
+    {
+     "line": 322,
+     "aspect": "structure",
+     "words": "stone",
+     "occ": [
+      "w340occ15"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340occ15"
+    },
+    {
+     "line": 322,
+     "aspect": "light_atmosphere",
+     "words": "light more true",
+     "occ": [
+      "w1136occ6",
+      "w359occ16",
+      "w923occ11"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1136occ6"
+    },
+    {
+     "line": 338,
+     "aspect": "structure",
+     "words": "entire chamber",
+     "occ": [
+      "w381occ9",
+      "w2662occ18"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w381occ9"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 1041,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w4928occ3",
+   "surface": "ceiling",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    304
+   ],
+   "context_lines": [
+    302,
+    304,
+    306
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 304,
+     "aspect": "structure",
+     "words": "walls and ceiling",
+     "occ": [
+      "w1114occ7",
+      "w24occ124",
+      "w4928occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114occ7"
+    },
+    {
+     "line": 304,
+     "aspect": "material",
+     "words": "living rock of the chamber",
+     "occ": [
+      "w470occ5",
+      "w632occ3",
+      "w38occ277",
+      "w20occ402",
+      "w2662occ16"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w470occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ99",
+   "surface": "the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    82,
+    158,
+    216,
+    292,
+    304,
+    350,
+    364
+   ],
+   "context_lines": [
+    80,
+    82,
+    84,
+    156,
+    158,
+    160,
+    214,
+    216,
+    218,
+    290,
+    292,
+    294,
+    302,
+    304,
+    306,
+    348,
+    350,
+    352,
+    362,
+    364,
+    366
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 82,
+     "aspect": "structure",
+     "words": "architecture around them",
+     "occ": [
+      "w1186occ5",
+      "w267occ5",
+      "w147occ13"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1186occ5"
+    },
+    {
+     "line": 82,
+     "aspect": "structure",
+     "words": "designed according to principles",
+     "occ": [
+      "w754occ5",
+      "w927occ4",
+      "w71occ67",
+      "w3863occ6"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w754occ5"
+    },
+    {
+     "line": 214,
+     "aspect": "structure",
+     "words": "walls were covered with artwork",
+     "occ": [
+      "w1114occ5",
+      "w365occ38",
+      "w3180occ2",
+      "w88occ54",
+      "w2213"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114occ5"
+    },
+    {
+     "line": 214,
+     "aspect": "structure",
+     "words": "murals",
+     "occ": [
+      "w17857"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w17857"
+    },
+    {
+     "line": 216,
+     "aspect": "structure",
+     "words": "wall",
+     "occ": [
+      "w1709"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1709"
+    },
+    {
+     "line": 216,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ8"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340occ8"
+    },
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "colors that shifted through spectrums visible light couldn't encompass",
+     "occ": [
+      "w1382",
+      "w60occ199",
+      "w1572",
+      "w35occ21",
+      "w7314",
+      "w1552occ4",
+      "w1136occ3",
+      "w78occ17",
+      "p395occ9",
+      "w3070occ7"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1382"
+    },
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "perspectives that showed multiple dimensions simultaneously",
+     "occ": [
+      "w1765",
+      "w60occ200",
+      "w5518occ3",
+      "w1860occ4",
+      "w250occ4",
+      "w251occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1765"
+    },
+    {
+     "line": 292,
+     "aspect": "shape_size",
+     "words": "chamber stretching impossibly",
+     "occ": [
+      "w2662occ14",
+      "w1691",
+      "w3578"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2662occ14"
+    },
+    {
+     "line": 292,
+     "aspect": "structure",
+     "words": "walls became cavern mouths",
+     "occ": [
+      "w1114occ6",
+      "w329occ6",
+      "w7142",
+      "w6995occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114occ6"
+    },
+    {
+     "line": 304,
+     "aspect": "structure",
+     "words": "walls and ceiling",
+     "occ": [
+      "w1114occ7",
+      "w24occ124",
+      "w4928occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114occ7"
+    },
+    {
+     "line": 304,
+     "aspect": "structure",
+     "words": "living rock of the chamber",
+     "occ": [
+      "w470occ5",
+      "w632occ3",
+      "w38occ277",
+      "w20occ402",
+      "w2662occ16"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w470occ5"
+    },
+    {
+     "line": 304,
+     "aspect": "surroundings",
+     "words": "additional entities that moved with purpose and intelligence",
+     "occ": [
+      "w3663occ2",
+      "w3031occ13",
+      "w60occ269",
+      "w457occ5",
+      "w88occ73",
+      "w292occ14",
+      "w24occ125",
+      "w2173occ27"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w3663occ2"
+    },
+    {
+     "line": 304,
+     "aspect": "material",
+     "words": "carved from the living rock of the chamber",
+     "occ": [
+      "w443occ6",
+      "w63occ25",
+      "w20occ401",
+      "w470occ5",
+      "w632occ3",
+      "w38occ277",
+      "w20occ402",
+      "w2662occ16"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w443occ6"
+    },
+    {
+     "line": 306,
+     "aspect": "surroundings",
+     "words": "deep places",
+     "occ": [
+      "w494occ4",
+      "w951"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w494occ4"
+    },
+    {
+     "line": 306,
+     "aspect": "material",
+     "words": "carved from the bones of the earth itself",
+     "occ": [
+      "w443occ7",
+      "w63occ26",
+      "w20occ406",
+      "w3286",
+      "w38occ281",
+      "w20occ407",
+      "w1717",
+      "w271occ21"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w443occ7"
+    },
+    {
+     "line": 364,
+     "aspect": "shape_size",
+     "words": "Black oil erupted like a geyser",
+     "occ": [
+      "w7524",
+      "w11135occ2",
+      "w3694",
+      "w32occ20",
+      "w27occ60",
+      "w17913"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w7524"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 364,
+     "aspect": "structure",
+     "words": "central consciousness node"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 5.5,
+    "truncated": false,
+    "prompt_tokens": 1783,
+    "generated_tokens": 219,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ70",
+   "surface": "the center of this impossible space",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    66
+   ],
+   "context_lines": [
+    64,
+    66,
+    68
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "shape_size",
+     "words": "vast chamber",
+     "occ": [
+      "w2181occ4",
+      "w2662"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2181occ4"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "ceiling disappeared into darkness",
+     "occ": [
+      "w4928",
+      "w1831",
+      "w65occ6",
+      "w1694"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w4928"
+    },
+    {
+     "line": 64,
+     "aspect": "spatial",
+     "words": "floor stretched away from them in all directions",
+     "occ": [
+      "w3710",
+      "w1020occ3",
+      "w1264occ2",
+      "w63occ4",
+      "w147occ10",
+      "w19occ26",
+      "w148",
+      "w1308"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w3710"
+    },
+    {
+     "line": 66,
+     "aspect": "spatial",
+     "words": "At the center of this impossible space",
+     "occ": [
+      "w2094occ2",
+      "w20occ70",
+      "w2070occ3",
+      "w38occ44",
+      "w530occ2",
+      "w802",
+      "w190occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2094occ2"
+    },
+    {
+     "line": 66,
+     "aspect": "surroundings",
+     "words": "surrounded by concentric circles of symbols",
+     "occ": [
+      "w1242",
+      "w618occ6",
+      "w1257",
+      "w1258",
+      "w38occ45",
+      "w6460occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1242"
+    },
+    {
+     "line": 66,
+     "aspect": "light_atmosphere",
+     "words": "symbols that pulsed with gentle luminescence",
+     "occ": [
+      "w6460occ2",
+      "w60occ45",
+      "w2167occ2",
+      "w88occ18",
+      "w2718",
+      "w7451"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w6460occ2"
+    },
+    {
+     "line": 66,
+     "aspect": "structure",
+     "words": "a device",
+     "occ": [
+      "w27occ15",
+      "w5561"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w27occ15"
+    },
+    {
+     "line": 66,
+     "aspect": "material",
+     "words": "crystalline formation",
+     "occ": [
+      "w36",
+      "w152occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w36"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "illumination that seemed to originate from dimensions beyond normal perception",
+     "occ": [
+      "w5909occ3",
+      "w60occ48",
+      "w780occ11",
+      "w71occ54",
+      "w10989",
+      "w63occ5",
+      "w250occ3",
+      "w378occ6",
+      "w5638occ3",
+      "w3112occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5909occ3"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "Light flowed across its surface",
+     "occ": [
+      "w6849",
+      "w31occ2",
+      "w84occ5",
+      "w265occ4",
+      "w398occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w6849"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 586,
+    "generated_tokens": 130,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ73",
+   "surface": "the central formation",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    68
+   ],
+   "context_lines": [
+    66,
+    68,
+    70
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 66,
+     "aspect": "appearance",
+     "words": "simple crystalline formation",
+     "occ": [
+      "w985occ2",
+      "w36",
+      "w152occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w985occ2"
+    },
+    {
+     "line": 66,
+     "aspect": "surroundings",
+     "words": "concentric circles of symbols that pulsed with gentle luminescence",
+     "occ": [
+      "w1257",
+      "w1258",
+      "w38occ45",
+      "w6460occ2",
+      "w60occ45",
+      "w2167occ2",
+      "w88occ18",
+      "w2718",
+      "w7451"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1257"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "illumination that seemed to originate from dimensions beyond normal perception",
+     "occ": [
+      "w5909occ3",
+      "w60occ48",
+      "w780occ11",
+      "w71occ54",
+      "w10989",
+      "w63occ5",
+      "w250occ3",
+      "w378occ6",
+      "w5638occ3",
+      "w3112occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5909occ3"
+    },
+    {
+     "line": 68,
+     "aspect": "appearance",
+     "words": "Light flowed across its surface in patterns that created the impression of intelligence awakening from dormancy",
+     "occ": [
+      "w6849",
+      "w31occ2",
+      "w84occ5",
+      "w265occ4",
+      "w398occ3",
+      "w19occ27",
+      "w97occ4",
+      "w60occ49",
+      "w661occ4",
+      "w20occ74",
+      "w869",
+      "w38occ48",
+      "w2173occ2",
+      "w6039",
+      "w63occ6",
+      "w8830"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w6849"
+    },
+    {
+     "line": 70,
+     "aspect": "light_atmosphere",
+     "words": "ancient gloom that surrounded them",
+     "occ": [
+      "w821occ6",
+      "w6989",
+      "w60occ52",
+      "w1242occ2",
+      "w147occ11"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w821occ6"
+    },
+    {
+     "line": 70,
+     "aspect": "light_atmosphere",
+     "words": "cheerful, incongruously bright",
+     "occ": [
+      "w17811",
+      "p26occ57",
+      "w17812",
+      "w3868"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w17811"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 575,
+    "generated_tokens": 101,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ87",
+   "surface": "the immediate chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    74
+   ],
+   "context_lines": [
+    72,
+    74,
+    76
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 74,
+     "aspect": "surroundings",
+     "words": "dust and debris",
+     "occ": [
+      "w2508occ2",
+      "w24occ23",
+      "w124occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2508occ2"
+    },
+    {
+     "line": 74,
+     "aspect": "spatial",
+     "words": "beside the device",
+     "occ": [
+      "w2217",
+      "w20occ84",
+      "w5561occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2217"
+    },
+    {
+     "line": 74,
+     "aspect": "surroundings",
+     "words": "central formation",
+     "occ": [
+      "w2636occ2",
+      "w152occ4"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2636occ2"
+    },
+    {
+     "line": 74,
+     "aspect": "surroundings",
+     "words": "systems that extended far beyond the immediate chamber",
+     "occ": [
+      "w2649occ2",
+      "w60occ60",
+      "w135",
+      "w2165occ6",
+      "w378occ8",
+      "w20occ87",
+      "w888",
+      "w2662occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2649occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 539,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ200",
+   "surface": "the galaxy",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    156,
+    240
+   ],
+   "context_lines": [
+    154,
+    156,
+    158,
+    238,
+    240,
+    242
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 156,
+     "aspect": "surroundings",
+     "words": "points across the galaxy",
+     "occ": [
+      "w950",
+      "w84occ8",
+      "w20occ200",
+      "w5508occ4"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w950"
+    },
+    {
+     "line": 240,
+     "aspect": "surroundings",
+     "words": "throughout the galaxy",
+     "occ": [
+      "w946occ6",
+      "w20occ325",
+      "w5508occ6"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w946occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 738,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w10occ23",
+   "surface": "The architecture",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    82
+   ],
+   "context_lines": [
+    80,
+    82,
+    84
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 82,
+     "aspect": "structure",
+     "words": "The architecture around them",
+     "occ": [
+      "w10occ23",
+      "w1186occ5",
+      "w267occ5",
+      "w147occ13"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ23"
+    },
+    {
+     "line": 82,
+     "aspect": "material",
+     "words": "principles that incorporated understanding of how consciousness itself could be preserved and transmitted across vast spans of space and time",
+     "occ": [
+      "w3863occ6",
+      "w60occ68",
+      "w2226occ2",
+      "w638occ9",
+      "w38occ63",
+      "w686",
+      "w30occ8",
+      "w271occ7",
+      "w78occ3",
+      "w368occ7",
+      "w4390",
+      "w24occ27",
+      "w6374",
+      "w84occ6",
+      "w2181occ5",
+      "w13416",
+      "w38occ64",
+      "w190occ3",
+      "w24occ28",
+      "w328occ6"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w3863occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 550,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w1175occ8",
+   "surface": "geometric channels",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    208,
+    394
+   ],
+   "context_lines": [
+    206,
+    208,
+    210,
+    392,
+    394,
+    396
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 208,
+     "aspect": "spatial",
+     "words": "beneath the geometric channels",
+     "occ": [
+      "w341occ4",
+      "w20occ295",
+      "w1175occ8",
+      "w138occ7"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w341occ4"
+    },
+    {
+     "line": 394,
+     "aspect": "spatial",
+     "words": "beneath the geometric channels",
+     "occ": [
+      "w341occ11",
+      "w20occ494",
+      "w1175occ10",
+      "w138occ8"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w341occ11"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 702,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w530occ6",
+   "surface": "this chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    156,
+    426
+   ],
+   "context_lines": [
+    154,
+    156,
+    158,
+    424,
+    426,
+    428
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 156,
+     "aspect": "surroundings",
+     "words": "vast network of connections and communications that extended from this chamber to points across the galaxy and beyond",
+     "occ": [
+      "w2181occ8",
+      "w2800occ3",
+      "w38occ134",
+      "w7968occ3",
+      "w24occ54",
+      "w6304",
+      "w60occ134",
+      "w135occ4",
+      "w63occ15",
+      "w530occ6",
+      "w2662occ5",
+      "w71occ112",
+      "w950",
+      "w84occ8",
+      "w20occ200",
+      "w5508occ4",
+      "w24occ55",
+      "w378occ21"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2181occ8"
+    },
+    {
+     "line": 158,
+     "aspect": "light_atmosphere",
+     "words": "harmonics that seemed to bend reality around the chamber",
+     "occ": [
+      "w998occ3",
+      "w60occ136",
+      "w780occ17",
+      "w71occ113",
+      "w10699",
+      "w62occ4",
+      "w267occ8",
+      "w20occ202",
+      "w2662occ6"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w998occ3"
+    },
+    {
+     "line": 426,
+     "aspect": "spatial",
+     "words": "beyond this chamber",
+     "occ": [
+      "w378occ41",
+      "w530occ21",
+      "w2662occ24"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w378occ41"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 762,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ209",
+   "surface": "the new world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    160
+   ],
+   "context_lines": [
+    158,
+    160,
+    162
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 160,
+     "aspect": "new place",
+     "words": "the new world",
+     "occ": [
+      "w20occ209",
+      "w523occ2",
+      "w510occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ209"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 577,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ211",
+   "surface": "the old",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    160
+   ],
+   "context_lines": [
+    158,
+    160,
+    162
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 576,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w12123",
+   "surface": "swamps",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    178
+   ],
+   "context_lines": [
+    176,
+    178,
+    180
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 178,
+     "aspect": "new place",
+     "words": "Nefereti",
+     "occ": [
+      "w17845"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w17845"
+    },
+    {
+     "line": 178,
+     "aspect": "new place",
+     "words": "the swamps",
+     "occ": [
+      "w20occ245",
+      "w12123"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ245"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 590,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w10occ68",
+   "surface": "The Mages Guild",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    202,
+    436
+   ],
+   "context_lines": [
+    200,
+    202,
+    204,
+    434,
+    436,
+    438
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 767,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ294",
+   "surface": "the depths",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    208,
+    394
+   ],
+   "context_lines": [
+    206,
+    208,
+    210,
+    392,
+    394,
+    396
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 208,
+     "aspect": "spatial",
+     "words": "beneath the geometric channels",
+     "occ": [
+      "w341occ4",
+      "w20occ295",
+      "w1175occ8",
+      "w138occ7"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w341occ4"
+    },
+    {
+     "line": 208,
+     "aspect": "terrain",
+     "words": "the depths",
+     "occ": [
+      "w20occ294",
+      "w1088occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ294"
+    },
+    {
+     "line": 394,
+     "aspect": "spatial",
+     "words": "beneath the geometric channels",
+     "occ": [
+      "w341occ11",
+      "w20occ494",
+      "w1175occ10",
+      "w138occ8"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w341occ11"
+    },
+    {
+     "line": 394,
+     "aspect": "terrain",
+     "words": "the depths",
+     "occ": [
+      "w20occ493",
+      "w1088occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ493"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 702,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w2737",
+   "surface": "passages",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    210,
+    386
+   ],
+   "context_lines": [
+    208,
+    210,
+    212,
+    384,
+    386,
+    388
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 210,
+     "aspect": "spatial",
+     "words": "deeper into the complex",
+     "occ": [
+      "w847occ4",
+      "w65occ15",
+      "w20occ296",
+      "w1313occ7"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w847occ4"
+    },
+    {
+     "line": 210,
+     "aspect": "structure",
+     "words": "chambers",
+     "occ": [
+      "w2656"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2656"
+    },
+    {
+     "line": 386,
+     "aspect": "spatial",
+     "words": "deepest part of the chamber",
+     "occ": [
+      "w301occ6",
+      "w1825occ3",
+      "w38occ339",
+      "w20occ486",
+      "w2662occ22"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w301occ6"
+    },
+    {
+     "line": 386,
+     "aspect": "structure",
+     "words": "passages",
+     "occ": [
+      "w2737occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2737occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 695,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w2656",
+   "surface": "chambers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    210
+   ],
+   "context_lines": [
+    208,
+    210,
+    212
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 210,
+     "aspect": "new place",
+     "words": "the complex",
+     "occ": [
+      "w20occ296",
+      "w1313occ7"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ296"
+    },
+    {
+     "line": 210,
+     "aspect": "new place",
+     "words": "chambers",
+     "occ": [
+      "w2656"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2656"
+    },
+    {
+     "line": 212,
+     "aspect": "new place",
+     "words": "Mural Chamber",
+     "occ": [
+      "w17854",
+      "w4897"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w17854"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 501,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w27occ40",
+   "surface": "a chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    214
+   ],
+   "context_lines": [
+    212,
+    214,
+    216
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 214,
+     "aspect": "structure",
+     "words": "a chamber",
+     "occ": [
+      "w27occ40",
+      "w2662occ9"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w27occ40"
+    },
+    {
+     "line": 214,
+     "aspect": "appearance",
+     "words": "walls were covered with artwork",
+     "occ": [
+      "w1114occ5",
+      "w365occ38",
+      "w3180occ2",
+      "w88occ54",
+      "w2213"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114occ5"
+    },
+    {
+     "line": 214,
+     "aspect": "light_atmosphere",
+     "words": "murals themselves began to emit a subsonic hum",
+     "occ": [
+      "w17857",
+      "w705occ7",
+      "w577occ13",
+      "w71occ152",
+      "w17375",
+      "w27occ41",
+      "w12913",
+      "w4495"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w17857"
+    },
+    {
+     "line": 214,
+     "aspect": "light_atmosphere",
+     "words": "made their vision blur with tears",
+     "occ": [
+      "w393occ11",
+      "w48occ60",
+      "w2717occ2",
+      "w10701",
+      "w88occ55",
+      "w6463"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w393occ11"
+    },
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "The very air in the chamber felt thick",
+     "occ": [
+      "w10occ72",
+      "w1593occ7",
+      "w1245occ4",
+      "w19occ75",
+      "w20occ298",
+      "w2662occ10",
+      "w1077occ14",
+      "w6862"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ72"
+    },
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "almost carbonated",
+     "occ": [
+      "w1080occ4",
+      "w17858"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1080occ4"
+    },
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "reality itself was more concentrated here",
+     "occ": [
+      "w62occ6",
+      "w271occ13",
+      "w69occ68",
+      "w359occ10",
+      "w1362",
+      "w675"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w62occ6"
+    },
+    {
+     "line": 216,
+     "aspect": "material",
+     "words": "the stone radiated cold",
+     "occ": [
+      "w20occ300",
+      "w340occ8",
+      "w6965",
+      "w2268"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ300"
+    },
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "cold that burned like dry ice",
+     "occ": [
+      "w2268",
+      "w60occ198",
+      "w4571",
+      "w32occ14",
+      "w2001",
+      "w1030occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2268"
+    },
+    {
+     "line": 216,
+     "aspect": "appearance",
+     "words": "colors that shifted through spectrums visible light couldn't encompass",
+     "occ": [
+      "w1382",
+      "w60occ199",
+      "w1572",
+      "w35occ21",
+      "w7314",
+      "w1552occ4",
+      "w1136occ3",
+      "w78occ17",
+      "p395occ9",
+      "w3070occ7"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1382"
+    },
+    {
+     "line": 216,
+     "aspect": "appearance",
+     "words": "perspectives that showed multiple dimensions simultaneously",
+     "occ": [
+      "w1765",
+      "w60occ200",
+      "w5518occ3",
+      "w1860occ4",
+      "w250occ4",
+      "w251occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1765"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 527,
+    "generated_tokens": 165,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ299",
+   "surface": "the wall",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    216
+   ],
+   "context_lines": [
+    214,
+    216,
+    218
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 214,
+     "aspect": "structure",
+     "words": "walls",
+     "occ": [
+      "w1114occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114occ5"
+    },
+    {
+     "line": 214,
+     "aspect": "appearance",
+     "words": "walls were covered with artwork",
+     "occ": [
+      "w1114occ5",
+      "w365occ38",
+      "w3180occ2",
+      "w88occ54",
+      "w2213"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1114occ5"
+    },
+    {
+     "line": 216,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ8"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340occ8"
+    },
+    {
+     "line": 216,
+     "aspect": "light_atmosphere",
+     "words": "radiated cold",
+     "occ": [
+      "w6965",
+      "w2268"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w6965"
+    },
+    {
+     "line": 216,
+     "aspect": "appearance",
+     "words": "colors that shifted through spectrums visible light couldn't encompass",
+     "occ": [
+      "w1382",
+      "w60occ199",
+      "w1572",
+      "w35occ21",
+      "w7314",
+      "w1552occ4",
+      "w1136occ3",
+      "w78occ17",
+      "p395occ9",
+      "w3070occ7"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1382"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 216,
+     "aspect": "spatial",
+     "words": "Central to the composition"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 573,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w27occ43",
+   "surface": "a crystalline realm",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    218
+   ],
+   "context_lines": [
+    216,
+    218,
+    220
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 218,
+     "aspect": "appearance",
+     "words": "crystalline realm",
+     "occ": [
+      "w36occ2",
+      "w5106"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w36occ2"
+    },
+    {
+     "line": 218,
+     "aspect": "spatial",
+     "words": "standing on what appeared to be a crystalline realm",
+     "occ": [
+      "w1529occ2",
+      "w605occ12",
+      "w205occ31",
+      "w1877occ4",
+      "w71occ155",
+      "w368occ23",
+      "w27occ43",
+      "w36occ2",
+      "w5106"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1529occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 569,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w3010occ2",
+   "surface": "alien shores",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    220
+   ],
+   "context_lines": [
+    218,
+    220,
+    222
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 220,
+     "aspect": "new place",
+     "words": "alien shores",
+     "occ": [
+      "w3010occ2",
+      "w2323"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w3010occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 550,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w10occ75",
+   "surface": "The Akashic Records",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    222
+   ],
+   "context_lines": [
+    220,
+    222,
+    224
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 222,
+     "aspect": "structure",
+     "words": "The Akashic Records section of the mural",
+     "occ": [
+      "w10occ75",
+      "w259",
+      "w260",
+      "w4200",
+      "w38occ209",
+      "w20occ304",
+      "w17862"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ75"
+    },
+    {
+     "line": 222,
+     "aspect": "material",
+     "words": "crystalline structures",
+     "occ": [
+      "w36occ3",
+      "w779occ4"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w36occ3"
+    },
+    {
+     "line": 222,
+     "aspect": "appearance",
+     "words": "pixelating into 404 error messages",
+     "occ": [
+      "w17863",
+      "w65occ16",
+      "w17864",
+      "w2602",
+      "w17491"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w17863"
+    },
+    {
+     "line": 222,
+     "aspect": "light_atmosphere",
+     "words": "visual corruption",
+     "occ": [
+      "w5699",
+      "w5265"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5699"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 560,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ314",
+   "surface": "the realm",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    234
+   ],
+   "context_lines": [
+    232,
+    234,
+    236
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 234,
+     "aspect": "spatial",
+     "words": "standing upon the realm",
+     "occ": [
+      "w1529occ5",
+      "w2814occ3",
+      "w20occ314",
+      "w5106occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1529occ5"
+    },
+    {
+     "line": 236,
+     "aspect": "light_atmosphere",
+     "words": "realm that seemed to exist between dimensions",
+     "occ": [
+      "w5106occ4",
+      "w60occ210",
+      "w780occ19",
+      "w71occ161",
+      "w660occ2",
+      "w22occ5",
+      "w250occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5106occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w11361occ3",
+   "surface": "Sundrift Valley",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    234
+   ],
+   "context_lines": [
+    232,
+    234,
+    236
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 234,
+     "aspect": "new place",
+     "words": "Sundrift Valley",
+     "occ": [
+      "w11361occ3",
+      "w4151"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w11361occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 537,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w27occ47",
+   "surface": "a realm",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    236
+   ],
+   "context_lines": [
+    234,
+    236,
+    238
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 236,
+     "aspect": "appearance",
+     "words": "a realm that seemed to exist between dimensions",
+     "occ": [
+      "w27occ47",
+      "w5106occ4",
+      "w60occ210",
+      "w780occ19",
+      "w71occ161",
+      "w660occ2",
+      "w22occ5",
+      "w250occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w27occ47"
+    },
+    {
+     "line": 236,
+     "aspect": "structure",
+     "words": "A figure wearing a crown of silver light stood in a realm",
+     "occ": [
+      "w233",
+      "w6896occ4",
+      "w8907",
+      "w27occ46",
+      "w8888occ3",
+      "w38occ214",
+      "w7438occ2",
+      "w1136occ5",
+      "w464occ2",
+      "w19occ82",
+      "w27occ47",
+      "w5106occ4"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w233"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w22occ5",
+   "surface": "between dimensions",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    236
+   ],
+   "context_lines": [
+    234,
+    236,
+    238
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 236,
+     "aspect": "light_atmosphere",
+     "words": "crown of silver light",
+     "occ": [
+      "w8888occ3",
+      "w38occ214",
+      "w7438occ2",
+      "w1136occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w8888occ3"
+    },
+    {
+     "line": 236,
+     "aspect": "spatial",
+     "words": "between dimensions",
+     "occ": [
+      "w22occ5",
+      "w250occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w22occ5"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 236,
+     "aspect": "new place",
+     "words": "Sundrift Valley"
+    },
+    {
+     "line": 236,
+     "aspect": "new place",
+     "words": "the realm that seemed to exist between dimensions"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w27occ51",
+   "surface": "a vast repository",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    242
+   ],
+   "context_lines": [
+    240,
+    242,
+    244
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 242,
+     "aspect": "appearance",
+     "words": "vast repository of crystalline structures",
+     "occ": [
+      "w2181occ9",
+      "w8938",
+      "w38occ221",
+      "w36occ4",
+      "w779occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2181occ9"
+    },
+    {
+     "line": 242,
+     "aspect": "appearance",
+     "words": "geometric forms",
+     "occ": [
+      "w1175occ9",
+      "w456occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1175occ9"
+    },
+    {
+     "line": 242,
+     "aspect": "light_atmosphere",
+     "words": "transcended the normal boundaries between information and reality",
+     "occ": [
+      "w1658occ21",
+      "w20occ329",
+      "w5638occ16",
+      "w432occ6",
+      "w22occ7",
+      "w1799occ14",
+      "w24occ92",
+      "w62occ9"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1658occ21"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 542,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w10occ85",
+   "surface": "The chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    252
+   ],
+   "context_lines": [
+    250,
+    252,
+    254
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 252,
+     "aspect": "structure",
+     "words": "The chamber",
+     "occ": [
+      "w10occ85",
+      "w2662occ11"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ85"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 532,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ350",
+   "surface": "the tunnels",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    264
+   ],
+   "context_lines": [
+    262,
+    264,
+    266
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 264,
+     "aspect": "structure",
+     "words": "the tunnels",
+     "occ": [
+      "w20occ350",
+      "w4893occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ350"
+    },
+    {
+     "line": 264,
+     "aspect": "spatial",
+     "words": "first carved",
+     "occ": [
+      "w70occ7",
+      "w443occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w70occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 529,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w2838",
+   "surface": "tunnel mouths",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    272
+   ],
+   "context_lines": [
+    270,
+    272,
+    274
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 272,
+     "aspect": "appearance",
+     "words": "tunnel mouths that had seemed empty moments before",
+     "occ": [
+      "w2838",
+      "w6995",
+      "w60occ238",
+      "w98occ66",
+      "w780occ21",
+      "w6677",
+      "w1488",
+      "w326occ9"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2838"
+    },
+    {
+     "line": 272,
+     "aspect": "spatial",
+     "words": "As three massive forms emerged from tunnel mouths",
+     "occ": [
+      "w764occ7",
+      "w696occ5",
+      "w420",
+      "w456occ3",
+      "w1236occ2",
+      "w63occ21",
+      "w2838",
+      "w6995"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w764occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w2184",
+   "surface": "mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    274
+   ],
+   "context_lines": [
+    272,
+    274,
+    276
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 274,
+     "aspect": "appearance",
+     "words": "stone flowing like water",
+     "occ": [
+      "w340occ11",
+      "w94occ2",
+      "w32occ15",
+      "w571occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340occ11"
+    },
+    {
+     "line": 272,
+     "aspect": "light_atmosphere",
+     "words": "air itself grew thick as molasses",
+     "occ": [
+      "w1245occ5",
+      "w271occ18",
+      "w954",
+      "w6862occ2",
+      "w52occ55",
+      "w17877"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w1245occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 274,
+     "aspect": "sound",
+     "words": "mountains grinding against each other",
+     "occ": [
+      "w2184",
+      "w966",
+      "w197occ3",
+      "w198occ6",
+      "w199occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2184"
+    },
+    {
+     "line": 274,
+     "aspect": "sound",
+     "words": "tectonic plates shifting",
+     "occ": [
+      "w431",
+      "w157",
+      "w173occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w431"
+    },
+    {
+     "line": 274,
+     "aspect": "sound",
+     "words": "deep bass note of planetary formation itself",
+     "occ": [
+      "w494occ3",
+      "w2297",
+      "w4597",
+      "w38occ248",
+      "w103",
+      "w152occ5",
+      "w271occ19"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w494occ3"
+    }
+   ],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 528,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w431",
+   "surface": "tectonic plates",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    274
+   ],
+   "context_lines": [
+    272,
+    274,
+    276
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 274,
+     "aspect": "appearance",
+     "words": "stone flowing like water",
+     "occ": [
+      "w340occ11",
+      "w94occ2",
+      "w32occ15",
+      "w571occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340occ11"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 274,
+     "aspect": "sound",
+     "words": "mountains grinding against each other",
+     "occ": [
+      "w2184",
+      "w966",
+      "w197occ3",
+      "w198occ6",
+      "w199occ5"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2184"
+    },
+    {
+     "line": 274,
+     "aspect": "sound",
+     "words": "tectonic plates shifting",
+     "occ": [
+      "w431",
+      "w157",
+      "w173occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w431"
+    },
+    {
+     "line": 274,
+     "aspect": "sound",
+     "words": "the deep bass note of planetary formation itself",
+     "occ": [
+      "w20occ362",
+      "w494occ3",
+      "w2297",
+      "w4597",
+      "w38occ248",
+      "w103",
+      "w152occ5",
+      "w271occ19"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ362"
+    }
+   ],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 531,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ379",
+   "surface": "the first world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    286
+   ],
+   "context_lines": [
+    284,
+    286,
+    288
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 286,
+     "aspect": "new place",
+     "words": "the first world",
+     "occ": [
+      "w20occ379",
+      "w70occ10",
+      "w510occ4"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ379"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 606,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ395",
+   "surface": "the ceiling",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    300
+   ],
+   "context_lines": [
+    298,
+    300,
+    302
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 300,
+     "aspect": "appearance",
+     "words": "dust from the ceiling",
+     "occ": [
+      "w2508occ3",
+      "w63occ24",
+      "w20occ395",
+      "w4928occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2508occ3"
+    },
+    {
+     "line": 300,
+     "aspect": "structure",
+     "words": "the ceiling",
+     "occ": [
+      "w20occ395",
+      "w4928occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ395"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 559,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w5472occ11",
+   "surface": "THE EARTH",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    360
+   ],
+   "context_lines": [
+    358,
+    360,
+    362
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 360,
+     "aspect": "new place",
+     "words": "the entire chamber",
+     "occ": [
+      "w20occ462",
+      "w381occ10",
+      "w2662occ20"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ462"
+    },
+    {
+     "line": 360,
+     "aspect": "new place",
+     "words": "the giant",
+     "occ": [
+      "w20occ461",
+      "w10581"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ461"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 515,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w15623occ2",
+   "surface": "EARTH",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    338
+   ],
+   "context_lines": [
+    336,
+    338,
+    340
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 338,
+     "aspect": "new place",
+     "words": "THE FORBIDDEN LINES",
+     "occ": [
+      "w5472occ5",
+      "w17885occ2",
+      "w17886occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5472occ5"
+    },
+    {
+     "line": 338,
+     "aspect": "new place",
+     "words": "THE MOUNTAIN",
+     "occ": [
+      "w5472occ7",
+      "w17888occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5472occ7"
+    },
+    {
+     "line": 338,
+     "aspect": "new place",
+     "words": "THE STONE",
+     "occ": [
+      "w5472occ8",
+      "w17122occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5472occ8"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 592,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w5472occ3",
+   "surface": "THE MOUNTAIN",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    300
+   ],
+   "context_lines": [
+    298,
+    300,
+    302
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 300,
+     "aspect": "material",
+     "words": "stone beneath their feet",
+     "occ": [
+      "w340occ14",
+      "w341occ6",
+      "w48occ78",
+      "w342occ6"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w340occ14"
+    },
+    {
+     "line": 300,
+     "aspect": "light_atmosphere",
+     "words": "dust from the ceiling",
+     "occ": [
+      "w2508occ3",
+      "w63occ24",
+      "w20occ395",
+      "w4928occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w2508occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 300,
+     "aspect": "new place",
+     "words": "THE FORBIDDEN LINES",
+     "occ": [
+      "w5472",
+      "w17885",
+      "w17886"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5472"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 561,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w17888occ2",
+   "surface": "MOUNTAIN",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    338
+   ],
+   "context_lines": [
+    336,
+    338,
+    340
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 338,
+     "aspect": "new place",
+     "words": "THE FORBIDDEN LINES",
+     "occ": [
+      "w5472occ5",
+      "w17885occ2",
+      "w17886occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5472occ5"
+    },
+    {
+     "line": 338,
+     "aspect": "new place",
+     "words": "THE EARTH'S MEMORY",
+     "occ": [
+      "w5472occ6",
+      "w15623occ2",
+      "p5591occ3",
+      "w13231occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5472occ6"
+    },
+    {
+     "line": 338,
+     "aspect": "new place",
+     "words": "THE MOUNTAIN'S WRATH",
+     "occ": [
+      "w5472occ7",
+      "w17888occ2",
+      "p5591occ4",
+      "w17889occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5472occ7"
+    },
+    {
+     "line": 338,
+     "aspect": "new place",
+     "words": "THE STONE THAT REMEMBERS",
+     "occ": [
+      "w5472occ8",
+      "w17122occ2",
+      "w10274occ2",
+      "w17890occ2"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w5472occ8"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 593,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w10occ116",
+   "surface": "The Galla-Stones",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    376
+   ],
+   "context_lines": [
+    374,
+    376,
+    378
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 376,
+     "aspect": "new place",
+     "words": "The Galla-Stones",
+     "occ": [
+      "w10occ116",
+      "w17896occ4",
+      "p176occ4",
+      "w11091occ4"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ116"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 578,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ405",
+   "surface": "the deep places",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    306
+   ],
+   "context_lines": [
+    304,
+    306,
+    308
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 306,
+     "aspect": "new place",
+     "words": "the deep places",
+     "occ": [
+      "w20occ405",
+      "w494occ4",
+      "w951"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w20occ405"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 563,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ407",
+   "surface": "the earth",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    306
+   ],
+   "context_lines": [
+    304,
+    306,
+    308
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 306,
+     "aspect": "material",
+     "words": "carved from the bones of the earth itself",
+     "occ": [
+      "w443occ7",
+      "w63occ26",
+      "w20occ406",
+      "w3286",
+      "w38occ281",
+      "w20occ407",
+      "w1717",
+      "w271occ21"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w443occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 306,
+     "aspect": "new place",
+     "words": "The Galla-Stones",
+     "occ": [
+      "w10occ98",
+      "w17896",
+      "p176occ2",
+      "w11091"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ98"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 562,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w717occ2",
+   "surface": "mountain ranges",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    344
+   ],
+   "context_lines": [
+    342,
+    344,
+    346
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 344,
+     "aspect": "new place",
+     "words": "mountain ranges",
+     "occ": [
+      "w717occ2",
+      "w4558"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w717occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 593,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w10occ119",
+   "surface": "The Forge of First Making",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    386
+   ],
+   "context_lines": [
+    384,
+    386,
+    388
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 386,
+     "aspect": "spatial",
+     "words": "deepest part of the chamber",
+     "occ": [
+      "w301occ6",
+      "w1825occ3",
+      "w38occ339",
+      "w20occ486",
+      "w2662occ22"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w301occ6"
+    },
+    {
+     "line": 388,
+     "aspect": "light_atmosphere",
+     "words": "phantom scents of ozone and blood",
+     "occ": [
+      "w11750",
+      "w3309",
+      "w38occ341",
+      "w9894",
+      "w24occ173",
+      "w3611occ20"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w11750"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 386,
+     "aspect": "new place",
+     "words": "The Forge of First Making",
+     "occ": [
+      "w10occ119",
+      "w9970occ2",
+      "w38occ338",
+      "w1678",
+      "w8772"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ119"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 549,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ485",
+   "surface": "the deepest part of the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    386
+   ],
+   "context_lines": [
+    384,
+    386,
+    388
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 386,
+     "aspect": "spatial",
+     "words": "deepest part of the chamber",
+     "occ": [
+      "w301occ6",
+      "w1825occ3",
+      "w38occ339",
+      "w20occ486",
+      "w2662occ22"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w301occ6"
+    },
+    {
+     "line": 386,
+     "aspect": "spatial",
+     "words": "where passages led to destinations",
+     "occ": [
+      "w29occ6",
+      "w2737occ2",
+      "w529occ3",
+      "w71occ255",
+      "w7116"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w29occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 550,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ505",
+   "surface": "the deepest chambers of the complex",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    404
+   ],
+   "context_lines": [
+    402,
+    404,
+    406
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 404,
+     "aspect": "spatial",
+     "words": "below",
+     "occ": [
+      "w416"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w416"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 404,
+     "aspect": "new place",
+     "words": "The Forge",
+     "occ": [
+      "w10occ125",
+      "w9970occ3"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ125"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 553,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ529",
+   "surface": "the Forge of First Making",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    430
+   ],
+   "context_lines": [
+    428,
+    430,
+    432
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 573,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w10occ131",
+   "surface": "The world above",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    432
+   ],
+   "context_lines": [
+    430,
+    432,
+    434
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 432,
+     "aspect": "new place",
+     "words": "The world above",
+     "occ": [
+      "w10occ131",
+      "w510occ8",
+      "w1213occ4"
+     ],
+     "ref": "blood_and_legacy/secrets_of_the_deep#w10occ131"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 555,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ548",
+   "surface": "the Moon Kingdom",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    448
+   ],
+   "context_lines": [
+    446,
+    448,
+    450
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 531,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w776",
+   "surface": "stonework",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w8619occ2",
+   "surface": "steel",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w350",
+   "surface": "bedrock",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ47",
+   "surface": "the stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w340occ2",
+   "surface": "stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w632",
+   "surface": "rock",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ44",
+   "surface": "the stone beneath his feet",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w1257",
+   "surface": "concentric circles of symbols",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w1175occ9",
+   "surface": "geometric forms",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ360",
+   "surface": "the living rock",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w10occ92",
+   "surface": "The metal",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ367",
+   "surface": "the metal",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w20occ396",
+   "surface": "the stone beneath their feet",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/secrets_of_the_deep#w17122occ2",
+   "surface": "STONE",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Falcon Ridge",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w1175",
+    "blood_and_legacy/secrets_of_the_deep#w782",
+    "blood_and_legacy/secrets_of_the_deep#w14716",
+    "blood_and_legacy/secrets_of_the_deep#w14716",
+    "blood_and_legacy/secrets_of_the_deep#w14716",
+    "blood_and_legacy/secrets_of_the_deep#w14726"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w14716",
+    "blood_and_legacy/secrets_of_the_deep#w14716",
+    "blood_and_legacy/secrets_of_the_deep#w14716",
+    "blood_and_legacy/secrets_of_the_deep#w14716occ3",
+    "blood_and_legacy/secrets_of_the_deep#w14716occ5",
+    "blood_and_legacy/secrets_of_the_deep#w14716"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the battle at Falcon Ridge",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w5483"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ16"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "corridor configurations",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w7141"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w7141"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Star Needle",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ49"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ51"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Sundrift",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ49"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w11361"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Earth",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w116occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w116occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the new world",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ209"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ209"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Nefereti",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w12123"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w17845"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the swamps",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w12123"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ245"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the complex",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w2656"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ296"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "chambers",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w2656"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w2656"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Mural Chamber",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w2656"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w17854"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "alien shores",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w3010occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w3010occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Sundrift Valley",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w11361occ3"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w11361occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the first world",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ379"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ379"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the entire chamber",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w5472occ11"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ462"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the giant",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w5472occ11"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ461"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "THE FORBIDDEN LINES",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w15623occ2",
+    "blood_and_legacy/secrets_of_the_deep#w5472occ3",
+    "blood_and_legacy/secrets_of_the_deep#w17888occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w5472occ5",
+    "blood_and_legacy/secrets_of_the_deep#w5472",
+    "blood_and_legacy/secrets_of_the_deep#w5472occ5"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "THE MOUNTAIN",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w15623occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w5472occ7"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "THE STONE",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w15623occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w5472occ8"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "THE EARTH'S MEMORY",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w17888occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w5472occ6"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "THE MOUNTAIN'S WRATH",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w17888occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w5472occ7"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "THE STONE THAT REMEMBERS",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w17888occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w5472occ8"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Galla-Stones",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w10occ116",
+    "blood_and_legacy/secrets_of_the_deep#w20occ407"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w10occ116",
+    "blood_and_legacy/secrets_of_the_deep#w10occ98"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the deep places",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ405"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ405"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "mountain ranges",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w717occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w717occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Forge of First Making",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w10occ119"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w10occ119"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Forge",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w20occ505"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w10occ125"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The world above",
+   "seen_in": [
+    "blood_and_legacy/secrets_of_the_deep#w10occ131"
+   ],
+   "refs": [
+    "blood_and_legacy/secrets_of_the_deep#w10occ131"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 74,
+  "skipped": 14,
+  "described": 51,
+  "no description": 23,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 196,
+  "unverified": 13,
+  "unauthorized": 6,
+  "unparsed_lines": 0,
+  "new_candidates": 11,
+  "model_seconds": 81.8
+ },
+ "seconds_total": 82.1,
+ "chapter_number": "065",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "b91dd80d4bd6"
+ },
+ "source": {
+  "path": "book_11_blood_and_legacy/065_secrets_of_the_deep.md",
+  "sha256": "216b1aceeb6af68555e2569a2527c1cc0641433c1d5dc5365f0125785e344ee9"
+ },
+ "discovery": {
+  "file": "065 locations.json",
+  "sha256": "b91dd80d4bd601023d0f62cd9e2539fe107161e37356eaee4b330b6e42f117be",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

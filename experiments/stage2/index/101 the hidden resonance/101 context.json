@@ -1,0 +1,5312 @@
+{
+ "chapter": "worthy_opponents_north/the_hidden_resonance",
+ "chapter_number": "101",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "d2c3307f3464",
+  "descriptions_sha": "266f898a164f"
+ },
+ "source": {
+  "path": "book_19_worthy_opponents_north/101_the_hidden_resonance.md",
+  "sha256": "94fc593d14739182685ea1924796d5ad30fb92a722c4b6ba047ca87bee6a2bc2"
+ },
+ "subjects": [
+  {
+   "key": "enkialu",
+   "variants": [
+    {
+     "surface": "Enkialu",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w19418"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19418",
+     "occs": [
+      "w19418"
+     ],
+     "line": 4,
+     "text": "Enkialu",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19418occ2",
+     "occs": [
+      "w19418occ2"
+     ],
+     "line": 165,
+     "text": "Enkialu",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     5
+    ],
+    [
+     163,
+     167
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Enkialu",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    163,
+    165,
+    167
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "alias",
+     "words": "Enkialu",
+     "occ": [
+      "w19418"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19418",
+     "in_pass2": false
+    },
+    {
+     "line": 165,
+     "kind": "alias",
+     "words": "Enkialu",
+     "occ": [
+      "w19418occ2"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19418occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 768,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n4 | alias | Enkialu\n165 | alias | Enkialu"
+  },
+  {
+   "key": "seeking dawn",
+   "variants": [
+    {
+     "surface": "Seeking Dawn",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w8262"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w8262",
+     "occs": [
+      "w8262",
+      "w6949"
+     ],
+     "line": 5,
+     "text": "Seeking Dawn",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     5
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Seeking Dawn",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    5,
+    7
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "cast new light",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w5711",
+     "place": "Seeking Dawn",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "Grand Spire",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w4896",
+     "place": "Seeking Dawn",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "Circle of Progress's primary research facility",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12499",
+     "place": "Seeking Dawn",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 5,
+     "kind": "alias",
+     "words": "Hour of the Seeking Dawn",
+     "occ": [
+      "w19423",
+      "w38occ2",
+      "w20occ2",
+      "w8262",
+      "w6949"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19423",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 697,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\nf3 | no\n5 | alias | Hour of the Seeking Dawn"
+  },
+  {
+   "key": "grand spire",
+   "variants": [
+    {
+     "surface": "Grand Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w4896"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w4896",
+     "occs": [
+      "w4896",
+      "w11128"
+     ],
+     "line": 7,
+     "text": "Grand Spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Grand Spire",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "transformed Grand Spire",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w483",
+     "place": "Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "cast new light",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w5711",
+     "place": "Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "Circle of Progress's primary research facility",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12499",
+     "place": "Grand Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "Charts, maps, and arcane instruments covered every surface",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19709",
+     "place": "Grand Spire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "Charts, maps, and arcane instruments covered every surface",
+     "occ": [
+      "w19709",
+      "p26occ3",
+      "w10201",
+      "p26occ4",
+      "w24",
+      "w18834",
+      "w4513",
+      "w3180",
+      "w1116",
+      "w398"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19709",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 699,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n7 | surroundings | Charts, maps, and arcane instruments covered every surface"
+  },
+  {
+   "key": "ironspire",
+   "variants": [
+    {
+     "surface": "Ironspire",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w2635"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2635",
+     "occs": [
+      "w2635"
+     ],
+     "line": 7,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2635occ2",
+     "occs": [
+      "w2635occ2"
+     ],
+     "line": 45,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2635occ3",
+     "occs": [
+      "w2635occ3"
+     ],
+     "line": 139,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2635occ4",
+     "occs": [
+      "w2635occ4"
+     ],
+     "line": 143,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2635occ5",
+     "occs": [
+      "w2635occ5"
+     ],
+     "line": 167,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ],
+    [
+     43,
+     47
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     143,
+     143
+    ],
+    [
+     167,
+     167
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7,
+    43,
+    45,
+    47,
+    139,
+    143,
+    167
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "transformed Grand Spire cast new light across Ironspire",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w483",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "Circle of Progress's primary research facility",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12499",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 45,
+     "words": "Ironspire",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2635occ2",
+     "place": "Ironspire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "what had once been the Circle of Progress's primary research facility",
+     "occ": [
+      "w205",
+      "w98",
+      "w351",
+      "w244",
+      "w20occ4",
+      "w12499",
+      "w38occ3",
+      "w8517",
+      "p117",
+      "w948",
+      "w6302",
+      "w3446"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w205",
+     "in_pass2": true
+    },
+    {
+     "line": 45,
+     "kind": "surroundings",
+     "words": "So have you",
+     "occ": [
+      "w2525occ3",
+      "w243occ3",
+      "w1279"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2525occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 139,
+     "kind": "guardian",
+     "words": "I'll mobilize the Guard",
+     "occ": [
+      "w337occ11",
+      "p1818occ8",
+      "w19723",
+      "w20occ85",
+      "w7194occ2"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w337occ11",
+     "in_pass2": false
+    },
+    {
+     "line": 143,
+     "kind": "function",
+     "words": "The unity forged at Ironspire was about to be tested",
+     "occ": [
+      "w10occ48",
+      "w2431",
+      "w5017",
+      "w220occ6",
+      "w2635occ4",
+      "w69occ14",
+      "w937occ3",
+      "w71occ48",
+      "w368occ9",
+      "w8074"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ48",
+     "in_pass2": false
+    },
+    {
+     "line": 167,
+     "kind": "function",
+     "words": "transformed into a military staging ground",
+     "occ": [
+      "w483occ3",
+      "w65occ6",
+      "w27occ28",
+      "w3049",
+      "w9793",
+      "w196occ3"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w483occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 1026,
+    "generated_tokens": 112,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | yes\n7 | surroundings | what had once been the Circle of Progress's primary research facility\n45 | surroundings | So have you\n139 | guardian | I'll mobilize the Guard\n143 | function | The unity forged at Ironspire was about to be tested\n167 | function | transformed into a military staging ground"
+  },
+  {
+   "key": "circle of progress",
+   "variants": [
+    {
+     "surface": "Circle of Progress",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w12499"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12499",
+     "occs": [
+      "w12499",
+      "w38occ3",
+      "w8517"
+     ],
+     "line": 7,
+     "text": "Circle of Progress",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12499occ2",
+     "occs": [
+      "w12499occ2",
+      "w38occ6",
+      "w8517occ2"
+     ],
+     "line": 17,
+     "text": "Circle of Progress",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12499occ4",
+     "occs": [
+      "w12499occ4",
+      "w38occ18",
+      "w8517occ3"
+     ],
+     "line": 141,
+     "text": "Circle of Progress",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ],
+    [
+     17,
+     17
+    ],
+    [
+     141,
+     141
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Circle of Progress",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7,
+    17,
+    19,
+    141
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "primary research facility",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w948",
+     "place": "Circle of Progress",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "Charts, maps, and arcane instruments covered every surface",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19709",
+     "place": "Circle of Progress",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "The transformed Grand Spire cast new light across Ironspire",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10",
+     "place": "Circle of Progress",
+     "verdict": "no"
+    },
+    {
+     "line": 17,
+     "words": "Hidden",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w8452",
+     "place": "Circle of Progress",
+     "verdict": "no"
+    },
+    {
+     "line": 17,
+     "words": "geometric voids",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w1175occ2",
+     "place": "Circle of Progress",
+     "verdict": "no"
+    },
+    {
+     "line": 17,
+     "words": "reality itself has been folded to hide something",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w62",
+     "place": "Circle of Progress",
+     "verdict": "no"
+    },
+    {
+     "line": 19,
+     "words": "The Earth Spire exists in a null state",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ7",
+     "place": "Circle of Progress",
+     "verdict": "no"
+    },
+    {
+     "line": 19,
+     "words": "present but unobservable",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w681",
+     "place": "Circle of Progress",
+     "verdict": "no"
+    },
+    {
+     "line": 19,
+     "words": "like a standing wave that cancels itself out",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w32",
+     "place": "Circle of Progress",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "what had once been the Circle of Progress's primary research facility",
+     "occ": [
+      "w205",
+      "w98",
+      "w351",
+      "w244",
+      "w20occ4",
+      "w12499",
+      "w38occ3",
+      "w8517",
+      "p117",
+      "w948",
+      "w6302",
+      "w3446"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w205",
+     "in_pass2": true
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "Charts, maps, and arcane instruments covered every surface",
+     "occ": [
+      "w19709",
+      "p26occ3",
+      "w10201",
+      "p26occ4",
+      "w24",
+      "w18834",
+      "w4513",
+      "w3180",
+      "w1116",
+      "w398"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19709",
+     "in_pass2": true
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "The transformed Grand Spire cast new light across Ironspire",
+     "occ": [
+      "w10",
+      "w483",
+      "w4896",
+      "w11128",
+      "w5711",
+      "w523",
+      "w1136",
+      "w84",
+      "w2635"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10",
+     "in_pass2": true
+    },
+    {
+     "line": 17,
+     "kind": "surroundings",
+     "words": "Hidden",
+     "occ": [
+      "w8452"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w8452",
+     "in_pass2": true
+    },
+    {
+     "line": 17,
+     "kind": "surroundings",
+     "words": "geometric voids",
+     "occ": [
+      "w1175occ2",
+      "w11162"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w1175occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 17,
+     "kind": "surroundings",
+     "words": "reality itself has been folded to hide something",
+     "occ": [
+      "w62",
+      "w271",
+      "w126",
+      "w244occ2",
+      "w6890",
+      "w71occ4",
+      "w6937",
+      "w128"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w62",
+     "in_pass2": true
+    },
+    {
+     "line": 141,
+     "kind": "surroundings",
+     "words": "The Mages Guild stands ready",
+     "occ": [
+      "w10occ47",
+      "w11274",
+      "w16135",
+      "w6763",
+      "w1419"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ47",
+     "in_pass2": false
+    },
+    {
+     "line": 141,
+     "kind": "surroundings",
+     "words": "As does the Circle of Progress",
+     "occ": [
+      "w764occ5",
+      "w2520occ3",
+      "w20occ86",
+      "w12499occ4",
+      "w38occ18",
+      "w8517occ3"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w764occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.7,
+    "truncated": false,
+    "prompt_tokens": 998,
+    "generated_tokens": 165,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n7 | surroundings | what had once been the Circle of Progress's primary research facility\n7 | surroundings | Charts, maps, and arcane instruments covered every surface\n7 | surroundings | The transformed Grand Spire cast new light across Ironspire\n17 | surroundings | Hidden\n17 | surroundings | geometric voids\n17 | surroundings | reality itself has been folded to hide something\n141 | surroundings | The Mages Guild stands ready\n141 | surroundings | As does the Circle of Progress"
+  },
+  {
+   "key": "stellar network",
+   "variants": [
+    {
+     "surface": "stellar network",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w3071"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w3071",
+     "occs": [
+      "w3071",
+      "w2800"
+     ],
+     "line": 9,
+     "text": "stellar network",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "stellar network",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 9,
+     "words": "stellar energy creating holographic projections",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w3071occ2",
+     "place": "stellar network",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 9,
+     "kind": "surroundings",
+     "words": "holographic projections above the central table",
+     "occ": [
+      "w7302",
+      "w3003",
+      "w1213",
+      "w20occ6",
+      "w2636",
+      "w10197"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w7302",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 663,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n9 | surroundings | holographic projections above the central table"
+  },
+  {
+   "key": "mars",
+   "variants": [
+    {
+     "surface": "Mars",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w13002"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002",
+     "occs": [
+      "w13002"
+     ],
+     "line": 9,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ2",
+     "occs": [
+      "w13002occ2"
+     ],
+     "line": 115,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ3",
+     "occs": [
+      "w13002occ3"
+     ],
+     "line": 121,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ4",
+     "occs": [
+      "w13002occ4"
+     ],
+     "line": 131,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ5",
+     "occs": [
+      "w13002occ5"
+     ],
+     "line": 133,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ6",
+     "occs": [
+      "w13002occ6"
+     ],
+     "line": 145,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ7",
+     "occs": [
+      "w13002occ7"
+     ],
+     "line": 167,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ8",
+     "occs": [
+      "w13002occ8"
+     ],
+     "line": 171,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ9",
+     "occs": [
+      "w13002occ9"
+     ],
+     "line": 179,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ10",
+     "occs": [
+      "w13002occ10"
+     ],
+     "line": 181,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ11",
+     "occs": [
+      "w13002occ11"
+     ],
+     "line": 185,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ],
+    [
+     115,
+     115
+    ],
+    [
+     121,
+     121
+    ],
+    [
+     129,
+     133
+    ],
+    [
+     145,
+     145
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     171,
+     171
+    ],
+    [
+     179,
+     179
+    ],
+    [
+     181,
+     181
+    ],
+    [
+     185,
+     185
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mars",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9,
+    115,
+    121,
+    129,
+    131,
+    133,
+    145,
+    167,
+    171,
+    179,
+    181,
+    185
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 1575,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place"
+  },
+  {
+   "key": "moon",
+   "variants": [
+    {
+     "surface": "Moon",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w16116"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w16116",
+     "occs": [
+      "w16116"
+     ],
+     "line": 9,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Moon",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 9,
+     "kind": "place",
+     "words": "The Moon",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 671,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n9 | place | The Moon"
+  },
+  {
+   "key": "umbrageous",
+   "variants": [
+    {
+     "surface": "Umbrageous",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w15267"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w15267",
+     "occs": [
+      "w15267"
+     ],
+     "line": 9,
+     "text": "Umbrageous",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Umbrageous",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 674,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Umbrageous"
+  },
+  {
+   "key": "pyroclast",
+   "variants": [
+    {
+     "surface": "Pyroclast",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w15266"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w15266",
+     "occs": [
+      "w15266"
+     ],
+     "line": 9,
+     "text": "Pyroclast",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Pyroclast",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 9,
+     "kind": "place",
+     "words": "Umbrageous, Pyroclast, and Xytheria",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 671,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n9 | place | Umbrageous, Pyroclast, and Xytheria"
+  },
+  {
+   "key": "xytheria",
+   "variants": [
+    {
+     "surface": "Xytheria",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w15268"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w15268",
+     "occs": [
+      "w15268"
+     ],
+     "line": 9,
+     "text": "Xytheria",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Xytheria",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 9,
+     "kind": "place",
+     "words": "Umbrageous, Pyroclast, and Xytheria",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 667,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n9 | place | Umbrageous, Pyroclast, and Xytheria"
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w116"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 11,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 13,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 19,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 65,
+     "text": "Earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ5",
+     "occs": [
+      "w116occ5"
+     ],
+     "line": 95,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ6",
+     "occs": [
+      "w116occ6"
+     ],
+     "line": 121,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ7",
+     "occs": [
+      "w116occ7"
+     ],
+     "line": 133,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ8",
+     "occs": [
+      "w116occ8"
+     ],
+     "line": 169,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ9",
+     "occs": [
+      "w116occ9"
+     ],
+     "line": 179,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     11,
+     11
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     19,
+     19
+    ],
+    [
+     65,
+     65
+    ],
+    [
+     95,
+     95
+    ],
+    [
+     121,
+     121
+    ],
+    [
+     133,
+     133
+    ],
+    [
+     169,
+     169
+    ],
+    [
+     179,
+     179
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    11,
+    13,
+    19,
+    65,
+    95,
+    121,
+    133,
+    169,
+    179
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 1418,
+    "generated_tokens": 88,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Earth\no2 | place | Earth's Spire\no3 | place | The Earth Spire\no4 | place | The Earth Spire\no5 | place | The Earth Void Spire\no6 | place | The Earth Spire\no7 | place | The Earth Spire\no8 | place | the Earth Spire\no9 | place | The Earth Spire"
+  },
+  {
+   "key": "ulric",
+   "variants": [
+    {
+     "surface": "Ulric",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w17574occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w17574",
+     "occs": [
+      "w17574"
+     ],
+     "line": 15,
+     "text": "Ulric",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w17574occ2",
+     "occs": [
+      "w17574occ2"
+     ],
+     "line": 43,
+     "text": "Ulric",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w17574occ3",
+     "occs": [
+      "w17574occ3"
+     ],
+     "line": 55,
+     "text": "Ulric",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w17574occ4",
+     "occs": [
+      "w17574occ4"
+     ],
+     "line": 85,
+     "text": "Ulric",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w17574occ5",
+     "occs": [
+      "w17574occ5"
+     ],
+     "line": 139,
+     "text": "Ulric",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     15,
+     15
+    ],
+    [
+     41,
+     45
+    ],
+    [
+     55,
+     55
+    ],
+    [
+     85,
+     85
+    ],
+    [
+     139,
+     139
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "iron guard",
+   "variants": [
+    {
+     "surface": "Iron Guard",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w16741"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w16741",
+     "occs": [
+      "w16741",
+      "w7194"
+     ],
+     "line": 15,
+     "text": "Iron Guard",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     15,
+     15
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Iron Guard",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    15
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 15,
+     "words": "The Captain of the Iron Guard",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ6",
+     "place": "Iron Guard",
+     "verdict": "no"
+    },
+    {
+     "line": 15,
+     "words": "the room",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w20occ16",
+     "place": "Iron Guard",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 15,
+     "kind": "surroundings",
+     "words": "the room",
+     "occ": [
+      "w20occ16",
+      "w8229"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w20occ16",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 680,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n15 | surroundings | the room"
+  },
+  {
+   "key": "lyra",
+   "variants": [
+    {
+     "surface": "Lyra",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w10622occ4"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10622",
+     "occs": [
+      "w10622"
+     ],
+     "line": 15,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10622occ2",
+     "occs": [
+      "w10622occ2"
+     ],
+     "line": 41,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10622occ3",
+     "occs": [
+      "w10622occ3"
+     ],
+     "line": 49,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10622occ4",
+     "occs": [
+      "w10622occ4"
+     ],
+     "line": 53,
+     "text": "Lyra",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10622occ5",
+     "occs": [
+      "w10622occ5"
+     ],
+     "line": 83,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10622occ6",
+     "occs": [
+      "w10622occ6"
+     ],
+     "line": 99,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10622occ7",
+     "occs": [
+      "w10622occ7"
+     ],
+     "line": 153,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10622occ8",
+     "occs": [
+      "w10622occ8"
+     ],
+     "line": 157,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10622occ9",
+     "occs": [
+      "w10622occ9"
+     ],
+     "line": 161,
+     "text": "Lyra",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10622occ10",
+     "occs": [
+      "w10622occ10"
+     ],
+     "line": 163,
+     "text": "Lyra",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     15,
+     15
+    ],
+    [
+     41,
+     41
+    ],
+    [
+     49,
+     49
+    ],
+    [
+     53,
+     53
+    ],
+    [
+     83,
+     83
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     153,
+     153
+    ],
+    [
+     157,
+     157
+    ],
+    [
+     161,
+     161
+    ],
+    [
+     163,
+     163
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth spire",
+   "variants": [
+    {
+     "surface": "The Earth Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w10occ38"
+    },
+    {
+     "surface": "Earth Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w116occ4"
+    },
+    {
+     "surface": "the Earth Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w20occ98"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ3",
+     "occs": [
+      "w116occ3",
+      "w11128occ4"
+     ],
+     "line": 19,
+     "text": "Earth Spire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ4",
+     "occs": [
+      "w116occ4",
+      "w11128occ5"
+     ],
+     "line": 65,
+     "text": "Earth Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ6",
+     "occs": [
+      "w116occ6",
+      "w11128occ15"
+     ],
+     "line": 121,
+     "text": "Earth Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ7",
+     "occs": [
+      "w116occ7",
+      "w11128occ17"
+     ],
+     "line": 133,
+     "text": "Earth Spire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ8",
+     "occs": [
+      "w116occ8",
+      "w11128occ20"
+     ],
+     "line": 169,
+     "text": "Earth Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ9",
+     "occs": [
+      "w116occ9",
+      "w11128occ22"
+     ],
+     "line": 179,
+     "text": "Earth Spire",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     65,
+     65
+    ],
+    [
+     121,
+     121
+    ],
+    [
+     133,
+     133
+    ],
+    [
+     169,
+     169
+    ],
+    [
+     179,
+     179
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Earth Spire",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "Earth Spire",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "the Earth Spire",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    19,
+    65,
+    121,
+    133,
+    169,
+    179
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 169,
+     "words": "the Earth Spire",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w20occ98",
+     "place": "the Earth Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "pulsed with steady light",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2167occ3",
+     "place": "the Earth Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "its null state fully collapsed into active reality",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w265occ9",
+     "place": "the Earth Spire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 19,
+     "kind": "rule",
+     "words": "exists in a null state—present but unobservable",
+     "occ": [
+      "w1981",
+      "w19occ2",
+      "w27occ3",
+      "w12993",
+      "w4632",
+      "p740occ4",
+      "w681",
+      "w55occ2",
+      "w19711"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w1981",
+     "in_pass2": false
+    },
+    {
+     "line": 121,
+     "kind": "function",
+     "words": "can serve as an anchor",
+     "occ": [
+      "w641occ3",
+      "w282",
+      "w52occ9",
+      "w1138occ3",
+      "w278occ2"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w641occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 169,
+     "kind": "appearance",
+     "words": "The structure now pulsed with steady light",
+     "occ": [
+      "w10occ53",
+      "w1594occ2",
+      "w362occ4",
+      "w2167occ3",
+      "w88occ23",
+      "w348occ2",
+      "w1136occ5"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ53",
+     "in_pass2": true
+    },
+    {
+     "line": 169,
+     "kind": "former_state",
+     "words": "its null state fully collapsed into active reality",
+     "occ": [
+      "w265occ9",
+      "w12993occ15",
+      "w4632occ15",
+      "w2867occ4",
+      "w1910occ2",
+      "w65occ7",
+      "w5847occ2",
+      "w62occ4"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w265occ9",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 65,
+     "kind": "place",
+     "words": "might exist in such a space—between states, waiting for the right resonance to define it",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 133,
+     "kind": "place",
+     "words": "located",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 179,
+     "kind": "place",
+     "words": "stands ready",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.4,
+    "truncated": false,
+    "prompt_tokens": 1171,
+    "generated_tokens": 145,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | yes\nf2 | yes\nf3 | yes\n19 | rule | exists in a null state—present but unobservable\n65 | place | might exist in such a space—between states, waiting for the right resonance to define it\n121 | function | can serve as an anchor\n133 | place | located\n169 | appearance | The structure now pulsed with steady light\n169 | former_state | its null state fully collapsed into active reality\n179 | place | stands ready"
+  },
+  {
+   "key": "null state",
+   "variants": [
+    {
+     "surface": "null state",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w12993occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993",
+     "occs": [
+      "w12993",
+      "w4632"
+     ],
+     "line": 19,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ2",
+     "occs": [
+      "w12993occ2",
+      "w4632occ2"
+     ],
+     "line": 35,
+     "text": "null state",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ4",
+     "occs": [
+      "w12993occ4",
+      "w4632occ3"
+     ],
+     "line": 73,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ6",
+     "occs": [
+      "w12993occ6",
+      "w4632occ5"
+     ],
+     "line": 87,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ7",
+     "occs": [
+      "w12993occ7",
+      "w4632occ6"
+     ],
+     "line": 91,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ8",
+     "occs": [
+      "w12993occ8",
+      "w4632occ8"
+     ],
+     "line": 103,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ9",
+     "occs": [
+      "w12993occ9",
+      "w4632occ9"
+     ],
+     "line": 105,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ10",
+     "occs": [
+      "w12993occ10",
+      "w4632occ10"
+     ],
+     "line": 107,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ11",
+     "occs": [
+      "w12993occ11",
+      "w4632occ11"
+     ],
+     "line": 109,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ12",
+     "occs": [
+      "w12993occ12",
+      "w4632occ12"
+     ],
+     "line": 113,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ13",
+     "occs": [
+      "w12993occ13",
+      "w4632occ13"
+     ],
+     "line": 117,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ14",
+     "occs": [
+      "w12993occ14",
+      "w4632occ14"
+     ],
+     "line": 119,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ15",
+     "occs": [
+      "w12993occ15",
+      "w4632occ15"
+     ],
+     "line": 169,
+     "text": "null state",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     35,
+     35
+    ],
+    [
+     73,
+     73
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     91,
+     91
+    ],
+    [
+     103,
+     103
+    ],
+    [
+     105,
+     105
+    ],
+    [
+     107,
+     107
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     113,
+     113
+    ],
+    [
+     117,
+     117
+    ],
+    [
+     119,
+     119
+    ],
+    [
+     169,
+     169
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "null state",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    19,
+    35,
+    73,
+    87,
+    91,
+    103,
+    105,
+    107,
+    109,
+    113,
+    117,
+    119,
+    169
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 19,
+     "kind": "place",
+     "words": "The Earth Spire exists in a null state",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 35,
+     "kind": "place",
+     "words": "The null state won't respond to force",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 73,
+     "kind": "place",
+     "words": "The null state pushes back",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 87,
+     "kind": "place",
+     "words": "include them in its null state",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 91,
+     "kind": "place",
+     "words": "slipped into the null state",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 103,
+     "kind": "place",
+     "words": "Held in null state to prevent corruption",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 105,
+     "kind": "place",
+     "words": "its null state beginning to waver",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 107,
+     "kind": "place",
+     "words": "sleeping within the null state",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "place",
+     "words": "The null state collapsed",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 113,
+     "kind": "place",
+     "words": "slept in null state since the network's corruption",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 117,
+     "kind": "place",
+     "words": "The null state preserved me",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 119,
+     "kind": "place",
+     "words": "the null state stabilized into normal reality",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 169,
+     "kind": "place",
+     "words": "its null state fully collapsed into active reality",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 17.3,
+    "truncated": false,
+    "prompt_tokens": 1638,
+    "generated_tokens": 832,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\nf19 | no\nf20 | no\nf21 | no\nf22 | no\nf23 | no\nf24 | no\nf25 | no\nf26 | no\nf27 | no\nf28 | no\nf29 | no\nf30 | no\nf31 | no\nf32 | no\nf33 | no\nf34 | no\nf35 | no\nf36 | no\nf37 | no\nf38 | no\nf39 | no\nf40 | no\nf41 | no\nf42 | no\nf43 | no\nf44 | no\nf45 | no\nf46 | no\nf47 | no\nf48 | no\nf49 | no\nf50 | no\nf51 | no\nf52 | no\nf53 | no\nf54 | no\nf55 | no\nf56 | no\nf57 | no\nf58 | no\nf59 | no\nf60 | no\nf61 | no\nf62 | no\nf63 | no\nf64 | no\nf65 | no\nf66 | no\nf67 | no\nf68 | no\nf69 | no\nf70 | no\nf71 | no\nf72 | no\nf73 | no\nf74 | no\nf75 | no\nf76 | no\nf77 | no\nf78 | no\nf79 | no\nf80 | no\nf81 | no\nf82 | no\nf83 | no\nf84 | no\nf85 | no\nf86 | no\nf87 | no\nf88 | no\nf89 | no\nf90 | no\nf91 | no\nf92 | no\nf93 | no\nf94 | no\nf95 | no\nf96 | no\nf97 | no\nf98 | no\nf99 | no\nf100 | no\n19 | place | The Earth Spire exists in a null state\n35 | place | The null state won't respond to force\n73 | place | The null state pushes back\n87 | place | include them in its null state\n91 | place | slipped into the null state\n103 | place | Held in null state to prevent corruption\n105 | place | its null state beginning to waver\n107 | place | sleeping within the null state\n109 | place | The null state collapsed\n113 | place | slept in null state since the network's corruption\n117 | place | The null state preserved me\n119 | place | the null state stabilized into normal reality\n169 | place | its null state fully collapsed into active reality"
+  },
+  {
+   "key": "search pattern",
+   "variants": [
+    {
+     "surface": "Search Pattern",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w8079"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w8079",
+     "occs": [
+      "w8079",
+      "w9788"
+     ],
+     "line": 21,
+     "text": "Search Pattern",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     23
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Search Pattern",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    19,
+    21,
+    23
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other | Day 50 - The Search Pattern"
+  },
+  {
+   "key": "ley lines",
+   "variants": [
+    {
+     "surface": "ley lines",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w13679occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13679occ2",
+     "occs": [
+      "w13679occ2",
+      "w1176"
+     ],
+     "line": 23,
+     "text": "ley lines",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13679occ3",
+     "occs": [
+      "w13679occ3",
+      "w1176occ3"
+     ],
+     "line": 59,
+     "text": "ley lines",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     23,
+     23
+    ],
+    [
+     59,
+     59
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ley lines",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    23,
+    59
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 59,
+     "words": "new growth flourished",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w523occ2",
+     "place": "ley lines",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 23,
+     "kind": "place",
+     "words": "the ley lines",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 59,
+     "kind": "place",
+     "words": "Where ley lines intersected",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 735,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n23 | place | the ley lines\n59 | place | Where ley lines intersected"
+  },
+  {
+   "key": "equipment",
+   "variants": [
+    {
+     "surface": "equipment",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w7783occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w7783",
+     "occs": [
+      "w7783"
+     ],
+     "line": 25,
+     "text": "equipment",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w7783occ2",
+     "occs": [
+      "w7783occ2"
+     ],
+     "line": 39,
+     "text": "equipment",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     25,
+     25
+    ],
+    [
+     39,
+     39
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "false nodes",
+   "variants": [
+    {
+     "surface": "false nodes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w8528"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w8528",
+     "occs": [
+      "w8528",
+      "w5201"
+     ],
+     "line": 25,
+     "text": "false nodes",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     25,
+     25
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "false nodes",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    25
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 619,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | false nodes"
+  },
+  {
+   "key": "star needle",
+   "variants": [
+    {
+     "surface": "Star Needle",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w6579"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w6579",
+     "occs": [
+      "w6579",
+      "w3448"
+     ],
+     "line": 27,
+     "text": "Star Needle",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w6579occ2",
+     "occs": [
+      "w6579occ2",
+      "w3448occ2"
+     ],
+     "line": 29,
+     "text": "Star Needle",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     27,
+     27
+    ],
+    [
+     29,
+     29
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Star Needle",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    27,
+    29,
+    31
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 29,
+     "words": "ancient monument",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w821occ3",
+     "place": "Star Needle",
+     "verdict": "yes"
+    },
+    {
+     "line": 29,
+     "words": "stone",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w340",
+     "place": "Star Needle",
+     "verdict": "no"
+    },
+    {
+     "line": 31,
+     "words": "Northwest",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19715",
+     "place": "Star Needle",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 27,
+     "kind": "alias",
+     "words": "Star Needle",
+     "occ": [
+      "w6579",
+      "w3448"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w6579",
+     "in_pass2": false
+    },
+    {
+     "line": 29,
+     "kind": "appearance",
+     "words": "ancient monument",
+     "occ": [
+      "w821occ3",
+      "w4239"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w821occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 29,
+     "kind": "surroundings",
+     "words": "stone",
+     "occ": [
+      "w340"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w340",
+     "in_pass2": true
+    },
+    {
+     "line": 31,
+     "kind": "spatial",
+     "words": "Northwest",
+     "occ": [
+      "w19715"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19715",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 748,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\nf3 | no\n27 | alias | Star Needle\n29 | appearance | ancient monument\n29 | surroundings | stone\n31 | spatial | Northwest"
+  },
+  {
+   "key": "northwest",
+   "variants": [
+    {
+     "surface": "Northwest",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w19715"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19715",
+     "occs": [
+      "w19715"
+     ],
+     "line": 31,
+     "text": "Northwest",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     31,
+     31
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Northwest",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    31
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 31,
+     "kind": "place",
+     "words": "Northwest",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 625,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n31 | place | Northwest"
+  },
+  {
+   "key": "forgotten valley",
+   "variants": [
+    {
+     "surface": "The Forgotten Valley",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w10occ37"
+    },
+    {
+     "surface": "Forgotten Valley",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w10317"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10317",
+     "occs": [
+      "w10317",
+      "w4151"
+     ],
+     "line": 33,
+     "text": "Forgotten Valley",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10317occ2",
+     "occs": [
+      "w10317occ2",
+      "w4151occ2"
+     ],
+     "line": 57,
+     "text": "Forgotten Valley",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10317occ3",
+     "occs": [
+      "w10317occ3",
+      "w4151occ3"
+     ],
+     "line": 59,
+     "text": "Forgotten Valley",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10317occ4",
+     "occs": [
+      "w10317occ4",
+      "w4151occ4"
+     ],
+     "line": 67,
+     "text": "Forgotten Valley",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10317occ5",
+     "occs": [
+      "w10317occ5",
+      "w4151occ5"
+     ],
+     "line": 119,
+     "text": "Forgotten Valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     33,
+     33
+    ],
+    [
+     55,
+     59
+    ],
+    [
+     67,
+     67
+    ],
+    [
+     119,
+     119
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Forgotten Valley",
+     "status": "unresolved",
+     "facts": 0
+    },
+    {
+     "surface": "Forgotten Valley",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    33,
+    55,
+    57,
+    59,
+    67,
+    119
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 67,
+     "words": "a place where the eye wanted to slide away",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w27occ8",
+     "place": "Forgotten Valley",
+     "verdict": "yes"
+    },
+    {
+     "line": 67,
+     "words": "where the mind resisted focusing",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w29occ7",
+     "place": "Forgotten Valley",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 33,
+     "kind": "alias",
+     "words": "The Forgotten Valley",
+     "occ": [
+      "w10occ12",
+      "w10317",
+      "w4151"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 67,
+     "kind": "appearance",
+     "words": "a place where the eye wanted to slide away",
+     "occ": [
+      "w27occ8",
+      "w2711occ2",
+      "w29occ6",
+      "w20occ40",
+      "w2211",
+      "w1635",
+      "w71occ25",
+      "w11483",
+      "w1264"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w27occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 67,
+     "kind": "surroundings",
+     "words": "where the mind resisted focusing",
+     "occ": [
+      "w29occ7",
+      "w20occ41",
+      "w1750",
+      "w4401",
+      "w5123"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w29occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 119,
+     "kind": "function",
+     "words": "became findable again",
+     "occ": [
+      "w329occ3",
+      "w19721",
+      "w239"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w329occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 57,
+     "kind": "place",
+     "words": "The Forgotten Valley",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 59,
+     "kind": "place",
+     "words": "The Forgotten Valley",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 991,
+    "generated_tokens": 99,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | yes\nf2 | yes\n33 | alias | The Forgotten Valley\n57 | place | The Forgotten Valley\n59 | place | The Forgotten Valley\n67 | appearance | a place where the eye wanted to slide away\n67 | surroundings | where the mind resisted focusing\n119 | function | became findable again"
+  },
+  {
+   "key": "land",
+   "variants": [
+    {
+     "surface": "land",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w460occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w460",
+     "occs": [
+      "w460"
+     ],
+     "line": 33,
+     "text": "land",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w460occ2",
+     "occs": [
+      "w460occ2"
+     ],
+     "line": 69,
+     "text": "land",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     33,
+     33
+    ],
+    [
+     69,
+     69
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "land",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    33,
+    69,
+    71
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 69,
+     "words": "Perception filters",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w17536",
+     "place": "land",
+     "verdict": "no"
+    },
+    {
+     "line": 69,
+     "words": "The land itself doesn't want to be found",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ24",
+     "place": "land",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "valley's edge",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2643",
+     "place": "land",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 33,
+     "kind": "rule",
+     "words": "The land itself resists intrusion",
+     "occ": [
+      "w10occ13",
+      "w460",
+      "w271occ3",
+      "w6232",
+      "w2398"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ13",
+     "in_pass2": false
+    },
+    {
+     "line": 69,
+     "kind": "rule",
+     "words": "The land itself doesn't want to be found",
+     "occ": [
+      "w10occ24",
+      "w460occ2",
+      "w271occ6",
+      "w2520",
+      "p395occ3",
+      "w2294",
+      "w71occ26",
+      "w368occ3",
+      "w206occ4"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ24",
+     "in_pass2": true
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "valley's edge",
+     "occ": [
+      "w2643",
+      "p117occ13",
+      "w561"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2643",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 776,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\nf3 | no\n33 | rule | The land itself resists intrusion\n69 | rule | The land itself doesn't want to be found\n71 | surroundings | valley's edge"
+  },
+  {
+   "key": "airship",
+   "variants": [
+    {
+     "surface": "airship",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w10889"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10889",
+     "occs": [
+      "w10889"
+     ],
+     "line": 37,
+     "text": "airship",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     37,
+     37
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "airship",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    37
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 609,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | airship"
+  },
+  {
+   "key": "preparations",
+   "variants": [
+    {
+     "surface": "preparations",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w8549"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w8549",
+     "occs": [
+      "w8549"
+     ],
+     "line": 41,
+     "text": "preparations",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w19722",
+     "occs": [
+      "w19722"
+     ],
+     "line": 131,
+     "text": "Preparations",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w8549occ2",
+     "occs": [
+      "w8549occ2"
+     ],
+     "line": 169,
+     "text": "preparations",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ],
+    [
+     129,
+     133
+    ],
+    [
+     169,
+     169
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "city",
+   "variants": [
+    {
+     "surface": "city",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w2632"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2632",
+     "occs": [
+      "w2632"
+     ],
+     "line": 47,
+     "text": "city",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     45,
+     49
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "city",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    45,
+    47,
+    49
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 634,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the city"
+  },
+  {
+   "key": "magic",
+   "variants": [
+    {
+     "surface": "Magic",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w5811occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w5811",
+     "occs": [
+      "w5811"
+     ],
+     "line": 47,
+     "text": "Magic",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w5811occ2",
+     "occs": [
+      "w5811occ2"
+     ],
+     "line": 49,
+     "text": "Magic",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w288",
+     "occs": [
+      "w288"
+     ],
+     "line": 85,
+     "text": "magic",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w288occ2",
+     "occs": [
+      "w288occ2"
+     ],
+     "line": 85,
+     "text": "magic",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w288occ3",
+     "occs": [
+      "w288occ3"
+     ],
+     "line": 155,
+     "text": "magic",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w288occ4",
+     "occs": [
+      "w288occ4"
+     ],
+     "line": 155,
+     "text": "magic",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     45,
+     49
+    ],
+    [
+     85,
+     85
+    ],
+    [
+     155,
+     155
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mother",
+   "variants": [
+    {
+     "surface": "mother",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w11697"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w11697",
+     "occs": [
+      "w11697"
+     ],
+     "line": 55,
+     "text": "mother",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     55,
+     55
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "landscapes",
+   "variants": [
+    {
+     "surface": "landscapes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w17261"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w17261",
+     "occs": [
+      "w17261"
+     ],
+     "line": 59,
+     "text": "landscapes",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     59,
+     59
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "landscapes",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    59
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 59,
+     "words": "landscapes still showing the effects of the Nephilim ritual",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w17261",
+     "place": "landscapes",
+     "verdict": "yes"
+    },
+    {
+     "line": 59,
+     "words": "new growth flourished",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w523occ2",
+     "place": "landscapes",
+     "verdict": "no"
+    },
+    {
+     "line": 59,
+     "words": "Ancient ruins",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w3709",
+     "place": "landscapes",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 59,
+     "kind": "surroundings",
+     "words": "still showing the effects of the Nephilim ritual",
+     "occ": [
+      "w428occ2",
+      "w1633occ2",
+      "w20occ35",
+      "w2663",
+      "w38occ9",
+      "w20occ36",
+      "w3771occ2",
+      "w4089occ3"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w428occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 673,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n59 | surroundings | still showing the effects of the Nephilim ritual"
+  },
+  {
+   "key": "ancient ruins",
+   "variants": [
+    {
+     "surface": "Ancient ruins",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w3709"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w3709",
+     "occs": [
+      "w3709",
+      "w1110"
+     ],
+     "line": 59,
+     "text": "Ancient ruins",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     59,
+     59
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ancient ruins",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    59
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 59,
+     "words": "Ancient ruins showed signs of reactivation",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w3709",
+     "place": "Ancient ruins",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 59,
+     "kind": "place",
+     "words": "Ancient ruins",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 655,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n59 | place | Ancient ruins"
+  },
+  {
+   "key": "world",
+   "variants": [
+    {
+     "surface": "world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w510"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w510",
+     "occs": [
+      "w510"
+     ],
+     "line": 59,
+     "text": "world",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w510occ2",
+     "occs": [
+      "w510occ2"
+     ],
+     "line": 183,
+     "text": "world",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     59,
+     59
+    ],
+    [
+     183,
+     183
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "world",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    59,
+    183
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 59,
+     "words": "landscapes still showing the effects of the Nephilim ritual",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w17261",
+     "place": "world",
+     "verdict": "no"
+    },
+    {
+     "line": 59,
+     "words": "new growth flourished",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w523occ2",
+     "place": "world",
+     "verdict": "no"
+    },
+    {
+     "line": 59,
+     "words": "Ancient ruins",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w3709",
+     "place": "world",
+     "verdict": "no"
+    },
+    {
+     "line": 59,
+     "words": "The world itself was awakening to possibilities long dormant",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ20",
+     "place": "world",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 59,
+     "kind": "surroundings",
+     "words": "landscapes still showing the effects of the Nephilim ritual",
+     "occ": [
+      "w17261",
+      "w428occ2",
+      "w1633occ2",
+      "w20occ35",
+      "w2663",
+      "w38occ9",
+      "w20occ36",
+      "w3771occ2",
+      "w4089occ3"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w17261",
+     "in_pass2": true
+    },
+    {
+     "line": 59,
+     "kind": "surroundings",
+     "words": "new growth flourished",
+     "occ": [
+      "w523occ2",
+      "w1997",
+      "w827"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w523occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 59,
+     "kind": "surroundings",
+     "words": "Ancient ruins",
+     "occ": [
+      "w3709",
+      "w1110"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w3709",
+     "in_pass2": true
+    },
+    {
+     "line": 59,
+     "kind": "former_state",
+     "words": "The world itself was awakening to possibilities long dormant",
+     "occ": [
+      "w10occ20",
+      "w510",
+      "w271occ5",
+      "w69occ7",
+      "w6039",
+      "w71occ18",
+      "w6041",
+      "w2024occ2",
+      "w7394"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 183,
+     "kind": "surroundings",
+     "words": "a world unified, a network reawakened",
+     "occ": [
+      "w27occ30",
+      "w510occ2",
+      "w870occ4",
+      "p26occ92",
+      "w27occ31",
+      "w2800occ9",
+      "w18812"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w27occ30",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 784,
+    "generated_tokens": 99,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n59 | surroundings | landscapes still showing the effects of the Nephilim ritual\n59 | surroundings | new growth flourished\n59 | surroundings | Ancient ruins\n59 | former_state | The world itself was awakening to possibilities long dormant\n183 | surroundings | a world unified, a network reawakened"
+  },
+  {
+   "key": "expedition",
+   "variants": [
+    {
+     "surface": "expedition",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w11422"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w11422",
+     "occs": [
+      "w11422"
+     ],
+     "line": 61,
+     "text": "expedition",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     61,
+     61
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "null states",
+   "variants": [
+    {
+     "surface": "null states",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w12993occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w12993occ3",
+     "occs": [
+      "w12993occ3",
+      "w965occ2"
+     ],
+     "line": 63,
+     "text": "null states",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     61,
+     65
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "null states",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    61,
+    63,
+    65
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 678,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative | null states"
+  },
+  {
+   "key": "aeon keeper",
+   "variants": [
+    {
+     "surface": "Aeon Keeper",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w45"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w45",
+     "occs": [
+      "w45",
+      "w1052"
+     ],
+     "line": 65,
+     "text": "Aeon Keeper",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     65,
+     65
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nephoretti",
+   "variants": [
+    {
+     "surface": "Nephoretti",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w688"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w688",
+     "occs": [
+      "w688"
+     ],
+     "line": 65,
+     "text": "Nephoretti",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     65,
+     65
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "forests",
+   "variants": [
+    {
+     "surface": "Forests",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w439"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w439",
+     "occs": [
+      "w439"
+     ],
+     "line": 67,
+     "text": "Forests",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     67,
+     67
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "grasslands",
+   "variants": [
+    {
+     "surface": "grasslands",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w18414"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w18414",
+     "occs": [
+      "w18414"
+     ],
+     "line": 67,
+     "text": "grasslands",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     67,
+     67
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "perception filters",
+   "variants": [
+    {
+     "surface": "Perception filters",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w17536"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w17536",
+     "occs": [
+      "w17536",
+      "w16200"
+     ],
+     "line": 69,
+     "text": "Perception filters",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w3112",
+     "occs": [
+      "w3112",
+      "w16200occ2"
+     ],
+     "line": 119,
+     "text": "perception filters",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     69,
+     69
+    ],
+    [
+     119,
+     119
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "valley's edge",
+   "variants": [
+    {
+     "surface": "the valley's edge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w20occ42"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2643",
+     "occs": [
+      "w2643",
+      "p117occ13",
+      "w561"
+     ],
+     "line": 71,
+     "text": "valley's edge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the valley's edge",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    71
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 71,
+     "words": "what seemed to be the valley's edge",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w205occ5",
+     "place": "the valley's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 71,
+     "words": "defining exact boundaries proved impossible",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w9686",
+     "place": "the valley's edge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 71,
+     "kind": "place",
+     "words": "the valley's edge",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n71 | place | the valley's edge"
+  },
+  {
+   "key": "valley",
+   "variants": [
+    {
+     "surface": "the valley",
+     "types": [],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w4151",
+     "occs": [
+      "w4151"
+     ],
+     "line": 33,
+     "text": "Valley",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w4151occ2",
+     "occs": [
+      "w4151occ2"
+     ],
+     "line": 57,
+     "text": "Valley",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w4151occ3",
+     "occs": [
+      "w4151occ3"
+     ],
+     "line": 59,
+     "text": "Valley",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w4151occ4",
+     "occs": [
+      "w4151occ4"
+     ],
+     "line": 67,
+     "text": "Valley",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2643",
+     "occs": [
+      "w2643"
+     ],
+     "line": 71,
+     "text": "valley",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2643occ2",
+     "occs": [
+      "w2643occ2"
+     ],
+     "line": 87,
+     "text": "valley",
+     "pass1": "text match"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2643occ3",
+     "occs": [
+      "w2643occ3"
+     ],
+     "line": 95,
+     "text": "valley",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w4151occ5",
+     "occs": [
+      "w4151occ5"
+     ],
+     "line": 119,
+     "text": "Valley",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     33,
+     33
+    ],
+    [
+     55,
+     59
+    ],
+    [
+     67,
+     67
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     95,
+     95
+    ],
+    [
+     119,
+     119
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth void spire",
+   "variants": [
+    {
+     "surface": "The Earth Void Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w10occ29"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w116occ5",
+     "occs": [
+      "w116occ5",
+      "w5570occ3",
+      "w11128occ7"
+     ],
+     "line": 95,
+     "text": "Earth Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     95,
+     95
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Earth Void Spire",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    95,
+    97
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 95,
+     "words": "It didn't appear—it simply was",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w291occ3",
+     "place": "The Earth Void Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "as if it had always been there",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w52occ7",
+     "place": "The Earth Void Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "they were only now able to perceive it",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w139occ7",
+     "place": "The Earth Void Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "rose from the valley's heart",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w422",
+     "place": "The Earth Void Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 95,
+     "words": "a structure that defied three-dimensional logic",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w27occ21",
+     "place": "The Earth Void Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 97,
+     "words": "perfectly balanced",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w1905",
+     "place": "The Earth Void Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 97,
+     "words": "existed in a state of pure potential",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w18occ2",
+     "place": "The Earth Void Spire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 95,
+     "kind": "surroundings",
+     "words": "the valley's heart",
+     "occ": [
+      "w20occ55",
+      "w2643occ3",
+      "p117occ19",
+      "w1922"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w20occ55",
+     "in_pass2": true
+    },
+    {
+     "line": 95,
+     "kind": "appearance",
+     "words": "a structure that defied three-dimensional logic",
+     "occ": [
+      "w27occ21",
+      "w1594",
+      "w60occ13",
+      "w5763",
+      "w696",
+      "p189occ9",
+      "w95",
+      "w929"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w27occ21",
+     "in_pass2": true
+    },
+    {
+     "line": 97,
+     "kind": "function",
+     "words": "waiting for the right key to define its purpose",
+     "occ": [
+      "w1067occ2",
+      "w324occ3",
+      "w20occ57",
+      "w943occ3",
+      "w2604",
+      "w71occ32",
+      "w1585occ3",
+      "w265occ5",
+      "w292occ2"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w1067occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 97,
+     "kind": "rule",
+     "words": "Neither active nor inactive, neither present nor absent",
+     "occ": [
+      "w3053occ2",
+      "w5847",
+      "w7866occ3",
+      "w10238",
+      "p26occ57",
+      "w3651occ2",
+      "w681occ2",
+      "w7866occ4",
+      "w4501"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w3053occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 97,
+     "kind": "former_state",
+     "words": "existed in a state of pure potential",
+     "occ": [
+      "w18occ2",
+      "w19occ14",
+      "w27occ22",
+      "w4632occ7",
+      "w38occ12",
+      "w39",
+      "w40"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w18occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 810,
+    "generated_tokens": 108,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\n95 | surroundings | the valley's heart\n95 | appearance | a structure that defied three-dimensional logic\n97 | function | waiting for the right key to define its purpose\n97 | rule | Neither active nor inactive, neither present nor absent\n97 | former_state | existed in a state of pure potential"
+  },
+  {
+   "key": "valley's heart",
+   "variants": [
+    {
+     "surface": "the valley's heart",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w20occ55"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w2643occ3",
+     "occs": [
+      "w2643occ3",
+      "p117occ19",
+      "w1922"
+     ],
+     "line": 95,
+     "text": "valley's heart",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     95,
+     95
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the valley's heart",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    95,
+    97
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 95,
+     "words": "It didn't appear—it simply was, as if it had always been there and they were only now able to perceive it",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w291occ3",
+     "place": "the valley's heart",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "The Earth Void Spire",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ29",
+     "place": "the valley's heart",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "rose from the valley's heart",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w422",
+     "place": "the valley's heart",
+     "verdict": "yes"
+    },
+    {
+     "line": 95,
+     "words": "a structure that defied three-dimensional logic",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w27occ21",
+     "place": "the valley's heart",
+     "verdict": "no"
+    },
+    {
+     "line": 97,
+     "words": "perfectly balanced",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w1905",
+     "place": "the valley's heart",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 95,
+     "kind": "surroundings",
+     "words": "The Earth Void Spire rose from the valley's heart",
+     "occ": [
+      "w10occ29",
+      "w116occ5",
+      "w5570occ3",
+      "w11128occ7",
+      "w422",
+      "w63occ4",
+      "w20occ55",
+      "w2643occ3",
+      "p117occ19",
+      "w1922"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ29",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 95,
+     "kind": "other",
+     "words": "It existed at all points simultaneously, a structure that defied three-dimensional logic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 97,
+     "kind": "other",
+     "words": "Unlike the corrupted or dormant Spires they'd encountered, this one was perfectly balanced. Neither active nor inactive, neither present nor absent. It existed in a state of pure potential, waiting for the right key to define its purpose.",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 791,
+    "generated_tokens": 120,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\n95 | surroundings | The Earth Void Spire rose from the valley's heart\n95 | other | It existed at all points simultaneously, a structure that defied three-dimensional logic\n97 | other | Unlike the corrupted or dormant Spires they'd encountered, this one was perfectly balanced. Neither active nor inactive, neither present nor absent. It existed in a state of pure potential, waiting for the right key to define its purpose."
+  },
+  {
+   "key": "mars spire",
+   "variants": [
+    {
+     "surface": "The Mars Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w10occ49"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ2",
+     "occs": [
+      "w13002occ2",
+      "w11128occ13"
+     ],
+     "line": 115,
+     "text": "Mars Spire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13002occ6",
+     "occs": [
+      "w13002occ6",
+      "w11128occ19"
+     ],
+     "line": 145,
+     "text": "Mars Spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     115,
+     115
+    ],
+    [
+     145,
+     145
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Mars Spire",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    115,
+    145
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 145,
+     "words": "The Mars Spire",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ49",
+     "place": "The Mars Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 145,
+     "words": "patterns of light",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w97occ3",
+     "place": "The Mars Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 145,
+     "words": "corruption",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w5265occ4",
+     "place": "The Mars Spire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 115,
+     "kind": "guardian",
+     "words": "the Anunnaki",
+     "occ": [
+      "w20occ68",
+      "w2976occ2"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w20occ68",
+     "in_pass2": false
+    },
+    {
+     "line": 145,
+     "kind": "surroundings",
+     "words": "patterns of light",
+     "occ": [
+      "w97occ3",
+      "w38occ20",
+      "w1136occ4"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w97occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 145,
+     "kind": "rule",
+     "words": "The Mars Spire's corruption will fight our intrusion",
+     "occ": [
+      "w10occ49",
+      "w13002occ6",
+      "w11128occ19",
+      "p117occ35",
+      "w5265occ4",
+      "w872occ5",
+      "w1421occ2",
+      "w315occ4",
+      "w2398occ2"
+     ],
+     "ref": "worthy_opponents_north/the_hidden_resonance#w10occ49",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 753,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\nf3 | no\n115 | guardian | the Anunnaki\n145 | surroundings | patterns of light\n145 | rule | The Mars Spire's corruption will fight our intrusion"
+  },
+  {
+   "key": "spire's base",
+   "variants": [
+    {
+     "surface": "the Spire's base",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w20occ89"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w11128occ18",
+     "occs": [
+      "w11128occ18",
+      "p117occ34",
+      "w2480"
+     ],
+     "line": 145,
+     "text": "Spire's base",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     145,
+     145
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Spire's base",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    145
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 145,
+     "words": "the Spire's base",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w20occ89",
+     "place": "the Spire's base",
+     "verdict": "yes"
+    },
+    {
+     "line": 145,
+     "words": "patterns of light",
+     "ref": "worthy_opponents_north/the_hidden_resonance#w97occ3",
+     "place": "the Spire's base",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 145,
+     "kind": "place",
+     "words": "the Spire's base",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 662,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n145 | place | the Spire's base"
+  },
+  {
+   "key": "martian underground",
+   "variants": [
+    {
+     "surface": "the Martian underground",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/the_hidden_resonance#w20occ100"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/the_hidden_resonance#w13030",
+     "occs": [
+      "w13030",
+      "w2146"
+     ],
+     "line": 175,
+     "text": "Martian underground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     175,
+     175
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Martian underground",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    175
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 175,
+     "kind": "place",
+     "words": "the Martian underground",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n175 | place | the Martian underground"
+  }
+ ],
+ "counts": {
+  "subjects": 47,
+  "read": 34,
+  "occurrences": 127,
+  "pass1_model": 61,
+  "pass1_text match": 52,
+  "pass1_missing": 14,
+  "usage": {
+   "place": 81,
+   "figurative": 3,
+   "adjective": 0,
+   "other": 1,
+   "unclear": 0,
+   "null": 42
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 26,
+   "no": 35,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 4,
+   "surroundings": 24,
+   "spatial": 1,
+   "former_state": 3,
+   "function": 5,
+   "guardian": 2,
+   "inhabitant": 0,
+   "rule": 5,
+   "alias": 5
+  },
+  "missed_descriptions": 4,
+  "unverified": 30,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 58.6
+ },
+ "seconds_this_run": 58.7
+}

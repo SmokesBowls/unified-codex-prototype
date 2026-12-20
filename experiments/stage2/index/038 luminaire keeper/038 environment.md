@@ -1,0 +1,543 @@
+---
+chapter_number: '038'
+chapter: light_resonance_and_the_function/luminaire_keeper
+index_kind: environment inventory
+source: book_07_light_resonance_and_the_function/038_luminaire_keeper.md
+source_sha256: e02e6ba7da308f1c2d9f41783d0a2bacfc730f06b636856bb672f7a00035f545
+index_basis: stated in the text, chapter level
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Environment inventory · light_resonance_and_the_function/luminaire_keeper
+
+What the chapter states about its environments, for whoever constructs them. Each detail appears once, with its occurrence id; no place owns it and nothing says where it stands. Scene grouping waits for scene boundaries. Places themselves: see the locations index.
+
+386 details (160 shorter phrases kept inside longer ones), from 891 description-pass copies.
+
+## Terrain
+
+- L4 “boots sinking ankle-deep in scalding sand” (light_resonance_and_the_function/luminaire_keeper#w11037) · contains “scalding sand” (terrain)
+- L12 “sand” (light_resonance_and_the_function/luminaire_keeper#w1312occ6)
+- L16 “baking soil” (light_resonance_and_the_function/luminaire_keeper#w11892)
+- L16 “cracked hardpan” (light_resonance_and_the_function/luminaire_keeper#w2010) · also material
+- L16 “liquefied clay” (light_resonance_and_the_function/luminaire_keeper#w5152) · also material
+- L20 “sucking mud” (light_resonance_and_the_function/luminaire_keeper#w11133)
+- L20 “lower half dissolving into the shimmering haze of swamp breath” (light_resonance_and_the_function/luminaire_keeper#w194) · contains “shimmering haze” (light_atmosphere)
+- L22 “wet stone” (light_resonance_and_the_function/luminaire_keeper#w1152occ3)
+- L24 “wet stone” (light_resonance_and_the_function/luminaire_keeper#w1152occ4) · also material · contains “stone” (material)
+- L32 “slick beneath scaled boots” (light_resonance_and_the_function/luminaire_keeper#w11165occ3)
+- L38 “razor-edged mineral ridges” (light_resonance_and_the_function/luminaire_keeper#w12819occ2)
+- L44 “twisting tunnels” (light_resonance_and_the_function/luminaire_keeper#w1223)
+- L61 “unseen silt” (light_resonance_and_the_function/luminaire_keeper#w8870)
+- L63 “razor-edged mineral ridges” (light_resonance_and_the_function/luminaire_keeper#w12819occ3)
+- L65 “twisting galleries” (light_resonance_and_the_function/luminaire_keeper#w1223occ2) · also structure
+- L73 “tangled roots” (light_resonance_and_the_function/luminaire_keeper#w8843occ2) · within “The Luminaire pulsed beneath the tangled roots”
+- L76 “Beneath the water” (light_resonance_and_the_function/luminaire_keeper#w8711occ3) · contains “the water” (material)
+- L80 “pool” (light_resonance_and_the_function/luminaire_keeper#w562occ2) · within “the pool”
+- L88 “obsidian glass” (light_resonance_and_the_function/luminaire_keeper#w4603occ8) · within “obsidian glass fused by his own power”
+- L90 “sand” (light_resonance_and_the_function/luminaire_keeper#w1312occ10) · also material
+- L92 “dunes” (light_resonance_and_the_function/luminaire_keeper#w2229occ4) · within “The dunes shimmered”
+- L94 “The sand hardened beneath Geralt’s boots” (light_resonance_and_the_function/luminaire_keeper#w10occ93) · contains “The sand hardened” (terrain); “sand” (material)
+- L94 “Sand fused into obsidian beneath them” (light_resonance_and_the_function/luminaire_keeper#w2218) · contains “Sand fused into obsidian” (terrain); “Sand” (material)
+- L98 “Sand replaced by rusted regolith” (light_resonance_and_the_function/luminaire_keeper#w2218occ2)
+- L104 “regolith” (light_resonance_and_the_function/luminaire_keeper#w13027occ2) · within “A roar unheard in vacuum shook the regolith beneath Geralt’s boots”
+- L110 “coiled into existence” (light_resonance_and_the_function/luminaire_keeper#w5616occ7)
+- L124 “fractured sky” (light_resonance_and_the_function/luminaire_keeper#w2541occ6) · within “beneath the fractured sky”
+
+## Vegetation
+
+- L16 “Thorny bushes” (light_resonance_and_the_function/luminaire_keeper#w12817)
+- L16 “razor-edged grasses” (light_resonance_and_the_function/luminaire_keeper#w12819)
+- L24 “Bioluminescent spores dotted their carapaces” (light_resonance_and_the_function/luminaire_keeper#w7375) · within “Bioluminescent spores dotted their carapaces, pulsing sickly violet”
+- L38 “blind, choral fauna” (light_resonance_and_the_function/luminaire_keeper#w7187)
+- L44 “fossilized roots” (light_resonance_and_the_function/luminaire_keeper#w4482)
+- L73 “tangled roots” (light_resonance_and_the_function/luminaire_keeper#w8843occ2) · within “The Luminaire pulsed beneath the tangled roots”
+- L80 “root-mass” (light_resonance_and_the_function/luminaire_keeper#w2648occ2) · within “root-mass choking it”
+- L80 “roots” (light_resonance_and_the_function/luminaire_keeper#w7780occ7)
+- L82 “petrified root-island” (light_resonance_and_the_function/luminaire_keeper#w11746occ3) · also structure, terrain
+- L82 “questing tendril” (light_resonance_and_the_function/luminaire_keeper#w12990) · also structure
+
+## Water
+
+- L16 “false promises of water” (light_resonance_and_the_function/luminaire_keeper#w8528)
+- L20 “Stagnant ponds” (light_resonance_and_the_function/luminaire_keeper#w12832)
+- L20 “dark water” (light_resonance_and_the_function/luminaire_keeper#w1698)
+- L22 “black water” (light_resonance_and_the_function/luminaire_keeper#w2923) · also material
+- L24 “flooded alcoves” (light_resonance_and_the_function/luminaire_keeper#w1907) · also surroundings
+- L24 “Water rippled against Geralt's boots” (light_resonance_and_the_function/luminaire_keeper#w208occ2) · contains “Water rippled” (water)
+- L26 “Chroniton sparks showered the water” (light_resonance_and_the_function/luminaire_keeper#w11004occ2)
+- L26 “wet stone” (light_resonance_and_the_function/luminaire_keeper#w1152occ5) · also terrain, material
+- L26 “water still churned” (light_resonance_and_the_function/luminaire_keeper#w571occ8)
+- L38 “Water pooled ankle-deep” (light_resonance_and_the_function/luminaire_keeper#w208occ3) · contains “Water” (material)
+- L44 “thigh-high torrents” (light_resonance_and_the_function/luminaire_keeper#w12734)
+- L44 “Water surged” (light_resonance_and_the_function/luminaire_keeper#w208occ4)
+- L52 “water” (light_resonance_and_the_function/luminaire_keeper#w571occ10)
+- L54 “The lake boiled” (light_resonance_and_the_function/luminaire_keeper#w10occ58)
+- L61 “mineral tears” (light_resonance_and_the_function/luminaire_keeper#w436occ3)
+- L61 “ankle-deep water slick with condensation” (light_resonance_and_the_function/luminaire_keeper#w7100occ3) · contains “ankle-deep water” (water)
+- L63 “Water pooled ankle-deep” (light_resonance_and_the_function/luminaire_keeper#w208occ5) · contains “Water” (material)
+- L65 “Water surged without warning, thigh-high torrents roaring” (light_resonance_and_the_function/luminaire_keeper#w208occ6) · contains “Water surged without warning, thigh-high torrents” (water); “thigh-high torrents” (water); “Water surged” (water)
+- L67 “underground lake burning teal with captured energy” (light_resonance_and_the_function/luminaire_keeper#w2146occ2) · also appearance · contains “burning teal with captured energy” (light_atmosphere); “underground lake burning teal” (water); “underground lake” (water); “teal” (material)
+- L67 “snaked through the water” (light_resonance_and_the_function/luminaire_keeper#w9166occ2)
+- L69 “Each step sank deeper into liquid light” (light_resonance_and_the_function/luminaire_keeper#w1051occ5) · contains “deeper into liquid light” (spatial); “liquid light” (water)
+- L69 “Lyra stumbled, rig sputtering” (light_resonance_and_the_function/luminaire_keeper#w10622occ17)
+- L69 “Halvar hacked it free, blade sizzling” (light_resonance_and_the_function/luminaire_keeper#w12427occ13)
+- L69 “Azure scales flared brighter, repelling arcs” (light_resonance_and_the_function/luminaire_keeper#w12530occ4) · contains “Azure scales” (material); “arcs” (material)
+- L69 “Torren screamed as an eel-thing latched onto his greave” (light_resonance_and_the_function/luminaire_keeper#w12577occ9)
+- L69 “Shields died” (light_resonance_and_the_function/luminaire_keeper#w12784occ4)
+- L69 “Boots struck water” (light_resonance_and_the_function/luminaire_keeper#w12812occ3) · contains “water” (water, material)
+- L69 “Zaren’s dragon-shadow coiled in ripples” (light_resonance_and_the_function/luminaire_keeper#w12952occ4)
+- L69 “bioelectricity seizing muscle” (light_resonance_and_the_function/luminaire_keeper#w12956occ2) · contains “bioelectricity” (material)
+- L69 “But the reflections whispered” (light_resonance_and_the_function/luminaire_keeper#w285occ4)
+- L69 “Geralt waded deeper” (light_resonance_and_the_function/luminaire_keeper#w6822occ40)
+- L69 “Mika’s reflection leered” (light_resonance_and_the_function/luminaire_keeper#w7362occ19)
+- L69 “She fired her lance into the water” (light_resonance_and_the_function/luminaire_keeper#w771occ4)
+- L69 “Zaron’s spirit warring with the storm’s pull” (light_resonance_and_the_function/luminaire_keeper#w8917occ14)
+- L73 “half-submerged in opaque teal liquid” (light_resonance_and_the_function/luminaire_keeper#w1208occ2) · also spatial, shape_size · contains “opaque teal liquid” (water, appearance, material)
+- L73 “dragging him toward the luminous pool” (light_resonance_and_the_function/luminaire_keeper#w7724) · contains “luminous pool” (water, appearance); “luminous” (light_atmosphere)
+- L78 “Chroniton droplets rained down” (light_resonance_and_the_function/luminaire_keeper#w11004occ4) · contains “Chroniton droplets” (appearance, material)
+- L80 “The pool churned black” (light_resonance_and_the_function/luminaire_keeper#w10occ77) · contains “pool churned black” (water); “black” (water, appearance)
+- L80 “the pool” (light_resonance_and_the_function/luminaire_keeper#w20occ175) · contains “pool” (water, appearance, terrain)
+- L82 “searing water into toxic steam” (light_resonance_and_the_function/luminaire_keeper#w7174occ3) · within “Droplets fell like molten lead, searing water into toxic steam”
+- L82 “toxic steam” (light_resonance_and_the_function/luminaire_keeper#w12989) · within “Droplets fell like molten lead, searing water into toxic steam”
+- L88 “Below, the lake flowed clear” (light_resonance_and_the_function/luminaire_keeper#w2843occ4) · contains “the lake flowed clear” (water)
+
+## Structures
+
+- L16 “shield generators” (light_resonance_and_the_function/luminaire_keeper#w3634occ2)
+- L20 “slick descent” (light_resonance_and_the_function/luminaire_keeper#w11165)
+- L20 “collapsed archway” (light_resonance_and_the_function/luminaire_keeper#w1910)
+- L22 “needle of pure obsidian” (light_resonance_and_the_function/luminaire_keeper#w3481) · also appearance
+- L22 “Void Spire” (light_resonance_and_the_function/luminaire_keeper#w5570occ2)
+- L24 “the Spire’s base” (light_resonance_and_the_function/luminaire_keeper#w20occ78) · within “violet corruption threading the Spire’s base”
+- L24 “Spire’s base” (light_resonance_and_the_function/luminaire_keeper#w11128occ4) · within “violet corruption threading the Spire’s base”
+- L24 “Spire’s obsidian base” (light_resonance_and_the_function/luminaire_keeper#w11128occ5) · contains “obsidian base” (appearance); “obsidian” (material)
+- L24 “the Spire” (light_resonance_and_the_function/luminaire_keeper#w20occ76) · contains “Spire” (structure)
+- L26 “obsidian needle” (light_resonance_and_the_function/luminaire_keeper#w4603occ4) · within “Azure light coiled around the obsidian needle”
+- L26 “the obsidian spire” (light_resonance_and_the_function/luminaire_keeper#w20occ110) · contains “obsidian spire” (structure, material)
+- L26 “the Spire’s own power” (light_resonance_and_the_function/luminaire_keeper#w20occ97) · contains “Spire’s own power” (structure); “the Spire” (structure); “Spire” (structure)
+- L26 “crumbling wall” (light_resonance_and_the_function/luminaire_keeper#w3718occ3)
+- L32 “the shaft breathed” (light_resonance_and_the_function/luminaire_keeper#w20occ115) · within “Below, the shaft breathed—a subsonic groan”
+- L32 “Each downward step” (light_resonance_and_the_function/luminaire_keeper#w1051occ2) · contains “downward step” (spatial)
+- L32 “The Stair swallowed them whole” (light_resonance_and_the_function/luminaire_keeper#w10occ51)
+- L32 “trembling wall” (light_resonance_and_the_function/luminaire_keeper#w1957occ2) · also terrain
+- L36 “Resonant Chamber” (light_resonance_and_the_function/luminaire_keeper#w11796)
+- L38 “stalactites” (light_resonance_and_the_function/luminaire_keeper#w12914) · within “stalactites hung like shattered chandeliers”
+- L38 “spider-limbed” (light_resonance_and_the_function/luminaire_keeper#w630) · within “spider-limbed and thin as paper”
+- L38 “vaulted ceiling” (light_resonance_and_the_function/luminaire_keeper#w6851)
+- L44 “carved walls” (light_resonance_and_the_function/luminaire_keeper#w443occ2)
+- L61 “damp stone” (light_resonance_and_the_function/luminaire_keeper#w11693) · also appearance · contains “damp” (light_atmosphere)
+- L61 “shaft walls” (light_resonance_and_the_function/luminaire_keeper#w12113occ3)
+- L63 “hollowed cathedral” (light_resonance_and_the_function/luminaire_keeper#w8210) · within “a hollowed cathedral of fused basalt”
+- L63 “cavern dome” (light_resonance_and_the_function/luminaire_keeper#w7142) · within “a cavern dome”
+- L63 “Stalactites hung like shattered chandeliers” (light_resonance_and_the_function/luminaire_keeper#w12974) · also vegetation · contains “Stalactites” (appearance)
+- L65 “walls slick with millennia of scum” (light_resonance_and_the_function/luminaire_keeper#w1114occ5) · also material
+- L67 “The obsidian Spire plunged” (light_resonance_and_the_function/luminaire_keeper#w10occ66) · contains “The obsidian Spire” (structure)
+- L73 “The Luminaire” (light_resonance_and_the_function/luminaire_keeper#w10occ68) · within “The Luminaire pulsed beneath the tangled roots”
+- L73 “The Luminaire’s casing trembled” (light_resonance_and_the_function/luminaire_keeper#w10occ71) · contains “The Luminaire’s casing” (structure)
+- L73 “Chroniton crystals embedded in the ceiling” (light_resonance_and_the_function/luminaire_keeper#w11004occ3) · also surroundings · contains “Chroniton crystals” (material); “ceiling” (surroundings, spatial)
+- L73 “Its core glowed hungrily behind knotted metal” (light_resonance_and_the_function/luminaire_keeper#w1403occ4) · also appearance · contains “behind knotted metal” (spatial); “knotted metal” (structure, appearance, shape_size, material)
+- L73 “resonant shield” (light_resonance_and_the_function/luminaire_keeper#w1409occ2) · also appearance · contains “shield” (appearance)
+- L73 “metal vines uncoiling like awakened serpents” (light_resonance_and_the_function/luminaire_keeper#w6899occ3) · contains “metal vines” (appearance, structure, material)
+- L73 “cavern” (light_resonance_and_the_function/luminaire_keeper#w7142occ2) · also terrain
+- L73 “helmet” (light_resonance_and_the_function/luminaire_keeper#w8403occ4)
+- L73 “gauntlet” (light_resonance_and_the_function/luminaire_keeper#w9843occ2) · also appearance
+- L76 “the spire” (light_resonance_and_the_function/luminaire_keeper#w20occ170)
+- L76 “the roots” (light_resonance_and_the_function/luminaire_keeper#w20occ173)
+- L78 “The Luminaire” (light_resonance_and_the_function/luminaire_keeper#w10occ73) · within “The Luminaire flared, its light searing”
+- L78 “The cavern walls” (light_resonance_and_the_function/luminaire_keeper#w10occ74) · contains “cavern walls” (appearance)
+- L78 “root-tendril” (light_resonance_and_the_function/luminaire_keeper#w2648)
+- L80 “the root-mass” (light_resonance_and_the_function/luminaire_keeper#w20occ177)
+- L80 “root-mass choking it” (light_resonance_and_the_function/luminaire_keeper#w2648occ2) · also surroundings · contains “choking it” (shape_size); “root-mass” (vegetation, appearance, structure)
+- L80 “metal vines” (light_resonance_and_the_function/luminaire_keeper#w6899occ4) · also appearance, material
+- L82 “chroniton crystals” (light_resonance_and_the_function/luminaire_keeper#w10964occ9) · also appearance
+- L84 “Medicae Rig” (light_resonance_and_the_function/luminaire_keeper#w12729)
+- L86 “The spire’s full resonance” (light_resonance_and_the_function/luminaire_keeper#w10occ85) · contains “The spire” (structure)
+- L86 “The walls dissolved into starlight” (light_resonance_and_the_function/luminaire_keeper#w10occ86) · contains “starlight” (light_atmosphere)
+- L86 “Earth’s Spire flared gold” (light_resonance_and_the_function/luminaire_keeper#w116) · contains “Earth’s Spire” (structure); “flared gold” (light_atmosphere)
+- L88 “obsidian glass” (light_resonance_and_the_function/luminaire_keeper#w4603occ8) · within “obsidian glass fused by his own power”
+- L90 “crystalline key embedded in his palm” (light_resonance_and_the_function/luminaire_keeper#w36occ5)
+- L92 “Earth’s spire” (light_resonance_and_the_function/luminaire_keeper#w116occ2)
+- L94 “a dragon coiled around a spire” (light_resonance_and_the_function/luminaire_keeper#w27occ68)
+- L98 “the silver gateway collapsed” (light_resonance_and_the_function/luminaire_keeper#w20occ209) · within “Behind them, the silver gateway collapsed”
+- L98 “The Mars spire stabbed the horizon” (light_resonance_and_the_function/luminaire_keeper#w10occ98) · also surroundings
+- L98 “Twisted spire-constructs” (light_resonance_and_the_function/luminaire_keeper#w13029)
+- L102 “The spire” (light_resonance_and_the_function/luminaire_keeper#w10occ102) · within “The spire pulsed gold”
+- L102 “spire” (light_resonance_and_the_function/luminaire_keeper#w4655occ13) · within “The spire pulsed gold”
+- L102 “The core nexus” (light_resonance_and_the_function/luminaire_keeper#w10occ103)
+- L102 “fracture in the spire’s base” (light_resonance_and_the_function/luminaire_keeper#w4355) · contains “the spire’s base” (structure)
+- L106 “Metal vaporized” (light_resonance_and_the_function/luminaire_keeper#w8573occ2)
+- L108 “the spire’s base” (light_resonance_and_the_function/luminaire_keeper#w20occ227)
+- L110 “the spire’s corruption” (light_resonance_and_the_function/luminaire_keeper#w20occ231)
+- L124 “The Mars Spire” (light_resonance_and_the_function/luminaire_keeper#w10occ113)
+- L124 “the fused glass ground” (light_resonance_and_the_function/luminaire_keeper#w20occ240) · contains “fused glass ground” (structure)
+- L126 “core nexus” (light_resonance_and_the_function/luminaire_keeper#w104occ8)
+
+## Atmosphere and light
+
+- L4 “blinding expanse” (light_resonance_and_the_function/luminaire_keeper#w4848)
+- L4 “oppressive stillness” (light_resonance_and_the_function/luminaire_keeper#w6853)
+- L6 “eyes burning with agonized madness” (light_resonance_and_the_function/luminaire_keeper#w1180) · also appearance
+- L10 “chroniton green” (light_resonance_and_the_function/luminaire_keeper#w10964occ2)
+- L10 “wet, gurgling gasp” (light_resonance_and_the_function/luminaire_keeper#w1152)
+- L10 “colossal leg” (light_resonance_and_the_function/luminaire_keeper#w11571)
+- L10 “hip” (light_resonance_and_the_function/luminaire_keeper#w12375)
+- L10 “blood and ruptured organs” (light_resonance_and_the_function/luminaire_keeper#w3611)
+- L10 “sonic blast” (light_resonance_and_the_function/luminaire_keeper#w4541occ2)
+- L10 “obsidian edge” (light_resonance_and_the_function/luminaire_keeper#w4603)
+- L10 “crackling temporal energy” (light_resonance_and_the_function/luminaire_keeper#w5605)
+- L10 “distorted air” (light_resonance_and_the_function/luminaire_keeper#w7053occ2)
+- L12 “shadows” (light_resonance_and_the_function/luminaire_keeper#w2068)
+- L12 “merciless sun” (light_resonance_and_the_function/luminaire_keeper#w4130)
+- L12 “harsh sunlight” (light_resonance_and_the_function/luminaire_keeper#w6145)
+- L16 “No wind whispers” (light_resonance_and_the_function/luminaire_keeper#w1865occ3)
+- L16 “Silence draped itself like a shroud” (light_resonance_and_the_function/luminaire_keeper#w663occ2)
+- L16 “midday glare” (light_resonance_and_the_function/luminaire_keeper#w9784)
+- L20 “shimmering haze” (light_resonance_and_the_function/luminaire_keeper#w4844) · within “lower half dissolving into the shimmering haze of swamp breath”
+- L20 “smelling of wet earth and ozone” (light_resonance_and_the_function/luminaire_keeper#w12584)
+- L20 “alkali rims glowed poisonous white” (light_resonance_and_the_function/luminaire_keeper#w12835)
+- L20 “cloying darkness” (light_resonance_and_the_function/luminaire_keeper#w12843)
+- L20 “dry volcanic stone resisting humid decay” (light_resonance_and_the_function/luminaire_keeper#w2001)
+- L20 “twin moons” (light_resonance_and_the_function/luminaire_keeper#w7719)
+- L22 “sickly, threaded with veins of deep violet corruption” (light_resonance_and_the_function/luminaire_keeper#w11127) · contains “threaded with veins of deep violet corruption” (light_atmosphere); “veins of deep violet corruption” (light_atmosphere)
+- L22 “light was sickly” (light_resonance_and_the_function/luminaire_keeper#w1136occ2)
+- L22 “Buried Luminaire’s crystalline core glowed” (light_resonance_and_the_function/luminaire_keeper#w12088occ2) · contains “crystalline core glowed” (light_atmosphere)
+- L22 “refracted through murk” (light_resonance_and_the_function/luminaire_keeper#w4847)
+- L22 “Silence choked the passage” (light_resonance_and_the_function/luminaire_keeper#w663occ3)
+- L22 “humming with trapped thunder” (light_resonance_and_the_function/luminaire_keeper#w6827occ2) · contains “trapped thunder” (light_atmosphere)
+- L22 “rhythmic drip of condensation” (light_resonance_and_the_function/luminaire_keeper#w6900)
+- L24 “The spire hummed” (light_resonance_and_the_function/luminaire_keeper#w10occ36)
+- L24 “The very air crackled” (light_resonance_and_the_function/luminaire_keeper#w10occ37)
+- L24 “rising thrum” (light_resonance_and_the_function/luminaire_keeper#w1124occ3)
+- L24 “Luminaire’s fractured song” (light_resonance_and_the_function/luminaire_keeper#w11797occ5)
+- L24 “Azure light fought violet rot” (light_resonance_and_the_function/luminaire_keeper#w12530) · contains “Azure light” (light_atmosphere); “violet rot” (light_atmosphere)
+- L24 “Light flared” (light_resonance_and_the_function/luminaire_keeper#w6849)
+- L24 “violet corruption threading the Spire’s base” (light_resonance_and_the_function/luminaire_keeper#w7233occ3) · contains “violet corruption” (light_atmosphere); “the Spire’s base” (structure); “Spire’s base” (structure)
+- L24 “Bioluminescent spores dotted their carapaces, pulsing sickly violet” (light_resonance_and_the_function/luminaire_keeper#w7375) · contains “Bioluminescent spores dotted their carapaces” (vegetation); “Bioluminescent spores” (appearance); “sickly violet” (light_atmosphere); “sickly” (light_atmosphere)
+- L26 “The Luminaire flared again. Brighter. Cleaner.” (light_resonance_and_the_function/luminaire_keeper#w10occ43)
+- L26 “The Darkness ahead” (light_resonance_and_the_function/luminaire_keeper#w10occ49)
+- L26 “Azure light coiled around the obsidian needle” (light_resonance_and_the_function/luminaire_keeper#w12530occ2) · contains “obsidian needle” (appearance, material, structure); “Azure light” (light_atmosphere); “obsidian” (material); “needle” (shape_size)
+- L26 “dazzling prism” (light_resonance_and_the_function/luminaire_keeper#w12880)
+- L26 “the Luminaire’s core shone pure” (light_resonance_and_the_function/luminaire_keeper#w20occ93) · contains “Luminaire’s core” (light_atmosphere)
+- L26 “trapped lightning” (light_resonance_and_the_function/luminaire_keeper#w3800occ3)
+- L26 “corrupted luminescence” (light_resonance_and_the_function/luminaire_keeper#w4792occ2)
+- L26 “violet veins” (light_resonance_and_the_function/luminaire_keeper#w7233occ6)
+- L26 “violet corruption” (light_resonance_and_the_function/luminaire_keeper#w7233occ7)
+- L26 “Dimmed” (light_resonance_and_the_function/luminaire_keeper#w7513)
+- L32 “painting jagged silhouettes” (light_resonance_and_the_function/luminaire_keeper#w1614) · contains “jagged silhouettes” (light_atmosphere)
+- L32 “No desert wind dared trespass here” (light_resonance_and_the_function/luminaire_keeper#w1865occ4)
+- L32 “Only the Spire’s ghost-light bled upward” (light_resonance_and_the_function/luminaire_keeper#w2239occ5) · contains “Spire’s ghost-light” (light_atmosphere)
+- L32 “flicker” (light_resonance_and_the_function/luminaire_keeper#w2252)
+- L32 “Below, the shaft breathed—a subsonic groan” (light_resonance_and_the_function/luminaire_keeper#w2843) · contains “the shaft breathed” (structure); “Below” (spatial)
+- L32 “It vibrated ribcages” (light_resonance_and_the_function/luminaire_keeper#w291occ6)
+- L32 “hum” (light_resonance_and_the_function/luminaire_keeper#w4495occ3)
+- L32 “One step lower and your stomach drops—the resonance isn’t sound, it’s gravity bending.” (light_resonance_and_the_function/luminaire_keeper#w621occ2)
+- L32 “Silence” (light_resonance_and_the_function/luminaire_keeper#w663occ5)
+- L32 “Air thickened—metal-tanged humidity” (light_resonance_and_the_function/luminaire_keeper#w6845) · contains “metal-tanged humidity” (light_atmosphere)
+- L32 “drip” (light_resonance_and_the_function/luminaire_keeper#w7417occ3)
+- L38 “eerie silence” (light_resonance_and_the_function/luminaire_keeper#w11570)
+- L38 “liquid shadow” (light_resonance_and_the_function/luminaire_keeper#w33occ2)
+- L38 “empty darkness” (light_resonance_and_the_function/luminaire_keeper#w6677) · also surroundings
+- L38 “humming with trapped resonance” (light_resonance_and_the_function/luminaire_keeper#w6827occ3) · contains “trapped resonance” (light_atmosphere)
+- L44 “labyrinthine gloom” (light_resonance_and_the_function/luminaire_keeper#w12381)
+- L44 “reeking dark” (light_resonance_and_the_function/luminaire_keeper#w12941)
+- L52 “Mist rose, stinging ozone” (light_resonance_and_the_function/luminaire_keeper#w12961)
+- L52 “liquid light” (light_resonance_and_the_function/luminaire_keeper#w33occ3)
+- L54 “Not a beacon. A predator.” (light_resonance_and_the_function/luminaire_keeper#w1028occ5)
+- L54 “The Luminaire pulsed” (light_resonance_and_the_function/luminaire_keeper#w10occ57)
+- L54 “It sensed Geralt’s proximity.” (light_resonance_and_the_function/luminaire_keeper#w291occ8)
+- L54 “static” (light_resonance_and_the_function/luminaire_keeper#w4647occ2)
+- L61 “damp” (light_resonance_and_the_function/luminaire_keeper#w11693) · within “damp stone”
+- L61 “heated” (light_resonance_and_the_function/luminaire_keeper#w2522) · within “heated armor seals”
+- L61 “subsonic groan” (light_resonance_and_the_function/luminaire_keeper#w12913occ2)
+- L61 “hum” (light_resonance_and_the_function/luminaire_keeper#w4495occ4)
+- L61 “Void Spire’s ghost-light” (light_resonance_and_the_function/luminaire_keeper#w5570occ4) · also appearance
+- L61 “Silence” (light_resonance_and_the_function/luminaire_keeper#w663occ7)
+- L61 “drip” (light_resonance_and_the_function/luminaire_keeper#w7417occ4)
+- L63 “liquid silence” (light_resonance_and_the_function/luminaire_keeper#w33occ4)
+- L63 “empty dark” (light_resonance_and_the_function/luminaire_keeper#w6677occ2)
+- L65 “reeking gloom” (light_resonance_and_the_function/luminaire_keeper#w12941occ2) · also surroundings, material
+- L67 “burning teal with captured energy” (light_resonance_and_the_function/luminaire_keeper#w4858occ3) · within “underground lake burning teal with captured energy”
+- L67 “Static crackled across Geralt’s vambrace” (light_resonance_and_the_function/luminaire_keeper#w10129occ2) · contains “Static crackled” (light_atmosphere)
+- L67 “The Luminaire’s light didn’t illuminate. It judged.” (light_resonance_and_the_function/luminaire_keeper#w10occ67) · contains “The Luminaire’s light didn’t illuminate” (light_atmosphere)
+- L67 “Light stabbed their eyes” (light_resonance_and_the_function/luminaire_keeper#w6849occ3)
+- L67 “Bioluminescent horrors—eel-things woven from lightning” (light_resonance_and_the_function/luminaire_keeper#w7375occ3) · contains “Bioluminescent horrors” (light_atmosphere); “lightning” (material)
+- L69 “Arcs spiderwebbed” (light_resonance_and_the_function/luminaire_keeper#w12954occ2) · also water · contains “Arcs” (material)
+- L69 “Mist rose, stinging ozone” (light_resonance_and_the_function/luminaire_keeper#w12961occ2) · also water · contains “ozone” (light_atmosphere, material); “Mist” (material)
+- L73 “luminous” (light_resonance_and_the_function/luminaire_keeper#w4545) · within “dragging him toward the luminous pool”
+- L73 “glowing droplets” (light_resonance_and_the_function/luminaire_keeper#w1837) · also appearance, material · contains “glowing” (light_atmosphere)
+- L73 “static” (light_resonance_and_the_function/luminaire_keeper#w4647occ3) · also material
+- L73 “hissed” (light_resonance_and_the_function/luminaire_keeper#w4803occ5)
+- L76 “light” (light_resonance_and_the_function/luminaire_keeper#w1136occ14) · also material
+- L76 “Silence the storm” (light_resonance_and_the_function/luminaire_keeper#w663occ8) · contains “Silence” (light_atmosphere); “storm” (surroundings)
+- L78 “The Luminaire flared, its light searing” (light_resonance_and_the_function/luminaire_keeper#w10occ73) · contains “The Luminaire flared” (light_atmosphere); “its light searing” (light_atmosphere); “The Luminaire” (structure); “searing” (light_atmosphere)
+- L78 “churning light” (light_resonance_and_the_function/luminaire_keeper#w11799) · also appearance · contains “light” (material)
+- L78 “Time liquefied” (light_resonance_and_the_function/luminaire_keeper#w15occ2)
+- L80 “The Luminaire’s pulse stuttered” (light_resonance_and_the_function/luminaire_keeper#w10occ76)
+- L80 “Azure light flared from his gauntlet” (light_resonance_and_the_function/luminaire_keeper#w12530occ5) · contains “Azure light flared” (light_atmosphere); “Azure light” (light_atmosphere, appearance, material); “gauntlet” (structure)
+- L80 “Revelation’s price waited in the dark” (light_resonance_and_the_function/luminaire_keeper#w12985) · contains “dark” (light_atmosphere)
+- L80 “the Luminaire’s light dimmed to ember-red” (light_resonance_and_the_function/luminaire_keeper#w20occ181) · contains “Luminaire’s light dimmed to ember-red” (light_atmosphere); “the Luminaire’s light” (material); “ember-red” (appearance, light_atmosphere, material); “dimmed” (light_atmosphere)
+- L80 “For a heartbeat, the storm stilled” (light_resonance_and_the_function/luminaire_keeper#w572occ2) · contains “storm” (appearance)
+- L82 “phosphorescent ichor” (light_resonance_and_the_function/luminaire_keeper#w11925occ2)
+- L82 “shadow” (light_resonance_and_the_function/luminaire_keeper#w799occ7)
+- L84 “Luminara’s light” (light_resonance_and_the_function/luminaire_keeper#w12253occ2)
+- L84 “null state” (light_resonance_and_the_function/luminaire_keeper#w12993)
+- L84 “stasis” (light_resonance_and_the_function/luminaire_keeper#w388)
+- L86 “starlight” (light_resonance_and_the_function/luminaire_keeper#w2749) · within “The walls dissolved into starlight”
+- L86 “flared gold” (light_resonance_and_the_function/luminaire_keeper#w5076occ15) · within “Earth’s Spire flared gold”
+- L86 “The Luminaire flared” (light_resonance_and_the_function/luminaire_keeper#w10occ84)
+- L86 “green glow” (light_resonance_and_the_function/luminaire_keeper#w1119occ5)
+- L86 “pure, blinding white” (light_resonance_and_the_function/luminaire_keeper#w39occ5) · contains “blinding white” (light_atmosphere)
+- L88 “Healing” (light_resonance_and_the_function/luminaire_keeper#w2795)
+- L90 “desert wind” (light_resonance_and_the_function/luminaire_keeper#w1508occ5)
+- L90 “Warm. Welcoming.” (light_resonance_and_the_function/luminaire_keeper#w6911)
+- L92 “Not with heat” (light_resonance_and_the_function/luminaire_keeper#w1028occ11)
+- L92 “The dunes shimmered” (light_resonance_and_the_function/luminaire_keeper#w10occ91) · contains “dunes” (terrain)
+- L92 “transit signatures” (light_resonance_and_the_function/luminaire_keeper#w5095)
+- L94 “Silver light bled from cracks” (light_resonance_and_the_function/luminaire_keeper#w13011) · also appearance
+- L98 “Only the spire’s broken heartbeat throbbed” (light_resonance_and_the_function/luminaire_keeper#w2239occ8)
+- L98 “Silence fell” (light_resonance_and_the_function/luminaire_keeper#w663occ10)
+- L98 “Warmth against Martian cold” (light_resonance_and_the_function/luminaire_keeper#w8881)
+- L100 “Her whispers were static” (light_resonance_and_the_function/luminaire_keeper#w74occ10)
+- L102 “The spire pulsed gold” (light_resonance_and_the_function/luminaire_keeper#w10occ102) · contains “The spire” (structure); “spire” (structure)
+- L104 “light of Phobos” (light_resonance_and_the_function/luminaire_keeper#w1136occ25) · within “Scales caught the light of Phobos”
+- L104 “glittering with crimson fire and nebular gold” (light_resonance_and_the_function/luminaire_keeper#w12705occ2) · contains “nebular gold” (light_atmosphere)
+- L104 “scales catching a dying sun’s fury” (light_resonance_and_the_function/luminaire_keeper#w3225occ9) · contains “a dying sun’s fury” (light_atmosphere); “dying sun’s fury” (light_atmosphere)
+- L104 “Silence screamed” (light_resonance_and_the_function/luminaire_keeper#w663occ11)
+- L106 “The entire sky ignited” (light_resonance_and_the_function/luminaire_keeper#w10occ106) · within “The entire sky ignited in neon auroras”
+- L106 “green and violet lightning” (light_resonance_and_the_function/luminaire_keeper#w1119occ6)
+- L106 “void made manifest” (light_resonance_and_the_function/luminaire_keeper#w1123occ8) · also appearance
+- L106 “lensing stars into impossible arcs” (light_resonance_and_the_function/luminaire_keeper#w13078)
+- L106 “swallowed starlight” (light_resonance_and_the_function/luminaire_keeper#w1936occ4)
+- L106 “corrosive yellows pulsing with distant detonations” (light_resonance_and_the_function/luminaire_keeper#w4973) · contains “corrosive yellows” (appearance)
+- L106 “Light bent around invisible singularities” (light_resonance_and_the_function/luminaire_keeper#w6849occ5)
+- L106 “electric blue and violent purple” (light_resonance_and_the_function/luminaire_keeper#w8564)
+- L108 “The Dragon Nebula watched—T’Zurakai’s sapphire gaze” (light_resonance_and_the_function/luminaire_keeper#w10occ107) · contains “The Dragon Nebula watched” (surroundings)
+- L108 “Her light dimmed” (light_resonance_and_the_function/luminaire_keeper#w74occ13)
+- L110 “Starlit scars marred its anti-light scales” (light_resonance_and_the_function/luminaire_keeper#w13092) · contains “anti-light scales” (material, appearance); “Starlit scars” (appearance, light_atmosphere)
+- L110 “cold” (light_resonance_and_the_function/luminaire_keeper#w2268occ3)
+- L110 “silence” (light_resonance_and_the_function/luminaire_keeper#w665occ9)
+- L128 “The Dragon Nebula shimmered” (light_resonance_and_the_function/luminaire_keeper#w10occ120)
+- L128 “Luminaire’s song—whole, triumphant, harmonious” (light_resonance_and_the_function/luminaire_keeper#w11797occ24)
+- L128 “Silver light” (light_resonance_and_the_function/luminaire_keeper#w13011occ2) · also appearance
+- L128 “pure resonance” (light_resonance_and_the_function/luminaire_keeper#w39occ6)
+- L128 “blinding gold” (light_resonance_and_the_function/luminaire_keeper#w4848occ6)
+- L128 “Silence absolute” (light_resonance_and_the_function/luminaire_keeper#w663occ13)
+
+## Surroundings
+
+- L6 “sand” (light_resonance_and_the_function/luminaire_keeper#w1312occ3) · within “Fountains of superheated sand geysered skyward”
+- L12 “desert” (light_resonance_and_the_function/luminaire_keeper#w1508)
+- L12 “crimson dust” (light_resonance_and_the_function/luminaire_keeper#w7797occ2)
+- L26 “Stair’s shadowed continuation” (light_resonance_and_the_function/luminaire_keeper#w12897) · also spatial
+- L26 “dark water” (light_resonance_and_the_function/luminaire_keeper#w1698occ2) · also water, material
+- L65 “swamp far above” (light_resonance_and_the_function/luminaire_keeper#w12831occ4) · contains “far above” (spatial)
+- L73 “ceiling” (light_resonance_and_the_function/luminaire_keeper#w4928occ3) · within “Chroniton crystals embedded in the ceiling”
+- L73 “water” (light_resonance_and_the_function/luminaire_keeper#w571occ18) · also spatial, material
+- L76 “storm” (light_resonance_and_the_function/luminaire_keeper#w4716occ8) · within “Silence the storm”
+- L76 “the void” (light_resonance_and_the_function/luminaire_keeper#w20occ168) · contains “void” (surroundings)
+- L80 “Something deeper than roots stirred in the depths” (light_resonance_and_the_function/luminaire_keeper#w392occ3) · also spatial
+- L82 “Droplets fell like molten lead, searing water into toxic steam” (light_resonance_and_the_function/luminaire_keeper#w12988) · contains “searing water into toxic steam” (water); “toxic steam” (water); “Droplets” (appearance); “water” (appearance)
+- L96 “The Dragonwayne Nebula shimmered in the black” (light_resonance_and_the_function/luminaire_keeper#w10occ97) · also light_atmosphere
+- L98 “Ahead, shambling forms emerged from dust-devils” (light_resonance_and_the_function/luminaire_keeper#w10558occ3) · contains “dust-devils” (surroundings)
+- L98 “Behind them, the silver gateway collapsed” (light_resonance_and_the_function/luminaire_keeper#w1578) · contains “the silver gateway collapsed” (structure)
+- L102 “Aelxion’s spectral gaze pierced the void” (light_resonance_and_the_function/luminaire_keeper#w13038)
+- L104 “Vaelros descended” (light_resonance_and_the_function/luminaire_keeper#w13052)
+- L104 “A roar unheard in vacuum shook the regolith beneath Geralt’s boots” (light_resonance_and_the_function/luminaire_keeper#w233occ14) · contains “beneath Geralt’s boots” (spatial); “the regolith” (material); “regolith” (terrain)
+- L104 “Massive silhouettes glided across the Martian stars” (light_resonance_and_the_function/luminaire_keeper#w455)
+- L104 “Wings blotted out Deimos” (light_resonance_and_the_function/luminaire_keeper#w4741)
+- L104 “One VALDRASIL streaked toward a bronze dragon” (light_resonance_and_the_function/luminaire_keeper#w621occ11)
+- L104 “Scales caught the light of Phobos” (light_resonance_and_the_function/luminaire_keeper#w7257occ2) · also light_atmosphere · contains “light of Phobos” (light_atmosphere)
+- L106 “The entire sky ignited in neon auroras” (light_resonance_and_the_function/luminaire_keeper#w10occ106) · contains “The entire sky ignited” (light_atmosphere); “neon auroras” (appearance)
+- L108 “The Dragon Nebula watched” (light_resonance_and_the_function/luminaire_keeper#w10occ107) · within “The Dragon Nebula watched—T’Zurakai’s sapphire gaze”
+- L110 “the void” (light_resonance_and_the_function/luminaire_keeper#w20occ230)
+- L124 “beneath the fractured sky” (light_resonance_and_the_function/luminaire_keeper#w341occ12) · contains “fractured sky” (terrain)
+- L128 “Martian dunes” (light_resonance_and_the_function/luminaire_keeper#w13030occ3) · also terrain
+
+## Materials
+
+- L4 “parched air” (light_resonance_and_the_function/luminaire_keeper#w12761)
+- L4 “the sand” (light_resonance_and_the_function/luminaire_keeper#w20occ7)
+- L6 “the sand” (light_resonance_and_the_function/luminaire_keeper#w20occ13)
+- L6 “distorted muscle and scarred hide” (light_resonance_and_the_function/luminaire_keeper#w7053) · also appearance
+- L10 “thick cartilage ridge” (light_resonance_and_the_function/luminaire_keeper#w6862) · also shape_size
+- L12 “the sand” (light_resonance_and_the_function/luminaire_keeper#w20occ40)
+- L16 “gravelly earth” (light_resonance_and_the_function/luminaire_keeper#w12813) · also terrain
+- L16 “sand” (light_resonance_and_the_function/luminaire_keeper#w1312occ9) · also terrain
+- L20 “eroded stone” (light_resonance_and_the_function/luminaire_keeper#w12842)
+- L20 “volcanic rock and sagging sandstone” (light_resonance_and_the_function/luminaire_keeper#w1511)
+- L22 “algae-slick walls” (light_resonance_and_the_function/luminaire_keeper#w12847) · also appearance
+- L24 “stone” (light_resonance_and_the_function/luminaire_keeper#w340occ6) · within “wet stone”
+- L24 “obsidian” (light_resonance_and_the_function/luminaire_keeper#w4603occ3) · within “Spire’s obsidian base”
+- L26 “obsidian spire” (light_resonance_and_the_function/luminaire_keeper#w4603occ5) · within “the obsidian spire”
+- L26 “obsidian needle” (light_resonance_and_the_function/luminaire_keeper#w4603occ4) · within “Azure light coiled around the obsidian needle”
+- L26 “obsidian” (light_resonance_and_the_function/luminaire_keeper#w4603occ4) · within “Azure light coiled around the obsidian needle”
+- L26 “carapace” (light_resonance_and_the_function/luminaire_keeper#w12882)
+- L32 “fused basalt walls” (light_resonance_and_the_function/luminaire_keeper#w4842occ3) · within “Condensation wept from fused basalt walls”
+- L38 “Water” (light_resonance_and_the_function/luminaire_keeper#w208occ3) · within “Water pooled ankle-deep”
+- L38 “crystalline filaments” (light_resonance_and_the_function/luminaire_keeper#w36occ3) · also appearance
+- L44 “Basalt” (light_resonance_and_the_function/luminaire_keeper#w12929)
+- L61 “cracked sandstone stairs” (light_resonance_and_the_function/luminaire_keeper#w2010occ3) · also appearance
+- L61 “heated armor seals” (light_resonance_and_the_function/luminaire_keeper#w2522) · contains “heated” (light_atmosphere)
+- L61 “stone and bone” (light_resonance_and_the_function/luminaire_keeper#w340occ11)
+- L63 “Water” (light_resonance_and_the_function/luminaire_keeper#w208occ5) · within “Water pooled ankle-deep”
+- L63 “Translucent shapes” (light_resonance_and_the_function/luminaire_keeper#w12919occ2) · also appearance
+- L63 “a hollowed cathedral of fused basalt” (light_resonance_and_the_function/luminaire_keeper#w27occ47) · contains “hollowed cathedral of fused basalt” (material); “hollowed cathedral” (structure); “fused basalt” (material)
+- L63 “crystalline filaments” (light_resonance_and_the_function/luminaire_keeper#w36occ4) · also appearance, vegetation
+- L65 “Basalt yielded to fossilized roots” (light_resonance_and_the_function/luminaire_keeper#w12929occ2) · also terrain · contains “fossilized roots” (material, appearance, vegetation); “Basalt” (material)
+- L65 “darkness” (light_resonance_and_the_function/luminaire_keeper#w1694occ3)
+- L67 “teal” (light_resonance_and_the_function/luminaire_keeper#w12946occ2) · within “underground lake burning teal with captured energy”
+- L67 “lightning” (light_resonance_and_the_function/luminaire_keeper#w6078occ4) · within “Bioluminescent horrors—eel-things woven from lightning”
+- L67 “Anunnaki sigils” (light_resonance_and_the_function/luminaire_keeper#w2976occ4)
+- L67 “violet rot” (light_resonance_and_the_function/luminaire_keeper#w7233occ10)
+- L67 “shadow” (light_resonance_and_the_function/luminaire_keeper#w799occ5)
+- L69 “Azure scales” (light_resonance_and_the_function/luminaire_keeper#w12530occ4) · within “Azure scales flared brighter, repelling arcs”
+- L69 “arcs” (light_resonance_and_the_function/luminaire_keeper#w9901occ3) · within “Azure scales flared brighter, repelling arcs”
+- L69 “water” (light_resonance_and_the_function/luminaire_keeper#w571occ16) · within “Boots struck water”
+- L69 “bioelectricity” (light_resonance_and_the_function/luminaire_keeper#w12956occ2) · within “bioelectricity seizing muscle”
+- L69 “Arcs” (light_resonance_and_the_function/luminaire_keeper#w12954occ2) · within “Arcs spiderwebbed”
+- L69 “ozone” (light_resonance_and_the_function/luminaire_keeper#w9894occ3) · within “Mist rose, stinging ozone”
+- L69 “Mist” (light_resonance_and_the_function/luminaire_keeper#w12961occ2) · within “Mist rose, stinging ozone”
+- L73 “opaque teal liquid” (light_resonance_and_the_function/luminaire_keeper#w12977) · within “half-submerged in opaque teal liquid”
+- L73 “Chroniton crystals” (light_resonance_and_the_function/luminaire_keeper#w11004occ3) · within “Chroniton crystals embedded in the ceiling”
+- L73 “knotted metal” (light_resonance_and_the_function/luminaire_keeper#w11643) · within “Its core glowed hungrily behind knotted metal”
+- L73 “metal vines” (light_resonance_and_the_function/luminaire_keeper#w6899occ3) · within “metal vines uncoiling like awakened serpents”
+- L73 “chains” (light_resonance_and_the_function/luminaire_keeper#w427)
+- L73 “sparks” (light_resonance_and_the_function/luminaire_keeper#w7640occ2)
+- L76 “the water” (light_resonance_and_the_function/luminaire_keeper#w20occ172) · within “Beneath the water”
+- L76 “raw power” (light_resonance_and_the_function/luminaire_keeper#w202occ4)
+- L78 “Chroniton droplets” (light_resonance_and_the_function/luminaire_keeper#w11004occ4) · within “Chroniton droplets rained down”
+- L78 “light” (light_resonance_and_the_function/luminaire_keeper#w1136occ15) · within “churning light”
+- L78 “flesh” (light_resonance_and_the_function/luminaire_keeper#w790occ3) · within “bone where flesh should be”
+- L78 “bone” (light_resonance_and_the_function/luminaire_keeper#w1282occ6) · within “bone where flesh should be”
+- L80 “Azure light” (light_resonance_and_the_function/luminaire_keeper#w12530occ5) · within “Azure light flared from his gauntlet”
+- L80 “the Luminaire’s light” (light_resonance_and_the_function/luminaire_keeper#w20occ181) · within “the Luminaire’s light dimmed to ember-red”
+- L80 “ember-red” (light_resonance_and_the_function/luminaire_keeper#w5575) · within “the Luminaire’s light dimmed to ember-red”
+- L88 “obsidian glass fused by his own power” (light_resonance_and_the_function/luminaire_keeper#w4603occ8) · contains “obsidian glass” (structure, terrain)
+- L94 “Sand” (light_resonance_and_the_function/luminaire_keeper#w2218) · within “Sand fused into obsidian beneath them”
+- L98 “Half-metal, half-flesh” (light_resonance_and_the_function/luminaire_keeper#w10310) · also structure
+- L102 “the fused sand” (light_resonance_and_the_function/luminaire_keeper#w20occ216)
+- L104 “the regolith” (light_resonance_and_the_function/luminaire_keeper#w20occ221) · within “A roar unheard in vacuum shook the regolith beneath Geralt’s boots”
+- L110 “anti-light scales” (light_resonance_and_the_function/luminaire_keeper#w11760) · within “Starlit scars marred its anti-light scales”
+- L112 “swirling dust” (light_resonance_and_the_function/luminaire_keeper#w6856)
+- L114 “dragonmail” (light_resonance_and_the_function/luminaire_keeper#w8801occ6)
+- L126 “corrupted crystal” (light_resonance_and_the_function/luminaire_keeper#w4792occ4) · within “pulsing heart of corrupted crystal”
+- L126 “the sand” (light_resonance_and_the_function/luminaire_keeper#w20occ244)
+
+## Appearance
+
+- L4 “warping the horizon into a wavering mirage” (light_resonance_and_the_function/luminaire_keeper#w10945)
+- L4 “Heat shimmered off the dunes like liquid gold” (light_resonance_and_the_function/luminaire_keeper#w5150)
+- L6 “clouds of glittering, crimson-stained dust” (light_resonance_and_the_function/luminaire_keeper#w1144)
+- L6 “Fountains of superheated sand geysered skyward” (light_resonance_and_the_function/luminaire_keeper#w12770) · contains “superheated sand” (appearance); “sand” (terrain, surroundings)
+- L6 “grotesque masks of reptilian fury” (light_resonance_and_the_function/luminaire_keeper#w4528)
+- L6 “three monstrous silhouettes” (light_resonance_and_the_function/luminaire_keeper#w696) · contains “monstrous silhouettes” (appearance)
+- L8 “dunes” (light_resonance_and_the_function/luminaire_keeper#w2229occ2) · within “across the dunes”
+- L8 “crystalline arcs” (light_resonance_and_the_function/luminaire_keeper#w36)
+- L16 “cracked crusts” (light_resonance_and_the_function/luminaire_keeper#w2010occ2) · also terrain
+- L16 “blinding white salt flats” (light_resonance_and_the_function/luminaire_keeper#w4848occ2) · also light_atmosphere
+- L20 “scarred monument” (light_resonance_and_the_function/luminaire_keeper#w4618occ2)
+- L24 “obsidian base” (light_resonance_and_the_function/luminaire_keeper#w4603occ3) · within “Spire’s obsidian base”
+- L24 “Bioluminescent spores” (light_resonance_and_the_function/luminaire_keeper#w7375) · within “Bioluminescent spores dotted their carapaces, pulsing sickly violet”
+- L24 “chitin” (light_resonance_and_the_function/luminaire_keeper#w12859)
+- L24 “pale, segmented horrors” (light_resonance_and_the_function/luminaire_keeper#w4951occ2)
+- L26 “obsidian needle” (light_resonance_and_the_function/luminaire_keeper#w4603occ4) · within “Azure light coiled around the obsidian needle”
+- L32 “Condensation wept from fused basalt walls” (light_resonance_and_the_function/luminaire_keeper#w12900) · contains “fused basalt walls” (material)
+- L38 “spider-limbed” (light_resonance_and_the_function/luminaire_keeper#w630) · within “spider-limbed and thin as paper”
+- L38 “thin as paper” (light_resonance_and_the_function/luminaire_keeper#w955) · within “spider-limbed and thin as paper”
+- L38 “stalactites hung like shattered chandeliers” (light_resonance_and_the_function/luminaire_keeper#w12914) · also structure · contains “stalactites” (structure)
+- L38 “Translucent shapes clung there” (light_resonance_and_the_function/luminaire_keeper#w12919) · contains “Translucent shapes” (material, appearance)
+- L63 “Stalactites” (light_resonance_and_the_function/luminaire_keeper#w12974) · within “Stalactites hung like shattered chandeliers”
+- L63 “spider-limbed” (light_resonance_and_the_function/luminaire_keeper#w630occ2) · within “spider-limbed and paper-thin”
+- L63 “paper-thin” (light_resonance_and_the_function/luminaire_keeper#w12922occ2) · within “spider-limbed and paper-thin”
+- L63 “blind choral fauna” (light_resonance_and_the_function/luminaire_keeper#w7187occ2)
+- L65 “fossilized roots” (light_resonance_and_the_function/luminaire_keeper#w4482occ2) · within “Basalt yielded to fossilized roots”
+- L73 “opaque teal liquid” (light_resonance_and_the_function/luminaire_keeper#w12977) · within “half-submerged in opaque teal liquid”
+- L73 “luminous pool” (light_resonance_and_the_function/luminaire_keeper#w4545) · within “dragging him toward the luminous pool”
+- L73 “knotted metal” (light_resonance_and_the_function/luminaire_keeper#w11643) · within “Its core glowed hungrily behind knotted metal”
+- L73 “shield” (light_resonance_and_the_function/luminaire_keeper#w3634occ7) · within “resonant shield”
+- L73 “metal vines” (light_resonance_and_the_function/luminaire_keeper#w6899occ3) · within “metal vines uncoiling like awakened serpents”
+- L73 “The Luminaire pulsed beneath the tangled roots” (light_resonance_and_the_function/luminaire_keeper#w10occ68) · contains “beneath the tangled roots” (spatial); “The Luminaire pulsed” (light_atmosphere); “tangled roots” (vegetation, terrain, appearance); “The Luminaire” (structure)
+- L73 “shock-lance” (light_resonance_and_the_function/luminaire_keeper#w482occ6)
+- L73 “hollow-eyed prisoner” (light_resonance_and_the_function/luminaire_keeper#w7604)
+- L76 “dragon wings” (light_resonance_and_the_function/luminaire_keeper#w9129occ8)
+- L78 “Chroniton droplets” (light_resonance_and_the_function/luminaire_keeper#w11004occ4) · within “Chroniton droplets rained down”
+- L78 “cavern walls” (light_resonance_and_the_function/luminaire_keeper#w7142occ3) · within “The cavern walls”
+- L78 “phosphorescent fluid” (light_resonance_and_the_function/luminaire_keeper#w11925) · also material
+- L78 “lance” (light_resonance_and_the_function/luminaire_keeper#w12600occ9)
+- L78 “bone where flesh should be” (light_resonance_and_the_function/luminaire_keeper#w1282occ6) · contains “flesh” (material); “bone” (appearance, material)
+- L78 “shieldless” (light_resonance_and_the_function/luminaire_keeper#w12966occ2)
+- L78 “molten stars” (light_resonance_and_the_function/luminaire_keeper#w1681)
+- L78 “resonance” (light_resonance_and_the_function/luminaire_keeper#w496occ13) · also material
+- L80 “black” (light_resonance_and_the_function/luminaire_keeper#w2923occ2) · within “The pool churned black”
+- L80 “pool” (light_resonance_and_the_function/luminaire_keeper#w562occ2) · within “the pool”
+- L80 “root-mass” (light_resonance_and_the_function/luminaire_keeper#w2648occ2) · within “root-mass choking it”
+- L80 “Azure light” (light_resonance_and_the_function/luminaire_keeper#w12530occ5) · within “Azure light flared from his gauntlet”
+- L80 “ember-red” (light_resonance_and_the_function/luminaire_keeper#w5575) · within “the Luminaire’s light dimmed to ember-red”
+- L80 “storm” (light_resonance_and_the_function/luminaire_keeper#w4716occ9) · within “For a heartbeat, the storm stilled”
+- L80 “Reflections” (light_resonance_and_the_function/luminaire_keeper#w12983)
+- L80 “clawed hand” (light_resonance_and_the_function/luminaire_keeper#w7172occ2)
+- L82 “Droplets” (light_resonance_and_the_function/luminaire_keeper#w12988) · within “Droplets fell like molten lead, searing water into toxic steam”
+- L82 “water” (light_resonance_and_the_function/luminaire_keeper#w571occ20) · within “Droplets fell like molten lead, searing water into toxic steam”
+- L82 “overlapping arcs” (light_resonance_and_the_function/luminaire_keeper#w11480occ4)
+- L82 “lances” (light_resonance_and_the_function/luminaire_keeper#w12591)
+- L82 “rig” (light_resonance_and_the_function/luminaire_keeper#w12738occ11)
+- L82 “cavern” (light_resonance_and_the_function/luminaire_keeper#w7142occ4)
+- L96 “The sigil ignited” (light_resonance_and_the_function/luminaire_keeper#w10occ95)
+- L96 “scarred, crimson” (light_resonance_and_the_function/luminaire_keeper#w4618occ6)
+- L98 “cracked, weeping violet corruption” (light_resonance_and_the_function/luminaire_keeper#w2010occ5)
+- L102 “shimmered” (light_resonance_and_the_function/luminaire_keeper#w3284occ7)
+- L106 “corrosive yellows” (light_resonance_and_the_function/luminaire_keeper#w4973) · within “corrosive yellows pulsing with distant detonations”
+- L106 “neon auroras” (light_resonance_and_the_function/luminaire_keeper#w13079) · within “The entire sky ignited in neon auroras”
+- L106 “Twisting black-and-silver ribbons” (light_resonance_and_the_function/luminaire_keeper#w13061)
+- L106 “glowing gravesites” (light_resonance_and_the_function/luminaire_keeper#w1837occ2)
+- L108 “crystalline jaws” (light_resonance_and_the_function/luminaire_keeper#w36occ7)
+- L108 “obsidian glass” (light_resonance_and_the_function/luminaire_keeper#w4603occ10)
+- L108 “Violet corruption” (light_resonance_and_the_function/luminaire_keeper#w7220occ2)
+- L110 “anti-light scales” (light_resonance_and_the_function/luminaire_keeper#w11760) · within “Starlit scars marred its anti-light scales”
+- L110 “Starlit scars” (light_resonance_and_the_function/luminaire_keeper#w13092) · within “Starlit scars marred its anti-light scales”
+- L110 “serpentine shadow” (light_resonance_and_the_function/luminaire_keeper#w5615)
+- L124 “a jagged tear weeping entropy” (light_resonance_and_the_function/luminaire_keeper#w27occ88)
+- L126 “pulsing heart of corrupted crystal” (light_resonance_and_the_function/luminaire_keeper#w2803occ5) · contains “corrupted crystal” (material)
+- L128 “Gleaming obsidian” (light_resonance_and_the_function/luminaire_keeper#w13131)
+
+## Shape and size
+
+- L10 “broad back” (light_resonance_and_the_function/luminaire_keeper#w12056)
+- L16 “calf-deep” (light_resonance_and_the_function/luminaire_keeper#w11298)
+- L24 “needle” (light_resonance_and_the_function/luminaire_keeper#w3481occ2)
+- L26 “Twice the size of the others” (light_resonance_and_the_function/luminaire_keeper#w7996)
+- L38 “cathedral-sized dome” (light_resonance_and_the_function/luminaire_keeper#w2733)
+- L38 “spider-limbed and thin as paper” (light_resonance_and_the_function/luminaire_keeper#w630) · also appearance · contains “spider-limbed” (structure, appearance); “thin as paper” (appearance, shape_size)
+- L61 “jagged, shifting silhouettes” (light_resonance_and_the_function/luminaire_keeper#w11110occ2) · also appearance
+- L63 “vault” (light_resonance_and_the_function/luminaire_keeper#w12590)
+- L63 “a cavern dome” (light_resonance_and_the_function/luminaire_keeper#w27occ46) · contains “cavern dome” (structure, shape_size)
+- L63 “spider-limbed and paper-thin” (light_resonance_and_the_function/luminaire_keeper#w630occ2) · contains “spider-limbed” (appearance); “paper-thin” (appearance)
+- L65 “massive, petrified veins” (light_resonance_and_the_function/luminaire_keeper#w420occ2) · also vegetation
+- L73 “knotted metal” (light_resonance_and_the_function/luminaire_keeper#w11643) · within “Its core glowed hungrily behind knotted metal”
+- L80 “choking it” (light_resonance_and_the_function/luminaire_keeper#w8044) · within “root-mass choking it”
+- L94 “forming a vast sigil” (light_resonance_and_the_function/luminaire_keeper#w120occ2)
+- L96 “Mars loomed” (light_resonance_and_the_function/luminaire_keeper#w13002occ4)
+- L110 “longer than Vaelros’ wingspan” (light_resonance_and_the_function/luminaire_keeper#w1216occ2)
+
+## Stated spatial phrases
+
+- L8 “across the dunes” (light_resonance_and_the_function/luminaire_keeper#w84) · contains “dunes” (appearance)
+- L10 “at the base of its skull” (light_resonance_and_the_function/luminaire_keeper#w220occ2)
+- L12 “beyond the shield perimeter” (light_resonance_and_the_function/luminaire_keeper#w378)
+- L16 “treacherous basin” (light_resonance_and_the_function/luminaire_keeper#w11442) · also surroundings
+- L16 “low mound” (light_resonance_and_the_function/luminaire_keeper#w1365occ5) · also surroundings
+- L32 “downward step” (light_resonance_and_the_function/luminaire_keeper#w1004occ2) · within “Each downward step”
+- L32 “Below” (light_resonance_and_the_function/luminaire_keeper#w2843) · within “Below, the shaft breathed—a subsonic groan”
+- L38 “down stalactites” (light_resonance_and_the_function/luminaire_keeper#w402occ3)
+- L65 “far above” (light_resonance_and_the_function/luminaire_keeper#w2165occ3) · within “swamp far above”
+- L69 “deeper into liquid light” (light_resonance_and_the_function/luminaire_keeper#w847occ9) · within “Each step sank deeper into liquid light”
+- L73 “ceiling” (light_resonance_and_the_function/luminaire_keeper#w4928occ3) · within “Chroniton crystals embedded in the ceiling”
+- L73 “behind knotted metal” (light_resonance_and_the_function/luminaire_keeper#w2506occ6) · within “Its core glowed hungrily behind knotted metal”
+- L73 “beneath the tangled roots” (light_resonance_and_the_function/luminaire_keeper#w341occ8) · within “The Luminaire pulsed beneath the tangled roots”
+- L86 “Above the dunes” (light_resonance_and_the_function/luminaire_keeper#w8001occ4) · also surroundings
+- L104 “beneath Geralt’s boots” (light_resonance_and_the_function/luminaire_keeper#w341occ11) · within “A roar unheard in vacuum shook the regolith beneath Geralt’s boots”
+- L126 “deep within the spire’s base” (light_resonance_and_the_function/luminaire_keeper#w494occ9)
+- L128 “Above” (light_resonance_and_the_function/luminaire_keeper#w8001occ8)

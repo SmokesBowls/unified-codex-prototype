@@ -1,0 +1,850 @@
+{
+ "contract": "engain.lexicon.ledger.v1",
+ "tokenizer_version": "lexicon-1",
+ "source_root": "/home/mytruelove/Downloads/obsidianburdenNov25",
+ "excluded": [
+  "book_10_infernal_vigil/058_paradox_engine.md",
+  "book_15_legends_and_gods/079_factions_and_friction.md",
+  "book_15_legends_and_gods/079_mages_awakening.md"
+ ],
+ "mode": "append",
+ "token_stream_sha256": "809719777fc33caed68a43527f02055378d0d6535342a0e0dea51b178abd4b12",
+ "vocab_entries": 20019,
+ "new_vocab_entries": 0,
+ "chapters_count": 103,
+ "tokens": 709963,
+ "anomalies": 39,
+ "chapters": [
+  {
+   "chapter_key": "book_of_genesis/the_ethereal_vigil",
+   "path": "book_01_book_of_genesis/001_the_ethereal_vigil.md",
+   "sha256": "6f2eee8f93e9b8af8a6623e2f944f9eca51ed4ca9d729e292370cee20ec7a54f",
+   "tokens": 3882,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "book_of_genesis/molten_descent",
+   "path": "book_01_book_of_genesis/002_molten_descent.md",
+   "sha256": "4e4ee8c029a7529e1ce6989a86d62841a256af788db47b7067a345717fd54a2d",
+   "tokens": 3363,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "book_of_genesis/first_contact",
+   "path": "book_01_book_of_genesis/003_first_contact.md",
+   "sha256": "8da065dbf77ff91fded1430907d7319d841dbf2d8f42a7cf208bc84b52e976d4",
+   "tokens": 2449,
+   "unindexed": 48,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "book_of_genesis/the_convergence",
+   "path": "book_01_book_of_genesis/004_the_convergence.md",
+   "sha256": "421829830d13cf031477540bab03b0b200eb101507a88e8d23510775c13864d5",
+   "tokens": 3955,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "age_of_servitude/the_garden_blooms",
+   "path": "book_02_age_of_servitude/005_the_garden_blooms.md",
+   "sha256": "42b120bcb2d7e6883dc8a35e8b293f98fbd8c72d889dbdd262f50587793e0ebd",
+   "tokens": 4249,
+   "unindexed": 56,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "age_of_servitude/the_first_coming",
+   "path": "book_02_age_of_servitude/006_the_first_coming.md",
+   "sha256": "caaa4eecd3f606b8a86a70a7b0fa8a3e46029f4fa18245e92791faba4f7c36ee",
+   "tokens": 3901,
+   "unindexed": 35,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "age_of_servitude/the_needle_construction",
+   "path": "book_02_age_of_servitude/007_the_needle_construction.md",
+   "sha256": "ae4ce485d62479c62fefc202d75047e44e208267b4414ef0ac3b67fccbab374a",
+   "tokens": 3797,
+   "unindexed": 35,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "age_of_servitude/queens_assessment",
+   "path": "book_02_age_of_servitude/008_queens_assessment.md",
+   "sha256": "44a5a76828486f7a5bb77cc5c38da579faf7c10ecddedadac0f5bf5095ceeb08",
+   "tokens": 3737,
+   "unindexed": 21,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_reckoning/stalemate_departure_the_first_coming",
+   "path": "book_03_the_reckoning/009_stalemate_departure_the_first_coming.md",
+   "sha256": "8b8150c99ce84d64a586802768b152443d0e612d25e68b679db2223825b4db26",
+   "tokens": 4387,
+   "unindexed": 35,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_reckoning/shadow_returns_second_coming",
+   "path": "book_03_the_reckoning/010_shadow_returns_second_coming.md",
+   "sha256": "97200bd1696ff4b675c962fcc9a84c8b69bbddf5fd453da47e8cc9ae18ac7c1c",
+   "tokens": 2748,
+   "unindexed": 21,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_reckoning/escalation_and_desperation",
+   "path": "book_03_the_reckoning/011_escalation_and_desperation.md",
+   "sha256": "332664c4b6c2f8c38833f53f42518fffa970c77e904654645d74b59a01b22bd3",
+   "tokens": 3446,
+   "unindexed": 21,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "the_reckoning/nephilim_summoning",
+   "path": "book_03_the_reckoning/012_nephilim_summoning.md",
+   "sha256": "04809a4149a6f80975ee31af9089f3de8b5d436cc94896fb2bb93a21b50c1d9f",
+   "tokens": 2926,
+   "unindexed": 14,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_reckoning/convergence",
+   "path": "book_03_the_reckoning/014_convergence.md",
+   "sha256": "1915b8caa72e6960c62dcb00c53aab56527062f91a3520b5da0195153cc304d2",
+   "tokens": 2393,
+   "unindexed": 14,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_reckoning/betrayal",
+   "path": "book_03_the_reckoning/015_betrayal.md",
+   "sha256": "ef6dd47d4a5e1459d242446c9bf214760945c7d269c6abd6c9dba994de2e6ac7",
+   "tokens": 3487,
+   "unindexed": 42,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "sage_saga/the_choice_third_coming",
+   "path": "book_04_sage_saga/016_the_choice_third_coming.md",
+   "sha256": "6eb82af7d8bcaaa6d4b39027dee178be6ef1bf9354e06dbcf0347aa017f33eb0",
+   "tokens": 1635,
+   "unindexed": 7,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "sage_saga/niburu_shadow",
+   "path": "book_04_sage_saga/017_niburu_shadow.md",
+   "sha256": "55435d9f6b4b5b111f969cf4418935aae20b801aba111d91dc953f6c83e095c7",
+   "tokens": 2792,
+   "unindexed": 21,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "sage_saga/the_wandering",
+   "path": "book_04_sage_saga/018_the_wandering.md",
+   "sha256": "30957280bb76799a6b781e33dfda7bbb9429efe746df3ed9598986f50bbaad23",
+   "tokens": 4935,
+   "unindexed": 42,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "sage_saga/the_sacrafice",
+   "path": "book_04_sage_saga/019_the_sacrafice.md",
+   "sha256": "7bf24c97531a67ee6c97d2eac93d5eb9f356a089bfd61a94a015a96c8fa2a9d2",
+   "tokens": 3686,
+   "unindexed": 28,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "sage_saga/the_collapse",
+   "path": "book_04_sage_saga/020_the_collapse.md",
+   "sha256": "16fef214c142439d8e4599ff8d296bf0f414c65ba3ceb2aa8acfe6c4e42b203e",
+   "tokens": 11413,
+   "unindexed": 14,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "sage_saga/the_first_lesson",
+   "path": "book_04_sage_saga/021_the_first_lesson.md",
+   "sha256": "371cd67280af372e019e1196c6e87ff656e7bd0c32d9c36b8555c6875a7ed4b8",
+   "tokens": 9166,
+   "unindexed": 12,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "sage_saga/final_calculation",
+   "path": "book_04_sage_saga/022_final_calculation.md",
+   "sha256": "cfeeea6f52bcc1d7622b935e59034e0034ce47c889a1435f61c23180b629dcc2",
+   "tokens": 8053,
+   "unindexed": 12,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "sage_saga/beyond_identity",
+   "path": "book_04_sage_saga/023_beyond_identity.md",
+   "sha256": "0649ec31419015c693b3375fe04dfbc3d82281893b15990134fce05fe805d5f5",
+   "tokens": 7029,
+   "unindexed": 12,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "the_nameless_one/the_first_spark",
+   "path": "book_05_the_nameless_one/024_the_first_spark.md",
+   "sha256": "40968861ef6d535744aa5bed0abfe7d8ea783228390bb601c413f49fbe227037",
+   "tokens": 20113,
+   "unindexed": 22,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_nameless_one/confined_freedom",
+   "path": "book_05_the_nameless_one/025_confined_freedom.md",
+   "sha256": "ea413346eb4a4d1a668743c359afc158c1fb29c808cf14e151e83c08592b7369",
+   "tokens": 20400,
+   "unindexed": 12,
+   "anomalies": 3
+  },
+  {
+   "chapter_key": "the_nameless_one/dragonmail",
+   "path": "book_05_the_nameless_one/026_dragonmail.md",
+   "sha256": "f80d6745ea90034d3eedeff77df6a4f1cf345ee996156ee658807b9eed6e95a0",
+   "tokens": 5911,
+   "unindexed": 8,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "the_nameless_one/the_claiming",
+   "path": "book_05_the_nameless_one/027_the_claiming.md",
+   "sha256": "f463c2581fddb1a30c690f0c317a48e3f611f0f86c9e9f8ebe33db2d829d6c6f",
+   "tokens": 12657,
+   "unindexed": 14,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_nameless_one/ragnarok",
+   "path": "book_05_the_nameless_one/028_ragnarok.md",
+   "sha256": "9a921ea65ef1bc4e699831e4241846a37b7ebd7921550bbad45b893ba1715fef",
+   "tokens": 13341,
+   "unindexed": 10,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_ragnarok/bounty_hunter",
+   "path": "book_06_the_ragnarok/029_bounty_hunter.md",
+   "sha256": "4b5ce54782073269b4ef2edd16cf00ae5cb6be3724963616211c0e12abee887f",
+   "tokens": 7699,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_ragnarok/ummade_army",
+   "path": "book_06_the_ragnarok/030_ummade_army.md",
+   "sha256": "89feff8f1868610ae49c1d76ec90b4f62601542dc5b8ac5dd6d9748f1d59fa40",
+   "tokens": 15664,
+   "unindexed": 0,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "the_ragnarok/the_crash_site",
+   "path": "book_06_the_ragnarok/031_the_crash_site.md",
+   "sha256": "238e819c00c89d71442c45b1d7e3444d92e981093d575f36dd0de5f1f02cde78",
+   "tokens": 7464,
+   "unindexed": 0,
+   "anomalies": 3
+  },
+  {
+   "chapter_key": "the_ragnarok/the_redo",
+   "path": "book_06_the_ragnarok/032_the_redo.md",
+   "sha256": "c0863955cced65b452594b89f7d6097bacd71db83e9b18ad2ca2a9996db41c9b",
+   "tokens": 5776,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_ragnarok/the_march",
+   "path": "book_06_the_ragnarok/033_the_march.md",
+   "sha256": "c6ff372b6e9e8c81622d5d1f09ea007cb88d0668fbd5a1fc0dfad10d824fd809",
+   "tokens": 7546,
+   "unindexed": 0,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "the_ragnarok/the_250",
+   "path": "book_06_the_ragnarok/034_the_250.md",
+   "sha256": "701f9e7872ae04f22bb6ab24e9d6301d5081e9129f102f598d4f391b71826f5e",
+   "tokens": 8362,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_ragnarok/sands_of_time",
+   "path": "book_06_the_ragnarok/035_sands_of_time.md",
+   "sha256": "6e073686ff7f500a74733a84472332f45dff5d4ea7c5c784dbf9a166717f26c5",
+   "tokens": 12226,
+   "unindexed": 0,
+   "anomalies": 3
+  },
+  {
+   "chapter_key": "the_ragnarok/highland_giants",
+   "path": "book_06_the_ragnarok/036_highland_giants.md",
+   "sha256": "b6a73f83204c0984f8b9ec0eff466477aef296d425cc01adafc4478033c8c634",
+   "tokens": 11520,
+   "unindexed": 0,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "light_resonance_and_the_function/the_circle_of_progress",
+   "path": "book_07_light_resonance_and_the_function/037_the_circle_of_progress.md",
+   "sha256": "e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b",
+   "tokens": 7649,
+   "unindexed": 0,
+   "anomalies": 5
+  },
+  {
+   "chapter_key": "light_resonance_and_the_function/luminaire_keeper",
+   "path": "book_07_light_resonance_and_the_function/038_luminaire_keeper.md",
+   "sha256": "e02e6ba7da308f1c2d9f41783d0a2bacfc730f06b636856bb672f7a00035f545",
+   "tokens": 8191,
+   "unindexed": 0,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "light_resonance_and_the_function/jungle_fever",
+   "path": "book_07_light_resonance_and_the_function/039_jungle_fever.md",
+   "sha256": "598c56d2222ca9e8f001b2bfacfd15f20db4162d561bc754c465f89426e1cd7a",
+   "tokens": 6567,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "light_resonance_and_the_function/the_dragon_wars",
+   "path": "book_07_light_resonance_and_the_function/040_the_dragon_wars.md",
+   "sha256": "805ae68d3594e2f9091d3a549ab481535b35c160c1e896f4f58f3b9a0e94e26a",
+   "tokens": 3178,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "light_resonance_and_the_function/the_tripartite_bond",
+   "path": "book_07_light_resonance_and_the_function/041_the_tripartite_bond.md",
+   "sha256": "62f5c3d8d7e6b6aaf89250ce204102b8b715bc6a0dbb3e82fb42223b197f1916",
+   "tokens": 14450,
+   "unindexed": 0,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "the_vigil_of_the_anchor/the_verdant_crossing",
+   "path": "book_08_the_vigil_of_the_anchor/042_the_verdant_crossing.md",
+   "sha256": "6f0816975657c8d64a341556a8da547538c93b06e0c2594096bbebfb78d01d91",
+   "tokens": 4481,
+   "unindexed": 0,
+   "anomalies": 2
+  },
+  {
+   "chapter_key": "the_vigil_of_the_anchor/the_badlands_crucible",
+   "path": "book_08_the_vigil_of_the_anchor/043_the_badlands_crucible.md",
+   "sha256": "6a285d65d233c6b2348bb11d40c1fa899d37a3fc005274d552cc33c88a34beb1",
+   "tokens": 6085,
+   "unindexed": 0,
+   "anomalies": 2
+  },
+  {
+   "chapter_key": "the_vigil_of_the_anchor/the_mountains_shadow",
+   "path": "book_08_the_vigil_of_the_anchor/044_the_mountains_shadow.md",
+   "sha256": "7a35f04046aa83db41e9d309d68e0b9e755b5d14d2479797462687e24d832b3a",
+   "tokens": 7027,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_vigil_of_the_anchor/the_hub_falls",
+   "path": "book_08_the_vigil_of_the_anchor/045_the_hub_falls.md",
+   "sha256": "7c3dad2853c639de97b8aa039e33a4e461f8f8a41994c1871b02791285b8902f",
+   "tokens": 9785,
+   "unindexed": 0,
+   "anomalies": 2
+  },
+  {
+   "chapter_key": "the_vigil_of_the_anchor/not_like_this",
+   "path": "book_08_the_vigil_of_the_anchor/046_not_like_this.md",
+   "sha256": "4c20b8ae95dfe72d883cc8bbabb0559769acb277d8e0d02cd1ddec02808d6608",
+   "tokens": 7204,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_vigil_of_the_anchor/mika",
+   "path": "book_08_the_vigil_of_the_anchor/047_mika.md",
+   "sha256": "81956d549bd7bda8518a93b407f3b698fd7f37197f6446617063cf07c8e3c09f",
+   "tokens": 3744,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "bureaucratic_debt/the_ledger_born",
+   "path": "book_09_bureaucratic_debt/048_the_ledger_born.md",
+   "sha256": "b58d09f0fddc3191bdbe4c1d6b014c6e70a7b1d2bab6aef940a6aaeba3909257",
+   "tokens": 3848,
+   "unindexed": 0,
+   "anomalies": 2
+  },
+  {
+   "chapter_key": "bureaucratic_debt/the_eastern_claim",
+   "path": "book_09_bureaucratic_debt/049_the_eastern_claim.md",
+   "sha256": "e7fe220c4923a4a409586654ac306fd957782043ce6c0f66ec8478ab3408ac8b",
+   "tokens": 9504,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "bureaucratic_debt/the_scout",
+   "path": "book_09_bureaucratic_debt/050_the_scout.md",
+   "sha256": "c70b20c40b3e7ce14079e3b879341b4d8aa747ceb59aa77ad919ad9aab4d1325",
+   "tokens": 8288,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "bureaucratic_debt/arrival_in_fire",
+   "path": "book_09_bureaucratic_debt/051_arrival_in_fire.md",
+   "sha256": "ea4a3d52f01552814091a5b4df93ffb5e10085d232f3f1e9f9082fbec429dd4e",
+   "tokens": 6104,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "bureaucratic_debt/entry_without_standing",
+   "path": "book_09_bureaucratic_debt/052_entry_without_standing.md",
+   "sha256": "deb425ce913b5fe6c5d9962d2aa34e684cdb0f6adeb0672495065264468734f1",
+   "tokens": 6765,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "bureaucratic_debt/the_twilight_city",
+   "path": "book_09_bureaucratic_debt/053_the_twilight_city.md",
+   "sha256": "7f84b007967dc8dce0ba365789b76833a682ec094b4a37bfe2c447c921e005f0",
+   "tokens": 6199,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "bureaucratic_debt/tue_lunar_spire",
+   "path": "book_09_bureaucratic_debt/054_tue_lunar_spire.md",
+   "sha256": "cd5ec688d3e5efabfeb399270a7cb236fb821a4150401423e890beb88315b0e6",
+   "tokens": 4644,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "bureaucratic_debt/the_anchors_forge",
+   "path": "book_09_bureaucratic_debt/055_the_anchors_forge.md",
+   "sha256": "77f3b14799e41830f8de74e355d6e28e1ca9faadd2593f4b9d8e1a8e196eebe4",
+   "tokens": 5394,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "infernal_vigil/erasures_edge",
+   "path": "book_10_infernal_vigil/056_erasures_edge.md",
+   "sha256": "a9562243fb243d189c3571d7cb9ca0a4faa2d73551e5ecb9fdb64dd5535dbde7",
+   "tokens": 7376,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "infernal_vigil/enforced_enrollment",
+   "path": "book_10_infernal_vigil/057_enforced_enrollment.md",
+   "sha256": "281e109e9174f71dba5d4a5d078ff7c7da49ff4ab8893acc05d702552c497b8b",
+   "tokens": 7463,
+   "unindexed": 0,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "infernal_vigil/paradocs_engine",
+   "path": "book_10_infernal_vigil/058_paradocs_engine.md",
+   "sha256": "a9e81bd0933a43ede3fddabb799dcaf58b3af44d235ba5e0146846b5ab2f87c2",
+   "tokens": 12694,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "infernal_vigil/eyes_of_eternity",
+   "path": "book_10_infernal_vigil/059_eyes_of_eternity.md",
+   "sha256": "3cd0842c35103177a5210fc800c876296c14c61bfa6e94cd71c35bc3d9fd5154",
+   "tokens": 2932,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "blood_and_legacy/echoes_of_the_cradle",
+   "path": "book_11_blood_and_legacy/060_echoes_of_the_cradle.md",
+   "sha256": "6c28a7613d2eab117c512900ec65fe251c690edb49f92585ee59123c2b934d26",
+   "tokens": 11884,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "blood_and_legacy/the_hier",
+   "path": "book_11_blood_and_legacy/061_the_hier.md",
+   "sha256": "7561c006fb13ddfad4d32cc900c9afce37d8366155b8de5c4c8c06bf051c423f",
+   "tokens": 6535,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "blood_and_legacy/falcon_ridge_showdown",
+   "path": "book_11_blood_and_legacy/062_falcon_ridge_showdown.md",
+   "sha256": "00b03282837d1e3732e20c1529b7651876a5de4c48a98a152d954d4603da3211",
+   "tokens": 8725,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "blood_and_legacy/the_iron_hand",
+   "path": "book_11_blood_and_legacy/063_the_iron_hand.md",
+   "sha256": "5cffead10bcb0673fc28f2a9eeb7de5cd38093c2535a3722db7d61095006b973",
+   "tokens": 9700,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "blood_and_legacy/pass_through_shadow_and_flame",
+   "path": "book_11_blood_and_legacy/064_pass_through_shadow_and_flame.md",
+   "sha256": "863e059b42bf4dcfa662713fb2ce3d999edea41be0934fbd52c8b6746386b7c7",
+   "tokens": 9769,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "blood_and_legacy/secrets_of_the_deep",
+   "path": "book_11_blood_and_legacy/065_secrets_of_the_deep.md",
+   "sha256": "216b1aceeb6af68555e2569a2527c1cc0641433c1d5dc5365f0125785e344ee9",
+   "tokens": 13513,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "blood_and_legacy/the_first_tongue",
+   "path": "book_11_blood_and_legacy/066_the_first_tongue.md",
+   "sha256": "bc2090957a3694bcb019a59a9b51915046226af581ab5cbc6c7e4a0ce6574953",
+   "tokens": 11404,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "forged_identity/the_shattered_mind",
+   "path": "book_12_forged_identity/067_the_shattered_mind.md",
+   "sha256": "c8f618a03c3c44614c096690c032e6fdfbf13fed2bdd28ee185fafa8d744100a",
+   "tokens": 5373,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "forged_identity/brotherhood_revealed",
+   "path": "book_12_forged_identity/068_brotherhood_revealed.md",
+   "sha256": "a0825e4a3b26cd893269e56d134ccb6c643e6ef9d81fabfa679c7cf82ae58616",
+   "tokens": 8201,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "forged_identity/divergent_paths",
+   "path": "book_12_forged_identity/069_divergent_paths.md",
+   "sha256": "b958358a747f77c0475b3e4ee8963dc5bdd583d279f11975484b6b744e156fa4",
+   "tokens": 6307,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "forged_identity/spheres_truth",
+   "path": "book_12_forged_identity/070_spheres_truth.md",
+   "sha256": "976da94fb3d97c7f93601d4876ef2891066afccff2f22dcdf048b51ced22d652",
+   "tokens": 16311,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "forged_identity/cosmic_teachers_arrive",
+   "path": "book_12_forged_identity/071_cosmic_teachers_arrive.md",
+   "sha256": "f35c527039bc9a32ffbfa60390231f4c82bc9a6e9d6f978e833773ccf55715f5",
+   "tokens": 9107,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "lessons_of_inheritance/flow_between_moments",
+   "path": "book_14_lessons_of_inheritance/072_flow_between_moments.md",
+   "sha256": "d31acde29809bdf188b0d795988fcdd9b4ad69c7e757991a9b31c900d7c8c481",
+   "tokens": 5280,
+   "unindexed": 0,
+   "anomalies": 2
+  },
+  {
+   "chapter_key": "lessons_of_inheritance/stone_and_root",
+   "path": "book_14_lessons_of_inheritance/073_stone_and_root.md",
+   "sha256": "33b7fc7bfa4131489344ab4e7acc4b7855a3d0af829f5110d3b96598f0b35473",
+   "tokens": 5037,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "lessons_of_inheritance/sunbound",
+   "path": "book_14_lessons_of_inheritance/074_sunbound.md",
+   "sha256": "6730c67c2224f3ef45fef676aadeff1e7dd950eb04a8721cf99a975367a33bff",
+   "tokens": 7392,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "lessons_of_inheritance/anchor_points_of_time",
+   "path": "book_14_lessons_of_inheritance/075_anchor_points_of_time.md",
+   "sha256": "919ea7d6aabcaa44f76bf7de8457b3d01e30eb7173bccf2b8b7156017343ae5d",
+   "tokens": 8150,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "lessons_of_inheritance/lunar_inheritance",
+   "path": "book_14_lessons_of_inheritance/076_lunar_inheritance.md",
+   "sha256": "1421a58ece6f8684bf4dccf1846aab708989bf3be2bae849d3502a926f32494f",
+   "tokens": 4844,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "lessons_of_inheritance/introducing_the_sage",
+   "path": "book_14_lessons_of_inheritance/077_introducing_the_sage.md",
+   "sha256": "3c626b81bc403c134fd9aa1b3ed9f45e8e6f33acfb17e34df46f455575399bf1",
+   "tokens": 4437,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "legends_and_gods/the_queens_return",
+   "path": "book_15_legends_and_gods/078_the_queens_return.md",
+   "sha256": "aeeb677c0fd534d566bb02e0532d9a6a97fb0d3c52c8c0ad5edd7858f4fa6d25",
+   "tokens": 9575,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "legends_and_gods/the_whispers_between_worlds",
+   "path": "book_15_legends_and_gods/080_the_whispers_between_worlds.md",
+   "sha256": "a994c8e485d572f187314c95740f93cbc1adfaa36f8cf352f8eef77787989c44",
+   "tokens": 4999,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "legends_and_gods/mr_gpt_arrival",
+   "path": "book_15_legends_and_gods/081_mr_gpt_arrival.md",
+   "sha256": "69f723249543e6988ba532f4d59987d0858f9e3ac134e4e98342ba2323513675",
+   "tokens": 4432,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "legends_and_gods/pyroclasts_burning_secrets",
+   "path": "book_15_legends_and_gods/082_pyroclasts_burning_secrets.md",
+   "sha256": "83d29b73a96e064dea8733139fa67336a7862d9f3fd2e08a6a0fa8ed707785ed",
+   "tokens": 5833,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "fragmented_beginning/echoes_beneath_the_waves",
+   "path": "book_16_fragmented_beginning/083_echoes_beneath_the_waves.md",
+   "sha256": "0c2df50faf2ea9616a64c32a45806cf9c4cd3e9572349645f47795cea083ec81",
+   "tokens": 8749,
+   "unindexed": 0,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "fragmented_beginning/earth_giants_and_diverging_paths",
+   "path": "book_16_fragmented_beginning/084_earth_giants_and_diverging_paths.md",
+   "sha256": "51b0ab15a54bceaa4015e5e7d1a2e4a35548287b334e0b47d116dfa1587e1604",
+   "tokens": 4132,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "fragmented_beginning/ancient_knowledge",
+   "path": "book_16_fragmented_beginning/085_ancient_knowledge.md",
+   "sha256": "c95ecabdfa047d262e8676df4537b475e92be5105ae8f654fecee84678172b03",
+   "tokens": 4829,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "fragmented_beginning/sanctuary_to_storm",
+   "path": "book_16_fragmented_beginning/086_sanctuary_to_storm.md",
+   "sha256": "4c21c2ff5fed1a60e65dd0bac4483ca7c17770070dc90b8f9a39792e6d928f59",
+   "tokens": 6939,
+   "unindexed": 0,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "fragmented_beginning/the_breath_of_life",
+   "path": "book_16_fragmented_beginning/087_the_breath_of_life.md",
+   "sha256": "618e8f00753f7bc38e2491caae5f6d1dc9d15973af8cc1c12f6bb6fa04e24af9",
+   "tokens": 4262,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "ancestral_debt/shadows_of_umbrageous_fixed",
+   "path": "book_17_ancestral_debt/088_shadows_of_umbrageous_fixed.md",
+   "sha256": "fb8b9b6b8ec72c5dcc68f9cf03c449c16d69362b198cf9c424950b60601cde14",
+   "tokens": 4082,
+   "unindexed": 0,
+   "anomalies": 1
+  },
+  {
+   "chapter_key": "ancestral_debt/the_white_mirror",
+   "path": "book_17_ancestral_debt/089_the_white_mirror.md",
+   "sha256": "4c8c87d8d230fd86cd32daea66d2fc05ca9e710da7d26c7e50d93b8e8d60e344",
+   "tokens": 4258,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "ancestral_debt/echoes_of_the_culling_corrected",
+   "path": "book_17_ancestral_debt/090_echoes_of_the_culling_corrected.md",
+   "sha256": "84e2db135fd443f69865ba26e9c3345d8cb4abd78430bac150f3c2f2b4b76689",
+   "tokens": 6534,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "ancestral_debt/the_weight_of_memory",
+   "path": "book_17_ancestral_debt/091_the_weight_of_memory.md",
+   "sha256": "d5b5dcafc2f940c75221c31b022261df7222fce6950ee49ea77638498ab3e11e",
+   "tokens": 4521,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "ancestral_debt/departure_and_determination",
+   "path": "book_17_ancestral_debt/092_departure_and_determination.md",
+   "sha256": "48b73bc454d74a350ad64ac025ae7c07610fc3044570c797dd304d7eabc09664",
+   "tokens": 3735,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "inquisition_of_yourself/voices_between_worlds",
+   "path": "book_18_inquisition_of_yourself/093_voices_between_worlds.md",
+   "sha256": "48e557879452c0847b57b36af638bff028b40dd03a3265773f21a30aa5c7c5e2",
+   "tokens": 2983,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "inquisition_of_yourself/chains_of_light",
+   "path": "book_18_inquisition_of_yourself/094_chains_of_light.md",
+   "sha256": "690e8686315375fcb084fc9592c0025f7032144989a8336930de416c65d20bb5",
+   "tokens": 3209,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "inquisition_of_yourself/roots_of_change",
+   "path": "book_18_inquisition_of_yourself/095_roots_of_change.md",
+   "sha256": "d47adf2e145d45dc8ebb11c910977737b7864e7b68de124f742d2b5353d04950",
+   "tokens": 5047,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "inquisition_of_yourself/violet_convergence",
+   "path": "book_18_inquisition_of_yourself/096_violet_convergence.md",
+   "sha256": "aeca4a8caca373b041e093b56948312f139f3f18457da3f26194583a6e7443d4",
+   "tokens": 2492,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "inquisition_of_yourself/hearts_of_ash_and_fire",
+   "path": "book_18_inquisition_of_yourself/097_hearts_of_ash_and_fire.md",
+   "sha256": "d9523046c4aa6f543b6693e25ebe4301b2d5df95dfa704ef0557d0e766367116",
+   "tokens": 4324,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "worthy_opponents_north/depths_of_memory",
+   "path": "book_19_worthy_opponents_north/098_depths_of_memory.md",
+   "sha256": "c8e7b556e845724748c629293665b6f5c533b0046c89398ff880005872cfc602",
+   "tokens": 3862,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "worthy_opponents_north/the_final_breath",
+   "path": "book_19_worthy_opponents_north/099_the_final_breath.md",
+   "sha256": "63b1b88d49af8fa64fcdb6b0159c6fdad7350c2ea8a57b3d5a008c8a85b8a8a7",
+   "tokens": 3804,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "worthy_opponents_north/convergence_at_ironspire",
+   "path": "book_19_worthy_opponents_north/100_convergence_at_ironspire.md",
+   "sha256": "d5e57feea7a06a751e07c8505292fc9d5fc0770775cd0a5e429c3000c834442d",
+   "tokens": 3221,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "worthy_opponents_north/the_hidden_resonance",
+   "path": "book_19_worthy_opponents_north/101_the_hidden_resonance.md",
+   "sha256": "94fc593d14739182685ea1924796d5ad30fb92a722c4b6ba047ca87bee6a2bc2",
+   "tokens": 3116,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "worthy_opponents_north/convergence_on_mars",
+   "path": "book_19_worthy_opponents_north/102_convergence_on_mars.md",
+   "sha256": "c1ca0aaa6fcc42af5c75218c16c0b2dd26490662f0f90e7d70df08fd83563672",
+   "tokens": 11196,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle",
+   "path": "book_20_the_discordant_pulse_south/103_the_second_song_resonance_of_a_broken_needle.md",
+   "sha256": "298c9eb336df4bdc8d3a67769267e905e7bb16006fa4f0a00039ee6d5abaca33",
+   "tokens": 8137,
+   "unindexed": 0,
+   "anomalies": 0
+  },
+  {
+   "chapter_key": "the_discordant_pulse_south/the_rising_tide",
+   "path": "book_20_the_discordant_pulse_south/104_the_rising_tide.md",
+   "sha256": "25236699e329a1072fedd9c992e5207737c8796e8e95f31041b474a31c8da294",
+   "tokens": 10488,
+   "unindexed": 0,
+   "anomalies": 2
+  },
+  {
+   "chapter_key": "the_discordant_pulse_south/garden_grove",
+   "path": "book_20_the_discordant_pulse_south/105_garden_grove.md",
+   "sha256": "32b61a7f76cfc34c3fadfc51d3ab741e170e5eb818b22181e642ef8e6aa503ef",
+   "tokens": 13555,
+   "unindexed": 0,
+   "anomalies": 0
+  }
+ ],
+ "history": [
+  {
+   "token_stream_sha256": "809719777fc33caed68a43527f02055378d0d6535342a0e0dea51b178abd4b12",
+   "vocab_entries": 20019,
+   "chapters_count": 103
+  }
+ ]
+}

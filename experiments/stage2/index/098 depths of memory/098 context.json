@@ -1,0 +1,4781 @@
+{
+ "chapter": "worthy_opponents_north/depths_of_memory",
+ "chapter_number": "098",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "d97b8e394c88",
+  "descriptions_sha": "746d3e68d342"
+ },
+ "source": {
+  "path": "book_19_worthy_opponents_north/098_depths_of_memory.md",
+  "sha256": "c8e7b556e845724748c629293665b6f5c533b0046c89398ff880005872cfc602"
+ },
+ "subjects": [
+  {
+   "key": "sunken reaches",
+   "variants": [
+    {
+     "surface": "the Sunken Reaches",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w19568",
+     "occs": [
+      "w19568",
+      "w19569"
+     ],
+     "line": 7,
+     "text": "Sunken Reaches",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w19568occ2",
+     "occs": [
+      "w19568occ2",
+      "w19569occ2"
+     ],
+     "line": 77,
+     "text": "Sunken Reaches",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w19568occ3",
+     "occs": [
+      "w19568occ3",
+      "w19569occ3"
+     ],
+     "line": 189,
+     "text": "Sunken Reaches",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ],
+    [
+     77,
+     77
+    ],
+    [
+     189,
+     189
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Sunken Reaches",
+     "status": "described",
+     "facts": 13
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7,
+    75,
+    77,
+    79,
+    189
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "a crack in the earth—a wound that had never healed",
+     "ref": "worthy_opponents_north/depths_of_memory#w27",
+     "place": "the Sunken Reaches",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "worn smooth by millennia of water drainage and careful foot traffic",
+     "ref": "worthy_opponents_north/depths_of_memory#w7185",
+     "place": "the Sunken Reaches",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "the Highland peaks",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ2",
+     "place": "the Sunken Reaches",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "the Ashlands' industrial complexes",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ3",
+     "place": "the Sunken Reaches",
+     "verdict": "no"
+    },
+    {
+     "line": 75,
+     "words": "vast and intimate",
+     "ref": "worthy_opponents_north/depths_of_memory#w2181",
+     "place": "the Sunken Reaches",
+     "verdict": "no"
+    },
+    {
+     "line": 75,
+     "words": "dimensions shifting based on the observer's position",
+     "ref": "worthy_opponents_north/depths_of_memory#w250",
+     "place": "the Sunken Reaches",
+     "verdict": "no"
+    },
+    {
+     "line": 75,
+     "words": "a throne carved from a single geode",
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ20",
+     "place": "the Sunken Reaches",
+     "verdict": "no"
+    },
+    {
+     "line": 75,
+     "words": "crystals growing inward",
+     "ref": "worthy_opponents_north/depths_of_memory#w6263",
+     "place": "the Sunken Reaches",
+     "verdict": "no"
+    },
+    {
+     "line": 77,
+     "words": "the Sunken Reaches",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ59",
+     "place": "the Sunken Reaches",
+     "verdict": "yes"
+    },
+    {
+     "line": 79,
+     "words": "the chamber's perimeter",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ60",
+     "place": "the Sunken Reaches",
+     "verdict": "no"
+    },
+    {
+     "line": 79,
+     "words": "streams of light",
+     "ref": "worthy_opponents_north/depths_of_memory#w528",
+     "place": "the Sunken Reaches",
+     "verdict": "no"
+    },
+    {
+     "line": 79,
+     "words": "a living calculator",
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ24",
+     "place": "the Sunken Reaches",
+     "verdict": "no"
+    },
+    {
+     "line": 189,
+     "words": "the Sunken Reaches",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ122",
+     "place": "the Sunken Reaches",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "a crack in the earth—a wound that had never healed since the Sundering, now worn smooth by millennia of water drainage and careful foot traffic",
+     "occ": [
+      "w27",
+      "w2416",
+      "w19",
+      "w20occ4",
+      "w1717",
+      "p9",
+      "w27occ2",
+      "w3571",
+      "w60",
+      "w98",
+      "w1129",
+      "w5422",
+      "w140",
+      "w20occ5",
+      "w3810",
+      "p26occ4",
+      "w362",
+      "w7185",
+      "w2732",
+      "w618",
+      "w491",
+      "w38occ4",
+      "w571",
+      "w19470",
+      "w24",
+      "w1580",
+      "w1574",
+      "w19570"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w27",
+     "in_pass2": true
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "no grand markers, no architectural majesty like the Highland peaks or the Ashlands' industrial complexes",
+     "occ": [
+      "w828",
+      "w7018",
+      "w1752",
+      "p26occ3",
+      "w828occ2",
+      "w9104",
+      "w16369",
+      "w32",
+      "w20occ2",
+      "w4023",
+      "w2577",
+      "w386",
+      "w20occ3",
+      "w19505",
+      "p763",
+      "w15678",
+      "w10220"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w828",
+     "in_pass2": true
+    },
+    {
+     "line": 75,
+     "kind": "surroundings",
+     "words": "a throne carved from a single geode, crystals growing inward to create a seat that looked profoundly uncomfortable",
+     "occ": [
+      "w27occ20",
+      "w5637",
+      "w443occ3",
+      "w63occ7",
+      "w27occ21",
+      "w1201",
+      "w4898",
+      "p26occ42",
+      "w6263",
+      "w1032",
+      "w1823",
+      "w71occ18",
+      "w708",
+      "w27occ22",
+      "w16997",
+      "w60occ16",
+      "w1132occ2",
+      "w4476",
+      "w10419"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 77,
+     "kind": "guardian",
+     "words": "Last King of the Sunken Reaches",
+     "occ": [
+      "w6162",
+      "w19599",
+      "w38occ25",
+      "w20occ59",
+      "w19568occ2",
+      "w19569occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w6162",
+     "in_pass2": true
+    },
+    {
+     "line": 79,
+     "kind": "surroundings",
+     "words": "the chamber's perimeter",
+     "occ": [
+      "w20occ60",
+      "w2662occ3",
+      "p117occ19",
+      "w3536"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ60",
+     "in_pass2": true
+    },
+    {
+     "line": 79,
+     "kind": "surroundings",
+     "words": "streams of light",
+     "occ": [
+      "w528",
+      "w38occ27",
+      "w1136occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w528",
+     "in_pass2": true
+    },
+    {
+     "line": 79,
+     "kind": "inhabitant",
+     "words": "The Igigi",
+     "occ": [
+      "w10occ23",
+      "w3093occ8"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w10occ23",
+     "in_pass2": false
+    },
+    {
+     "line": 189,
+     "kind": "surroundings",
+     "words": "the Sunken Reaches",
+     "occ": [
+      "w20occ122",
+      "w19568occ3",
+      "w19569occ3"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ122",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 75,
+     "kind": "surroundings",
+     "words": "a chamber they entered defied architectural logic. It was simultaneously vast and intimate, its dimensions shifting based on the observer's position",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.6,
+    "truncated": false,
+    "prompt_tokens": 1205,
+    "generated_tokens": 253,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | yes\nf10 | no\nf11 | no\nf12 | no\nf13 | yes\n7 | surroundings | a crack in the earth—a wound that had never healed since the Sundering, now worn smooth by millennia of water drainage and careful foot traffic\n7 | surroundings | no grand markers, no architectural majesty like the Highland peaks or the Ashlands' industrial complexes\n75 | surroundings | a chamber they entered defied architectural logic. It was simultaneously vast and intimate, its dimensions shifting based on the observer's position\n75 | surroundings | a throne carved from a single geode, crystals growing inward to create a seat that looked profoundly uncomfortable\n77 | guardian | Last King of the Sunken Reaches\n79 | surroundings | the chamber's perimeter\n79 | surroundings | streams of light\n79 | inhabitant | the Igigi\n189 | surroundings | the Sunken Reaches"
+  },
+  {
+   "key": "highland peaks",
+   "variants": [
+    {
+     "surface": "the Highland peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w4023",
+     "occs": [
+      "w4023",
+      "w2577"
+     ],
+     "line": 7,
+     "text": "Highland peaks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Highland peaks",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 7,
+     "kind": "place",
+     "words": "the Highland peaks",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 685,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the Highland peaks\nf1 | no\n7 | place | the Highland peaks"
+  },
+  {
+   "key": "ashlands",
+   "variants": [
+    {
+     "surface": "the Ashlands",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w19505",
+     "occs": [
+      "w19505"
+     ],
+     "line": 7,
+     "text": "Ashlands",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Ashlands",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "industrial complexes",
+     "ref": "worthy_opponents_north/depths_of_memory#w15678",
+     "place": "the Ashlands",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "a crack in the earth",
+     "ref": "worthy_opponents_north/depths_of_memory#w27",
+     "place": "the Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "a wound",
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ2",
+     "place": "the Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "stellar energy",
+     "ref": "worthy_opponents_north/depths_of_memory#w3071",
+     "place": "the Ashlands",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 7,
+     "kind": "place",
+     "words": "the Ashlands' industrial complexes",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 7,
+     "kind": "place",
+     "words": "a crack in the earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 7,
+     "kind": "figurative",
+     "words": "a wound",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 717,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | no\n7 | place | the Ashlands' industrial complexes\n7 | place | a crack in the earth\n7 | figurative | a wound"
+  },
+  {
+   "key": "crack in the earth",
+   "variants": [
+    {
+     "surface": "a crack in the earth",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w27"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2416",
+     "occs": [
+      "w2416",
+      "w19",
+      "w20occ4",
+      "w1717"
+     ],
+     "line": 7,
+     "text": "crack in the earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a crack in the earth",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "a wound that had never healed",
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ2",
+     "place": "a crack in the earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "worn smooth",
+     "ref": "worthy_opponents_north/depths_of_memory#w7185",
+     "place": "a crack in the earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "water drainage",
+     "ref": "worthy_opponents_north/depths_of_memory#w571",
+     "place": "a crack in the earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "stellar energy",
+     "ref": "worthy_opponents_north/depths_of_memory#w3071",
+     "place": "a crack in the earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 7,
+     "kind": "appearance",
+     "words": "a crack in the earth—a wound that had never healed since the Sundering, now worn smooth by millennia of water drainage and careful foot traffic",
+     "occ": [
+      "w27",
+      "w2416",
+      "w19",
+      "w20occ4",
+      "w1717",
+      "p9",
+      "w27occ2",
+      "w3571",
+      "w60",
+      "w98",
+      "w1129",
+      "w5422",
+      "w140",
+      "w20occ5",
+      "w3810",
+      "p26occ4",
+      "w362",
+      "w7185",
+      "w2732",
+      "w618",
+      "w491",
+      "w38occ4",
+      "w571",
+      "w19470",
+      "w24",
+      "w1580",
+      "w1574",
+      "w19570"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w27",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 724,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\n7 | appearance | a crack in the earth—a wound that had never healed since the Sundering, now worn smooth by millennia of water drainage and careful foot traffic"
+  },
+  {
+   "key": "subterranean paths",
+   "variants": [
+    {
+     "surface": "The subterranean paths",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w10occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w5430",
+     "occs": [
+      "w5430",
+      "w917"
+     ],
+     "line": 9,
+     "text": "subterranean paths",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The subterranean paths",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9,
+    11
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 9,
+     "words": "luminescent fungi",
+     "ref": "worthy_opponents_north/depths_of_memory#w3050",
+     "place": "The subterranean paths",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "stone",
+     "ref": "worthy_opponents_north/depths_of_memory#w340",
+     "place": "The subterranean paths",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "hairline patterns",
+     "ref": "worthy_opponents_north/depths_of_memory#w14230",
+     "place": "The subterranean paths",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 9,
+     "kind": "rule",
+     "words": "follow no maps",
+     "occ": [
+      "w3388",
+      "w828occ3",
+      "w10201"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w3388",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 773,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n9 | rule | follow no maps"
+  },
+  {
+   "key": "underworld",
+   "variants": [
+    {
+     "surface": "the underworld",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ10"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w19574",
+     "occs": [
+      "w19574"
+     ],
+     "line": 9,
+     "text": "underworld",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the underworld",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7,
+    9,
+    11
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "a crack in the earth",
+     "ref": "worthy_opponents_north/depths_of_memory#w27",
+     "place": "the underworld",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "a wound that had never healed",
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ2",
+     "place": "the underworld",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "worn smooth by millennia of water drainage and careful foot traffic",
+     "ref": "worthy_opponents_north/depths_of_memory#w7185",
+     "place": "the underworld",
+     "verdict": "no"
+    },
+    {
+     "line": 9,
+     "words": "darkness",
+     "ref": "worthy_opponents_north/depths_of_memory#w1694",
+     "place": "the underworld",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "luminescent fungi draped across his shoulders",
+     "ref": "worthy_opponents_north/depths_of_memory#w3050",
+     "place": "the underworld",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "stone",
+     "ref": "worthy_opponents_north/depths_of_memory#w340",
+     "place": "the underworld",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 9,
+     "kind": "surroundings",
+     "words": "subterranean paths",
+     "occ": [
+      "w5430",
+      "w917"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w5430",
+     "in_pass2": false
+    },
+    {
+     "line": 9,
+     "kind": "surroundings",
+     "words": "Stone Giants",
+     "occ": [
+      "w2395occ2",
+      "w1378"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2395occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 9,
+     "kind": "surroundings",
+     "words": "passages",
+     "occ": [
+      "w2737"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2737",
+     "in_pass2": false
+    },
+    {
+     "line": 9,
+     "kind": "surroundings",
+     "words": "down there",
+     "occ": [
+      "w402",
+      "w207"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w402",
+     "in_pass2": false
+    },
+    {
+     "line": 9,
+     "kind": "surroundings",
+     "words": "daily",
+     "occ": [
+      "w5722"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w5722",
+     "in_pass2": false
+    },
+    {
+     "line": 9,
+     "kind": "surroundings",
+     "words": "moment to moment",
+     "occ": [
+      "w573",
+      "w71occ3",
+      "w573occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w573",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 919,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | yes\n9 | surroundings | subterranean paths\n9 | surroundings | Stone Giants\n9 | surroundings | passages\n9 | surroundings | down there\n9 | surroundings | daily\n9 | surroundings | moment to moment"
+  },
+  {
+   "key": "entrance",
+   "variants": [
+    {
+     "surface": "the entrance",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ13"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w3573",
+     "occs": [
+      "w3573"
+     ],
+     "line": 7,
+     "text": "entrance",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w3573occ2",
+     "occs": [
+      "w3573occ2"
+     ],
+     "line": 11,
+     "text": "entrance",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ],
+    [
+     11,
+     11
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the entrance",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7,
+    11
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 11,
+     "words": "hairline patterns",
+     "ref": "worthy_opponents_north/depths_of_memory#w14230",
+     "place": "the entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "the entrance",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ13",
+     "place": "the entrance",
+     "verdict": "yes"
+    },
+    {
+     "line": 11,
+     "words": "the stone",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ14",
+     "place": "the entrance",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 7,
+     "kind": "appearance",
+     "words": "a crack in the earth",
+     "occ": [
+      "w27",
+      "w2416",
+      "w19",
+      "w20occ4",
+      "w1717"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w27",
+     "in_pass2": false
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "no grand markers, no architectural majesty",
+     "occ": [
+      "w828",
+      "w7018",
+      "w1752",
+      "p26occ3",
+      "w828occ2",
+      "w9104",
+      "w16369"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w828",
+     "in_pass2": false
+    },
+    {
+     "line": 7,
+     "kind": "former_state",
+     "words": "a wound that had never healed since the Sundering",
+     "occ": [
+      "w27occ2",
+      "w3571",
+      "w60",
+      "w98",
+      "w1129",
+      "w5422",
+      "w140",
+      "w20occ5",
+      "w3810"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 7,
+     "kind": "former_state",
+     "words": "worn smooth by millennia of water drainage and careful foot traffic",
+     "occ": [
+      "w7185",
+      "w2732",
+      "w618",
+      "w491",
+      "w38occ4",
+      "w571",
+      "w19470",
+      "w24",
+      "w1580",
+      "w1574",
+      "w19570"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w7185",
+     "in_pass2": false
+    },
+    {
+     "line": 11,
+     "kind": "surroundings",
+     "words": "beside the entrance",
+     "occ": [
+      "w2217",
+      "w20occ13",
+      "w3573occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2217",
+     "in_pass2": true
+    },
+    {
+     "line": 11,
+     "kind": "function",
+     "words": "pressing their hybrid hand against the stone",
+     "occ": [
+      "w2022",
+      "w48occ3",
+      "w5838",
+      "w1919",
+      "w197",
+      "w20occ14",
+      "w340"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2022",
+     "in_pass2": true
+    },
+    {
+     "line": 11,
+     "kind": "surroundings",
+     "words": "hairline patterns",
+     "occ": [
+      "w14230",
+      "w97"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w14230",
+     "in_pass2": true
+    },
+    {
+     "line": 11,
+     "kind": "surroundings",
+     "words": "the stone",
+     "occ": [
+      "w20occ14",
+      "w340"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ14",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 797,
+    "generated_tokens": 120,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\nf3 | no\n7 | appearance | a crack in the earth\n7 | surroundings | no grand markers, no architectural majesty\n7 | former_state | a wound that had never healed since the Sundering\n7 | former_state | worn smooth by millennia of water drainage and careful foot traffic\n11 | surroundings | beside the entrance\n11 | function | pressing their hybrid hand against the stone\n11 | surroundings | hairline patterns\n11 | surroundings | the stone"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "the stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ14"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2395",
+     "occs": [
+      "w2395"
+     ],
+     "line": 5,
+     "text": "Stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2395occ2",
+     "occs": [
+      "w2395occ2"
+     ],
+     "line": 9,
+     "text": "Stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 11,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 23,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 23,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 29,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2395occ3",
+     "occs": [
+      "w2395occ3"
+     ],
+     "line": 45,
+     "text": "Stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2395occ4",
+     "occs": [
+      "w2395occ4"
+     ],
+     "line": 51,
+     "text": "Stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 75,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2395occ5",
+     "occs": [
+      "w2395occ5"
+     ],
+     "line": 83,
+     "text": "Stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 145,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w340occ7",
+     "occs": [
+      "w340occ7"
+     ],
+     "line": 167,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2395occ6",
+     "occs": [
+      "w2395occ6"
+     ],
+     "line": 169,
+     "text": "Stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2395occ7",
+     "occs": [
+      "w2395occ7"
+     ],
+     "line": 175,
+     "text": "Stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w340occ8",
+     "occs": [
+      "w340occ8"
+     ],
+     "line": 193,
+     "text": "stone",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     5
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     11,
+     11
+    ],
+    [
+     23,
+     23
+    ],
+    [
+     29,
+     29
+    ],
+    [
+     45,
+     45
+    ],
+    [
+     51,
+     51
+    ],
+    [
+     75,
+     75
+    ],
+    [
+     83,
+     83
+    ],
+    [
+     145,
+     145
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     169,
+     169
+    ],
+    [
+     175,
+     175
+    ],
+    [
+     193,
+     193
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "path",
+   "variants": [
+    {
+     "surface": "The path",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w10occ6"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w5188",
+     "occs": [
+      "w5188"
+     ],
+     "line": 17,
+     "text": "path",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w5188occ2",
+     "occs": [
+      "w5188occ2"
+     ],
+     "line": 23,
+     "text": "path",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w5188occ3",
+     "occs": [
+      "w5188occ3"
+     ],
+     "line": 29,
+     "text": "path",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w5188occ4",
+     "occs": [
+      "w5188occ4"
+     ],
+     "line": 201,
+     "text": "path",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ],
+    [
+     23,
+     23
+    ],
+    [
+     29,
+     29
+    ],
+    [
+     201,
+     201
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The path",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    17,
+    23,
+    29,
+    201
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 17,
+     "words": "spiraled downward",
+     "ref": "worthy_opponents_north/depths_of_memory#w12160",
+     "place": "The path",
+     "verdict": "yes"
+    },
+    {
+     "line": 17,
+     "words": "walls",
+     "ref": "worthy_opponents_north/depths_of_memory#w1114",
+     "place": "The path",
+     "verdict": "yes"
+    },
+    {
+     "line": 17,
+     "words": "carved by water",
+     "ref": "worthy_opponents_north/depths_of_memory#w443",
+     "place": "The path",
+     "verdict": "yes"
+    },
+    {
+     "line": 17,
+     "words": "excavated",
+     "ref": "worthy_opponents_north/depths_of_memory#w2782",
+     "place": "The path",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 17,
+     "kind": "appearance",
+     "words": "spiraled downward",
+     "occ": [
+      "w12160",
+      "w1004"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w12160",
+     "in_pass2": true
+    },
+    {
+     "line": 17,
+     "kind": "surroundings",
+     "words": "walls",
+     "occ": [
+      "w1114"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w1114",
+     "in_pass2": true
+    },
+    {
+     "line": 17,
+     "kind": "former_state",
+     "words": "carved by water",
+     "occ": [
+      "w443",
+      "w618occ2",
+      "w571occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w443",
+     "in_pass2": true
+    },
+    {
+     "line": 17,
+     "kind": "former_state",
+     "words": "excavated",
+     "occ": [
+      "w2782"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2782",
+     "in_pass2": true
+    },
+    {
+     "line": 23,
+     "kind": "surroundings",
+     "words": "chamber",
+     "occ": [
+      "w2662"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2662",
+     "in_pass2": false
+    },
+    {
+     "line": 23,
+     "kind": "appearance",
+     "words": "simple stone pedestal",
+     "occ": [
+      "w985",
+      "w340occ2",
+      "w14772"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w985",
+     "in_pass2": false
+    },
+    {
+     "line": 23,
+     "kind": "appearance",
+     "words": "microscopic engravings",
+     "occ": [
+      "w2561",
+      "w19580"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2561",
+     "in_pass2": false
+    },
+    {
+     "line": 23,
+     "kind": "appearance",
+     "words": "smooth stone",
+     "occ": [
+      "w2732occ2",
+      "w340occ3"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2732occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 29,
+     "kind": "surroundings",
+     "words": "shadow",
+     "occ": [
+      "w799"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w799",
+     "in_pass2": false
+    },
+    {
+     "line": 201,
+     "kind": "spatial",
+     "words": "upward",
+     "occ": [
+      "w1135"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w1135",
+     "in_pass2": false
+    },
+    {
+     "line": 201,
+     "kind": "spatial",
+     "words": "toward the sea",
+     "occ": [
+      "w174occ2",
+      "w20occ129",
+      "w462"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w174occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 935,
+    "generated_tokens": 134,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n17 | appearance | spiraled downward\n17 | surroundings | walls\n17 | former_state | carved by water\n17 | former_state | excavated\n23 | surroundings | chamber\n23 | appearance | simple stone pedestal\n23 | appearance | microscopic engravings\n23 | appearance | smooth stone\n29 | surroundings | shadow\n201 | spatial | upward\n201 | spatial | toward the sea"
+  },
+  {
+   "key": "walls",
+   "variants": [
+    {
+     "surface": "the walls",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ19"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w1114",
+     "occs": [
+      "w1114"
+     ],
+     "line": 17,
+     "text": "walls",
+     "pass1": "model"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w1114occ2",
+     "occs": [
+      "w1114occ2"
+     ],
+     "line": 53,
+     "text": "walls",
+     "pass1": "missing"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w1114occ3",
+     "occs": [
+      "w1114occ3"
+     ],
+     "line": 71,
+     "text": "walls",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ],
+    [
+     53,
+     53
+    ],
+    [
+     71,
+     71
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "cave",
+   "variants": [
+    {
+     "surface": "a cave",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w27occ5"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w4922",
+     "occs": [
+      "w4922"
+     ],
+     "line": 21,
+     "text": "cave",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     21,
+     21
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a cave",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    21,
+    23
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 21,
+     "words": "increasing darkness",
+     "ref": "worthy_opponents_north/depths_of_memory#w2292",
+     "place": "a cave",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "chamber",
+     "ref": "worthy_opponents_north/depths_of_memory#w2662",
+     "place": "a cave",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "stone pedestal",
+     "ref": "worthy_opponents_north/depths_of_memory#w340occ2",
+     "place": "a cave",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "path branched into seven different directions",
+     "ref": "worthy_opponents_north/depths_of_memory#w5188occ2",
+     "place": "a cave",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 21,
+     "kind": "other",
+     "words": "cave fisher",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 746,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n21 | other | cave fisher"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "a chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w27occ6"
+    },
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w10occ22"
+    },
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ101"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 23,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 75,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 79,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 103,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 149,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2662occ6",
+     "occs": [
+      "w2662occ6"
+     ],
+     "line": 151,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2662occ7",
+     "occs": [
+      "w2662occ7"
+     ],
+     "line": 167,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2662occ8",
+     "occs": [
+      "w2662occ8"
+     ],
+     "line": 175,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     23,
+     23
+    ],
+    [
+     75,
+     75
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     103,
+     103
+    ],
+    [
+     149,
+     149
+    ],
+    [
+     151,
+     151
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     175,
+     175
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a chamber",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 7
+    },
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    23,
+    75,
+    79,
+    103,
+    149,
+    151,
+    167,
+    175
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 23,
+     "words": "a chamber where the path branched into seven different directions",
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ6",
+     "place": "a chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 23,
+     "words": "a simple stone pedestal",
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ7",
+     "place": "a chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 23,
+     "words": "every surface was covered in microscopic engravings",
+     "ref": "worthy_opponents_north/depths_of_memory#w1116",
+     "place": "a chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 23,
+     "words": "smooth stone",
+     "ref": "worthy_opponents_north/depths_of_memory#w2732occ2",
+     "place": "a chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 75,
+     "words": "defied architectural logic",
+     "ref": "worthy_opponents_north/depths_of_memory#w5763occ2",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 75,
+     "words": "simultaneously vast and intimate",
+     "ref": "worthy_opponents_north/depths_of_memory#w251occ2",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 75,
+     "words": "dimensions shifting based on the observer's position",
+     "ref": "worthy_opponents_north/depths_of_memory#w250",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 75,
+     "words": "throne carved from a single geode",
+     "ref": "worthy_opponents_north/depths_of_memory#w5637",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 75,
+     "words": "crystals growing inward",
+     "ref": "worthy_opponents_north/depths_of_memory#w6263",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 149,
+     "words": "corruption in the chamber began to writhe",
+     "ref": "worthy_opponents_north/depths_of_memory#w5265occ9",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 151,
+     "words": "filled with light and sound and transformation",
+     "ref": "worthy_opponents_north/depths_of_memory#w2924",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 149,
+     "words": "The corruption in the chamber began to writhe",
+     "ref": "worthy_opponents_north/depths_of_memory#w10occ46",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 149,
+     "words": "the chamber",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ101",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 151,
+     "words": "The chamber filled with light and sound",
+     "ref": "worthy_opponents_north/depths_of_memory#w10occ47",
+     "place": "the chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 23,
+     "kind": "surroundings",
+     "words": "where the path branched into seven different directions",
+     "occ": [
+      "w29",
+      "w20occ23",
+      "w5188occ2",
+      "w11383",
+      "w65",
+      "w2006",
+      "w390",
+      "w1308"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w29",
+     "in_pass2": true
+    },
+    {
+     "line": 23,
+     "kind": "appearance",
+     "words": "a simple stone pedestal",
+     "occ": [
+      "w27occ7",
+      "w985",
+      "w340occ2",
+      "w14772"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 23,
+     "kind": "appearance",
+     "words": "every surface was covered in microscopic engravings",
+     "occ": [
+      "w1116",
+      "w398occ3",
+      "w69occ3",
+      "w3180",
+      "w19occ7",
+      "w2561",
+      "w19580"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w1116",
+     "in_pass2": true
+    },
+    {
+     "line": 23,
+     "kind": "appearance",
+     "words": "smooth stone",
+     "occ": [
+      "w2732occ2",
+      "w340occ3"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2732occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 75,
+     "kind": "rule",
+     "words": "defied architectural logic",
+     "occ": [
+      "w5763occ2",
+      "w9104occ2",
+      "w929occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w5763occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 75,
+     "kind": "appearance",
+     "words": "simultaneously vast and intimate",
+     "occ": [
+      "w251occ2",
+      "w2181",
+      "w24occ8",
+      "w17636"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w251occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 75,
+     "kind": "spatial",
+     "words": "dimensions shifting based on the observer's position",
+     "occ": [
+      "w250",
+      "w173occ3",
+      "w1540",
+      "w605occ7",
+      "w20occ50",
+      "w9007",
+      "p117occ17",
+      "w274"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w250",
+     "in_pass2": true
+    },
+    {
+     "line": 75,
+     "kind": "appearance",
+     "words": "throne carved from a single geode",
+     "occ": [
+      "w5637",
+      "w443occ3",
+      "w63occ7",
+      "w27occ21",
+      "w1201",
+      "w4898"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w5637",
+     "in_pass2": true
+    },
+    {
+     "line": 75,
+     "kind": "appearance",
+     "words": "crystals growing inward",
+     "occ": [
+      "w6263",
+      "w1032",
+      "w1823"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w6263",
+     "in_pass2": true
+    },
+    {
+     "line": 149,
+     "kind": "rule",
+     "words": "corruption in the chamber began to writhe",
+     "occ": [
+      "w5265occ9",
+      "w19occ30",
+      "w20occ101",
+      "w2662occ5",
+      "w577occ7",
+      "w71occ33",
+      "w6026"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w5265occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 149,
+     "kind": "surroundings",
+     "words": "mathematical precision disrupted by the pure unpredictability of emotion and instinct",
+     "occ": [
+      "w590occ6",
+      "w153occ4",
+      "w3784",
+      "w618occ6",
+      "w20occ102",
+      "w39occ3",
+      "w9653",
+      "w38occ38",
+      "w5280occ2",
+      "w24occ14",
+      "w636"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w590occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 151,
+     "kind": "surroundings",
+     "words": "filled with light and sound and transformation",
+     "occ": [
+      "w2924",
+      "w88occ10",
+      "w1136occ4",
+      "w24occ15",
+      "w567occ2",
+      "w24occ16",
+      "w335occ3"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2924",
+     "in_pass2": true
+    },
+    {
+     "line": 151,
+     "kind": "rule",
+     "words": "followed no logical pattern",
+     "occ": [
+      "w801occ2",
+      "w828occ10",
+      "w3685occ2",
+      "w982"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w801occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 167,
+     "kind": "surroundings",
+     "words": "arranged in perfect mathematical precision",
+     "occ": [
+      "w1884occ2",
+      "w19occ38",
+      "w585occ4",
+      "w590occ8",
+      "w153occ5"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w1884occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 167,
+     "kind": "appearance",
+     "words": "made of compressed stone—no, compressed time",
+     "occ": [
+      "w393occ9",
+      "w38occ50",
+      "w127",
+      "w340occ7",
+      "p9occ20",
+      "w828occ11",
+      "p26occ100",
+      "w127occ2",
+      "w328occ3"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w393occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 167,
+     "kind": "former_state",
+     "words": "Rock so ancient it had transcended mere mineral existence to become something more conceptual",
+     "occ": [
+      "w12035",
+      "w559occ3",
+      "w821occ3",
+      "w281occ26",
+      "w98occ13",
+      "w1658",
+      "w813",
+      "w436",
+      "w377occ3",
+      "w71occ41",
+      "w363occ2",
+      "w128occ8",
+      "w359occ7",
+      "w977"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w12035",
+     "in_pass2": false
+    },
+    {
+     "line": 175,
+     "kind": "surroundings",
+     "words": "Helix had started teaching others how to sing",
+     "occ": [
+      "w19603occ8",
+      "w98occ14",
+      "w2466",
+      "w2026",
+      "w114occ2",
+      "w686occ5",
+      "w71occ46",
+      "w2738occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w19603occ8",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.5,
+    "truncated": false,
+    "prompt_tokens": 1507,
+    "generated_tokens": 345,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | no\nf9 | no\nf10 | yes\nf11 | yes\nf12 | yes\nf13 | yes\nf14 | yes\n23 | surroundings | where the path branched into seven different directions\n23 | appearance | a simple stone pedestal\n23 | appearance | every surface was covered in microscopic engravings\n23 | appearance | smooth stone\n75 | rule | defied architectural logic\n75 | appearance | simultaneously vast and intimate\n75 | spatial | dimensions shifting based on the observer's position\n75 | appearance | throne carved from a single geode\n75 | appearance | crystals growing inward\n149 | rule | corruption in the chamber began to writhe\n149 | surroundings | mathematical precision disrupted by the pure unpredictability of emotion and instinct\n151 | surroundings | filled with light and sound and transformation\n151 | rule | followed no logical pattern\n167 | surroundings | arranged in perfect mathematical precision\n167 | appearance | made of compressed stone—no, compressed time\n167 | former_state | Rock so ancient it had transcended mere mineral existence to become something more conceptual\n175 | surroundings | Helix had started teaching others how to sing"
+  },
+  {
+   "key": "passageway",
+   "variants": [
+    {
+     "surface": "A passageway",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w233"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w19584",
+     "occs": [
+      "w19584"
+     ],
+     "line": 29,
+     "text": "passageway",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     29,
+     29
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "A passageway",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    29
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 29,
+     "words": "dissolved into shadow",
+     "ref": "worthy_opponents_north/depths_of_memory#w5127",
+     "place": "A passageway",
+     "verdict": "yes"
+    },
+    {
+     "line": 29,
+     "words": "continuation of their path",
+     "ref": "worthy_opponents_north/depths_of_memory#w4184",
+     "place": "A passageway",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 29,
+     "kind": "former_state",
+     "words": "seemed solid rock moments before",
+     "occ": [
+      "w780occ2",
+      "w4777",
+      "w632occ2",
+      "w1488",
+      "w326"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w780occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 29,
+     "kind": "function",
+     "words": "continuation of their path",
+     "occ": [
+      "w4184",
+      "w38occ10",
+      "w48occ5",
+      "w5188occ3"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w4184",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 628,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n29 | former_state | seemed solid rock moments before\n29 | function | continuation of their path"
+  },
+  {
+   "key": "natural rock formation",
+   "variants": [
+    {
+     "surface": "a natural rock formation",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w27occ11"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w1888",
+     "occs": [
+      "w1888",
+      "w632occ3",
+      "w152"
+     ],
+     "line": 33,
+     "text": "natural rock formation",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     33,
+     33
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a natural rock formation",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    33
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 33,
+     "kind": "alias",
+     "words": "a natural rock formation",
+     "occ": [
+      "w27occ11",
+      "w1888",
+      "w632occ3",
+      "w152"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ11",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 656,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n33 | alias | a natural rock formation"
+  },
+  {
+   "key": "passages",
+   "variants": [
+    {
+     "surface": "The passages",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w10occ13"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2737",
+     "occs": [
+      "w2737"
+     ],
+     "line": 9,
+     "text": "passages",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2737occ2",
+     "occs": [
+      "w2737occ2"
+     ],
+     "line": 53,
+     "text": "passages",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ],
+    [
+     53,
+     53
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The passages",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9,
+    53
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 53,
+     "words": "walls showing impossible angles",
+     "ref": "worthy_opponents_north/depths_of_memory#w1114occ2",
+     "place": "The passages",
+     "verdict": "yes"
+    },
+    {
+     "line": 53,
+     "words": "corridors that seemed to fold back on themselves",
+     "ref": "worthy_opponents_north/depths_of_memory#w2206",
+     "place": "The passages",
+     "verdict": "yes"
+    },
+    {
+     "line": 53,
+     "words": "complex mathematics that permeated the atmosphere",
+     "ref": "worthy_opponents_north/depths_of_memory#w1313occ2",
+     "place": "The passages",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 9,
+     "kind": "place",
+     "words": "the passages",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 53,
+     "kind": "place",
+     "words": "The passages",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 818,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\n9 | place | the passages\n53 | place | The passages"
+  },
+  {
+   "key": "corridors",
+   "variants": [
+    {
+     "surface": "corridors",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w2206"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2206",
+     "occs": [
+      "w2206"
+     ],
+     "line": 53,
+     "text": "corridors",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     53,
+     53
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "corridors",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    53
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 53,
+     "words": "walls showing impossible angles",
+     "ref": "worthy_opponents_north/depths_of_memory#w1114occ2",
+     "place": "corridors",
+     "verdict": "no"
+    },
+    {
+     "line": 53,
+     "words": "corridors that seemed to fold back on themselves",
+     "ref": "worthy_opponents_north/depths_of_memory#w2206",
+     "place": "corridors",
+     "verdict": "yes"
+    },
+    {
+     "line": 53,
+     "words": "as they descended",
+     "ref": "worthy_opponents_north/depths_of_memory#w52occ6",
+     "place": "corridors",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 53,
+     "kind": "surroundings",
+     "words": "impossible angles",
+     "occ": [
+      "w802",
+      "w2651"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w802",
+     "in_pass2": true
+    },
+    {
+     "line": 53,
+     "kind": "surroundings",
+     "words": "fold back on themselves",
+     "occ": [
+      "w10030",
+      "w276",
+      "w605occ5",
+      "w705occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w10030",
+     "in_pass2": true
+    },
+    {
+     "line": 53,
+     "kind": "spatial",
+     "words": "descended",
+     "occ": [
+      "w2155"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2155",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 678,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\n53 | surroundings | impossible angles\n53 | surroundings | fold back on themselves\n53 | spatial | descended"
+  },
+  {
+   "key": "single geode",
+   "variants": [
+    {
+     "surface": "a single geode",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w27occ21"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w1201",
+     "occs": [
+      "w1201",
+      "w4898"
+     ],
+     "line": 75,
+     "text": "single geode",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     75,
+     75
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "underground",
+   "variants": [
+    {
+     "surface": "underground",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w2146"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2146",
+     "occs": [
+      "w2146"
+     ],
+     "line": 75,
+     "text": "underground",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2146occ2",
+     "occs": [
+      "w2146occ2"
+     ],
+     "line": 85,
+     "text": "underground",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     75,
+     75
+    ],
+    [
+     85,
+     85
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    75,
+    85
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 75,
+     "words": "vast and intimate",
+     "ref": "worthy_opponents_north/depths_of_memory#w2181",
+     "place": "underground",
+     "verdict": "no"
+    },
+    {
+     "line": 75,
+     "words": "dimensions shifting based on the observer's position",
+     "ref": "worthy_opponents_north/depths_of_memory#w250",
+     "place": "underground",
+     "verdict": "no"
+    },
+    {
+     "line": 75,
+     "words": "chamber",
+     "ref": "worthy_opponents_north/depths_of_memory#w2662occ2",
+     "place": "underground",
+     "verdict": "yes"
+    },
+    {
+     "line": 75,
+     "words": "throne carved from a single geode",
+     "ref": "worthy_opponents_north/depths_of_memory#w5637",
+     "place": "underground",
+     "verdict": "no"
+    },
+    {
+     "line": 75,
+     "words": "crystals growing inward",
+     "ref": "worthy_opponents_north/depths_of_memory#w6263",
+     "place": "underground",
+     "verdict": "no"
+    },
+    {
+     "line": 75,
+     "words": "underground",
+     "ref": "worthy_opponents_north/depths_of_memory#w2146",
+     "place": "underground",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 75,
+     "kind": "surroundings",
+     "words": "It was simultaneously vast and intimate",
+     "occ": [
+      "w291occ7",
+      "w69occ6",
+      "w251occ2",
+      "w2181",
+      "w24occ8",
+      "w17636"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w291occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 75,
+     "kind": "surroundings",
+     "words": "its dimensions shifting based on the observer's position",
+     "occ": [
+      "w265occ6",
+      "w250",
+      "w173occ3",
+      "w1540",
+      "w605occ7",
+      "w20occ50",
+      "w9007",
+      "p117occ17",
+      "w274"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w265occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 75,
+     "kind": "surroundings",
+     "words": "At its center sat a throne carved from a single geode",
+     "occ": [
+      "w2094occ2",
+      "w265occ7",
+      "w2070occ2",
+      "w1741occ2",
+      "w27occ20",
+      "w5637",
+      "w443occ3",
+      "w63occ7",
+      "w27occ21",
+      "w1201",
+      "w4898"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2094occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 75,
+     "kind": "surroundings",
+     "words": "crystals growing inward to create a seat",
+     "occ": [
+      "w6263",
+      "w1032",
+      "w1823",
+      "w71occ18",
+      "w708",
+      "w27occ22",
+      "w16997"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w6263",
+     "in_pass2": true
+    },
+    {
+     "line": 75,
+     "kind": "inhabitant",
+     "words": "the largest being they'd yet encountered underground—a Giant",
+     "occ": [
+      "w20occ51",
+      "w1422",
+      "w80occ3",
+      "w139occ11",
+      "p1772occ2",
+      "w557occ2",
+      "w5547",
+      "w2146",
+      "p9occ12",
+      "w27occ23",
+      "w1399"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ51",
+     "in_pass2": true
+    },
+    {
+     "line": 75,
+     "kind": "appearance",
+     "words": "whose stone skin showed geological ages",
+     "occ": [
+      "w131",
+      "w340occ5",
+      "w1045occ4",
+      "w5518",
+      "w475",
+      "w5109"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w131",
+     "in_pass2": false
+    },
+    {
+     "line": 75,
+     "kind": "surroundings",
+     "words": "whose eyes held the weight of mountains",
+     "occ": [
+      "w131occ2",
+      "w1180occ5",
+      "w2243",
+      "w20occ52",
+      "w343",
+      "w38occ22",
+      "w2184"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w131occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 85,
+     "kind": "surroundings",
+     "words": "the underground realm in all its complexity",
+     "occ": [
+      "w20occ63",
+      "w2146occ2",
+      "w5106occ2",
+      "w19occ20",
+      "w148occ2",
+      "w265occ8",
+      "w974occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ63",
+     "in_pass2": false
+    },
+    {
+     "line": 85,
+     "kind": "surroundings",
+     "words": "tunnels that existed in multiple dimensions",
+     "occ": [
+      "w4893",
+      "w60occ18",
+      "w18",
+      "w19occ21",
+      "w1860occ2",
+      "w250occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w4893",
+     "in_pass2": false
+    },
+    {
+     "line": 85,
+     "kind": "surroundings",
+     "words": "chambers that defied spatial law",
+     "occ": [
+      "w2656",
+      "w60occ19",
+      "w5763occ3",
+      "w9341",
+      "w3020"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2656",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 75,
+     "kind": "surroundings",
+     "words": "a chamber they entered defied architectural logic",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.0,
+    "truncated": false,
+    "prompt_tokens": 837,
+    "generated_tokens": 191,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | yes\n75 | surroundings | a chamber they entered defied architectural logic\n75 | surroundings | It was simultaneously vast and intimate\n75 | surroundings | its dimensions shifting based on the observer's position\n75 | surroundings | At its center sat a throne carved from a single geode\n75 | surroundings | crystals growing inward to create a seat\n75 | inhabitant | the largest being they'd yet encountered underground—a Giant\n75 | appearance | whose stone skin showed geological ages\n75 | surroundings | whose eyes held the weight of mountains\n85 | surroundings | the underground realm in all its complexity\n85 | surroundings | tunnels that existed in multiple dimensions\n85 | surroundings | chambers that defied spatial law"
+  },
+  {
+   "key": "chamber's perimeter",
+   "variants": [
+    {
+     "surface": "the chamber's perimeter",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ60"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2662occ3",
+     "occs": [
+      "w2662occ3",
+      "p117occ19",
+      "w3536"
+     ],
+     "line": 79,
+     "text": "chamber's perimeter",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     79,
+     79
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber's perimeter",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    79
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 79,
+     "words": "the chamber",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ60",
+     "place": "the chamber's perimeter",
+     "verdict": "yes"
+    },
+    {
+     "line": 79,
+     "words": "around the chamber's perimeter",
+     "ref": "worthy_opponents_north/depths_of_memory#w267",
+     "place": "the chamber's perimeter",
+     "verdict": "yes"
+    },
+    {
+     "line": 79,
+     "words": "streams of light",
+     "ref": "worthy_opponents_north/depths_of_memory#w528",
+     "place": "the chamber's perimeter",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 79,
+     "kind": "surroundings",
+     "words": "The Igigi arranged themselves around the chamber's perimeter",
+     "occ": [
+      "w10occ23",
+      "w3093occ8",
+      "w1884",
+      "w705occ3",
+      "w267",
+      "w20occ60",
+      "w2662occ3",
+      "p117occ19",
+      "w3536"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w10occ23",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\n79 | surroundings | The Igigi arranged themselves around the chamber's perimeter"
+  },
+  {
+   "key": "underground realm",
+   "variants": [
+    {
+     "surface": "the underground realm",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ63"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2146occ2",
+     "occs": [
+      "w2146occ2",
+      "w5106occ2"
+     ],
+     "line": 85,
+     "text": "underground realm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     85,
+     85
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the underground realm",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    85
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 85,
+     "words": "tunnels that existed in multiple dimensions",
+     "ref": "worthy_opponents_north/depths_of_memory#w4893",
+     "place": "the underground realm",
+     "verdict": "no"
+    },
+    {
+     "line": 85,
+     "words": "chambers that defied spatial law",
+     "ref": "worthy_opponents_north/depths_of_memory#w2656",
+     "place": "the underground realm",
+     "verdict": "no"
+    },
+    {
+     "line": 85,
+     "words": "threading through it all",
+     "ref": "worthy_opponents_north/depths_of_memory#w6096",
+     "place": "the underground realm",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 85,
+     "kind": "surroundings",
+     "words": "tunnels that existed in multiple dimensions, chambers that defied spatial law, and threading through it all",
+     "occ": [
+      "w4893",
+      "w60occ18",
+      "w18",
+      "w19occ21",
+      "w1860occ2",
+      "w250occ2",
+      "p26occ50",
+      "w2656",
+      "w60occ19",
+      "w5763occ3",
+      "w9341",
+      "w3020",
+      "p26occ51",
+      "w24occ10",
+      "w6096",
+      "w35occ5",
+      "w281occ8",
+      "w148occ3"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w4893",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 689,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n85 | surroundings | tunnels that existed in multiple dimensions, chambers that defied spatial law, and threading through it all"
+  },
+  {
+   "key": "tunnels",
+   "variants": [
+    {
+     "surface": "tunnels",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w4893"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w4893",
+     "occs": [
+      "w4893"
+     ],
+     "line": 85,
+     "text": "tunnels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     85,
+     85
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "tunnels",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    85
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 85,
+     "words": "tunnels that existed in multiple dimensions",
+     "ref": "worthy_opponents_north/depths_of_memory#w4893",
+     "place": "tunnels",
+     "verdict": "yes"
+    },
+    {
+     "line": 85,
+     "words": "underground realm",
+     "ref": "worthy_opponents_north/depths_of_memory#w2146occ2",
+     "place": "tunnels",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 85,
+     "kind": "surroundings",
+     "words": "underground realm",
+     "occ": [
+      "w2146occ2",
+      "w5106occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2146occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 667,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n85 | surroundings | underground realm"
+  },
+  {
+   "key": "chambers",
+   "variants": [
+    {
+     "surface": "chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w2656"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2656",
+     "occs": [
+      "w2656"
+     ],
+     "line": 85,
+     "text": "chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     85,
+     85
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "chambers",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    85
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 85,
+     "words": "underground realm",
+     "ref": "worthy_opponents_north/depths_of_memory#w2146occ2",
+     "place": "chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 85,
+     "words": "tunnels",
+     "ref": "worthy_opponents_north/depths_of_memory#w4893",
+     "place": "chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 85,
+     "words": "chambers",
+     "ref": "worthy_opponents_north/depths_of_memory#w2656",
+     "place": "chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 85,
+     "words": "multiple dimensions",
+     "ref": "worthy_opponents_north/depths_of_memory#w1860occ2",
+     "place": "chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 85,
+     "words": "defied spatial law",
+     "ref": "worthy_opponents_north/depths_of_memory#w5763occ3",
+     "place": "chambers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 85,
+     "kind": "surroundings",
+     "words": "underground realm",
+     "occ": [
+      "w2146occ2",
+      "w5106occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2146occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 85,
+     "kind": "surroundings",
+     "words": "tunnels that existed in multiple dimensions",
+     "occ": [
+      "w4893",
+      "w60occ18",
+      "w18",
+      "w19occ21",
+      "w1860occ2",
+      "w250occ2"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w4893",
+     "in_pass2": true
+    },
+    {
+     "line": 85,
+     "kind": "appearance",
+     "words": "chambers that defied spatial law",
+     "occ": [
+      "w2656",
+      "w60occ19",
+      "w5763occ3",
+      "w9341",
+      "w3020"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w2656",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\n85 | surroundings | underground realm\n85 | surroundings | tunnels that existed in multiple dimensions\n85 | appearance | chambers that defied spatial law"
+  },
+  {
+   "key": "section of the floor",
+   "variants": [
+    {
+     "surface": "a section of the floor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w27occ30"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w4200",
+     "occs": [
+      "w4200",
+      "w38occ32",
+      "w20occ75",
+      "w3710"
+     ],
+     "line": 103,
+     "text": "section of the floor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     103,
+     103
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a section of the floor",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    103
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 103,
+     "words": "a section of the floor became transparent",
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ30",
+     "place": "a section of the floor",
+     "verdict": "yes"
+    },
+    {
+     "line": 103,
+     "words": "revealing a chamber below",
+     "ref": "worthy_opponents_north/depths_of_memory#w4195occ2",
+     "place": "a section of the floor",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 103,
+     "kind": "appearance",
+     "words": "a section of the floor became transparent",
+     "occ": [
+      "w27occ30",
+      "w4200",
+      "w38occ32",
+      "w20occ75",
+      "w3710",
+      "w329",
+      "w7298"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ30",
+     "in_pass2": true
+    },
+    {
+     "line": 103,
+     "kind": "surroundings",
+     "words": "revealing a chamber below",
+     "occ": [
+      "w4195occ2",
+      "w27occ31",
+      "w2662occ4",
+      "w416"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w4195occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 663,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n103 | appearance | a section of the floor became transparent\n103 | surroundings | revealing a chamber below"
+  },
+  {
+   "key": "floor",
+   "variants": [
+    {
+     "surface": "the floor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ110"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w3710",
+     "occs": [
+      "w3710"
+     ],
+     "line": 103,
+     "text": "floor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w3710occ2",
+     "occs": [
+      "w3710occ2"
+     ],
+     "line": 129,
+     "text": "floor",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w3710occ3",
+     "occs": [
+      "w3710occ3"
+     ],
+     "line": 133,
+     "text": "floor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w3710occ4",
+     "occs": [
+      "w3710occ4"
+     ],
+     "line": 167,
+     "text": "floor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     103,
+     103
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     133,
+     133
+    ],
+    [
+     167,
+     167
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the floor",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    103,
+    129,
+    133,
+    167
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 167,
+     "words": "the floor opened",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ110",
+     "place": "the floor",
+     "verdict": "yes"
+    },
+    {
+     "line": 167,
+     "words": "a hidden chamber",
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ37",
+     "place": "the floor",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "compressed stone",
+     "ref": "worthy_opponents_north/depths_of_memory#w127",
+     "place": "the floor",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "Rock",
+     "ref": "worthy_opponents_north/depths_of_memory#w12035",
+     "place": "the floor",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 103,
+     "kind": "appearance",
+     "words": "a section of the floor became transparent",
+     "occ": [
+      "w27occ30",
+      "w4200",
+      "w38occ32",
+      "w20occ75",
+      "w3710",
+      "w329",
+      "w7298"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ30",
+     "in_pass2": false
+    },
+    {
+     "line": 129,
+     "kind": "surroundings",
+     "words": "the transparent floor where Helix continued their endless mathematics",
+     "occ": [
+      "w20occ92",
+      "w7298occ2",
+      "w3710occ2",
+      "w29occ3",
+      "w19603occ3",
+      "w659occ2",
+      "w48occ26",
+      "w5681occ2",
+      "w2474occ5"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ92",
+     "in_pass2": false
+    },
+    {
+     "line": 133,
+     "kind": "surroundings",
+     "words": "the floor directly above Helix",
+     "occ": [
+      "w20occ94",
+      "w3710occ3",
+      "w2272occ4",
+      "w1213occ2",
+      "w19603occ4"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ94",
+     "in_pass2": false
+    },
+    {
+     "line": 167,
+     "kind": "function",
+     "words": "the floor opened to reveal a hidden chamber",
+     "occ": [
+      "w20occ110",
+      "w3710occ4",
+      "w1407",
+      "w71occ39",
+      "w2886",
+      "w27occ37",
+      "w2715occ2",
+      "w2662occ7"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ110",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 908,
+    "generated_tokens": 99,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n103 | appearance | a section of the floor became transparent\n129 | surroundings | the transparent floor where Helix continued their endless mathematics\n133 | surroundings | the floor directly above Helix\n167 | function | the floor opened to reveal a hidden chamber"
+  },
+  {
+   "key": "chamber below",
+   "variants": [
+    {
+     "surface": "a chamber below",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w27occ31"
+    },
+    {
+     "surface": "the chamber below",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ117"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2662occ4",
+     "occs": [
+      "w2662occ4",
+      "w416"
+     ],
+     "line": 103,
+     "text": "chamber below",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2662occ8",
+     "occs": [
+      "w2662occ8",
+      "w416occ2"
+     ],
+     "line": 175,
+     "text": "chamber below",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     103,
+     103
+    ],
+    [
+     175,
+     175
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a chamber below",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "the chamber below",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    103,
+    105,
+    175
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 103,
+     "words": "a chamber below",
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ31",
+     "place": "a chamber below",
+     "verdict": "yes"
+    },
+    {
+     "line": 105,
+     "words": "swirling equations",
+     "ref": "worthy_opponents_north/depths_of_memory#w6856occ3",
+     "place": "a chamber below",
+     "verdict": "no"
+    },
+    {
+     "line": 175,
+     "words": "the chamber below",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ117",
+     "place": "the chamber below",
+     "verdict": "yes"
+    },
+    {
+     "line": 175,
+     "words": "below",
+     "ref": "worthy_opponents_north/depths_of_memory#w416occ2",
+     "place": "the chamber below",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 103,
+     "kind": "surroundings",
+     "words": "a section of the floor became transparent, revealing a chamber below.",
+     "occ": [
+      "w27occ30",
+      "w4200",
+      "w38occ32",
+      "w20occ75",
+      "w3710",
+      "w329",
+      "w7298",
+      "p26occ57",
+      "w4195occ2",
+      "w27occ31",
+      "w2662occ4",
+      "w416",
+      "p7occ81"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ30",
+     "in_pass2": true
+    },
+    {
+     "line": 175,
+     "kind": "surroundings",
+     "words": "And in the chamber below, Helix had started teaching others how to sing.",
+     "occ": [
+      "w658occ5",
+      "w19occ40",
+      "w20occ117",
+      "w2662occ8",
+      "w416occ2",
+      "p26occ103",
+      "w19603occ8",
+      "w98occ14",
+      "w2466",
+      "w2026",
+      "w114occ2",
+      "w686occ5",
+      "w71occ46",
+      "w2738occ2",
+      "p7occ144"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w658occ5",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 833,
+    "generated_tokens": 73,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | no\n103 | surroundings | a section of the floor became transparent, revealing a chamber below.\n175 | surroundings | And in the chamber below, Helix had started teaching others how to sing."
+  },
+  {
+   "key": "transparent floor",
+   "variants": [
+    {
+     "surface": "the transparent floor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ92"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w7298occ2",
+     "occs": [
+      "w7298occ2",
+      "w3710occ2"
+     ],
+     "line": 129,
+     "text": "transparent floor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     129,
+     129
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the transparent floor",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    129
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 129,
+     "words": "transparent floor",
+     "ref": "worthy_opponents_north/depths_of_memory#w7298occ2",
+     "place": "the transparent floor",
+     "verdict": "yes"
+    },
+    {
+     "line": 129,
+     "words": "where Helix continued their endless mathematics",
+     "ref": "worthy_opponents_north/depths_of_memory#w29occ3",
+     "place": "the transparent floor",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 129,
+     "kind": "surroundings",
+     "words": "where Helix continued their endless mathematics",
+     "occ": [
+      "w29occ3",
+      "w19603occ3",
+      "w659occ2",
+      "w48occ26",
+      "w5681occ2",
+      "w2474occ5"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w29occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 635,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n129 | surroundings | where Helix continued their endless mathematics"
+  },
+  {
+   "key": "their equation prison",
+   "variants": [
+    {
+     "surface": "their equation prison",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w48occ30"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w48occ30",
+     "occs": [
+      "w48occ30",
+      "w4241occ3",
+      "w3307"
+     ],
+     "line": 159,
+     "text": "their equation prison",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     159,
+     159
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their equation prison",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    159
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 159,
+     "words": "their equation prison",
+     "ref": "worthy_opponents_north/depths_of_memory#w48occ30",
+     "place": "their equation prison",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 159,
+     "kind": "place",
+     "words": "their equation prison",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 648,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n159 | place | their equation prison"
+  },
+  {
+   "key": "hidden chamber",
+   "variants": [
+    {
+     "surface": "a hidden chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w27occ37"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w2715occ2",
+     "occs": [
+      "w2715occ2",
+      "w2662occ7"
+     ],
+     "line": 167,
+     "text": "hidden chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     167,
+     167
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a hidden chamber",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    167
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 167,
+     "words": "the floor opened",
+     "ref": "worthy_opponents_north/depths_of_memory#w20occ110",
+     "place": "a hidden chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "a hidden chamber",
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ37",
+     "place": "a hidden chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 167,
+     "words": "compressed stone",
+     "ref": "worthy_opponents_north/depths_of_memory#w127",
+     "place": "a hidden chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "Rock",
+     "ref": "worthy_opponents_north/depths_of_memory#w12035",
+     "place": "a hidden chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "arranged in perfect mathematical precision",
+     "ref": "worthy_opponents_north/depths_of_memory#w1884occ2",
+     "place": "a hidden chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 167,
+     "kind": "surroundings",
+     "words": "arranged in perfect mathematical precision",
+     "occ": [
+      "w1884occ2",
+      "w19occ38",
+      "w585occ4",
+      "w590occ8",
+      "w153occ5"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w1884occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n167 | surroundings | arranged in perfect mathematical precision"
+  },
+  {
+   "key": "mars",
+   "variants": [
+    {
+     "surface": "Mars",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w13002"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w13002",
+     "occs": [
+      "w13002"
+     ],
+     "line": 183,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     183,
+     183
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mars",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    183,
+    185
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 183,
+     "words": "pulsed with urgent red",
+     "ref": "worthy_opponents_north/depths_of_memory#w2167occ2",
+     "place": "Mars",
+     "verdict": "yes"
+    },
+    {
+     "line": 185,
+     "words": "beautiful",
+     "ref": "worthy_opponents_north/depths_of_memory#w1056",
+     "place": "Mars",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 183,
+     "kind": "appearance",
+     "words": "a section that pulsed with urgent red",
+     "occ": [
+      "w27occ39",
+      "w4200occ2",
+      "w60occ38",
+      "w2167occ2",
+      "w88occ13",
+      "w6692",
+      "w794"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w27occ39",
+     "in_pass2": true
+    },
+    {
+     "line": 183,
+     "kind": "function",
+     "words": "The convergence point",
+     "occ": [
+      "w10occ55",
+      "w949",
+      "w279occ4"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w10occ55",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 678,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n183 | appearance | a section that pulsed with urgent red\n183 | function | The convergence point"
+  },
+  {
+   "key": "deepest waters",
+   "variants": [
+    {
+     "surface": "The deepest waters",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w10occ57"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w301",
+     "occs": [
+      "w301",
+      "w2741"
+     ],
+     "line": 193,
+     "text": "deepest waters",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     193,
+     193
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The deepest waters",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    193
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 620,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | The deepest waters"
+  },
+  {
+   "key": "sea",
+   "variants": [
+    {
+     "surface": "the sea",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w20occ129"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w462",
+     "occs": [
+      "w462"
+     ],
+     "line": 201,
+     "text": "sea",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     201,
+     201
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the sea",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    201
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 201,
+     "words": "upward led toward the sea",
+     "ref": "worthy_opponents_north/depths_of_memory#w1135",
+     "place": "the sea",
+     "verdict": "yes"
+    },
+    {
+     "line": 201,
+     "words": "judges who knew them best",
+     "ref": "worthy_opponents_north/depths_of_memory#w16046",
+     "place": "the sea",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 201,
+     "kind": "surroundings",
+     "words": "where the final essence waited with judges who knew them best and would show no mercy",
+     "occ": [
+      "w29occ6",
+      "w20occ130",
+      "w1046",
+      "w497occ2",
+      "w1920",
+      "w88occ17",
+      "w16046",
+      "w81occ7",
+      "w2776occ2",
+      "w147occ12",
+      "w4380occ2",
+      "w24occ22",
+      "w704occ3",
+      "w1604occ2",
+      "w828occ12",
+      "w5160"
+     ],
+     "ref": "worthy_opponents_north/depths_of_memory#w29occ6",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 651,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n201 | surroundings | where the final essence waited with judges who knew them best and would show no mercy"
+  },
+  {
+   "key": "calculated halls",
+   "variants": [
+    {
+     "surface": "calculated halls",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "worthy_opponents_north/depths_of_memory#w748occ4"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "worthy_opponents_north/depths_of_memory#w748occ4",
+     "occs": [
+      "w748occ4",
+      "w2723"
+     ],
+     "line": 203,
+     "text": "calculated halls",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     203,
+     203
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "calculated halls",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    203
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 203,
+     "words": "sound of laughter echoed",
+     "ref": "worthy_opponents_north/depths_of_memory#w567occ3",
+     "place": "calculated halls",
+     "verdict": "no"
+    },
+    {
+     "line": 203,
+     "words": "calculated halls",
+     "ref": "worthy_opponents_north/depths_of_memory#w748occ4",
+     "place": "calculated halls",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 203,
+     "kind": "place",
+     "words": "calculated halls",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 623,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n203 | place | calculated halls"
+  }
+ ],
+ "counts": {
+  "subjects": 32,
+  "read": 29,
+  "occurrences": 67,
+  "pass1_model": 38,
+  "pass1_text match": 5,
+  "pass1_missing": 24,
+  "usage": {
+   "place": 46,
+   "figurative": 2,
+   "adjective": 0,
+   "other": 0,
+   "unclear": 0,
+   "null": 19
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 51,
+   "no": 55,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 18,
+   "surroundings": 47,
+   "spatial": 4,
+   "former_state": 6,
+   "function": 4,
+   "guardian": 1,
+   "inhabitant": 2,
+   "rule": 4,
+   "alias": 1
+  },
+  "missed_descriptions": 27,
+  "unverified": 11,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 47.6
+ },
+ "seconds_this_run": 47.7
+}

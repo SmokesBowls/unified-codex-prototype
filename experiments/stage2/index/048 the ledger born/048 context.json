@@ -1,0 +1,6518 @@
+{
+ "chapter": "bureaucratic_debt/the_ledger_born",
+ "chapter_number": "048",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "f75153d57edf",
+  "descriptions_sha": "260b81d2017b"
+ },
+ "source": {
+  "path": "book_09_bureaucratic_debt/048_the_ledger_born.md",
+  "sha256": "b58d09f0fddc3191bdbe4c1d6b014c6e70a7b1d2bab6aef940a6aaeba3909257"
+ },
+ "subjects": [
+  {
+   "key": "ironspire",
+   "variants": [
+    {
+     "surface": "Ironspire",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w2635occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w2635",
+     "occs": [
+      "w2635"
+     ],
+     "line": 14,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ2",
+     "occs": [
+      "w2635occ2"
+     ],
+     "line": 26,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ3",
+     "occs": [
+      "w2635occ3"
+     ],
+     "line": 28,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ4",
+     "occs": [
+      "w2635occ4"
+     ],
+     "line": 30,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ5",
+     "occs": [
+      "w2635occ5"
+     ],
+     "line": 46,
+     "text": "Ironspire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ6",
+     "occs": [
+      "w2635occ6"
+     ],
+     "line": 78,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ7",
+     "occs": [
+      "w2635occ7"
+     ],
+     "line": 96,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ8",
+     "occs": [
+      "w2635occ8"
+     ],
+     "line": 283,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     283,
+     283
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire",
+     "status": "incomplete",
+     "facts": 55
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    26,
+    28,
+    30,
+    46,
+    78,
+    96,
+    283
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "Walls three times as high",
+     "ref": "bureaucratic_debt/the_ledger_born#w8066",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "towers",
+     "ref": "bureaucratic_debt/the_ledger_born#w7706",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "forges",
+     "ref": "bureaucratic_debt/the_ledger_born#w3998",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "A marketplace",
+     "ref": "bureaucratic_debt/the_ledger_born#w233",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "a school",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ9",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "a temple",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ10",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "Ironspire was a city now",
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ3",
+     "place": "Ironspire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "trade caravans winding between Ironspire and the Sundrift Spire-town",
+     "occ": [
+      "w5391",
+      "w14754",
+      "w11421",
+      "w22",
+      "w2635",
+      "w24occ3",
+      "w20occ3",
+      "w11361",
+      "w11128",
+      "p189occ3",
+      "w14679"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w5391",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "inhabitant",
+     "words": "some to Ironspire’s guard",
+     "occ": [
+      "w544occ2",
+      "w71occ4",
+      "w2635occ2",
+      "p4552",
+      "w3614"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w544occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "Walls three times as high",
+     "occ": [
+      "w8066",
+      "w696",
+      "w853",
+      "w52",
+      "w2758"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w8066",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "towers",
+     "occ": [
+      "w7706"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w7706",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "function",
+     "words": "forges that rang from dawn till dusk",
+     "occ": [
+      "w3998",
+      "w60",
+      "w7088",
+      "w63",
+      "w1674",
+      "w6746",
+      "w5256"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w3998",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "function",
+     "words": "A marketplace",
+     "occ": [
+      "w233",
+      "w14806"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w233",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "function",
+     "words": "a school",
+     "occ": [
+      "w27occ9",
+      "w14698"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "function",
+     "words": "a temple to no god in particular",
+     "occ": [
+      "w27occ10",
+      "w9070",
+      "w71occ7",
+      "w828occ2",
+      "w8628",
+      "w19occ3",
+      "w3813"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "former_state",
+     "words": "Ironspire was a city now",
+     "occ": [
+      "w2635occ3",
+      "w69occ5",
+      "w27occ8",
+      "w2632",
+      "w362occ3"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "They traded with Ironspire",
+     "occ": [
+      "w257",
+      "w5729",
+      "w88occ2",
+      "w2635occ4"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w257",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "Ironspire’s outer gate",
+     "occ": [
+      "w2635occ5",
+      "p4552occ4",
+      "w12468",
+      "w8675"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 78,
+     "kind": "surroundings",
+     "words": "glided toward Ironspire",
+     "occ": [
+      "w13046",
+      "w174occ2",
+      "w2635occ6"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w13046",
+     "in_pass2": false
+    },
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "He gestured toward Ironspire",
+     "occ": [
+      "w3138occ15",
+      "w2197",
+      "w174occ3",
+      "w2635occ7"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w3138occ15",
+     "in_pass2": false
+    },
+    {
+     "line": 283,
+     "kind": "inhabitant",
+     "words": "Ironspire’s people stared",
+     "occ": [
+      "w2635occ8",
+      "p4552occ29",
+      "w3259occ3",
+      "w5892occ2"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ8",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.7,
+    "truncated": false,
+    "prompt_tokens": 1432,
+    "generated_tokens": 249,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\n14 | surroundings | trade caravans winding between Ironspire and the Sundrift Spire-town\n26 | inhabitant | some to Ironspire's guard\n28 | appearance | Walls three times as high\n28 | appearance | towers\n28 | function | forges that rang from dawn till dusk\n28 | function | A marketplace\n28 | function | a school\n28 | function | a temple to no god in particular\n28 | former_state | Ironspire was a city now\n30 | surroundings | They traded with Ironspire\n46 | surroundings | Ironspire's outer gate\n78 | surroundings | glided toward Ironspire\n96 | surroundings | He gestured toward Ironspire\n283 | inhabitant | Ironspire's people stared"
+  },
+  {
+   "key": "sundrift spire-town",
+   "variants": [
+    {
+     "surface": "Sundrift Spire-town",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w11361occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w11361",
+     "occs": [
+      "w11361",
+      "w11128",
+      "p189occ3",
+      "w14679"
+     ],
+     "line": 14,
+     "text": "Sundrift Spire-town",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w11361occ2",
+     "occs": [
+      "w11361occ2",
+      "w11128occ2",
+      "p189occ5",
+      "w14679occ2"
+     ],
+     "line": 30,
+     "text": "Sundrift Spire-town",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sundrift Spire-town",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 30,
+     "words": "soft, steady glow",
+     "ref": "bureaucratic_debt/the_ledger_born#w1723",
+     "place": "Sundrift Spire-town",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "gleamed",
+     "ref": "bureaucratic_debt/the_ledger_born#w6993",
+     "place": "Sundrift Spire-town",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "trade caravans winding between Ironspire and the Sundrift Spire-town",
+     "occ": [
+      "w5391",
+      "w14754",
+      "w11421",
+      "w22",
+      "w2635",
+      "w24occ3",
+      "w20occ3",
+      "w11361",
+      "w11128",
+      "p189occ3",
+      "w14679"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w5391",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "Sundrift Spire-town gleamed",
+     "occ": [
+      "w11361occ2",
+      "w11128occ2",
+      "p189occ5",
+      "w14679occ2",
+      "w6993"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w11361occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "spatial",
+     "words": "at the base of the Star Needle",
+     "occ": [
+      "w220occ2",
+      "w20occ15",
+      "w2480occ2",
+      "w38occ9",
+      "w20occ16",
+      "w6579",
+      "w3448"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w220occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "inhabitant",
+     "words": "its people a blend of engineers and mystics",
+     "occ": [
+      "w265",
+      "w3259occ2",
+      "w27occ12",
+      "w5056",
+      "w38occ10",
+      "w12539",
+      "w24occ5",
+      "w14748"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w265",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 776,
+    "generated_tokens": 84,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n14 | surroundings | trade caravans winding between Ironspire and the Sundrift Spire-town\n30 | appearance | Sundrift Spire-town gleamed\n30 | spatial | at the base of the Star Needle\n30 | inhabitant | its people a blend of engineers and mystics"
+  },
+  {
+   "key": "one place",
+   "variants": [
+    {
+     "surface": "one place",
+     "types": [
+      "ambiguous"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w556"
+    }
+   ],
+   "types": [
+    "ambiguous"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w556",
+     "occs": [
+      "w556",
+      "w2711"
+     ],
+     "line": 16,
+     "text": "one place",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "one place",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 595,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | one place"
+  },
+  {
+   "key": "falcon ridge",
+   "variants": [
+    {
+     "surface": "Falcon Ridge",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w14716"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14716",
+     "occs": [
+      "w14716",
+      "w11265"
+     ],
+     "line": 18,
+     "text": "Falcon Ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14716occ2",
+     "occs": [
+      "w14716occ2",
+      "w11265occ2"
+     ],
+     "line": 32,
+     "text": "Falcon Ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14716occ3",
+     "occs": [
+      "w14716occ3",
+      "w11265occ3"
+     ],
+     "line": 78,
+     "text": "Falcon Ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14716occ4",
+     "occs": [
+      "w14716occ4",
+      "w11265occ4"
+     ],
+     "line": 345,
+     "text": "Falcon Ridge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     20
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     345,
+     345
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Falcon Ridge",
+     "status": "described",
+     "facts": 18
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16,
+    18,
+    20,
+    32,
+    34,
+    78,
+    345
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "The valley was green now",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ2",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "The stream ran clear",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ3",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "The hut they’d built together still stood",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ4",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "a stone porch",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ2",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "a chimney",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ3",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "shelves",
+     "ref": "bureaucratic_debt/the_ledger_born#w4995",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "dried flowers",
+     "ref": "bureaucratic_debt/the_ledger_born#w8025",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "fresh blueflowers",
+     "ref": "bureaucratic_debt/the_ledger_born#w7657",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "The scarf on the banner",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ5",
+     "place": "Falcon Ridge",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "remained empty",
+     "ref": "bureaucratic_debt/the_ledger_born#w286",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 32,
+     "words": "A place of pilgrimage",
+     "ref": "bureaucratic_debt/the_ledger_born#w233occ2",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 32,
+     "words": "silence",
+     "ref": "bureaucratic_debt/the_ledger_born#w665",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "The land, though scarred",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ11",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "was clean",
+     "ref": "bureaucratic_debt/the_ledger_born#w69occ7",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 78,
+     "words": "the little garden Mika had started",
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ34",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 78,
+     "words": "the ridge",
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ35",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 345,
+     "words": "The sun set over Falcon Ridge",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ44",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 345,
+     "words": "painting the sky in the colors of the Five Mikas: red, blue, green, white, violet",
+     "ref": "bureaucratic_debt/the_ledger_born#w1614",
+     "place": "Falcon Ridge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "The valley was green now. The stream ran clear. The hut they’d built together still stood, though he’d added a stone porch, a chimney, shelves for the trinkets people left for her—carved falcons, polished stones, dried flowers. Every week, without fail, he placed fresh blueflowers at the base of the stone marker. The scarf on the banner was little more than threads now, the bloodstain a pale ghost in the weave.",
+     "occ": [
+      "w10occ2",
+      "w2643",
+      "w69occ2",
+      "w1119",
+      "w362",
+      "p7occ8",
+      "w10occ3",
+      "w4816",
+      "w1769",
+      "w1867",
+      "p7occ9",
+      "w10occ4",
+      "w8105",
+      "w139",
+      "p10894",
+      "w772",
+      "w1230",
+      "w428",
+      "w464",
+      "p26occ6",
+      "w247",
+      "w161",
+      "p10894occ2",
+      "w317",
+      "w27occ2",
+      "w340",
+      "w14788",
+      "p26occ7",
+      "w27occ3",
+      "w14802",
+      "p26occ8",
+      "w4995",
+      "w324occ2",
+      "w20occ8",
+      "w14803",
+      "w3259",
+      "w1064",
+      "w324occ3",
+      "w109",
+      "p9occ3",
+      "w443",
+      "w11443",
+      "p26occ9",
+      "w2731",
+      "w1886",
+      "p26occ10",
+      "w8025",
+      "w13305",
+      "p7occ10",
+      "w1797",
+      "w8518",
+      "p26occ11",
+      "w356",
+      "w5226",
+      "p26occ12",
+      "w161occ2",
+      "w569",
+      "w7657",
+      "w14786",
+      "w220",
+      "w20occ9",
+      "w2480",
+      "w38occ8",
+      "w20occ10",
+      "w340occ2",
+      "w7934",
+      "p7occ11",
+      "w10occ5",
+      "w11900",
+      "w605",
+      "w20occ11",
+      "w14714",
+      "w69occ3",
+      "w978",
+      "w359",
+      "w253",
+      "w5093",
+      "w362occ2",
+      "p26occ13",
+      "w20occ12",
+      "w11473",
+      "w27occ4",
+      "w4951",
+      "w10957",
+      "w19occ2",
+      "w20occ13",
+      "w10991",
+      "p7occ12"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "And Falcon Ridge… remained empty. A place of pilgrimage for scholars who came to study Mika’s archives, to sit in the silence where the First Tongue had been transcribed. Geralt was its only permanent resident. The keeper of the quiet.",
+     "occ": [
+      "w658",
+      "w14716occ2",
+      "w11265occ2",
+      "p4712",
+      "w286",
+      "w6677",
+      "p7occ27",
+      "w233occ2",
+      "w2711occ2",
+      "w38occ11",
+      "w14807",
+      "w324occ5",
+      "w4389",
+      "w81occ2",
+      "w849",
+      "w71occ8",
+      "w6234",
+      "w7362",
+      "p4552occ3",
+      "w303",
+      "p26occ30",
+      "w71occ9",
+      "w1345",
+      "w19occ4",
+      "w20occ18",
+      "w665",
+      "w29occ2",
+      "w20occ19",
+      "w1678",
+      "w2047",
+      "w98occ4",
+      "w244",
+      "w14808",
+      "p7occ28",
+      "w6822occ2",
+      "w69occ6",
+      "w265occ2",
+      "w507occ2",
+      "w942",
+      "w14128",
+      "p7occ29",
+      "w10occ9",
+      "w7237",
+      "w38occ12",
+      "w20occ20",
+      "w1783occ3",
+      "p7occ30"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w658",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "No Anunnaki signals had been detected in eight years. No corruption blooms. No temporal rifts. The network held. The land, though scarred, was clean.",
+     "occ": [
+      "w1865",
+      "w2976",
+      "w8811",
+      "w98occ5",
+      "w244occ2",
+      "w228",
+      "w19occ5",
+      "w2110occ2",
+      "w144occ5",
+      "p7occ31",
+      "w1865occ2",
+      "w5265",
+      "w2460",
+      "p7occ32",
+      "w1865occ3",
+      "w133",
+      "w9195",
+      "p7occ33",
+      "w10occ10",
+      "w2800",
+      "w2243",
+      "p7occ34",
+      "w10occ11",
+      "w460",
+      "p26occ31",
+      "w247occ2",
+      "w4618",
+      "p26occ32",
+      "w69occ7",
+      "w4719",
+      "p7occ35"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w1865",
+     "in_pass2": true
+    },
+    {
+     "line": 78,
+     "kind": "surroundings",
+     "words": "Geralt felt the disturbance through the network’s echo—a pressure, a wrongness. He was at Falcon Ridge, tending the little garden Mika had started. He straightened, his wings unfolding in a single, sharp motion. He didn’t run. He leapt from the ridge, caught the air, and glided toward Ironspire.",
+     "occ": [
+      "w6822occ5",
+      "w1077occ2",
+      "w20occ32",
+      "w1503",
+      "w35",
+      "w20occ33",
+      "w2800occ2",
+      "p4552occ6",
+      "w3708",
+      "p9occ10",
+      "w27occ22",
+      "w527",
+      "p26occ46",
+      "w27occ23",
+      "w2903",
+      "p7occ61",
+      "w3138occ8",
+      "w69occ15",
+      "w220occ6",
+      "w14716occ3",
+      "w11265occ3",
+      "p26occ47",
+      "w11953",
+      "w20occ34",
+      "w978occ2",
+      "w2459",
+      "w7362occ2",
+      "w98occ6",
+      "w2466",
+      "p7occ62",
+      "w3138occ9",
+      "w10791",
+      "p26occ48",
+      "w136occ7",
+      "w4537occ2",
+      "w2234",
+      "w19occ12",
+      "w27occ24",
+      "w1201",
+      "p26occ49",
+      "w4707",
+      "w1861",
+      "p7occ63",
+      "w3138occ10",
+      "w695occ5",
+      "p10997occ5",
+      "w1490",
+      "p7occ64",
+      "w3138occ11",
+      "w11607",
+      "w63occ3",
+      "w20occ35",
+      "w3342",
+      "p26occ50",
+      "w1652",
+      "w20occ36",
+      "w1245occ3",
+      "p26occ51",
+      "w24occ8",
+      "w13046",
+      "w174occ2",
+      "w2635occ6",
+      "p7occ65"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w6822occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 345,
+     "kind": "surroundings",
+     "words": "The sun set over Falcon Ridge, painting the sky in the colors of the Five Mikas: red, blue, green, white, violet.",
+     "occ": [
+      "w10occ44",
+      "w797",
+      "w1696",
+      "w490occ7",
+      "w14716occ4",
+      "w11265occ4",
+      "p26occ174",
+      "w1614",
+      "w20occ135",
+      "w445",
+      "w19occ39",
+      "w20occ136",
+      "w1382",
+      "w38occ57",
+      "w20occ137",
+      "w2023occ8",
+      "w14874occ4",
+      "p4occ16",
+      "w794occ4",
+      "p26occ175",
+      "w449",
+      "p26occ176",
+      "w1119occ2",
+      "p26occ177",
+      "w2131occ3",
+      "p26occ178",
+      "w7233occ2",
+      "p7occ282"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ44",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 16,
+     "kind": "place",
+     "words": "one place",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 18,
+     "kind": "place",
+     "words": "Falcon Ridge.",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 9.3,
+    "truncated": false,
+    "prompt_tokens": 1233,
+    "generated_tokens": 446,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | no\nf10 | yes\nf11 | yes\nf12 | yes\nf13 | yes\nf14 | yes\nf15 | yes\nf16 | yes\nf17 | yes\nf18 | no\n16 | place | one place\n18 | place | Falcon Ridge.\n20 | surroundings | The valley was green now. The stream ran clear. The hut they'd built together still stood, though he'd added a stone porch, a chimney, shelves for the trinkets people left for her—carved falcons, polished stones, dried flowers. Every week, without fail, he placed fresh blueflowers at the base of the stone marker. The scarf on the banner was little more than threads now, the bloodstain a pale ghost in the weave.\n32 | surroundings | And Falcon Ridge… remained empty. A place of pilgrimage for scholars who came to study Mika's archives, to sit in the silence where the First Tongue had been transcribed. Geralt was its only permanent resident. The keeper of the quiet.\n34 | surroundings | No Anunnaki signals had been detected in eight years. No corruption blooms. No temporal rifts. The network held. The land, though scarred, was clean.\n78 | surroundings | Geralt felt the disturbance through the network's echo—a pressure, a wrongness. He was at Falcon Ridge, tending the little garden Mika had started. He straightened, his wings unfolding in a single, sharp motion. He didn't run. He leapt from the ridge, caught the air, and glided toward Ironspire.\n345 | surroundings | The sun set over Falcon Ridge, painting the sky in the colors of the Five Mikas: red, blue, green, white, violet."
+  },
+  {
+   "key": "valley",
+   "variants": [
+    {
+     "surface": "The valley",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w10occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w2643",
+     "occs": [
+      "w2643"
+     ],
+     "line": 20,
+     "text": "valley",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w2643occ2",
+     "occs": [
+      "w2643occ2"
+     ],
+     "line": 329,
+     "text": "valley",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     329,
+     329
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The valley",
+     "status": "described",
+     "facts": 12
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    329
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "The valley was green now",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ2",
+     "place": "The valley",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "The stream ran clear",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ3",
+     "place": "The valley",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "The hut they’d built together still stood",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ4",
+     "place": "The valley",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "a stone porch",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ2",
+     "place": "The valley",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "a chimney",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ3",
+     "place": "The valley",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "shelves",
+     "ref": "bureaucratic_debt/the_ledger_born#w4995",
+     "place": "The valley",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "carved falcons",
+     "ref": "bureaucratic_debt/the_ledger_born#w443",
+     "place": "The valley",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "polished stones",
+     "ref": "bureaucratic_debt/the_ledger_born#w2731",
+     "place": "The valley",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "dried flowers",
+     "ref": "bureaucratic_debt/the_ledger_born#w8025",
+     "place": "The valley",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "fresh blueflowers",
+     "ref": "bureaucratic_debt/the_ledger_born#w7657",
+     "place": "The valley",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "The scarf on the banner",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ5",
+     "place": "The valley",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "the bloodstain",
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ12",
+     "place": "The valley",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "appearance",
+     "words": "green",
+     "occ": [
+      "w1119"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w1119",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "The stream ran clear",
+     "occ": [
+      "w10occ3",
+      "w4816",
+      "w1769",
+      "w1867"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "The hut they’d built together still stood",
+     "occ": [
+      "w10occ4",
+      "w8105",
+      "w139",
+      "p10894",
+      "w772",
+      "w1230",
+      "w428",
+      "w464"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "a stone porch",
+     "occ": [
+      "w27occ2",
+      "w340",
+      "w14788"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "a chimney",
+     "occ": [
+      "w27occ3",
+      "w14802"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "shelves",
+     "occ": [
+      "w4995"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w4995",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "carved falcons",
+     "occ": [
+      "w443",
+      "w11443"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w443",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "polished stones",
+     "occ": [
+      "w2731",
+      "w1886"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w2731",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "dried flowers",
+     "occ": [
+      "w8025",
+      "w13305"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w8025",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "fresh blueflowers",
+     "occ": [
+      "w7657",
+      "w14786"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w7657",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "The scarf on the banner",
+     "occ": [
+      "w10occ5",
+      "w11900",
+      "w605",
+      "w20occ11",
+      "w14714"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "the bloodstain",
+     "occ": [
+      "w20occ12",
+      "w11473"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ12",
+     "in_pass2": true
+    },
+    {
+     "line": 329,
+     "kind": "spatial",
+     "words": "Geralt looked at the grave, then at the valley, then at the distant spire",
+     "occ": [
+      "w6822occ38",
+      "w1132occ3",
+      "w220occ16",
+      "w20occ128",
+      "w8648occ2",
+      "p26occ171",
+      "w235occ3",
+      "w220occ17",
+      "w20occ129",
+      "w2643occ2",
+      "p26occ172",
+      "w235occ4",
+      "w220occ18",
+      "w20occ130",
+      "w1707",
+      "w4655occ2"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w6822occ38",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.4,
+    "truncated": false,
+    "prompt_tokens": 890,
+    "generated_tokens": 208,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\n20 | appearance | green\n20 | surroundings | The stream ran clear\n20 | surroundings | The hut they'd built together still stood\n20 | surroundings | a stone porch\n20 | surroundings | a chimney\n20 | surroundings | shelves\n20 | surroundings | carved falcons\n20 | surroundings | polished stones\n20 | surroundings | dried flowers\n20 | surroundings | fresh blueflowers\n20 | surroundings | The scarf on the banner\n20 | surroundings | the bloodstain\n329 | spatial | Geralt looked at the grave, then at the valley, then at the distant spire"
+  },
+  {
+   "key": "stream",
+   "variants": [
+    {
+     "surface": "The stream",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w10occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w4816",
+     "occs": [
+      "w4816"
+     ],
+     "line": 20,
+     "text": "stream",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The stream",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "The valley was green now",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ2",
+     "place": "The stream",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "The stream ran clear",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ3",
+     "place": "The stream",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "a stone porch",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ2",
+     "place": "The stream",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "a chimney",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ3",
+     "place": "The stream",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "shelves",
+     "ref": "bureaucratic_debt/the_ledger_born#w4995",
+     "place": "The stream",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "carved falcons",
+     "ref": "bureaucratic_debt/the_ledger_born#w443",
+     "place": "The stream",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "polished stones",
+     "ref": "bureaucratic_debt/the_ledger_born#w2731",
+     "place": "The stream",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "dried flowers",
+     "ref": "bureaucratic_debt/the_ledger_born#w8025",
+     "place": "The stream",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "blueflowers",
+     "ref": "bureaucratic_debt/the_ledger_born#w14786",
+     "place": "The stream",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "the stone marker",
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ10",
+     "place": "The stream",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "The scarf on the banner",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ5",
+     "place": "The stream",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "The valley was green now",
+     "occ": [
+      "w10occ2",
+      "w2643",
+      "w69occ2",
+      "w1119",
+      "w362"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 796,
+    "generated_tokens": 73,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n20 | surroundings | The valley was green now"
+  },
+  {
+   "key": "hut",
+   "variants": [
+    {
+     "surface": "The hut",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w10occ4"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w8105",
+     "occs": [
+      "w8105"
+     ],
+     "line": 20,
+     "text": "hut",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The hut",
+     "status": "described",
+     "facts": 12
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "The hut they’d built together still stood",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ4",
+     "place": "The hut",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "a stone porch",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ2",
+     "place": "The hut",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "a chimney",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ3",
+     "place": "The hut",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "shelves",
+     "ref": "bureaucratic_debt/the_ledger_born#w4995",
+     "place": "The hut",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "stone marker",
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ2",
+     "place": "The hut",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "The valley was green now",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ2",
+     "place": "The hut",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "The stream ran clear",
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ3",
+     "place": "The hut",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "carved falcons",
+     "ref": "bureaucratic_debt/the_ledger_born#w443",
+     "place": "The hut",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "polished stones",
+     "ref": "bureaucratic_debt/the_ledger_born#w2731",
+     "place": "The hut",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "dried flowers",
+     "ref": "bureaucratic_debt/the_ledger_born#w8025",
+     "place": "The hut",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "fresh blueflowers",
+     "ref": "bureaucratic_debt/the_ledger_born#w7657",
+     "place": "The hut",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "the bloodstain a pale ghost",
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ12",
+     "place": "The hut",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "The valley was green now. The stream ran clear.",
+     "occ": [
+      "w10occ2",
+      "w2643",
+      "w69occ2",
+      "w1119",
+      "w362",
+      "p7occ8",
+      "w10occ3",
+      "w4816",
+      "w1769",
+      "w1867",
+      "p7occ9"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 820,
+    "generated_tokens": 85,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\n20 | surroundings | The valley was green now. The stream ran clear."
+  },
+  {
+   "key": "stone porch",
+   "variants": [
+    {
+     "surface": "a stone porch",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w27occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340",
+     "occs": [
+      "w340",
+      "w14788"
+     ],
+     "line": 20,
+     "text": "stone porch",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a stone porch",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "stone porch",
+     "ref": "bureaucratic_debt/the_ledger_born#w340",
+     "place": "a stone porch",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "hut they’d built together",
+     "ref": "bureaucratic_debt/the_ledger_born#w8105",
+     "place": "a stone porch",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "valley",
+     "ref": "bureaucratic_debt/the_ledger_born#w2643",
+     "place": "a stone porch",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "stream",
+     "ref": "bureaucratic_debt/the_ledger_born#w4816",
+     "place": "a stone porch",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "green",
+     "ref": "bureaucratic_debt/the_ledger_born#w1119",
+     "place": "a stone porch",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "stone marker",
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ2",
+     "place": "a stone porch",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "The valley was green now. The stream ran clear. The hut they’d built together still stood, though he’d added a stone porch, a chimney, shelves for the trinkets people left for her—carved falcons, polished stones, dried flowers. Every week, without fail, he placed fresh blueflowers at the base of the stone marker. The scarf on the banner was little more than threads now, the bloodstain a pale ghost in the weave.",
+     "occ": [
+      "w10occ2",
+      "w2643",
+      "w69occ2",
+      "w1119",
+      "w362",
+      "p7occ8",
+      "w10occ3",
+      "w4816",
+      "w1769",
+      "w1867",
+      "p7occ9",
+      "w10occ4",
+      "w8105",
+      "w139",
+      "p10894",
+      "w772",
+      "w1230",
+      "w428",
+      "w464",
+      "p26occ6",
+      "w247",
+      "w161",
+      "p10894occ2",
+      "w317",
+      "w27occ2",
+      "w340",
+      "w14788",
+      "p26occ7",
+      "w27occ3",
+      "w14802",
+      "p26occ8",
+      "w4995",
+      "w324occ2",
+      "w20occ8",
+      "w14803",
+      "w3259",
+      "w1064",
+      "w324occ3",
+      "w109",
+      "p9occ3",
+      "w443",
+      "w11443",
+      "p26occ9",
+      "w2731",
+      "w1886",
+      "p26occ10",
+      "w8025",
+      "w13305",
+      "p7occ10",
+      "w1797",
+      "w8518",
+      "p26occ11",
+      "w356",
+      "w5226",
+      "p26occ12",
+      "w161occ2",
+      "w569",
+      "w7657",
+      "w14786",
+      "w220",
+      "w20occ9",
+      "w2480",
+      "w38occ8",
+      "w20occ10",
+      "w340occ2",
+      "w7934",
+      "p7occ11",
+      "w10occ5",
+      "w11900",
+      "w605",
+      "w20occ11",
+      "w14714",
+      "w69occ3",
+      "w978",
+      "w359",
+      "w253",
+      "w5093",
+      "w362occ2",
+      "p26occ13",
+      "w20occ12",
+      "w11473",
+      "w27occ4",
+      "w4951",
+      "w10957",
+      "w19occ2",
+      "w20occ13",
+      "w10991",
+      "p7occ12"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 749,
+    "generated_tokens": 136,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\n20 | surroundings | The valley was green now. The stream ran clear. The hut they'd built together still stood, though he'd added a stone porch, a chimney, shelves for the trinkets people left for her—carved falcons, polished stones, dried flowers. Every week, without fail, he placed fresh blueflowers at the base of the stone marker. The scarf on the banner was little more than threads now, the bloodstain a pale ghost in the weave."
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w340occ3"
+    },
+    {
+     "surface": "the stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ117"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 20,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 20,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 180,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 212,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 249,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 249,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ7",
+     "occs": [
+      "w340occ7"
+     ],
+     "line": 295,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ8",
+     "occs": [
+      "w340occ8"
+     ],
+     "line": 303,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ9",
+     "occs": [
+      "w340occ9"
+     ],
+     "line": 315,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ10",
+     "occs": [
+      "w340occ10"
+     ],
+     "line": 327,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     210,
+     214
+    ],
+    [
+     249,
+     249
+    ],
+    [
+     295,
+     295
+    ],
+    [
+     301,
+     305
+    ],
+    [
+     315,
+     315
+    ],
+    [
+     327,
+     327
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chimney",
+   "variants": [
+    {
+     "surface": "a chimney",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w27occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14802",
+     "occs": [
+      "w14802"
+     ],
+     "line": 20,
+     "text": "chimney",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a chimney",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "a chimney",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ3",
+     "place": "a chimney",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "appearance",
+     "words": "a chimney",
+     "occ": [
+      "w27occ3",
+      "w14802"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 697,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n20 | appearance | a chimney"
+  },
+  {
+   "key": "shelves",
+   "variants": [
+    {
+     "surface": "shelves",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w4995"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w4995",
+     "occs": [
+      "w4995"
+     ],
+     "line": 20,
+     "text": "shelves",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "shelves",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "green",
+     "ref": "bureaucratic_debt/the_ledger_born#w1119",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "stream ran clear",
+     "ref": "bureaucratic_debt/the_ledger_born#w4816",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "hut they’d built together",
+     "ref": "bureaucratic_debt/the_ledger_born#w8105",
+     "place": "shelves",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "stone porch",
+     "ref": "bureaucratic_debt/the_ledger_born#w340",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "chimney",
+     "ref": "bureaucratic_debt/the_ledger_born#w14802",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "shelves for the trinkets people left for her",
+     "ref": "bureaucratic_debt/the_ledger_born#w4995",
+     "place": "shelves",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "dried flowers",
+     "ref": "bureaucratic_debt/the_ledger_born#w8025",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "blueflowers",
+     "ref": "bureaucratic_debt/the_ledger_born#w14786",
+     "place": "shelves",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "green",
+     "occ": [
+      "w1119"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w1119",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "stream ran clear",
+     "occ": [
+      "w4816",
+      "w1769",
+      "w1867"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w4816",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "hut they’d built together",
+     "occ": [
+      "w8105",
+      "w139",
+      "p10894",
+      "w772",
+      "w1230"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w8105",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "stone porch",
+     "occ": [
+      "w340",
+      "w14788"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w340",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "chimney",
+     "occ": [
+      "w14802"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w14802",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "function",
+     "words": "shelves for the trinkets people left for her",
+     "occ": [
+      "w4995",
+      "w324occ2",
+      "w20occ8",
+      "w14803",
+      "w3259",
+      "w1064",
+      "w324occ3",
+      "w109"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w4995",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "dried flowers",
+     "occ": [
+      "w8025",
+      "w13305"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w8025",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "blueflowers",
+     "occ": [
+      "w14786"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w14786",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 774,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | yes\nf7 | no\nf8 | no\n20 | surroundings | green\n20 | surroundings | stream ran clear\n20 | surroundings | hut they'd built together\n20 | surroundings | stone porch\n20 | surroundings | chimney\n20 | function | shelves for the trinkets people left for her\n20 | surroundings | dried flowers\n20 | surroundings | blueflowers"
+  },
+  {
+   "key": "blueflowers",
+   "variants": [
+    {
+     "surface": "blueflowers",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w14786occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14786",
+     "occs": [
+      "w14786"
+     ],
+     "line": 20,
+     "text": "blueflowers",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14786occ2",
+     "occs": [
+      "w14786occ2"
+     ],
+     "line": 317,
+     "text": "blueflowers",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     315,
+     319
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "stone marker",
+   "variants": [
+    {
+     "surface": "the stone marker",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ2",
+     "occs": [
+      "w340occ2",
+      "w7934"
+     ],
+     "line": 20,
+     "text": "stone marker",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ9",
+     "occs": [
+      "w340occ9",
+      "w7934occ2"
+     ],
+     "line": 315,
+     "text": "stone marker",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     315,
+     315
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the stone marker",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    315
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "green",
+     "ref": "bureaucratic_debt/the_ledger_born#w1119",
+     "place": "the stone marker",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "stream ran clear",
+     "ref": "bureaucratic_debt/the_ledger_born#w4816",
+     "place": "the stone marker",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "hut they’d built together still stood",
+     "ref": "bureaucratic_debt/the_ledger_born#w8105",
+     "place": "the stone marker",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "stone porch",
+     "ref": "bureaucratic_debt/the_ledger_born#w340",
+     "place": "the stone marker",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "chimney",
+     "ref": "bureaucratic_debt/the_ledger_born#w14802",
+     "place": "the stone marker",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "shelves",
+     "ref": "bureaucratic_debt/the_ledger_born#w4995",
+     "place": "the stone marker",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "dried flowers",
+     "ref": "bureaucratic_debt/the_ledger_born#w8025",
+     "place": "the stone marker",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "green",
+     "occ": [
+      "w1119"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w1119",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "stream ran clear",
+     "occ": [
+      "w4816",
+      "w1769",
+      "w1867"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w4816",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "hut they’d built together still stood",
+     "occ": [
+      "w8105",
+      "w139",
+      "p10894",
+      "w772",
+      "w1230",
+      "w428",
+      "w464"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w8105",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "stone porch",
+     "occ": [
+      "w340",
+      "w14788"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w340",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "chimney",
+     "occ": [
+      "w14802"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w14802",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "shelves",
+     "occ": [
+      "w4995"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w4995",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "dried flowers",
+     "occ": [
+      "w8025",
+      "w13305"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w8025",
+     "in_pass2": true
+    },
+    {
+     "line": 315,
+     "kind": "surroundings",
+     "words": "He was simply there",
+     "occ": [
+      "w3138occ29",
+      "w69occ48",
+      "w837occ2",
+      "w207occ4"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w3138occ29",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 831,
+    "generated_tokens": 115,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n20 | surroundings | green\n20 | surroundings | stream ran clear\n20 | surroundings | hut they'd built together still stood\n20 | surroundings | stone porch\n20 | surroundings | chimney\n20 | surroundings | shelves\n20 | surroundings | dried flowers\n315 | surroundings | He was simply there"
+  },
+  {
+   "key": "some to farm",
+   "variants": [
+    {
+     "surface": "some to farm",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w544occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w544occ3",
+     "occs": [
+      "w544occ3",
+      "w71occ5",
+      "w11367"
+     ],
+     "line": 26,
+     "text": "some to farm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "some to farm",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    26,
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 26,
+     "words": "east",
+     "ref": "bureaucratic_debt/the_ledger_born#w8963",
+     "place": "some to farm",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "Walls three times as high",
+     "ref": "bureaucratic_debt/the_ledger_born#w8066",
+     "place": "some to farm",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "towers",
+     "ref": "bureaucratic_debt/the_ledger_born#w7706",
+     "place": "some to farm",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "forges",
+     "ref": "bureaucratic_debt/the_ledger_born#w3998",
+     "place": "some to farm",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "A marketplace",
+     "ref": "bureaucratic_debt/the_ledger_born#w233",
+     "place": "some to farm",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "a school",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ9",
+     "place": "some to farm",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "a temple",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ10",
+     "place": "some to farm",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 26,
+     "kind": "place",
+     "words": "some to farm",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 767,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n26 | place | some to farm"
+  },
+  {
+   "key": "walls",
+   "variants": [
+    {
+     "surface": "Walls",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w8066"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1114",
+     "occs": [
+      "w1114"
+     ],
+     "line": 14,
+     "text": "walls",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w8066",
+     "occs": [
+      "w8066"
+     ],
+     "line": 28,
+     "text": "Walls",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Walls",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    28,
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "Walls three times as high",
+     "ref": "bureaucratic_debt/the_ledger_born#w8066",
+     "place": "Walls",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "towers",
+     "ref": "bureaucratic_debt/the_ledger_born#w7706",
+     "place": "Walls",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "forges",
+     "ref": "bureaucratic_debt/the_ledger_born#w3998",
+     "place": "Walls",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "marketplace",
+     "ref": "bureaucratic_debt/the_ledger_born#w14806",
+     "place": "Walls",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "school",
+     "ref": "bureaucratic_debt/the_ledger_born#w14698",
+     "place": "Walls",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "temple",
+     "ref": "bureaucratic_debt/the_ledger_born#w9070",
+     "place": "Walls",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "Spire",
+     "ref": "bureaucratic_debt/the_ledger_born#w11128occ2",
+     "place": "Walls",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "soft, steady glow",
+     "ref": "bureaucratic_debt/the_ledger_born#w1723",
+     "place": "Walls",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "Walls three times as high",
+     "occ": [
+      "w8066",
+      "w696",
+      "w853",
+      "w52",
+      "w2758"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w8066",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 14,
+     "kind": "other",
+     "words": "mending walls",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 879,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n14 | other | mending walls\n28 | appearance | Walls three times as high"
+  },
+  {
+   "key": "towers",
+   "variants": [
+    {
+     "surface": "towers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w7706"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w7706",
+     "occs": [
+      "w7706"
+     ],
+     "line": 28,
+     "text": "towers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "towers",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "towers",
+     "ref": "bureaucratic_debt/the_ledger_born#w7706",
+     "place": "towers",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "Walls three times as high",
+     "ref": "bureaucratic_debt/the_ledger_born#w8066",
+     "place": "towers",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "soft, steady glow",
+     "ref": "bureaucratic_debt/the_ledger_born#w1723",
+     "place": "towers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "Walls three times as high, towers, forges that rang from dawn till dusk",
+     "occ": [
+      "w8066",
+      "w696",
+      "w853",
+      "w52",
+      "w2758",
+      "p26occ21",
+      "w7706",
+      "p26occ22",
+      "w3998",
+      "w60",
+      "w7088",
+      "w63",
+      "w1674",
+      "w6746",
+      "w5256"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w8066",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 726,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\n28 | surroundings | Walls three times as high, towers, forges that rang from dawn till dusk"
+  },
+  {
+   "key": "marketplace",
+   "variants": [
+    {
+     "surface": "A marketplace",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w233"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14806",
+     "occs": [
+      "w14806"
+     ],
+     "line": 28,
+     "text": "marketplace",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "A marketplace",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "Walls three times as high, towers, forges",
+     "ref": "bureaucratic_debt/the_ledger_born#w8066",
+     "place": "A marketplace",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "A marketplace, a school, a temple",
+     "ref": "bureaucratic_debt/the_ledger_born#w233",
+     "place": "A marketplace",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "just a quiet space",
+     "ref": "bureaucratic_debt/the_ledger_born#w1079",
+     "place": "A marketplace",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "forges that rang from dawn till dusk. Population: over eight hundred. A marketplace, a school, a temple to no god in particular—just a quiet space for remembrance.",
+     "occ": [
+      "w3998",
+      "w60",
+      "w7088",
+      "w63",
+      "w1674",
+      "w6746",
+      "w5256",
+      "p7occ22",
+      "w4554",
+      "p4occ3",
+      "w490",
+      "w2110",
+      "w297",
+      "p7occ23",
+      "w233",
+      "w14806",
+      "p26occ23",
+      "w27occ9",
+      "w14698",
+      "p26occ24",
+      "w27occ10",
+      "w9070",
+      "w71occ7",
+      "w828occ2",
+      "w8628",
+      "w19occ3",
+      "w3813",
+      "p9occ6",
+      "w1079",
+      "w27occ11",
+      "w1783occ2",
+      "w190",
+      "w324occ4",
+      "w6769",
+      "p7occ24"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w3998",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 690,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\n28 | surroundings | forges that rang from dawn till dusk. Population: over eight hundred. A marketplace, a school, a temple to no god in particular—just a quiet space for remembrance."
+  },
+  {
+   "key": "school",
+   "variants": [
+    {
+     "surface": "a school",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w27occ9"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14698",
+     "occs": [
+      "w14698"
+     ],
+     "line": 28,
+     "text": "school",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a school",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "Walls three times as high, towers, forges that rang from dawn till dusk",
+     "ref": "bureaucratic_debt/the_ledger_born#w8066",
+     "place": "a school",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "A marketplace, a school, a temple to no god in particular—just a quiet space for remembrance",
+     "ref": "bureaucratic_debt/the_ledger_born#w233",
+     "place": "a school",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "A marketplace, a school, a temple to no god in particular—just a quiet space for remembrance",
+     "occ": [
+      "w233",
+      "w14806",
+      "p26occ23",
+      "w27occ9",
+      "w14698",
+      "p26occ24",
+      "w27occ10",
+      "w9070",
+      "w71occ7",
+      "w828occ2",
+      "w8628",
+      "w19occ3",
+      "w3813",
+      "p9occ6",
+      "w1079",
+      "w27occ11",
+      "w1783occ2",
+      "w190",
+      "w324occ4",
+      "w6769"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w233",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 694,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n28 | surroundings | a marketplace, a school, a temple to no god in particular—just a quiet space for remembrance"
+  },
+  {
+   "key": "temple",
+   "variants": [
+    {
+     "surface": "a temple",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w27occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w9070",
+     "occs": [
+      "w9070"
+     ],
+     "line": 28,
+     "text": "temple",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a temple",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "a temple to no god in particular",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ10",
+     "place": "a temple",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "just a quiet space for remembrance",
+     "ref": "bureaucratic_debt/the_ledger_born#w1079",
+     "place": "a temple",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "function",
+     "words": "a temple to no god in particular—just a quiet space for remembrance",
+     "occ": [
+      "w27occ10",
+      "w9070",
+      "w71occ7",
+      "w828occ2",
+      "w8628",
+      "w19occ3",
+      "w3813",
+      "p9occ6",
+      "w1079",
+      "w27occ11",
+      "w1783occ2",
+      "w190",
+      "w324occ4",
+      "w6769"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ10",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 670,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n28 | function | a temple to no god in particular—just a quiet space for remembrance"
+  },
+  {
+   "key": "star needle",
+   "variants": [
+    {
+     "surface": "the Star Needle",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ16"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w6579",
+     "occs": [
+      "w6579",
+      "w3448"
+     ],
+     "line": 30,
+     "text": "Star Needle",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Star Needle",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 30,
+     "words": "soft, steady glow",
+     "ref": "bureaucratic_debt/the_ledger_born#w1723",
+     "place": "the Star Needle",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "Sundrift Spire-town",
+     "ref": "bureaucratic_debt/the_ledger_born#w11361occ2",
+     "place": "the Star Needle",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "at the base of the Star Needle",
+     "occ": [
+      "w220occ2",
+      "w20occ15",
+      "w2480occ2",
+      "w38occ9",
+      "w20occ16",
+      "w6579",
+      "w3448"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w220occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 663,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n30 | surroundings | at the base of the Star Needle"
+  },
+  {
+   "key": "mika's archives",
+   "variants": [
+    {
+     "surface": "Mika’s archives",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w7362"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w7362",
+     "occs": [
+      "w7362",
+      "p4552occ3",
+      "w303"
+     ],
+     "line": 32,
+     "text": "Mika’s archives",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     32,
+     32
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mika’s archives",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    32
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 32,
+     "words": "silence",
+     "ref": "bureaucratic_debt/the_ledger_born#w665",
+     "place": "Mika’s archives",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "Mika’s archives",
+     "ref": "bureaucratic_debt/the_ledger_born#w7362",
+     "place": "Mika’s archives",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "A place of pilgrimage for scholars who came to study Mika’s archives",
+     "occ": [
+      "w233occ2",
+      "w2711occ2",
+      "w38occ11",
+      "w14807",
+      "w324occ5",
+      "w4389",
+      "w81occ2",
+      "w849",
+      "w71occ8",
+      "w6234",
+      "w7362",
+      "p4552occ3",
+      "w303"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w233occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 660,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n32 | surroundings | a place of pilgrimage for scholars who came to study Mika's archives"
+  },
+  {
+   "key": "land",
+   "variants": [
+    {
+     "surface": "The land",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w10occ11"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w460",
+     "occs": [
+      "w460"
+     ],
+     "line": 34,
+     "text": "land",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w460occ2",
+     "occs": [
+      "w460occ2"
+     ],
+     "line": 291,
+     "text": "land",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ],
+    [
+     291,
+     291
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The land",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34,
+    291
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 34,
+     "words": "scarred",
+     "ref": "bureaucratic_debt/the_ledger_born#w4618",
+     "place": "The land",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "clean",
+     "ref": "bureaucratic_debt/the_ledger_born#w4719",
+     "place": "The land",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 34,
+     "kind": "appearance",
+     "words": "The land, though scarred, was clean.",
+     "occ": [
+      "w10occ11",
+      "w460",
+      "p26occ31",
+      "w247occ2",
+      "w4618",
+      "p26occ32",
+      "w69occ7",
+      "w4719",
+      "p7occ35"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ11",
+     "in_pass2": true
+    },
+    {
+     "line": 291,
+     "kind": "surroundings",
+     "words": "To this land.",
+     "occ": [
+      "w684occ5",
+      "w530occ6",
+      "w460occ2",
+      "p123occ86"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w684occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 691,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n34 | appearance | The land, though scarred, was clean.\n291 | surroundings | To this land."
+  },
+  {
+   "key": "eastern badlands",
+   "variants": [
+    {
+     "surface": "the eastern badlands",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ21"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w8015",
+     "occs": [
+      "w8015",
+      "w13758"
+     ],
+     "line": 46,
+     "text": "eastern badlands",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the eastern badlands",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "as though he’d always been there",
+     "occ": [
+      "w52occ2",
+      "w247occ3",
+      "w161occ5",
+      "p10894occ3",
+      "w366occ2",
+      "w244occ3",
+      "w207"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w52occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 700,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n46 | surroundings | as though he'd always been there"
+  },
+  {
+   "key": "ironspire's outer gate",
+   "variants": [
+    {
+     "surface": "Ironspire’s outer gate",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w2635occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ5",
+     "occs": [
+      "w2635occ5",
+      "p4552occ4",
+      "w12468",
+      "w8675"
+     ],
+     "line": 46,
+     "text": "Ironspire’s outer gate",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire’s outer gate",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 46,
+     "words": "Ironspire’s outer gate",
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ5",
+     "place": "Ironspire’s outer gate",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "armor the color of cooled magma",
+     "ref": "bureaucratic_debt/the_ledger_born#w7457occ2",
+     "place": "Ironspire’s outer gate",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "heat-scarred and pitted",
+     "ref": "bureaucratic_debt/the_ledger_born#w536",
+     "place": "Ironspire’s outer gate",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "helm was a split-visor design",
+     "ref": "bureaucratic_debt/the_ledger_born#w8927",
+     "place": "Ironspire’s outer gate",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "slit glowing with a dull, ember-red light",
+     "ref": "bureaucratic_debt/the_ledger_born#w11070",
+     "place": "Ironspire’s outer gate",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "heavy, weighted chain wrapped around his torso and left arm",
+     "ref": "bureaucratic_debt/the_ledger_born#w4146",
+     "place": "Ironspire’s outer gate",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "cool air",
+     "ref": "bureaucratic_debt/the_ledger_born#w2144",
+     "place": "Ironspire’s outer gate",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "eastern badlands",
+     "occ": [
+      "w8015",
+      "w13758"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w8015",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "Ironspire’s outer gate",
+     "occ": [
+      "w2635occ5",
+      "p4552occ4",
+      "w12468",
+      "w8675"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "cool air",
+     "occ": [
+      "w2144",
+      "w1245"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w2144",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 853,
+    "generated_tokens": 69,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n46 | surroundings | eastern badlands\n46 | surroundings | Ironspire's outer gate\n48 | surroundings | cool air"
+  },
+  {
+   "key": "gate",
+   "variants": [
+    {
+     "surface": "The gate",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w10occ13"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w8675",
+     "occs": [
+      "w8675"
+     ],
+     "line": 46,
+     "text": "gate",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w8675occ2",
+     "occs": [
+      "w8675occ2"
+     ],
+     "line": 48,
+     "text": "gate",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ],
+    [
+     48,
+     48
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The gate",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 46,
+     "words": "armor the color of cooled magma, heat-scarred and pitted",
+     "ref": "bureaucratic_debt/the_ledger_born#w7457occ2",
+     "place": "The gate",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "helm was a split-visor design, the slit glowing with a dull, ember-red light",
+     "ref": "bureaucratic_debt/the_ledger_born#w8927",
+     "place": "The gate",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "Ironspire’s outer gate",
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ5",
+     "place": "The gate",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "cool air",
+     "ref": "bureaucratic_debt/the_ledger_born#w2144",
+     "place": "The gate",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "appearance",
+     "words": "armor the color of cooled magma, heat-scarred and pitted",
+     "occ": [
+      "w7457occ2",
+      "w20occ22",
+      "w1504",
+      "w38occ14",
+      "w7051",
+      "w4489",
+      "p26occ34",
+      "w536",
+      "p189occ9",
+      "w4618occ2",
+      "w24occ6",
+      "w13857"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w7457occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "appearance",
+     "words": "helm was a split-visor design, the slit glowing with a dull, ember-red light",
+     "occ": [
+      "w8927",
+      "w69occ9",
+      "w27occ16",
+      "w7115",
+      "p189occ10",
+      "w12488",
+      "w1897",
+      "p26occ35",
+      "w20occ23",
+      "w11070",
+      "w1837",
+      "w88occ3",
+      "w27occ17",
+      "w7112",
+      "p26occ36",
+      "w5575",
+      "p189occ11",
+      "w794",
+      "w1136"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w8927",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "eastern badlands",
+     "occ": [
+      "w8015",
+      "w13758"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w8015",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "Ironspire’s outer gate",
+     "occ": [
+      "w2635occ5",
+      "p4552occ4",
+      "w12468",
+      "w8675"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w2635occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "cool air",
+     "occ": [
+      "w2144",
+      "w1245"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w2144",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 839,
+    "generated_tokens": 103,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\n46 | appearance | armor the color of cooled magma, heat-scarred and pitted\n46 | appearance | helm was a split-visor design, the slit glowing with a dull, ember-red light\n46 | surroundings | eastern badlands\n46 | surroundings | Ironspire's outer gate\n48 | surroundings | cool air"
+  },
+  {
+   "key": "captain",
+   "variants": [
+    {
+     "surface": "the captain",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ26"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w13670",
+     "occs": [
+      "w13670"
+     ],
+     "line": 52,
+     "text": "captain",
+     "pass1": "model"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w13670occ2",
+     "occs": [
+      "w13670occ2"
+     ],
+     "line": 62,
+     "text": "captain",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w13670occ3",
+     "occs": [
+      "w13670occ3"
+     ],
+     "line": 72,
+     "text": "captain",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     54
+    ],
+    [
+     60,
+     64
+    ],
+    [
+     70,
+     74
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "little garden",
+   "variants": [
+    {
+     "surface": "the little garden",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ34"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w978occ2",
+     "occs": [
+      "w978occ2",
+      "w2459"
+     ],
+     "line": 78,
+     "text": "little garden",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     78,
+     78
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the little garden",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    78
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 78,
+     "words": "the little garden",
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ34",
+     "place": "the little garden",
+     "verdict": "yes"
+    },
+    {
+     "line": 78,
+     "words": "at Falcon Ridge",
+     "ref": "bureaucratic_debt/the_ledger_born#w220occ6",
+     "place": "the little garden",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 78,
+     "kind": "surroundings",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716occ3",
+      "w11265occ3"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w14716occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 686,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n78 | surroundings | Falcon Ridge"
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "the air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ118"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 48,
+     "text": "air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1245occ2",
+     "occs": [
+      "w1245occ2"
+     ],
+     "line": 70,
+     "text": "air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1245occ3",
+     "occs": [
+      "w1245occ3"
+     ],
+     "line": 78,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1245occ4",
+     "occs": [
+      "w1245occ4"
+     ],
+     "line": 112,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1245occ5",
+     "occs": [
+      "w1245occ5"
+     ],
+     "line": 156,
+     "text": "air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1245occ6",
+     "occs": [
+      "w1245occ6"
+     ],
+     "line": 178,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1245occ7",
+     "occs": [
+      "w1245occ7"
+     ],
+     "line": 182,
+     "text": "air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1245occ8",
+     "occs": [
+      "w1245occ8"
+     ],
+     "line": 198,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1245occ9",
+     "occs": [
+      "w1245occ9"
+     ],
+     "line": 241,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1245occ10",
+     "occs": [
+      "w1245occ10"
+     ],
+     "line": 295,
+     "text": "air",
+     "pass1": "model"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1245occ11",
+     "occs": [
+      "w1245occ11"
+     ],
+     "line": 305,
+     "text": "air",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     112,
+     112
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     178,
+     178
+    ],
+    [
+     182,
+     182
+    ],
+    [
+     198,
+     198
+    ],
+    [
+     241,
+     241
+    ],
+    [
+     295,
+     295
+    ],
+    [
+     301,
+     305
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "first building",
+   "variants": [
+    {
+     "surface": "the first building",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ37"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w70",
+     "occs": [
+      "w70",
+      "w899"
+     ],
+     "line": 80,
+     "text": "first building",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     78,
+     82
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the first building",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    78,
+    80,
+    82
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 80,
+     "words": "the first building",
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ37",
+     "place": "the first building",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 80,
+     "kind": "former_state",
+     "words": "fell",
+     "occ": [
+      "w584"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w584",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 722,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n80 | former_state | fell"
+  },
+  {
+   "key": "watchtower",
+   "variants": [
+    {
+     "surface": "a watchtower",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w27occ25"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14827",
+     "occs": [
+      "w14827"
+     ],
+     "line": 82,
+     "text": "watchtower",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     82
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a watchtower",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    82,
+    84
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 82,
+     "words": "a watchtower",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ25",
+     "place": "a watchtower",
+     "verdict": "yes"
+    },
+    {
+     "line": 82,
+     "words": "disconnected stones",
+     "ref": "bureaucratic_debt/the_ledger_born#w14828",
+     "place": "a watchtower",
+     "verdict": "yes"
+    },
+    {
+     "line": 82,
+     "words": "dust",
+     "ref": "bureaucratic_debt/the_ledger_born#w2508",
+     "place": "a watchtower",
+     "verdict": "yes"
+    },
+    {
+     "line": 82,
+     "words": "No fire. No smoke.",
+     "ref": "bureaucratic_debt/the_ledger_born#w1865occ5",
+     "place": "a watchtower",
+     "verdict": "yes"
+    },
+    {
+     "line": 84,
+     "words": "between Karvex and the next building",
+     "ref": "bureaucratic_debt/the_ledger_born#w22occ2",
+     "place": "a watchtower",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 82,
+     "kind": "surroundings",
+     "words": "collapsing into dust and disconnected stones",
+     "occ": [
+      "w64",
+      "w65",
+      "w2508",
+      "w24occ9",
+      "w14828",
+      "w1886occ2"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w64",
+     "in_pass2": true
+    },
+    {
+     "line": 82,
+     "kind": "former_state",
+     "words": "didn’t explode—it unmade",
+     "occ": [
+      "w695occ6",
+      "p10997occ7",
+      "w13062",
+      "p9occ11",
+      "w281occ2",
+      "w4888"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w695occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 82,
+     "kind": "rule",
+     "words": "No fire. No smoke.",
+     "occ": [
+      "w1865occ5",
+      "w3135",
+      "p7occ73",
+      "w1865occ6",
+      "w7928",
+      "p7occ74"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w1865occ5",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 82,
+     "kind": "place",
+     "words": "a watchtower",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 732,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\n82 | place | a watchtower\n82 | surroundings | collapsing into dust and disconnected stones\n82 | former_state | didn't explode—it unmade\n82 | rule | No fire. No smoke."
+  },
+  {
+   "key": "next building",
+   "variants": [
+    {
+     "surface": "the next building",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ38"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1869",
+     "occs": [
+      "w1869",
+      "w899occ2"
+     ],
+     "line": 84,
+     "text": "next building",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     86
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the next building",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    82,
+    84,
+    86
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 84,
+     "words": "a granary",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ26",
+     "place": "the next building",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 84,
+     "kind": "alias",
+     "words": "the next building—a granary",
+     "occ": [
+      "w20occ38",
+      "w1869",
+      "w899occ2",
+      "p9occ12",
+      "w27occ26",
+      "w14829"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ38",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 669,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n84 | alias | the next building—a granary"
+  },
+  {
+   "key": "granary",
+   "variants": [
+    {
+     "surface": "a granary",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w27occ26"
+    },
+    {
+     "surface": "the granary",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ55"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14829",
+     "occs": [
+      "w14829"
+     ],
+     "line": 84,
+     "text": "granary",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14829occ2",
+     "occs": [
+      "w14829occ2"
+     ],
+     "line": 126,
+     "text": "granary",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     86
+    ],
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a granary",
+     "status": "described",
+     "facts": 1
+    },
+    {
+     "surface": "the granary",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    82,
+    84,
+    86,
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 84,
+     "words": "a granary",
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ26",
+     "place": "a granary",
+     "verdict": "yes"
+    },
+    {
+     "line": 126,
+     "words": "wall of the granary",
+     "ref": "bureaucratic_debt/the_ledger_born#w1709",
+     "place": "the granary",
+     "verdict": "yes"
+    },
+    {
+     "line": 126,
+     "words": "dust",
+     "ref": "bureaucratic_debt/the_ledger_born#w2508occ2",
+     "place": "the granary",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 84,
+     "kind": "surroundings",
+     "words": "between Karvex and the next building",
+     "occ": [
+      "w22occ2",
+      "w14812occ4",
+      "w24occ10",
+      "w20occ38",
+      "w1869",
+      "w899occ2"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w22occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 126,
+     "kind": "function",
+     "words": "wall of the granary",
+     "occ": [
+      "w1709",
+      "w38occ19",
+      "w20occ55",
+      "w14829occ2"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w1709",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 760,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\n84 | surroundings | between Karvex and the next building\n126 | function | wall of the granary"
+  },
+  {
+   "key": "wall of the granary",
+   "variants": [
+    {
+     "surface": "the wall of the granary",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ54"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1709",
+     "occs": [
+      "w1709",
+      "w38occ19",
+      "w20occ55",
+      "w14829occ2"
+     ],
+     "line": 126,
+     "text": "wall of the granary",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the wall of the granary",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 126,
+     "words": "wall of the granary",
+     "ref": "bureaucratic_debt/the_ledger_born#w1709",
+     "place": "the wall of the granary",
+     "verdict": "yes"
+    },
+    {
+     "line": 126,
+     "words": "Stones",
+     "ref": "bureaucratic_debt/the_ledger_born#w11091",
+     "place": "the wall of the granary",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 126,
+     "kind": "place",
+     "words": "the wall of the granary",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 636,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n126 | place | the wall of the granary"
+  },
+  {
+   "key": "ground",
+   "variants": [
+    {
+     "surface": "the ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ69"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w196",
+     "occs": [
+      "w196"
+     ],
+     "line": 70,
+     "text": "ground",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w196occ2",
+     "occs": [
+      "w196occ2"
+     ],
+     "line": 142,
+     "text": "ground",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w196occ3",
+     "occs": [
+      "w196occ3"
+     ],
+     "line": 180,
+     "text": "ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     180,
+     180
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ground",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70,
+    142,
+    180
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 180,
+     "words": "stone flowing like liquid",
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ3",
+     "place": "the ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 180,
+     "words": "ground beneath Karvex’s feet",
+     "ref": "bureaucratic_debt/the_ledger_born#w196occ3",
+     "place": "the ground",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "rule",
+     "words": "The ground didn’t shake",
+     "occ": [
+      "w10occ17",
+      "w196",
+      "w695occ3",
+      "p10997occ3",
+      "w1856"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ17",
+     "in_pass2": false
+    },
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "The cobbles where he’d lain",
+     "occ": [
+      "w10occ27",
+      "w14846",
+      "w29occ3",
+      "w161occ9",
+      "p10894occ4",
+      "w14847"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w10occ27",
+     "in_pass2": false
+    },
+    {
+     "line": 180,
+     "kind": "function",
+     "words": "the ground beneath Karvex’s feet rejecting him",
+     "occ": [
+      "w20occ69",
+      "w196occ3",
+      "w341occ2",
+      "w14812occ25",
+      "p4552occ15",
+      "w342occ2",
+      "w11134",
+      "w3149occ6"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ69",
+     "in_pass2": true
+    },
+    {
+     "line": 180,
+     "kind": "appearance",
+     "words": "stone flowing like liquid",
+     "occ": [
+      "w340occ3",
+      "w94",
+      "w32occ3",
+      "w33"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w340occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 818,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\n70 | rule | The ground didn't shake\n142 | surroundings | The cobbles where he'd lain\n180 | function | the ground beneath Karvex's feet rejecting him\n180 | appearance | stone flowing like liquid"
+  },
+  {
+   "key": "cobbles",
+   "variants": [
+    {
+     "surface": "The cobbles",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w10occ27"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14846",
+     "occs": [
+      "w14846"
+     ],
+     "line": 142,
+     "text": "cobbles",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "vines",
+   "variants": [
+    {
+     "surface": "vines",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w11574"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w11574",
+     "occs": [
+      "w11574"
+     ],
+     "line": 146,
+     "text": "vines",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     146,
+     146
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "the earth",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ60"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 146,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 180,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 222,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1717occ4",
+     "occs": [
+      "w1717occ4"
+     ],
+     "line": 261,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     146,
+     146
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     220,
+     224
+    ],
+    [
+     261,
+     261
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the earth",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    146,
+    180,
+    220,
+    221,
+    222,
+    223,
+    224,
+    261
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 146,
+     "words": "the earth",
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ60",
+     "place": "the earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 146,
+     "words": "suddenly-living vines that burst from the earth",
+     "ref": "bureaucratic_debt/the_ledger_born#w6649",
+     "place": "the earth",
+     "verdict": "no"
+    },
+    {
+     "line": 261,
+     "words": "Green placed his hand flat on the earth",
+     "ref": "bureaucratic_debt/the_ledger_born#w2149occ7",
+     "place": "the earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 261,
+     "words": "the earth",
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ94",
+     "place": "the earth",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 146,
+     "kind": "surroundings",
+     "words": "suddenly-living vines that burst from the earth",
+     "occ": [
+      "w6649",
+      "p189occ21",
+      "w470",
+      "w11574",
+      "w60occ5",
+      "w3695",
+      "w63occ8",
+      "w20occ60",
+      "w1717"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w6649",
+     "in_pass2": true
+    },
+    {
+     "line": 180,
+     "kind": "surroundings",
+     "words": "the ground beneath Karvex’s feet rejecting him, stone flowing like liquid",
+     "occ": [
+      "w20occ69",
+      "w196occ3",
+      "w341occ2",
+      "w14812occ25",
+      "p4552occ15",
+      "w342occ2",
+      "w11134",
+      "w3149occ6",
+      "p26occ86",
+      "w340occ3",
+      "w94",
+      "w32occ3",
+      "w33"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ69",
+     "in_pass2": false
+    },
+    {
+     "line": 222,
+     "kind": "surroundings",
+     "words": "a hand pressed to the earth",
+     "occ": [
+      "w27occ48",
+      "w1919occ4",
+      "w952",
+      "w71occ24",
+      "w20occ79",
+      "w1717occ3"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w27occ48",
+     "in_pass2": false
+    },
+    {
+     "line": 261,
+     "kind": "surroundings",
+     "words": "his hand flat on the earth",
+     "occ": [
+      "w136occ22",
+      "w1919occ5",
+      "w2507occ4",
+      "w605occ10",
+      "w20occ94",
+      "w1717occ4"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w136occ22",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 927,
+    "generated_tokens": 104,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | yes\n146 | surroundings | suddenly-living vines that burst from the earth\n180 | surroundings | the ground beneath Karvex's feet rejecting him, stone flowing like liquid\n222 | surroundings | a hand pressed to the earth\n261 | surroundings | his hand flat on the earth"
+  },
+  {
+   "key": "aether",
+   "variants": [
+    {
+     "surface": "the aether",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ119"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w5259",
+     "occs": [
+      "w5259"
+     ],
+     "line": 188,
+     "text": "aether",
+     "pass1": "text match"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w5259occ2",
+     "occs": [
+      "w5259occ2"
+     ],
+     "line": 295,
+     "text": "aether",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     188,
+     188
+    ],
+    [
+     295,
+     295
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "hearth",
+   "variants": [
+    {
+     "surface": "a hearth",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w27occ51"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14871",
+     "occs": [
+      "w14871"
+     ],
+     "line": 249,
+     "text": "hearth",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14871occ2",
+     "occs": [
+      "w14871occ2"
+     ],
+     "line": 287,
+     "text": "hearth",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     249,
+     249
+    ],
+    [
+     287,
+     287
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a hearth",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    249,
+    287
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 249,
+     "words": "embers settling in a hearth",
+     "ref": "bureaucratic_debt/the_ledger_born#w10605",
+     "place": "a hearth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 249,
+     "kind": "figurative",
+     "words": "embers settling in a hearth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 287,
+     "kind": "figurative",
+     "words": "crackling hearth",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 752,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\nf1 | no\n249 | figurative | embers settling in a hearth\n287 | figurative | crackling hearth"
+  },
+  {
+   "key": "pines",
+   "variants": [
+    {
+     "surface": "pines",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w14872"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w14872",
+     "occs": [
+      "w14872"
+     ],
+     "line": 249,
+     "text": "pines",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     249,
+     249
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "skies",
+   "variants": [
+    {
+     "surface": "skies",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w3554"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w3554",
+     "occs": [
+      "w3554"
+     ],
+     "line": 257,
+     "text": "skies",
+     "pass1": "model",
+     "usage": "adjective"
+    }
+   ],
+   "paragraphs": [
+    [
+     257,
+     257
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "skies",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    257
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 683,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective | of skies"
+  },
+  {
+   "key": "ocean",
+   "variants": [
+    {
+     "surface": "the ocean",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ97"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1255",
+     "occs": [
+      "w1255"
+     ],
+     "line": 178,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1255occ2",
+     "occs": [
+      "w1255occ2"
+     ],
+     "line": 263,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     178,
+     178
+    ],
+    [
+     263,
+     263
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ocean",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    178,
+    263
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 263,
+     "words": "shimmered like a calm sea at dawn",
+     "ref": "bureaucratic_debt/the_ledger_born#w3284",
+     "place": "the ocean",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 263,
+     "kind": "appearance",
+     "words": "shimmered like a calm sea at dawn",
+     "occ": [
+      "w3284",
+      "w32occ9",
+      "w27occ53",
+      "w3914occ2",
+      "w462occ2",
+      "w220occ11",
+      "w1674occ2"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w3284",
+     "in_pass2": true
+    },
+    {
+     "line": 263,
+     "kind": "alias",
+     "words": "the ocean",
+     "occ": [
+      "w20occ97",
+      "w1255occ2"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w20occ97",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 178,
+     "kind": "other",
+     "words": "deep-ocean force",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective\no2 | place\nf1 | yes\n178 | other | deep-ocean force\n263 | appearance | shimmered like a calm sea at dawn\n263 | alias | the ocean"
+  },
+  {
+   "key": "fire",
+   "variants": [
+    {
+     "surface": "the fire",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ115"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w3135",
+     "occs": [
+      "w3135"
+     ],
+     "line": 82,
+     "text": "fire",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w5514",
+     "occs": [
+      "w5514"
+     ],
+     "line": 154,
+     "text": "Fire",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w3135occ2",
+     "occs": [
+      "w3135occ2"
+     ],
+     "line": 176,
+     "text": "fire",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w3135occ3",
+     "occs": [
+      "w3135occ3"
+     ],
+     "line": 257,
+     "text": "fire",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w3135occ4",
+     "occs": [
+      "w3135occ4"
+     ],
+     "line": 295,
+     "text": "fire",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     82
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     176,
+     176
+    ],
+    [
+     257,
+     257
+    ],
+    [
+     295,
+     295
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "the water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ116"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 178,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w571occ2",
+     "occs": [
+      "w571occ2"
+     ],
+     "line": 211,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w571occ3",
+     "occs": [
+      "w571occ3"
+     ],
+     "line": 295,
+     "text": "water",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     178,
+     178
+    ],
+    [
+     210,
+     214
+    ],
+    [
+     295,
+     295
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "shower of sparks",
+   "variants": [
+    {
+     "surface": "a shower of sparks",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w27occ68"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w13720",
+     "occs": [
+      "w13720",
+      "w38occ50",
+      "w7640"
+     ],
+     "line": 301,
+     "text": "shower of sparks",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     301,
+     305
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "rising mist",
+   "variants": [
+    {
+     "surface": "rising mist",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w1124"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1124",
+     "occs": [
+      "w1124",
+      "w1363"
+     ],
+     "line": 302,
+     "text": "rising mist",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     301,
+     305
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sinking stone",
+   "variants": [
+    {
+     "surface": "sinking stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w11958"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w11958",
+     "occs": [
+      "w11958",
+      "w340occ8"
+     ],
+     "line": 303,
+     "text": "sinking stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     301,
+     305
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sigh of wind",
+   "variants": [
+    {
+     "surface": "a sigh of wind",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w27occ69"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w9485",
+     "occs": [
+      "w9485",
+      "w38occ51",
+      "w579occ2"
+     ],
+     "line": 304,
+     "text": "sigh of wind",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     301,
+     305
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "shimmer of violet light",
+   "variants": [
+    {
+     "surface": "a shimmer of violet light",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w27occ70"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w1237",
+     "occs": [
+      "w1237",
+      "w38occ52",
+      "w7233",
+      "w1136occ4"
+     ],
+     "line": 305,
+     "text": "shimmer of violet light",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     301,
+     305
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mika's grave",
+   "variants": [
+    {
+     "surface": "Mika’s grave",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w7362occ11"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w7362occ11",
+     "occs": [
+      "w7362occ11",
+      "p4552occ31",
+      "w8648"
+     ],
+     "line": 313,
+     "text": "Mika’s grave",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     311,
+     315
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mika’s grave",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    311,
+    313,
+    315
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 315,
+     "words": "beside the stone marker",
+     "ref": "bureaucratic_debt/the_ledger_born#w2217",
+     "place": "Mika’s grave",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 313,
+     "kind": "surroundings",
+     "words": "at Mika’s grave",
+     "occ": [
+      "w220occ14",
+      "w7362occ11",
+      "p4552occ31",
+      "w8648"
+     ],
+     "ref": "bureaucratic_debt/the_ledger_born#w220occ14",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n313 | surroundings | at Mika's grave"
+  },
+  {
+   "key": "sky",
+   "variants": [
+    {
+     "surface": "the sky",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/the_ledger_born#w20occ135"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/the_ledger_born#w445",
+     "occs": [
+      "w445"
+     ],
+     "line": 345,
+     "text": "sky",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     345,
+     345
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  }
+ ],
+ "counts": {
+  "subjects": 51,
+  "read": 35,
+  "occurrences": 104,
+  "pass1_model": 63,
+  "pass1_text match": 22,
+  "pass1_missing": 19,
+  "usage": {
+   "place": 55,
+   "figurative": 2,
+   "adjective": 2,
+   "other": 0,
+   "unclear": 0,
+   "null": 45
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 70,
+   "no": 79,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 11,
+   "surroundings": 62,
+   "spatial": 2,
+   "former_state": 3,
+   "function": 8,
+   "guardian": 0,
+   "inhabitant": 3,
+   "rule": 2,
+   "alias": 2
+  },
+  "missed_descriptions": 19,
+  "unverified": 9,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 61.9
+ },
+ "seconds_this_run": 62.2
+}

@@ -1,0 +1,6662 @@
+{
+ "chapter": "the_vigil_of_the_anchor/the_badlands_crucible",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10",
+   "surface": "The Plains of Sorrow",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "appearance",
+     "words": "The Plains of Sorrow did not weep. They burned.",
+     "occ": [
+      "w10",
+      "w13762",
+      "w38",
+      "w3796",
+      "w695",
+      "w51",
+      "w13763",
+      "p7",
+      "w257",
+      "w4571",
+      "p7occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10"
+    },
+    {
+     "line": 8,
+     "aspect": "appearance",
+     "words": "a baked, blistered expanse",
+     "occ": [
+      "w27",
+      "w1368",
+      "p26occ4",
+      "w13765",
+      "w4799"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "the air shimmered with heat",
+     "occ": [
+      "w20occ6",
+      "w1245",
+      "w3284",
+      "w88",
+      "w536"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ6"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "the ground whispered of collapse",
+     "occ": [
+      "w20occ7",
+      "w196",
+      "w1566",
+      "w38occ5",
+      "w2479"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ7"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the Forest Needle"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 492,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2",
+   "surface": "the Forest Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "air shimmered with heat",
+     "occ": [
+      "w1245",
+      "w3284",
+      "w88",
+      "w536"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1245"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "ground whispered of collapse",
+     "occ": [
+      "w196",
+      "w1566",
+      "w38occ5",
+      "w2479"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w196"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the Plains of Sorrow"
+    },
+    {
+     "line": 10,
+     "aspect": "new place",
+     "words": "the morning map"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the Forest Needle",
+     "occ": [
+      "w20occ2",
+      "w2444",
+      "w3448"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the Legion of the Sun",
+     "occ": [
+      "w20occ3",
+      "w10923",
+      "w38occ3",
+      "w20occ4",
+      "w13764"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ3"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "hell",
+     "occ": [
+      "w7145"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w7145"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "corrupted forest",
+     "occ": [
+      "w4792",
+      "w1413"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4792"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the Legion of the Sun",
+     "occ": [
+      "w20occ3",
+      "w10923",
+      "w38occ3",
+      "w20occ4",
+      "w13764"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 508,
+    "generated_tokens": 89,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2444occ6",
+   "surface": "Forest",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    294
+   ],
+   "context_lines": [
+    292,
+    294,
+    296
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 294,
+     "aspect": "new place",
+     "words": "the Forest",
+     "occ": [
+      "w20occ183",
+      "w2444occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ183"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 460,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ3",
+   "surface": "the Legion of the Sun",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "appearance",
+     "words": "a baked, blistered expanse",
+     "occ": [
+      "w27",
+      "w1368",
+      "p26occ4",
+      "w13765",
+      "w4799"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "the air shimmered with heat",
+     "occ": [
+      "w20occ6",
+      "w1245",
+      "w3284",
+      "w88",
+      "w536"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ6"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "the ground whispered of collapse",
+     "occ": [
+      "w20occ7",
+      "w196",
+      "w1566",
+      "w38occ5",
+      "w2479"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ7"
+    },
+    {
+     "line": 10,
+     "aspect": "spatial",
+     "words": "beside Geralt",
+     "occ": [
+      "w2217",
+      "w6822"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2217"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the Forest Needle",
+     "occ": [
+      "w20occ2",
+      "w2444",
+      "w3448"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "hell",
+     "occ": [
+      "w7145"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w7145"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w7145",
+   "surface": "hell",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "the air shimmered with heat",
+     "occ": [
+      "w20occ6",
+      "w1245",
+      "w3284",
+      "w88",
+      "w536"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ6"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "the ground whispered of collapse",
+     "occ": [
+      "w20occ7",
+      "w196",
+      "w1566",
+      "w38occ5",
+      "w2479"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ7"
+    },
+    {
+     "line": 8,
+     "aspect": "appearance",
+     "words": "a baked, blistered expanse",
+     "occ": [
+      "w27",
+      "w1368",
+      "p26occ4",
+      "w13765",
+      "w4799"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the Forest Needle",
+     "occ": [
+      "w20occ2",
+      "w2444",
+      "w3448"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the Legion of the Sun",
+     "occ": [
+      "w20occ3",
+      "w10923",
+      "w38occ3",
+      "w20occ4",
+      "w13764"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ3"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "Lyra",
+     "occ": [
+      "w10622"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10622"
+    },
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "The Plains of Sorrow",
+     "occ": [
+      "w10",
+      "w13762",
+      "w38",
+      "w3796"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 506,
+    "generated_tokens": 75,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4792",
+   "surface": "corrupted forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "air shimmered with heat",
+     "occ": [
+      "w1245",
+      "w3284",
+      "w88",
+      "w536"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1245"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "ground whispered of collapse",
+     "occ": [
+      "w196",
+      "w1566",
+      "w38occ5",
+      "w2479"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w196"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "baked, blistered expanse",
+     "occ": [
+      "w1368",
+      "p26occ4",
+      "w13765",
+      "w4799"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1368"
+    },
+    {
+     "line": 8,
+     "aspect": "vegetation",
+     "words": "green, choking hell of corrupted forest",
+     "occ": [
+      "w1119",
+      "p26occ2",
+      "w8044",
+      "w7145occ2",
+      "w38occ4",
+      "w4792",
+      "w1413"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1119"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "The Plains of Sorrow"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "Forest Needle",
+     "occ": [
+      "w2444",
+      "w3448"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2444"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "Legion of the Sun",
+     "occ": [
+      "w10923",
+      "w38occ3",
+      "w20occ4",
+      "w13764"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10923"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "hell",
+     "occ": [
+      "w7145"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w7145"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 507,
+    "generated_tokens": 84,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27",
+   "surface": "a baked, blistered expanse",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "appearance",
+     "words": "baked, blistered expanse",
+     "occ": [
+      "w1368",
+      "p26occ4",
+      "w13765",
+      "w4799"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1368"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "air shimmered with heat",
+     "occ": [
+      "w1245",
+      "w3284",
+      "w88",
+      "w536"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1245"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "ground whispered of collapse",
+     "occ": [
+      "w196",
+      "w1566",
+      "w38occ5",
+      "w2479"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w196"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 512,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ35",
+   "surface": "The Forest Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    168
+   ],
+   "context_lines": [
+    166,
+    168,
+    170
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "The Forest Needle",
+     "occ": [
+      "w10occ35",
+      "w2444occ5",
+      "w3448occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ35"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 467,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ6",
+   "surface": "a pulsing violet frontier",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    12
+   ],
+   "context_lines": [
+    10,
+    12,
+    14
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "pulsing violet frontier",
+     "occ": [
+      "w2803",
+      "w7233",
+      "w13772"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2803"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 12,
+     "aspect": "new place",
+     "words": "The Forest Needle",
+     "occ": [
+      "w10occ3",
+      "w2444occ2",
+      "w3448occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ3"
+    },
+    {
+     "line": 12,
+     "aspect": "new place",
+     "words": "The Plains",
+     "occ": [
+      "w10occ4",
+      "w13762occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 566,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ4",
+   "surface": "The Plains",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    12,
+    361
+   ],
+   "context_lines": [
+    10,
+    12,
+    14,
+    359,
+    361,
+    363
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 361,
+     "aspect": "appearance",
+     "words": "a permanent, smoking scar on the world",
+     "occ": [
+      "w27occ134",
+      "w942occ2",
+      "p26occ271",
+      "w7178occ3",
+      "w7391occ2",
+      "w605occ14",
+      "w20occ208",
+      "w510occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ134"
+    },
+    {
+     "line": 361,
+     "aspect": "shape_size",
+     "words": "Thirty percent might heal",
+     "occ": [
+      "w6138",
+      "w213occ3",
+      "w242",
+      "w3673occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w6138"
+    },
+    {
+     "line": 361,
+     "aspect": "shape_size",
+     "words": "Seventy percent was a permanent, smoking scar",
+     "occ": [
+      "w5061",
+      "w213occ4",
+      "w69occ57",
+      "w27occ134",
+      "w942occ2",
+      "p26occ271",
+      "w7178occ3",
+      "w7391occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w5061"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 12,
+     "aspect": "new place",
+     "words": "The Forest Needle",
+     "occ": [
+      "w10occ3",
+      "w2444occ2",
+      "w3448occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ3"
+    },
+    {
+     "line": 12,
+     "aspect": "new place",
+     "words": "the point of no return",
+     "occ": [
+      "w20occ10",
+      "w279",
+      "w38occ6",
+      "w828",
+      "w3975"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ10"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 654,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ195",
+   "surface": "the Plains",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    332
+   ],
+   "context_lines": [
+    330,
+    332,
+    334
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 332,
+     "aspect": "new place",
+     "words": "the Forest",
+     "occ": [
+      "w20occ194",
+      "w2444occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ194"
+    },
+    {
+     "line": 332,
+     "aspect": "new place",
+     "words": "a frozen tundra",
+     "occ": [
+      "w27occ123",
+      "w1921",
+      "w13942"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ123"
+    },
+    {
+     "line": 332,
+     "aspect": "new place",
+     "words": "a churning ocean",
+     "occ": [
+      "w27occ124",
+      "w11799",
+      "w1255occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ124"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 482,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ18",
+   "surface": "the Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    20
+   ],
+   "context_lines": [
+    18,
+    20,
+    22
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 20,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ18",
+      "w3448occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ18"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 531,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ19",
+   "surface": "the terrain ahead",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    20
+   ],
+   "context_lines": [
+    18,
+    20,
+    22
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 20,
+     "aspect": "terrain ahead",
+     "words": "volcanic unstable",
+     "occ": [
+      "w1511",
+      "w4425"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1511"
+    }
+   ],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 532,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ194",
+   "surface": "the Forest",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    332
+   ],
+   "context_lines": [
+    330,
+    332,
+    334
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 332,
+     "aspect": "new place",
+     "words": "the Forest",
+     "occ": [
+      "w20occ194",
+      "w2444occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ194"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 482,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ27",
+   "surface": "the forest's edge",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    26
+   ],
+   "context_lines": [
+    24,
+    26,
+    28
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 26,
+     "aspect": "appearance",
+     "words": "dead, grey trees",
+     "occ": [
+      "w3669",
+      "p26occ17",
+      "w1388",
+      "w1714"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w3669"
+    },
+    {
+     "line": 26,
+     "aspect": "terrain",
+     "words": "forest's edge",
+     "occ": [
+      "w1413occ2",
+      "p117occ2",
+      "w561"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1413occ2"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "brittle crust",
+     "occ": [
+      "w11868",
+      "w11497"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11868"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "dried-up lakebed",
+     "occ": [
+      "w8025",
+      "p189occ6",
+      "w1006",
+      "w12997"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w8025"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 498,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1138",
+   "surface": "an ocean of ash",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    26
+   ],
+   "context_lines": [
+    24,
+    26,
+    28
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 26,
+     "aspect": "appearance",
+     "words": "an ocean of ash",
+     "occ": [
+      "w1138",
+      "w1255",
+      "w38occ9",
+      "w447occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1138"
+    },
+    {
+     "line": 26,
+     "aspect": "vegetation",
+     "words": "dead, grey trees",
+     "occ": [
+      "w3669",
+      "p26occ17",
+      "w1388",
+      "w1714"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w3669"
+    },
+    {
+     "line": 28,
+     "aspect": "appearance",
+     "words": "monochrome nightmare of blacks and grays",
+     "occ": [
+      "w13677",
+      "w4886",
+      "w38occ10",
+      "w13785",
+      "w24occ6",
+      "w13786"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13677"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "brittle crust over unknown depths",
+     "occ": [
+      "w11868",
+      "w11497",
+      "w490",
+      "w1087",
+      "w1088"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11868"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "cracking in intricate patterns like a dried-up lakebed",
+     "occ": [
+      "w2580",
+      "w19occ6",
+      "w4742",
+      "w97",
+      "w32occ4",
+      "w27occ15",
+      "w8025",
+      "p189occ6",
+      "w1006",
+      "w12997"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2580"
+    },
+    {
+     "line": 28,
+     "aspect": "water",
+     "words": "Geysers of superheated steam",
+     "occ": [
+      "w13787",
+      "w38occ11",
+      "w12771",
+      "w1553"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13787"
+    },
+    {
+     "line": 28,
+     "aspect": "water",
+     "words": "stagnant air",
+     "occ": [
+      "w11576",
+      "w1245occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11576"
+    },
+    {
+     "line": 28,
+     "aspect": "light_atmosphere",
+     "words": "heat-hazed horizon",
+     "occ": [
+      "w536occ3",
+      "p189occ5",
+      "w13784",
+      "w1613"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w536occ3"
+    },
+    {
+     "line": 28,
+     "aspect": "light_atmosphere",
+     "words": "toxic plumes",
+     "occ": [
+      "w12989",
+      "w12764"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w12989"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 498,
+    "generated_tokens": 108,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ8",
+   "surface": "The Scorched Expanse",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    28
+   ],
+   "context_lines": [
+    26,
+    28,
+    30
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 26,
+     "aspect": "appearance",
+     "words": "dead, grey trees",
+     "occ": [
+      "w3669",
+      "p26occ17",
+      "w1388",
+      "w1714"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w3669"
+    },
+    {
+     "line": 26,
+     "aspect": "terrain",
+     "words": "forest's edge",
+     "occ": [
+      "w1413occ2",
+      "p117occ2",
+      "w561"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1413occ2"
+    },
+    {
+     "line": 28,
+     "aspect": "appearance",
+     "words": "monochrome nightmare of blacks and grays",
+     "occ": [
+      "w13677",
+      "w4886",
+      "w38occ10",
+      "w13785",
+      "w24occ6",
+      "w13786"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13677"
+    },
+    {
+     "line": 28,
+     "aspect": "spatial",
+     "words": "stretched to a heat-hazed horizon",
+     "occ": [
+      "w1020",
+      "w71occ3",
+      "w27occ12",
+      "w536occ3",
+      "p189occ5",
+      "w13784",
+      "w1613"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1020"
+    },
+    {
+     "line": 28,
+     "aspect": "structure",
+     "words": "Geysers of superheated steam",
+     "occ": [
+      "w13787",
+      "w38occ11",
+      "w12771",
+      "w1553"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13787"
+    },
+    {
+     "line": 28,
+     "aspect": "water",
+     "words": "stagnant air",
+     "occ": [
+      "w11576",
+      "w1245occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11576"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "brittle crust",
+     "occ": [
+      "w11868",
+      "w11497"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11868"
+    },
+    {
+     "line": 28,
+     "aspect": "spatial",
+     "words": "over unknown depths",
+     "occ": [
+      "w490",
+      "w1087",
+      "w1088"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w490"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "cracking in intricate patterns",
+     "occ": [
+      "w2580",
+      "w19occ6",
+      "w4742",
+      "w97"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2580"
+    },
+    {
+     "line": 28,
+     "aspect": "appearance",
+     "words": "dried-up lakebed of doom",
+     "occ": [
+      "w8025",
+      "p189occ6",
+      "w1006",
+      "w12997",
+      "w38occ13",
+      "w4002"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w8025"
+    },
+    {
+     "line": 30,
+     "aspect": "terrain",
+     "words": "ground",
+     "occ": [
+      "w196occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w196occ4"
+    },
+    {
+     "line": 30,
+     "aspect": "structure",
+     "words": "magma pocket",
+     "occ": [
+      "w4489",
+      "w6139"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4489"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 28,
+     "aspect": "appearance",
+     "words": "ocean of ash"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 577,
+    "generated_tokens": 131,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ12",
+   "surface": "a heat-hazed horizon",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    28
+   ],
+   "context_lines": [
+    26,
+    28,
+    30
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 28,
+     "aspect": "appearance",
+     "words": "a monochrome nightmare of blacks and grays",
+     "occ": [
+      "w27occ13",
+      "w13677",
+      "w4886",
+      "w38occ10",
+      "w13785",
+      "w24occ6",
+      "w13786"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ13"
+    },
+    {
+     "line": 28,
+     "aspect": "appearance",
+     "words": "heat-hazed horizon",
+     "occ": [
+      "w536occ3",
+      "p189occ5",
+      "w13784",
+      "w1613"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w536occ3"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "The ground wasn't earth—it was a brittle crust over unknown depths",
+     "occ": [
+      "w10occ9",
+      "w196occ3",
+      "w69occ4",
+      "p395occ2",
+      "w1717",
+      "p9occ3",
+      "w281occ3",
+      "w69occ5",
+      "w27occ14",
+      "w11868",
+      "w11497",
+      "w490",
+      "w1087",
+      "w1088"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ9"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "cracking in intricate patterns like a dried-up lakebed of doom",
+     "occ": [
+      "w2580",
+      "w19occ6",
+      "w4742",
+      "w97",
+      "w32occ4",
+      "w27occ15",
+      "w8025",
+      "p189occ6",
+      "w1006",
+      "w12997",
+      "w38occ13",
+      "w4002"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2580"
+    },
+    {
+     "line": 28,
+     "aspect": "water",
+     "words": "Geysers of superheated steam erupted at random intervals",
+     "occ": [
+      "w13787",
+      "w38occ11",
+      "w12771",
+      "w1553",
+      "w3694",
+      "w220occ5",
+      "w2320",
+      "w7708"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13787"
+    },
+    {
+     "line": 28,
+     "aspect": "water",
+     "words": "toxic plumes hundred of feet into the stagnant air",
+     "occ": [
+      "w12989",
+      "w12764",
+      "w297occ2",
+      "w38occ12",
+      "w342",
+      "w65occ2",
+      "w20occ29",
+      "w11576",
+      "w1245occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w12989"
+    },
+    {
+     "line": 28,
+     "aspect": "light_atmosphere",
+     "words": "stagnant air",
+     "occ": [
+      "w11576",
+      "w1245occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11576"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 28,
+     "aspect": "new place",
+     "words": "The Scorched Expanse",
+     "occ": [
+      "w10occ8",
+      "w11347",
+      "w13783"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ8"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 577,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13787",
+   "surface": "Geysers",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    28
+   ],
+   "context_lines": [
+    26,
+    28,
+    30
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 28,
+     "aspect": "appearance",
+     "words": "monochrome nightmare of blacks and grays",
+     "occ": [
+      "w13677",
+      "w4886",
+      "w38occ10",
+      "w13785",
+      "w24occ6",
+      "w13786"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13677"
+    },
+    {
+     "line": 28,
+     "aspect": "appearance",
+     "words": "heat-hazed horizon",
+     "occ": [
+      "w536occ3",
+      "p189occ5",
+      "w13784",
+      "w1613"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w536occ3"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "brittle crust",
+     "occ": [
+      "w11868",
+      "w11497"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11868"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "cracking in intricate patterns like a dried-up lakebed",
+     "occ": [
+      "w2580",
+      "w19occ6",
+      "w4742",
+      "w97",
+      "w32occ4",
+      "w27occ15",
+      "w8025",
+      "p189occ6",
+      "w1006",
+      "w12997"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2580"
+    },
+    {
+     "line": 28,
+     "aspect": "water",
+     "words": "Geysers of superheated steam",
+     "occ": [
+      "w13787",
+      "w38occ11",
+      "w12771",
+      "w1553"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13787"
+    },
+    {
+     "line": 28,
+     "aspect": "water",
+     "words": "toxic plumes",
+     "occ": [
+      "w12989",
+      "w12764"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w12989"
+    },
+    {
+     "line": 28,
+     "aspect": "water",
+     "words": "stagnant air",
+     "occ": [
+      "w11576",
+      "w1245occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11576"
+    },
+    {
+     "line": 28,
+     "aspect": "light_atmosphere",
+     "words": "heat-hazed",
+     "occ": [
+      "w536occ3",
+      "p189occ5",
+      "w13784"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w536occ3"
+    },
+    {
+     "line": 28,
+     "aspect": "light_atmosphere",
+     "words": "stagnant air",
+     "occ": [
+      "w11576",
+      "w1245occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11576"
+    },
+    {
+     "line": 30,
+     "aspect": "light_atmosphere",
+     "words": "shimmer",
+     "occ": [
+      "w1237"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1237"
+    },
+    {
+     "line": 30,
+     "aspect": "terrain",
+     "words": "thin skin over a magma pocket",
+     "occ": [
+      "w955",
+      "w1045",
+      "w490occ2",
+      "w27occ20",
+      "w4489",
+      "w6139"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w955"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 575,
+    "generated_tokens": 124,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ9",
+   "surface": "The ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    28,
+    30,
+    132
+   ],
+   "context_lines": [
+    26,
+    28,
+    30,
+    32,
+    130,
+    132,
+    134
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 28,
+     "aspect": "appearance",
+     "words": "monochrome nightmare of blacks and grays",
+     "occ": [
+      "w13677",
+      "w4886",
+      "w38occ10",
+      "w13785",
+      "w24occ6",
+      "w13786"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13677"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "brittle crust over unknown depths",
+     "occ": [
+      "w11868",
+      "w11497",
+      "w490",
+      "w1087",
+      "w1088"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11868"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "cracking in intricate patterns like a dried-up lakebed of doom",
+     "occ": [
+      "w2580",
+      "w19occ6",
+      "w4742",
+      "w97",
+      "w32occ4",
+      "w27occ15",
+      "w8025",
+      "p189occ6",
+      "w1006",
+      "w12997",
+      "w38occ13",
+      "w4002"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2580"
+    },
+    {
+     "line": 30,
+     "aspect": "terrain",
+     "words": "thin skin over a magma pocket",
+     "occ": [
+      "w955",
+      "w1045",
+      "w490occ2",
+      "w27occ20",
+      "w4489",
+      "w6139"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w955"
+    },
+    {
+     "line": 132,
+     "aspect": "structure",
+     "words": "The Plains Needle rose from the heart of a massive caldera",
+     "occ": [
+      "w10occ30",
+      "w13762occ4",
+      "w3448occ6",
+      "w422",
+      "w63occ15",
+      "w20occ97",
+      "w1922",
+      "w38occ40",
+      "w27occ57",
+      "w420occ2",
+      "w13850"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ30"
+    },
+    {
+     "line": 132,
+     "aspect": "appearance",
+     "words": "spear of polished obsidian",
+     "occ": [
+      "w3616",
+      "w38occ41",
+      "w2731",
+      "w4603occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w3616"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "familiar, sickening violet light pulsed within it",
+     "occ": [
+      "w2932",
+      "p26occ99",
+      "w11082",
+      "w7233occ2",
+      "w1136occ2",
+      "w2167",
+      "w258occ4",
+      "w281occ13"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2932"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "angry orange glow shone from ports and apertures along its length",
+     "occ": [
+      "w11314",
+      "w1616",
+      "w1791",
+      "w12879",
+      "w63occ16",
+      "w13362",
+      "w24occ22",
+      "w10247",
+      "w430",
+      "w265occ5",
+      "w7221"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11314"
+    },
+    {
+     "line": 132,
+     "aspect": "terrain",
+     "words": "The ground around it was a maze of fortified trenches, revetments, and shielded bunkers",
+     "occ": [
+      "w10occ32",
+      "w196occ7",
+      "w267",
+      "w281occ14",
+      "w69occ22",
+      "w27occ59",
+      "w10484",
+      "w38occ42",
+      "w9772",
+      "w547",
+      "p26occ102",
+      "w13851",
+      "p26occ103",
+      "w24occ23",
+      "w11824",
+      "w13852"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ32"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 30,
+     "aspect": "appearance",
+     "words": "heat-hazed horizon"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.7,
+    "truncated": false,
+    "prompt_tokens": 741,
+    "generated_tokens": 167,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ15",
+   "surface": "a dried-up lakebed",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    28
+   ],
+   "context_lines": [
+    26,
+    28,
+    30
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 28,
+     "aspect": "appearance",
+     "words": "monochrome nightmare of blacks and grays",
+     "occ": [
+      "w13677",
+      "w4886",
+      "w38occ10",
+      "w13785",
+      "w24occ6",
+      "w13786"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13677"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "ground wasn't earth—it was a brittle crust",
+     "occ": [
+      "w196occ3",
+      "w69occ4",
+      "p395occ2",
+      "w1717",
+      "p9occ3",
+      "w281occ3",
+      "w69occ5",
+      "w27occ14",
+      "w11868",
+      "w11497"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w196occ3"
+    },
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "cracking in intricate patterns like a dried-up lakebed of doom",
+     "occ": [
+      "w2580",
+      "w19occ6",
+      "w4742",
+      "w97",
+      "w32occ4",
+      "w27occ15",
+      "w8025",
+      "p189occ6",
+      "w1006",
+      "w12997",
+      "w38occ13",
+      "w4002"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2580"
+    },
+    {
+     "line": 28,
+     "aspect": "water",
+     "words": "Geysers of superheated steam",
+     "occ": [
+      "w13787",
+      "w38occ11",
+      "w12771",
+      "w1553"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13787"
+    },
+    {
+     "line": 28,
+     "aspect": "water",
+     "words": "stagnant air",
+     "occ": [
+      "w11576",
+      "w1245occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11576"
+    },
+    {
+     "line": 28,
+     "aspect": "light_atmosphere",
+     "words": "heat-hazed horizon",
+     "occ": [
+      "w536occ3",
+      "p189occ5",
+      "w13784",
+      "w1613"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w536occ3"
+    },
+    {
+     "line": 28,
+     "aspect": "light_atmosphere",
+     "words": "toxic plumes",
+     "occ": [
+      "w12989",
+      "w12764"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w12989"
+    },
+    {
+     "line": 30,
+     "aspect": "light_atmosphere",
+     "words": "shimmer",
+     "occ": [
+      "w1237"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1237"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 28,
+     "aspect": "light_atmosphere",
+     "words": "shimmer"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 577,
+    "generated_tokens": 114,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ20",
+   "surface": "a magma pocket",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    30
+   ],
+   "context_lines": [
+    28,
+    30,
+    32
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 30,
+     "aspect": "new place",
+     "words": "a magma pocket",
+     "occ": [
+      "w27occ20",
+      "w4489",
+      "w6139"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ20"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 549,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ32",
+   "surface": "the northern holds",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    38
+   ],
+   "context_lines": [
+    36,
+    38,
+    40
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 38,
+     "aspect": "new place",
+     "words": "the northern holds",
+     "occ": [
+      "w20occ32",
+      "w958",
+      "w7794"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ32"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 504,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ23",
+   "surface": "a steaming fissure",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    38
+   ],
+   "context_lines": [
+    36,
+    38,
+    40
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 38,
+     "aspect": "appearance",
+     "words": "steaming fissure",
+     "occ": [
+      "w7260",
+      "w11114"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w7260"
+    },
+    {
+     "line": 38,
+     "aspect": "terrain",
+     "words": "The ground sighed and swallowed him to the waist",
+     "occ": [
+      "w10occ12",
+      "w196occ5",
+      "w10805",
+      "w24occ7",
+      "w1936",
+      "w3149",
+      "w71occ8",
+      "w20occ34",
+      "w10607"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ12"
+    },
+    {
+     "line": 38,
+     "aspect": "water",
+     "words": "a gout of magma",
+     "occ": [
+      "w27occ24",
+      "w13799",
+      "w38occ14",
+      "w4489occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ24"
+    },
+    {
+     "line": 38,
+     "aspect": "light_atmosphere",
+     "words": "liquid fire",
+     "occ": [
+      "w33",
+      "w3135"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w33"
+    },
+    {
+     "line": 38,
+     "aspect": "structure",
+     "words": "crust",
+     "occ": [
+      "w11497occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11497occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 38,
+     "aspect": "new place",
+     "words": "the northern holds",
+     "occ": [
+      "w20occ32",
+      "w958",
+      "w7794"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ32"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 506,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ38",
+   "surface": "the ash cloud",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    44
+   ],
+   "context_lines": [
+    42,
+    44,
+    46
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 46,
+     "aspect": "appearance",
+     "words": "silent, gray wall",
+     "occ": [
+      "w2944",
+      "p26occ35",
+      "w13555",
+      "w1709"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2944"
+    },
+    {
+     "line": 46,
+     "aspect": "shape_size",
+     "words": "fifty feet high",
+     "occ": [
+      "w2485",
+      "w342occ2",
+      "w2758"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2485"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 44,
+     "aspect": "new place",
+     "words": "the ash cloud",
+     "occ": [
+      "w20occ38",
+      "w447occ4",
+      "w7942"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ38"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 437,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ28",
+   "surface": "a silent, gray wall",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    46
+   ],
+   "context_lines": [
+    44,
+    46,
+    48
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 46,
+     "aspect": "appearance",
+     "words": "silent, gray wall",
+     "occ": [
+      "w2944",
+      "p26occ35",
+      "w13555",
+      "w1709"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2944"
+    },
+    {
+     "line": 46,
+     "aspect": "shape_size",
+     "words": "fifty feet high",
+     "occ": [
+      "w2485",
+      "w342occ2",
+      "w2758"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2485"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 421,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ40",
+   "surface": "the left flank",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    50
+   ],
+   "context_lines": [
+    48,
+    50,
+    52
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 50,
+     "aspect": "new place",
+     "words": "the left flank",
+     "occ": [
+      "w20occ40",
+      "w1064occ2",
+      "w10768"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ40"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 401,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ42",
+   "surface": "the dissipating ash",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    56
+   ],
+   "context_lines": [
+    54,
+    56,
+    58
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 56,
+     "aspect": "new place",
+     "words": "the dissipating ash",
+     "occ": [
+      "w20occ42",
+      "w1366",
+      "w447occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ42"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 558,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w9285",
+   "surface": "draconic in shape",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    58
+   ],
+   "context_lines": [
+    56,
+    58,
+    60
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 58,
+     "aspect": "shape_size",
+     "words": "Fifteen meters",
+     "occ": [
+      "w6119occ2",
+      "w3161occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w6119occ2"
+    },
+    {
+     "line": 58,
+     "aspect": "appearance",
+     "words": "draconic in shape",
+     "occ": [
+      "w9285",
+      "w19occ10",
+      "w716"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w9285"
+    },
+    {
+     "line": 58,
+     "aspect": "appearance",
+     "words": "wings, tail, serpentine neck",
+     "occ": [
+      "w4537",
+      "p26occ45",
+      "w4779",
+      "p26occ46",
+      "w5615",
+      "w9152"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4537"
+    },
+    {
+     "line": 58,
+     "aspect": "appearance",
+     "words": "every proportion was wrong",
+     "occ": [
+      "w1116",
+      "w6924",
+      "w69occ11",
+      "w1248"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1116"
+    },
+    {
+     "line": 58,
+     "aspect": "material",
+     "words": "scales were not plates, but cracked and fissured like cooling lava",
+     "occ": [
+      "w3225",
+      "w365occ3",
+      "w51occ3",
+      "w157",
+      "p26occ47",
+      "w55occ3",
+      "w2010",
+      "w24occ9",
+      "w13807",
+      "w32occ5",
+      "w2915",
+      "w4590"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w3225"
+    },
+    {
+     "line": 58,
+     "aspect": "appearance",
+     "words": "glowing magma bleeding from the cracks",
+     "occ": [
+      "w1837occ2",
+      "w4489occ3",
+      "w1145",
+      "w63occ11",
+      "w20occ44",
+      "w629"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1837occ2"
+    },
+    {
+     "line": 58,
+     "aspect": "material",
+     "words": "tattered membranes of black smoke and charred hide",
+     "occ": [
+      "w13619",
+      "w816",
+      "w38occ18",
+      "w2923",
+      "w7928",
+      "w24occ10",
+      "w10981occ2",
+      "w6937"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13619"
+    },
+    {
+     "line": 58,
+     "aspect": "appearance",
+     "words": "Its eyes burned not with animal cunning, but with a sharp, corrupted awareness—an intelligence twisted into pure, seething rage at its own existence",
+     "occ": [
+      "w1403occ3",
+      "w1180occ3",
+      "w4571occ2",
+      "w51occ4",
+      "w88occ7",
+      "w6895",
+      "w9015",
+      "p26occ49",
+      "w55occ4",
+      "w88occ8",
+      "w27occ32",
+      "w4707",
+      "p26occ50",
+      "w4792occ3",
+      "w83",
+      "p9occ6",
+      "w1138occ3",
+      "w2173",
+      "w4034",
+      "w65occ4",
+      "w39",
+      "p26occ51",
+      "w4540",
+      "w3706",
+      "w220occ6",
+      "w265",
+      "w928occ2",
+      "w377"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1403occ3"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 59,
+     "aspect": "new place",
+     "words": "Proto-Dregan"
+    },
+    {
+     "line": 59,
+     "aspect": "new place",
+     "words": "Anunnaki draconic template"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 519,
+    "generated_tokens": 148,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1403occ2",
+   "surface": "Its wings",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    58
+   ],
+   "context_lines": [
+    56,
+    58,
+    60
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 58,
+     "aspect": "shape_size",
+     "words": "Fifteen meters",
+     "occ": [
+      "w6119occ2",
+      "w3161occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w6119occ2"
+    },
+    {
+     "line": 58,
+     "aspect": "shape_size",
+     "words": "draconic in shape",
+     "occ": [
+      "w9285",
+      "w19occ10",
+      "w716"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w9285"
+    },
+    {
+     "line": 58,
+     "aspect": "shape_size",
+     "words": "wings, tail, serpentine neck",
+     "occ": [
+      "w4537",
+      "p26occ45",
+      "w4779",
+      "p26occ46",
+      "w5615",
+      "w9152"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4537"
+    },
+    {
+     "line": 58,
+     "aspect": "appearance",
+     "words": "Its scales were not plates, but cracked and fissured like cooling lava",
+     "occ": [
+      "w1403",
+      "w3225",
+      "w365occ3",
+      "w51occ3",
+      "w157",
+      "p26occ47",
+      "w55occ3",
+      "w2010",
+      "w24occ9",
+      "w13807",
+      "w32occ5",
+      "w2915",
+      "w4590"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1403"
+    },
+    {
+     "line": 58,
+     "aspect": "appearance",
+     "words": "glowing magma bleeding from the cracks",
+     "occ": [
+      "w1837occ2",
+      "w4489occ3",
+      "w1145",
+      "w63occ11",
+      "w20occ44",
+      "w629"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1837occ2"
+    },
+    {
+     "line": 58,
+     "aspect": "appearance",
+     "words": "Its wings were tattered membranes of black smoke and charred hide",
+     "occ": [
+      "w1403occ2",
+      "w4537occ2",
+      "w365occ4",
+      "w13619",
+      "w816",
+      "w38occ18",
+      "w2923",
+      "w7928",
+      "w24occ10",
+      "w10981occ2",
+      "w6937"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1403occ2"
+    },
+    {
+     "line": 58,
+     "aspect": "light_atmosphere",
+     "words": "glowing magma bleeding from the cracks",
+     "occ": [
+      "w1837occ2",
+      "w4489occ3",
+      "w1145",
+      "w63occ11",
+      "w20occ44",
+      "w629"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1837occ2"
+    },
+    {
+     "line": 58,
+     "aspect": "light_atmosphere",
+     "words": "Its eyes burned not with animal cunning, but with a sharp, corrupted awareness",
+     "occ": [
+      "w1403occ3",
+      "w1180occ3",
+      "w4571occ2",
+      "w51occ4",
+      "w88occ7",
+      "w6895",
+      "w9015",
+      "p26occ49",
+      "w55occ4",
+      "w88occ8",
+      "w27occ32",
+      "w4707",
+      "p26occ50",
+      "w4792occ3",
+      "w83"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1403occ3"
+    },
+    {
+     "line": 58,
+     "aspect": "light_atmosphere",
+     "words": "seething rage",
+     "occ": [
+      "w4540",
+      "w3706"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4540"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 517,
+    "generated_tokens": 137,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1403occ3",
+   "surface": "Its eyes",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    58
+   ],
+   "context_lines": [
+    56,
+    58,
+    60
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 58,
+     "aspect": "shape_size",
+     "words": "draconic in shape—wings, tail, serpentine neck",
+     "occ": [
+      "w9285",
+      "w19occ10",
+      "w716",
+      "p9occ4",
+      "w4537",
+      "p26occ45",
+      "w4779",
+      "p26occ46",
+      "w5615",
+      "w9152"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w9285"
+    },
+    {
+     "line": 58,
+     "aspect": "material",
+     "words": "scales were not plates, but cracked and fissured like cooling lava",
+     "occ": [
+      "w3225",
+      "w365occ3",
+      "w51occ3",
+      "w157",
+      "p26occ47",
+      "w55occ3",
+      "w2010",
+      "w24occ9",
+      "w13807",
+      "w32occ5",
+      "w2915",
+      "w4590"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w3225"
+    },
+    {
+     "line": 58,
+     "aspect": "water",
+     "words": "glowing magma bleeding from the cracks",
+     "occ": [
+      "w1837occ2",
+      "w4489occ3",
+      "w1145",
+      "w63occ11",
+      "w20occ44",
+      "w629"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1837occ2"
+    },
+    {
+     "line": 58,
+     "aspect": "appearance",
+     "words": "Its wings were tattered membranes of black smoke and charred hide",
+     "occ": [
+      "w1403occ2",
+      "w4537occ2",
+      "w365occ4",
+      "w13619",
+      "w816",
+      "w38occ18",
+      "w2923",
+      "w7928",
+      "w24occ10",
+      "w10981occ2",
+      "w6937"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1403occ2"
+    },
+    {
+     "line": 58,
+     "aspect": "light_atmosphere",
+     "words": "Its eyes burned not with animal cunning, but with a sharp, corrupted awareness—an intelligence twisted into pure, seething rage at its own existence",
+     "occ": [
+      "w1403occ3",
+      "w1180occ3",
+      "w4571occ2",
+      "w51occ4",
+      "w88occ7",
+      "w6895",
+      "w9015",
+      "p26occ49",
+      "w55occ4",
+      "w88occ8",
+      "w27occ32",
+      "w4707",
+      "p26occ50",
+      "w4792occ3",
+      "w83",
+      "p9occ6",
+      "w1138occ3",
+      "w2173",
+      "w4034",
+      "w65occ4",
+      "w39",
+      "p26occ51",
+      "w4540",
+      "w3706",
+      "w220occ6",
+      "w265",
+      "w928occ2",
+      "w377"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1403occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 517,
+    "generated_tokens": 107,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ74",
+   "surface": "the skeletal remains of a volcanic crater",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    106
+   ],
+   "context_lines": [
+    104,
+    106,
+    108
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 106,
+     "aspect": "structure",
+     "words": "skeletal remains of a volcanic crater",
+     "occ": [
+      "w1033",
+      "w678",
+      "w38occ31",
+      "w27occ47",
+      "w1511occ3",
+      "w1256"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1033"
+    },
+    {
+     "line": 108,
+     "aspect": "terrain",
+     "words": "volcanic wasteland",
+     "occ": [
+      "w1511occ4",
+      "w5721"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1511occ4"
+    },
+    {
+     "line": 108,
+     "aspect": "water",
+     "words": "flooded the tunnels",
+     "occ": [
+      "w1907",
+      "w20occ82",
+      "w4893"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1907"
+    },
+    {
+     "line": 108,
+     "aspect": "light_atmosphere",
+     "words": "ash",
+     "occ": [
+      "w447occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w447occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 583,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ47",
+   "surface": "a volcanic crater",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    106
+   ],
+   "context_lines": [
+    104,
+    106,
+    108
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 106,
+     "aspect": "structure",
+     "words": "skeletal remains of a volcanic crater",
+     "occ": [
+      "w1033",
+      "w678",
+      "w38occ31",
+      "w27occ47",
+      "w1511occ3",
+      "w1256"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1033"
+    },
+    {
+     "line": 108,
+     "aspect": "terrain",
+     "words": "volcanic wasteland",
+     "occ": [
+      "w1511occ4",
+      "w5721"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1511occ4"
+    },
+    {
+     "line": 108,
+     "aspect": "water",
+     "words": "flooded the tunnels",
+     "occ": [
+      "w1907",
+      "w20occ82",
+      "w4893"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1907"
+    },
+    {
+     "line": 108,
+     "aspect": "light_atmosphere",
+     "words": "ash",
+     "occ": [
+      "w447occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w447occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 579,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ72",
+   "surface": "The Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    344
+   ],
+   "context_lines": [
+    342,
+    344,
+    346
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 344,
+     "aspect": "new place",
+     "words": "The Needle",
+     "occ": [
+      "w10occ72",
+      "w3448occ14"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ72"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 455,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w9386occ4",
+   "surface": "west",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    226
+   ],
+   "context_lines": [
+    224,
+    226,
+    228
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 226,
+     "aspect": "spatial",
+     "words": "west",
+     "occ": [
+      "w9386occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w9386occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 418,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ81",
+   "surface": "the volcanic wasteland",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    108
+   ],
+   "context_lines": [
+    106,
+    108,
+    110
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 108,
+     "aspect": "terrain",
+     "words": "ash",
+     "occ": [
+      "w447occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w447occ7"
+    },
+    {
+     "line": 108,
+     "aspect": "structure",
+     "words": "crystallized lava",
+     "occ": [
+      "w471",
+      "w4590occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w471"
+    },
+    {
+     "line": 108,
+     "aspect": "structure",
+     "words": "automated plasma turrets",
+     "occ": [
+      "w10500",
+      "w10801",
+      "w13841"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10500"
+    },
+    {
+     "line": 108,
+     "aspect": "water",
+     "words": "flooded the tunnels",
+     "occ": [
+      "w1907",
+      "w20occ82",
+      "w4893"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1907"
+    },
+    {
+     "line": 108,
+     "aspect": "surroundings",
+     "words": "the volcanic wasteland",
+     "occ": [
+      "w20occ81",
+      "w1511occ4",
+      "w5721"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ81"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 108,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ76",
+      "w3448occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ76"
+    },
+    {
+     "line": 108,
+     "aspect": "new place",
+     "words": "the west",
+     "occ": [
+      "w20occ79",
+      "w9386"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ79"
+    },
+    {
+     "line": 108,
+     "aspect": "new place",
+     "words": "the east",
+     "occ": [
+      "w20occ80",
+      "w8963"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ80"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 587,
+    "generated_tokens": 80,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ87",
+   "surface": "the Red Hand",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    120
+   ],
+   "context_lines": [
+    118,
+    120,
+    122
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 498,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ95",
+   "surface": "the furnace",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    128
+   ],
+   "context_lines": [
+    126,
+    128,
+    130
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 128,
+     "aspect": "appearance",
+     "words": "The air grew thicker, hotter, laced with sulphur that burned the throat",
+     "occ": [
+      "w10occ28",
+      "w1245occ5",
+      "w954",
+      "w11284",
+      "p26occ93",
+      "w12524",
+      "p26occ94",
+      "w13148",
+      "w88occ12",
+      "w13849",
+      "w60occ5",
+      "w4571occ3",
+      "w20occ96",
+      "w6875"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ28"
+    },
+    {
+     "line": 128,
+     "aspect": "light_atmosphere",
+     "words": "The air grew thicker, hotter, laced with sulphur that burned the throat",
+     "occ": [
+      "w10occ28",
+      "w1245occ5",
+      "w954",
+      "w11284",
+      "p26occ93",
+      "w12524",
+      "p26occ94",
+      "w13148",
+      "w88occ12",
+      "w13849",
+      "w60occ5",
+      "w4571occ3",
+      "w20occ96",
+      "w6875"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ28"
+    },
+    {
+     "line": 128,
+     "aspect": "light_atmosphere",
+     "words": "Ash storms, directed by unseen vents, blinded scouts",
+     "occ": [
+      "w4450",
+      "w5761",
+      "p26occ96",
+      "w2736occ2",
+      "w618occ7",
+      "w8870",
+      "w230",
+      "p26occ97",
+      "w8895",
+      "w5631occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4450"
+    },
+    {
+     "line": 128,
+     "aspect": "terrain",
+     "words": "The final approach was a descent into the furnace",
+     "occ": [
+      "w10occ27",
+      "w1046",
+      "w560",
+      "w69occ19",
+      "w27occ55",
+      "w1682",
+      "w65occ10",
+      "w20occ95",
+      "w11879"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ27"
+    },
+    {
+     "line": 128,
+     "aspect": "surroundings",
+     "words": "Geysers erupted on a schedule",
+     "occ": [
+      "w13787occ2",
+      "w3694occ3",
+      "w605occ6",
+      "w27occ56",
+      "w3731"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13787occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 460,
+    "generated_tokens": 99,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ30",
+   "surface": "The Plains Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    132
+   ],
+   "context_lines": [
+    130,
+    132,
+    134
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 132,
+     "aspect": "appearance",
+     "words": "a spear of polished obsidian wreathed in heat distortion",
+     "occ": [
+      "w27occ58",
+      "w3616",
+      "w38occ41",
+      "w2731",
+      "w4603occ3",
+      "w10967",
+      "w19occ19",
+      "w536occ4",
+      "w2143"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ58"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "familiar, sickening violet light pulsed within it",
+     "occ": [
+      "w2932",
+      "p26occ99",
+      "w11082",
+      "w7233occ2",
+      "w1136occ2",
+      "w2167",
+      "w258occ4",
+      "w281occ13"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2932"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "angry orange glow shone from ports and apertures along its length",
+     "occ": [
+      "w11314",
+      "w1616",
+      "w1791",
+      "w12879",
+      "w63occ16",
+      "w13362",
+      "w24occ22",
+      "w10247",
+      "w430",
+      "w265occ5",
+      "w7221"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11314"
+    },
+    {
+     "line": 132,
+     "aspect": "terrain",
+     "words": "The ground around it was a maze of fortified trenches, revetments, and shielded bunkers",
+     "occ": [
+      "w10occ32",
+      "w196occ7",
+      "w267",
+      "w281occ14",
+      "w69occ22",
+      "w27occ59",
+      "w10484",
+      "w38occ42",
+      "w9772",
+      "w547",
+      "p26occ102",
+      "w13851",
+      "p26occ103",
+      "w24occ23",
+      "w11824",
+      "w13852"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ32"
+    },
+    {
+     "line": 134,
+     "aspect": "structure",
+     "words": "That's a war-fortress",
+     "occ": [
+      "w721occ3",
+      "p117occ7",
+      "w27occ61",
+      "w4695occ2",
+      "p176occ6",
+      "w12526"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w721occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 103,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ57",
+   "surface": "a massive caldera",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    132
+   ],
+   "context_lines": [
+    130,
+    132,
+    134
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 132,
+     "aspect": "appearance",
+     "words": "a massive caldera",
+     "occ": [
+      "w27occ57",
+      "w420occ2",
+      "w13850"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ57"
+    },
+    {
+     "line": 132,
+     "aspect": "appearance",
+     "words": "a spear of polished obsidian",
+     "occ": [
+      "w27occ58",
+      "w3616",
+      "w38occ41",
+      "w2731",
+      "w4603occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ58"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "familiar, sickening violet light",
+     "occ": [
+      "w2932",
+      "p26occ99",
+      "w11082",
+      "w7233occ2",
+      "w1136occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2932"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "angry orange glow",
+     "occ": [
+      "w11314",
+      "w1616",
+      "w1791"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11314"
+    },
+    {
+     "line": 132,
+     "aspect": "terrain",
+     "words": "The ground around it was a maze of fortified trenches, revetments, and shielded bunkers",
+     "occ": [
+      "w10occ32",
+      "w196occ7",
+      "w267",
+      "w281occ14",
+      "w69occ22",
+      "w27occ59",
+      "w10484",
+      "w38occ42",
+      "w9772",
+      "w547",
+      "p26occ102",
+      "w13851",
+      "p26occ103",
+      "w24occ23",
+      "w11824",
+      "w13852"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ32"
+    },
+    {
+     "line": 132,
+     "aspect": "structure",
+     "words": "fortified trenches, revetments, and shielded bunkers",
+     "occ": [
+      "w9772",
+      "w547",
+      "p26occ102",
+      "w13851",
+      "p26occ103",
+      "w24occ23",
+      "w11824",
+      "w13852"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w9772"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 99,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w9772",
+   "surface": "fortified trenches",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    132
+   ],
+   "context_lines": [
+    130,
+    132,
+    134
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 132,
+     "aspect": "appearance",
+     "words": "a spear of polished obsidian wreathed in heat distortion",
+     "occ": [
+      "w27occ58",
+      "w3616",
+      "w38occ41",
+      "w2731",
+      "w4603occ3",
+      "w10967",
+      "w19occ19",
+      "w536occ4",
+      "w2143"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ58"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "familiar, sickening violet light",
+     "occ": [
+      "w2932",
+      "p26occ99",
+      "w11082",
+      "w7233occ2",
+      "w1136occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2932"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "angry orange glow",
+     "occ": [
+      "w11314",
+      "w1616",
+      "w1791"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11314"
+    },
+    {
+     "line": 132,
+     "aspect": "terrain",
+     "words": "The ground around it was a maze of fortified trenches, revetments, and shielded bunkers",
+     "occ": [
+      "w10occ32",
+      "w196occ7",
+      "w267",
+      "w281occ14",
+      "w69occ22",
+      "w27occ59",
+      "w10484",
+      "w38occ42",
+      "w9772",
+      "w547",
+      "p26occ102",
+      "w13851",
+      "p26occ103",
+      "w24occ23",
+      "w11824",
+      "w13852"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ32"
+    },
+    {
+     "line": 134,
+     "aspect": "structure",
+     "words": "war-fortress",
+     "occ": [
+      "w4695occ2",
+      "p176occ6",
+      "w12526"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4695occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 85,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13851",
+   "surface": "revetments",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    132
+   ],
+   "context_lines": [
+    130,
+    132,
+    134
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 132,
+     "aspect": "appearance",
+     "words": "a spear of polished obsidian wreathed in heat distortion",
+     "occ": [
+      "w27occ58",
+      "w3616",
+      "w38occ41",
+      "w2731",
+      "w4603occ3",
+      "w10967",
+      "w19occ19",
+      "w536occ4",
+      "w2143"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ58"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "familiar, sickening violet light pulsed within it",
+     "occ": [
+      "w2932",
+      "p26occ99",
+      "w11082",
+      "w7233occ2",
+      "w1136occ2",
+      "w2167",
+      "w258occ4",
+      "w281occ13"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2932"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "angry orange glow shone from ports and apertures along its length",
+     "occ": [
+      "w11314",
+      "w1616",
+      "w1791",
+      "w12879",
+      "w63occ16",
+      "w13362",
+      "w24occ22",
+      "w10247",
+      "w430",
+      "w265occ5",
+      "w7221"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11314"
+    },
+    {
+     "line": 132,
+     "aspect": "terrain",
+     "words": "The ground around it was a maze of fortified trenches, revetments, and shielded bunkers",
+     "occ": [
+      "w10occ32",
+      "w196occ7",
+      "w267",
+      "w281occ14",
+      "w69occ22",
+      "w27occ59",
+      "w10484",
+      "w38occ42",
+      "w9772",
+      "w547",
+      "p26occ102",
+      "w13851",
+      "p26occ103",
+      "w24occ23",
+      "w11824",
+      "w13852"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ32"
+    },
+    {
+     "line": 132,
+     "aspect": "structure",
+     "words": "fortified trenches, revetments, and shielded bunkers",
+     "occ": [
+      "w9772",
+      "w547",
+      "p26occ102",
+      "w13851",
+      "p26occ103",
+      "w24occ23",
+      "w11824",
+      "w13852"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w9772"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 108,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11824",
+   "surface": "shielded bunkers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    132
+   ],
+   "context_lines": [
+    130,
+    132,
+    134
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 132,
+     "aspect": "structure",
+     "words": "shielded bunkers",
+     "occ": [
+      "w11824",
+      "w13852"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w11824"
+    },
+    {
+     "line": 132,
+     "aspect": "terrain",
+     "words": "maze of fortified trenches, revetments",
+     "occ": [
+      "w10484",
+      "w38occ42",
+      "w9772",
+      "w547",
+      "p26occ102",
+      "w13851"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10484"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2146occ2",
+   "surface": "underground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    206
+   ],
+   "context_lines": [
+    204,
+    206,
+    208
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 206,
+     "aspect": "light_atmosphere",
+     "words": "searing dark",
+     "occ": [
+      "w7174occ2",
+      "w1698"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w7174occ2"
+    },
+    {
+     "line": 206,
+     "aspect": "spatial",
+     "words": "underground",
+     "occ": [
+      "w2146occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2146occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 481,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ68",
+   "surface": "a desert of fire",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    148
+   ],
+   "context_lines": [
+    146,
+    148,
+    150
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "a desert of fire",
+     "occ": [
+      "w27occ68",
+      "w1508",
+      "w38occ47",
+      "w3135occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ68"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 466,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2506occ2",
+   "surface": "behind a basalt column",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    164
+   ],
+   "context_lines": [
+    162,
+    164,
+    166
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 164,
+     "aspect": "structure",
+     "words": "behind a basalt column",
+     "occ": [
+      "w2506occ2",
+      "w27occ72",
+      "w4604occ2",
+      "w7062occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2506occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 441,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ39",
+   "surface": "The Needle’s western face",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    196
+   ],
+   "context_lines": [
+    194,
+    196,
+    198
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 196,
+     "aspect": "structure",
+     "words": "Plasma turrets",
+     "occ": [
+      "w13878",
+      "w13841occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13878"
+    },
+    {
+     "line": 198,
+     "aspect": "spatial",
+     "words": "around the western trench line",
+     "occ": [
+      "w267occ2",
+      "w20occ133",
+      "w13877occ2",
+      "w4551",
+      "w1372"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w267occ2"
+    },
+    {
+     "line": 198,
+     "aspect": "material",
+     "words": "Lava-cooled shells",
+     "occ": [
+      "w13856occ2",
+      "p189occ34",
+      "w7051occ2",
+      "w10017occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13856occ2"
+    },
+    {
+     "line": 198,
+     "aspect": "material",
+     "words": "limbs of articulated stone",
+     "occ": [
+      "w1319",
+      "w38occ58",
+      "w670",
+      "w340occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1319"
+    },
+    {
+     "line": 198,
+     "aspect": "material",
+     "words": "cores of violet light",
+     "occ": [
+      "w12473",
+      "w38occ59",
+      "w7233occ3",
+      "w1136occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w12473"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 196,
+     "aspect": "new place",
+     "words": "The Needle’s western face",
+     "occ": [
+      "w10occ39",
+      "w3448occ9",
+      "p4552occ26",
+      "w13877",
+      "w625occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ39"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ133",
+   "surface": "the western trench line",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    198
+   ],
+   "context_lines": [
+    196,
+    198,
+    200
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 198,
+     "aspect": "terrain",
+     "words": "the ground around the western trench line",
+     "occ": [
+      "w20occ132",
+      "w196occ8",
+      "w267occ2",
+      "w20occ133",
+      "w13877occ2",
+      "w4551",
+      "w1372"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ132"
+    },
+    {
+     "line": 198,
+     "aspect": "shape_size",
+     "words": "fifteen of them",
+     "occ": [
+      "w5328",
+      "w38occ56",
+      "w147occ14"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w5328"
+    },
+    {
+     "line": 198,
+     "aspect": "material",
+     "words": "Lava-cooled shells, limbs of articulated stone, cores of violet light",
+     "occ": [
+      "w13856occ2",
+      "p189occ34",
+      "w7051occ2",
+      "w10017occ2",
+      "p26occ146",
+      "w1319",
+      "w38occ58",
+      "w670",
+      "w340occ2",
+      "p26occ147",
+      "w12473",
+      "w38occ59",
+      "w7233occ3",
+      "w1136occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13856occ2"
+    },
+    {
+     "line": 198,
+     "aspect": "appearance",
+     "words": "golems of nightmare",
+     "occ": [
+      "w13881",
+      "w38occ57",
+      "w4886occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13881"
+    },
+    {
+     "line": 198,
+     "aspect": "light_atmosphere",
+     "words": "cores of violet light",
+     "occ": [
+      "w12473",
+      "w38occ59",
+      "w7233occ3",
+      "w1136occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w12473"
+    },
+    {
+     "line": 198,
+     "aspect": "surroundings",
+     "words": "converging on the noise",
+     "occ": [
+      "w180",
+      "w605occ7",
+      "w20occ135",
+      "w1153occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w180"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 198,
+     "aspect": "new place",
+     "words": "the western trench line",
+     "occ": [
+      "w20occ133",
+      "w13877occ2",
+      "w4551",
+      "w1372"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ133"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 562,
+    "generated_tokens": 95,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ88",
+   "surface": "a narrow causeway",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    204
+   ],
+   "context_lines": [
+    202,
+    204,
+    206
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 204,
+     "aspect": "shape_size",
+     "words": "a narrow causeway",
+     "occ": [
+      "w27occ88",
+      "w7153",
+      "w2744"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ88"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ145",
+   "surface": "the volcanic tunnel",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    214
+   ],
+   "context_lines": [
+    212,
+    214,
+    216
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 214,
+     "aspect": "appearance",
+     "words": "shimmering, golden harmonic shield",
+     "occ": [
+      "w4844",
+      "p26occ164",
+      "w3008occ2",
+      "w112occ3",
+      "w3634occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4844"
+    },
+    {
+     "line": 214,
+     "aspect": "terrain",
+     "words": "volcanic tunnel",
+     "occ": [
+      "w1511occ7",
+      "w2838"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1511occ7"
+    },
+    {
+     "line": 216,
+     "aspect": "terrain",
+     "words": "western approach",
+     "occ": [
+      "w13877occ3",
+      "w560occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13877occ3"
+    },
+    {
+     "line": 216,
+     "aspect": "terrain",
+     "words": "charnel house of shattered stone and broken bodies",
+     "occ": [
+      "w13889",
+      "w4579",
+      "w38occ64",
+      "w307occ3",
+      "w340occ4",
+      "w24occ37",
+      "w2530occ2",
+      "w316occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13889"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ46",
+   "surface": "The western approach",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    216
+   ],
+   "context_lines": [
+    214,
+    216,
+    218
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 216,
+     "aspect": "appearance",
+     "words": "charnel house of shattered stone and broken bodies",
+     "occ": [
+      "w13889",
+      "w4579",
+      "w38occ64",
+      "w307occ3",
+      "w340occ4",
+      "w24occ37",
+      "w2530occ2",
+      "w316occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13889"
+    },
+    {
+     "line": 216,
+     "aspect": "terrain",
+     "words": "shattered stone",
+     "occ": [
+      "w307occ3",
+      "w340occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w307occ3"
+    },
+    {
+     "line": 216,
+     "aspect": "spatial",
+     "words": "The western approach",
+     "occ": [
+      "w10occ46",
+      "w13877occ3",
+      "w560occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ46"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 517,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w8015occ2",
+   "surface": "eastern perimeter",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    224
+   ],
+   "context_lines": [
+    222,
+    224,
+    226
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 224,
+     "aspect": "new place",
+     "words": "the Red Hand"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 224,
+     "aspect": "new place",
+     "words": "the eastern perimeter",
+     "occ": [
+      "w20occ150",
+      "w8015occ2",
+      "w3536occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ150"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 421,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4673occ4",
+   "surface": "walking stone",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    230
+   ],
+   "context_lines": [
+    228,
+    230,
+    232
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 230,
+     "aspect": "structure",
+     "words": "walking stone",
+     "occ": [
+      "w4673occ4",
+      "w340occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4673occ4"
+    },
+    {
+     "line": 230,
+     "aspect": "material",
+     "words": "lava-shell",
+     "occ": [
+      "w4590occ3",
+      "p189occ43",
+      "w4737occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4590occ3"
+    },
+    {
+     "line": 230,
+     "aspect": "shape_size",
+     "words": "fifteen soldiers to a monster",
+     "occ": [
+      "w5328occ2",
+      "w4818occ12",
+      "w71occ29",
+      "w27occ95",
+      "w8315occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w5328occ2"
+    },
+    {
+     "line": 230,
+     "aspect": "terrain",
+     "words": "inert rock",
+     "occ": [
+      "w4778",
+      "w632"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4778"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 467,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w375occ3",
+   "surface": "energy shield",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    234
+   ],
+   "context_lines": [
+    232,
+    234,
+    236
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 234,
+     "aspect": "appearance",
+     "words": "shimmering, multi-layered energy shield",
+     "occ": [
+      "w4844occ2",
+      "p26occ178",
+      "w4830",
+      "p189occ44",
+      "w2140occ2",
+      "w375occ3",
+      "w3634occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4844occ2"
+    },
+    {
+     "line": 234,
+     "aspect": "shape_size",
+     "words": "hugged the Needle’s base",
+     "occ": [
+      "w13897",
+      "w20occ154",
+      "w3448occ10",
+      "p4552occ30",
+      "w2480occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13897"
+    },
+    {
+     "line": 234,
+     "aspect": "light_atmosphere",
+     "words": "hummed with a deadly power",
+     "occ": [
+      "w2680",
+      "w88occ22",
+      "w27occ96",
+      "w4903",
+      "w2566occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2680"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 236,
+     "aspect": "new place",
+     "words": "the Needle"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 456,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w3448occ10",
+   "surface": "Needle’s base",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    234
+   ],
+   "context_lines": [
+    232,
+    234,
+    236
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 234,
+     "aspect": "appearance",
+     "words": "shimmering, multi-layered energy shield",
+     "occ": [
+      "w4844occ2",
+      "p26occ178",
+      "w4830",
+      "p189occ44",
+      "w2140occ2",
+      "w375occ3",
+      "w3634occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4844occ2"
+    },
+    {
+     "line": 234,
+     "aspect": "shape_size",
+     "words": "hugged the Needle’s base",
+     "occ": [
+      "w13897",
+      "w20occ154",
+      "w3448occ10",
+      "p4552occ30",
+      "w2480occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13897"
+    },
+    {
+     "line": 234,
+     "aspect": "light_atmosphere",
+     "words": "hummed with a deadly power",
+     "occ": [
+      "w2680",
+      "w88occ22",
+      "w27occ96",
+      "w4903",
+      "w2566occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2680"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 457,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w375occ4",
+   "surface": "energy barrier",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    240
+   ],
+   "context_lines": [
+    238,
+    240,
+    242
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 240,
+     "aspect": "structure",
+     "words": "The Legion formed a shield wall",
+     "occ": [
+      "w10occ51",
+      "w10923occ7",
+      "w419",
+      "w27occ97",
+      "w3634occ5",
+      "w1709occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ51"
+    },
+    {
+     "line": 240,
+     "aspect": "structure",
+     "words": "Plasma turrets on the Needle’s mid-levels",
+     "occ": [
+      "w13878occ2",
+      "w13841occ3",
+      "w605occ9",
+      "w20occ158",
+      "w3448occ11",
+      "p4552occ31",
+      "w1173occ3",
+      "p189occ46",
+      "w4055"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13878occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 240,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ158",
+      "w3448occ11"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ158"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w3448occ11",
+   "surface": "Needle’s mid-levels",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    240
+   ],
+   "context_lines": [
+    238,
+    240,
+    242
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 240,
+     "aspect": "structure",
+     "words": "the Needle’s mid-levels",
+     "occ": [
+      "w20occ158",
+      "w3448occ11",
+      "p4552occ31",
+      "w1173occ3",
+      "p189occ46",
+      "w4055"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ158"
+    },
+    {
+     "line": 240,
+     "aspect": "structure",
+     "words": "Plasma turrets on the Needle’s mid-levels",
+     "occ": [
+      "w13878occ2",
+      "w13841occ3",
+      "w605occ9",
+      "w20occ158",
+      "w3448occ11",
+      "p4552occ31",
+      "w1173occ3",
+      "p189occ46",
+      "w4055"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13878occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 512,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w8015occ3",
+   "surface": "eastern approach",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    254
+   ],
+   "context_lines": [
+    252,
+    254,
+    256
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 254,
+     "aspect": "structure",
+     "words": "The eastern approach",
+     "occ": [
+      "w10occ55",
+      "w8015occ3",
+      "w560occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ55"
+    },
+    {
+     "line": 254,
+     "aspect": "light_atmosphere",
+     "words": "profound dimming of the light",
+     "occ": [
+      "w3705",
+      "w3563",
+      "w38occ70",
+      "w20occ166",
+      "w1136occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w3705"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 254,
+     "aspect": "new place",
+     "words": "Geralt’s soul",
+     "occ": [
+      "w6822occ29",
+      "p4552occ33",
+      "w4523"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w6822occ29"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 431,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13907",
+   "surface": "UNDERGROUND",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    258
+   ],
+   "context_lines": [
+    256,
+    258,
+    260
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 260,
+     "aspect": "appearance",
+     "words": "volcanic tunnels",
+     "occ": [
+      "w1511occ8",
+      "w4893occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1511occ8"
+    },
+    {
+     "line": 260,
+     "aspect": "shape_size",
+     "words": "belly of the beast",
+     "occ": [
+      "w13909",
+      "w38occ71",
+      "w20occ168",
+      "w11080"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13909"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 258,
+     "aspect": "new place",
+     "words": "ACT 8",
+     "occ": [
+      "w13674occ8",
+      "w3483occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13674occ8"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 396,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1511occ8",
+   "surface": "volcanic tunnels",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    260
+   ],
+   "context_lines": [
+    258,
+    260,
+    262
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 262,
+     "aspect": "light_atmosphere",
+     "words": "glowing, suffocating dark",
+     "occ": [
+      "w1837occ4",
+      "p26occ197",
+      "w4672",
+      "w1698occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1837occ4"
+    },
+    {
+     "line": 262,
+     "aspect": "light_atmosphere",
+     "words": "Heat beyond endurance",
+     "occ": [
+      "w5150occ2",
+      "w378occ2",
+      "w6191"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w5150occ2"
+    },
+    {
+     "line": 262,
+     "aspect": "light_atmosphere",
+     "words": "Air that was poison",
+     "occ": [
+      "w6845",
+      "w60occ8",
+      "w69occ38",
+      "w4348"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w6845"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 260,
+     "aspect": "new place",
+     "words": "the beast",
+     "occ": [
+      "w20occ168",
+      "w11080"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ168"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 445,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w6445",
+   "surface": "service corridor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    268
+   ],
+   "context_lines": [
+    266,
+    268,
+    270
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 268,
+     "aspect": "shape_size",
+     "words": "Two kilometers",
+     "occ": [
+      "w215",
+      "w3165"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w215"
+    },
+    {
+     "line": 268,
+     "aspect": "surroundings",
+     "words": "within the Needle’s foundation",
+     "occ": [
+      "w258occ5",
+      "w20occ172",
+      "w3448occ12",
+      "p4552occ35",
+      "w1992"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w258occ5"
+    },
+    {
+     "line": 270,
+     "aspect": "light_atmosphere",
+     "words": "humming with alien energy",
+     "occ": [
+      "w6827",
+      "w88occ26",
+      "w3010",
+      "w375occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w6827"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w7141occ3",
+   "surface": "corridor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    305
+   ],
+   "context_lines": [
+    304,
+    305,
+    306
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 305,
+     "aspect": "structure",
+     "words": "corridor",
+     "occ": [
+      "w7141occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w7141occ3"
+    },
+    {
+     "line": 305,
+     "aspect": "material",
+     "words": "walls",
+     "occ": [
+      "w1114"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1114"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 417,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w3448occ12",
+   "surface": "Needle’s foundation",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    268
+   ],
+   "context_lines": [
+    266,
+    268,
+    270
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 268,
+     "aspect": "structure",
+     "words": "service corridor",
+     "occ": [
+      "w6445",
+      "w7141"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w6445"
+    },
+    {
+     "line": 270,
+     "aspect": "light_atmosphere",
+     "words": "humming with alien energy",
+     "occ": [
+      "w6827",
+      "w88occ26",
+      "w3010",
+      "w375occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w6827"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 268,
+     "aspect": "new place",
+     "words": "the Needle’s foundation",
+     "occ": [
+      "w20occ172",
+      "w3448occ12",
+      "p4552occ35",
+      "w1992"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ172"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w673",
+   "surface": "maintenance shafts",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    270
+   ],
+   "context_lines": [
+    268,
+    270,
+    272
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 270,
+     "aspect": "terrain",
+     "words": "upward",
+     "occ": [
+      "w1135"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1135"
+    },
+    {
+     "line": 270,
+     "aspect": "structure",
+     "words": "maintenance shafts",
+     "occ": [
+      "w673",
+      "w12054"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w673"
+    },
+    {
+     "line": 270,
+     "aspect": "light_atmosphere",
+     "words": "humming with alien energy",
+     "occ": [
+      "w6827",
+      "w88occ26",
+      "w3010",
+      "w375occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w6827"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 270,
+     "aspect": "new place",
+     "words": "the Needle"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 449,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2358",
+   "surface": "intersection",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    274
+   ],
+   "context_lines": [
+    272,
+    274,
+    276
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 274,
+     "aspect": "structure",
+     "words": "intersection",
+     "occ": [
+      "w2358"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2358"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 467,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4494",
+   "surface": "sterile hallway",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    282
+   ],
+   "context_lines": [
+    280,
+    282,
+    284
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 282,
+     "aspect": "appearance",
+     "words": "sterile hallway",
+     "occ": [
+      "w4494",
+      "w13923"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4494"
+    },
+    {
+     "line": 282,
+     "aspect": "shape_size",
+     "words": "small",
+     "occ": [
+      "w1634occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1634occ2"
+    },
+    {
+     "line": 282,
+     "aspect": "surroundings",
+     "words": "six bodies behind",
+     "occ": [
+      "w44occ2",
+      "w316occ3",
+      "w2506occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w44occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w5095",
+   "surface": "transit corridor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    292
+   ],
+   "context_lines": [
+    290,
+    292,
+    294
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 292,
+     "aspect": "new place",
+     "words": "Node Gamma",
+     "occ": [
+      "w13200",
+      "w12569"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w13200"
+    },
+    {
+     "line": 294,
+     "aspect": "new place",
+     "words": "the Forest",
+     "occ": [
+      "w20occ183",
+      "w2444occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ183"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 434,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ68",
+   "surface": "The Core Chamber",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    332
+   ],
+   "context_lines": [
+    330,
+    332,
+    334
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 332,
+     "aspect": "appearance",
+     "words": "cathedral of madness",
+     "occ": [
+      "w2733",
+      "w38occ88",
+      "w10088"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2733"
+    },
+    {
+     "line": 332,
+     "aspect": "shape_size",
+     "words": "Larger than the Forest’s",
+     "occ": [
+      "w9118",
+      "w253occ4",
+      "w20occ194",
+      "w2444occ7",
+      "p4552occ44"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w9118"
+    },
+    {
+     "line": 332,
+     "aspect": "structure",
+     "words": "holographic interfaces",
+     "occ": [
+      "w7302",
+      "w410"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w7302"
+    },
+    {
+     "line": 332,
+     "aspect": "surroundings",
+     "words": "the Plains",
+     "occ": [
+      "w20occ195",
+      "w13762occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ195"
+    },
+    {
+     "line": 332,
+     "aspect": "surroundings",
+     "words": "a frozen tundra",
+     "occ": [
+      "w27occ123",
+      "w1921",
+      "w13942"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ123"
+    },
+    {
+     "line": 332,
+     "aspect": "surroundings",
+     "words": "a churning ocean",
+     "occ": [
+      "w27occ124",
+      "w11799",
+      "w1255occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ124"
+    },
+    {
+     "line": 332,
+     "aspect": "light_atmosphere",
+     "words": "their corruption levels spiking",
+     "occ": [
+      "w48occ30",
+      "w5265occ5",
+      "w4055occ2",
+      "w13066"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w48occ30"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 483,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ123",
+   "surface": "a frozen tundra",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    332
+   ],
+   "context_lines": [
+    330,
+    332,
+    334
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 332,
+     "aspect": "new place",
+     "words": "a frozen tundra",
+     "occ": [
+      "w27occ123",
+      "w1921",
+      "w13942"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ123"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ124",
+   "surface": "a churning ocean",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    332
+   ],
+   "context_lines": [
+    330,
+    332,
+    334
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 332,
+     "aspect": "new place",
+     "words": "the Forest",
+     "occ": [
+      "w20occ194",
+      "w2444occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ194"
+    },
+    {
+     "line": 332,
+     "aspect": "new place",
+     "words": "the Plains",
+     "occ": [
+      "w20occ195",
+      "w13762occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ195"
+    },
+    {
+     "line": 332,
+     "aspect": "new place",
+     "words": "a frozen tundra",
+     "occ": [
+      "w27occ123",
+      "w1921",
+      "w13942"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ123"
+    },
+    {
+     "line": 332,
+     "aspect": "new place",
+     "words": "a churning ocean",
+     "occ": [
+      "w27occ124",
+      "w11799",
+      "w1255occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ124"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ81",
+   "surface": "The Hub",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    399
+   ],
+   "context_lines": [
+    398,
+    399,
+    400
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 399,
+     "aspect": "structure",
+     "words": "Mountain fortress",
+     "occ": [
+      "w2439",
+      "w12526occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2439"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 399,
+     "aspect": "new place",
+     "words": "One more Needle"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 392,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2439",
+   "surface": "Mountain fortress",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    399
+   ],
+   "context_lines": [
+    398,
+    399,
+    400
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 399,
+     "aspect": "structure",
+     "words": "Mountain fortress",
+     "occ": [
+      "w2439",
+      "w12526occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w2439"
+    },
+    {
+     "line": 400,
+     "aspect": "structure",
+     "words": "Most defended",
+     "occ": [
+      "w3350occ2",
+      "w2328"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w3350occ2"
+    },
+    {
+     "line": 400,
+     "aspect": "spatial",
+     "words": "Final target",
+     "occ": [
+      "w4247",
+      "w4768"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4247"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 399,
+     "aspect": "new place",
+     "words": "The Hub",
+     "occ": [
+      "w10occ81",
+      "w13950occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w10occ81"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 392,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ221",
+   "surface": "the distant, formidable mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    416
+   ],
+   "context_lines": [
+    414,
+    416,
+    418
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 416,
+     "aspect": "new place",
+     "words": "the Hub",
+     "occ": [
+      "w20occ222",
+      "w13950occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ222"
+    },
+    {
+     "line": 418,
+     "aspect": "new place",
+     "words": "the two reconfigured Needles",
+     "occ": [
+      "w20occ223",
+      "w212occ10",
+      "w5682",
+      "w4176"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ223"
+    },
+    {
+     "line": 418,
+     "aspect": "new place",
+     "words": "the two groups of guardians",
+     "occ": [
+      "w20occ224",
+      "w212occ11",
+      "w1539",
+      "w38occ110",
+      "w57occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ224"
+    },
+    {
+     "line": 418,
+     "aspect": "new place",
+     "words": "the fields of their dead",
+     "occ": [
+      "w20occ225",
+      "w3303",
+      "w38occ111",
+      "w48occ32",
+      "w3669occ10"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ225"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 450,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ223",
+   "surface": "the two reconfigured Needles",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    418
+   ],
+   "context_lines": [
+    416,
+    418,
+    420
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 418,
+     "aspect": "new place",
+     "words": "the two reconfigured Needles",
+     "occ": [
+      "w20occ223",
+      "w212occ10",
+      "w5682",
+      "w4176"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ223"
+    },
+    {
+     "line": 418,
+     "aspect": "new place",
+     "words": "the two groups of guardians",
+     "occ": [
+      "w20occ224",
+      "w212occ11",
+      "w1539",
+      "w38occ110",
+      "w57occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ224"
+    },
+    {
+     "line": 418,
+     "aspect": "new place",
+     "words": "the fields of their dead",
+     "occ": [
+      "w20occ225",
+      "w3303",
+      "w38occ111",
+      "w48occ32",
+      "w3669occ10"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ225"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ225",
+   "surface": "the fields of their dead",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    418
+   ],
+   "context_lines": [
+    416,
+    418,
+    420
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 418,
+     "aspect": "spatial",
+     "words": "away from the fields of their dead"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 418,
+     "aspect": "new place",
+     "words": "the two reconfigured Needles",
+     "occ": [
+      "w20occ223",
+      "w212occ10",
+      "w5682",
+      "w4176"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ223"
+    },
+    {
+     "line": 418,
+     "aspect": "new place",
+     "words": "the two groups of guardians",
+     "occ": [
+      "w20occ224",
+      "w212occ11",
+      "w1539",
+      "w38occ110",
+      "w57occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ224"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 468,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1403",
+   "surface": "Its scales",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ48",
+   "surface": "the ash",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w27occ45",
+   "surface": "a sculpture of black, volcanic glass",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w20occ106",
+   "surface": "the core",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w1671occ2",
+   "surface": "morning mist",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_badlands_crucible#w4590occ3",
+   "surface": "lava-shell",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "the Forest Needle",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ3",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w7145"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Legion of the Sun",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w7145"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ3",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ3",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "hell",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ3",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w4792"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w7145",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w7145",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w7145"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "corrupted forest",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ2"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w4792"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Forest",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w2444occ6",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ195",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ194",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w5095",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ124"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ183",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ194",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ194",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ183",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ194"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Lyra",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w7145"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10622"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Plains of Sorrow",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w7145"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Forest Needle",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w4792"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w2444"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Legion of the Sun",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w4792"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10923"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Forest Needle",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ35",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ6",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ4"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ35",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ3",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Plains",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ6"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the point of no return",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ4"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ10"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a frozen tundra",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ195",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ123",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ124"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ123",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ123",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ123"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "a churning ocean",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ195",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ124"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ124",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ124"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Needle",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ18",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ81",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w375occ4"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ18",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ76",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ158"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Scorched Expanse",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ12"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ8"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "a magma pocket",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ20"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ20"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the northern holds",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ32",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ23"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ32",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ32"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the ash cloud",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ38"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ38"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the left flank",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ40"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ40"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the dissipating ash",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ42"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ42"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Needle",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ72"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ72"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the west",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ81"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ79"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the east",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ81"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ80"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a desert of fire",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ68"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ68"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Needle’s western face",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ39"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ39"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the western trench line",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ133"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ133"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the eastern perimeter",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w8015occ2"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ150"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Geralt’s soul",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w8015occ3"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w6822occ29"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "ACT 8",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w13907"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w13674occ8"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the beast",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w1511occ8"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ168"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Needle’s foundation",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w3448occ12"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ172"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Node Gamma",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w5095"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w13200"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Plains",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w27occ124"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ195"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Hub",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w2439"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w10occ81"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Hub",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ221"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ222"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the two reconfigured Needles",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ221",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ223",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ225"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ223",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ223",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ223"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the two groups of guardians",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ221",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ223",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ225"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ224",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ224",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ224"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the fields of their dead",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ221",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ223"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ225",
+    "the_vigil_of_the_anchor/the_badlands_crucible#w20occ225"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 75,
+  "skipped": 6,
+  "described": 55,
+  "no description": 17,
+  "unresolved": 3,
+  "incomplete": 0,
+  "facts": 225,
+  "unverified": 14,
+  "unauthorized": 1,
+  "unparsed_lines": 0,
+  "new_candidates": 13,
+  "model_seconds": 88.7
+ },
+ "seconds_total": 89.2,
+ "chapter_number": "043",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "7cdf25e52bfb"
+ },
+ "source": {
+  "path": "book_08_the_vigil_of_the_anchor/043_the_badlands_crucible.md",
+  "sha256": "6a285d65d233c6b2348bb11d40c1fa899d37a3fc005274d552cc33c88a34beb1"
+ },
+ "discovery": {
+  "file": "043 locations.json",
+  "sha256": "7cdf25e52bfbc1c2c869748cb6a11ee2e5461b0015720136f9fe293999f60a71",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

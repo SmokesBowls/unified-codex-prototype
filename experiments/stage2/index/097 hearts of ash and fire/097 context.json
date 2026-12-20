@@ -1,0 +1,8465 @@
+{
+ "chapter": "inquisition_of_yourself/hearts_of_ash_and_fire",
+ "chapter_number": "097",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "ae7e96774d79",
+  "descriptions_sha": "7baffc441b8a"
+ },
+ "source": {
+  "path": "book_18_inquisition_of_yourself/097_hearts_of_ash_and_fire.md",
+  "sha256": "d9523046c4aa6f543b6693e25ebe4301b2d5df95dfa704ef0557d0e766367116"
+ },
+ "subjects": [
+  {
+   "key": "landscape",
+   "variants": [
+    {
+     "surface": "landscape",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782",
+     "occs": [
+      "w782"
+     ],
+     "line": 7,
+     "text": "landscape",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782occ2",
+     "occs": [
+      "w782occ2"
+     ],
+     "line": 39,
+     "text": "landscape",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782occ3",
+     "occs": [
+      "w782occ3"
+     ],
+     "line": 199,
+     "text": "landscape",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ],
+    [
+     39,
+     39
+    ],
+    [
+     199,
+     199
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "landscape",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7,
+    39,
+    199
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "landscape of industrial might",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782",
+     "place": "landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "verdant hills",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w13655",
+     "place": "landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "permanent twilight",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w942",
+     "place": "landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "landscape",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782occ2",
+     "place": "landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "Forest Giants",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2444occ4",
+     "place": "landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "Massive factories",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w455",
+     "place": "landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "railways",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19524",
+     "place": "landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "ground beneath their feet",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w196",
+     "place": "landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "substance that absorbed and redistributed heat",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1011",
+     "place": "landscape",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "verdant hills",
+     "occ": [
+      "w13655",
+      "w11247"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w13655",
+     "in_pass2": true
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "industrial might",
+     "occ": [
+      "w15678",
+      "w242"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w15678",
+     "in_pass2": true
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "horizon",
+     "occ": [
+      "w1613"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1613",
+     "in_pass2": false
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "dawn sky",
+     "occ": [
+      "w1674",
+      "w445"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1674",
+     "in_pass2": false
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "Smokestacks",
+     "occ": [
+      "w19504"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19504",
+     "in_pass2": false
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "Forest Giants",
+     "occ": [
+      "w2444occ4",
+      "w1378occ5"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2444occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "Ash Giants",
+     "occ": [
+      "w4450occ3",
+      "w1378occ6"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "nature",
+     "occ": [
+      "w922occ2"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w922occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "Massive factories",
+     "occ": [
+      "w455",
+      "w17920"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w455",
+     "in_pass2": true
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "railways",
+     "occ": [
+      "w19524"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19524",
+     "in_pass2": true
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "materials",
+     "occ": [
+      "w3174"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3174",
+     "in_pass2": false
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "Geothermal vents",
+     "occ": [
+      "w19525",
+      "w230"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19525",
+     "in_pass2": false
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "industrial processes",
+     "occ": [
+      "w15678occ5",
+      "w5251"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "ground beneath their feet",
+     "occ": [
+      "w196",
+      "w341occ3",
+      "w48occ13",
+      "w342"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w196",
+     "in_pass2": true
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "substance that absorbed and redistributed heat",
+     "occ": [
+      "w1011",
+      "w60occ15",
+      "w3704",
+      "w24occ13",
+      "w9857",
+      "w536occ2"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1011",
+     "in_pass2": true
+    },
+    {
+     "line": 199,
+     "kind": "surroundings",
+     "words": "industrial landscape",
+     "occ": [
+      "w15678occ13",
+      "w782occ3"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ13",
+     "in_pass2": false
+    },
+    {
+     "line": 199,
+     "kind": "surroundings",
+     "words": "smoke",
+     "occ": [
+      "w7928occ5"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w7928occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.3,
+    "truncated": false,
+    "prompt_tokens": 979,
+    "generated_tokens": 197,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n7 | surroundings | verdant hills\n7 | surroundings | industrial might\n7 | surroundings | horizon\n7 | surroundings | dawn sky\n7 | surroundings | Smokestacks\n39 | surroundings | Forest Giants\n39 | surroundings | Ash Giants\n39 | surroundings | nature\n39 | surroundings | Massive factories\n39 | surroundings | railways\n39 | surroundings | materials\n39 | surroundings | Geothermal vents\n39 | surroundings | industrial processes\n39 | surroundings | ground beneath their feet\n39 | surroundings | substance that absorbed and redistributed heat\n199 | surroundings | industrial landscape\n199 | surroundings | smoke"
+  },
+  {
+   "key": "horizon",
+   "variants": [
+    {
+     "surface": "horizon",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1613"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1613",
+     "occs": [
+      "w1613"
+     ],
+     "line": 7,
+     "text": "horizon",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "horizon",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "acrid smoke mixed with metallic tang",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10884",
+     "place": "horizon",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "landscape of industrial might",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782",
+     "place": "horizon",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "permanent twilight",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w942",
+     "place": "horizon",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "stretched to the horizon",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1020",
+     "place": "horizon",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "acrid smoke mixed with metallic tang and something else",
+     "occ": [
+      "w10884",
+      "w7928",
+      "w1996",
+      "w88",
+      "w7271",
+      "w10979",
+      "w24occ2",
+      "w128",
+      "w524"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10884",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 714,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n7 | surroundings | acrid smoke mixed with metallic tang and something else"
+  },
+  {
+   "key": "smokestacks",
+   "variants": [
+    {
+     "surface": "Smokestacks",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19504"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19504",
+     "occs": [
+      "w19504"
+     ],
+     "line": 7,
+     "text": "Smokestacks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Smokestacks",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "permanent twilight",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w942",
+     "place": "Smokestacks",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "dawn sky",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1674",
+     "place": "Smokestacks",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "blackened fingers",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6858",
+     "place": "Smokestacks",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "verdant hills",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w13655",
+     "place": "Smokestacks",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "landscape of industrial might",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782",
+     "place": "Smokestacks",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "horizon",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1613",
+     "place": "Smokestacks",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 7,
+     "kind": "appearance",
+     "words": "Smokestacks rose like blackened fingers",
+     "occ": [
+      "w19504",
+      "w422",
+      "w32",
+      "w6858",
+      "w1757"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19504",
+     "in_pass2": true
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "against the dawn sky",
+     "occ": [
+      "w197",
+      "w20occ4",
+      "w1674",
+      "w445"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w197",
+     "in_pass2": true
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "their emissions creating a permanent twilight",
+     "occ": [
+      "w48",
+      "w16033",
+      "w588",
+      "w27occ2",
+      "w942",
+      "w7891"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w48",
+     "in_pass2": true
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "that had nothing to do with the hour",
+     "occ": [
+      "w60occ3",
+      "w98occ2",
+      "w574",
+      "w71occ2",
+      "w879",
+      "w88occ3",
+      "w20occ5",
+      "w1545"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w60occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "They stood at the edge of what had once been verdant hills",
+     "occ": [
+      "w257",
+      "w464",
+      "w220",
+      "w20occ2",
+      "w561",
+      "w38occ4",
+      "w205",
+      "w98",
+      "w351",
+      "w244",
+      "w13655",
+      "w11247"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w257",
+     "in_pass2": true
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "now transformed into a landscape of industrial might that stretched to the horizon",
+     "occ": [
+      "w362",
+      "w483",
+      "w65",
+      "w27",
+      "w782",
+      "w38occ5",
+      "w15678",
+      "w242",
+      "w60occ2",
+      "w1020",
+      "w71",
+      "w20occ3",
+      "w1613"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w362",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 729,
+    "generated_tokens": 117,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n7 | appearance | Smokestacks rose like blackened fingers\n7 | surroundings | against the dawn sky\n7 | surroundings | their emissions creating a permanent twilight\n7 | surroundings | that had nothing to do with the hour\n7 | surroundings | They stood at the edge of what had once been verdant hills\n7 | surroundings | now transformed into a landscape of industrial might that stretched to the horizon"
+  },
+  {
+   "key": "sky",
+   "variants": [
+    {
+     "surface": "sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w445occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w445",
+     "occs": [
+      "w445"
+     ],
+     "line": 7,
+     "text": "sky",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w445occ2",
+     "occs": [
+      "w445occ2"
+     ],
+     "line": 15,
+     "text": "sky",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ],
+    [
+     15,
+     15
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "sky",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7,
+    15
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 15,
+     "words": "gray sky",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w13555",
+     "place": "sky",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "dawn sky",
+     "occ": [
+      "w1674",
+      "w445"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1674",
+     "in_pass2": false
+    },
+    {
+     "line": 15,
+     "kind": "surroundings",
+     "words": "gray sky",
+     "occ": [
+      "w13555",
+      "w445occ2"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w13555",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 771,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n7 | surroundings | dawn sky\n15 | surroundings | gray sky"
+  },
+  {
+   "key": "ashlands",
+   "variants": [
+    {
+     "surface": "The Ashlands",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ2"
+    },
+    {
+     "surface": "Ashlands",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ2"
+    },
+    {
+     "surface": "the Ashlands",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ133"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19505",
+     "occs": [
+      "w19505"
+     ],
+     "line": 9,
+     "text": "Ashlands",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ2",
+     "occs": [
+      "w19505occ2"
+     ],
+     "line": 25,
+     "text": "Ashlands",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ3",
+     "occs": [
+      "w19505occ3"
+     ],
+     "line": 35,
+     "text": "Ashlands",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ4",
+     "occs": [
+      "w19505occ4"
+     ],
+     "line": 39,
+     "text": "Ashlands",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ5",
+     "occs": [
+      "w19505occ5"
+     ],
+     "line": 159,
+     "text": "Ashlands",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ6",
+     "occs": [
+      "w19505occ6"
+     ],
+     "line": 177,
+     "text": "Ashlands",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ7",
+     "occs": [
+      "w19505occ7"
+     ],
+     "line": 185,
+     "text": "Ashlands",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ8",
+     "occs": [
+      "w19505occ8"
+     ],
+     "line": 193,
+     "text": "Ashlands",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ9",
+     "occs": [
+      "w19505occ9"
+     ],
+     "line": 195,
+     "text": "Ashlands",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ],
+    [
+     25,
+     25
+    ],
+    [
+     35,
+     35
+    ],
+    [
+     39,
+     39
+    ],
+    [
+     159,
+     159
+    ],
+    [
+     177,
+     177
+    ],
+    [
+     185,
+     185
+    ],
+    [
+     193,
+     193
+    ],
+    [
+     195,
+     195
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Ashlands",
+     "status": "described",
+     "facts": 7
+    },
+    {
+     "surface": "Ashlands",
+     "status": "described",
+     "facts": 8
+    },
+    {
+     "surface": "the Ashlands",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7,
+    9,
+    11,
+    25,
+    35,
+    39,
+    41,
+    159,
+    177,
+    185,
+    193,
+    195
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 7,
+     "words": "acrid smoke mixed with metallic tang",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10884",
+     "place": "The Ashlands",
+     "verdict": "no"
+    },
+    {
+     "line": 7,
+     "words": "landscape of industrial might",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782",
+     "place": "The Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "permanent twilight",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w942",
+     "place": "The Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "Smokestacks rose like blackened fingers",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19504",
+     "place": "The Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 7,
+     "words": "horizon",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1613",
+     "place": "The Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 11,
+     "words": "polluted air",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19508",
+     "place": "The Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 11,
+     "words": "trading post",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w16258",
+     "place": "The Ashlands",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "Massive factories",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w455",
+     "place": "Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "landscape",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782occ2",
+     "place": "Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "railways",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19524",
+     "place": "Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "Geothermal vents",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19525",
+     "place": "Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "ground",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w196",
+     "place": "Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "substance that absorbed and redistributed heat",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1011",
+     "place": "Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 41,
+     "words": "oppressive atmosphere",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6853",
+     "place": "Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 159,
+     "words": "The night had been chaos",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ60",
+     "place": "the Ashlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 159,
+     "words": "Their augmented bodies and networked minds",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w293occ2",
+     "place": "the Ashlands",
+     "verdict": "no"
+    },
+    {
+     "line": 177,
+     "words": "Our forges",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1760occ3",
+     "place": "the Ashlands",
+     "verdict": "no"
+    },
+    {
+     "line": 193,
+     "words": "Smoke patterns",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11687",
+     "place": "the Ashlands",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 9,
+     "kind": "place",
+     "words": "The Ashlands",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 25,
+     "kind": "place",
+     "words": "The Ashlands",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 35,
+     "kind": "place",
+     "words": "The Ashlands",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 39,
+     "kind": "place",
+     "words": "The Ashlands",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 159,
+     "kind": "place",
+     "words": "The Ashlands",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 177,
+     "kind": "place",
+     "words": "the Ashlands",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 185,
+     "kind": "place",
+     "words": "the Ashlands",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 193,
+     "kind": "place",
+     "words": "The Ashlands",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 195,
+     "kind": "place",
+     "words": "the Ashlands",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.5,
+    "truncated": false,
+    "prompt_tokens": 1793,
+    "generated_tokens": 229,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | no\nf8 | yes\nf9 | yes\nf10 | yes\nf11 | yes\nf12 | yes\nf13 | yes\nf14 | yes\nf15 | yes\nf16 | no\nf17 | no\nf18 | yes\n9 | place | The Ashlands\n25 | place | The Ashlands\n35 | place | The Ashlands\n39 | place | The Ashlands\n159 | place | The Ashlands\n177 | place | the Ashlands\n185 | place | the Ashlands\n193 | place | The Ashlands\n195 | place | the Ashlands"
+  },
+  {
+   "key": "ash giants",
+   "variants": [
+    {
+     "surface": "Ash Giants",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4450",
+     "occs": [
+      "w4450",
+      "w1378"
+     ],
+     "line": 9,
+     "text": "Ash Giants",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ2",
+     "occs": [
+      "w4450occ2",
+      "w1378occ2"
+     ],
+     "line": 19,
+     "text": "Ash Giants",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ3",
+     "occs": [
+      "w4450occ3",
+      "w1378occ6"
+     ],
+     "line": 39,
+     "text": "Ash Giants",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ5",
+     "occs": [
+      "w4450occ5",
+      "w1378occ15"
+     ],
+     "line": 159,
+     "text": "Ash Giants",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ6",
+     "occs": [
+      "w4450occ6",
+      "w1378occ18"
+     ],
+     "line": 189,
+     "text": "Ash Giants",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ7",
+     "occs": [
+      "w4450occ7",
+      "w1378occ20"
+     ],
+     "line": 199,
+     "text": "Ash Giants",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ8",
+     "occs": [
+      "w4450occ8",
+      "w1378occ21"
+     ],
+     "line": 205,
+     "text": "Ash Giants",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ],
+    [
+     19,
+     19
+    ],
+    [
+     39,
+     39
+    ],
+    [
+     159,
+     159
+    ],
+    [
+     189,
+     189
+    ],
+    [
+     199,
+     199
+    ],
+    [
+     205,
+     205
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "protective scarves",
+   "variants": [
+    {
+     "surface": "protective scarves",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6053"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6053",
+     "occs": [
+      "w6053",
+      "w19506"
+     ],
+     "line": 11,
+     "text": "protective scarves",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     11,
+     11
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "forest",
+   "variants": [
+    {
+     "surface": "forest",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1413"
+    },
+    {
+     "surface": "Forest",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2444occ2"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1413",
+     "occs": [
+      "w1413"
+     ],
+     "line": 11,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2444",
+     "occs": [
+      "w2444"
+     ],
+     "line": 21,
+     "text": "Forest",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2444occ2",
+     "occs": [
+      "w2444occ2"
+     ],
+     "line": 27,
+     "text": "Forest",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2444occ3",
+     "occs": [
+      "w2444occ3"
+     ],
+     "line": 29,
+     "text": "Forest",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2444occ4",
+     "occs": [
+      "w2444occ4"
+     ],
+     "line": 39,
+     "text": "Forest",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     11,
+     11
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     27,
+     27
+    ],
+    [
+     29,
+     29
+    ],
+    [
+     39,
+     39
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "forest",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "Forest",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    11,
+    21,
+    27,
+    29,
+    39
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 11,
+     "words": "polluted air",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19508",
+     "place": "forest",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "corruption",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5265",
+     "place": "forest",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "blight",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w14101",
+     "place": "forest",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 1136,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\nf1 | no\nf2 | no\nf3 | no"
+  },
+  {
+   "key": "smoke patterns",
+   "variants": [
+    {
+     "surface": "smoke patterns",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w7928occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w7928occ2",
+     "occs": [
+      "w7928occ2",
+      "w97"
+     ],
+     "line": 13,
+     "text": "smoke patterns",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w7928occ4",
+     "occs": [
+      "w7928occ4",
+      "w97occ3"
+     ],
+     "line": 21,
+     "text": "smoke patterns",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11687",
+     "occs": [
+      "w11687",
+      "w97occ10"
+     ],
+     "line": 193,
+     "text": "Smoke patterns",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     13,
+     13
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     193,
+     193
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "stellar energy",
+   "variants": [
+    {
+     "surface": "stellar energy",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3071occ6"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3071occ2",
+     "occs": [
+      "w3071occ2",
+      "w375"
+     ],
+     "line": 19,
+     "text": "stellar energy",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3071occ4",
+     "occs": [
+      "w3071occ4",
+      "w375occ6"
+     ],
+     "line": 69,
+     "text": "stellar energy",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3071occ6",
+     "occs": [
+      "w3071occ6",
+      "w375occ7"
+     ],
+     "line": 125,
+     "text": "stellar energy",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     125,
+     125
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "industrial din",
+   "variants": [
+    {
+     "surface": "industrial din",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ3"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ3",
+     "occs": [
+      "w15678occ3",
+      "w10988"
+     ],
+     "line": 21,
+     "text": "industrial din",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     21,
+     21
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "beings of metal and flame",
+   "variants": [
+    {
+     "surface": "beings of metal and flame",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w325"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w325",
+     "occs": [
+      "w325",
+      "w38occ11",
+      "w6899",
+      "w24occ6",
+      "w5258"
+     ],
+     "line": 21,
+     "text": "beings of metal and flame",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     21,
+     21
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "patrol",
+   "variants": [
+    {
+     "surface": "patrol",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3376"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3376",
+     "occs": [
+      "w3376"
+     ],
+     "line": 23,
+     "text": "patrol",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3376occ2",
+     "occs": [
+      "w3376occ2"
+     ],
+     "line": 29,
+     "text": "patrol",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3376occ3",
+     "occs": [
+      "w3376occ3"
+     ],
+     "line": 49,
+     "text": "patrol",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     23,
+     23
+    ],
+    [
+     29,
+     29
+    ],
+    [
+     49,
+     49
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "system",
+   "variants": [
+    {
+     "surface": "system",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w382occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w382",
+     "occs": [
+      "w382"
+     ],
+     "line": 25,
+     "text": "system",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w382occ2",
+     "occs": [
+      "w382occ2"
+     ],
+     "line": 41,
+     "text": "system",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w382occ3",
+     "occs": [
+      "w382occ3"
+     ],
+     "line": 45,
+     "text": "system",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w382occ4",
+     "occs": [
+      "w382occ4"
+     ],
+     "line": 119,
+     "text": "system",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     25,
+     25
+    ],
+    [
+     41,
+     41
+    ],
+    [
+     45,
+     45
+    ],
+    [
+     119,
+     119
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "highland",
+   "variants": [
+    {
+     "surface": "Highland",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4023"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4023",
+     "occs": [
+      "w4023"
+     ],
+     "line": 27,
+     "text": "Highland",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4023occ2",
+     "occs": [
+      "w4023occ2"
+     ],
+     "line": 29,
+     "text": "Highland",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     27,
+     27
+    ],
+    [
+     29,
+     29
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Highland",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    27,
+    29
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 27,
+     "kind": "place",
+     "words": "the Highland",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 29,
+     "kind": "place",
+     "words": "The Highland",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 748,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\n27 | place | the Highland\n29 | place | The Highland"
+  },
+  {
+   "key": "giant-kind",
+   "variants": [
+    {
+     "surface": "Giant-kind",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1399occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1399occ2",
+     "occs": [
+      "w1399occ2",
+      "p176",
+      "w2008occ2"
+     ],
+     "line": 27,
+     "text": "Giant-kind",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     27,
+     27
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "voice of air",
+   "variants": [
+    {
+     "surface": "the Voice of Air",
+     "types": [
+      "material",
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ110"
+    },
+    {
+     "surface": "Voice of Air",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w8690"
+    }
+   ],
+   "types": [
+    "material",
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w8690",
+     "occs": [
+      "w8690",
+      "w38occ16",
+      "w6845"
+     ],
+     "line": 31,
+     "text": "Voice of Air",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w8690occ2",
+     "occs": [
+      "w8690occ2",
+      "w38occ29",
+      "w6845occ2"
+     ],
+     "line": 61,
+     "text": "Voice of Air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w8690occ3",
+     "occs": [
+      "w8690occ3",
+      "w38occ51",
+      "w6845occ3"
+     ],
+     "line": 127,
+     "text": "Voice of Air",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w8690occ4",
+     "occs": [
+      "w8690occ4",
+      "w38occ53",
+      "w6845occ4"
+     ],
+     "line": 129,
+     "text": "Voice of Air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w8690occ5",
+     "occs": [
+      "w8690occ5",
+      "w38occ73",
+      "w6845occ5"
+     ],
+     "line": 179,
+     "text": "Voice of Air",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     31,
+     31
+    ],
+    [
+     61,
+     61
+    ],
+    [
+     127,
+     127
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     179,
+     179
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "processing station seven",
+   "variants": [
+    {
+     "surface": "Processing Station Seven",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9926"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9926",
+     "occs": [
+      "w9926",
+      "w19520",
+      "w2021"
+     ],
+     "line": 35,
+     "text": "Processing Station Seven",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9926occ2",
+     "occs": [
+      "w9926occ2",
+      "w19520occ2",
+      "w2021occ2"
+     ],
+     "line": 47,
+     "text": "Processing Station Seven",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     35,
+     35
+    ],
+    [
+     47,
+     47
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Processing Station Seven",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    35,
+    47,
+    49
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 47,
+     "words": "a small city unto itself",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ14",
+     "place": "Processing Station Seven",
+     "verdict": "yes"
+    },
+    {
+     "line": 47,
+     "words": "multi-level structures",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4830",
+     "place": "Processing Station Seven",
+     "verdict": "yes"
+    },
+    {
+     "line": 47,
+     "words": "a central forge",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ15",
+     "place": "Processing Station Seven",
+     "verdict": "yes"
+    },
+    {
+     "line": 47,
+     "words": "fires hot enough to melt stone",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10319",
+     "place": "Processing Station Seven",
+     "verdict": "yes"
+    },
+    {
+     "line": 47,
+     "words": "The heat was overwhelming",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ17",
+     "place": "Processing Station Seven",
+     "verdict": "yes"
+    },
+    {
+     "line": 49,
+     "words": "a platform that overlooked the main foundry",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ18",
+     "place": "Processing Station Seven",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 47,
+     "kind": "surroundings",
+     "words": "a small city unto itself, multi-level structures rising around a central forge that burned with fires hot enough to melt stone",
+     "occ": [
+      "w27occ14",
+      "w1634occ2",
+      "w2632",
+      "w12012",
+      "w271occ2",
+      "p26occ41",
+      "w4830",
+      "p189occ5",
+      "w399",
+      "w779",
+      "w1124occ2",
+      "w267",
+      "w27occ15",
+      "w2636",
+      "w4376",
+      "w60occ17",
+      "w4571",
+      "w88occ16",
+      "w10319",
+      "w1168",
+      "w370",
+      "w71occ14",
+      "w5151",
+      "w340"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ14",
+     "in_pass2": true
+    },
+    {
+     "line": 47,
+     "kind": "surroundings",
+     "words": "The heat was overwhelming even at a distance, forcing their escorts to activate some kind of barrier technology that created a bubble of tolerable temperature around the group",
+     "occ": [
+      "w10occ17",
+      "w536occ3",
+      "w69occ6",
+      "w1198",
+      "w413",
+      "w220occ4",
+      "w27occ16",
+      "w1516",
+      "p26occ42",
+      "w1160",
+      "w48occ15",
+      "w19529",
+      "w71occ15",
+      "w4212",
+      "w544occ2",
+      "w2008occ3",
+      "w38occ19",
+      "w1240",
+      "w4126occ2",
+      "w60occ18",
+      "w661occ2",
+      "w27occ17",
+      "w10584",
+      "w38occ20",
+      "w15443",
+      "w2912",
+      "w267occ2",
+      "w20occ45",
+      "w606"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ17",
+     "in_pass2": true
+    },
+    {
+     "line": 49,
+     "kind": "surroundings",
+     "words": "a platform that overlooked the main foundry",
+     "occ": [
+      "w27occ18",
+      "w2842",
+      "w60occ19",
+      "w8049",
+      "w20occ47",
+      "w7435",
+      "w19530"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ18",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 35,
+     "kind": "place",
+     "words": "Processing Station Seven",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 47,
+     "kind": "place",
+     "words": "Processing Station Seven",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 833,
+    "generated_tokens": 137,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\n35 | place | Processing Station Seven\n47 | place | Processing Station Seven\n47 | surroundings | a small city unto itself, multi-level structures rising around a central forge that burned with fires hot enough to melt stone\n47 | surroundings | The heat was overwhelming even at a distance, forcing their escorts to activate some kind of barrier technology that created a bubble of tolerable temperature around the group\n49 | surroundings | a platform that overlooked the main foundry"
+  },
+  {
+   "key": "council of flames",
+   "variants": [
+    {
+     "surface": "Council of Flames",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3088"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3088",
+     "occs": [
+      "w3088",
+      "w38occ17",
+      "w15611"
+     ],
+     "line": 35,
+     "text": "Council of Flames",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3088occ3",
+     "occs": [
+      "w3088occ3",
+      "w38occ28",
+      "w15611occ2"
+     ],
+     "line": 59,
+     "text": "Council of Flames",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3088occ14",
+     "occs": [
+      "w3088occ14",
+      "w38occ65",
+      "w15611occ3"
+     ],
+     "line": 163,
+     "text": "Council of Flames",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     35,
+     35
+    ],
+    [
+     59,
+     59
+    ],
+    [
+     163,
+     163
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "isolation",
+   "variants": [
+    {
+     "surface": "isolation",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4161occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4161",
+     "occs": [
+      "w4161"
+     ],
+     "line": 35,
+     "text": "isolation",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4161occ2",
+     "occs": [
+      "w4161occ2"
+     ],
+     "line": 175,
+     "text": "isolation",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4161occ3",
+     "occs": [
+      "w4161occ3"
+     ],
+     "line": 175,
+     "text": "isolation",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4161occ4",
+     "occs": [
+      "w4161occ4"
+     ],
+     "line": 185,
+     "text": "isolation",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4161occ5",
+     "occs": [
+      "w4161occ5"
+     ],
+     "line": 199,
+     "text": "isolation",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4161occ6",
+     "occs": [
+      "w4161occ6"
+     ],
+     "line": 201,
+     "text": "isolation",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     35,
+     35
+    ],
+    [
+     175,
+     175
+    ],
+    [
+     185,
+     185
+    ],
+    [
+     199,
+     199
+    ],
+    [
+     201,
+     201
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "industrial march",
+   "variants": [
+    {
+     "surface": "The Industrial March",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ14"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19513occ2",
+     "occs": [
+      "w19513occ2",
+      "w19522"
+     ],
+     "line": 37,
+     "text": "Industrial March",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     35,
+     39
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "forest giants",
+   "variants": [
+    {
+     "surface": "Forest Giants",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2444occ4"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2444",
+     "occs": [
+      "w2444",
+      "w1378occ3"
+     ],
+     "line": 21,
+     "text": "Forest Giants",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2444occ4",
+     "occs": [
+      "w2444occ4",
+      "w1378occ5"
+     ],
+     "line": 39,
+     "text": "Forest Giants",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     21,
+     21
+    ],
+    [
+     39,
+     39
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "factories",
+   "variants": [
+    {
+     "surface": "factories",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w17920"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w17920",
+     "occs": [
+      "w17920"
+     ],
+     "line": 39,
+     "text": "factories",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     39,
+     39
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "factories",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    39,
+    41
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 39,
+     "words": "Massive factories sprawled across the landscape",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w455",
+     "place": "factories",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "Massive factories",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w455",
+     "place": "factories",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "ground beneath their feet had been paved",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w196",
+     "place": "factories",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "Geothermal vents had been capped and channeled",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19525",
+     "place": "factories",
+     "verdict": "no"
+    },
+    {
+     "line": 41,
+     "words": "oppressive atmosphere",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6853",
+     "place": "factories",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "the Ashlands",
+     "occ": [
+      "w20occ35",
+      "w19505occ4"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ35",
+     "in_pass2": false
+    },
+    {
+     "line": 39,
+     "kind": "function",
+     "words": "replaced nature entirely",
+     "occ": [
+      "w7144",
+      "w922occ3",
+      "w525"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w7144",
+     "in_pass2": false
+    },
+    {
+     "line": 39,
+     "kind": "appearance",
+     "words": "Massive factories sprawled across the landscape",
+     "occ": [
+      "w455",
+      "w17920",
+      "w1341",
+      "w84",
+      "w20occ38",
+      "w782occ2"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w455",
+     "in_pass2": true
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "connected by railways that carried materials at speeds that defied their size",
+     "occ": [
+      "w1007",
+      "w618occ2",
+      "w19524",
+      "w60occ13",
+      "w331",
+      "w3174",
+      "w220occ3",
+      "w10520",
+      "w60occ14",
+      "w5763",
+      "w48occ11",
+      "w1502"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1007",
+     "in_pass2": false
+    },
+    {
+     "line": 39,
+     "kind": "function",
+     "words": "Geothermal vents had been capped and channeled, their energy feeding directly into industrial processes",
+     "occ": [
+      "w19525",
+      "w230",
+      "w98occ5",
+      "w244occ3",
+      "w12040",
+      "w24occ12",
+      "w961",
+      "p26occ33",
+      "w48occ12",
+      "w375occ2",
+      "w7094",
+      "w2272",
+      "w65occ4",
+      "w15678occ5",
+      "w5251"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19525",
+     "in_pass2": true
+    },
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "ground beneath their feet had been paved with a substance that absorbed and redistributed heat",
+     "occ": [
+      "w196",
+      "w341occ3",
+      "w48occ13",
+      "w342",
+      "w98occ6",
+      "w244occ4",
+      "w9204",
+      "w88occ12",
+      "w27occ10",
+      "w1011",
+      "w60occ15",
+      "w3704",
+      "w24occ13",
+      "w9857",
+      "w536occ2"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w196",
+     "in_pass2": true
+    },
+    {
+     "line": 39,
+     "kind": "function",
+     "words": "ensuring no energy was wasted",
+     "occ": [
+      "w5449",
+      "w828",
+      "w375occ3",
+      "w69occ4",
+      "w3743"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5449",
+     "in_pass2": false
+    },
+    {
+     "line": 41,
+     "kind": "surroundings",
+     "words": "oppressive atmosphere",
+     "occ": [
+      "w6853",
+      "w1244occ2"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6853",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 784,
+    "generated_tokens": 144,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n39 | surroundings | the Ashlands\n39 | function | replaced nature entirely\n39 | appearance | Massive factories sprawled across the landscape\n39 | surroundings | connected by railways that carried materials at speeds that defied their size\n39 | function | Geothermal vents had been capped and channeled, their energy feeding directly into industrial processes\n39 | surroundings | ground beneath their feet had been paved with a substance that absorbed and redistributed heat\n39 | function | ensuring no energy was wasted\n41 | surroundings | oppressive atmosphere"
+  },
+  {
+   "key": "railways",
+   "variants": [
+    {
+     "surface": "railways",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19524"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19524",
+     "occs": [
+      "w19524"
+     ],
+     "line": 39,
+     "text": "railways",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     39,
+     39
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "railways",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    39
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 39,
+     "words": "Massive factories",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w455",
+     "place": "railways",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "railways",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19524",
+     "place": "railways",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "landscape",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782occ2",
+     "place": "railways",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "Geothermal vents",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19525",
+     "place": "railways",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "substance",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1011",
+     "place": "railways",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "Massive factories sprawled across the landscape, connected by railways that carried materials at speeds that defied their size.",
+     "occ": [
+      "w455",
+      "w17920",
+      "w1341",
+      "w84",
+      "w20occ38",
+      "w782occ2",
+      "p26occ32",
+      "w1007",
+      "w618occ2",
+      "w19524",
+      "w60occ13",
+      "w331",
+      "w3174",
+      "w220occ3",
+      "w10520",
+      "w60occ14",
+      "w5763",
+      "w48occ11",
+      "w1502",
+      "p7occ30"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w455",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 726,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\n39 | surroundings | Massive factories sprawled across the landscape, connected by railways that carried materials at speeds that defied their size."
+  },
+  {
+   "key": "geothermal vents",
+   "variants": [
+    {
+     "surface": "Geothermal vents",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19525"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19525",
+     "occs": [
+      "w19525",
+      "w230"
+     ],
+     "line": 39,
+     "text": "Geothermal vents",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     39,
+     39
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Geothermal vents",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    39
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 39,
+     "words": "Massive factories",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w455",
+     "place": "Geothermal vents",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "the landscape",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ38",
+     "place": "Geothermal vents",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "Geothermal vents",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19525",
+     "place": "Geothermal vents",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "railways",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19524",
+     "place": "Geothermal vents",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "a substance that absorbed and redistributed heat",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ10",
+     "place": "Geothermal vents",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 39,
+     "kind": "function",
+     "words": "capped and channeled, their energy feeding directly into industrial processes",
+     "occ": [
+      "w12040",
+      "w24occ12",
+      "w961",
+      "p26occ33",
+      "w48occ12",
+      "w375occ2",
+      "w7094",
+      "w2272",
+      "w65occ4",
+      "w15678occ5",
+      "w5251"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w12040",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 737,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\n39 | function | capped and channeled, their energy feeding directly into industrial processes"
+  },
+  {
+   "key": "ground",
+   "variants": [
+    {
+     "surface": "ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w196"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w196",
+     "occs": [
+      "w196"
+     ],
+     "line": 39,
+     "text": "ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     39,
+     39
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ground",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    39
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 39,
+     "words": "ground beneath their feet",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w196",
+     "place": "ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "paved with a substance that absorbed and redistributed heat",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9204",
+     "place": "ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 39,
+     "words": "Massive factories sprawled across the landscape",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w455",
+     "place": "ground",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "railways that carried materials",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19524",
+     "place": "ground",
+     "verdict": "no"
+    },
+    {
+     "line": 39,
+     "words": "Geothermal vents had been capped and channeled",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19525",
+     "place": "ground",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 39,
+     "kind": "surroundings",
+     "words": "Massive factories sprawled across the landscape",
+     "occ": [
+      "w455",
+      "w17920",
+      "w1341",
+      "w84",
+      "w20occ38",
+      "w782occ2"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w455",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 749,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n39 | surroundings | Massive factories sprawled across the landscape"
+  },
+  {
+   "key": "lake",
+   "variants": [
+    {
+     "surface": "lake",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w12945"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w12945",
+     "occs": [
+      "w12945"
+     ],
+     "line": 43,
+     "text": "lake",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     43,
+     43
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "lake",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    43
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 43,
+     "words": "filled with water that glowed faintly with chemical additives",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2924",
+     "place": "lake",
+     "verdict": "yes"
+    },
+    {
+     "line": 43,
+     "words": "what might once have been a lake",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w205occ5",
+     "place": "lake",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 43,
+     "kind": "former_state",
+     "words": "what might once have been a lake, now a cooling reservoir filled with water that glowed faintly with chemical additives",
+     "occ": [
+      "w205occ5",
+      "w242occ3",
+      "w351occ2",
+      "w243occ3",
+      "w244occ5",
+      "w27occ12",
+      "w12945",
+      "p26occ37",
+      "w362occ2",
+      "w27occ13",
+      "w2915",
+      "w19526",
+      "w2924",
+      "w88occ13",
+      "w571",
+      "w60occ16",
+      "w1722occ2",
+      "w9112",
+      "w88occ14",
+      "w1925",
+      "w19527"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w205occ5",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 657,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n43 | former_state | what might once have been a lake, now a cooling reservoir filled with water that glowed faintly with chemical additives"
+  },
+  {
+   "key": "cooling reservoir",
+   "variants": [
+    {
+     "surface": "cooling reservoir",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2915"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2915",
+     "occs": [
+      "w2915",
+      "w19526"
+     ],
+     "line": 43,
+     "text": "cooling reservoir",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     43,
+     43
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cooling reservoir",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    43
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 43,
+     "words": "water that glowed faintly with chemical additives",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w571",
+     "place": "cooling reservoir",
+     "verdict": "yes"
+    },
+    {
+     "line": 43,
+     "words": "what might once have been a lake",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w205occ5",
+     "place": "cooling reservoir",
+     "verdict": "yes"
+    },
+    {
+     "line": 43,
+     "words": "cooling reservoir",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2915",
+     "place": "cooling reservoir",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 43,
+     "kind": "appearance",
+     "words": "a cooling reservoir filled with water that glowed faintly with chemical additives",
+     "occ": [
+      "w27occ13",
+      "w2915",
+      "w19526",
+      "w2924",
+      "w88occ13",
+      "w571",
+      "w60occ16",
+      "w1722occ2",
+      "w9112",
+      "w88occ14",
+      "w1925",
+      "w19527"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ13",
+     "in_pass2": true
+    },
+    {
+     "line": 43,
+     "kind": "surroundings",
+     "words": "what might once have been a lake",
+     "occ": [
+      "w205occ5",
+      "w242occ3",
+      "w351occ2",
+      "w243occ3",
+      "w244occ5",
+      "w27occ12",
+      "w12945"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w205occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 43,
+     "kind": "former_state",
+     "words": "what might once have been a lake",
+     "occ": [
+      "w205occ5",
+      "w242occ3",
+      "w351occ2",
+      "w243occ3",
+      "w244occ5",
+      "w27occ12",
+      "w12945"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w205occ5",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 664,
+    "generated_tokens": 67,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n43 | appearance | a cooling reservoir filled with water that glowed faintly with chemical additives\n43 | surroundings | what might once have been a lake\n43 | former_state | what might once have been a lake"
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w571"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 43,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w571occ2",
+     "occs": [
+      "w571occ2"
+     ],
+     "line": 173,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w571occ3",
+     "occs": [
+      "w571occ3"
+     ],
+     "line": 197,
+     "text": "water",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     43,
+     43
+    ],
+    [
+     173,
+     173
+    ],
+    [
+     197,
+     197
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "void energy",
+   "variants": [
+    {
+     "surface": "void energy",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1123"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1123",
+     "occs": [
+      "w1123",
+      "w375occ4"
+     ],
+     "line": 45,
+     "text": "void energy",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     45,
+     45
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "central forge",
+   "variants": [
+    {
+     "surface": "central forge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2636"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2636",
+     "occs": [
+      "w2636",
+      "w4376"
+     ],
+     "line": 47,
+     "text": "central forge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     47,
+     47
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "central forge",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    47,
+    49
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 47,
+     "words": "small city unto itself",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1634occ2",
+     "place": "central forge",
+     "verdict": "no"
+    },
+    {
+     "line": 47,
+     "words": "multi-level structures",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4830",
+     "place": "central forge",
+     "verdict": "no"
+    },
+    {
+     "line": 47,
+     "words": "around a central forge",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w267",
+     "place": "central forge",
+     "verdict": "yes"
+    },
+    {
+     "line": 47,
+     "words": "burned with fires hot enough to melt stone",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4571",
+     "place": "central forge",
+     "verdict": "yes"
+    },
+    {
+     "line": 47,
+     "words": "The heat was overwhelming",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ17",
+     "place": "central forge",
+     "verdict": "yes"
+    },
+    {
+     "line": 49,
+     "words": "overlooked the main foundry",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w8049",
+     "place": "central forge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 47,
+     "kind": "surroundings",
+     "words": "Processing Station Seven turned out to be a small city unto itself, multi-level structures rising around a central forge that burned with fires hot enough to melt stone. The heat was overwhelming even at a distance, forcing their escorts to activate some kind of barrier technology that created a bubble of tolerable temperature around the group.",
+     "occ": [
+      "w9926occ2",
+      "w19520occ2",
+      "w2021occ2",
+      "w793",
+      "w725",
+      "w71occ13",
+      "w368occ3",
+      "w27occ14",
+      "w1634occ2",
+      "w2632",
+      "w12012",
+      "w271occ2",
+      "p26occ41",
+      "w4830",
+      "p189occ5",
+      "w399",
+      "w779",
+      "w1124occ2",
+      "w267",
+      "w27occ15",
+      "w2636",
+      "w4376",
+      "w60occ17",
+      "w4571",
+      "w88occ16",
+      "w10319",
+      "w1168",
+      "w370",
+      "w71occ14",
+      "w5151",
+      "w340",
+      "p7occ38",
+      "w10occ17",
+      "w536occ3",
+      "w69occ6",
+      "w1198",
+      "w413",
+      "w220occ4",
+      "w27occ16",
+      "w1516",
+      "p26occ42",
+      "w1160",
+      "w48occ15",
+      "w19529",
+      "w71occ15",
+      "w4212",
+      "w544occ2",
+      "w2008occ3",
+      "w38occ19",
+      "w1240",
+      "w4126occ2",
+      "w60occ18",
+      "w661occ2",
+      "w27occ17",
+      "w10584",
+      "w38occ20",
+      "w15443",
+      "w2912",
+      "w267occ2",
+      "w20occ45",
+      "w606",
+      "p7occ39"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9926occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 49,
+     "kind": "surroundings",
+     "words": "Wait here,\" the patrol leader instructed, gesturing to a platform that overlooked the main foundry. \"Touch nothing. Speak to no one without permission.",
+     "occ": [
+      "w5465",
+      "w675occ3",
+      "p106occ10",
+      "p107occ21",
+      "w20occ46",
+      "w3376occ3",
+      "w3430occ4",
+      "w1809",
+      "p26occ43",
+      "w1480",
+      "w71occ16",
+      "w27occ18",
+      "w2842",
+      "w60occ19",
+      "w8049",
+      "w20occ47",
+      "w7435",
+      "w19530",
+      "p7occ40",
+      "p102occ22",
+      "w5088occ2",
+      "w574occ4",
+      "p123occ24",
+      "w9043",
+      "w71occ17",
+      "w828occ2",
+      "w556",
+      "w356occ2",
+      "w4016",
+      "p123occ25"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5465",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 763,
+    "generated_tokens": 141,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | no\n47 | surroundings | Processing Station Seven turned out to be a small city unto itself, multi-level structures rising around a central forge that burned with fires hot enough to melt stone. The heat was overwhelming even at a distance, forcing their escorts to activate some kind of barrier technology that created a bubble of tolerable temperature around the group.\n49 | surroundings | \"Wait here,\" the patrol leader instructed, gesturing to a platform that overlooked the main foundry. \"Touch nothing. Speak to no one without permission.\""
+  },
+  {
+   "key": "platform",
+   "variants": [
+    {
+     "surface": "platform",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2842"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2842",
+     "occs": [
+      "w2842"
+     ],
+     "line": 49,
+     "text": "platform",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     49,
+     49
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "platform",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    49
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 49,
+     "words": "a platform",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ18",
+     "place": "platform",
+     "verdict": "yes"
+    },
+    {
+     "line": 49,
+     "words": "that overlooked the main foundry",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w60occ19",
+     "place": "platform",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 49,
+     "kind": "surroundings",
+     "words": "that overlooked the main foundry",
+     "occ": [
+      "w60occ19",
+      "w8049",
+      "w20occ47",
+      "w7435",
+      "w19530"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w60occ19",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 640,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n49 | surroundings | that overlooked the main foundry"
+  },
+  {
+   "key": "ash giant society",
+   "variants": [
+    {
+     "surface": "Ash Giant society",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ4",
+     "occs": [
+      "w4450occ4",
+      "w1399occ4",
+      "w8787"
+     ],
+     "line": 51,
+     "text": "Ash Giant society",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     51,
+     51
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ash Giant society",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    51
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 51,
+     "words": "light patterns displayed on their armor",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1136",
+     "place": "Ash Giant society",
+     "verdict": "yes"
+    },
+    {
+     "line": 51,
+     "words": "constant visual noise",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1316",
+     "place": "Ash Giant society",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 51,
+     "kind": "surroundings",
+     "words": "Workers moved with clockwork precision, their augmented bodies allowing them to handle materials and temperatures that would kill unprotected beings. Communication happened through light patterns displayed on their armor—an entire conversation of flashing sequences that created a constant visual noise.",
+     "occ": [
+      "w19531",
+      "w457occ2",
+      "w88occ18",
+      "w19532",
+      "w153occ2",
+      "p26occ46",
+      "w48occ16",
+      "w14284occ2",
+      "w316occ2",
+      "w1456",
+      "w147occ5",
+      "w71occ19",
+      "w7186",
+      "w3174occ2",
+      "w24occ14",
+      "w2833",
+      "w60occ20",
+      "w704",
+      "w3884",
+      "w10146",
+      "w325occ2",
+      "p7occ42",
+      "w4256",
+      "w575occ2",
+      "w35occ6",
+      "w1136",
+      "w97occ4",
+      "w1393",
+      "w605occ2",
+      "w48occ17",
+      "w7457occ2",
+      "p9occ8",
+      "w1138",
+      "w381",
+      "w4037",
+      "w38occ21",
+      "w8709",
+      "w2345",
+      "w60occ21",
+      "w661occ3",
+      "w27occ20",
+      "w1316",
+      "w5699",
+      "w1153",
+      "p7occ43"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19531",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 685,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n51 | surroundings | Workers moved with clockwork precision, their augmented bodies allowing them to handle materials and temperatures that would kill unprotected beings. Communication happened through light patterns displayed on their armor—an entire conversation of flashing sequences that created a constant visual noise."
+  },
+  {
+   "key": "industrial haze",
+   "variants": [
+    {
+     "surface": "industrial haze",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ6"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ6",
+     "occs": [
+      "w15678occ6",
+      "w4880occ2"
+     ],
+     "line": 57,
+     "text": "industrial haze",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     57,
+     57
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "complex",
+   "variants": [
+    {
+     "surface": "the complex",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ122"
+    },
+    {
+     "surface": "complex",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1313"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1313",
+     "occs": [
+      "w1313"
+     ],
+     "line": 61,
+     "text": "complex",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1313occ2",
+     "occs": [
+      "w1313occ2"
+     ],
+     "line": 65,
+     "text": "complex",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1313occ3",
+     "occs": [
+      "w1313occ3"
+     ],
+     "line": 141,
+     "text": "complex",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1313occ4",
+     "occs": [
+      "w1313occ4"
+     ],
+     "line": 147,
+     "text": "complex",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     61,
+     61
+    ],
+    [
+     65,
+     65
+    ],
+    [
+     141,
+     141
+    ],
+    [
+     147,
+     147
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the complex",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "complex",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    61,
+    63,
+    65,
+    141,
+    147
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 141,
+     "words": "the complex",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ122",
+     "place": "the complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 141,
+     "words": "Alarms blared throughout the complex",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10537",
+     "place": "the complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 61,
+     "words": "complex",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1313",
+     "place": "complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 61,
+     "words": "heat grew so intense",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w536occ5",
+     "place": "complex",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "council chamber",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2785occ2",
+     "place": "complex",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "Seven massive thrones",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2021occ3",
+     "place": "complex",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "arranged in a semicircle",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1884",
+     "place": "complex",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "blue-white electrical discharge",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w449",
+     "place": "complex",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "deep red geothermal heat",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w494",
+     "place": "complex",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "yellow-orange of traditional fire",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w15260",
+     "place": "complex",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "controlled combustion",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3197",
+     "place": "complex",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 61,
+     "kind": "surroundings",
+     "words": "deeper into the complex",
+     "occ": [
+      "w847",
+      "w65occ6",
+      "w20occ51",
+      "w1313"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w847",
+     "in_pass2": true
+    },
+    {
+     "line": 141,
+     "kind": "surroundings",
+     "words": "throughout the complex",
+     "occ": [
+      "w946",
+      "w20occ122",
+      "w1313occ3"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w946",
+     "in_pass2": true
+    },
+    {
+     "line": 147,
+     "kind": "function",
+     "words": "sent commands throughout the entire complex",
+     "occ": [
+      "w1778",
+      "w3314",
+      "w946occ2",
+      "w20occ125",
+      "w381occ3",
+      "w1313occ4"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1778",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 65,
+     "kind": "figurative",
+     "words": "voice of the industrial complex itself",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 1131,
+    "generated_tokens": 124,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n61 | surroundings | deeper into the complex\n65 | figurative | voice of the industrial complex itself\n141 | surroundings | throughout the complex\n147 | function | sent commands throughout the entire complex"
+  },
+  {
+   "key": "chambers",
+   "variants": [
+    {
+     "surface": "chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2656"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2656",
+     "occs": [
+      "w2656"
+     ],
+     "line": 61,
+     "text": "chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     61,
+     61
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "chambers",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    61,
+    63
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 61,
+     "words": "heat grew so intense",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w536occ5",
+     "place": "chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 61,
+     "words": "complex",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1313",
+     "place": "chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 61,
+     "words": "chambers",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2656",
+     "place": "chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 63,
+     "words": "council chamber",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2785occ2",
+     "place": "chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 63,
+     "words": "Seven massive thrones arranged in a semicircle",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2021occ3",
+     "place": "chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "each one incorporating a different type of flame",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w198occ2",
+     "place": "chambers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 61,
+     "kind": "surroundings",
+     "words": "deeper into the complex",
+     "occ": [
+      "w847",
+      "w65occ6",
+      "w20occ51",
+      "w1313"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w847",
+     "in_pass2": true
+    },
+    {
+     "line": 61,
+     "kind": "surroundings",
+     "words": "through chambers",
+     "occ": [
+      "w35occ8",
+      "w2656"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w35occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 63,
+     "kind": "surroundings",
+     "words": "The council chamber",
+     "occ": [
+      "w10occ22",
+      "w2785occ2",
+      "w2662"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ22",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 811,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\n61 | surroundings | deeper into the complex\n61 | surroundings | through chambers\n63 | surroundings | The council chamber"
+  },
+  {
+   "key": "council chamber",
+   "variants": [
+    {
+     "surface": "council chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2785occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2785occ2",
+     "occs": [
+      "w2785occ2",
+      "w2662"
+     ],
+     "line": 63,
+     "text": "council chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     63,
+     63
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "council chamber",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    63
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 63,
+     "words": "a study in controlled combustion",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ24",
+     "place": "council chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "Seven massive thrones arranged in a semicircle",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2021occ3",
+     "place": "council chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 63,
+     "words": "blue-white electrical discharge",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w449",
+     "place": "council chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "deep red geothermal heat",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w494",
+     "place": "council chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 63,
+     "words": "the yellow-orange of traditional fire",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ56",
+     "place": "council chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 63,
+     "kind": "appearance",
+     "words": "a study in controlled combustion",
+     "occ": [
+      "w27occ24",
+      "w6234",
+      "w19occ10",
+      "w3197",
+      "w15644"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ24",
+     "in_pass2": true
+    },
+    {
+     "line": 63,
+     "kind": "surroundings",
+     "words": "Seven massive thrones arranged in a semicircle",
+     "occ": [
+      "w2021occ3",
+      "w420occ3",
+      "w17799",
+      "w1884",
+      "w19occ11",
+      "w27occ25",
+      "w1417"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2021occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 63,
+     "kind": "surroundings",
+     "words": "blue-white electrical discharge",
+     "occ": [
+      "w449",
+      "p189occ9",
+      "w2131",
+      "w19536",
+      "w8710"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w449",
+     "in_pass2": true
+    },
+    {
+     "line": 63,
+     "kind": "surroundings",
+     "words": "deep red geothermal heat",
+     "occ": [
+      "w494",
+      "w794",
+      "w14308",
+      "w536occ6"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w494",
+     "in_pass2": true
+    },
+    {
+     "line": 63,
+     "kind": "surroundings",
+     "words": "the yellow-orange of traditional fire",
+     "occ": [
+      "w20occ56",
+      "w15260",
+      "p189occ10",
+      "w1616",
+      "w38occ31",
+      "w5890",
+      "w3135occ2"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ56",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 735,
+    "generated_tokens": 90,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n63 | appearance | a study in controlled combustion\n63 | surroundings | Seven massive thrones arranged in a semicircle\n63 | surroundings | blue-white electrical discharge\n63 | surroundings | deep red geothermal heat\n63 | surroundings | the yellow-orange of traditional fire"
+  },
+  {
+   "key": "metal structures",
+   "variants": [
+    {
+     "surface": "metal structures",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6899occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6899occ3",
+     "occs": [
+      "w6899occ3",
+      "w779occ2"
+     ],
+     "line": 65,
+     "text": "metal structures",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     65,
+     65
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ88"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 63,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 69,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 79,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 99,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 103,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     63,
+     63
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     103,
+     103
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    63,
+    69,
+    79,
+    99,
+    103,
+    105
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 103,
+     "words": "subtle wrongness that permeated the chamber",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1451",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 103,
+     "words": "corruption was there",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5265occ7",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 103,
+     "words": "fire burn hotter",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3135occ5",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 103,
+     "words": "flame",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ4",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 105,
+     "words": "section of the flame",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4200",
+     "place": "the chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 63,
+     "kind": "appearance",
+     "words": "a study in controlled combustion",
+     "occ": [
+      "w27occ24",
+      "w6234",
+      "w19occ10",
+      "w3197",
+      "w15644"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ24",
+     "in_pass2": false
+    },
+    {
+     "line": 63,
+     "kind": "surroundings",
+     "words": "Seven massive thrones arranged in a semicircle",
+     "occ": [
+      "w2021occ3",
+      "w420occ3",
+      "w17799",
+      "w1884",
+      "w19occ11",
+      "w27occ25",
+      "w1417"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2021occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 63,
+     "kind": "inhabitant",
+     "words": "The Giants who occupied these thrones",
+     "occ": [
+      "w10occ23",
+      "w1378occ10",
+      "w81",
+      "w2681",
+      "w511",
+      "w17799occ2"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ23",
+     "in_pass2": false
+    },
+    {
+     "line": 69,
+     "kind": "surroundings",
+     "words": "stellar energy unconsciously brightening",
+     "occ": [
+      "w3071occ4",
+      "w375occ6",
+      "w6262",
+      "w6914"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3071occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 79,
+     "kind": "surroundings",
+     "words": "temperature spiked dramatically",
+     "occ": [
+      "w2912occ2",
+      "w13507",
+      "w10531"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2912occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 99,
+     "kind": "appearance",
+     "words": "smaller than the council room",
+     "occ": [
+      "w1430",
+      "w253occ2",
+      "w20occ82",
+      "w2785occ3",
+      "w8229"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1430",
+     "in_pass2": false
+    },
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "Banks of machinery lined the walls",
+     "occ": [
+      "w19547",
+      "w38occ38",
+      "w1041occ2",
+      "w3183",
+      "w20occ83",
+      "w1114"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19547",
+     "in_pass2": false
+    },
+    {
+     "line": 99,
+     "kind": "appearance",
+     "words": "a pillar of pure flame",
+     "occ": [
+      "w27occ31",
+      "w2559",
+      "w38occ39",
+      "w39",
+      "w5258occ3"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ31",
+     "in_pass2": false
+    },
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "burning without fuel in patterns that seemed almost alive",
+     "occ": [
+      "w4858",
+      "w356occ5",
+      "w5610",
+      "w19occ20",
+      "w97occ7",
+      "w60occ34",
+      "w780occ6",
+      "w1080",
+      "w1304"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4858",
+     "in_pass2": false
+    },
+    {
+     "line": 103,
+     "kind": "surroundings",
+     "words": "subtle wrongness that permeated the chamber",
+     "occ": [
+      "w1451",
+      "w2903",
+      "w60occ35",
+      "w17707",
+      "w20occ88",
+      "w2662occ5"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1451",
+     "in_pass2": true
+    },
+    {
+     "line": 103,
+     "kind": "surroundings",
+     "words": "corruption was there",
+     "occ": [
+      "w5265occ7",
+      "w69occ14",
+      "w207occ3"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5265occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 103,
+     "kind": "surroundings",
+     "words": "woven into the very patterns of the flame",
+     "occ": [
+      "w1812",
+      "w65occ8",
+      "w20occ89",
+      "w1593occ5",
+      "w97occ8",
+      "w38occ43",
+      "w20occ90",
+      "w5258occ4"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1812",
+     "in_pass2": true
+    },
+    {
+     "line": 105,
+     "kind": "surroundings",
+     "words": "section of the flame",
+     "occ": [
+      "w4200",
+      "w38occ44",
+      "w20occ93",
+      "w5258occ5"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4200",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.7,
+    "truncated": false,
+    "prompt_tokens": 1137,
+    "generated_tokens": 212,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n63 | appearance | a study in controlled combustion\n63 | surroundings | Seven massive thrones arranged in a semicircle\n63 | inhabitant | The Giants who occupied these thrones\n69 | surroundings | stellar energy unconsciously brightening\n79 | surroundings | temperature spiked dramatically\n99 | appearance | smaller than the council room\n99 | surroundings | Banks of machinery lined the walls\n99 | appearance | a pillar of pure flame\n99 | surroundings | burning without fuel in patterns that seemed almost alive\n103 | surroundings | subtle wrongness that permeated the chamber\n103 | surroundings | corruption was there\n103 | surroundings | woven into the very patterns of the flame\n105 | surroundings | section of the flame"
+  },
+  {
+   "key": "heart of flame",
+   "variants": [
+    {
+     "surface": "the Heart of Flame",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ99"
+    },
+    {
+     "surface": "The Heart of Flame",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ64"
+    }
+   ],
+   "types": [
+    "material",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11917",
+     "occs": [
+      "w11917",
+      "w38occ34",
+      "w5263"
+     ],
+     "line": 73,
+     "text": "Heart of Flame",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ3",
+     "occs": [
+      "w11917occ3",
+      "w38occ40",
+      "w5263occ3"
+     ],
+     "line": 101,
+     "text": "Heart of Flame",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ4",
+     "occs": [
+      "w11917occ4",
+      "w38occ48",
+      "w5263occ4"
+     ],
+     "line": 117,
+     "text": "Heart of Flame",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ5",
+     "occs": [
+      "w11917occ5",
+      "w38occ55",
+      "w5263occ5"
+     ],
+     "line": 133,
+     "text": "Heart of Flame",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ6",
+     "occs": [
+      "w11917occ6",
+      "w38occ56",
+      "w5263occ6"
+     ],
+     "line": 135,
+     "text": "Heart of Flame",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ7",
+     "occs": [
+      "w11917occ7",
+      "w38occ57",
+      "w5263occ7"
+     ],
+     "line": 139,
+     "text": "Heart of Flame",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ8",
+     "occs": [
+      "w11917occ8",
+      "w38occ58",
+      "w5263occ8"
+     ],
+     "line": 147,
+     "text": "Heart of Flame",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ9",
+     "occs": [
+      "w11917occ9",
+      "w38occ60",
+      "w5263occ9"
+     ],
+     "line": 155,
+     "text": "Heart of Flame",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ10",
+     "occs": [
+      "w11917occ10",
+      "w38occ69",
+      "w5263occ10"
+     ],
+     "line": 169,
+     "text": "Heart of Flame",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ11",
+     "occs": [
+      "w11917occ11",
+      "w38occ72",
+      "w5263occ11"
+     ],
+     "line": 179,
+     "text": "Heart of Flame",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ12",
+     "occs": [
+      "w11917occ12",
+      "w38occ84",
+      "w5263occ12"
+     ],
+     "line": 203,
+     "text": "Heart of Flame",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     73,
+     73
+    ],
+    [
+     101,
+     101
+    ],
+    [
+     117,
+     117
+    ],
+    [
+     133,
+     133
+    ],
+    [
+     135,
+     135
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     147,
+     147
+    ],
+    [
+     155,
+     155
+    ],
+    [
+     169,
+     169
+    ],
+    [
+     179,
+     179
+    ],
+    [
+     203,
+     203
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Heart of Flame",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    73,
+    101,
+    117,
+    133,
+    135,
+    139,
+    147,
+    155,
+    169,
+    179,
+    203
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 117,
+     "words": "dark veins within the combustion",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1698",
+     "place": "the Heart of Flame",
+     "verdict": "no"
+    },
+    {
+     "line": 133,
+     "words": "pure combustion without corruption",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w39occ2",
+     "place": "the Heart of Flame",
+     "verdict": "yes"
+    },
+    {
+     "line": 133,
+     "words": "before the parasite's integration",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w326occ3",
+     "place": "the Heart of Flame",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 73,
+     "kind": "function",
+     "words": "We need the Heart of Flame to complete it",
+     "occ": [
+      "w354occ3",
+      "w537",
+      "w20occ70",
+      "w11917",
+      "w38occ34",
+      "w5263",
+      "w71occ26",
+      "w2639",
+      "w281occ8"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w354occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 101,
+     "kind": "function",
+     "words": "The condensed essence of our industrial might",
+     "occ": [
+      "w10occ35",
+      "w7372",
+      "w497",
+      "w38occ42",
+      "w315occ2",
+      "w15678occ9",
+      "w242occ4"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ35",
+     "in_pass2": false
+    },
+    {
+     "line": 117,
+     "kind": "appearance",
+     "words": "dark veins within the combustion",
+     "occ": [
+      "w1698",
+      "w1423",
+      "w258occ4",
+      "w20occ103",
+      "w15644occ3"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1698",
+     "in_pass2": true
+    },
+    {
+     "line": 133,
+     "kind": "function",
+     "words": "offering the Heart of Flame a template for pure combustion without corruption",
+     "occ": [
+      "w2005",
+      "w20occ116",
+      "w11917occ5",
+      "w38occ55",
+      "w5263occ5",
+      "w27occ37",
+      "w6436",
+      "w324occ10",
+      "w39occ2",
+      "w15644occ4",
+      "w356occ7",
+      "w5265occ13"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2005",
+     "in_pass2": true
+    },
+    {
+     "line": 135,
+     "kind": "function",
+     "words": "show the Heart of Flame that true efficiency didn't require parasitic guidance",
+     "occ": [
+      "w1604",
+      "w20occ120",
+      "w11917occ6",
+      "w38occ56",
+      "w5263occ6",
+      "w60occ41",
+      "w923occ2",
+      "w3121occ7",
+      "w695occ4",
+      "p395occ7",
+      "w1810occ2",
+      "w8661",
+      "w728"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1604",
+     "in_pass2": false
+    },
+    {
+     "line": 139,
+     "kind": "appearance",
+     "words": "burned differently—no less hot, but cleaner somehow",
+     "occ": [
+      "w4571occ2",
+      "w1001",
+      "p9occ19",
+      "w828occ5",
+      "w4031occ3",
+      "w1168occ2",
+      "p26occ119",
+      "w55occ15",
+      "w12044",
+      "w1595"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4571occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 147,
+     "kind": "appearance",
+     "words": "scanning the newly purified Heart of Flame",
+     "occ": [
+      "w1404occ2",
+      "w20occ124",
+      "w1252",
+      "w5275",
+      "w11917occ8",
+      "w38occ58",
+      "w5263occ8"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1404occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 155,
+     "kind": "function",
+     "words": "You asked for the Heart of Flame",
+     "occ": [
+      "w1445occ7",
+      "w878",
+      "w324occ14",
+      "w20occ131",
+      "w11917occ9",
+      "w38occ60",
+      "w5263occ9"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1445occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 169,
+     "kind": "function",
+     "words": "Purified and freely given",
+     "occ": [
+      "w19557",
+      "w24occ30",
+      "w3874",
+      "w791occ2"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19557",
+     "in_pass2": false
+    },
+    {
+     "line": 179,
+     "kind": "function",
+     "words": "accept the Heart of Flame",
+     "occ": [
+      "w4458",
+      "w20occ151",
+      "w11917occ11",
+      "w38occ72",
+      "w5263occ11"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4458",
+     "in_pass2": false
+    },
+    {
+     "line": 203,
+     "kind": "appearance",
+     "words": "pulsed warmly in its containment",
+     "occ": [
+      "w2167",
+      "w19566",
+      "w19occ31",
+      "w265occ17",
+      "w3056"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2167",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.5,
+    "truncated": false,
+    "prompt_tokens": 1577,
+    "generated_tokens": 235,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\nf1 | no\nf2 | yes\nf3 | yes\n73 | function | We need the Heart of Flame to complete it\n101 | function | The condensed essence of our industrial might\n117 | appearance | dark veins within the combustion\n133 | function | offering the Heart of Flame a template for pure combustion without corruption\n135 | function | show the Heart of Flame that true efficiency didn't require parasitic guidance\n139 | appearance | burned differently—no less hot, but cleaner somehow\n147 | appearance | scanning the newly purified Heart of Flame\n155 | function | You asked for the Heart of Flame\n169 | function | Purified and freely given\n179 | function | accept the Heart of Flame\n203 | appearance | pulsed warmly in its containment"
+  },
+  {
+   "key": "their thrones",
+   "variants": [
+    {
+     "surface": "their thrones",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w48occ42"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w48occ28",
+     "occs": [
+      "w48occ28",
+      "w17799occ3"
+     ],
+     "line": 79,
+     "text": "their thrones",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w48occ42",
+     "occs": [
+      "w48occ42",
+      "w17799occ4"
+     ],
+     "line": 163,
+     "text": "their thrones",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     79,
+     79
+    ],
+    [
+     163,
+     163
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their thrones",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    79,
+    163
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 163,
+     "words": "arranged in a circle",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1884occ2",
+     "place": "their thrones",
+     "verdict": "yes"
+    },
+    {
+     "line": 163,
+     "words": "rather than the hierarchical semicircle of before",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w252occ2",
+     "place": "their thrones",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 79,
+     "kind": "surroundings",
+     "words": "weapons systems activating with ominous hums and clicks",
+     "occ": [
+      "w3042occ2",
+      "w2649occ2",
+      "w9460",
+      "w88occ22",
+      "w18232",
+      "w17114",
+      "w24occ20",
+      "w7636"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3042occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 163,
+     "kind": "surroundings",
+     "words": "arranged in a circle rather than the hierarchical semicircle of before",
+     "occ": [
+      "w1884occ2",
+      "w19occ27",
+      "w27occ41",
+      "w5052",
+      "w252occ2",
+      "w253occ6",
+      "w20occ138",
+      "w3864",
+      "w1417occ2",
+      "w38occ66",
+      "w326occ5"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1884occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 727,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n79 | surroundings | weapons systems activating with ominous hums and clicks\n163 | surroundings | arranged in a circle rather than the hierarchical semicircle of before"
+  },
+  {
+   "key": "testing chamber",
+   "variants": [
+    {
+     "surface": "testing chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9292"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9292",
+     "occs": [
+      "w9292",
+      "w2662occ4"
+     ],
+     "line": 99,
+     "text": "testing chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     99,
+     99
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "testing chamber",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    99,
+    101
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 99,
+     "words": "smaller than the council room",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1430",
+     "place": "testing chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "Banks of machinery lined the walls",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19547",
+     "place": "testing chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "readouts in scripts",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w12691",
+     "place": "testing chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "a pillar of pure flame",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ31",
+     "place": "testing chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "burning without fuel in patterns that seemed almost alive",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4858",
+     "place": "testing chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 101,
+     "words": "The Heart of Flame",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ34",
+     "place": "testing chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 101,
+     "words": "The condensed essence of our industrial might",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ35",
+     "place": "testing chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "Banks of machinery lined the walls",
+     "occ": [
+      "w19547",
+      "w38occ38",
+      "w1041occ2",
+      "w3183",
+      "w20occ83",
+      "w1114"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19547",
+     "in_pass2": true
+    },
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "readouts in scripts that combined Giant runes with mathematical notation",
+     "occ": [
+      "w12691",
+      "w19occ19",
+      "w17505",
+      "w60occ33",
+      "w3134",
+      "w1399occ6",
+      "w7461",
+      "w88occ25",
+      "w590",
+      "w5807"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w12691",
+     "in_pass2": true
+    },
+    {
+     "line": 99,
+     "kind": "appearance",
+     "words": "a pillar of pure flame",
+     "occ": [
+      "w27occ31",
+      "w2559",
+      "w38occ39",
+      "w39",
+      "w5258occ3"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ31",
+     "in_pass2": true
+    },
+    {
+     "line": 99,
+     "kind": "rule",
+     "words": "burning without fuel in patterns that seemed almost alive",
+     "occ": [
+      "w4858",
+      "w356occ5",
+      "w5610",
+      "w19occ20",
+      "w97occ7",
+      "w60occ34",
+      "w780occ6",
+      "w1080",
+      "w1304"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4858",
+     "in_pass2": true
+    },
+    {
+     "line": 101,
+     "kind": "alias",
+     "words": "The Heart of Flame",
+     "occ": [
+      "w10occ34",
+      "w11917occ3",
+      "w38occ40",
+      "w5263occ3"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ34",
+     "in_pass2": true
+    },
+    {
+     "line": 101,
+     "kind": "function",
+     "words": "The condensed essence of our industrial might",
+     "occ": [
+      "w10occ35",
+      "w7372",
+      "w497",
+      "w38occ42",
+      "w315occ2",
+      "w15678occ9",
+      "w242occ4"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ35",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 797,
+    "generated_tokens": 120,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n99 | surroundings | Banks of machinery lined the walls\n99 | surroundings | readouts in scripts that combined Giant runes with mathematical notation\n99 | appearance | a pillar of pure flame\n99 | rule | burning without fuel in patterns that seemed almost alive\n101 | alias | The Heart of Flame\n101 | function | The condensed essence of our industrial might"
+  },
+  {
+   "key": "banks of machinery",
+   "variants": [
+    {
+     "surface": "Banks of machinery",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19547"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19547",
+     "occs": [
+      "w19547",
+      "w38occ38",
+      "w1041occ2"
+     ],
+     "line": 99,
+     "text": "Banks of machinery",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     99,
+     99
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Banks of machinery",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    99
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 99,
+     "words": "testing chamber",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9292",
+     "place": "Banks of machinery",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "smaller than the council room",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1430",
+     "place": "Banks of machinery",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "Banks of machinery",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19547",
+     "place": "Banks of machinery",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "lined the walls",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3183",
+     "place": "Banks of machinery",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "pillar",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2559",
+     "place": "Banks of machinery",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "pure flame",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w39",
+     "place": "Banks of machinery",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "burning without fuel",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4858",
+     "place": "Banks of machinery",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "patterns that seemed almost alive",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w97occ7",
+     "place": "Banks of machinery",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "testing chamber they were led to was smaller than the council room but no less impressive. Banks of machinery lined the walls, displaying readouts in scripts that combined Giant runes with mathematical notation. At the center stood a pillar of pure flame—not just fire, but combustion elevated to an art form, burning without fuel in patterns that seemed almost alive.",
+     "occ": [
+      "w9292",
+      "w2662occ4",
+      "w139occ15",
+      "w365occ9",
+      "w529occ2",
+      "w71occ31",
+      "w69occ13",
+      "w1430",
+      "w253occ2",
+      "w20occ82",
+      "w2785occ3",
+      "w8229",
+      "w55occ8",
+      "w828occ4",
+      "w4031occ2",
+      "w3382",
+      "p7occ78",
+      "w19547",
+      "w38occ38",
+      "w1041occ2",
+      "w3183",
+      "w20occ83",
+      "w1114",
+      "p26occ80",
+      "w5516",
+      "w12691",
+      "w19occ19",
+      "w17505",
+      "w60occ33",
+      "w3134",
+      "w1399occ6",
+      "w7461",
+      "w88occ25",
+      "w590",
+      "w5807",
+      "p7occ79",
+      "w2094occ3",
+      "w20occ84",
+      "w2070occ2",
+      "w464occ2",
+      "w27occ31",
+      "w2559",
+      "w38occ39",
+      "w39",
+      "w5258occ3",
+      "p9occ12",
+      "w51occ9",
+      "w1079occ2",
+      "w3135occ4",
+      "p26occ81",
+      "w55occ9",
+      "w15644occ2",
+      "w4443",
+      "w71occ32",
+      "w1138occ2",
+      "w1883",
+      "w25occ2",
+      "p26occ82",
+      "w4858",
+      "w356occ5",
+      "w5610",
+      "w19occ20",
+      "w97occ7",
+      "w60occ34",
+      "w780occ6",
+      "w1080",
+      "w1304",
+      "p7occ80"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9292",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 744,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n99 | surroundings | testing chamber they were led to was smaller than the council room but no less impressive. Banks of machinery lined the walls, displaying readouts in scripts that combined Giant runes with mathematical notation. At the center stood a pillar of pure flame—not just fire, but combustion elevated to an art form, burning without fuel in patterns that seemed almost alive."
+  },
+  {
+   "key": "pillar",
+   "variants": [
+    {
+     "surface": "pillar",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2559"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2559",
+     "occs": [
+      "w2559"
+     ],
+     "line": 99,
+     "text": "pillar",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     99,
+     99
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "pillar",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    99
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 99,
+     "words": "a pillar of pure flame",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ31",
+     "place": "pillar",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "combustion elevated to an art form",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w15644occ2",
+     "place": "pillar",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "burning without fuel",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4858",
+     "place": "pillar",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "patterns that seemed almost alive",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w97occ7",
+     "place": "pillar",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 99,
+     "kind": "appearance",
+     "words": "a pillar of pure flame",
+     "occ": [
+      "w27occ31",
+      "w2559",
+      "w38occ39",
+      "w39",
+      "w5258occ3"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w27occ31",
+     "in_pass2": true
+    },
+    {
+     "line": 99,
+     "kind": "function",
+     "words": "burning without fuel",
+     "occ": [
+      "w4858",
+      "w356occ5",
+      "w5610"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4858",
+     "in_pass2": true
+    },
+    {
+     "line": 99,
+     "kind": "rule",
+     "words": "patterns that seemed almost alive",
+     "occ": [
+      "w97occ7",
+      "w60occ34",
+      "w780occ6",
+      "w1080",
+      "w1304"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w97occ7",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n99 | appearance | a pillar of pure flame\n99 | function | burning without fuel\n99 | rule | patterns that seemed almost alive"
+  },
+  {
+   "key": "flame",
+   "variants": [
+    {
+     "surface": "the flame",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ90"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258",
+     "occs": [
+      "w5258"
+     ],
+     "line": 21,
+     "text": "flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ2",
+     "occs": [
+      "w5258occ2"
+     ],
+     "line": 63,
+     "text": "flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263",
+     "occs": [
+      "w5263"
+     ],
+     "line": 73,
+     "text": "Flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ2",
+     "occs": [
+      "w5263occ2"
+     ],
+     "line": 97,
+     "text": "Flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ3",
+     "occs": [
+      "w5258occ3"
+     ],
+     "line": 99,
+     "text": "flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ3",
+     "occs": [
+      "w5263occ3"
+     ],
+     "line": 101,
+     "text": "Flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ4",
+     "occs": [
+      "w5258occ4"
+     ],
+     "line": 103,
+     "text": "flame",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ5",
+     "occs": [
+      "w5258occ5"
+     ],
+     "line": 105,
+     "text": "flame",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ6",
+     "occs": [
+      "w5258occ6"
+     ],
+     "line": 111,
+     "text": "flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ4",
+     "occs": [
+      "w5263occ4"
+     ],
+     "line": 117,
+     "text": "Flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ7",
+     "occs": [
+      "w5258occ7"
+     ],
+     "line": 117,
+     "text": "flame",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ8",
+     "occs": [
+      "w5258occ8"
+     ],
+     "line": 125,
+     "text": "flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ9",
+     "occs": [
+      "w5258occ9"
+     ],
+     "line": 129,
+     "text": "flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ10",
+     "occs": [
+      "w5258occ10"
+     ],
+     "line": 131,
+     "text": "flame",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ5",
+     "occs": [
+      "w5263occ5"
+     ],
+     "line": 133,
+     "text": "Flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ11",
+     "occs": [
+      "w5258occ11"
+     ],
+     "line": 133,
+     "text": "flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ6",
+     "occs": [
+      "w5263occ6"
+     ],
+     "line": 135,
+     "text": "Flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ7",
+     "occs": [
+      "w5263occ7"
+     ],
+     "line": 139,
+     "text": "Flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ8",
+     "occs": [
+      "w5263occ8"
+     ],
+     "line": 147,
+     "text": "Flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ9",
+     "occs": [
+      "w5263occ9"
+     ],
+     "line": 155,
+     "text": "Flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ12",
+     "occs": [
+      "w5258occ12"
+     ],
+     "line": 167,
+     "text": "flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ10",
+     "occs": [
+      "w5263occ10"
+     ],
+     "line": 169,
+     "text": "Flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ11",
+     "occs": [
+      "w5263occ11"
+     ],
+     "line": 179,
+     "text": "Flame",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ12",
+     "occs": [
+      "w5263occ12"
+     ],
+     "line": 203,
+     "text": "Flame",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     21,
+     21
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     73,
+     73
+    ],
+    [
+     95,
+     99
+    ],
+    [
+     101,
+     101
+    ],
+    [
+     103,
+     103
+    ],
+    [
+     105,
+     105
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     117,
+     117
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     131,
+     131
+    ],
+    [
+     133,
+     133
+    ],
+    [
+     135,
+     135
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     147,
+     147
+    ],
+    [
+     155,
+     155
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     169,
+     169
+    ],
+    [
+     179,
+     179
+    ],
+    [
+     203,
+     203
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "every system",
+   "variants": [
+    {
+     "surface": "every system",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1116"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1116",
+     "occs": [
+      "w1116",
+      "w382occ4"
+     ],
+     "line": 119,
+     "text": "every system",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     119,
+     119
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "flame structure",
+   "variants": [
+    {
+     "surface": "the flame structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ113"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ9",
+     "occs": [
+      "w5258occ9",
+      "w1594"
+     ],
+     "line": 129,
+     "text": "flame structure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     129,
+     129
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the flame structure",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    129
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 129,
+     "words": "flame structure",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ9",
+     "place": "the flame structure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 129,
+     "kind": "place",
+     "words": "within the flame structure",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 640,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n129 | place | within the flame structure"
+  },
+  {
+   "key": "fire salamander",
+   "variants": [
+    {
+     "surface": "fire salamander",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3135occ8"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3135occ8",
+     "occs": [
+      "w3135occ8",
+      "w19552"
+     ],
+     "line": 133,
+     "text": "fire salamander",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     133,
+     133
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "phoenix",
+   "variants": [
+    {
+     "surface": "phoenix",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w17355"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w17355",
+     "occs": [
+      "w17355"
+     ],
+     "line": 133,
+     "text": "phoenix",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     133,
+     133
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "plasma being",
+   "variants": [
+    {
+     "surface": "plasma being",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10801"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10801",
+     "occs": [
+      "w10801",
+      "w80occ2"
+     ],
+     "line": 133,
+     "text": "plasma being",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     133,
+     133
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "forge primarch",
+   "variants": [
+    {
+     "surface": "The Forge Primarch",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ56"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ3",
+     "occs": [
+      "w9970occ3",
+      "w19537"
+     ],
+     "line": 65,
+     "text": "Forge Primarch",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ4",
+     "occs": [
+      "w9970occ4",
+      "w19537occ3"
+     ],
+     "line": 69,
+     "text": "Forge Primarch",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ5",
+     "occs": [
+      "w9970occ5",
+      "w19537occ4"
+     ],
+     "line": 81,
+     "text": "Forge Primarch",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ6",
+     "occs": [
+      "w9970occ6",
+      "w19537occ6"
+     ],
+     "line": 91,
+     "text": "Forge Primarch",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ7",
+     "occs": [
+      "w9970occ7",
+      "w19537occ7"
+     ],
+     "line": 101,
+     "text": "Forge Primarch",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ9",
+     "occs": [
+      "w9970occ9",
+      "w19537occ11"
+     ],
+     "line": 147,
+     "text": "Forge Primarch",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ10",
+     "occs": [
+      "w9970occ10",
+      "w19537occ13"
+     ],
+     "line": 163,
+     "text": "Forge Primarch",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ11",
+     "occs": [
+      "w9970occ11",
+      "w19537occ16"
+     ],
+     "line": 185,
+     "text": "Forge Primarch",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     65,
+     65
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     81,
+     81
+    ],
+    [
+     91,
+     91
+    ],
+    [
+     101,
+     101
+    ],
+    [
+     147,
+     147
+    ],
+    [
+     163,
+     163
+    ],
+    [
+     185,
+     185
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "all forges",
+   "variants": [
+    {
+     "surface": "All forges",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1071occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1071occ2",
+     "occs": [
+      "w1071occ2",
+      "w3998"
+     ],
+     "line": 153,
+     "text": "All forges",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     153,
+     153
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "All forges",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    153
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 642,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | All forges"
+  },
+  {
+   "key": "all facilities",
+   "variants": [
+    {
+     "surface": "all facilities",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w148occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w148occ3",
+     "occs": [
+      "w148occ3",
+      "w3097"
+     ],
+     "line": 153,
+     "text": "all facilities",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     153,
+     153
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "all facilities",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    153
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 642,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | All facilities"
+  },
+  {
+   "key": "full council of flames",
+   "variants": [
+    {
+     "surface": "The full Council of Flames",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ61"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1819",
+     "occs": [
+      "w1819",
+      "w3088occ14",
+      "w38occ65",
+      "w15611occ3"
+     ],
+     "line": 163,
+     "text": "full Council of Flames",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     163,
+     163
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The full Council of Flames",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    163,
+    165
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 163,
+     "words": "thrones",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w17799occ4",
+     "place": "The full Council of Flames",
+     "verdict": "no"
+    },
+    {
+     "line": 163,
+     "words": "arranged in a circle",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1884occ2",
+     "place": "The full Council of Flames",
+     "verdict": "no"
+    },
+    {
+     "line": 165,
+     "words": "forges",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3998occ2",
+     "place": "The full Council of Flames",
+     "verdict": "no"
+    },
+    {
+     "line": 165,
+     "words": "mines",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6830",
+     "place": "The full Council of Flames",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 163,
+     "kind": "surroundings",
+     "words": "their thrones now arranged in a circle rather than the hierarchical semicircle of before",
+     "occ": [
+      "w48occ42",
+      "w17799occ4",
+      "w362occ4",
+      "w1884occ2",
+      "w19occ27",
+      "w27occ41",
+      "w5052",
+      "w252occ2",
+      "w253occ6",
+      "w20occ138",
+      "w3864",
+      "w1417occ2",
+      "w38occ66",
+      "w326occ5"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w48occ42",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 714,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n163 | surroundings | their thrones now arranged in a circle rather than the hierarchical semicircle of before"
+  },
+  {
+   "key": "our forges",
+   "variants": [
+    {
+     "surface": "our forges",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w315occ6"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w315occ6",
+     "occs": [
+      "w315occ6",
+      "w3998occ2"
+     ],
+     "line": 165,
+     "text": "our forges",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1760occ3",
+     "occs": [
+      "w1760occ3",
+      "w3998occ3"
+     ],
+     "line": 177,
+     "text": "Our forges",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     165,
+     165
+    ],
+    [
+     177,
+     177
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "our forges",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    165,
+    177
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 744,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no"
+  },
+  {
+   "key": "our mines",
+   "variants": [
+    {
+     "surface": "our mines",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w315occ7"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w315occ7",
+     "occs": [
+      "w315occ7",
+      "w6830"
+     ],
+     "line": 165,
+     "text": "our mines",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     165,
+     165
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "our mines",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    165
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 165,
+     "kind": "place",
+     "words": "our mines",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 634,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n165 | place | our mines"
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "the air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ141"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 11,
+     "text": "air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6845",
+     "occs": [
+      "w6845"
+     ],
+     "line": 31,
+     "text": "Air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6845occ2",
+     "occs": [
+      "w6845occ2"
+     ],
+     "line": 61,
+     "text": "Air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1245occ2",
+     "occs": [
+      "w1245occ2"
+     ],
+     "line": 83,
+     "text": "air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6845occ3",
+     "occs": [
+      "w6845occ3"
+     ],
+     "line": 127,
+     "text": "Air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6845occ4",
+     "occs": [
+      "w6845occ4"
+     ],
+     "line": 129,
+     "text": "Air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1245occ3",
+     "occs": [
+      "w1245occ3"
+     ],
+     "line": 167,
+     "text": "air",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w6845occ5",
+     "occs": [
+      "w6845occ5"
+     ],
+     "line": 179,
+     "text": "Air",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     11,
+     11
+    ],
+    [
+     31,
+     31
+    ],
+    [
+     61,
+     61
+    ],
+    [
+     83,
+     83
+    ],
+    [
+     127,
+     127
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     179,
+     179
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "other territories",
+   "variants": [
+    {
+     "surface": "other territories",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w199occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w199occ3",
+     "occs": [
+      "w199occ3",
+      "w2438"
+     ],
+     "line": 173,
+     "text": "other territories",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     173,
+     173
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "other territories",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    173
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 639,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | other territories"
+  },
+  {
+   "key": "veins of green",
+   "variants": [
+    {
+     "surface": "the Veins of Green",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ153"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19064",
+     "occs": [
+      "w19064",
+      "w38occ74",
+      "w2149"
+     ],
+     "line": 179,
+     "text": "Veins of Green",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     179,
+     179
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "furnaces of the ashlands",
+   "variants": [
+    {
+     "surface": "The furnaces of the Ashlands",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ68"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w16532",
+     "occs": [
+      "w16532",
+      "w38occ78",
+      "w20occ156",
+      "w19505occ7"
+     ],
+     "line": 185,
+     "text": "furnaces of the Ashlands",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     185,
+     185
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The furnaces of the Ashlands",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    185
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 648,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | The furnaces of the Ashlands"
+  },
+  {
+   "key": "road to stone",
+   "variants": [
+    {
+     "surface": "The Road to Stone",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ72"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19476",
+     "occs": [
+      "w19476",
+      "w71occ63",
+      "w2395"
+     ],
+     "line": 191,
+     "text": "Road to Stone",
+     "pass1": "model",
+     "usage": null
+    }
+   ],
+   "paragraphs": [
+    [
+     189,
+     193
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Road to Stone",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    189,
+    191,
+    193
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 193,
+     "words": "the Ashlands",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ158",
+     "place": "The Road to Stone",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 191,
+     "kind": "alias",
+     "words": "The Road to Stone",
+     "occ": [
+      "w10occ72",
+      "w19476",
+      "w71occ63",
+      "w2395"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ72",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {
+     "1": "alias"
+    },
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 715,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | alias\nf1 | no\n191 | alias | The Road to Stone"
+  },
+  {
+   "key": "hills",
+   "variants": [
+    {
+     "surface": "the hills",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ159"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11247",
+     "occs": [
+      "w11247"
+     ],
+     "line": 7,
+     "text": "hills",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w11247occ2",
+     "occs": [
+      "w11247occ2"
+     ],
+     "line": 195,
+     "text": "hills",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     7,
+     7
+    ],
+    [
+     195,
+     195
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the hills",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    7,
+    195
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 195,
+     "words": "crested the hills",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4617",
+     "place": "the hills",
+     "verdict": "yes"
+    },
+    {
+     "line": 195,
+     "words": "marked the Ashlands' border",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2125",
+     "place": "the hills",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "verdant hills",
+     "occ": [
+      "w13655",
+      "w11247"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w13655",
+     "in_pass2": false
+    },
+    {
+     "line": 7,
+     "kind": "surroundings",
+     "words": "landscape of industrial might",
+     "occ": [
+      "w782",
+      "w38occ5",
+      "w15678",
+      "w242"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w782",
+     "in_pass2": false
+    },
+    {
+     "line": 195,
+     "kind": "spatial",
+     "words": "crested the hills",
+     "occ": [
+      "w4617",
+      "w20occ159",
+      "w11247occ2"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4617",
+     "in_pass2": true
+    },
+    {
+     "line": 195,
+     "kind": "spatial",
+     "words": "marked the Ashlands' border",
+     "occ": [
+      "w2125",
+      "w20occ160",
+      "w19505occ9",
+      "p763occ4",
+      "w19565"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2125",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 792,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n7 | surroundings | verdant hills\n7 | surroundings | landscape of industrial might\n195 | spatial | crested the hills\n195 | spatial | marked the Ashlands' border"
+  },
+  {
+   "key": "ashlands' border",
+   "variants": [
+    {
+     "surface": "the Ashlands' border",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ160"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ9",
+     "occs": [
+      "w19505occ9",
+      "p763occ4",
+      "w19565"
+     ],
+     "line": 195,
+     "text": "Ashlands' border",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     195,
+     195
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Ashlands' border",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    195
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 195,
+     "words": "crested the hills that marked the Ashlands' border",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w4617",
+     "place": "the Ashlands' border",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 195,
+     "kind": "place",
+     "words": "the Ashlands' border",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 662,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n195 | place | the Ashlands' border"
+  },
+  {
+   "key": "deepest earth",
+   "variants": [
+    {
+     "surface": "The deepest earth",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ75"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w301",
+     "occs": [
+      "w301",
+      "w1717"
+     ],
+     "line": 197,
+     "text": "deepest earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     197,
+     197
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The deepest earth",
+     "status": "incomplete",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    195,
+    197
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 197,
+     "words": "deepest",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w301",
+     "place": "The deepest earth",
+     "verdict": "no"
+    },
+    {
+     "line": 195,
+     "words": "subterranean",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5430",
+     "place": "The deepest earth",
+     "verdict": "no"
+    },
+    {
+     "line": 195,
+     "words": "subterranean realms",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5430",
+     "place": "The deepest earth",
+     "verdict": "no"
+    },
+    {
+     "line": 197,
+     "words": "deepest earth",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w301",
+     "place": "The deepest earth",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 197,
+     "kind": "place",
+     "words": "The deepest earth",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 717,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n197 | place | The deepest earth"
+  },
+  {
+   "key": "surface",
+   "variants": [
+    {
+     "surface": "the surface",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ167"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w398",
+     "occs": [
+      "w398"
+     ],
+     "line": 197,
+     "text": "surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     197,
+     197
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the surface",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    197
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 197,
+     "words": "where the connections to the surface were most tenuous",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w29occ5",
+     "place": "the surface",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 197,
+     "kind": "place",
+     "words": "the surface",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 633,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n197 | place | the surface"
+  },
+  {
+   "key": "industrial landscape",
+   "variants": [
+    {
+     "surface": "the industrial landscape",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ168"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ13",
+     "occs": [
+      "w15678occ13",
+      "w782occ3"
+     ],
+     "line": 199,
+     "text": "industrial landscape",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     199,
+     199
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the industrial landscape",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    199
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 199,
+     "words": "the industrial landscape",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ168",
+     "place": "the industrial landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 199,
+     "words": "smoke now rose in patterns",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w7928occ5",
+     "place": "the industrial landscape",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 199,
+     "kind": "function",
+     "words": "continued its work",
+     "occ": [
+      "w659occ2",
+      "w265occ16",
+      "w371"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w659occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 646,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n199 | function | continued its work"
+  },
+  {
+   "key": "deep places",
+   "variants": [
+    {
+     "surface": "the deep places",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ174"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w494occ2",
+     "occs": [
+      "w494occ2",
+      "w951"
+     ],
+     "line": 203,
+     "text": "deep places",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     203,
+     203
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the deep places",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    203
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 644,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | in the deep places where the Sundering's wounds had festered longest"
+  },
+  {
+   "key": "lowlands",
+   "variants": [
+    {
+     "surface": "the lowlands",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ176"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w12086",
+     "occs": [
+      "w12086"
+     ],
+     "line": 205,
+     "text": "lowlands",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     205,
+     205
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lowlands",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    205
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 205,
+     "words": "descended toward the lowlands",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2155",
+     "place": "the lowlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 205,
+     "words": "lead to the subterranean territories",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w2568",
+     "place": "the lowlands",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 205,
+     "kind": "surroundings",
+     "words": "the subterranean territories",
+     "occ": [
+      "w20occ177",
+      "w5430occ2",
+      "w2438occ3"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ177",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 656,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n205 | surroundings | the subterranean territories"
+  },
+  {
+   "key": "road ahead",
+   "variants": [
+    {
+     "surface": "The road ahead",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w10occ82"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w14154",
+     "occs": [
+      "w14154",
+      "w1807occ2"
+     ],
+     "line": 209,
+     "text": "road ahead",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     209,
+     209
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The road ahead",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    209
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 209,
+     "words": "downward",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1004",
+     "place": "The road ahead",
+     "verdict": "yes"
+    },
+    {
+     "line": 209,
+     "words": "darkness",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1694",
+     "place": "The road ahead",
+     "verdict": "yes"
+    },
+    {
+     "line": 209,
+     "words": "fire of freely chosen alliance, burning clean and true",
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w3135occ11",
+     "place": "The road ahead",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 209,
+     "kind": "surroundings",
+     "words": "downward, into darkness where the Bones of Stone waited",
+     "occ": [
+      "w1004",
+      "p26occ158",
+      "w65occ13",
+      "w1694",
+      "w29occ7",
+      "w20occ181",
+      "w5218occ2",
+      "w38occ87",
+      "w2395occ3",
+      "w1920"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1004",
+     "in_pass2": true
+    },
+    {
+     "line": 209,
+     "kind": "function",
+     "words": "led downward",
+     "occ": [
+      "w529occ3",
+      "w1004"
+     ],
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w529occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 655,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\n209 | surroundings | downward, into darkness where the Bones of Stone waited\n209 | function | led downward"
+  },
+  {
+   "key": "darkness",
+   "variants": [
+    {
+     "surface": "darkness",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1694"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w1694",
+     "occs": [
+      "w1694"
+     ],
+     "line": 209,
+     "text": "darkness",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     209,
+     209
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "bones of stone",
+   "variants": [
+    {
+     "surface": "the Bones of Stone",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w20occ181"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5218",
+     "occs": [
+      "w5218",
+      "w38occ81",
+      "w2395occ2"
+     ],
+     "line": 195,
+     "text": "Bones of Stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/hearts_of_ash_and_fire#w5218occ2",
+     "occs": [
+      "w5218occ2",
+      "w38occ87",
+      "w2395occ3"
+     ],
+     "line": 209,
+     "text": "Bones of Stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     195,
+     195
+    ],
+    [
+     209,
+     209
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  }
+ ],
+ "counts": {
+  "subjects": 71,
+  "read": 43,
+  "occurrences": 175,
+  "pass1_model": 87,
+  "pass1_text match": 46,
+  "pass1_missing": 42,
+  "usage": {
+   "place": 74,
+   "figurative": 5,
+   "adjective": 0,
+   "other": 0,
+   "unclear": 0,
+   "null": 96
+  },
+  "type_conflicts": 3,
+  "pass2_judged": {
+   "yes": 71,
+   "no": 83,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 13,
+   "surroundings": 67,
+   "spatial": 2,
+   "former_state": 2,
+   "function": 16,
+   "guardian": 0,
+   "inhabitant": 1,
+   "rule": 2,
+   "alias": 2
+  },
+  "missed_descriptions": 28,
+  "unverified": 19,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 69.6
+ },
+ "seconds_this_run": 69.8
+}

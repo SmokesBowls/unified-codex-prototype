@@ -39,6 +39,8 @@ def main(argv=None) -> int:
                            help="a chapter run's cast.json: adds a cast scene with one capsule per character")
             p.add_argument("--cast-ground-from", metavar="ENV_RECORD_REF",
                            help="environment whose ground structure the cast scenes copy as their floor")
+            p.add_argument("--discovery-dir", metavar="DIR",
+                           help="embed <scene_id>.discovery.json packets (tools/experiments/scene_discovery.py)")
     p = sub.add_parser("legacy")
     p.add_argument("files", nargs="+")
     a = ap.parse_args(argv)
@@ -64,7 +66,8 @@ def main(argv=None) -> int:
             print("\n".join("ERROR " + e for e in v["errors"][:40]))
             return 1
         casts = [json.load(open(f, encoding="utf-8")) for f in a.cast]
-        res = emit_scenes(out, a.player, a.kit.rstrip("/"), a.out_dir, casts, a.cast_ground_from)
+        res = emit_scenes(out, a.player, a.kit.rstrip("/"), a.out_dir, casts, a.cast_ground_from,
+                          a.discovery_dir)
         print(json.dumps(res, indent=1, ensure_ascii=False))
         return 0 if res["ok"] else 1
     if a.cmd == "compile" and a.out:

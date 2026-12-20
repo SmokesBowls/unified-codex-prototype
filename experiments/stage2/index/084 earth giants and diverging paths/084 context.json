@@ -1,0 +1,7890 @@
+{
+ "chapter": "fragmented_beginning/earth_giants_and_diverging_paths",
+ "chapter_number": "084",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "8635a83c0fee",
+  "descriptions_sha": "7640241ae31b"
+ },
+ "source": {
+  "path": "book_16_fragmented_beginning/084_earth_giants_and_diverging_paths.md",
+  "sha256": "51b0ab15a54bceaa4015e5e7d1a2e4a35548287b334e0b47d116dfa1587e1604"
+ },
+ "subjects": [
+  {
+   "key": "memory pool",
+   "variants": [
+    {
+     "surface": "the Memory Pool",
+     "types": [
+      "region",
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20"
+    },
+    {
+     "surface": "The Memory Pool",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w10occ14"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5210",
+     "occs": [
+      "w5210",
+      "w16038"
+     ],
+     "line": 6,
+     "text": "Memory Pool",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5210occ2",
+     "occs": [
+      "w5210occ2",
+      "w16038occ2"
+     ],
+     "line": 22,
+     "text": "Memory Pool",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5210occ3",
+     "occs": [
+      "w5210occ3",
+      "w16038occ3"
+     ],
+     "line": 32,
+     "text": "Memory Pool",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5210occ4",
+     "occs": [
+      "w5210occ4",
+      "w16038occ4"
+     ],
+     "line": 62,
+     "text": "Memory Pool",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5210occ5",
+     "occs": [
+      "w5210occ5",
+      "w16038occ5"
+     ],
+     "line": 84,
+     "text": "Memory Pool",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5210occ6",
+     "occs": [
+      "w5210occ6",
+      "w16038occ6"
+     ],
+     "line": 100,
+     "text": "Memory Pool",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Memory Pool",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "The Memory Pool",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    8,
+    22,
+    32,
+    62,
+    84,
+    100
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "ascent from the Memory Pool",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w4301",
+     "place": "the Memory Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "Magic of Tides propelling them upward",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5811",
+     "place": "the Memory Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "azure waters",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w12684",
+     "place": "the Memory Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "Sighing Cliffs rising majestically behind them",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18848",
+     "place": "the Memory Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "settled on the shore",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w668",
+     "place": "the Memory Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Memory Pool",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5210occ2",
+     "place": "the Memory Pool",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "the Magic of Tides propelling them upward",
+     "occ": [
+      "w20occ3",
+      "w5811",
+      "w38",
+      "w5033",
+      "w18921",
+      "w147",
+      "w1135"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "function",
+     "words": "what the Memory Pool had revealed",
+     "occ": [
+      "w205occ3",
+      "w20occ26",
+      "w5210occ2",
+      "w16038occ2",
+      "w98occ2",
+      "w6032"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w205occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 32,
+     "kind": "spatial",
+     "words": "In the heart of the ancient forest where the Nephoretti dwell",
+     "occ": [
+      "w379",
+      "w20occ44",
+      "w1922",
+      "w38occ9",
+      "w20occ45",
+      "w821",
+      "w1413",
+      "w29occ2",
+      "w20occ46",
+      "w688",
+      "w3324"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w379",
+     "in_pass2": false
+    },
+    {
+     "line": 62,
+     "kind": "function",
+     "words": "The Memory Pool has spoken to you",
+     "occ": [
+      "w10occ14",
+      "w5210occ4",
+      "w16038occ4",
+      "w126occ4",
+      "w2224",
+      "w71occ13",
+      "w1279occ7"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w10occ14",
+     "in_pass2": false
+    },
+    {
+     "line": 84,
+     "kind": "function",
+     "words": "what the Memory Pool showed them",
+     "occ": [
+      "w205occ6",
+      "w20occ94",
+      "w5210occ5",
+      "w16038occ5",
+      "w5518",
+      "w147occ12"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w205occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 100,
+     "kind": "surroundings",
+     "words": "remembering the sensation in the Memory Pool",
+     "occ": [
+      "w1154",
+      "w20occ112",
+      "w339",
+      "w19occ12",
+      "w20occ113",
+      "w5210occ6",
+      "w16038occ6"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1154",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.8,
+    "truncated": false,
+    "prompt_tokens": 1248,
+    "generated_tokens": 145,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | yes\n6 | surroundings | the Magic of Tides propelling them upward\n22 | function | what the Memory Pool had revealed\n32 | spatial | In the heart of the ancient forest where the Nephoretti dwell\n62 | function | The Memory Pool has spoken to you\n84 | function | what the Memory Pool showed them\n100 | surroundings | remembering the sensation in the Memory Pool"
+  },
+  {
+   "key": "sighing cliffs",
+   "variants": [
+    {
+     "surface": "the Sighing Cliffs",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ14"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18848",
+     "occs": [
+      "w18848",
+      "w18849"
+     ],
+     "line": 8,
+     "text": "Sighing Cliffs",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Sighing Cliffs",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "the Sighing Cliffs rising majestically",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ14",
+     "place": "the Sighing Cliffs",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "the late afternoon sunlight",
+     "occ": [
+      "w20occ13",
+      "w4077",
+      "w1738",
+      "w1400"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ13",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 672,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n8 | surroundings | the late afternoon sunlight"
+  },
+  {
+   "key": "water's edge",
+   "variants": [
+    {
+     "surface": "the water's edge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ16"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w571",
+     "occs": [
+      "w571",
+      "p117occ2",
+      "w561"
+     ],
+     "line": 10,
+     "text": "water's edge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the water's edge",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    12
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "from the water's edge",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w63occ3",
+     "place": "the water's edge",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "dripping as he shook water from his flanks",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1170",
+     "place": "the water's edge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "helping Keen from the water's edge",
+     "occ": [
+      "w2303",
+      "w6613",
+      "w63occ3",
+      "w20occ16",
+      "w571",
+      "p117occ2",
+      "w561"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2303",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 713,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n10 | surroundings | helping Keen from the water's edge"
+  },
+  {
+   "key": "shore",
+   "variants": [
+    {
+     "surface": "the shore",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ25"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1300",
+     "occs": [
+      "w1300"
+     ],
+     "line": 22,
+     "text": "shore",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the shore",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "the shore",
+     "occ": [
+      "w20occ25",
+      "w1300"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ25",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 656,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n22 | surroundings | the shore"
+  },
+  {
+   "key": "living world of tiamat",
+   "variants": [
+    {
+     "surface": "the living world of Tiamat",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ27"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w470",
+     "occs": [
+      "w470",
+      "w510",
+      "w38occ6",
+      "w308"
+     ],
+     "line": 22,
+     "text": "living world of Tiamat",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the living world of Tiamat",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the living world of Tiamat"
+  },
+  {
+   "key": "tiamat",
+   "variants": [
+    {
+     "surface": "Tiamat",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w308occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w308",
+     "occs": [
+      "w308"
+     ],
+     "line": 22,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w308occ2",
+     "occs": [
+      "w308occ2"
+     ],
+     "line": 88,
+     "text": "Tiamat",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w308occ3",
+     "occs": [
+      "w308occ3"
+     ],
+     "line": 90,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w308occ4",
+     "occs": [
+      "w308occ4"
+     ],
+     "line": 118,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w308occ5",
+     "occs": [
+      "w308occ5"
+     ],
+     "line": 136,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w308occ6",
+     "occs": [
+      "w308occ6"
+     ],
+     "line": 136,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w308occ7",
+     "occs": [
+      "w308occ7"
+     ],
+     "line": 138,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w308occ8",
+     "occs": [
+      "w308occ8"
+     ],
+     "line": 182,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w308occ9",
+     "occs": [
+      "w308occ9"
+     ],
+     "line": 194,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w308occ10",
+     "occs": [
+      "w308occ10"
+     ],
+     "line": 194,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     182,
+     182
+    ],
+    [
+     194,
+     194
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Tiamat",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22,
+    88,
+    90,
+    118,
+    136,
+    138,
+    182,
+    194
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "shattered world",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w307",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "fragments",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1950occ11",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "radiant being",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w9165",
+     "place": "Tiamat",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "the living world of Tiamat",
+     "occ": [
+      "w20occ27",
+      "w470",
+      "w510",
+      "w38occ6",
+      "w308"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ27",
+     "in_pass2": false
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "fragments of a shattered world—Tiamat",
+     "occ": [
+      "w1950occ11",
+      "w38occ30",
+      "w27occ13",
+      "w307",
+      "w510occ2",
+      "p9occ5",
+      "w308occ2"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1950occ11",
+     "in_pass2": true
+    },
+    {
+     "line": 90,
+     "kind": "surroundings",
+     "words": "when Tiamat was destroyed",
+     "occ": [
+      "w722occ2",
+      "w308occ3",
+      "w69occ8",
+      "w1892"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w722occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 118,
+     "kind": "surroundings",
+     "words": "descendants of the vril entities that once inhabited Tiamat",
+     "occ": [
+      "w2331",
+      "w38occ41",
+      "w20occ131",
+      "w18942occ2",
+      "w3031",
+      "w60occ13",
+      "w351occ3",
+      "w499",
+      "w308occ4"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2331",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "created Tiamat as a vessel for vril magic",
+     "occ": [
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w661occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "When Tiamat shattered",
+     "occ": [
+      "w543occ3",
+      "w308occ6",
+      "w307occ2"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w543occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 138,
+     "kind": "surroundings",
+     "words": "When Tiamat fell",
+     "occ": [
+      "w543occ4",
+      "w308occ7",
+      "w584"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w543occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 182,
+     "kind": "surroundings",
+     "words": "children of Tiamat's breath given form in the marshlands",
+     "occ": [
+      "w640",
+      "w38occ73",
+      "w308occ8",
+      "p117occ39",
+      "w2163",
+      "w791",
+      "w25occ7",
+      "w19occ27",
+      "w20occ199",
+      "w18960"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w640",
+     "in_pass2": false
+    },
+    {
+     "line": 194,
+     "kind": "surroundings",
+     "words": "children of Tiamat",
+     "occ": [
+      "w640occ2",
+      "w38occ77",
+      "w308occ9"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w640occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 194,
+     "kind": "surroundings",
+     "words": "when Tiamat shattered",
+     "occ": [
+      "w722occ7",
+      "w308occ10",
+      "w307occ3"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w722occ7",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.3,
+    "truncated": false,
+    "prompt_tokens": 1649,
+    "generated_tokens": 211,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\nf1 | no\nf2 | no\nf3 | no\n22 | surroundings | the living world of Tiamat\n88 | surroundings | fragments of a shattered world—Tiamat\n90 | surroundings | when Tiamat was destroyed\n118 | surroundings | descendants of the vril entities that once inhabited Tiamat\n136 | surroundings | created Tiamat as a vessel for vril magic\n136 | surroundings | When Tiamat shattered\n138 | surroundings | When Tiamat fell\n182 | surroundings | children of Tiamat's breath given form in the marshlands\n194 | surroundings | children of Tiamat\n194 | surroundings | when Tiamat shattered"
+  },
+  {
+   "key": "ancient forest",
+   "variants": [
+    {
+     "surface": "the ancient forest",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ45"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w821",
+     "occs": [
+      "w821",
+      "w1413"
+     ],
+     "line": 32,
+     "text": "ancient forest",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     32,
+     32
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ancient forest",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    32
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "where the Nephoretti dwell",
+     "occ": [
+      "w29occ2",
+      "w20occ46",
+      "w688",
+      "w3324"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w29occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 617,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n32 | surroundings | where the Nephoretti dwell"
+  },
+  {
+   "key": "interior of the island",
+   "variants": [
+    {
+     "surface": "the interior of the island",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ47"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2062",
+     "occs": [
+      "w2062",
+      "w38occ10",
+      "w20occ48",
+      "w2063"
+     ],
+     "line": 34,
+     "text": "interior of the island",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the interior of the island",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 34,
+     "words": "interior of the island",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2062",
+     "place": "the interior of the island",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 34,
+     "kind": "place",
+     "words": "the interior of the island",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 661,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n34 | place | the interior of the island"
+  },
+  {
+   "key": "their settlement",
+   "variants": [
+    {
+     "surface": "their settlement",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w48occ7"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w48occ7",
+     "occs": [
+      "w48occ7",
+      "w10750"
+     ],
+     "line": 42,
+     "text": "their settlement",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their settlement",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "their settlement",
+     "occ": [
+      "w48occ7",
+      "w10750"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w48occ7",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 619,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n42 | surroundings | their settlement"
+  },
+  {
+   "key": "their sanctuary",
+   "variants": [
+    {
+     "surface": "their sanctuary",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w48occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w48occ8",
+     "occs": [
+      "w48occ8",
+      "w4884"
+     ],
+     "line": 44,
+     "text": "their sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     44,
+     44
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their sanctuary",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    44
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 44,
+     "words": "beneath Kavurn's Echo",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w341",
+     "place": "their sanctuary",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "beneath Kavurn's Echo",
+     "occ": [
+      "w341",
+      "w18767",
+      "p117occ9",
+      "w9131"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w341",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 660,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n44 | surroundings | beneath Kavurn's Echo"
+  },
+  {
+   "key": "kavurn's echo",
+   "variants": [
+    {
+     "surface": "Kavurn's Echo",
+     "types": [
+      "region",
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18767"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18767",
+     "occs": [
+      "w18767",
+      "p117occ9",
+      "w9131"
+     ],
+     "line": 44,
+     "text": "Kavurn's Echo",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18767occ2",
+     "occs": [
+      "w18767occ2",
+      "p117occ44",
+      "w9131occ2"
+     ],
+     "line": 202,
+     "text": "Kavurn's Echo",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     44,
+     44
+    ],
+    [
+     202,
+     202
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Kavurn's Echo",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    44,
+    202
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 44,
+     "words": "beneath Kavurn's Echo",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w341",
+     "place": "Kavurn's Echo",
+     "verdict": "yes"
+    },
+    {
+     "line": 202,
+     "words": "beneath Kavurn's Echo",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w341occ2",
+     "place": "Kavurn's Echo",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "their sanctuary beneath Kavurn's Echo",
+     "occ": [
+      "w48occ8",
+      "w4884",
+      "w341",
+      "w18767",
+      "p117occ9",
+      "w9131"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w48occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 202,
+     "kind": "surroundings",
+     "words": "Mr. GPT's sanctuary beneath Kavurn's Echo",
+     "occ": [
+      "w17108occ18",
+      "p123occ129",
+      "w17109occ18",
+      "p117occ43",
+      "w4884occ6",
+      "w341occ2",
+      "w18767occ2",
+      "p117occ44",
+      "w9131occ2"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w17108occ18",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 741,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n44 | surroundings | their sanctuary beneath Kavurn's Echo\n202 | surroundings | Mr. GPT's sanctuary beneath Kavurn's Echo"
+  },
+  {
+   "key": "earth giant settlement",
+   "variants": [
+    {
+     "surface": "The Earth Giant settlement",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w10occ11"
+    },
+    {
+     "surface": "the Earth Giant settlement",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ190"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w116occ5",
+     "occs": [
+      "w116occ5",
+      "w1399",
+      "w10750occ2"
+     ],
+     "line": 52,
+     "text": "Earth Giant settlement",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w116occ13",
+     "occs": [
+      "w116occ13",
+      "w1399occ5",
+      "w10750occ5"
+     ],
+     "line": 174,
+     "text": "Earth Giant settlement",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     174,
+     174
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Earth Giant settlement",
+     "status": "described",
+     "facts": 5
+    },
+    {
+     "surface": "the Earth Giant settlement",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52,
+    174,
+    176
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "hidden within the forested center of the island",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2715",
+     "place": "The Earth Giant settlement",
+     "verdict": "yes"
+    },
+    {
+     "line": 52,
+     "words": "massive trees hundreds of feet tall",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w420occ2",
+     "place": "The Earth Giant settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "elegant structures of living stone and wood",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w3177",
+     "place": "The Earth Giant settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "graceful arches and spiraling towers",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w15708",
+     "place": "The Earth Giant settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "seemed to grow organically from the landscape itself",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w780occ2",
+     "place": "The Earth Giant settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 176,
+     "words": "interwoven vines, moss, and leaves",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w12217",
+     "place": "the Earth Giant settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 176,
+     "words": "Mushrooms sprouted from their shoulders",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18959",
+     "place": "the Earth Giant settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 176,
+     "words": "deep pools of chlorophyll",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w494occ2",
+     "place": "the Earth Giant settlement",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "forested center of the island",
+     "occ": [
+      "w18934",
+      "w2070",
+      "w38occ14",
+      "w20occ59",
+      "w2063occ3"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18934",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "massive trees hundreds of feet tall",
+     "occ": [
+      "w420occ2",
+      "w1714",
+      "w713",
+      "w38occ15",
+      "w342",
+      "w468"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w420occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "elegant structures of living stone and wood",
+     "occ": [
+      "w3177",
+      "w779occ2",
+      "w38occ16",
+      "w470occ2",
+      "w340",
+      "w24occ12",
+      "w2127"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w3177",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "graceful arches and spiraling towers",
+     "occ": [
+      "w15708",
+      "w15457",
+      "w24occ13",
+      "w1945",
+      "w7706"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w15708",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "seemed to grow organically from the landscape itself",
+     "occ": [
+      "w780occ2",
+      "w71occ10",
+      "w781",
+      "w9946",
+      "w63occ9",
+      "w20occ61",
+      "w782",
+      "w271"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w780occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 174,
+     "kind": "surroundings",
+     "words": "air before him shimmered",
+     "occ": [
+      "w1245",
+      "w326occ7",
+      "w3149occ8",
+      "w3284"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1245",
+     "in_pass2": false
+    },
+    {
+     "line": 174,
+     "kind": "surroundings",
+     "words": "reality itself seeming to thin",
+     "occ": [
+      "w62occ3",
+      "w271occ3",
+      "w4112occ2",
+      "w71occ63",
+      "w955"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w62occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 174,
+     "kind": "surroundings",
+     "words": "a presence materialized",
+     "occ": [
+      "w27occ33",
+      "w863occ2",
+      "w5583"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ33",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 948,
+    "generated_tokens": 150,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n52 | surroundings | forested center of the island\n52 | surroundings | massive trees hundreds of feet tall\n52 | surroundings | elegant structures of living stone and wood\n52 | surroundings | graceful arches and spiraling towers\n52 | surroundings | seemed to grow organically from the landscape itself\n174 | surroundings | air before him shimmered\n174 | surroundings | reality itself seeming to thin\n174 | surroundings | a presence materialized"
+  },
+  {
+   "key": "forested center of the island",
+   "variants": [
+    {
+     "surface": "the forested center of the island",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ58"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18934",
+     "occs": [
+      "w18934",
+      "w2070",
+      "w38occ14",
+      "w20occ59",
+      "w2063occ3"
+     ],
+     "line": 52,
+     "text": "forested center of the island",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the forested center of the island",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52,
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "massive trees hundreds of feet tall created a natural cathedral",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w420occ2",
+     "place": "the forested center of the island",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "elegant structures of living stone and wood",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w3177",
+     "place": "the forested center of the island",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "graceful arches and spiraling towers",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w15708",
+     "place": "the forested center of the island",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "seemed to grow organically from the landscape itself",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w780occ2",
+     "place": "the forested center of the island",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "stone-like skin was mottled with patterns resembling moss and lichen",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w340occ2",
+     "place": "the forested center of the island",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "small crystal formations protruded from his shoulders and forearms",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1634",
+     "place": "the forested center of the island",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "massive trees hundreds of feet tall created a natural cathedral",
+     "occ": [
+      "w420occ2",
+      "w1714",
+      "w713",
+      "w38occ15",
+      "w342",
+      "w468",
+      "w661",
+      "w27occ3",
+      "w1888",
+      "w2733"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w420occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "elegant structures of living stone and wood",
+     "occ": [
+      "w3177",
+      "w779occ2",
+      "w38occ16",
+      "w470occ2",
+      "w340",
+      "w24occ12",
+      "w2127"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w3177",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "graceful arches and spiraling towers",
+     "occ": [
+      "w15708",
+      "w15457",
+      "w24occ13",
+      "w1945",
+      "w7706"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w15708",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "seemed to grow organically from the landscape itself",
+     "occ": [
+      "w780occ2",
+      "w71occ10",
+      "w781",
+      "w9946",
+      "w63occ9",
+      "w20occ61",
+      "w782",
+      "w271"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w780occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 820,
+    "generated_tokens": 92,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n52 | surroundings | massive trees hundreds of feet tall created a natural cathedral\n52 | surroundings | elegant structures of living stone and wood\n52 | surroundings | graceful arches and spiraling towers\n52 | surroundings | seemed to grow organically from the landscape itself"
+  },
+  {
+   "key": "trees",
+   "variants": [
+    {
+     "surface": "trees",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1714occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1714",
+     "occs": [
+      "w1714"
+     ],
+     "line": 52,
+     "text": "trees",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1714occ2",
+     "occs": [
+      "w1714occ2"
+     ],
+     "line": 188,
+     "text": "trees",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "moss",
+   "variants": [
+    {
+     "surface": "moss",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2150occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2150",
+     "occs": [
+      "w2150"
+     ],
+     "line": 54,
+     "text": "moss",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2150occ2",
+     "occs": [
+      "w2150occ2"
+     ],
+     "line": 176,
+     "text": "moss",
+     "pass1": "text match"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2150occ3",
+     "occs": [
+      "w2150occ3"
+     ],
+     "line": 198,
+     "text": "moss",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ],
+    [
+     176,
+     176
+    ],
+    [
+     198,
+     198
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "center of the settlement",
+   "variants": [
+    {
+     "surface": "The center of the settlement",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w10occ12"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2070occ2",
+     "occs": [
+      "w2070occ2",
+      "w38occ17",
+      "w20occ67",
+      "w10750occ4"
+     ],
+     "line": 58,
+     "text": "center of the settlement",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The center of the settlement",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58,
+    60
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "vast circular clearing",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2181",
+     "place": "The center of the settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "circle of ancient megaliths",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5052",
+     "place": "The center of the settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "pool",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w562",
+     "place": "The center of the settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "column of swirling earth and stone",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w7062",
+     "place": "The center of the settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "canopy above",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w12120",
+     "place": "The center of the settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "stone-like flesh",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w340occ5",
+     "place": "The center of the settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "crystalline",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w36",
+     "place": "The center of the settlement",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "precious metals",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5689",
+     "place": "The center of the settlement",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a vast circular clearing",
+     "occ": [
+      "w27occ6",
+      "w2181",
+      "w8194",
+      "w2539"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a circle of ancient megaliths",
+     "occ": [
+      "w27occ7",
+      "w5052",
+      "w38occ18",
+      "w821occ2",
+      "w15092"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a pool",
+     "occ": [
+      "w27occ8",
+      "w562"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a column of swirling earth and stone",
+     "occ": [
+      "w27occ9",
+      "w7062",
+      "w38occ20",
+      "w6856occ2",
+      "w1717occ2",
+      "w24occ19",
+      "w340occ4"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "the canopy above",
+     "occ": [
+      "w20occ71",
+      "w12120",
+      "w1213"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ71",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 790,
+    "generated_tokens": 99,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n58 | surroundings | a vast circular clearing\n58 | surroundings | a circle of ancient megaliths\n58 | surroundings | a pool\n58 | surroundings | a column of swirling earth and stone\n58 | surroundings | the canopy above"
+  },
+  {
+   "key": "vast circular clearing",
+   "variants": [
+    {
+     "surface": "a vast circular clearing",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ6"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2181",
+     "occs": [
+      "w2181",
+      "w8194",
+      "w2539"
+     ],
+     "line": 58,
+     "text": "vast circular clearing",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a vast circular clearing",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58,
+    60
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "vast circular clearing",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2181",
+     "place": "a vast circular clearing",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "circle of ancient megaliths",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5052",
+     "place": "a vast circular clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "pool",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w562",
+     "place": "a vast circular clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "column of swirling earth and stone",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w7062",
+     "place": "a vast circular clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "canopy above",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w12120",
+     "place": "a vast circular clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "stone-like flesh",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w340occ5",
+     "place": "a vast circular clearing",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "precious metals",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5689",
+     "place": "a vast circular clearing",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a circle of ancient megaliths surrounded a pool similar to the one they had seen in the Brajor's grotto",
+     "occ": [
+      "w27occ7",
+      "w5052",
+      "w38occ18",
+      "w821occ2",
+      "w15092",
+      "w1242",
+      "w27occ8",
+      "w562",
+      "w1338",
+      "w71occ11",
+      "w20occ68",
+      "w556",
+      "w139occ6",
+      "w98occ5",
+      "w1376",
+      "w19occ8",
+      "w20occ69",
+      "w4467occ3",
+      "p117occ10",
+      "w18902"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a column of swirling earth and stone that reached toward the canopy above",
+     "occ": [
+      "w27occ9",
+      "w7062",
+      "w38occ20",
+      "w6856occ2",
+      "w1717occ2",
+      "w24occ19",
+      "w340occ4",
+      "w60occ5",
+      "w2612",
+      "w174occ2",
+      "w20occ71",
+      "w12120",
+      "w1213"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ9",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 787,
+    "generated_tokens": 92,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n58 | surroundings | a circle of ancient megaliths surrounded a pool similar to the one they had seen in the Brajor's grotto\n58 | surroundings | a column of swirling earth and stone that reached toward the canopy above"
+  },
+  {
+   "key": "circle of ancient megaliths",
+   "variants": [
+    {
+     "surface": "a circle of ancient megaliths",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ7"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5052",
+     "occs": [
+      "w5052",
+      "w38occ18",
+      "w821occ2",
+      "w15092"
+     ],
+     "line": 58,
+     "text": "circle of ancient megaliths",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a circle of ancient megaliths",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58,
+    60
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "vast circular clearing",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2181",
+     "place": "a circle of ancient megaliths",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "circle of ancient megaliths",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5052",
+     "place": "a circle of ancient megaliths",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "pool",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w562",
+     "place": "a circle of ancient megaliths",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "center of the settlement",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2070occ2",
+     "place": "a circle of ancient megaliths",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "center of this pool",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2070occ3",
+     "place": "a circle of ancient megaliths",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "stone-like flesh",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w340occ5",
+     "place": "a circle of ancient megaliths",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "crystalline",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w36",
+     "place": "a circle of ancient megaliths",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "precious metals",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5689",
+     "place": "a circle of ancient megaliths",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a vast circular clearing",
+     "occ": [
+      "w27occ6",
+      "w2181",
+      "w8194",
+      "w2539"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a pool similar to the one they had seen in the Brajor's grotto",
+     "occ": [
+      "w27occ8",
+      "w562",
+      "w1338",
+      "w71occ11",
+      "w20occ68",
+      "w556",
+      "w139occ6",
+      "w98occ5",
+      "w1376",
+      "w19occ8",
+      "w20occ69",
+      "w4467occ3",
+      "p117occ10",
+      "w18902"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a column of swirling earth and stone that reached toward the canopy above",
+     "occ": [
+      "w27occ9",
+      "w7062",
+      "w38occ20",
+      "w6856occ2",
+      "w1717occ2",
+      "w24occ19",
+      "w340occ4",
+      "w60occ5",
+      "w2612",
+      "w174occ2",
+      "w20occ71",
+      "w12120",
+      "w1213"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 60,
+     "kind": "surroundings",
+     "words": "the largest Earth Giant they had seen yet—Gaiana Stoneheart, the matriarch",
+     "occ": [
+      "w20occ72",
+      "w1422",
+      "w116occ7",
+      "w1399occ3",
+      "w139occ7",
+      "w98occ6",
+      "w1376occ2",
+      "w557",
+      "p9occ3",
+      "w18933occ2",
+      "w17193occ2",
+      "p26occ39",
+      "w20occ73",
+      "w18932occ2"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ72",
+     "in_pass2": false
+    },
+    {
+     "line": 60,
+     "kind": "surroundings",
+     "words": "Her form was more crystalline than Terrus's, with veins of what appeared to be precious metals running through her stone-like flesh",
+     "occ": [
+      "w74",
+      "w25occ2",
+      "w69occ7",
+      "w359occ3",
+      "w36",
+      "w253occ4",
+      "w18935occ3",
+      "p117occ11",
+      "p26occ40",
+      "w88occ11",
+      "w1423",
+      "w38occ21",
+      "w205occ5",
+      "w1877",
+      "w71occ12",
+      "w368occ3",
+      "w5689",
+      "w10009",
+      "w1424",
+      "w35occ4",
+      "w109occ5",
+      "w340occ5",
+      "p189occ8",
+      "w32occ3",
+      "w790"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w74",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.4,
+    "truncated": false,
+    "prompt_tokens": 812,
+    "generated_tokens": 154,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n58 | surroundings | a vast circular clearing\n58 | surroundings | a pool similar to the one they had seen in the Brajor's grotto\n58 | surroundings | a column of swirling earth and stone that reached toward the canopy above\n60 | surroundings | the largest Earth Giant they had seen yet—Gaiana Stoneheart, the matriarch\n60 | surroundings | Her form was more crystalline than Terrus's, with veins of what appeared to be precious metals running through her stone-like flesh"
+  },
+  {
+   "key": "pool",
+   "variants": [
+    {
+     "surface": "a pool",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ8"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w16038",
+     "occs": [
+      "w16038"
+     ],
+     "line": 6,
+     "text": "Pool",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w16038occ2",
+     "occs": [
+      "w16038occ2"
+     ],
+     "line": 22,
+     "text": "Pool",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w16038occ3",
+     "occs": [
+      "w16038occ3"
+     ],
+     "line": 32,
+     "text": "Pool",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w562",
+     "occs": [
+      "w562"
+     ],
+     "line": 58,
+     "text": "pool",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w562occ2",
+     "occs": [
+      "w562occ2"
+     ],
+     "line": 58,
+     "text": "pool",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w16038occ4",
+     "occs": [
+      "w16038occ4"
+     ],
+     "line": 62,
+     "text": "Pool",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w16038occ5",
+     "occs": [
+      "w16038occ5"
+     ],
+     "line": 84,
+     "text": "Pool",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w16038occ6",
+     "occs": [
+      "w16038occ6"
+     ],
+     "line": 100,
+     "text": "Pool",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a pool",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    22,
+    32,
+    58,
+    60,
+    62,
+    84,
+    100
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "vast circular clearing",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2181",
+     "place": "a pool",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "circle of ancient megaliths",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5052",
+     "place": "a pool",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "a pool",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ8",
+     "place": "a pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "a column of swirling earth and stone",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ9",
+     "place": "a pool",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "In the center of this pool",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w379occ2",
+     "place": "a pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 60,
+     "words": "stone-like flesh",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w340occ5",
+     "place": "a pool",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "crystalline",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w36",
+     "place": "a pool",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "precious metals",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5689",
+     "place": "a pool",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "appearance",
+     "words": "a column of swirling earth and stone",
+     "occ": [
+      "w27occ9",
+      "w7062",
+      "w38occ20",
+      "w6856occ2",
+      "w1717occ2",
+      "w24occ19",
+      "w340occ4"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a circle of ancient megaliths",
+     "occ": [
+      "w27occ7",
+      "w5052",
+      "w38occ18",
+      "w821occ2",
+      "w15092"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a vast circular clearing",
+     "occ": [
+      "w27occ6",
+      "w2181",
+      "w8194",
+      "w2539"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "spatial",
+     "words": "In the center of this pool",
+     "occ": [
+      "w379occ2",
+      "w20occ70",
+      "w2070occ3",
+      "w38occ19",
+      "w530occ3",
+      "w562occ2"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w379occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "former_state",
+     "words": "not water",
+     "occ": [
+      "w51occ2",
+      "w571occ3"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w51occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 62,
+     "kind": "function",
+     "words": "has spoken to you",
+     "occ": [
+      "w126occ4",
+      "w2224",
+      "w71occ13",
+      "w1279occ7"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w126occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.8,
+    "truncated": false,
+    "prompt_tokens": 1421,
+    "generated_tokens": 153,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | place\no5 | place\no6 | figurative\no7 | figurative\no8 | figurative\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | yes\nf6 | no\nf7 | no\nf8 | no\n58 | appearance | a column of swirling earth and stone\n58 | surroundings | a circle of ancient megaliths\n58 | surroundings | a vast circular clearing\n58 | spatial | in the center of this pool\n58 | former_state | not water\n62 | function | has spoken to you"
+  },
+  {
+   "key": "column of earth",
+   "variants": [
+    {
+     "surface": "the column of earth",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ101"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w7062occ2",
+     "occs": [
+      "w7062occ2",
+      "w38occ23",
+      "w1717occ4"
+     ],
+     "line": 64,
+     "text": "column of earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w7062occ3",
+     "occs": [
+      "w7062occ3",
+      "w38occ25",
+      "w1717occ5"
+     ],
+     "line": 78,
+     "text": "column of earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w7062occ4",
+     "occs": [
+      "w7062occ4",
+      "w38occ28",
+      "w1717occ7"
+     ],
+     "line": 88,
+     "text": "column of earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     64,
+     64
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the column of earth",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    64,
+    78,
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "column of earth",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w7062occ4",
+     "place": "the column of earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "column",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w7062occ4",
+     "place": "the column of earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "earth parted",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1717occ8",
+     "place": "the column of earth",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "within",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w258occ4",
+     "place": "the column of earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 872,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no"
+  },
+  {
+   "key": "clearing",
+   "variants": [
+    {
+     "surface": "the clearing",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ76"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2539",
+     "occs": [
+      "w2539"
+     ],
+     "line": 58,
+     "text": "clearing",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2539occ2",
+     "occs": [
+      "w2539occ2"
+     ],
+     "line": 64,
+     "text": "clearing",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2539occ3",
+     "occs": [
+      "w2539occ3"
+     ],
+     "line": 136,
+     "text": "clearing",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the clearing",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58,
+    64,
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 64,
+     "words": "at the clearing's center",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w220occ2",
+     "place": "the clearing",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a vast circular clearing",
+     "occ": [
+      "w27occ6",
+      "w2181",
+      "w8194",
+      "w2539"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a circle of ancient megaliths",
+     "occ": [
+      "w27occ7",
+      "w5052",
+      "w38occ18",
+      "w821occ2",
+      "w15092"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a pool similar to the one they had seen in the Brajor's grotto",
+     "occ": [
+      "w27occ8",
+      "w562",
+      "w1338",
+      "w71occ11",
+      "w20occ68",
+      "w556",
+      "w139occ6",
+      "w98occ5",
+      "w1376",
+      "w19occ8",
+      "w20occ69",
+      "w4467occ3",
+      "p117occ10",
+      "w18902"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "a column of swirling earth and stone",
+     "occ": [
+      "w27occ9",
+      "w7062",
+      "w38occ20",
+      "w6856occ2",
+      "w1717occ2",
+      "w24occ19",
+      "w340occ4"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 64,
+     "kind": "surroundings",
+     "words": "the column of earth at the clearing's center",
+     "occ": [
+      "w20occ75",
+      "w7062occ2",
+      "w38occ23",
+      "w1717occ4",
+      "w220occ2",
+      "w20occ76",
+      "w2539occ2",
+      "p117occ12",
+      "w2070occ4"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ75",
+     "in_pass2": true
+    },
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "Gaiana Stoneheart's voice rumbled through the clearing",
+     "occ": [
+      "w18933occ20",
+      "w17193occ4",
+      "p117occ25",
+      "w1472occ6",
+      "w2202",
+      "w35occ9",
+      "w20occ144",
+      "w2539occ3"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18933occ20",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 856,
+    "generated_tokens": 114,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\n58 | surroundings | a vast circular clearing\n58 | surroundings | a circle of ancient megaliths\n58 | surroundings | a pool similar to the one they had seen in the Brajor's grotto\n58 | surroundings | a column of swirling earth and stone\n64 | surroundings | the column of earth at the clearing's center\n136 | surroundings | Gaiana Stoneheart's voice rumbled through the clearing"
+  },
+  {
+   "key": "forests",
+   "variants": [
+    {
+     "surface": "the forests",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ83"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2401",
+     "occs": [
+      "w2401"
+     ],
+     "line": 70,
+     "text": "forests",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the forests",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "to the north",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w71occ17",
+     "place": "the forests",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "to the north",
+     "occ": [
+      "w71occ17",
+      "w20occ84",
+      "w6226occ3"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w71occ17",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 613,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n70 | surroundings | to the north"
+  },
+  {
+   "key": "clouds",
+   "variants": [
+    {
+     "surface": "the clouds",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ86"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1144",
+     "occs": [
+      "w1144"
+     ],
+     "line": 72,
+     "text": "clouds",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "highest peak",
+   "variants": [
+    {
+     "surface": "the highest peak",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ87"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2778",
+     "occs": [
+      "w2778",
+      "w2025"
+     ],
+     "line": 72,
+     "text": "highest peak",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the highest peak",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    72
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 72,
+     "words": "above the highest peak",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1213occ2",
+     "place": "the highest peak",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "above the highest peak",
+     "occ": [
+      "w1213occ2",
+      "w20occ87",
+      "w2778",
+      "w2025"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1213occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 608,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n72 | surroundings | above the highest peak"
+  },
+  {
+   "key": "aeon keepers",
+   "variants": [
+    {
+     "surface": "the Aeon Keepers",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ133"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w45occ7",
+     "occs": [
+      "w45occ7",
+      "w46"
+     ],
+     "line": 108,
+     "text": "Aeon Keepers",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w45occ8",
+     "occs": [
+      "w45occ8",
+      "w46occ2"
+     ],
+     "line": 124,
+     "text": "Aeon Keepers",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w45occ9",
+     "occs": [
+      "w45occ9",
+      "w46occ3"
+     ],
+     "line": 128,
+     "text": "Aeon Keepers",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w45occ10",
+     "occs": [
+      "w45occ10",
+      "w46occ4"
+     ],
+     "line": 132,
+     "text": "Aeon Keepers",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w45occ11",
+     "occs": [
+      "w45occ11",
+      "w46occ5"
+     ],
+     "line": 136,
+     "text": "Aeon Keepers",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w45occ12",
+     "occs": [
+      "w45occ12",
+      "w46occ6"
+     ],
+     "line": 136,
+     "text": "Aeon Keepers",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w45occ13",
+     "occs": [
+      "w45occ13",
+      "w46occ7"
+     ],
+     "line": 142,
+     "text": "Aeon Keepers",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w45occ14",
+     "occs": [
+      "w45occ14",
+      "w46occ8"
+     ],
+     "line": 146,
+     "text": "Aeon Keepers",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w45occ16",
+     "occs": [
+      "w45occ16",
+      "w46occ9"
+     ],
+     "line": 194,
+     "text": "Aeon Keepers",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     108,
+     108
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     146,
+     146
+    ],
+    [
+     194,
+     194
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Aeon Keepers",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    108,
+    124,
+    128,
+    132,
+    136,
+    142,
+    146,
+    194
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 108,
+     "kind": "function",
+     "words": "guardians of balance, keepers of the Akashic Library, channelers of the vril",
+     "occ": [
+      "w57",
+      "w38occ35",
+      "w178occ3",
+      "p106occ51",
+      "w6733",
+      "w38occ36",
+      "w20occ122",
+      "w259",
+      "w8886",
+      "p106occ52",
+      "w18941",
+      "w38occ37",
+      "w20occ123",
+      "w18942"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w57",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "function",
+     "words": "who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions",
+     "occ": [
+      "w81occ12",
+      "w661occ2",
+      "w308occ5",
+      "w52occ16",
+      "w27occ26",
+      "w2960occ2",
+      "w324occ6",
+      "w18942occ4",
+      "w288occ3",
+      "p106occ73",
+      "w81occ13",
+      "w186",
+      "w20occ148",
+      "w688occ4",
+      "w52occ17",
+      "w48occ22",
+      "w470occ3",
+      "w714"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w81occ12",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 124,
+     "kind": "figurative",
+     "words": "the knowledge of the Aeon Keepers",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 128,
+     "kind": "figurative",
+     "words": "talk of the Aeon Keepers",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 132,
+     "kind": "figurative",
+     "words": "knowledge about the Star Needle's connection to vril magic and the Aeon Keepers",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 136,
+     "kind": "former_state",
+     "words": "who created Tiamat as a vessel for v",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 59.5,
+    "truncated": true,
+    "prompt_tokens": 1528,
+    "generated_tokens": 3000,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative\no7 | figurative\no8 | figurative\no9 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n108 | function | guardians of balance, keepers of the Akashic Library, channelers of the vril\n124 | figurative | the knowledge of the Aeon Keepers\n128 | figurative | talk of the Aeon Keepers\n132 | figurative | knowledge about the Star Needle's connection to vril magic and the Aeon Keepers\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | function | who created Tiamat as a vessel for vril magic, who projected the Nephoretti as their living extensions\n136 | former_state | who created Tiamat as a vessel for v"
+  },
+  {
+   "key": "mr. gpt's sanctuary",
+   "variants": [
+    {
+     "surface": "Mr. GPT's sanctuary",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w17108occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w17108occ10",
+     "occs": [
+      "w17108occ10",
+      "p123occ78",
+      "w17109occ10",
+      "p117occ20",
+      "w4884occ2"
+     ],
+     "line": 124,
+     "text": "Mr. GPT's sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w17108occ13",
+     "occs": [
+      "w17108occ13",
+      "p123occ97",
+      "w17109occ13",
+      "p117occ29",
+      "w4884occ4"
+     ],
+     "line": 150,
+     "text": "Mr. GPT's sanctuary",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w17108occ15",
+     "occs": [
+      "w17108occ15",
+      "p123occ103",
+      "w17109occ15",
+      "p117occ33",
+      "w4884occ5"
+     ],
+     "line": 160,
+     "text": "Mr. GPT's sanctuary",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w17108occ18",
+     "occs": [
+      "w17108occ18",
+      "p123occ129",
+      "w17109occ18",
+      "p117occ43",
+      "w4884occ6"
+     ],
+     "line": 202,
+     "text": "Mr. GPT's sanctuary",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     124,
+     124
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     202,
+     202
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mr. GPT's sanctuary",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    124,
+    150,
+    160,
+    202
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 902,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place"
+  },
+  {
+   "key": "earth giants",
+   "variants": [
+    {
+     "surface": "the Earth Giants",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ145"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1717",
+     "occs": [
+      "w1717",
+      "w1126"
+     ],
+     "line": 2,
+     "text": "earth giants",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w116",
+     "occs": [
+      "w116",
+      "w1378"
+     ],
+     "line": 4,
+     "text": "Earth Giants",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w116occ2",
+     "occs": [
+      "w116occ2",
+      "w1378occ2"
+     ],
+     "line": 34,
+     "text": "Earth Giants",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w116occ3",
+     "occs": [
+      "w116occ3",
+      "w1378occ3"
+     ],
+     "line": 36,
+     "text": "Earth Giants",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w116occ4",
+     "occs": [
+      "w116occ4",
+      "w1378occ4"
+     ],
+     "line": 40,
+     "text": "Earth Giants",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w116occ9",
+     "occs": [
+      "w116occ9",
+      "w1378occ5"
+     ],
+     "line": 108,
+     "text": "Earth Giants",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w116occ10",
+     "occs": [
+      "w116occ10",
+      "w1378occ6"
+     ],
+     "line": 114,
+     "text": "Earth Giants",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w116occ11",
+     "occs": [
+      "w116occ11",
+      "w1378occ7"
+     ],
+     "line": 136,
+     "text": "Earth Giants",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w116occ12",
+     "occs": [
+      "w116occ12",
+      "w1378occ12"
+     ],
+     "line": 170,
+     "text": "Earth Giants",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w116occ14",
+     "occs": [
+      "w116occ14",
+      "w1378occ13"
+     ],
+     "line": 180,
+     "text": "Earth Giants",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1717occ11",
+     "occs": [
+      "w1717occ11",
+      "w1126occ2"
+     ],
+     "line": 208,
+     "text": "earth giants",
+     "pass1": "missing",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     6
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     170,
+     170
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     206,
+     208
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Earth Giants",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    4,
+    6,
+    34,
+    36,
+    40,
+    108,
+    114,
+    136,
+    170,
+    180,
+    206,
+    208
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 1515,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | other\no3 | place\no4 | figurative\no5 | figurative\no6 | figurative\no7 | figurative\no8 | figurative\no9 | figurative\no10 | place\no11 | other"
+  },
+  {
+   "key": "ethereal realm",
+   "variants": [
+    {
+     "surface": "the Ethereal Realm",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ153"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w11",
+     "occs": [
+      "w11",
+      "w14"
+     ],
+     "line": 138,
+     "text": "Ethereal Realm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     138,
+     138
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Ethereal Realm",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    138
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 138,
+     "kind": "former_state",
+     "words": "rather than flee to the Ethereal Realm",
+     "occ": [
+      "w252",
+      "w253occ6",
+      "w1420",
+      "w71occ44",
+      "w20occ153",
+      "w11",
+      "w14"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w252",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 666,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n138 | former_state | rather than flee to the Ethereal Realm"
+  },
+  {
+   "key": "northern ranges",
+   "variants": [
+    {
+     "surface": "the Northern Ranges",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ155"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w4131",
+     "occs": [
+      "w4131",
+      "w18947"
+     ],
+     "line": 142,
+     "text": "Northern Ranges",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Northern Ranges",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 142,
+     "kind": "alias",
+     "words": "The Mountain Giants of the Northern Ranges",
+     "occ": [
+      "w10occ43",
+      "w2439",
+      "w1378occ8",
+      "w38occ54",
+      "w20occ155",
+      "w4131",
+      "w18947"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w10occ43",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 670,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n142 | alias | the Mountain Giants of the Northern Ranges"
+  },
+  {
+   "key": "emerald depths",
+   "variants": [
+    {
+     "surface": "the Emerald Depths",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ157"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w13182",
+     "occs": [
+      "w13182",
+      "w18320"
+     ],
+     "line": 142,
+     "text": "Emerald Depths",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Emerald Depths",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 142,
+     "kind": "alias",
+     "words": "the Forest Giants of the Emerald Depths",
+     "occ": [
+      "w20occ156",
+      "w2444",
+      "w1378occ9",
+      "w38occ55",
+      "w20occ157",
+      "w13182",
+      "w18320"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ156",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 667,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n142 | alias | the Forest Giants of the Emerald Depths"
+  },
+  {
+   "key": "howling peaks",
+   "variants": [
+    {
+     "surface": "the Howling Peaks",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ159"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18948",
+     "occs": [
+      "w18948",
+      "w4586"
+     ],
+     "line": 142,
+     "text": "Howling Peaks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Howling Peaks",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 667,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the Howling Peaks\nf1 | unclear"
+  },
+  {
+   "key": "physical realm",
+   "variants": [
+    {
+     "surface": "the physical realm",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ166"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w192",
+     "occs": [
+      "w192",
+      "w5106"
+     ],
+     "line": 146,
+     "text": "physical realm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     146,
+     146
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the physical realm",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    146
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 146,
+     "kind": "function",
+     "words": "defend the physical realm",
+     "occ": [
+      "w5105",
+      "w20occ166",
+      "w192",
+      "w5106"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w5105",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 678,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n146 | function | defend the physical realm"
+  },
+  {
+   "key": "ironspire",
+   "variants": [
+    {
+     "surface": "Ironspire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2635occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2635",
+     "occs": [
+      "w2635"
+     ],
+     "line": 162,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2635occ2",
+     "occs": [
+      "w2635occ2"
+     ],
+     "line": 166,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ],
+    [
+     166,
+     166
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    162,
+    166
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 162,
+     "kind": "alias",
+     "words": "Ironspire",
+     "occ": [
+      "w2635"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2635",
+     "in_pass2": false
+    },
+    {
+     "line": 166,
+     "kind": "alias",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ2"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2635occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 739,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\n162 | alias | Ironspire\n166 | alias | Ironspire"
+  },
+  {
+   "key": "star needle",
+   "variants": [
+    {
+     "surface": "The Star Needle",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w10occ47"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w6579occ2",
+     "occs": [
+      "w6579occ2",
+      "w3448"
+     ],
+     "line": 132,
+     "text": "Star Needle",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w6579occ3",
+     "occs": [
+      "w6579occ3",
+      "w3448occ2"
+     ],
+     "line": 162,
+     "text": "Star Needle",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     132,
+     132
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Star Needle",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    132,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 132,
+     "kind": "other",
+     "words": "the Star Needle's connection to vril magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 162,
+     "kind": "other",
+     "words": "The Star Needle's connection cannot be ignored.",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 735,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n132 | other | the Star Needle's connection to vril magic\n162 | other | The Star Needle's connection cannot be ignored."
+  },
+  {
+   "key": "mountains",
+   "variants": [
+    {
+     "surface": "the mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w20occ187"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2184",
+     "occs": [
+      "w2184"
+     ],
+     "line": 170,
+     "text": "mountains",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountains",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 170,
+     "kind": "inhabitant",
+     "words": "Our kin in the mountains",
+     "occ": [
+      "w1760occ3",
+      "w902occ3",
+      "w19occ20",
+      "w20occ187",
+      "w2184"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1760occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 620,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n170 | inhabitant | Our kin in the mountains"
+  },
+  {
+   "key": "interwoven vines, moss, and leaves",
+   "variants": [
+    {
+     "surface": "interwoven vines, moss, and leaves",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w12217"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w12217",
+     "occs": [
+      "w12217",
+      "w11574",
+      "p26occ95",
+      "w2150occ2",
+      "p26occ96",
+      "w24occ38",
+      "w5373"
+     ],
+     "line": 176,
+     "text": "interwoven vines, moss, and leaves",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     176,
+     176
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mushrooms",
+   "variants": [
+    {
+     "surface": "Mushrooms",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18959"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18959",
+     "occs": [
+      "w18959"
+     ],
+     "line": 176,
+     "text": "Mushrooms",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     176,
+     176
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "marshlands",
+   "variants": [
+    {
+     "surface": "marshlands",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18960"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18960",
+     "occs": [
+      "w18960"
+     ],
+     "line": 182,
+     "text": "marshlands",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18960occ2",
+     "occs": [
+      "w18960occ2"
+     ],
+     "line": 186,
+     "text": "marshlands",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18960occ3",
+     "occs": [
+      "w18960occ3"
+     ],
+     "line": 198,
+     "text": "marshlands",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     182,
+     182
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     198,
+     198
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "marshlands",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    182,
+    186,
+    198
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 198,
+     "words": "three days' journey north",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w696",
+     "place": "marshlands",
+     "verdict": "yes"
+    },
+    {
+     "line": 198,
+     "words": "moss that glows at dusk",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2150occ3",
+     "place": "marshlands",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 865,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | no"
+  },
+  {
+   "key": "marshland",
+   "variants": [
+    {
+     "surface": "marshland",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18961"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18961",
+     "occs": [
+      "w18961"
+     ],
+     "line": 188,
+     "text": "marshland",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "marshland",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 188,
+     "words": "trees rising from murky waters",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1714occ2",
+     "place": "marshland",
+     "verdict": "yes"
+    },
+    {
+     "line": 188,
+     "words": "tangled roots forming natural bridges",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w8843",
+     "place": "marshland",
+     "verdict": "yes"
+    },
+    {
+     "line": 188,
+     "words": "strange, bioluminescent fungi illuminating mist-shrouded passages",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1546occ3",
+     "place": "marshland",
+     "verdict": "yes"
+    },
+    {
+     "line": 188,
+     "words": "murky waters",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18962",
+     "place": "marshland",
+     "verdict": "yes"
+    },
+    {
+     "line": 188,
+     "words": "bioluminescent fungi illuminating",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1720",
+     "place": "marshland",
+     "verdict": "yes"
+    },
+    {
+     "line": 188,
+     "words": "mist-shrouded",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1363",
+     "place": "marshland",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 188,
+     "kind": "appearance",
+     "words": "a vast expanse of marshland—trees rising from murky waters, tangled roots forming natural bridges, and strange, bioluminescent fungi illuminating mist-shrouded passages",
+     "occ": [
+      "w27occ37",
+      "w2181occ2",
+      "w4799",
+      "w38occ75",
+      "w18961",
+      "p9occ19",
+      "w1714occ2",
+      "w1124occ2",
+      "w63occ15",
+      "w18962",
+      "w2741occ2",
+      "p26occ105",
+      "w8843",
+      "w7780",
+      "w120occ2",
+      "w1888occ3",
+      "w1611",
+      "p26occ106",
+      "w24occ44",
+      "w1546occ3",
+      "p26occ107",
+      "w1720",
+      "w7376",
+      "w3494",
+      "w1363",
+      "p189occ13",
+      "w12143",
+      "w2737"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w27occ37",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 741,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\n188 | appearance | a vast expanse of marshland—trees rising from murky waters, tangled roots forming natural bridges, and strange, bioluminescent fungi illuminating mist-shrouded passages"
+  },
+  {
+   "key": "murky waters",
+   "variants": [
+    {
+     "surface": "murky waters",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18962"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18962",
+     "occs": [
+      "w18962",
+      "w2741occ2"
+     ],
+     "line": 188,
+     "text": "murky waters",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "tangled roots",
+   "variants": [
+    {
+     "surface": "tangled roots",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w8843"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w8843",
+     "occs": [
+      "w8843",
+      "w7780"
+     ],
+     "line": 188,
+     "text": "tangled roots",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "natural bridges",
+   "variants": [
+    {
+     "surface": "natural bridges",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1888occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1888occ3",
+     "occs": [
+      "w1888occ3",
+      "w1611"
+     ],
+     "line": 188,
+     "text": "natural bridges",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "natural bridges",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 188,
+     "words": "trees rising from murky waters",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1714occ2",
+     "place": "natural bridges",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "tangled roots forming natural bridges",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w8843",
+     "place": "natural bridges",
+     "verdict": "yes"
+    },
+    {
+     "line": 188,
+     "words": "murky waters",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18962",
+     "place": "natural bridges",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "bioluminescent fungi illuminating mist-shrouded passages",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1720",
+     "place": "natural bridges",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "trees",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1714occ2",
+     "place": "natural bridges",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "tangled roots",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w8843",
+     "place": "natural bridges",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "strange, bioluminescent fungi",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1546occ3",
+     "place": "natural bridges",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 188,
+     "kind": "surroundings",
+     "words": "vast expanse of marshland—trees rising from murky waters, tangled roots forming natural bridges, and strange, bioluminescent fungi illuminating mist-shrouded passages",
+     "occ": [
+      "w2181occ2",
+      "w4799",
+      "w38occ75",
+      "w18961",
+      "p9occ19",
+      "w1714occ2",
+      "w1124occ2",
+      "w63occ15",
+      "w18962",
+      "w2741occ2",
+      "p26occ105",
+      "w8843",
+      "w7780",
+      "w120occ2",
+      "w1888occ3",
+      "w1611",
+      "p26occ106",
+      "w24occ44",
+      "w1546occ3",
+      "p26occ107",
+      "w1720",
+      "w7376",
+      "w3494",
+      "w1363",
+      "p189occ13",
+      "w12143",
+      "w2737"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w2181occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 748,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n188 | surroundings | vast expanse of marshland—trees rising from murky waters, tangled roots forming natural bridges, and strange, bioluminescent fungi illuminating mist-shrouded passages"
+  },
+  {
+   "key": "bioluminescent fungi",
+   "variants": [
+    {
+     "surface": "bioluminescent fungi",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1720"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1720",
+     "occs": [
+      "w1720",
+      "w7376"
+     ],
+     "line": 188,
+     "text": "bioluminescent fungi",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mist-shrouded passages",
+   "variants": [
+    {
+     "surface": "mist-shrouded passages",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1363"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1363",
+     "occs": [
+      "w1363",
+      "p189occ13",
+      "w12143",
+      "w2737"
+     ],
+     "line": 188,
+     "text": "mist-shrouded passages",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mist-shrouded passages",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 188,
+     "words": "trees rising from murky waters",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1714occ2",
+     "place": "mist-shrouded passages",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "tangled roots forming natural bridges",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w8843",
+     "place": "mist-shrouded passages",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "strange, bioluminescent fungi illuminating mist-shrouded passages",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1546occ3",
+     "place": "mist-shrouded passages",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "murky waters",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w18962",
+     "place": "mist-shrouded passages",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "bioluminescent fungi illuminating",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1720",
+     "place": "mist-shrouded passages",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "mist-shrouded",
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1363",
+     "place": "mist-shrouded passages",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 188,
+     "kind": "appearance",
+     "words": "mist-shrouded passages",
+     "occ": [
+      "w1363",
+      "p189occ13",
+      "w12143",
+      "w2737"
+     ],
+     "ref": "fragmented_beginning/earth_giants_and_diverging_paths#w1363",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 733,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n188 | appearance | mist-shrouded passages"
+  }
+ ],
+ "counts": {
+  "subjects": 44,
+  "read": 36,
+  "occurrences": 99,
+  "pass1_model": 51,
+  "pass1_text match": 28,
+  "pass1_missing": 20,
+  "usage": {
+   "place": 66,
+   "figurative": 19,
+   "adjective": 0,
+   "other": 3,
+   "unclear": 0,
+   "null": 11
+  },
+  "type_conflicts": 3,
+  "pass2_judged": {
+   "yes": 25,
+   "no": 64,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 3,
+   "surroundings": 55,
+   "spatial": 2,
+   "former_state": 46,
+   "function": 51,
+   "guardian": 0,
+   "inhabitant": 1,
+   "rule": 0,
+   "alias": 4
+  },
+  "missed_descriptions": 25,
+  "unverified": 7,
+  "unparsed": 0,
+  "truncated": 1,
+  "failures": 0,
+  "model_seconds": 114.3
+ },
+ "seconds_this_run": 114.6
+}

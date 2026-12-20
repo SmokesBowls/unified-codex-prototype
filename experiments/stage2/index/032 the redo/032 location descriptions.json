@@ -1,0 +1,6322 @@
+{
+ "chapter": "the_ragnarok/the_redo",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "the_ragnarok/the_redo#w6307",
+   "surface": "Sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    4
+   ],
+   "context_lines": [
+    4,
+    6
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 4,
+     "aspect": "light_atmosphere",
+     "words": "A fractured, bruised purple sky",
+     "occ": [
+      "w233",
+      "w2541",
+      "p26occ2",
+      "w10885",
+      "w1617",
+      "w445"
+     ],
+     "ref": "the_ragnarok/the_redo#w233"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 4,
+     "aspect": "new place",
+     "words": "the mountainside",
+     "occ": [
+      "w20occ5",
+      "w5814"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 641,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w445",
+   "surface": "sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    4,
+    22
+   ],
+   "context_lines": [
+    4,
+    6,
+    20,
+    22,
+    24
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 4,
+     "aspect": "appearance",
+     "words": "fractured, bruised purple sky",
+     "occ": [
+      "w2541",
+      "p26occ2",
+      "w10885",
+      "w1617",
+      "w445"
+     ],
+     "ref": "the_ragnarok/the_redo#w2541"
+    },
+    {
+     "line": 22,
+     "aspect": "appearance",
+     "words": "bruised sky",
+     "occ": [
+      "w10885occ2",
+      "w445occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w10885occ2"
+    },
+    {
+     "line": 22,
+     "aspect": "spatial",
+     "words": "high overhead",
+     "occ": [
+      "w2758",
+      "w6038"
+     ],
+     "ref": "the_ragnarok/the_redo#w2758"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1179,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w5814",
+   "surface": "mountainside",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    4
+   ],
+   "context_lines": [
+    4,
+    6
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 4,
+     "aspect": "new place",
+     "words": "the mountainside",
+     "occ": [
+      "w20occ5",
+      "w5814"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 642,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10662",
+   "surface": "canyon",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10,
+    20
+   ],
+   "context_lines": [
+    8,
+    10,
+    12,
+    18,
+    20,
+    22
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "scree",
+     "occ": [
+      "w4483"
+     ],
+     "ref": "the_ragnarok/the_redo#w4483"
+    },
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "twisted metal gleaming dully",
+     "occ": [
+      "w4034",
+      "w6899occ2",
+      "w7564",
+      "w10910"
+     ],
+     "ref": "the_ragnarok/the_redo#w4034"
+    },
+    {
+     "line": 10,
+     "aspect": "structure",
+     "words": "a slender spire of obsidian stone",
+     "occ": [
+      "w27occ7",
+      "w6904",
+      "w4655",
+      "w38occ3",
+      "w4603",
+      "w340"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ7"
+    },
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "Smooth, impossibly dark",
+     "occ": [
+      "w10666",
+      "p26occ25",
+      "w3578",
+      "w1698"
+     ],
+     "ref": "the_ragnarok/the_redo#w10666"
+    },
+    {
+     "line": 10,
+     "aspect": "spatial",
+     "words": "jutting from the scree",
+     "occ": [
+      "w10911",
+      "w63occ4",
+      "w20occ12",
+      "w4483"
+     ],
+     "ref": "the_ragnarok/the_redo#w10911"
+    },
+    {
+     "line": 10,
+     "aspect": "spatial",
+     "words": "below him",
+     "occ": [
+      "w416",
+      "w3149occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w416"
+    },
+    {
+     "line": 20,
+     "aspect": "spatial",
+     "words": "deepest gouge in the canyon floor",
+     "occ": [
+      "w301",
+      "w10943",
+      "w19occ7",
+      "w20occ30",
+      "w10662occ3",
+      "w3710"
+     ],
+     "ref": "the_ragnarok/the_redo#w301"
+    },
+    {
+     "line": 20,
+     "aspect": "appearance",
+     "words": "The air above it shimmered",
+     "occ": [
+      "w10occ12",
+      "w1245",
+      "w1213",
+      "w281occ5",
+      "w3284"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ12"
+    },
+    {
+     "line": 20,
+     "aspect": "light_atmosphere",
+     "words": "warping light into impossible geometries",
+     "occ": [
+      "w10945",
+      "w1136occ2",
+      "w65occ2",
+      "w802",
+      "w989"
+     ],
+     "ref": "the_ragnarok/the_redo#w10945"
+    },
+    {
+     "line": 22,
+     "aspect": "light_atmosphere",
+     "words": "bruised sky",
+     "occ": [
+      "w10885occ2",
+      "w445occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w10885occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 1092,
+    "generated_tokens": 118,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ56",
+   "surface": "the scree",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    26,
+    54
+   ],
+   "context_lines": [
+    24,
+    26,
+    28,
+    52,
+    54,
+    56
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 26,
+     "aspect": "terrain",
+     "words": "scree",
+     "occ": [
+      "w4483occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w4483occ2"
+    },
+    {
+     "line": 54,
+     "aspect": "terrain",
+     "words": "scree",
+     "occ": [
+      "w4483occ5"
+     ],
+     "ref": "the_ragnarok/the_redo#w4483occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1366,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10occ8",
+   "surface": "The Star Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "canyon gouged by the airship’s carcass",
+     "occ": [
+      "w10662",
+      "w10908",
+      "w618occ2",
+      "w20occ10",
+      "w10889occ2",
+      "p4552occ4",
+      "w10909"
+     ],
+     "ref": "the_ragnarok/the_redo#w10662"
+    },
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "scree",
+     "occ": [
+      "w4483"
+     ],
+     "ref": "the_ragnarok/the_redo#w4483"
+    },
+    {
+     "line": 10,
+     "aspect": "structure",
+     "words": "twisted metal",
+     "occ": [
+      "w4034",
+      "w6899occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w4034"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "strange light",
+     "occ": [
+      "w1546",
+      "w1136"
+     ],
+     "ref": "the_ragnarok/the_redo#w1546"
+    },
+    {
+     "line": 10,
+     "aspect": "structure",
+     "words": "slender spire",
+     "occ": [
+      "w6904",
+      "w4655"
+     ],
+     "ref": "the_ragnarok/the_redo#w6904"
+    },
+    {
+     "line": 10,
+     "aspect": "material",
+     "words": "obsidian stone",
+     "occ": [
+      "w4603",
+      "w340"
+     ],
+     "ref": "the_ragnarok/the_redo#w4603"
+    },
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "Smooth, impossibly dark",
+     "occ": [
+      "w10666",
+      "p26occ25",
+      "w3578",
+      "w1698"
+     ],
+     "ref": "the_ragnarok/the_redo#w10666"
+    },
+    {
+     "line": 10,
+     "aspect": "spatial",
+     "words": "jutting from the scree",
+     "occ": [
+      "w10911",
+      "w63occ4",
+      "w20occ12",
+      "w4483"
+     ],
+     "ref": "the_ragnarok/the_redo#w10911"
+    },
+    {
+     "line": 12,
+     "aspect": "material",
+     "words": "cold, glassy surface",
+     "occ": [
+      "w2268",
+      "p26occ28",
+      "w10918",
+      "w398"
+     ],
+     "ref": "the_ragnarok/the_redo#w2268"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "Light bent unnaturally around the spire",
+     "occ": [
+      "w6849",
+      "w1321",
+      "w2908",
+      "w267",
+      "w20occ15",
+      "w4655occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w6849"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 10,
+     "aspect": "new place",
+     "words": "The Star Needle",
+     "occ": [
+      "w10occ8",
+      "w6579",
+      "w3448"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ8"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 666,
+    "generated_tokens": 122,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w3448occ2",
+   "surface": "Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    12
+   ],
+   "context_lines": [
+    10,
+    12,
+    14
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "twisted metal gleaming dully",
+     "occ": [
+      "w4034",
+      "w6899occ2",
+      "w7564",
+      "w10910"
+     ],
+     "ref": "the_ragnarok/the_redo#w4034"
+    },
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "slender spire of obsidian stone",
+     "occ": [
+      "w6904",
+      "w4655",
+      "w38occ3",
+      "w4603",
+      "w340"
+     ],
+     "ref": "the_ragnarok/the_redo#w6904"
+    },
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "Smooth, impossibly dark",
+     "occ": [
+      "w10666",
+      "p26occ25",
+      "w3578",
+      "w1698"
+     ],
+     "ref": "the_ragnarok/the_redo#w10666"
+    },
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "scree",
+     "occ": [
+      "w4483"
+     ],
+     "ref": "the_ragnarok/the_redo#w4483"
+    },
+    {
+     "line": 10,
+     "aspect": "spatial",
+     "words": "jutting from the scree",
+     "occ": [
+      "w10911",
+      "w63occ4",
+      "w20occ12",
+      "w4483"
+     ],
+     "ref": "the_ragnarok/the_redo#w10911"
+    },
+    {
+     "line": 10,
+     "aspect": "spatial",
+     "words": "below him – a canyon",
+     "occ": [
+      "w416",
+      "w3149occ3",
+      "p6277occ3",
+      "w27occ5",
+      "w10662"
+     ],
+     "ref": "the_ragnarok/the_redo#w416"
+    },
+    {
+     "line": 12,
+     "aspect": "material",
+     "words": "cold, glassy surface",
+     "occ": [
+      "w2268",
+      "p26occ28",
+      "w10918",
+      "w398"
+     ],
+     "ref": "the_ragnarok/the_redo#w2268"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "Light bent unnaturally around the spire",
+     "occ": [
+      "w6849",
+      "w1321",
+      "w2908",
+      "w267",
+      "w20occ15",
+      "w4655occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w6849"
+    },
+    {
+     "line": 12,
+     "aspect": "spatial",
+     "words": "beside the Needle",
+     "occ": [
+      "w2217",
+      "w20occ16",
+      "w3448occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w2217"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 687,
+    "generated_tokens": 104,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ178",
+   "surface": "the Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    58
+   ],
+   "context_lines": [
+    56,
+    58,
+    60
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 58,
+     "aspect": "structure",
+     "words": "hitting solid stone",
+     "occ": [
+      "w4921occ3",
+      "w4777occ5",
+      "w340occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w4921occ3"
+    },
+    {
+     "line": 60,
+     "aspect": "spatial",
+     "words": "jagged peaks clawed at the sky",
+     "occ": [
+      "w11110",
+      "w2577",
+      "w7172",
+      "w220occ6",
+      "w20occ189",
+      "w445occ5"
+     ],
+     "ref": "the_ragnarok/the_redo#w11110"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 58,
+     "aspect": "spatial",
+     "words": "within himself—his own position, amplified by the Needle"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 901,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w1508",
+   "surface": "desert",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    16
+   ],
+   "context_lines": [
+    14,
+    16,
+    18
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "a desert storm",
+     "occ": [
+      "w27occ12",
+      "w1508",
+      "w4716"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ12"
+    },
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "a frozen citadel",
+     "occ": [
+      "w27occ13",
+      "w1921",
+      "w10931"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ13"
+    },
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "the void itself",
+     "occ": [
+      "w20occ21",
+      "w1123",
+      "w271"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ21"
+    },
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ22",
+      "w3448occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ22"
+    },
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "the wreckage-strewn canyon",
+     "occ": [
+      "w20occ23",
+      "w2529occ2",
+      "p189occ4",
+      "w10932",
+      "w10662occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ23"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 673,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10931",
+   "surface": "citadel",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    16
+   ],
+   "context_lines": [
+    14,
+    16,
+    18
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "a desert storm",
+     "occ": [
+      "w27occ12",
+      "w1508",
+      "w4716"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ12"
+    },
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "a frozen citadel",
+     "occ": [
+      "w27occ13",
+      "w1921",
+      "w10931"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ13"
+    },
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "the void itself",
+     "occ": [
+      "w20occ21",
+      "w1123",
+      "w271"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ21"
+    },
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ22",
+      "w3448occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ22"
+    },
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "the wreckage-strewn canyon",
+     "occ": [
+      "w20occ23",
+      "w2529occ2",
+      "p189occ4",
+      "w10932",
+      "w10662occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ23"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 674,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ21",
+   "surface": "the void",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    16
+   ],
+   "context_lines": [
+    14,
+    16,
+    18
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "a desert storm",
+     "occ": [
+      "w27occ12",
+      "w1508",
+      "w4716"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ12"
+    },
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "a frozen citadel",
+     "occ": [
+      "w27occ13",
+      "w1921",
+      "w10931"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ13"
+    },
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "the void itself",
+     "occ": [
+      "w20occ21",
+      "w1123",
+      "w271"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ21"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 674,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ46",
+   "surface": "the wreckage",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    24,
+    38
+   ],
+   "context_lines": [
+    22,
+    24,
+    26,
+    36,
+    38,
+    40
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 24,
+     "aspect": "surroundings",
+     "words": "the shimmering vortex near the wreckage",
+     "occ": [
+      "w20occ45",
+      "w4844",
+      "w1942occ3",
+      "w1226occ3",
+      "w20occ46",
+      "w2529occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ45"
+    },
+    {
+     "line": 24,
+     "aspect": "surroundings",
+     "words": "the wreckage",
+     "occ": [
+      "w20occ46",
+      "w2529occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ46"
+    },
+    {
+     "line": 38,
+     "aspect": "surroundings",
+     "words": "The shimmering vortex near the wreckage",
+     "occ": [
+      "w10occ39",
+      "w4844occ4",
+      "w1942occ9",
+      "w1226occ4",
+      "w20occ114",
+      "w2529occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ39"
+    },
+    {
+     "line": 38,
+     "aspect": "surroundings",
+     "words": "the wreckage",
+     "occ": [
+      "w20occ114",
+      "w2529occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ114"
+    },
+    {
+     "line": 38,
+     "aspect": "terrain",
+     "words": "undisturbed canyon floor",
+     "occ": [
+      "w9099",
+      "w10662occ5",
+      "w3710occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w9099"
+    },
+    {
+     "line": 38,
+     "aspect": "spatial",
+     "words": "before the Star Needle",
+     "occ": [
+      "w326occ10",
+      "w20occ113",
+      "w6579occ3",
+      "w3448occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w326occ10"
+    },
+    {
+     "line": 38,
+     "aspect": "surroundings",
+     "words": "the Star Needle",
+     "occ": [
+      "w20occ107",
+      "w6579occ2",
+      "w3448occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ107"
+    },
+    {
+     "line": 38,
+     "aspect": "terrain",
+     "words": "scree beneath his boots",
+     "occ": [
+      "w4483occ3",
+      "w341occ3",
+      "w136occ41",
+      "w11037"
+     ],
+     "ref": "the_ragnarok/the_redo#w4483occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 1536,
+    "generated_tokens": 83,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10occ68",
+   "surface": "The Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    60
+   ],
+   "context_lines": [
+    58,
+    60,
+    62
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 62,
+     "aspect": "terrain",
+     "words": "loose scree",
+     "occ": [
+      "w1416occ8",
+      "w4483occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w1416occ8"
+    },
+    {
+     "line": 62,
+     "aspect": "structure",
+     "words": "sheer rock face",
+     "occ": [
+      "w1322",
+      "w632occ4",
+      "w625occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w1322"
+    },
+    {
+     "line": 62,
+     "aspect": "light_atmosphere",
+     "words": "shimmering",
+     "occ": [
+      "w4844occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844occ6"
+    },
+    {
+     "line": 62,
+     "aspect": "spatial",
+     "words": "A temporal slipstream",
+     "occ": [
+      "w233occ15",
+      "w133occ13",
+      "w11115"
+     ],
+     "ref": "the_ragnarok/the_redo#w233occ15"
+    },
+    {
+     "line": 62,
+     "aspect": "material",
+     "words": "thick, vibrating jelly",
+     "occ": [
+      "w6862occ2",
+      "p26occ207",
+      "w4961occ2",
+      "w11121"
+     ],
+     "ref": "the_ragnarok/the_redo#w6862occ2"
+    },
+    {
+     "line": 62,
+     "aspect": "light_atmosphere",
+     "words": "shimmering chroniton weave",
+     "occ": [
+      "w4844occ6",
+      "w10964occ13",
+      "w10991occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844occ6"
+    },
+    {
+     "line": 62,
+     "aspect": "shape_size",
+     "words": "thin, frayed threads",
+     "occ": [
+      "w955occ2",
+      "p26occ209",
+      "w6736",
+      "w5093occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w955occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 62,
+     "aspect": "structure",
+     "words": "a fold in the rock itself"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 60,
+     "aspect": "new place",
+     "words": "The Queen's hunters",
+     "occ": [
+      "w10occ69",
+      "w2978occ3",
+      "p117occ25",
+      "w4976"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ69"
+    },
+    {
+     "line": 60,
+     "aspect": "new place",
+     "words": "the canyon wall",
+     "occ": [
+      "w20occ190",
+      "w10662occ9",
+      "w1709occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ190"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 1034,
+    "generated_tokens": 108,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w1942",
+   "surface": "vortex",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    20
+   ],
+   "context_lines": [
+    18,
+    20,
+    22
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 20,
+     "aspect": "light_atmosphere",
+     "words": "The air above it shimmered, warping light into impossible geometries",
+     "occ": [
+      "w10occ12",
+      "w1245",
+      "w1213",
+      "w281occ5",
+      "w3284",
+      "p26occ50",
+      "w10945",
+      "w1136occ2",
+      "w65occ2",
+      "w802",
+      "w989"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ12"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 20,
+     "aspect": "new place",
+     "words": "the canyon floor",
+     "occ": [
+      "w20occ30",
+      "w10662occ3",
+      "w3710"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ30"
+    },
+    {
+     "line": 20,
+     "aspect": "new place",
+     "words": "the airship",
+     "occ": [
+      "w20occ32",
+      "w10889occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ32"
+    },
+    {
+     "line": 20,
+     "aspect": "new place",
+     "words": "the vortex",
+     "occ": [
+      "w20occ34",
+      "w1942occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ34"
+    },
+    {
+     "line": 20,
+     "aspect": "new place",
+     "words": "the eye of your own storm",
+     "occ": [
+      "w20occ35",
+      "w2211",
+      "w38occ9",
+      "w3890occ3",
+      "w928",
+      "w4716occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ35"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 779,
+    "generated_tokens": 65,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ108",
+   "surface": "the canyon",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    38
+   ],
+   "context_lines": [
+    36,
+    38,
+    40
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 38,
+     "aspect": "appearance",
+     "words": "cold obsidian spire",
+     "occ": [
+      "w2268occ4",
+      "w4603occ2",
+      "w4655occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w2268occ4"
+    },
+    {
+     "line": 38,
+     "aspect": "spatial",
+     "words": "before the Star Needle",
+     "occ": [
+      "w326occ10",
+      "w20occ113",
+      "w6579occ3",
+      "w3448occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w326occ10"
+    },
+    {
+     "line": 38,
+     "aspect": "terrain",
+     "words": "undisturbed canyon floor",
+     "occ": [
+      "w9099",
+      "w10662occ5",
+      "w3710occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w9099"
+    },
+    {
+     "line": 38,
+     "aspect": "terrain",
+     "words": "scree beneath his boots",
+     "occ": [
+      "w4483occ3",
+      "w341occ3",
+      "w136occ41",
+      "w11037"
+     ],
+     "ref": "the_ragnarok/the_redo#w4483occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 1028,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ101",
+   "surface": "the vortex",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    36
+   ],
+   "context_lines": [
+    34,
+    36,
+    38
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 36,
+     "aspect": "light_atmosphere",
+     "words": "reality fraying at the edges of his perception",
+     "occ": [
+      "w62",
+      "w10995occ3",
+      "w220occ5",
+      "w20occ99",
+      "w203",
+      "w38occ28",
+      "w136occ34",
+      "w3112"
+     ],
+     "ref": "the_ragnarok/the_redo#w62"
+    },
+    {
+     "line": 36,
+     "aspect": "structure",
+     "words": "The vortex",
+     "occ": [
+      "w10occ34",
+      "w1942occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ34"
+    },
+    {
+     "line": 36,
+     "aspect": "light_atmosphere",
+     "words": "the vortex destabilizing",
+     "occ": [
+      "w20occ101",
+      "w1942occ7",
+      "w4141"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ101"
+    },
+    {
+     "line": 38,
+     "aspect": "spatial",
+     "words": "near the wreckage",
+     "occ": [
+      "w1226occ4",
+      "w20occ114",
+      "w2529occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w1226occ4"
+    },
+    {
+     "line": 38,
+     "aspect": "light_atmosphere",
+     "words": "The shimmering vortex",
+     "occ": [
+      "w10occ39",
+      "w4844occ4",
+      "w1942occ9"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ39"
+    },
+    {
+     "line": 38,
+     "aspect": "structure",
+     "words": "The vortex",
+     "occ": [
+      "w10occ35",
+      "w1942occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ35"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 1092,
+    "generated_tokens": 69,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ45",
+   "surface": "the shimmering vortex",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    24
+   ],
+   "context_lines": [
+    22,
+    24,
+    26
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 24,
+     "aspect": "structure",
+     "words": "the shimmering vortex",
+     "occ": [
+      "w20occ45",
+      "w4844",
+      "w1942occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ45"
+    },
+    {
+     "line": 24,
+     "aspect": "light_atmosphere",
+     "words": "shimmering",
+     "occ": [
+      "w4844"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844"
+    },
+    {
+     "line": 26,
+     "aspect": "light_atmosphere",
+     "words": "shimmering distortion",
+     "occ": [
+      "w4844occ2",
+      "w2143occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844occ2"
+    },
+    {
+     "line": 26,
+     "aspect": "spatial",
+     "words": "Within its heart",
+     "occ": [
+      "w1543",
+      "w265occ3",
+      "w1922"
+     ],
+     "ref": "the_ragnarok/the_redo#w1543"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 26,
+     "aspect": "spatial",
+     "words": "near the wreckage"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 862,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ92",
+   "surface": "the Harbinger",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    36
+   ],
+   "context_lines": [
+    34,
+    36,
+    38
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 36,
+     "aspect": "new place",
+     "words": "Varik",
+     "occ": [
+      "w10983occ13"
+     ],
+     "ref": "the_ragnarok/the_redo#w10983occ13"
+    },
+    {
+     "line": 36,
+     "aspect": "new place",
+     "words": "Captain Elara",
+     "occ": [
+      "w11015",
+      "w11016"
+     ],
+     "ref": "the_ragnarok/the_redo#w11015"
+    },
+    {
+     "line": 38,
+     "aspect": "new place",
+     "words": "the Star Needle",
+     "occ": [
+      "w20occ107",
+      "w6579occ2",
+      "w3448occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ107"
+    },
+    {
+     "line": 38,
+     "aspect": "new place",
+     "words": "the canyon",
+     "occ": [
+      "w20occ108",
+      "w10662occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ108"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 1094,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ59",
+   "surface": "the third compound",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    28
+   ],
+   "context_lines": [
+    26,
+    28,
+    30
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 28,
+     "aspect": "terrain",
+     "words": "loose rock",
+     "occ": [
+      "w1416",
+      "w632"
+     ],
+     "ref": "the_ragnarok/the_redo#w1416"
+    },
+    {
+     "line": 28,
+     "aspect": "structure",
+     "words": "stonecrete walls",
+     "occ": [
+      "w10975",
+      "w1114"
+     ],
+     "ref": "the_ragnarok/the_redo#w10975"
+    },
+    {
+     "line": 28,
+     "aspect": "light_atmosphere",
+     "words": "bruised sky",
+     "occ": [
+      "w10885occ3",
+      "w445occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w10885occ3"
+    },
+    {
+     "line": 28,
+     "aspect": "light_atmosphere",
+     "words": "annihilating light",
+     "occ": [
+      "w10977",
+      "w1136occ5"
+     ],
+     "ref": "the_ragnarok/the_redo#w10977"
+    },
+    {
+     "line": 28,
+     "aspect": "surroundings",
+     "words": "chaos",
+     "occ": [
+      "w67"
+     ],
+     "ref": "the_ragnarok/the_redo#w67"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 896,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10occ25",
+   "surface": "The rubble",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    32
+   ],
+   "context_lines": [
+    30,
+    32,
+    34
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 32,
+     "aspect": "material",
+     "words": "loose chunk of duracrete",
+     "occ": [
+      "w1416occ2",
+      "w11000",
+      "w38occ21",
+      "w11001"
+     ],
+     "ref": "the_ragnarok/the_redo#w1416occ2"
+    },
+    {
+     "line": 32,
+     "aspect": "terrain",
+     "words": "unstable rubble",
+     "occ": [
+      "w4425",
+      "w2514"
+     ],
+     "ref": "the_ragnarok/the_redo#w4425"
+    },
+    {
+     "line": 32,
+     "aspect": "surroundings",
+     "words": "the wall behind him",
+     "occ": [
+      "w20occ81",
+      "w1709",
+      "w2506",
+      "w3149occ11"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ81"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 973,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ88",
+   "surface": "the beam",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    34
+   ],
+   "context_lines": [
+    32,
+    34,
+    36
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 34,
+     "aspect": "structure",
+     "words": "A collapsing support beam",
+     "occ": [
+      "w233occ10",
+      "w64occ2",
+      "w2349",
+      "w10457occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w233occ10"
+    },
+    {
+     "line": 34,
+     "aspect": "shape_size",
+     "words": "a stress fracture propagating through the beam",
+     "occ": [
+      "w27occ37",
+      "w1023occ2",
+      "w4355occ4",
+      "w6379",
+      "w35occ5",
+      "w20occ88",
+      "w10457occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ37"
+    },
+    {
+     "line": 34,
+     "aspect": "shape_size",
+     "words": "collapsing half a second slower",
+     "occ": [
+      "w64occ3",
+      "w1208",
+      "w27occ38",
+      "w1449",
+      "w8748"
+     ],
+     "ref": "the_ragnarok/the_redo#w64occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 34,
+     "aspect": "sound",
+     "words": "The beam groaned",
+     "occ": [
+      "w10occ30",
+      "w10457occ5",
+      "w5219occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ30"
+    }
+   ],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 1057,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10occ30",
+   "surface": "The beam",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    34
+   ],
+   "context_lines": [
+    32,
+    34,
+    36
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 34,
+     "aspect": "structure",
+     "words": "A collapsing support beam",
+     "occ": [
+      "w233occ10",
+      "w64occ2",
+      "w2349",
+      "w10457occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w233occ10"
+    },
+    {
+     "line": 34,
+     "aspect": "shape_size",
+     "words": "half a second slower",
+     "occ": [
+      "w1208",
+      "w27occ38",
+      "w1449",
+      "w8748"
+     ],
+     "ref": "the_ragnarok/the_redo#w1208"
+    },
+    {
+     "line": 34,
+     "aspect": "surroundings",
+     "words": "overhead",
+     "occ": [
+      "w6038occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w6038occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1057,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10occ34",
+   "surface": "The vortex",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    36
+   ],
+   "context_lines": [
+    34,
+    36,
+    38
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 36,
+     "aspect": "light_atmosphere",
+     "words": "reality fraying at the edges of his perception",
+     "occ": [
+      "w62",
+      "w10995occ3",
+      "w220occ5",
+      "w20occ99",
+      "w203",
+      "w38occ28",
+      "w136occ34",
+      "w3112"
+     ],
+     "ref": "the_ragnarok/the_redo#w62"
+    },
+    {
+     "line": 38,
+     "aspect": "light_atmosphere",
+     "words": "chroniton weave tightening",
+     "occ": [
+      "w10964occ3",
+      "w10991occ2",
+      "w10131"
+     ],
+     "ref": "the_ragnarok/the_redo#w10964occ3"
+    },
+    {
+     "line": 38,
+     "aspect": "light_atmosphere",
+     "words": "snapping threads whipping dangerously",
+     "occ": [
+      "w10948occ3",
+      "w5093occ2",
+      "w11028",
+      "w7651"
+     ],
+     "ref": "the_ragnarok/the_redo#w10948occ3"
+    },
+    {
+     "line": 38,
+     "aspect": "light_atmosphere",
+     "words": "temporal sinkhole",
+     "occ": [
+      "w133occ4",
+      "w11029"
+     ],
+     "ref": "the_ragnarok/the_redo#w133occ4"
+    },
+    {
+     "line": 38,
+     "aspect": "light_atmosphere",
+     "words": "ghostly presence",
+     "occ": [
+      "w11006occ2",
+      "w863"
+     ],
+     "ref": "the_ragnarok/the_redo#w11006occ2"
+    },
+    {
+     "line": 38,
+     "aspect": "light_atmosphere",
+     "words": "chroniton storm",
+     "occ": [
+      "w10964occ4",
+      "w4716occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w10964occ4"
+    },
+    {
+     "line": 38,
+     "aspect": "light_atmosphere",
+     "words": "harsh rasp",
+     "occ": [
+      "w6145occ2",
+      "w11034"
+     ],
+     "ref": "the_ragnarok/the_redo#w6145occ2"
+    },
+    {
+     "line": 38,
+     "aspect": "light_atmosphere",
+     "words": "gritty crunch",
+     "occ": [
+      "w11035",
+      "w11036"
+     ],
+     "ref": "the_ragnarok/the_redo#w11035"
+    },
+    {
+     "line": 38,
+     "aspect": "light_atmosphere",
+     "words": "undisturbed canyon floor",
+     "occ": [
+      "w9099",
+      "w10662occ5",
+      "w3710occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w9099"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 36,
+     "aspect": "light_atmosphere",
+     "words": "chroniton storm"
+    },
+    {
+     "line": 36,
+     "aspect": "light_atmosphere",
+     "words": "shimmering vortex"
+    },
+    {
+     "line": 36,
+     "aspect": "light_atmosphere",
+     "words": "collapsing"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.7,
+    "truncated": false,
+    "prompt_tokens": 1092,
+    "generated_tokens": 150,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ107",
+   "surface": "the Star Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    38,
+    52
+   ],
+   "context_lines": [
+    36,
+    38,
+    40,
+    50,
+    52,
+    54
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 38,
+     "aspect": "appearance",
+     "words": "cold obsidian spire",
+     "occ": [
+      "w2268occ4",
+      "w4603occ2",
+      "w4655occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w2268occ4"
+    },
+    {
+     "line": 38,
+     "aspect": "spatial",
+     "words": "before the Star Needle",
+     "occ": [
+      "w326occ10",
+      "w20occ113",
+      "w6579occ3",
+      "w3448occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w326occ10"
+    },
+    {
+     "line": 38,
+     "aspect": "surroundings",
+     "words": "canyon",
+     "occ": [
+      "w10662occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w10662occ4"
+    },
+    {
+     "line": 52,
+     "aspect": "spatial",
+     "words": "canyon rim above them",
+     "occ": [
+      "w10662occ7",
+      "w11067",
+      "w1213occ2",
+      "w147occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w10662occ7"
+    },
+    {
+     "line": 52,
+     "aspect": "surroundings",
+     "words": "bruised sky",
+     "occ": [
+      "w10885occ4",
+      "w445occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w10885occ4"
+    },
+    {
+     "line": 52,
+     "aspect": "appearance",
+     "words": "Star Needle",
+     "occ": [
+      "w6579occ5",
+      "w3448occ13"
+     ],
+     "ref": "the_ragnarok/the_redo#w6579occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 1531,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ121",
+   "surface": "the wreckage-strewn canyon",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    42
+   ],
+   "context_lines": [
+    40,
+    42,
+    44
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 42,
+     "aspect": "terrain",
+     "words": "the wreckage-strewn canyon",
+     "occ": [
+      "w20occ121",
+      "w2529occ5",
+      "p189occ8",
+      "w10932occ2",
+      "w10662occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ121"
+    },
+    {
+     "line": 44,
+     "aspect": "light_atmosphere",
+     "words": "shimmering threads fraying",
+     "occ": [
+      "w4844occ5",
+      "w5093occ3",
+      "w10995occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 42,
+     "aspect": "new place",
+     "words": "the silent Star Needle",
+     "occ": [
+      "w20occ117",
+      "w2944",
+      "w6579occ4",
+      "w3448occ9"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ117"
+    },
+    {
+     "line": 42,
+     "aspect": "new place",
+     "words": "the vortex",
+     "occ": [
+      "w20occ119",
+      "w1942occ10"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ119"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 752,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ129",
+   "surface": "the collapsed vortex site",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    44
+   ],
+   "context_lines": [
+    42,
+    44,
+    46
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 44,
+     "aspect": "appearance",
+     "words": "shimmering threads fraying",
+     "occ": [
+      "w4844occ5",
+      "w5093occ3",
+      "w10995occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844occ5"
+    },
+    {
+     "line": 44,
+     "aspect": "light_atmosphere",
+     "words": "vibrating with dangerous harmonics",
+     "occ": [
+      "w4961",
+      "w88occ13",
+      "w910",
+      "w998"
+     ],
+     "ref": "the_ragnarok/the_redo#w4961"
+    },
+    {
+     "line": 46,
+     "aspect": "spatial",
+     "words": "radiating from the Needle",
+     "occ": [
+      "w1367occ3",
+      "w63occ10",
+      "w20occ135",
+      "w3448occ10"
+     ],
+     "ref": "the_ragnarok/the_redo#w1367occ3"
+    },
+    {
+     "line": 46,
+     "aspect": "spatial",
+     "words": "near the vortex site",
+     "occ": [
+      "w1226occ6",
+      "w20occ141",
+      "w1942occ12",
+      "w1260occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w1226occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 44,
+     "aspect": "new place",
+     "words": "the collapsed vortex site",
+     "occ": [
+      "w20occ129",
+      "w1910occ2",
+      "w1942occ11",
+      "w1260occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ129"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 847,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ140",
+   "surface": "the bedrock",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    46
+   ],
+   "context_lines": [
+    44,
+    46,
+    48
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 46,
+     "aspect": "structure",
+     "words": "the spire's base fused to bedrock",
+     "occ": [
+      "w20occ136",
+      "w4655occ4",
+      "p117occ11",
+      "w2480",
+      "w4842occ3",
+      "w71occ25",
+      "w350"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ136"
+    },
+    {
+     "line": 46,
+     "aspect": "spatial",
+     "words": "radiating from the Needle",
+     "occ": [
+      "w1367occ3",
+      "w63occ10",
+      "w20occ135",
+      "w3448occ10"
+     ],
+     "ref": "the_ragnarok/the_redo#w1367occ3"
+    },
+    {
+     "line": 46,
+     "aspect": "structure",
+     "words": "the twisted prow of the crashed airship embedded in scree",
+     "occ": [
+      "w20occ137",
+      "w4034occ2",
+      "w11056",
+      "w38occ34",
+      "w20occ138",
+      "w2124",
+      "w10889occ5",
+      "w4205occ2",
+      "w19occ14",
+      "w4483occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ137"
+    },
+    {
+     "line": 46,
+     "aspect": "structure",
+     "words": "the bedrock anchor",
+     "occ": [
+      "w20occ140",
+      "w350occ2",
+      "w278occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ140"
+    },
+    {
+     "line": 48,
+     "aspect": "structure",
+     "words": "the bedrock anchor",
+     "occ": [
+      "w20occ145",
+      "w350occ3",
+      "w278occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ145"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 801,
+    "generated_tokens": 64,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ142",
+   "surface": "the airship wreck",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    46
+   ],
+   "context_lines": [
+    44,
+    46,
+    48
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 46,
+     "aspect": "spatial",
+     "words": "embedded in scree",
+     "occ": [
+      "w4205occ2",
+      "w19occ14",
+      "w4483occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w4205occ2"
+    },
+    {
+     "line": 46,
+     "aspect": "structure",
+     "words": "twisted prow of the crashed airship",
+     "occ": [
+      "w4034occ2",
+      "w11056",
+      "w38occ34",
+      "w20occ138",
+      "w2124",
+      "w10889occ5"
+     ],
+     "ref": "the_ragnarok/the_redo#w4034occ2"
+    },
+    {
+     "line": 48,
+     "aspect": "material",
+     "words": "twisted metal",
+     "occ": [
+      "w4034occ3",
+      "w6899occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w4034occ3"
+    },
+    {
+     "line": 48,
+     "aspect": "structure",
+     "words": "wreck",
+     "occ": [
+      "w11057occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w11057occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 802,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ145",
+   "surface": "the bedrock anchor",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    48
+   ],
+   "context_lines": [
+    46,
+    48,
+    50
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 48,
+     "aspect": "new place",
+     "words": "The wreck",
+     "occ": [
+      "w10occ46",
+      "w11057occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ46"
+    },
+    {
+     "line": 48,
+     "aspect": "new place",
+     "words": "The chroniton bleed",
+     "occ": [
+      "w10occ48",
+      "w10964occ7",
+      "w5014occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ48"
+    },
+    {
+     "line": 50,
+     "aspect": "new place",
+     "words": "The applicator",
+     "occ": [
+      "w10occ50",
+      "w10896occ19"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ50"
+    },
+    {
+     "line": 50,
+     "aspect": "new place",
+     "words": "the armor",
+     "occ": [
+      "w20occ151",
+      "w7457occ16"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ151"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 857,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ154",
+   "surface": "the canyon rim",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    52
+   ],
+   "context_lines": [
+    50,
+    52,
+    54
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 52,
+     "aspect": "light_atmosphere",
+     "words": "bruised sky",
+     "occ": [
+      "w10885occ4",
+      "w445occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w10885occ4"
+    },
+    {
+     "line": 52,
+     "aspect": "structure",
+     "words": "ledge",
+     "occ": [
+      "w11075"
+     ],
+     "ref": "the_ragnarok/the_redo#w11075"
+    },
+    {
+     "line": 54,
+     "aspect": "terrain",
+     "words": "scree",
+     "occ": [
+      "w4483occ5"
+     ],
+     "ref": "the_ragnarok/the_redo#w4483occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 52,
+     "aspect": "new place",
+     "words": "the Star Needle",
+     "occ": [
+      "w20occ157",
+      "w6579occ5",
+      "w3448occ13"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ157"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 855,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ159",
+   "surface": "the ledge",
+   "types": [
+    "structure",
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    52,
+    70
+   ],
+   "context_lines": [
+    50,
+    52,
+    54,
+    68,
+    70,
+    72
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 54,
+     "aspect": "terrain",
+     "words": "scree",
+     "occ": [
+      "w4483occ5"
+     ],
+     "ref": "the_ragnarok/the_redo#w4483occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 52,
+     "aspect": "new place",
+     "words": "the canyon rim",
+     "occ": [
+      "w20occ154",
+      "w10662occ7",
+      "w11067"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ154"
+    },
+    {
+     "line": 52,
+     "aspect": "new place",
+     "words": "the Star Needle",
+     "occ": [
+      "w20occ157",
+      "w6579occ5",
+      "w3448occ13"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ157"
+    },
+    {
+     "line": 68,
+     "aspect": "new place",
+     "words": "the Spire",
+     "occ": [
+      "w20occ227",
+      "w11128occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ227"
+    },
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "The valley",
+     "occ": [
+      "w10occ83",
+      "w2643occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ83"
+    },
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "the mountain",
+     "occ": [
+      "w20occ237",
+      "w717"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ237"
+    },
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "the mountain shadows",
+     "occ": [
+      "w20occ245",
+      "w717occ3",
+      "w2068"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ245"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 1469,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ161",
+   "surface": "the chroniton anchor point",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    54
+   ],
+   "context_lines": [
+    52,
+    54,
+    56
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 54,
+     "aspect": "spatial",
+     "words": "beneath the beast's plummeting chest",
+     "occ": [
+      "w341occ5",
+      "w20occ165",
+      "w11080",
+      "p117occ20",
+      "w11081",
+      "w1927occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w341occ5"
+    },
+    {
+     "line": 54,
+     "aspect": "spatial",
+     "words": "directly beneath the beast's plummeting chest",
+     "occ": [
+      "w2272occ2",
+      "w341occ5",
+      "w20occ165",
+      "w11080",
+      "p117occ20",
+      "w11081",
+      "w1927occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w2272occ2"
+    },
+    {
+     "line": 54,
+     "aspect": "spatial",
+     "words": "the point of fracture where gravity seized it fully",
+     "occ": [
+      "w20occ163",
+      "w279occ11",
+      "w38occ36",
+      "w4355occ7",
+      "w29occ2",
+      "w1274",
+      "w8227",
+      "w281occ28",
+      "w2867"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ163"
+    },
+    {
+     "line": 54,
+     "aspect": "spatial",
+     "words": "the chroniton anchor point radiating from the drake's own momentum",
+     "occ": [
+      "w20occ161",
+      "w10964occ10",
+      "w278occ9",
+      "w279occ10",
+      "w1367occ4",
+      "w63occ13",
+      "w20occ162",
+      "w11073occ2",
+      "p117occ18",
+      "w928occ10",
+      "w7213"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ161"
+    },
+    {
+     "line": 56,
+     "aspect": "spatial",
+     "words": "on the scree path ahead of it",
+     "occ": [
+      "w605occ10",
+      "w20occ172",
+      "w4483occ6",
+      "w5188",
+      "w1807occ2",
+      "w38occ39",
+      "w281occ30"
+     ],
+     "ref": "the_ragnarok/the_redo#w605occ10"
+    },
+    {
+     "line": 56,
+     "aspect": "spatial",
+     "words": "the subtle incline",
+     "occ": [
+      "w20occ175",
+      "w1451",
+      "w11090"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ175"
+    },
+    {
+     "line": 56,
+     "aspect": "spatial",
+     "words": "directly under the drake's forepaws",
+     "occ": [
+      "w2272occ3",
+      "w976occ5",
+      "w20occ176",
+      "w11073occ6",
+      "p117occ22",
+      "w11094"
+     ],
+     "ref": "the_ragnarok/the_redo#w2272occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 841,
+    "generated_tokens": 101,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ167",
+   "surface": "the canyon floor",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    56
+   ],
+   "context_lines": [
+    54,
+    56,
+    58
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 56,
+     "aspect": "terrain",
+     "words": "canyon floor",
+     "occ": [
+      "w10662occ8",
+      "w3710occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w10662occ8"
+    },
+    {
+     "line": 56,
+     "aspect": "terrain",
+     "words": "loose rock",
+     "occ": [
+      "w1416occ6",
+      "w632occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w1416occ6"
+    },
+    {
+     "line": 56,
+     "aspect": "spatial",
+     "words": "heading straight for the Needle's base",
+     "occ": [
+      "w3306",
+      "w5819occ2",
+      "w324occ8",
+      "w20occ168",
+      "w3448occ15",
+      "p117occ21",
+      "w2480occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w3306"
+    },
+    {
+     "line": 56,
+     "aspect": "terrain",
+     "words": "scree path",
+     "occ": [
+      "w4483occ6",
+      "w5188"
+     ],
+     "ref": "the_ragnarok/the_redo#w4483occ6"
+    },
+    {
+     "line": 56,
+     "aspect": "spatial",
+     "words": "under the drake's forepaws",
+     "occ": [
+      "w976occ5",
+      "w20occ176",
+      "w11073occ6",
+      "p117occ22",
+      "w11094"
+     ],
+     "ref": "the_ragnarok/the_redo#w976occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 56,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ168",
+      "w3448occ15"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ168"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 826,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ168",
+   "surface": "the Needle's base",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    56
+   ],
+   "context_lines": [
+    54,
+    56,
+    58
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 56,
+     "aspect": "new place",
+     "words": "the Needle's base",
+     "occ": [
+      "w20occ168",
+      "w3448occ15",
+      "p117occ21",
+      "w2480occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ168"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 827,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ172",
+   "surface": "the scree path",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    56
+   ],
+   "context_lines": [
+    54,
+    56,
+    58
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 56,
+     "aspect": "terrain",
+     "words": "canyon floor",
+     "occ": [
+      "w10662occ8",
+      "w3710occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w10662occ8"
+    },
+    {
+     "line": 56,
+     "aspect": "terrain",
+     "words": "loose rock",
+     "occ": [
+      "w1416occ6",
+      "w632occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w1416occ6"
+    },
+    {
+     "line": 56,
+     "aspect": "spatial",
+     "words": "ahead of it",
+     "occ": [
+      "w1807occ2",
+      "w38occ39",
+      "w281occ30"
+     ],
+     "ref": "the_ragnarok/the_redo#w1807occ2"
+    },
+    {
+     "line": 56,
+     "aspect": "terrain",
+     "words": "subtle incline",
+     "occ": [
+      "w1451",
+      "w11090"
+     ],
+     "ref": "the_ragnarok/the_redo#w1451"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 827,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ180",
+   "surface": "the reinforced field",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    58
+   ],
+   "context_lines": [
+    56,
+    58,
+    60
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 58,
+     "aspect": "structure",
+     "words": "reinforced field",
+     "occ": [
+      "w4810occ2",
+      "w125"
+     ],
+     "ref": "the_ragnarok/the_redo#w4810occ2"
+    },
+    {
+     "line": 58,
+     "aspect": "material",
+     "words": "nothing tangible",
+     "occ": [
+      "w574",
+      "w11101"
+     ],
+     "ref": "the_ragnarok/the_redo#w574"
+    },
+    {
+     "line": 58,
+     "aspect": "spatial",
+     "words": "mid-air",
+     "occ": [
+      "w1173",
+      "p189occ12",
+      "w1245occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w1173"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 902,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ190",
+   "surface": "the canyon wall",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    60
+   ],
+   "context_lines": [
+    58,
+    60,
+    62
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 62,
+     "aspect": "terrain",
+     "words": "loose scree",
+     "occ": [
+      "w1416occ8",
+      "w4483occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w1416occ8"
+    },
+    {
+     "line": 62,
+     "aspect": "structure",
+     "words": "sheer rock face",
+     "occ": [
+      "w1322",
+      "w632occ4",
+      "w625occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w1322"
+    },
+    {
+     "line": 62,
+     "aspect": "structure",
+     "words": "stone",
+     "occ": [
+      "w340occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w340occ4"
+    },
+    {
+     "line": 62,
+     "aspect": "structure",
+     "words": "rock",
+     "occ": [
+      "w632occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w632occ4"
+    },
+    {
+     "line": 62,
+     "aspect": "light_atmosphere",
+     "words": "shimmered",
+     "occ": [
+      "w3284occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w3284occ2"
+    },
+    {
+     "line": 62,
+     "aspect": "structure",
+     "words": "fissure",
+     "occ": [
+      "w11114"
+     ],
+     "ref": "the_ragnarok/the_redo#w11114"
+    },
+    {
+     "line": 62,
+     "aspect": "light_atmosphere",
+     "words": "shimmering chroniton weave",
+     "occ": [
+      "w4844occ6",
+      "w10964occ13",
+      "w10991occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844occ6"
+    },
+    {
+     "line": 62,
+     "aspect": "shape_size",
+     "words": "thin, frayed threads",
+     "occ": [
+      "w955occ2",
+      "p26occ209",
+      "w6736",
+      "w5093occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w955occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 62,
+     "aspect": "structure",
+     "words": "fold in the rock"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 60,
+     "aspect": "new place",
+     "words": "jagged peaks",
+     "occ": [
+      "w11110",
+      "w2577"
+     ],
+     "ref": "the_ragnarok/the_redo#w11110"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 1035,
+    "generated_tokens": 97,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10occ70",
+   "surface": "The climb",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    62
+   ],
+   "context_lines": [
+    60,
+    62,
+    64
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 62,
+     "aspect": "terrain",
+     "words": "loose scree",
+     "occ": [
+      "w1416occ8",
+      "w4483occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w1416occ8"
+    },
+    {
+     "line": 62,
+     "aspect": "structure",
+     "words": "sheer rock face",
+     "occ": [
+      "w1322",
+      "w632occ4",
+      "w625occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w1322"
+    },
+    {
+     "line": 62,
+     "aspect": "structure",
+     "words": "hidden fissure",
+     "occ": [
+      "w2715",
+      "w11114"
+     ],
+     "ref": "the_ragnarok/the_redo#w2715"
+    },
+    {
+     "line": 62,
+     "aspect": "spatial",
+     "words": "spatial distortion",
+     "occ": [
+      "w9341",
+      "w2143occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w9341"
+    },
+    {
+     "line": 62,
+     "aspect": "surroundings",
+     "words": "temporal slipstream",
+     "occ": [
+      "w133occ13",
+      "w11115"
+     ],
+     "ref": "the_ragnarok/the_redo#w133occ13"
+    },
+    {
+     "line": 62,
+     "aspect": "material",
+     "words": "folded air",
+     "occ": [
+      "w6890",
+      "w1245occ5"
+     ],
+     "ref": "the_ragnarok/the_redo#w6890"
+    },
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "shimmering",
+     "occ": [
+      "w4844occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844occ6"
+    },
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "thin, frayed threads",
+     "occ": [
+      "w955occ2",
+      "p26occ209",
+      "w6736",
+      "w5093occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w955occ2"
+    },
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "vibrating wildly",
+     "occ": [
+      "w4961occ3",
+      "w5222"
+     ],
+     "ref": "the_ragnarok/the_redo#w4961occ3"
+    },
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "jelly-like resistance",
+     "occ": [
+      "w11121occ2",
+      "p189occ16",
+      "w32occ12",
+      "w1246occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w11121occ2"
+    },
+    {
+     "line": 64,
+     "aspect": "spatial",
+     "words": "narrow ledge high in the mountains",
+     "occ": [
+      "w7153",
+      "w11075occ2",
+      "w2758occ2",
+      "w19occ18",
+      "w20occ204",
+      "w2184"
+     ],
+     "ref": "the_ragnarok/the_redo#w7153"
+    },
+    {
+     "line": 64,
+     "aspect": "terrain",
+     "words": "glacier ice",
+     "occ": [
+      "w6029",
+      "w1030"
+     ],
+     "ref": "the_ragnarok/the_redo#w6029"
+    },
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "massive, corrupted Star Needle",
+     "occ": [
+      "w420",
+      "p26occ216",
+      "w4792",
+      "w6579occ6",
+      "w3448occ18"
+     ],
+     "ref": "the_ragnarok/the_redo#w420"
+    },
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "twisted, glowing with sickly green light",
+     "occ": [
+      "w4034occ4",
+      "p26occ217",
+      "w1837",
+      "w88occ23",
+      "w11127",
+      "w1119",
+      "w1136occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w4034occ4"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 64,
+     "aspect": "surroundings",
+     "words": "valley flickering"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 1110,
+    "generated_tokens": 142,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w27occ61",
+   "surface": "a sheer rock face",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    62
+   ],
+   "context_lines": [
+    60,
+    62,
+    64
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "shimmered",
+     "occ": [
+      "w3284occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w3284occ2"
+    },
+    {
+     "line": 62,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w340occ4"
+    },
+    {
+     "line": 62,
+     "aspect": "terrain",
+     "words": "loose scree",
+     "occ": [
+      "w1416occ8",
+      "w4483occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w1416occ8"
+    },
+    {
+     "line": 62,
+     "aspect": "spatial",
+     "words": "Halfway up",
+     "occ": [
+      "w11113",
+      "w1006occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w11113"
+    },
+    {
+     "line": 64,
+     "aspect": "spatial",
+     "words": "high in the mountains",
+     "occ": [
+      "w2758occ2",
+      "w19occ18",
+      "w20occ204",
+      "w2184"
+     ],
+     "ref": "the_ragnarok/the_redo#w2758occ2"
+    },
+    {
+     "line": 64,
+     "aspect": "surroundings",
+     "words": "glacier ice",
+     "occ": [
+      "w6029",
+      "w1030"
+     ],
+     "ref": "the_ragnarok/the_redo#w6029"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "sickly green light",
+     "occ": [
+      "w11127",
+      "w1119",
+      "w1136occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w11127"
+    },
+    {
+     "line": 64,
+     "aspect": "surroundings",
+     "words": "valley",
+     "occ": [
+      "w2643"
+     ],
+     "ref": "the_ragnarok/the_redo#w2643"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 62,
+     "aspect": "shape_size",
+     "words": "a fold"
+    },
+    {
+     "line": 62,
+     "aspect": "surroundings",
+     "words": "canyon wall"
+    },
+    {
+     "line": 62,
+     "aspect": "new place",
+     "words": "the canyon wall"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 1112,
+    "generated_tokens": 97,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w27occ62",
+   "surface": "a hidden fissure",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    62
+   ],
+   "context_lines": [
+    60,
+    62,
+    64
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "shimmered",
+     "occ": [
+      "w3284occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w3284occ2"
+    },
+    {
+     "line": 62,
+     "aspect": "light_atmosphere",
+     "words": "shimmering",
+     "occ": [
+      "w4844occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844occ6"
+    },
+    {
+     "line": 62,
+     "aspect": "terrain",
+     "words": "loose scree",
+     "occ": [
+      "w1416occ8",
+      "w4483occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w1416occ8"
+    },
+    {
+     "line": 62,
+     "aspect": "surroundings",
+     "words": "sheer rock face",
+     "occ": [
+      "w1322",
+      "w632occ4",
+      "w625occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w1322"
+    },
+    {
+     "line": 62,
+     "aspect": "spatial",
+     "words": "Halfway up",
+     "occ": [
+      "w11113",
+      "w1006occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w11113"
+    },
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "twisted, glowing with sickly green light",
+     "occ": [
+      "w4034occ4",
+      "p26occ217",
+      "w1837",
+      "w88occ23",
+      "w11127",
+      "w1119",
+      "w1136occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w4034occ4"
+    },
+    {
+     "line": 64,
+     "aspect": "material",
+     "words": "glacier ice",
+     "occ": [
+      "w6029",
+      "w1030"
+     ],
+     "ref": "the_ragnarok/the_redo#w6029"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "sickly green light",
+     "occ": [
+      "w11127",
+      "w1119",
+      "w1136occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w11127"
+    },
+    {
+     "line": 64,
+     "aspect": "spatial",
+     "words": "embedded in the glacier ice",
+     "occ": [
+      "w4205occ3",
+      "w19occ19",
+      "w20occ205",
+      "w6029",
+      "w1030"
+     ],
+     "ref": "the_ragnarok/the_redo#w4205occ3"
+    },
+    {
+     "line": 64,
+     "aspect": "spatial",
+     "words": "high in the mountains",
+     "occ": [
+      "w2758occ2",
+      "w19occ18",
+      "w20occ204",
+      "w2184"
+     ],
+     "ref": "the_ragnarok/the_redo#w2758occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 62,
+     "aspect": "shape_size",
+     "words": "fold in the rock itself"
+    },
+    {
+     "line": 62,
+     "aspect": "new place",
+     "words": "the canyon wall"
+    },
+    {
+     "line": 62,
+     "aspect": "new place",
+     "words": "the glacier ice"
+    },
+    {
+     "line": 64,
+     "aspect": "surroundings",
+     "words": "valley flickering below"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.6,
+    "truncated": false,
+    "prompt_tokens": 1112,
+    "generated_tokens": 143,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w233occ15",
+   "surface": "A temporal slipstream",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    62
+   ],
+   "context_lines": [
+    60,
+    62,
+    64
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "shimmering",
+     "occ": [
+      "w4844occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844occ6"
+    },
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "folded air",
+     "occ": [
+      "w6890",
+      "w1245occ5"
+     ],
+     "ref": "the_ragnarok/the_redo#w6890"
+    },
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "jelly-like resistance",
+     "occ": [
+      "w11121occ2",
+      "p189occ16",
+      "w32occ12",
+      "w1246occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w11121occ2"
+    },
+    {
+     "line": 62,
+     "aspect": "appearance",
+     "words": "shimmering chroniton weave",
+     "occ": [
+      "w4844occ6",
+      "w10964occ13",
+      "w10991occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844occ6"
+    },
+    {
+     "line": 62,
+     "aspect": "shape_size",
+     "words": "thin, frayed threads",
+     "occ": [
+      "w955occ2",
+      "p26occ209",
+      "w6736",
+      "w5093occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w955occ2"
+    },
+    {
+     "line": 62,
+     "aspect": "light_atmosphere",
+     "words": "vibrating wildly",
+     "occ": [
+      "w4961occ3",
+      "w5222"
+     ],
+     "ref": "the_ragnarok/the_redo#w4961occ3"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "sickly green light",
+     "occ": [
+      "w11127",
+      "w1119",
+      "w1136occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w11127"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 62,
+     "aspect": "new place",
+     "words": "a fold in the rock itself"
+    },
+    {
+     "line": 62,
+     "aspect": "spatial",
+     "words": "embedded in the glacier ice"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "flickering"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 62,
+     "aspect": "new place",
+     "words": "A temporal slipstream",
+     "occ": [
+      "w233occ15",
+      "w133occ13",
+      "w11115"
+     ],
+     "ref": "the_ragnarok/the_redo#w233occ15"
+    },
+    {
+     "line": 64,
+     "aspect": "new place",
+     "words": "a valley",
+     "occ": [
+      "w27occ70",
+      "w2643"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ70"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 1112,
+    "generated_tokens": 127,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w27occ67",
+   "surface": "a narrow ledge",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    64
+   ],
+   "context_lines": [
+    62,
+    64,
+    66
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "Cold. Utter, bone-deep cold.",
+     "occ": [
+      "w5153occ2",
+      "p7occ292",
+      "w11126",
+      "p26occ212",
+      "w1282occ2",
+      "p189occ17",
+      "w494occ6",
+      "w2268occ6",
+      "p7occ293"
+     ],
+     "ref": "the_ragnarok/the_redo#w5153occ2"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "wind howling around them",
+     "occ": [
+      "w579",
+      "w5771",
+      "w267occ4",
+      "w147occ5"
+     ],
+     "ref": "the_ragnarok/the_redo#w579"
+    },
+    {
+     "line": 64,
+     "aspect": "spatial",
+     "words": "high in the mountains",
+     "occ": [
+      "w2758occ2",
+      "w19occ18",
+      "w20occ204",
+      "w2184"
+     ],
+     "ref": "the_ragnarok/the_redo#w2758occ2"
+    },
+    {
+     "line": 64,
+     "aspect": "spatial",
+     "words": "Before them",
+     "occ": [
+      "w1745",
+      "w147occ6"
+     ],
+     "ref": "the_ragnarok/the_redo#w1745"
+    },
+    {
+     "line": 64,
+     "aspect": "terrain",
+     "words": "glacier ice",
+     "occ": [
+      "w6029",
+      "w1030"
+     ],
+     "ref": "the_ragnarok/the_redo#w6029"
+    },
+    {
+     "line": 64,
+     "aspect": "structure",
+     "words": "a massive, corrupted Star Needle",
+     "occ": [
+      "w27occ68",
+      "w420",
+      "p26occ216",
+      "w4792",
+      "w6579occ6",
+      "w3448occ18"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ68"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "glowing with sickly green light",
+     "occ": [
+      "w1837",
+      "w88occ23",
+      "w11127",
+      "w1119",
+      "w1136occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w1837"
+    },
+    {
+     "line": 64,
+     "aspect": "surroundings",
+     "words": "Below the ledge, a valley flickered",
+     "occ": [
+      "w2843",
+      "w20occ206",
+      "w11075occ3",
+      "p26occ218",
+      "w27occ70",
+      "w2643",
+      "w2048occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w2843"
+    },
+    {
+     "line": 64,
+     "aspect": "vegetation",
+     "words": "lush forest",
+     "occ": [
+      "w10745",
+      "w1413"
+     ],
+     "ref": "the_ragnarok/the_redo#w10745"
+    },
+    {
+     "line": 64,
+     "aspect": "terrain",
+     "words": "barren wasteland",
+     "occ": [
+      "w11130",
+      "w5721"
+     ],
+     "ref": "the_ragnarok/the_redo#w11130"
+    },
+    {
+     "line": 66,
+     "aspect": "spatial",
+     "words": "beside him",
+     "occ": [
+      "w2217occ5",
+      "w3149occ21"
+     ],
+     "ref": "the_ragnarok/the_redo#w2217occ5"
+    },
+    {
+     "line": 66,
+     "aspect": "spatial",
+     "words": "deep roots fused to the glacier bedrock",
+     "occ": [
+      "w494occ7",
+      "w7780occ2",
+      "w4842occ5",
+      "w71occ37",
+      "w20occ220",
+      "w6029occ2",
+      "w350occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w494occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.4,
+    "truncated": false,
+    "prompt_tokens": 1117,
+    "generated_tokens": 136,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ204",
+   "surface": "the mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    64
+   ],
+   "context_lines": [
+    62,
+    64,
+    66
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "sickly green light",
+     "occ": [
+      "w11127",
+      "w1119",
+      "w1136occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w11127"
+    },
+    {
+     "line": 64,
+     "aspect": "terrain",
+     "words": "glacier ice",
+     "occ": [
+      "w6029",
+      "w1030"
+     ],
+     "ref": "the_ragnarok/the_redo#w6029"
+    },
+    {
+     "line": 64,
+     "aspect": "surroundings",
+     "words": "valley",
+     "occ": [
+      "w2643"
+     ],
+     "ref": "the_ragnarok/the_redo#w2643"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "wind howling around them",
+     "occ": [
+      "w579",
+      "w5771",
+      "w267occ4",
+      "w147occ5"
+     ],
+     "ref": "the_ragnarok/the_redo#w579"
+    },
+    {
+     "line": 66,
+     "aspect": "surroundings",
+     "words": "valley below",
+     "occ": [
+      "w2643occ2",
+      "w416occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w2643occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 1116,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w27occ70",
+   "surface": "a valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    64
+   ],
+   "context_lines": [
+    62,
+    64,
+    66
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "sickly green light",
+     "occ": [
+      "w11127",
+      "w1119",
+      "w1136occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w11127"
+    },
+    {
+     "line": 64,
+     "aspect": "terrain",
+     "words": "glacier ice",
+     "occ": [
+      "w6029",
+      "w1030"
+     ],
+     "ref": "the_ragnarok/the_redo#w6029"
+    },
+    {
+     "line": 64,
+     "aspect": "surroundings",
+     "words": "lush forest",
+     "occ": [
+      "w10745",
+      "w1413"
+     ],
+     "ref": "the_ragnarok/the_redo#w10745"
+    },
+    {
+     "line": 64,
+     "aspect": "surroundings",
+     "words": "barren wasteland",
+     "occ": [
+      "w11130",
+      "w5721"
+     ],
+     "ref": "the_ragnarok/the_redo#w11130"
+    },
+    {
+     "line": 66,
+     "aspect": "surroundings",
+     "words": "valley below",
+     "occ": [
+      "w2643occ2",
+      "w416occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w2643occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 66,
+     "aspect": "spatial",
+     "words": "below the ledge"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 1116,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w11130",
+   "surface": "barren wasteland",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    64
+   ],
+   "context_lines": [
+    62,
+    64,
+    66
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "sickly green light",
+     "occ": [
+      "w11127",
+      "w1119",
+      "w1136occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w11127"
+    },
+    {
+     "line": 64,
+     "aspect": "terrain",
+     "words": "barren wasteland",
+     "occ": [
+      "w11130",
+      "w5721"
+     ],
+     "ref": "the_ragnarok/the_redo#w11130"
+    },
+    {
+     "line": 66,
+     "aspect": "light_atmosphere",
+     "words": "chaotic static",
+     "occ": [
+      "w1911occ2",
+      "w4647"
+     ],
+     "ref": "the_ragnarok/the_redo#w1911occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 64,
+     "aspect": "new place",
+     "words": "the valley below"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 1117,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ208",
+   "surface": "the Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    64
+   ],
+   "context_lines": [
+    62,
+    64,
+    66
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "glowing with sickly green light",
+     "occ": [
+      "w1837",
+      "w88occ23",
+      "w11127",
+      "w1119",
+      "w1136occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w1837"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 64,
+     "aspect": "new place",
+     "words": "the valley"
+    },
+    {
+     "line": 64,
+     "aspect": "new place",
+     "words": "the Queen"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 64,
+     "aspect": "new place",
+     "words": "the glacier ice",
+     "occ": [
+      "w20occ205",
+      "w6029",
+      "w1030"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ205"
+    },
+    {
+     "line": 66,
+     "aspect": "new place",
+     "words": "the valley",
+     "occ": [
+      "w20occ213",
+      "w2643occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ213"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 1117,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ243",
+   "surface": "the valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    68,
+    70,
+    72
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 70,
+     "aspect": "terrain",
+     "words": "solid forest",
+     "occ": [
+      "w4777occ6",
+      "w1413occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w4777occ6"
+    },
+    {
+     "line": 70,
+     "aspect": "surroundings",
+     "words": "The valley below",
+     "occ": [
+      "w10occ83",
+      "w2643occ3",
+      "w416occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ83"
+    },
+    {
+     "line": 70,
+     "aspect": "appearance",
+     "words": "vibrant, untouched forest",
+     "occ": [
+      "w11145",
+      "p26occ241",
+      "w1891",
+      "w1413occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w11145"
+    },
+    {
+     "line": 70,
+     "aspect": "surroundings",
+     "words": "the mountain",
+     "occ": [
+      "w20occ237",
+      "w717"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ237"
+    },
+    {
+     "line": 72,
+     "aspect": "surroundings",
+     "words": "The mountain",
+     "occ": [
+      "w10occ88",
+      "w717occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ88"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 70,
+     "aspect": "spatial",
+     "words": "below the Spire (implied by \"The valley below\" and context of \"Spire's roots\")"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 967,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ225",
+   "surface": "the deepest anchor point",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    68
+   ],
+   "context_lines": [
+    66,
+    68,
+    70
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "Spire",
+     "occ": [
+      "w11128occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w11128occ7"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "green light",
+     "occ": [
+      "w1119occ2",
+      "w1136occ10"
+     ],
+     "ref": "the_ragnarok/the_redo#w1119occ2"
+    },
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "deepest anchor point",
+     "occ": [
+      "w301occ2",
+      "w278occ14",
+      "w279occ16"
+     ],
+     "ref": "the_ragnarok/the_redo#w301occ2"
+    },
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "applicator",
+     "occ": [
+      "w10896occ27"
+     ],
+     "ref": "the_ragnarok/the_redo#w10896occ27"
+    },
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "armor",
+     "occ": [
+      "w7457occ25"
+     ],
+     "ref": "the_ragnarok/the_redo#w7457occ25"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "pure, stable gold",
+     "occ": [
+      "w39",
+      "p26occ234",
+      "w159occ4",
+      "w7454"
+     ],
+     "ref": "the_ragnarok/the_redo#w39"
+    },
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "Spire",
+     "occ": [
+      "w11128occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w11128occ7"
+    },
+    {
+     "line": 70,
+     "aspect": "terrain",
+     "words": "valley",
+     "occ": [
+      "w2643occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w2643occ3"
+    },
+    {
+     "line": 70,
+     "aspect": "vegetation",
+     "words": "forest",
+     "occ": [
+      "w1413occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w1413occ2"
+    },
+    {
+     "line": 70,
+     "aspect": "structure",
+     "words": "Spire",
+     "occ": [
+      "w11128occ10"
+     ],
+     "ref": "the_ragnarok/the_redo#w11128occ10"
+    },
+    {
+     "line": 70,
+     "aspect": "terrain",
+     "words": "mountain",
+     "occ": [
+      "w717"
+     ],
+     "ref": "the_ragnarok/the_redo#w717"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 68,
+     "aspect": "terrain",
+     "words": "glacier bedrock"
+    },
+    {
+     "line": 68,
+     "aspect": "terrain",
+     "words": "mountain"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 1077,
+    "generated_tokens": 109,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ227",
+   "surface": "the Spire’s roots",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    68
+   ],
+   "context_lines": [
+    66,
+    68,
+    70
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "Spire’s roots",
+     "occ": [
+      "w11128occ7",
+      "p4552occ49",
+      "w7780occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w11128occ7"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "green light",
+     "occ": [
+      "w1119occ2",
+      "w1136occ10"
+     ],
+     "ref": "the_ragnarok/the_redo#w1119occ2"
+    },
+    {
+     "line": 70,
+     "aspect": "terrain",
+     "words": "ledge",
+     "occ": [
+      "w11075occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w11075occ4"
+    },
+    {
+     "line": 70,
+     "aspect": "vegetation",
+     "words": "forest",
+     "occ": [
+      "w1413occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w1413occ2"
+    },
+    {
+     "line": 70,
+     "aspect": "light_atmosphere",
+     "words": "golden hum",
+     "occ": [
+      "w3008",
+      "w4495occ5"
+     ],
+     "ref": "the_ragnarok/the_redo#w3008"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 68,
+     "aspect": "terrain",
+     "words": "glacier bedrock"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "golden hum"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 1078,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10occ83",
+   "surface": "The valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    68,
+    70,
+    72
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 70,
+     "aspect": "terrain",
+     "words": "solid forest",
+     "occ": [
+      "w4777occ6",
+      "w1413occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w4777occ6"
+    },
+    {
+     "line": 70,
+     "aspect": "surroundings",
+     "words": "The valley below",
+     "occ": [
+      "w10occ83",
+      "w2643occ3",
+      "w416occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ83"
+    },
+    {
+     "line": 70,
+     "aspect": "surroundings",
+     "words": "the mountain",
+     "occ": [
+      "w20occ237",
+      "w717"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ237"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "the mountain shadows",
+     "occ": [
+      "w20occ245",
+      "w717occ3",
+      "w2068"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ245"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 967,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ237",
+   "surface": "the mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    70,
+    74
+   ],
+   "context_lines": [
+    68,
+    70,
+    72,
+    74,
+    76
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 70,
+     "aspect": "terrain",
+     "words": "solid forest",
+     "occ": [
+      "w4777occ6",
+      "w1413occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w4777occ6"
+    },
+    {
+     "line": 70,
+     "aspect": "terrain",
+     "words": "the ledge",
+     "occ": [
+      "w20occ238",
+      "w11075occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ238"
+    },
+    {
+     "line": 70,
+     "aspect": "surroundings",
+     "words": "the mountain shadows",
+     "occ": [
+      "w20occ245",
+      "w717occ3",
+      "w2068"
+     ],
+     "ref": "the_ragnarok/the_redo#w20occ245"
+    },
+    {
+     "line": 76,
+     "aspect": "surroundings",
+     "words": "a side gorge",
+     "occ": [
+      "w27occ82",
+      "w2961occ3",
+      "w11163"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ82"
+    },
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "slick rock",
+     "occ": [
+      "w11165",
+      "w632occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w11165"
+    },
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "a sheer ice wall",
+     "occ": [
+      "w27occ83",
+      "w1322occ2",
+      "w1030occ3",
+      "w1709occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ83"
+    },
+    {
+     "line": 76,
+     "aspect": "water",
+     "words": "ice",
+     "occ": [
+      "w1030occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w1030occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "cavern floor",
+     "occ": [
+      "w7142occ2",
+      "w3710occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w7142occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 74,
+     "aspect": "spatial",
+     "words": "to the mountain"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "The valley below",
+     "occ": [
+      "w10occ83",
+      "w2643occ3",
+      "w416occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ83"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 1413,
+    "generated_tokens": 86,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10occ87",
+   "surface": "The mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    70,
+    72
+   ],
+   "context_lines": [
+    68,
+    70,
+    72,
+    74
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 70,
+     "aspect": "terrain",
+     "words": "ledge",
+     "occ": [
+      "w11075occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w11075occ4"
+    },
+    {
+     "line": 70,
+     "aspect": "vegetation",
+     "words": "solid forest",
+     "occ": [
+      "w4777occ6",
+      "w1413occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w4777occ6"
+    },
+    {
+     "line": 70,
+     "aspect": "surroundings",
+     "words": "mountain shadows",
+     "occ": [
+      "w717occ3",
+      "w2068"
+     ],
+     "ref": "the_ragnarok/the_redo#w717occ3"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 72,
+     "aspect": "spatial",
+     "words": "inside Geralt's skull"
+    },
+    {
+     "line": 74,
+     "aspect": "spatial",
+     "words": "through temporal resonance"
+    },
+    {
+     "line": 74,
+     "aspect": "spatial",
+     "words": "through solid rock"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "The valley below",
+     "occ": [
+      "w10occ83",
+      "w2643occ3",
+      "w416occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w10occ83"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 1139,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w27occ79",
+   "surface": "a jagged fissure",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    72
+   ],
+   "context_lines": [
+    70,
+    72,
+    74
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 72,
+     "aspect": "new place",
+     "words": "jagged fissure",
+     "occ": [
+      "w11110occ2",
+      "w11114occ3"
+     ],
+     "ref": "the_ragnarok/the_redo#w11110occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 918,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w27occ81",
+   "surface": "a vast river",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    74
+   ],
+   "context_lines": [
+    72,
+    74,
+    76
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 74,
+     "aspect": "appearance",
+     "words": "vast river",
+     "occ": [
+      "w2181",
+      "w1361"
+     ],
+     "ref": "the_ragnarok/the_redo#w2181"
+    },
+    {
+     "line": 74,
+     "aspect": "spatial",
+     "words": "leaf caught in a vast river’s current",
+     "occ": [
+      "w9633",
+      "w1652occ4",
+      "w19occ21",
+      "w27occ81",
+      "w2181",
+      "w1361",
+      "p4552occ63",
+      "w580"
+     ],
+     "ref": "the_ragnarok/the_redo#w9633"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 907,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w27occ82",
+   "surface": "a side gorge",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "appearance",
+     "words": "choked with ice",
+     "occ": [
+      "w446occ3",
+      "w88occ28",
+      "w1030occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w446occ3"
+    },
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "slick rock",
+     "occ": [
+      "w11165",
+      "w632occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w11165"
+    },
+    {
+     "line": 76,
+     "aspect": "shape_size",
+     "words": "dead-ended at a sheer ice wall",
+     "occ": [
+      "w3669",
+      "p189occ23",
+      "w5375",
+      "w220occ8",
+      "w27occ83",
+      "w1322occ2",
+      "w1030occ3",
+      "w1709occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w3669"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "a temporal mirror",
+     "occ": [
+      "w27occ84",
+      "w133occ18",
+      "w4582"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ84"
+    },
+    {
+     "line": 76,
+     "aspect": "material",
+     "words": "ice",
+     "occ": [
+      "w1030occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w1030occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "appearance",
+     "words": "spiderweb of cracks",
+     "occ": [
+      "w11169",
+      "w38occ47",
+      "w629"
+     ],
+     "ref": "the_ragnarok/the_redo#w11169"
+    },
+    {
+     "line": 76,
+     "aspect": "appearance",
+     "words": "translucent",
+     "occ": [
+      "w1225"
+     ],
+     "ref": "the_ragnarok/the_redo#w1225"
+    },
+    {
+     "line": 76,
+     "aspect": "surroundings",
+     "words": "glacial cavern beyond",
+     "occ": [
+      "w2172",
+      "w7142",
+      "w378occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w2172"
+    },
+    {
+     "line": 76,
+     "aspect": "material",
+     "words": "crystalline",
+     "occ": [
+      "w36"
+     ],
+     "ref": "the_ragnarok/the_redo#w36"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 76,
+     "aspect": "new place",
+     "words": "a side gorge",
+     "occ": [
+      "w27occ82",
+      "w2961occ3",
+      "w11163"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ82"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 813,
+    "generated_tokens": 92,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w27occ83",
+   "surface": "a sheer ice wall",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "slick rock",
+     "occ": [
+      "w11165",
+      "w632occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w11165"
+    },
+    {
+     "line": 76,
+     "aspect": "appearance",
+     "words": "sheer ice wall",
+     "occ": [
+      "w1322occ2",
+      "w1030occ3",
+      "w1709occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w1322occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "appearance",
+     "words": "spiderweb of cracks",
+     "occ": [
+      "w11169",
+      "w38occ47",
+      "w629"
+     ],
+     "ref": "the_ragnarok/the_redo#w11169"
+    },
+    {
+     "line": 76,
+     "aspect": "appearance",
+     "words": "translucent",
+     "occ": [
+      "w1225"
+     ],
+     "ref": "the_ragnarok/the_redo#w1225"
+    },
+    {
+     "line": 76,
+     "aspect": "surroundings",
+     "words": "glacial cavern",
+     "occ": [
+      "w2172",
+      "w7142"
+     ],
+     "ref": "the_ragnarok/the_redo#w2172"
+    },
+    {
+     "line": 76,
+     "aspect": "material",
+     "words": "crystalline",
+     "occ": [
+      "w36"
+     ],
+     "ref": "the_ragnarok/the_redo#w36"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 76,
+     "aspect": "new place",
+     "words": "side gorge",
+     "occ": [
+      "w2961occ3",
+      "w11163"
+     ],
+     "ref": "the_ragnarok/the_redo#w2961occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 814,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w27occ86",
+   "surface": "a glacial cavern",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "slick rock",
+     "occ": [
+      "w11165",
+      "w632occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w11165"
+    },
+    {
+     "line": 76,
+     "aspect": "water",
+     "words": "ice",
+     "occ": [
+      "w1030occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w1030occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "shape_size",
+     "words": "sheer ice wall",
+     "occ": [
+      "w1322occ2",
+      "w1030occ3",
+      "w1709occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w1322occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "appearance",
+     "words": "translucent",
+     "occ": [
+      "w1225"
+     ],
+     "ref": "the_ragnarok/the_redo#w1225"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "ice-mirror",
+     "occ": [
+      "w1030occ7",
+      "p189occ24",
+      "w4582occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w1030occ7"
+    },
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "cavern floor",
+     "occ": [
+      "w7142occ2",
+      "w3710occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w7142occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 76,
+     "aspect": "new place",
+     "words": "a side gorge",
+     "occ": [
+      "w27occ82",
+      "w2961occ3",
+      "w11163"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ82"
+    },
+    {
+     "line": 76,
+     "aspect": "new place",
+     "words": "a glacial cavern",
+     "occ": [
+      "w27occ86",
+      "w2172",
+      "w7142"
+     ],
+     "ref": "the_ragnarok/the_redo#w27occ86"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 814,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ259",
+   "surface": "the cavern floor",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "slick rock",
+     "occ": [
+      "w11165",
+      "w632occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w11165"
+    },
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "sheer ice wall",
+     "occ": [
+      "w1322occ2",
+      "w1030occ3",
+      "w1709occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w1322occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "water",
+     "words": "ice",
+     "occ": [
+      "w1030occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w1030occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "ice wall",
+     "occ": [
+      "w1030occ3",
+      "w1709occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w1030occ3"
+    },
+    {
+     "line": 76,
+     "aspect": "water",
+     "words": "glacial cavern",
+     "occ": [
+      "w2172",
+      "w7142"
+     ],
+     "ref": "the_ragnarok/the_redo#w2172"
+    },
+    {
+     "line": 76,
+     "aspect": "material",
+     "words": "ice-mirror",
+     "occ": [
+      "w1030occ7",
+      "p189occ24",
+      "w4582occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w1030occ7"
+    },
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "cavern floor",
+     "occ": [
+      "w7142occ2",
+      "w3710occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w7142occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 813,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ260",
+   "surface": "the sealed entrance",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "slick rock",
+     "occ": [
+      "w11165",
+      "w632occ7"
+     ],
+     "ref": "the_ragnarok/the_redo#w11165"
+    },
+    {
+     "line": 76,
+     "aspect": "water",
+     "words": "ice",
+     "occ": [
+      "w1030occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w1030occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "shape_size",
+     "words": "sheer ice wall",
+     "occ": [
+      "w1322occ2",
+      "w1030occ3",
+      "w1709occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w1322occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "material",
+     "words": "ice",
+     "occ": [
+      "w1030occ2"
+     ],
+     "ref": "the_ragnarok/the_redo#w1030occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "appearance",
+     "words": "shimmering",
+     "occ": [
+      "w4844occ8"
+     ],
+     "ref": "the_ragnarok/the_redo#w4844occ8"
+    },
+    {
+     "line": 76,
+     "aspect": "appearance",
+     "words": "translucent",
+     "occ": [
+      "w1225"
+     ],
+     "ref": "the_ragnarok/the_redo#w1225"
+    },
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "cavern floor",
+     "occ": [
+      "w7142occ2",
+      "w3710occ4"
+     ],
+     "ref": "the_ragnarok/the_redo#w7142occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "sealed entrance",
+     "occ": [
+      "w5138",
+      "w3573"
+     ],
+     "ref": "the_ragnarok/the_redo#w5138"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 76,
+     "aspect": "new place",
+     "words": "side gorge",
+     "occ": [
+      "w2961occ3",
+      "w11163"
+     ],
+     "ref": "the_ragnarok/the_redo#w2961occ3"
+    },
+    {
+     "line": 76,
+     "aspect": "new place",
+     "words": "glacial cavern",
+     "occ": [
+      "w2172",
+      "w7142"
+     ],
+     "ref": "the_ragnarok/the_redo#w2172"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 813,
+    "generated_tokens": 82,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "the_ragnarok/the_redo#w4483",
+   "surface": "scree",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10975",
+   "surface": "stonecrete walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w11001",
+   "surface": "duracrete",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10occ31",
+   "surface": "The squad",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ110",
+   "surface": "the chroniton storm",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w8619",
+   "surface": "steel girders",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w4376",
+   "surface": "forge heat",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ197",
+   "surface": "the folded air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w20occ205",
+   "surface": "the glacier ice",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w1030occ2",
+   "surface": "ice",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_ragnarok/the_redo#w10745",
+   "surface": "lush forest",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "the mountainside",
+   "seen_in": [
+    "the_ragnarok/the_redo#w6307",
+    "the_ragnarok/the_redo#w5814"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ5",
+    "the_ragnarok/the_redo#w20occ5"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Star Needle",
+   "seen_in": [
+    "the_ragnarok/the_redo#w10occ8"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w10occ8"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "a desert storm",
+   "seen_in": [
+    "the_ragnarok/the_redo#w1508",
+    "the_ragnarok/the_redo#w10931",
+    "the_ragnarok/the_redo#w20occ21"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w27occ12",
+    "the_ragnarok/the_redo#w27occ12",
+    "the_ragnarok/the_redo#w27occ12"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a frozen citadel",
+   "seen_in": [
+    "the_ragnarok/the_redo#w1508",
+    "the_ragnarok/the_redo#w10931",
+    "the_ragnarok/the_redo#w20occ21"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w27occ13",
+    "the_ragnarok/the_redo#w27occ13",
+    "the_ragnarok/the_redo#w27occ13"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the void itself",
+   "seen_in": [
+    "the_ragnarok/the_redo#w1508",
+    "the_ragnarok/the_redo#w10931",
+    "the_ragnarok/the_redo#w20occ21"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ21",
+    "the_ragnarok/the_redo#w20occ21",
+    "the_ragnarok/the_redo#w20occ21"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Needle",
+   "seen_in": [
+    "the_ragnarok/the_redo#w1508",
+    "the_ragnarok/the_redo#w10931",
+    "the_ragnarok/the_redo#w20occ167"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ22",
+    "the_ragnarok/the_redo#w20occ22",
+    "the_ragnarok/the_redo#w20occ168"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the wreckage-strewn canyon",
+   "seen_in": [
+    "the_ragnarok/the_redo#w1508",
+    "the_ragnarok/the_redo#w10931"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ23",
+    "the_ragnarok/the_redo#w20occ23"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Queen's hunters",
+   "seen_in": [
+    "the_ragnarok/the_redo#w10occ68"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w10occ69"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the canyon wall",
+   "seen_in": [
+    "the_ragnarok/the_redo#w10occ68"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ190"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the canyon floor",
+   "seen_in": [
+    "the_ragnarok/the_redo#w1942"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ30"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the airship",
+   "seen_in": [
+    "the_ragnarok/the_redo#w1942"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ32"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the vortex",
+   "seen_in": [
+    "the_ragnarok/the_redo#w1942",
+    "the_ragnarok/the_redo#w20occ121"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ34",
+    "the_ragnarok/the_redo#w20occ119"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the eye of your own storm",
+   "seen_in": [
+    "the_ragnarok/the_redo#w1942"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ35"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Varik",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ92"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w10983occ13"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Captain Elara",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ92"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w11015"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Star Needle",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ92",
+    "the_ragnarok/the_redo#w20occ154",
+    "the_ragnarok/the_redo#w20occ159"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ107",
+    "the_ragnarok/the_redo#w20occ157",
+    "the_ragnarok/the_redo#w20occ157"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the canyon",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ92"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ108"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the silent Star Needle",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ121"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ117"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the collapsed vortex site",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ129"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ129"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The wreck",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ145"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w10occ46"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The chroniton bleed",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ145"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w10occ48"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The applicator",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ145"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w10occ50"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the armor",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ145"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ151"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the canyon rim",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ159"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ154"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Spire",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ159"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ227"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The valley",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ159"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w10occ83"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the mountain",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ159"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ237"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the mountain shadows",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ159",
+    "the_ragnarok/the_redo#w10occ83"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ245",
+    "the_ragnarok/the_redo#w20occ245"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Needle's base",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ168"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ168"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "jagged peaks",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ190"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w11110"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "A temporal slipstream",
+   "seen_in": [
+    "the_ragnarok/the_redo#w233occ15"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w233occ15"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "a valley",
+   "seen_in": [
+    "the_ragnarok/the_redo#w233occ15"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w27occ70"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the glacier ice",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ208"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ205"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the valley",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ208"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w20occ213"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The valley below",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ237",
+    "the_ragnarok/the_redo#w10occ87"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w10occ83",
+    "the_ragnarok/the_redo#w10occ83"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "jagged fissure",
+   "seen_in": [
+    "the_ragnarok/the_redo#w27occ79"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w11110occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a side gorge",
+   "seen_in": [
+    "the_ragnarok/the_redo#w27occ82",
+    "the_ragnarok/the_redo#w27occ86"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w27occ82",
+    "the_ragnarok/the_redo#w27occ82"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "side gorge",
+   "seen_in": [
+    "the_ragnarok/the_redo#w27occ83",
+    "the_ragnarok/the_redo#w20occ260"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w2961occ3",
+    "the_ragnarok/the_redo#w2961occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a glacial cavern",
+   "seen_in": [
+    "the_ragnarok/the_redo#w27occ86"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w27occ86"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "glacial cavern",
+   "seen_in": [
+    "the_ragnarok/the_redo#w20occ260"
+   ],
+   "refs": [
+    "the_ragnarok/the_redo#w2172"
+   ],
+   "already_discovered": false
+  }
+ ],
+ "counts": {
+  "places": 59,
+  "skipped": 11,
+  "described": 51,
+  "no description": 8,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 280,
+  "unverified": 31,
+  "unauthorized": 1,
+  "unparsed_lines": 0,
+  "new_candidates": 20,
+  "model_seconds": 110.7
+ },
+ "seconds_total": 110.8,
+ "chapter_number": "032",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "84e05bdb400b"
+ },
+ "source": {
+  "path": "book_06_the_ragnarok/032_the_redo.md",
+  "sha256": "c0863955cced65b452594b89f7d6097bacd71db83e9b18ad2ca2a9996db41c9b"
+ },
+ "discovery": {
+  "file": "032 locations.json",
+  "sha256": "84e05bdb400bfff7313d37d6c2c79b671b1aae50a8b7537f63d57e7942068e8b",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

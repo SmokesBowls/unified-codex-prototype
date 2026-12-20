@@ -1,0 +1,4741 @@
+{
+ "chapter": "light_resonance_and_the_function/the_dragon_wars",
+ "chapter_number": "040",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "d5f5a61c8042",
+  "descriptions_sha": "9a652f8236b0"
+ },
+ "source": {
+  "path": "book_07_light_resonance_and_the_function/040_the_dragon_wars.md",
+  "sha256": "805ae68d3594e2f9091d3a549ab481535b35c160c1e896f4f58f3b9a0e94e26a"
+ },
+ "subjects": [
+  {
+   "key": "pool",
+   "variants": [
+    {
+     "surface": "the pool",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ2"
+    },
+    {
+     "surface": "The pool",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w562",
+     "occs": [
+      "w562"
+     ],
+     "line": 4,
+     "text": "pool",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w562occ2",
+     "occs": [
+      "w562occ2"
+     ],
+     "line": 4,
+     "text": "pool",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the pool",
+     "status": "described",
+     "facts": 12
+    },
+    {
+     "surface": "The pool",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "black",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2923",
+     "place": "The pool",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "ember-red",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w5575",
+     "place": "The pool",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "dark",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1698",
+     "place": "The pool",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "root-mass choking it",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2648",
+     "place": "The pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "metal vines",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w6899",
+     "place": "The pool",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "Azure light",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12530",
+     "place": "The pool",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "storm",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4716",
+     "place": "The pool",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "light dimmed",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1136occ2",
+     "place": "the pool",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "Droplets fell like molten lead",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12988",
+     "place": "the pool",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "searing water into toxic steam",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7174",
+     "place": "the pool",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "petrified root-island",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11746",
+     "place": "The pool",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "phosphorescent ichor",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11925",
+     "place": "The pool",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "toxic steam",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12989",
+     "place": "The pool",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "appearance",
+     "words": "black",
+     "occ": [
+      "w2923"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2923",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "appearance",
+     "words": "ember-red",
+     "occ": [
+      "w5575",
+      "p189occ3",
+      "w794"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w5575",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "dark",
+     "occ": [
+      "w1698"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1698",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "root-mass choking it",
+     "occ": [
+      "w2648",
+      "p189occ2",
+      "w2496",
+      "w8044",
+      "w281"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2648",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "metal vines",
+     "occ": [
+      "w6899",
+      "w11574"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w6899",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "Azure light",
+     "occ": [
+      "w12530",
+      "w1136"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12530",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "storm",
+     "occ": [
+      "w4716"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4716",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "function",
+     "words": "light dimmed",
+     "occ": [
+      "w1136occ2",
+      "w1822"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1136occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "Droplets fell like molten lead",
+     "occ": [
+      "w12988",
+      "w584",
+      "w32",
+      "w1681",
+      "w2568"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12988",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "searing water into toxic steam",
+     "occ": [
+      "w7174",
+      "w571",
+      "w65occ2",
+      "w12989",
+      "w1553"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7174",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "petrified root-island",
+     "occ": [
+      "w11746",
+      "w2648occ2",
+      "p189occ4",
+      "w2063"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11746",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "phosphorescent ichor",
+     "occ": [
+      "w11925",
+      "w12863"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11925",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "toxic steam",
+     "occ": [
+      "w12989",
+      "w1553"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12989",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.2,
+    "truncated": false,
+    "prompt_tokens": 1092,
+    "generated_tokens": 186,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\n4 | appearance | black\n4 | appearance | ember-red\n4 | surroundings | dark\n4 | surroundings | root-mass choking it\n4 | surroundings | metal vines\n4 | surroundings | Azure light\n4 | surroundings | storm\n4 | function | light dimmed\n6 | surroundings | Droplets fell like molten lead\n6 | surroundings | searing water into toxic steam\n6 | surroundings | petrified root-island\n6 | surroundings | phosphorescent ichor\n6 | surroundings | toxic steam"
+  },
+  {
+   "key": "root-mass",
+   "variants": [
+    {
+     "surface": "the root-mass",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2648",
+     "occs": [
+      "w2648",
+      "p189occ2",
+      "w2496"
+     ],
+     "line": 4,
+     "text": "root-mass",
+     "pass1": "model"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2648occ3",
+     "occs": [
+      "w2648occ3",
+      "p189occ7",
+      "w2496occ2"
+     ],
+     "line": 10,
+     "text": "root-mass",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "luminaire",
+   "variants": [
+    {
+     "surface": "The Luminaire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ2"
+    },
+    {
+     "surface": "the Luminaire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11797",
+     "occs": [
+      "w11797"
+     ],
+     "line": 4,
+     "text": "Luminaire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11797occ2",
+     "occs": [
+      "w11797occ2"
+     ],
+     "line": 4,
+     "text": "Luminaire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11797occ3",
+     "occs": [
+      "w11797occ3"
+     ],
+     "line": 6,
+     "text": "Luminaire",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11797occ4",
+     "occs": [
+      "w11797occ4"
+     ],
+     "line": 10,
+     "text": "Luminaire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11797occ5",
+     "occs": [
+      "w11797occ5"
+     ],
+     "line": 48,
+     "text": "Luminaire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11797occ6",
+     "occs": [
+      "w11797occ6"
+     ],
+     "line": 50,
+     "text": "Luminaire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11797occ7",
+     "occs": [
+      "w11797occ7"
+     ],
+     "line": 52,
+     "text": "Luminaire",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Luminaire",
+     "status": "described",
+     "facts": 18
+    },
+    {
+     "surface": "the Luminaire",
+     "status": "described",
+     "facts": 16
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6,
+    10,
+    48,
+    50,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "Azure light flared from his gauntlet",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12530",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "The Luminaire’s pulse stuttered",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ2",
+     "place": "the Luminaire",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "Reflections cleared",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12983",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "The pool churned black",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ3",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "the Luminaire’s light dimmed to ember-red",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ8",
+     "place": "the Luminaire",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "root-mass choking it",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2648",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "metal vines",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w6899",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "the storm stilled",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ6",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "the dark",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ10",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "chroniton crystals fractured",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10964",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "Droplets fell like molten lead",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12988",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "searing water into toxic steam",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7174",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "petrified root-island",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11746",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "phosphorescent ichor",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11925",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "Legionnaires formed overlapping arcs",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12416",
+     "place": "The Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "sparking lances",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11782",
+     "place": "The Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "rig",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12738",
+     "place": "The Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "blade singing",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4553",
+     "place": "The Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "rig spitting diagnostics",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12738",
+     "place": "the Luminaire",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "The cavern groaned",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ5",
+     "place": "the Luminaire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 4,
+     "kind": "place",
+     "words": "The Luminaire's pulse stuttered",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 4,
+     "kind": "place",
+     "words": "The Luminaire's light dimmed to ember-red",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 6,
+     "kind": "figurative",
+     "words": "The Luminaire wasn't a tool. It was a wounded god.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 10,
+     "kind": "place",
+     "words": "The Luminaire flared—not predatory, but *awakening",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 48,
+     "kind": "place",
+     "words": "Luminaire's brief purification",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 50,
+     "kind": "place",
+     "words": "Mika's shieldbearers amplified Luminaire's fading pulse",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 52,
+     "kind": "place",
+     "words": "Luminaire's song—whole, triumphant, harmonious—exploded outward",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.6,
+    "truncated": false,
+    "prompt_tokens": 2092,
+    "generated_tokens": 263,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\nf19 | no\nf20 | no\n4 | place | The Luminaire's pulse stuttered\n4 | place | The Luminaire's light dimmed to ember-red\n6 | figurative | The Luminaire wasn't a tool. It was a wounded god.\n10 | place | The Luminaire flared—not predatory, but *awakening*\n48 | place | Luminaire's brief purification\n50 | place | Mika's shieldbearers amplified Luminaire's fading pulse\n52 | place | Luminaire's song—whole, triumphant, harmonious—exploded outward"
+  },
+  {
+   "key": "cavern",
+   "variants": [
+    {
+     "surface": "The cavern",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7142",
+     "occs": [
+      "w7142"
+     ],
+     "line": 6,
+     "text": "cavern",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7142occ2",
+     "occs": [
+      "w7142occ2"
+     ],
+     "line": 10,
+     "text": "cavern",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The cavern",
+     "status": "incomplete",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "The cavern groaned—a sound of tectonic agony.",
+     "occ": [
+      "w10occ5",
+      "w7142",
+      "w5219",
+      "p9occ3",
+      "w27occ3",
+      "w567",
+      "w38",
+      "w431",
+      "w4850",
+      "p7occ24"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "The walls dissolved into starlight. The cavern vanished.",
+     "occ": [
+      "w10occ12",
+      "w1114",
+      "w5127",
+      "w65occ4",
+      "w2749",
+      "p7occ54",
+      "w10occ13",
+      "w7142occ2",
+      "w5599",
+      "p7occ55"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ12",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 980,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\n6 | surroundings | The cavern groaned—a sound of tectonic agony.\n10 | surroundings | The walls dissolved into starlight. The cavern vanished."
+  },
+  {
+   "key": "lakebed",
+   "variants": [
+    {
+     "surface": "the lakebed",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ20"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12997",
+     "occs": [
+      "w12997"
+     ],
+     "line": 8,
+     "text": "lakebed",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lakebed",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "Below Geralt’s boots",
+     "occ": [
+      "w2843",
+      "w6822occ5",
+      "p4552occ18",
+      "w11037"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2843",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 734,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n8 | surroundings | Below Geralt's boots"
+  },
+  {
+   "key": "spire",
+   "variants": [
+    {
+     "surface": "The spire",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ11"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655",
+     "occs": [
+      "w4655"
+     ],
+     "line": 10,
+     "text": "spire",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11128",
+     "occs": [
+      "w11128"
+     ],
+     "line": 10,
+     "text": "Spire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11128occ2",
+     "occs": [
+      "w11128occ2"
+     ],
+     "line": 14,
+     "text": "Spire",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ2",
+     "occs": [
+      "w4655occ2"
+     ],
+     "line": 14,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ3",
+     "occs": [
+      "w4655occ3"
+     ],
+     "line": 16,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ4",
+     "occs": [
+      "w4655occ4"
+     ],
+     "line": 18,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ5",
+     "occs": [
+      "w4655occ5"
+     ],
+     "line": 22,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ6",
+     "occs": [
+      "w4655occ6"
+     ],
+     "line": 22,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ7",
+     "occs": [
+      "w4655occ7"
+     ],
+     "line": 22,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ8",
+     "occs": [
+      "w4655occ8"
+     ],
+     "line": 24,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ9",
+     "occs": [
+      "w4655occ9"
+     ],
+     "line": 26,
+     "text": "spire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ10",
+     "occs": [
+      "w4655occ10"
+     ],
+     "line": 26,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ11",
+     "occs": [
+      "w4655occ11"
+     ],
+     "line": 32,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ12",
+     "occs": [
+      "w4655occ12"
+     ],
+     "line": 32,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ13",
+     "occs": [
+      "w4655occ13"
+     ],
+     "line": 34,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11128occ3",
+     "occs": [
+      "w11128occ3"
+     ],
+     "line": 48,
+     "text": "Spire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ14",
+     "occs": [
+      "w4655occ14"
+     ],
+     "line": 48,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4655occ15",
+     "occs": [
+      "w4655occ15"
+     ],
+     "line": 50,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11128occ4",
+     "occs": [
+      "w11128occ4"
+     ],
+     "line": 52,
+     "text": "Spire",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The spire",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    14,
+    16,
+    18,
+    22,
+    24,
+    26,
+    32,
+    34,
+    48,
+    50,
+    52
+   ],
+   "unread_lines": [
+    12
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "pure, blinding white",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w39",
+     "place": "The spire",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "The spire",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ11",
+     "place": "The spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "The Luminaire flared",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ10",
+     "place": "The spire",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "The walls dissolved into starlight",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ12",
+     "place": "The spire",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "Above the dunes",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8001occ2",
+     "place": "The spire",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "Earth’s Spire",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w116",
+     "place": "The spire",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "obsidian glass",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4603",
+     "place": "The spire",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "the lake flowed clear",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ25",
+     "place": "The spire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.7,
+    "truncated": false,
+    "prompt_tokens": 3558,
+    "generated_tokens": 157,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | figurative\no4 | figurative\no5 | place\no6 | figurative\no7 | place\no8 | figurative\no9 | figurative\no10 | figurative\no11 | place\no12 | place\no13 | figurative\no14 | figurative\no15 | figurative\no16 | place\no17 | figurative\no18 | figurative\no19 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no"
+  },
+  {
+   "key": "dunes",
+   "variants": [
+    {
+     "surface": "the dunes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ23"
+    },
+    {
+     "surface": "The dunes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ17"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2229",
+     "occs": [
+      "w2229"
+     ],
+     "line": 10,
+     "text": "dunes",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2229occ2",
+     "occs": [
+      "w2229occ2"
+     ],
+     "line": 16,
+     "text": "dunes",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2229occ3",
+     "occs": [
+      "w2229occ3"
+     ],
+     "line": 52,
+     "text": "dunes",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the dunes",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "The dunes",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    12,
+    16,
+    18,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "green glow",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1119",
+     "place": "the dunes",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "blue",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w449",
+     "place": "the dunes",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "pure, blinding white",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w39",
+     "place": "the dunes",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "flared gold",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w5076occ3",
+     "place": "the dunes",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "Above the dunes",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8001occ2",
+     "place": "the dunes",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "obsidian glass",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4603",
+     "place": "the dunes",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "The dunes shimmered",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ17",
+     "place": "The dunes",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "Not with heat. With transit signatures.",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1028occ5",
+     "place": "The dunes",
+     "verdict": "yes"
+    },
+    {
+     "line": 18,
+     "words": "The sand hardened beneath Geralt’s boots.",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ19",
+     "place": "The dunes",
+     "verdict": "yes"
+    },
+    {
+     "line": 18,
+     "words": "Silver light bled from cracks, forming a vast sigil—a dragon coiled around a spire.",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13011",
+     "place": "The dunes",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "Sand fused into obsidian beneath them.",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2218",
+     "place": "The dunes",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "Above the dunes",
+     "occ": [
+      "w8001occ2",
+      "w20occ23",
+      "w2229"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8001occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "appearance",
+     "words": "The dunes shimmered",
+     "occ": [
+      "w10occ17",
+      "w2229occ2",
+      "w3284"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ17",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "Not with heat. With transit signatures.",
+     "occ": [
+      "w1028occ5",
+      "w88occ4",
+      "w536",
+      "p7occ90",
+      "w4223",
+      "w5095",
+      "w151occ2",
+      "p7occ91"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1028occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "The sand hardened beneath Geralt’s boots.",
+     "occ": [
+      "w10occ19",
+      "w1312occ2",
+      "w9848",
+      "w341",
+      "w6822occ12",
+      "p4552occ32",
+      "w11037occ2",
+      "p7occ101"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ19",
+     "in_pass2": true
+    },
+    {
+     "line": 18,
+     "kind": "appearance",
+     "words": "Silver light bled from cracks, forming a vast sigil—a dragon coiled around a spire.",
+     "occ": [
+      "w13011",
+      "w1136occ6",
+      "w3572",
+      "w63occ4",
+      "w629",
+      "p26occ36",
+      "w120occ2",
+      "w27occ11",
+      "w2181",
+      "w9241",
+      "p9occ15",
+      "w27occ12",
+      "w9129occ2",
+      "w5616occ2",
+      "w267",
+      "w27occ13",
+      "w4655occ4",
+      "p7occ102"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13011",
+     "in_pass2": true
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "Sand fused into obsidian beneath them.",
+     "occ": [
+      "w2218",
+      "w4842occ3",
+      "w65occ6",
+      "w4603occ2",
+      "w341occ2",
+      "w147",
+      "p7occ113"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2218",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "pure resonance washed over Martian dunes",
+     "occ": [
+      "w39occ2",
+      "w496occ8",
+      "w11468occ3",
+      "w490occ4",
+      "w13030occ3",
+      "w2229occ3"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w39occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.5,
+    "truncated": false,
+    "prompt_tokens": 1590,
+    "generated_tokens": 176,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | no\nf11 | yes\n10 | surroundings | Above the dunes\n16 | appearance | The dunes shimmered\n16 | surroundings | Not with heat. With transit signatures.\n18 | surroundings | The sand hardened beneath Geralt's boots.\n18 | appearance | Silver light bled from cracks, forming a vast sigil—a dragon coiled around a spire.\n18 | surroundings | Sand fused into obsidian beneath them.\n52 | surroundings | pure resonance washed over Martian dunes"
+  },
+  {
+   "key": "earth's spire",
+   "variants": [
+    {
+     "surface": "Earth’s Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w116"
+    },
+    {
+     "surface": "Earth’s spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w116occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w116",
+     "occs": [
+      "w116",
+      "p4552occ22",
+      "w11128"
+     ],
+     "line": 10,
+     "text": "Earth’s Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w116occ2",
+     "occs": [
+      "w116occ2",
+      "p4552occ30",
+      "w4655occ3"
+     ],
+     "line": 16,
+     "text": "Earth’s spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth’s Spire",
+     "status": "described",
+     "facts": 8
+    },
+    {
+     "surface": "Earth’s spire",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    12,
+    16,
+    18
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "green glow",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1119",
+     "place": "Earth’s Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "blue",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w449",
+     "place": "Earth’s Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "pure, blinding white",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w39",
+     "place": "Earth’s Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "flared gold",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w5076occ3",
+     "place": "Earth’s Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "walls dissolved into starlight",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1114",
+     "place": "Earth’s Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "Above the dunes",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8001occ2",
+     "place": "Earth’s Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "obsidian glass",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4603",
+     "place": "Earth’s Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "lake flowed clear",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12945",
+     "place": "Earth’s Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "Above, Earth’s spire pulsed gold",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8001occ3",
+     "place": "Earth’s spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 18,
+     "words": "The sand hardened beneath Geralt’s boots",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ19",
+     "place": "Earth’s spire",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "Silver light bled from cracks",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13011",
+     "place": "Earth’s spire",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "a vast sigil—a dragon coiled around a spire",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w27occ11",
+     "place": "Earth’s spire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "Above the dunes",
+     "occ": [
+      "w8001occ2",
+      "w20occ23",
+      "w2229"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8001occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 10,
+     "kind": "appearance",
+     "words": "Earth’s Spire flared gold",
+     "occ": [
+      "w116",
+      "p4552occ22",
+      "w11128",
+      "w5076occ3",
+      "w7454"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w116",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "Above, Earth’s spire pulsed gold",
+     "occ": [
+      "w8001occ3",
+      "p26occ35",
+      "w116occ2",
+      "p4552occ30",
+      "w4655occ3",
+      "w2167occ2",
+      "w7454occ2"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8001occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 1397,
+    "generated_tokens": 111,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | yes\nf7 | no\nf8 | no\nf9 | yes\nf10 | no\nf11 | no\nf12 | no\n10 | surroundings | Above the dunes\n10 | appearance | Earth's Spire flared gold\n16 | surroundings | Above, Earth's spire pulsed gold"
+  },
+  {
+   "key": "lake",
+   "variants": [
+    {
+     "surface": "the lake",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ25"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12945",
+     "occs": [
+      "w12945"
+     ],
+     "line": 12,
+     "text": "lake",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lake",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 12,
+     "words": "the lake flowed clear",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ25",
+     "place": "the lake",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "Healing",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2795",
+     "place": "the lake",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "Mika touched the liquid—not teal, but silver",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7362occ4",
+     "place": "the lake",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "appearance",
+     "words": "the lake flowed clear",
+     "occ": [
+      "w20occ25",
+      "w12945",
+      "w31",
+      "w1867"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ25",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 782,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | yes\n12 | appearance | the lake flowed clear"
+  },
+  {
+   "key": "horizon",
+   "variants": [
+    {
+     "surface": "the horizon",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ35"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1613",
+     "occs": [
+      "w1613"
+     ],
+     "line": 12,
+     "text": "horizon",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1613occ2",
+     "occs": [
+      "w1613occ2"
+     ],
+     "line": 22,
+     "text": "horizon",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     22,
+     22
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the horizon",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    22
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 22,
+     "words": "Sand replaced by rusted regolith",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2218occ2",
+     "place": "the horizon",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "The Mars spire stabbed the horizon—cracked, weeping violet corruption",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ24",
+     "place": "the horizon",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Behind them, the silver gateway collapsed",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1578",
+     "place": "the horizon",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Ahead, shambling forms emerged from dust-devils",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10558",
+     "place": "the horizon",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Twisted spire-constructs. Half-metal, half-flesh",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13029",
+     "place": "the horizon",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 12,
+     "kind": "place",
+     "words": "the horizon",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 22,
+     "kind": "place",
+     "words": "the horizon",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 1058,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n12 | place | the horizon\n22 | place | the horizon"
+  },
+  {
+   "key": "mars",
+   "variants": [
+    {
+     "surface": "Mars",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002",
+     "occs": [
+      "w13002"
+     ],
+     "line": 12,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ2",
+     "occs": [
+      "w13002occ2"
+     ],
+     "line": 14,
+     "text": "Mars",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ3",
+     "occs": [
+      "w13002occ3"
+     ],
+     "line": 16,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ4",
+     "occs": [
+      "w13002occ4"
+     ],
+     "line": 20,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ5",
+     "occs": [
+      "w13002occ5"
+     ],
+     "line": 22,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ6",
+     "occs": [
+      "w13002occ6"
+     ],
+     "line": 26,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ7",
+     "occs": [
+      "w13002occ7"
+     ],
+     "line": 32,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ8",
+     "occs": [
+      "w13002occ8"
+     ],
+     "line": 48,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ9",
+     "occs": [
+      "w13002occ9"
+     ],
+     "line": 52,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ10",
+     "occs": [
+      "w13002occ10"
+     ],
+     "line": 52,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mars",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    14,
+    16,
+    20,
+    22,
+    26,
+    32,
+    48,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "scarred, crimson",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4618occ2",
+     "place": "Mars",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "black",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2923occ2",
+     "place": "Mars",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Sand replaced by rusted regolith",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2218occ2",
+     "place": "Mars",
+     "verdict": "yes"
+    },
+    {
+     "line": 22,
+     "words": "The Mars spire stabbed the horizon—cracked, weeping violet corruption",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ24",
+     "place": "Mars",
+     "verdict": "yes"
+    },
+    {
+     "line": 22,
+     "words": "dust-devils",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2508",
+     "place": "Mars",
+     "verdict": "yes"
+    },
+    {
+     "line": 52,
+     "words": "Gleaming obsidian replaced weeping wounds",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13131",
+     "place": "Mars",
+     "verdict": "yes"
+    },
+    {
+     "line": 52,
+     "words": "Martian dunes",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13030occ3",
+     "place": "Mars",
+     "verdict": "yes"
+    },
+    {
+     "line": 52,
+     "words": "Above, the cosmic battle faltered",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8001occ6",
+     "place": "Mars",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 12,
+     "kind": "place",
+     "words": "Mars, scarred and waiting",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 14,
+     "kind": "place",
+     "words": "Mars Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 16,
+     "kind": "place",
+     "words": "Mars' coordinates",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 20,
+     "kind": "place",
+     "words": "Mars loomed—scarred, crimson, waiting",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 22,
+     "kind": "place",
+     "words": "The Mars spire stabbed the horizon—cracked, weeping violet corruption",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 26,
+     "kind": "place",
+     "words": "Mars' dissonance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 32,
+     "kind": "place",
+     "words": "Mars' dissonance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 48,
+     "kind": "place",
+     "words": "The Mars Spire pulsed, its violet corruption recoiling",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 52,
+     "kind": "place",
+     "words": "The Mars Spire flared blinding gold",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 52,
+     "kind": "place",
+     "words": "as Mars dissolved",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.3,
+    "truncated": false,
+    "prompt_tokens": 2665,
+    "generated_tokens": 222,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | no\n12 | place | Mars, scarred and waiting\n14 | place | Mars Spire\n16 | place | Mars' coordinates\n20 | place | Mars loomed—scarred, crimson, waiting\n22 | place | The Mars spire stabbed the horizon—cracked, weeping violet corruption\n26 | place | Mars' dissonance\n32 | place | Mars' dissonance\n48 | place | The Mars Spire pulsed, its violet corruption recoiling\n52 | place | The Mars Spire flared blinding gold\n52 | place | as Mars dissolved"
+  },
+  {
+   "key": "mars spire",
+   "variants": [
+    {
+     "surface": "Mars Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ2"
+    },
+    {
+     "surface": "The Mars spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ24"
+    },
+    {
+     "surface": "The Mars Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ39"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ2",
+     "occs": [
+      "w13002occ2",
+      "w11128occ2"
+     ],
+     "line": 14,
+     "text": "Mars Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ5",
+     "occs": [
+      "w13002occ5",
+      "w4655occ5"
+     ],
+     "line": 22,
+     "text": "Mars spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ8",
+     "occs": [
+      "w13002occ8",
+      "w11128occ3"
+     ],
+     "line": 48,
+     "text": "Mars Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ9",
+     "occs": [
+      "w13002occ9",
+      "w11128occ4"
+     ],
+     "line": 52,
+     "text": "Mars Spire",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mars Spire",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "The Mars spire",
+     "status": "described",
+     "facts": 7
+    },
+    {
+     "surface": "The Mars Spire",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    16,
+    22,
+    48,
+    50,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "Warm. Welcoming.",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w6911",
+     "place": "Mars Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "Mars Spire",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ2",
+     "place": "Mars Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "The dunes shimmered.",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ17",
+     "place": "Mars Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "Above, Earth’s spire pulsed gold.",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8001occ3",
+     "place": "Mars Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "cracked, weeping violet corruption",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2010occ2",
+     "place": "The Mars spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 22,
+     "words": "The Mars spire stabbed the horizon",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ24",
+     "place": "The Mars spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 22,
+     "words": "Half-metal, half-flesh",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10310",
+     "place": "The Mars spire",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Sand replaced by rusted regolith",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2218occ2",
+     "place": "The Mars spire",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "dust-devils",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2508",
+     "place": "The Mars spire",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Martian cold",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13030",
+     "place": "The Mars spire",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "the spire’s broken heartbeat",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ38",
+     "place": "The Mars spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "The Mars Spire",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ39",
+     "place": "The Mars Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "violet corruption",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7233occ4",
+     "place": "The Mars Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "fused glass ground",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4842occ5",
+     "place": "The Mars Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "dragon-spire sigil",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w9129occ5",
+     "place": "The Mars Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 50,
+     "words": "core nexus",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w104occ4",
+     "place": "The Mars Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 50,
+     "words": "corrupted crystal",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4792",
+     "place": "The Mars Spire",
+     "verdict": "no"
+    },
+    {
+     "line": 50,
+     "words": "deep within the spire’s base",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w494occ3",
+     "place": "The Mars Spire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 22,
+     "kind": "appearance",
+     "words": "cracked, weeping violet corruption",
+     "occ": [
+      "w2010occ2",
+      "p26occ45",
+      "w7063occ2",
+      "w7233",
+      "w5265occ2"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2010occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "appearance",
+     "words": "The Mars spire stabbed the horizon",
+     "occ": [
+      "w10occ24",
+      "w13002occ5",
+      "w4655occ5",
+      "w12943",
+      "w20occ35",
+      "w1613occ2"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ24",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "Sand replaced by rusted regolith",
+     "occ": [
+      "w2218occ2",
+      "w7144",
+      "w618occ2",
+      "w13026",
+      "w13027"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2218occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "dust-devils",
+     "occ": [
+      "w2508",
+      "p189occ16",
+      "w11410"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2508",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "Martian cold",
+     "occ": [
+      "w13030",
+      "w2268occ2"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13030",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "function",
+     "words": "the spire’s broken heartbeat",
+     "occ": [
+      "w20occ38",
+      "w4655occ7",
+      "p4552occ40",
+      "w2530occ2",
+      "w1450occ2"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ38",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "appearance",
+     "words": "The Mars Spire",
+     "occ": [
+      "w10occ39",
+      "w13002occ8",
+      "w11128occ3"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ39",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "appearance",
+     "words": "violet corruption",
+     "occ": [
+      "w7233occ4",
+      "w5265occ7"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7233occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "fused glass ground",
+     "occ": [
+      "w4842occ5",
+      "w1227occ4",
+      "w196"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4842occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "dragon-spire sigil",
+     "occ": [
+      "w9129occ5",
+      "p189occ34",
+      "w4655occ14",
+      "w9241occ3"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w9129occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "deep within the spire’s base",
+     "occ": [
+      "w494occ3",
+      "w258occ4",
+      "w20occ70",
+      "w4655occ15",
+      "p4552occ83",
+      "w2480occ3"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w494occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 14,
+     "kind": "other",
+     "words": "Mars Spire",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.2,
+    "truncated": false,
+    "prompt_tokens": 1921,
+    "generated_tokens": 249,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | yes\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | yes\nf12 | yes\nf13 | yes\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\n14 | other | \"Mars Spire\"\n22 | appearance | cracked, weeping violet corruption\n22 | appearance | The Mars spire stabbed the horizon\n22 | surroundings | Sand replaced by rusted regolith\n22 | surroundings | dust-devils\n22 | surroundings | Martian cold\n22 | function | the spire's broken heartbeat\n48 | appearance | The Mars Spire\n48 | appearance | violet corruption\n48 | surroundings | fused glass ground\n48 | surroundings | dragon-spire sigil\n50 | surroundings | deep within the spire's base"
+  },
+  {
+   "key": "sand",
+   "variants": [
+    {
+     "surface": "the sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ29"
+    },
+    {
+     "surface": "The sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ19"
+    },
+    {
+     "surface": "Sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w2218occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1312",
+     "occs": [
+      "w1312"
+     ],
+     "line": 14,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1312occ2",
+     "occs": [
+      "w1312occ2"
+     ],
+     "line": 18,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2218",
+     "occs": [
+      "w2218"
+     ],
+     "line": 18,
+     "text": "Sand",
+     "pass1": "text match"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2218occ2",
+     "occs": [
+      "w2218occ2"
+     ],
+     "line": 22,
+     "text": "Sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1312occ3",
+     "occs": [
+      "w1312occ3"
+     ],
+     "line": 26,
+     "text": "sand",
+     "pass1": "missing"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1312occ4",
+     "occs": [
+      "w1312occ4"
+     ],
+     "line": 44,
+     "text": "sand",
+     "pass1": "missing"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1312occ5",
+     "occs": [
+      "w1312occ5"
+     ],
+     "line": 50,
+     "text": "sand",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "desert",
+   "variants": [
+    {
+     "surface": "The desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ16"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1508",
+     "occs": [
+      "w1508"
+     ],
+     "line": 14,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The desert",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "Warm. Welcoming.",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w6911",
+     "place": "The desert",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "sand",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1312",
+     "place": "The desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "The desert wind carried whispers",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ16",
+     "place": "The desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "The dunes shimmered",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ17",
+     "place": "The desert",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "The desert wind carried whispers",
+     "occ": [
+      "w10occ16",
+      "w1508",
+      "w579",
+      "w331",
+      "w4233"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ16",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "The dunes shimmered",
+     "occ": [
+      "w10occ17",
+      "w2229occ2",
+      "w3284"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ17",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 898,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\n14 | surroundings | The desert wind carried whispers\n16 | surroundings | The dunes shimmered"
+  },
+  {
+   "key": "dragon nebula",
+   "variants": [
+    {
+     "surface": "The Dragon Nebula",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ18"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4535occ2",
+     "occs": [
+      "w4535occ2",
+      "w13003"
+     ],
+     "line": 12,
+     "text": "Dragon Nebula",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4535occ4",
+     "occs": [
+      "w4535occ4",
+      "w13003occ2"
+     ],
+     "line": 16,
+     "text": "Dragon Nebula",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4535occ5",
+     "occs": [
+      "w4535occ5",
+      "w13003occ4"
+     ],
+     "line": 26,
+     "text": "Dragon Nebula",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4535occ6",
+     "occs": [
+      "w4535occ6",
+      "w13003occ5"
+     ],
+     "line": 32,
+     "text": "Dragon Nebula",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4535occ7",
+     "occs": [
+      "w4535occ7",
+      "w13003occ6"
+     ],
+     "line": 46,
+     "text": "Dragon Nebula",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4535occ8",
+     "occs": [
+      "w4535occ8",
+      "w13003occ7"
+     ],
+     "line": 52,
+     "text": "Dragon Nebula",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Dragon Nebula",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    16,
+    26,
+    32,
+    46,
+    48,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "The dunes shimmered",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ17",
+     "place": "The Dragon Nebula",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "cosmic storm",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w58occ3",
+     "place": "The Dragon Nebula",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "Mars Spire",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ8",
+     "place": "The Dragon Nebula",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "fused glass ground",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4842occ5",
+     "place": "The Dragon Nebula",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "appearance",
+     "words": "shimmering beyond time",
+     "occ": [
+      "w4844",
+      "w378",
+      "w328"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4844",
+     "in_pass2": false
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "Above",
+     "occ": [
+      "w8001occ3"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8001occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "appearance",
+     "words": "shimmered",
+     "occ": [
+      "w3284occ3"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w3284occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "T’Zurakai’s sapphire gaze tracking every branching doom",
+     "occ": [
+      "w12628",
+      "p13089",
+      "p4791occ4",
+      "w8714",
+      "w12341",
+      "w1648occ2",
+      "w4431",
+      "w1116occ2",
+      "w5539occ2",
+      "w4002"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12628",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "cosmic storm above",
+     "occ": [
+      "w58occ3",
+      "w4716occ6",
+      "w1213"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w58occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "appearance",
+     "words": "shimmered",
+     "occ": [
+      "w3284occ4"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w3284occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 2029,
+    "generated_tokens": 111,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n12 | appearance | shimmering beyond time\n16 | surroundings | Above\n26 | appearance | shimmered\n32 | surroundings | T'Zurakai's sapphire gaze tracking every branching doom\n46 | surroundings | cosmic storm above\n52 | appearance | shimmered"
+  },
+  {
+   "key": "dragonwayne nebula",
+   "variants": [
+    {
+     "surface": "The Dragonwayne Nebula",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ23"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13023",
+     "occs": [
+      "w13023",
+      "w13003occ3"
+     ],
+     "line": 20,
+     "text": "Dragonwayne Nebula",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Dragonwayne Nebula",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    22
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "The Dragonwayne Nebula shimmered in the black",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ23",
+     "place": "The Dragonwayne Nebula",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "Mars loomed—scarred, crimson, waiting",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ4",
+     "place": "The Dragonwayne Nebula",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Sand replaced by rusted regolith",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2218occ2",
+     "place": "The Dragonwayne Nebula",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "The Mars spire stabbed the horizon—cracked, weeping violet corruption",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ24",
+     "place": "The Dragonwayne Nebula",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "dust-devils",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2508",
+     "place": "The Dragonwayne Nebula",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "The Dragonwayne Nebula shimmered in the black",
+     "occ": [
+      "w10occ23",
+      "w13023",
+      "w13003occ3",
+      "w3284occ2",
+      "w19occ7",
+      "w20occ34",
+      "w2923occ2"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ23",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 1036,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n20 | surroundings | The Dragonwayne Nebula shimmered in the black"
+  },
+  {
+   "key": "landing",
+   "variants": [
+    {
+     "surface": "Landing",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w7419"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7419",
+     "occs": [
+      "w7419"
+     ],
+     "line": 22,
+     "text": "Landing",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Landing",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 22,
+     "words": "rusted regolith",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13026",
+     "place": "Landing",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "cracked, weeping violet corruption",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2010occ2",
+     "place": "Landing",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Mars spire",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13002occ5",
+     "place": "Landing",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "silver gateway",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7438occ3",
+     "place": "Landing",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "dust-devils",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2508",
+     "place": "Landing",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Twisted spire-constructs",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13029",
+     "place": "Landing",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Half-metal, half-flesh",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10310",
+     "place": "Landing",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Martian cold",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13030",
+     "place": "Landing",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Warmth",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8881",
+     "place": "Landing",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 22,
+     "kind": "place",
+     "words": "Landing was impact. Bone-jarring. Sand replaced by rusted regolith. The Mars spire stabbed the horizon—cracked, weeping violet corruption.",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 849,
+    "generated_tokens": 88,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n22 | place | Landing was impact. Bone-jarring. Sand replaced by rusted regolith. The Mars spire stabbed the horizon—cracked, weeping violet corruption."
+  },
+  {
+   "key": "rusted regolith",
+   "variants": [
+    {
+     "surface": "rusted regolith",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w13026"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13026",
+     "occs": [
+      "w13026",
+      "w13027"
+     ],
+     "line": 22,
+     "text": "rusted regolith",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "silver gateway",
+   "variants": [
+    {
+     "surface": "the silver gateway",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ36"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7438occ3",
+     "occs": [
+      "w7438occ3",
+      "w8896occ2"
+     ],
+     "line": 22,
+     "text": "silver gateway",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the silver gateway",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 22,
+     "words": "Sand replaced by rusted regolith",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2218occ2",
+     "place": "the silver gateway",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "The Mars spire stabbed the horizon",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ24",
+     "place": "the silver gateway",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "the silver gateway collapsed",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ36",
+     "place": "the silver gateway",
+     "verdict": "yes"
+    },
+    {
+     "line": 22,
+     "words": "dust-devils",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2508",
+     "place": "the silver gateway",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Warmth against Martian cold",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8881",
+     "place": "the silver gateway",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Silence fell",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w663occ2",
+     "place": "the silver gateway",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 22,
+     "kind": "former_state",
+     "words": "the silver gateway collapsed",
+     "occ": [
+      "w20occ36",
+      "w7438occ3",
+      "w8896occ2",
+      "w1910occ2"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ36",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 835,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\n22 | former_state | the silver gateway collapsed"
+  },
+  {
+   "key": "dust-devils",
+   "variants": [
+    {
+     "surface": "dust-devils",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w2508"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2508",
+     "occs": [
+      "w2508",
+      "p189occ16",
+      "w11410"
+     ],
+     "line": 22,
+     "text": "dust-devils",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "dust-devils",
+     "status": "described",
+     "facts": 25
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22,
+    24
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 22,
+     "words": "Sand replaced by rusted regolith",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2218occ2",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "The Mars spire stabbed the horizon",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ24",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "the silver gateway collapsed",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ36",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "shambling forms emerged from dust-devils",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13028",
+     "place": "dust-devils",
+     "verdict": "yes"
+    },
+    {
+     "line": 22,
+     "words": "Twisted spire-constructs",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13029",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Half-metal, half-flesh",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10310",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Luminara’s light pulsed",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12253occ8",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Warmth against Martian cold",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8881",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "scanner glitching",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12575occ2",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Corruption resonance overwhelming",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13032",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Dragonfire ignited the blade",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13033",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "The constructs charged",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ25",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Silence fell",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w663occ2",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "Only the spire’s broken heartbeat throbbed",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2239",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "Earth Prime Resonance Keeper",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w116occ4",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "locus integrity failing",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11542",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "Harmonics clashed",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2943",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "Mika’s lance pierced a construct’s core",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w7362occ8",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "Halvar roared, cleaving through rusted plating",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12427occ6",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "Chroniton decay slowed his blade",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w11004occ4",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "Torren covered him, shield sparking",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w12577occ3",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "Each strike fed the spire’s corruption",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1051",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "Geralt’s gauntlet pulsed",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w6822occ20",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "Zaron’s resonance surged—blue fire met violet decay",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8917occ7",
+     "place": "dust-devils",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "Feedback seared his nerves",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13036",
+     "place": "dust-devils",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 22,
+     "kind": "place",
+     "words": "dust-devils",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.8,
+    "truncated": false,
+    "prompt_tokens": 1333,
+    "generated_tokens": 155,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\nf19 | no\nf20 | no\nf21 | no\nf22 | no\nf23 | no\nf24 | no\nf25 | no\n22 | place | dust-devils"
+  },
+  {
+   "key": "dragonfire",
+   "variants": [
+    {
+     "surface": "Dragonfire",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w13033"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13033",
+     "occs": [
+      "w13033"
+     ],
+     "line": 22,
+     "text": "Dragonfire",
+     "pass1": "model"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13033occ2",
+     "occs": [
+      "w13033occ2"
+     ],
+     "line": 32,
+     "text": "Dragonfire",
+     "pass1": "text match"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13119",
+     "occs": [
+      "w13119"
+     ],
+     "line": 46,
+     "text": "dragonfire",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w116occ5"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 10,
+     "text": "Earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 16,
+     "text": "Earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 22,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 24,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w116occ5",
+     "occs": [
+      "w116occ5"
+     ],
+     "line": 52,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    16,
+    22,
+    24,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "blinding gold",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4848occ3",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "Silver light",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13011occ2",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "Martian dunes",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13030occ3",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "Above",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w8001occ6",
+     "place": "Earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 1599,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | other\no4 | other\no5 | other\nf1 | no\nf2 | no\nf3 | no\nf4 | no"
+  },
+  {
+   "key": "core nexus",
+   "variants": [
+    {
+     "surface": "The core nexus",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w10occ42"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w104occ3",
+     "occs": [
+      "w104occ3",
+      "w3496"
+     ],
+     "line": 26,
+     "text": "core nexus",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w104occ4",
+     "occs": [
+      "w104occ4",
+      "w3496occ2"
+     ],
+     "line": 50,
+     "text": "core nexus",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The core nexus",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    26,
+    50,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 50,
+     "words": "a pulsing heart of corrupted crystal",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w27occ34",
+     "place": "The core nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 50,
+     "words": "deep within the spire’s base",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w494occ3",
+     "place": "The core nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 50,
+     "words": "corrupted crystal",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4792",
+     "place": "The core nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 50,
+     "words": "beneath the violet decay",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w341occ5",
+     "place": "The core nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "Gleaming obsidian replaced weeping wounds",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13131",
+     "place": "The core nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "blinding gold",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4848occ3",
+     "place": "The core nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "Silver light engulfed the Legion",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13011occ2",
+     "place": "The core nexus",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 26,
+     "kind": "place",
+     "words": "There! The core nexus!",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 50,
+     "kind": "place",
+     "words": "The core nexus beckoned—a pulsing heart of corrupted crystal deep within the spire's base",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 1235,
+    "generated_tokens": 82,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n26 | place | There! The core nexus!\n50 | place | The core nexus beckoned—a pulsing heart of corrupted crystal deep within the spire's base"
+  },
+  {
+   "key": "cosmic storm above",
+   "variants": [
+    {
+     "surface": "the cosmic storm above",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ62"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w58occ3",
+     "occs": [
+      "w58occ3",
+      "w4716occ6",
+      "w1213"
+     ],
+     "line": 46,
+     "text": "cosmic storm above",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cosmic storm above",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 46,
+     "words": "cosmic storm above",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w58occ3",
+     "place": "the cosmic storm above",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "echo of thunder",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w3708",
+     "place": "the cosmic storm above",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "scent of ozone",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w1315",
+     "place": "the cosmic storm above",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "fused glass ground",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4842occ5",
+     "place": "the cosmic storm above",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 46,
+     "kind": "place",
+     "words": "the cosmic storm above",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 957,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n46 | place | the cosmic storm above"
+  },
+  {
+   "key": "fused glass ground",
+   "variants": [
+    {
+     "surface": "the fused glass ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ67"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4842occ5",
+     "occs": [
+      "w4842occ5",
+      "w1227occ4",
+      "w196"
+     ],
+     "line": 48,
+     "text": "fused glass ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the fused glass ground",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 48,
+     "words": "the fused glass ground",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w20occ67",
+     "place": "the fused glass ground",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 48,
+     "kind": "place",
+     "words": "the fused glass ground",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 790,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n48 | place | the fused glass ground"
+  },
+  {
+   "key": "fractured sky",
+   "variants": [
+    {
+     "surface": "the fractured sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w20occ69"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w2541occ3",
+     "occs": [
+      "w2541occ3",
+      "w445occ3"
+     ],
+     "line": 48,
+     "text": "fractured sky",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the fractured sky",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 48,
+     "words": "a jagged tear weeping entropy",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w27occ32",
+     "place": "the fractured sky",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "beneath the fractured sky",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w341occ4",
+     "place": "the fractured sky",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "beneath the fractured sky",
+     "occ": [
+      "w341occ4",
+      "w20occ69",
+      "w2541occ3",
+      "w445occ3"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w341occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 794,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n48 | surroundings | beneath the fractured sky"
+  },
+  {
+   "key": "martian dunes",
+   "variants": [
+    {
+     "surface": "Martian dunes",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "light_resonance_and_the_function/the_dragon_wars#w13030occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13030occ3",
+     "occs": [
+      "w13030occ3",
+      "w2229occ3"
+     ],
+     "line": 52,
+     "text": "Martian dunes",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Martian dunes",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "blinding gold",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w4848occ3",
+     "place": "Martian dunes",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "Silver light",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w13011occ2",
+     "place": "Martian dunes",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "The Dragon Nebula shimmered",
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w10occ46",
+     "place": "Martian dunes",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "pure resonance washed over Martian dunes",
+     "occ": [
+      "w39occ2",
+      "w496occ8",
+      "w11468occ3",
+      "w490occ4",
+      "w13030occ3",
+      "w2229occ3"
+     ],
+     "ref": "light_resonance_and_the_function/the_dragon_wars#w39occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 769,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n52 | surroundings | pure resonance washed over Martian dunes"
+  }
+ ],
+ "counts": {
+  "subjects": 27,
+  "read": 23,
+  "occurrences": 88,
+  "pass1_model": 40,
+  "pass1_text match": 19,
+  "pass1_missing": 29,
+  "usage": {
+   "place": 58,
+   "figurative": 14,
+   "adjective": 0,
+   "other": 3,
+   "unclear": 0,
+   "null": 13
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 38,
+   "no": 134,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 13,
+   "surroundings": 34,
+   "spatial": 0,
+   "former_state": 1,
+   "function": 2,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 0
+  },
+  "missed_descriptions": 10,
+  "unverified": 26,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 62.2
+ },
+ "seconds_this_run": 62.4
+}

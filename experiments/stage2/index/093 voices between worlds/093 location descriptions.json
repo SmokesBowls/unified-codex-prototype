@@ -1,0 +1,1690 @@
+{
+ "chapter": "inquisition_of_yourself/voices_between_worlds",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w4023",
+   "surface": "Highland peaks",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "spatial",
+     "words": "descended from the Highland peaks",
+     "occ": [
+      "w2155",
+      "w63",
+      "w20",
+      "w4023",
+      "w2577"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2155"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Forest Giant territories",
+     "occ": [
+      "w2444",
+      "w1399",
+      "w2438"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2444"
+    },
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the landscape",
+     "occ": [
+      "w20occ7",
+      "w782"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w20occ7"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w717",
+   "surface": "mountain paths",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "terrain",
+     "words": "mountain paths",
+     "occ": [
+      "w717",
+      "w917"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w717"
+    },
+    {
+     "line": 6,
+     "aspect": "spatial",
+     "words": "descended from the Highland peaks",
+     "occ": [
+      "w2155",
+      "w63",
+      "w20",
+      "w4023",
+      "w2577"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2155"
+    },
+    {
+     "line": 6,
+     "aspect": "spatial",
+     "words": "closer to the Forest Giant territories",
+     "occ": [
+      "w1640",
+      "w71",
+      "w20occ4",
+      "w2444",
+      "w1399",
+      "w2438"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w1640"
+    },
+    {
+     "line": 8,
+     "aspect": "vegetation",
+     "words": "verdant canopy",
+     "occ": [
+      "w13655",
+      "w12120"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w13655"
+    },
+    {
+     "line": 8,
+     "aspect": "vegetation",
+     "words": "patches of sickly gray-brown blight",
+     "occ": [
+      "w7377",
+      "w38occ2",
+      "w11127",
+      "w13555",
+      "p189occ2",
+      "w1120",
+      "w14101"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w7377"
+    },
+    {
+     "line": 8,
+     "aspect": "surroundings",
+     "words": "landscape",
+     "occ": [
+      "w782"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w782"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w2444",
+   "surface": "Forest Giant territories",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "vegetation",
+     "words": "verdant canopy",
+     "occ": [
+      "w13655",
+      "w12120"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w13655"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "landscape",
+     "occ": [
+      "w782"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w782"
+    },
+    {
+     "line": 8,
+     "aspect": "vegetation",
+     "words": "patches of sickly gray-brown blight",
+     "occ": [
+      "w7377",
+      "w38occ2",
+      "w11127",
+      "w13555",
+      "p189occ2",
+      "w1120",
+      "w14101"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w7377"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Forest Giant territories",
+     "occ": [
+      "w2444",
+      "w1399",
+      "w2438"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2444"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 487,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w782",
+   "surface": "landscape",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "appearance",
+     "words": "patches of sickly gray-brown blight mottled the landscape like infected wounds",
+     "occ": [
+      "w7377",
+      "w38occ2",
+      "w11127",
+      "w13555",
+      "p189occ2",
+      "w1120",
+      "w14101",
+      "w1381",
+      "w20occ7",
+      "w782",
+      "w32",
+      "w8091",
+      "w3672"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w7377"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "Where once had stood a verdant canopy stretching to the horizon",
+     "occ": [
+      "w2273",
+      "w351",
+      "w98occ2",
+      "w464",
+      "w27",
+      "w13655",
+      "w12120",
+      "w1691",
+      "w71occ2",
+      "w20occ6",
+      "w1613"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2273"
+    },
+    {
+     "line": 10,
+     "aspect": "spatial",
+     "words": "spreading from multiple points simultaneously",
+     "occ": [
+      "w2926",
+      "w63occ4",
+      "w1860",
+      "w950",
+      "w251"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2926"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w14480",
+   "surface": "overlook",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    12
+   ],
+   "context_lines": [
+    10,
+    12,
+    14
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 12,
+     "aspect": "spatial",
+     "words": "at an overlook",
+     "occ": [
+      "w220",
+      "w1138",
+      "w14480"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w220"
+    },
+    {
+     "line": 12,
+     "aspect": "appearance",
+     "words": "forest is dying in geometric patterns",
+     "occ": [
+      "w1413occ2",
+      "w237",
+      "w1620",
+      "w19occ4",
+      "w1175",
+      "w97occ2"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w1413occ2"
+    },
+    {
+     "line": 12,
+     "aspect": "appearance",
+     "words": "blight follows specific lines",
+     "occ": [
+      "w14101occ2",
+      "w4220",
+      "w1206",
+      "w1176"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w14101occ2"
+    },
+    {
+     "line": 14,
+     "aspect": "surroundings",
+     "words": "diseased forest below",
+     "occ": [
+      "w7157",
+      "w1413occ3",
+      "w416"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w7157"
+    },
+    {
+     "line": 14,
+     "aspect": "spatial",
+     "words": "below",
+     "occ": [
+      "w416"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w416"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w20occ92",
+   "surface": "the forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    120
+   ],
+   "context_lines": [
+    118,
+    120,
+    122
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 120,
+     "aspect": "terrain",
+     "words": "deeper into the forest",
+     "occ": [
+      "w847occ2",
+      "w65occ9",
+      "w20occ92",
+      "w1413occ13"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w847occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "unaware of the pursuit (contextual atmosphere of movement)"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w7157",
+   "surface": "diseased forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    12,
+    14,
+    16
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 12,
+     "aspect": "appearance",
+     "words": "forest is dying in geometric patterns",
+     "occ": [
+      "w1413occ2",
+      "w237",
+      "w1620",
+      "w19occ4",
+      "w1175",
+      "w97occ2"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w1413occ2"
+    },
+    {
+     "line": 12,
+     "aspect": "appearance",
+     "words": "blight follows specific lines",
+     "occ": [
+      "w14101occ2",
+      "w4220",
+      "w1206",
+      "w1176"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w14101occ2"
+    },
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "corruption patterns were indeed following paths",
+     "occ": [
+      "w5265occ3",
+      "w97occ3",
+      "w365occ2",
+      "w5249",
+      "w2362",
+      "w917occ2"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w5265occ3"
+    },
+    {
+     "line": 14,
+     "aspect": "spatial",
+     "words": "below",
+     "occ": [
+      "w416"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w416"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 519,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w2146",
+   "surface": "underground channels",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    12,
+    14,
+    16
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "underground channels",
+     "occ": [
+      "w2146",
+      "w138"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2146"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 518,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w2635",
+   "surface": "Ironspire",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    18,
+    98,
+    104,
+    114
+   ],
+   "context_lines": [
+    16,
+    18,
+    20,
+    96,
+    98,
+    100,
+    102,
+    104,
+    106,
+    112,
+    114,
+    116
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 18,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2635"
+    },
+    {
+     "line": 98,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ2"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2635occ2"
+    },
+    {
+     "line": 104,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ3"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2635occ3"
+    },
+    {
+     "line": 114,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ4"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2635occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 900,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w5188",
+   "surface": "path",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    24
+   ],
+   "context_lines": [
+    22,
+    24,
+    26
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 24,
+     "aspect": "terrain",
+     "words": "treacherous",
+     "occ": [
+      "w11442"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w11442"
+    },
+    {
+     "line": 24,
+     "aspect": "vegetation",
+     "words": "Healthy trees",
+     "occ": [
+      "w19384",
+      "w1714"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w19384"
+    },
+    {
+     "line": 24,
+     "aspect": "vegetation",
+     "words": "withered husks",
+     "occ": [
+      "w16735",
+      "w12635"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w16735"
+    },
+    {
+     "line": 24,
+     "aspect": "water",
+     "words": "underground networks",
+     "occ": [
+      "w2146occ2",
+      "w37occ2"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2146occ2"
+    },
+    {
+     "line": 26,
+     "aspect": "light_atmosphere",
+     "words": "The air itself felt different here—thinner",
+     "occ": [
+      "w10occ11",
+      "w1245",
+      "w271",
+      "w1077",
+      "w390",
+      "w675",
+      "p9occ3",
+      "w11840"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w10occ11"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 543,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w18942occ3",
+   "surface": "vril extraction arrays",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    38
+   ],
+   "context_lines": [
+    36,
+    38,
+    40
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 36,
+     "aspect": "appearance",
+     "words": "geometric patterns of pure void energy",
+     "occ": [
+      "w1175occ2",
+      "w97occ4",
+      "w38occ14",
+      "w39",
+      "w1123",
+      "w375occ2"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w1175occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 38,
+     "aspect": "new place",
+     "words": "vril extraction arrays",
+     "occ": [
+      "w18942occ3",
+      "w3026occ3",
+      "w4283"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w18942occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 483,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w445",
+   "surface": "sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    40
+   ],
+   "context_lines": [
+    38,
+    40,
+    42
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "light_atmosphere",
+     "words": "the sky",
+     "occ": [
+      "w20occ42",
+      "w445"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w20occ42"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 461,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w406",
+   "surface": "lattice",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    48
+   ],
+   "context_lines": [
+    46,
+    48,
+    50
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 48,
+     "aspect": "shape_size",
+     "words": "massive creature",
+     "occ": [
+      "w420",
+      "w563"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w420"
+    },
+    {
+     "line": 48,
+     "aspect": "material",
+     "words": "lattice of void energy",
+     "occ": [
+      "w406",
+      "w38occ18",
+      "w1123occ2",
+      "w375occ4"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w406"
+    },
+    {
+     "line": 48,
+     "aspect": "structure",
+     "words": "cage that held the being",
+     "occ": [
+      "w4538",
+      "w60occ7",
+      "w2243",
+      "w20occ49",
+      "w80occ2"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w4538"
+    },
+    {
+     "line": 48,
+     "aspect": "surroundings",
+     "words": "extraction arrays",
+     "occ": [
+      "w3026occ4",
+      "w4283occ2"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w3026occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 468,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w10occ24",
+   "surface": "The void lattice",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    62,
+    84,
+    90
+   ],
+   "context_lines": [
+    60,
+    62,
+    64,
+    82,
+    84,
+    86,
+    88,
+    90,
+    92
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 84,
+     "aspect": "appearance",
+     "words": "The void lattice began to waver",
+     "occ": [
+      "w10occ31",
+      "w1123occ6",
+      "w406occ4",
+      "w577occ3",
+      "w71occ28",
+      "w414"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w10occ31"
+    },
+    {
+     "line": 84,
+     "aspect": "shape_size",
+     "words": "its geometric precision",
+     "occ": [
+      "w265occ14",
+      "w1175occ5",
+      "w153"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w265occ14"
+    },
+    {
+     "line": 90,
+     "aspect": "appearance",
+     "words": "The geometric patterns flared brilliantly",
+     "occ": [
+      "w10occ34",
+      "w1175occ6",
+      "w97occ7",
+      "w5076",
+      "w18756"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w10occ34"
+    },
+    {
+     "line": 90,
+     "aspect": "material",
+     "words": "glass made of shadow",
+     "occ": [
+      "w1227",
+      "w393occ4",
+      "w38occ31",
+      "w799"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w1227"
+    },
+    {
+     "line": 90,
+     "aspect": "shape_size",
+     "words": "it began to crack",
+     "occ": [
+      "w281occ8",
+      "w577occ5",
+      "w71occ33",
+      "w2416"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w281occ8"
+    },
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "it began to crack under the pressure",
+     "occ": [
+      "w281occ8",
+      "w577occ5",
+      "w71occ33",
+      "w2416",
+      "w976occ2",
+      "w20occ74",
+      "w527"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w281occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 62,
+     "aspect": "new place",
+     "words": "The void lattice",
+     "occ": [
+      "w10occ24",
+      "w1123occ3",
+      "w406occ2"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w10occ24"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 748,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w20occ69",
+   "surface": "the arrays",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    86,
+    92
+   ],
+   "context_lines": [
+    84,
+    86,
+    88,
+    90,
+    92,
+    94
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 86,
+     "aspect": "structure",
+     "words": "the arrays",
+     "occ": [
+      "w20occ69",
+      "w4283occ8"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w20occ69"
+    },
+    {
+     "line": 92,
+     "aspect": "structure",
+     "words": "the arrays",
+     "occ": [
+      "w20occ75",
+      "w4283occ10"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w20occ75"
+    },
+    {
+     "line": 94,
+     "aspect": "appearance",
+     "words": "It was beautiful and terrible at once—a humanoid figure composed of living wood and crystal, with veins of pure vril energy running beneath translucent skin. Its features were almost human but too perfect, too symmetrical to be natural.",
+     "occ": [
+      "w291occ2",
+      "w69occ13",
+      "w1056",
+      "w24occ12",
+      "w2697",
+      "w220occ3",
+      "w351occ3",
+      "p9occ17",
+      "w27occ15",
+      "w1179",
+      "w6896",
+      "w469",
+      "w38occ32",
+      "w470",
+      "w2127occ2",
+      "w24occ13",
+      "w1113",
+      "p26occ66",
+      "w88occ9",
+      "w1423",
+      "w38occ33",
+      "w39occ4",
+      "w18942occ5",
+      "w375occ10",
+      "w1424",
+      "w341",
+      "w1225",
+      "w1045",
+      "p7occ88",
+      "w1403occ2",
+      "w3133",
+      "w365occ5",
+      "w1080",
+      "w5447occ6",
+      "w55occ4",
+      "w2041occ3",
+      "w585",
+      "p26occ67",
+      "w2041occ4",
+      "w18510",
+      "w71occ35",
+      "w368occ2",
+      "w1888occ3",
+      "p7occ89"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w291occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "the arrays"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 657,
+    "generated_tokens": 75,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w10occ38",
+   "surface": "The Circle of Progress",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    104
+   ],
+   "context_lines": [
+    102,
+    104,
+    106
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 461,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w20occ84",
+   "surface": "the canopy",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    114
+   ],
+   "context_lines": [
+    112,
+    114,
+    116
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 114,
+     "aspect": "spatial",
+     "words": "above",
+     "occ": [
+      "w1213"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w1213"
+    },
+    {
+     "line": 114,
+     "aspect": "structure",
+     "words": "observation drone hidden in the canopy",
+     "occ": [
+      "w137",
+      "w13158",
+      "w2715",
+      "w19occ21",
+      "w20occ84",
+      "w12120occ2"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w137"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 492,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w1620occ4",
+   "surface": "dying forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    130,
+    148
+   ],
+   "context_lines": [
+    128,
+    130,
+    132,
+    146,
+    148,
+    150
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 130,
+     "aspect": "terrain",
+     "words": "dying forest",
+     "occ": [
+      "w1620occ4",
+      "w1413occ14"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w1620occ4"
+    },
+    {
+     "line": 130,
+     "aspect": "vegetation",
+     "words": "tiny shoots of green",
+     "occ": [
+      "w1294",
+      "w13651",
+      "w38occ44",
+      "w1119"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w1294"
+    },
+    {
+     "line": 130,
+     "aspect": "light_atmosphere",
+     "words": "corruption spreading through the forest",
+     "occ": [
+      "w5265occ6",
+      "w2926occ2",
+      "w35occ7",
+      "w20occ104",
+      "w1413occ15"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w5265occ6"
+    },
+    {
+     "line": 148,
+     "aspect": "spatial",
+     "words": "ahead",
+     "occ": [
+      "w1807occ4"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w1807occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "The Forest Giants",
+     "occ": [
+      "w10occ52",
+      "w2444occ6",
+      "w1378occ8"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w10occ52"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w19395",
+   "surface": "Heartwood",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    140,
+    152
+   ],
+   "context_lines": [
+    138,
+    140,
+    142,
+    150,
+    152,
+    154
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 630,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w1413occ16",
+   "surface": "forest path",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    148
+   ],
+   "context_lines": [
+    146,
+    148,
+    150
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 148,
+     "aspect": "shape_size",
+     "words": "long",
+     "occ": [
+      "w2024occ2"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w2024occ2"
+    },
+    {
+     "line": 148,
+     "aspect": "terrain",
+     "words": "dying forest",
+     "occ": [
+      "w1620occ5",
+      "w1413occ17"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w1620occ5"
+    },
+    {
+     "line": 148,
+     "aspect": "spatial",
+     "words": "ahead",
+     "occ": [
+      "w1807occ4"
+     ],
+     "ref": "inquisition_of_yourself/voices_between_worlds#w1807occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 546,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w10occ27",
+   "surface": "The Voice of Air",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w1413occ7",
+   "surface": "forest",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w20occ81",
+   "surface": "the Forest Giants",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w1371",
+   "surface": "tree trunk",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w1620occ2",
+   "surface": "dying trees",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w20occ61",
+   "surface": "the Voice of Air",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w16981",
+   "surface": "underbrush",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w10occ26",
+   "surface": "The being",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w80occ3",
+   "surface": "being's form",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w20occ54",
+   "surface": "the trapped being",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w109occ9",
+   "surface": "her pack",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w20occ55",
+   "surface": "the creature",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w20occ62",
+   "surface": "the crystalline artifact",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w20occ65",
+   "surface": "the First Language",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w74occ2",
+   "surface": "Her form",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w27occ15",
+   "surface": "a humanoid figure",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w10occ36",
+   "surface": "The Aeon Keeper",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w10occ40",
+   "surface": "The Nephoretti",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/voices_between_worlds#w219",
+   "surface": "emerging greenery",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Forest Giant territories",
+   "seen_in": [
+    "inquisition_of_yourself/voices_between_worlds#w4023",
+    "inquisition_of_yourself/voices_between_worlds#w2444"
+   ],
+   "refs": [
+    "inquisition_of_yourself/voices_between_worlds#w2444",
+    "inquisition_of_yourself/voices_between_worlds#w2444"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the landscape",
+   "seen_in": [
+    "inquisition_of_yourself/voices_between_worlds#w4023"
+   ],
+   "refs": [
+    "inquisition_of_yourself/voices_between_worlds#w20occ7"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "underground channels",
+   "seen_in": [
+    "inquisition_of_yourself/voices_between_worlds#w2146"
+   ],
+   "refs": [
+    "inquisition_of_yourself/voices_between_worlds#w2146"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Ironspire",
+   "seen_in": [
+    "inquisition_of_yourself/voices_between_worlds#w2635",
+    "inquisition_of_yourself/voices_between_worlds#w2635",
+    "inquisition_of_yourself/voices_between_worlds#w2635",
+    "inquisition_of_yourself/voices_between_worlds#w2635"
+   ],
+   "refs": [
+    "inquisition_of_yourself/voices_between_worlds#w2635",
+    "inquisition_of_yourself/voices_between_worlds#w2635occ2",
+    "inquisition_of_yourself/voices_between_worlds#w2635occ3",
+    "inquisition_of_yourself/voices_between_worlds#w2635occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "vril extraction arrays",
+   "seen_in": [
+    "inquisition_of_yourself/voices_between_worlds#w18942occ3"
+   ],
+   "refs": [
+    "inquisition_of_yourself/voices_between_worlds#w18942occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The void lattice",
+   "seen_in": [
+    "inquisition_of_yourself/voices_between_worlds#w10occ24"
+   ],
+   "refs": [
+    "inquisition_of_yourself/voices_between_worlds#w10occ24"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Forest Giants",
+   "seen_in": [
+    "inquisition_of_yourself/voices_between_worlds#w1620occ4"
+   ],
+   "refs": [
+    "inquisition_of_yourself/voices_between_worlds#w10occ52"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 20,
+  "skipped": 19,
+  "described": 16,
+  "no description": 4,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 52,
+  "unverified": 2,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 1,
+  "model_seconds": 19.9
+ },
+ "seconds_total": 20.1,
+ "chapter_number": "093",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "624309d9cb9d"
+ },
+ "source": {
+  "path": "book_18_inquisition_of_yourself/093_voices_between_worlds.md",
+  "sha256": "48e557879452c0847b57b36af638bff028b40dd03a3265773f21a30aa5c7c5e2"
+ },
+ "discovery": {
+  "file": "093 locations.json",
+  "sha256": "624309d9cb9d987787089c1582f6c02310c3a025fcdfed6f04bbb9fff9b8a6c8",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

@@ -1,0 +1,6202 @@
+{
+ "chapter": "age_of_servitude/the_first_coming",
+ "chapter_number": "006",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "dd4647075b43",
+  "descriptions_sha": "446a4804f966"
+ },
+ "source": {
+  "path": "book_02_age_of_servitude/006_the_first_coming.md",
+  "sha256": "caaa4eecd3f606b8a86a70a7b0fa8a3e46029f4fa18245e92791faba4f7c36ee"
+ },
+ "subjects": [
+  {
+   "key": "crimson citadel",
+   "variants": [
+    {
+     "surface": "Crimson Citadel",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w2984",
+     "occs": [
+      "w2984",
+      "w2985"
+     ],
+     "line": 19,
+     "text": "Crimson Citadel",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w2984occ2",
+     "occs": [
+      "w2984occ2",
+      "w2985occ2"
+     ],
+     "line": 51,
+     "text": "Crimson Citadel",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w2984occ3",
+     "occs": [
+      "w2984occ3",
+      "w2985occ4"
+     ],
+     "line": 97,
+     "text": "Crimson Citadel",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     51,
+     51
+    ],
+    [
+     97,
+     97
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Crimson Citadel",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    11,
+    19,
+    51,
+    97
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 11,
+     "words": "High Orbital Position",
+     "ref": null,
+     "place": "Crimson Citadel",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 19,
+     "kind": "surroundings",
+     "words": "observation aperture—not window",
+     "occ": [
+      "w137",
+      "w2982",
+      "p9",
+      "w51",
+      "w2983"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w137",
+     "in_pass2": false
+    },
+    {
+     "line": 51,
+     "kind": "surroundings",
+     "words": "genesis chambers deep within the Citadel's core",
+     "occ": [
+      "w3096occ2",
+      "w2656",
+      "w494",
+      "w258occ2",
+      "w20occ23",
+      "w2985occ3",
+      "p117occ3",
+      "w104"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3096occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 97,
+     "kind": "function",
+     "words": "tactical consciousness",
+     "occ": [
+      "w2992occ3",
+      "w30occ7"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2992occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 19,
+     "kind": "place",
+     "words": "Crimson Citadel",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 51,
+     "kind": "place",
+     "words": "Crimson Citadel",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 97,
+     "kind": "place",
+     "words": "Crimson Citadel",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 871,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\n19 | surroundings | observation aperture—not window\n19 | place | Crimson Citadel\n51 | place | Crimson Citadel\n51 | surroundings | genesis chambers deep within the Citadel's core\n97 | place | Crimson Citadel\n97 | function | tactical consciousness"
+  },
+  {
+   "key": "high orbital position",
+   "variants": [
+    {
+     "surface": "High Orbital Position",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "High Orbital Position",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "planet",
+   "variants": [
+    {
+     "surface": "The planet",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w10occ2"
+    },
+    {
+     "surface": "planet",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w268occ2"
+    },
+    {
+     "surface": "the planet",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w20occ107"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w268",
+     "occs": [
+      "w268"
+     ],
+     "line": 19,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w268occ2",
+     "occs": [
+      "w268occ2"
+     ],
+     "line": 144,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w268occ3",
+     "occs": [
+      "w268occ3"
+     ],
+     "line": 242,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     242,
+     242
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The planet",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "planet",
+     "status": "described",
+     "facts": 9
+    },
+    {
+     "surface": "the planet",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    19,
+    142,
+    144,
+    242
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 19,
+     "words": "jewel carved from water and stone",
+     "ref": "age_of_servitude/the_first_coming#w2981",
+     "place": "The planet",
+     "verdict": "no"
+    },
+    {
+     "line": 19,
+     "words": "two continental masses",
+     "ref": "age_of_servitude/the_first_coming#w212",
+     "place": "The planet",
+     "verdict": "no"
+    },
+    {
+     "line": 19,
+     "words": "oceanic blue",
+     "ref": "age_of_servitude/the_first_coming#w521",
+     "place": "The planet",
+     "verdict": "no"
+    },
+    {
+     "line": 19,
+     "words": "crystalline decks",
+     "ref": "age_of_servitude/the_first_coming#w36",
+     "place": "The planet",
+     "verdict": "no"
+    },
+    {
+     "line": 144,
+     "words": "richness",
+     "ref": "age_of_servitude/the_first_coming#w3278",
+     "place": "planet",
+     "verdict": "no"
+    },
+    {
+     "line": 144,
+     "words": "Forests",
+     "ref": "age_of_servitude/the_first_coming#w439",
+     "place": "planet",
+     "verdict": "no"
+    },
+    {
+     "line": 144,
+     "words": "Oceans",
+     "ref": "age_of_servitude/the_first_coming#w3283",
+     "place": "planet",
+     "verdict": "no"
+    },
+    {
+     "line": 144,
+     "words": "shimmered with bioluminescence",
+     "ref": "age_of_servitude/the_first_coming#w3284",
+     "place": "planet",
+     "verdict": "no"
+    },
+    {
+     "line": 144,
+     "words": "Mountains",
+     "ref": "age_of_servitude/the_first_coming#w3285",
+     "place": "planet",
+     "verdict": "no"
+    },
+    {
+     "line": 144,
+     "words": "bedrock",
+     "ref": "age_of_servitude/the_first_coming#w350",
+     "place": "planet",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "Green growing things",
+     "ref": "age_of_servitude/the_first_coming#w2149",
+     "place": "planet",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "Water",
+     "ref": "age_of_servitude/the_first_coming#w208occ2",
+     "place": "planet",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "stone",
+     "ref": "age_of_servitude/the_first_coming#w340occ6",
+     "place": "planet",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 19,
+     "kind": "appearance",
+     "words": "a jewel carved from water and stone",
+     "occ": [
+      "w27",
+      "w2981",
+      "w443",
+      "w63",
+      "w571",
+      "w24occ2",
+      "w340"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w27",
+     "in_pass2": true
+    },
+    {
+     "line": 19,
+     "kind": "surroundings",
+     "words": "oceanic blue",
+     "occ": [
+      "w521",
+      "w449"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w521",
+     "in_pass2": true
+    },
+    {
+     "line": 19,
+     "kind": "surroundings",
+     "words": "two continental masses",
+     "occ": [
+      "w212",
+      "w217",
+      "w218"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w212",
+     "in_pass2": true
+    },
+    {
+     "line": 19,
+     "kind": "surroundings",
+     "words": "crystalline decks",
+     "occ": [
+      "w36",
+      "w2987"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w36",
+     "in_pass2": true
+    },
+    {
+     "line": 142,
+     "kind": "appearance",
+     "words": "Water and stone",
+     "occ": [
+      "w208occ2",
+      "w24occ24",
+      "w340occ6"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w208occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 142,
+     "kind": "appearance",
+     "words": "Green growing things",
+     "occ": [
+      "w2149",
+      "w1032",
+      "w1112"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2149",
+     "in_pass2": true
+    },
+    {
+     "line": 144,
+     "kind": "appearance",
+     "words": "Forests that stretched to horizons",
+     "occ": [
+      "w439",
+      "w60occ27",
+      "w1020",
+      "w71occ23",
+      "w3282"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w439",
+     "in_pass2": true
+    },
+    {
+     "line": 144,
+     "kind": "appearance",
+     "words": "Oceans that shimmered with bioluminescence",
+     "occ": [
+      "w3283",
+      "w60occ28",
+      "w3284",
+      "w88occ10",
+      "w1655"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3283",
+     "in_pass2": true
+    },
+    {
+     "line": 144,
+     "kind": "appearance",
+     "words": "Mountains that rose like the bones of sleeping gods",
+     "occ": [
+      "w3285",
+      "w60occ29",
+      "w422occ2",
+      "w32occ5",
+      "w20occ66",
+      "w3286",
+      "w38occ35",
+      "w1125occ2",
+      "w3287"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3285",
+     "in_pass2": true
+    },
+    {
+     "line": 144,
+     "kind": "surroundings",
+     "words": "bedrock",
+     "occ": [
+      "w350"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w350",
+     "in_pass2": true
+    },
+    {
+     "line": 242,
+     "kind": "spatial",
+     "words": "Seven sites identified across the planet",
+     "occ": [
+      "w2021occ2",
+      "w1359",
+      "w2774",
+      "w84occ11",
+      "w20occ107",
+      "w268occ3"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2021occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.7,
+    "truncated": false,
+    "prompt_tokens": 1072,
+    "generated_tokens": 213,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\n19 | appearance | a jewel carved from water and stone\n19 | surroundings | oceanic blue\n19 | surroundings | two continental masses\n19 | surroundings | crystalline decks\n142 | appearance | Water and stone\n142 | appearance | Green growing things\n144 | appearance | Forests that stretched to horizons\n144 | appearance | Oceans that shimmered with bioluminescence\n144 | appearance | Mountains that rose like the bones of sleeping gods\n144 | surroundings | bedrock\n242 | spatial | Seven sites identified across the planet"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w340occ4"
+    },
+    {
+     "surface": "Stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w2395"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 19,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 33,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 37,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w2395",
+     "occs": [
+      "w2395"
+     ],
+     "line": 87,
+     "text": "Stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 89,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 107,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 142,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w2395occ2",
+     "occs": [
+      "w2395occ2"
+     ],
+     "line": 154,
+     "text": "Stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w340occ7",
+     "occs": [
+      "w340occ7"
+     ],
+     "line": 184,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w340occ8",
+     "occs": [
+      "w340occ8"
+     ],
+     "line": 252,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     37,
+     37
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     89,
+     89
+    ],
+    [
+     107,
+     107
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     184,
+     184
+    ],
+    [
+     252,
+     252
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "oceanic blue",
+   "variants": [
+    {
+     "surface": "oceanic blue",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w521"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w521",
+     "occs": [
+      "w521",
+      "w449"
+     ],
+     "line": 19,
+     "text": "oceanic blue",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystalline decks",
+   "variants": [
+    {
+     "surface": "crystalline decks",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w36"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w36",
+     "occs": [
+      "w36",
+      "w2987"
+     ],
+     "line": 19,
+     "text": "crystalline decks",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "geometric patterns",
+   "variants": [
+    {
+     "surface": "geometric patterns",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w1175occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w1175",
+     "occs": [
+      "w1175",
+      "w97"
+     ],
+     "line": 23,
+     "text": "geometric patterns",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w1175occ2",
+     "occs": [
+      "w1175occ2",
+      "w97occ5"
+     ],
+     "line": 89,
+     "text": "geometric patterns",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     23,
+     23
+    ],
+    [
+     89,
+     89
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ground",
+   "variants": [
+    {
+     "surface": "ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w196occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3077",
+     "occs": [
+      "w3077"
+     ],
+     "line": 41,
+     "text": "Ground",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w196",
+     "occs": [
+      "w196"
+     ],
+     "line": 43,
+     "text": "ground",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w196occ2",
+     "occs": [
+      "w196occ2"
+     ],
+     "line": 75,
+     "text": "ground",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w196occ3",
+     "occs": [
+      "w196occ3"
+     ],
+     "line": 79,
+     "text": "ground",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w196occ4",
+     "occs": [
+      "w196occ4"
+     ],
+     "line": 87,
+     "text": "ground",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ],
+    [
+     43,
+     43
+    ],
+    [
+     75,
+     75
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     87,
+     87
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ground",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    41,
+    43,
+    75,
+    79,
+    81,
+    87
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 79,
+     "words": "ground beneath them",
+     "ref": "age_of_servitude/the_first_coming#w196occ3",
+     "place": "ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "depth of four hundred meters",
+     "ref": "age_of_servitude/the_first_coming#w3160",
+     "place": "ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "Bedrock stable",
+     "ref": "age_of_servitude/the_first_coming#w3159",
+     "place": "ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "Vrill-flow optimal",
+     "ref": "age_of_servitude/the_first_coming#w1072",
+     "place": "ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "No indigenous presence within fifty kilometers",
+     "ref": "age_of_servitude/the_first_coming#w1865",
+     "place": "ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "Atmospheric composition within acceptable parameters",
+     "ref": "age_of_servitude/the_first_coming#w171",
+     "place": "ground",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 81,
+     "kind": "surroundings",
+     "words": "Bedrock stable to depth of four hundred meters. Vrill-flow optimal for energy extraction. Geological composition compatible with Reptilian genesis requirements. No indigenous presence within fifty kilometers. Atmospheric composition within acceptable parameters for extended Igigi habitation.",
+     "occ": [
+      "w3159",
+      "w159",
+      "w71occ8",
+      "w3160",
+      "w38occ19",
+      "w296occ2",
+      "w297occ3",
+      "w3161",
+      "p123occ26",
+      "w1072",
+      "p176occ11",
+      "w287",
+      "w749occ3",
+      "w324occ12",
+      "w375occ2",
+      "w3026occ6",
+      "p123occ27",
+      "w3162",
+      "w172",
+      "w3163",
+      "w88occ6",
+      "w3095occ4",
+      "w3096occ4",
+      "w3164",
+      "p123occ28",
+      "w1865",
+      "w3065occ5",
+      "w863occ4",
+      "w258occ3",
+      "w2485",
+      "w3165",
+      "p123occ29",
+      "w171",
+      "w172occ2",
+      "w258occ4",
+      "w3166",
+      "w756occ2",
+      "w324occ13",
+      "w135occ2",
+      "w3093occ3",
+      "w3167",
+      "p123occ30"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3159",
+     "in_pass2": true
+    },
+    {
+     "line": 87,
+     "kind": "function",
+     "words": "Stone flowed like liquid, arranging itself into foundations that would support structures designed to last millennia. Mineral deposits rose from deep earth, already processed into materials required for construction. Water diverted from underground aquifers, creating channels that would serve both Igigi life support and Reptilian genesis chambers.",
+     "occ": [
+      "w2395",
+      "w31",
+      "w32occ4",
+      "w33",
+      "p26occ30",
+      "w1820",
+      "w271occ2",
+      "w65occ3",
+      "w2611",
+      "w60occ16",
+      "w704occ4",
+      "w2349",
+      "w779",
+      "w754",
+      "w71occ10",
+      "w1234",
+      "w491occ3",
+      "p7occ50",
+      "w3173",
+      "w2148occ2",
+      "w422",
+      "w63occ6",
+      "w494occ2",
+      "w1717",
+      "p26occ31",
+      "w858occ3",
+      "w3110occ3",
+      "w65occ4",
+      "w3174",
+      "w376occ3",
+      "w324occ14",
+      "w2668occ5",
+      "p7occ51",
+      "w208",
+      "w3175",
+      "w63occ7",
+      "w2146",
+      "w3176",
+      "p26occ32",
+      "w588",
+      "w138",
+      "w60occ17",
+      "w704occ5",
+      "w282",
+      "w689occ2",
+      "w3093occ4",
+      "w452",
+      "w2349occ2",
+      "w24occ12",
+      "w3095occ5",
+      "w3096occ5",
+      "w2656occ2",
+      "p7occ52"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2395",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 41,
+     "kind": "place",
+     "words": "Ground operations",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 43,
+     "kind": "place",
+     "words": "ground coordination",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 75,
+     "kind": "place",
+     "words": "ground operations",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 79,
+     "kind": "place",
+     "words": "the ground beneath them",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.6,
+    "truncated": false,
+    "prompt_tokens": 1091,
+    "generated_tokens": 205,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\n41 | place | Ground operations\n43 | place | ground coordination\n75 | place | ground operations\n79 | place | the ground beneath them\n81 | surroundings | Bedrock stable to depth of four hundred meters. Vrill-flow optimal for energy extraction. Geological composition compatible with Reptilian genesis requirements. No indigenous presence within fifty kilometers. Atmospheric composition within acceptable parameters for extended Igigi habitation.\n87 | function | Stone flowed like liquid, arranging itself into foundations that would support structures designed to last millennia. Mineral deposits rose from deep earth, already processed into materials required for construction. Water diverted from underground aquifers, creating channels that would serve both Igigi life support and Reptilian genesis chambers."
+  },
+  {
+   "key": "orbital position",
+   "variants": [
+    {
+     "surface": "orbital position",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w2977occ6"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w2977occ5",
+     "occs": [
+      "w2977occ5",
+      "w274occ2"
+     ],
+     "line": 51,
+     "text": "orbital position",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w2977occ6",
+     "occs": [
+      "w2977occ6",
+      "w274occ3"
+     ],
+     "line": 258,
+     "text": "orbital position",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     51,
+     51
+    ],
+    [
+     258,
+     258
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "orbital position",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    51,
+    258
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 258,
+     "words": "high above in orbital position",
+     "ref": "age_of_servitude/the_first_coming#w2758",
+     "place": "orbital position",
+     "verdict": "yes"
+    },
+    {
+     "line": 258,
+     "words": "network infrastructure",
+     "ref": "age_of_servitude/the_first_coming#w2800occ3",
+     "place": "orbital position",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 51,
+     "kind": "surroundings",
+     "words": "optimal orbital position",
+     "occ": [
+      "w749",
+      "w2977occ5",
+      "w274occ2"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w749",
+     "in_pass2": false
+    },
+    {
+     "line": 258,
+     "kind": "surroundings",
+     "words": "high above in orbital position",
+     "occ": [
+      "w2758",
+      "w1213",
+      "w19occ29",
+      "w2977occ6",
+      "w274occ3"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2758",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 781,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\n51 | surroundings | optimal orbital position\n258 | surroundings | high above in orbital position"
+  },
+  {
+   "key": "genesis chambers",
+   "variants": [
+    {
+     "surface": "genesis chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3096occ8"
+    },
+    {
+     "surface": "Genesis chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3182"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3096occ2",
+     "occs": [
+      "w3096occ2",
+      "w2656"
+     ],
+     "line": 51,
+     "text": "genesis chambers",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3096occ5",
+     "occs": [
+      "w3096occ5",
+      "w2656occ2"
+     ],
+     "line": 87,
+     "text": "genesis chambers",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3182",
+     "occs": [
+      "w3182",
+      "w2656occ3"
+     ],
+     "line": 93,
+     "text": "Genesis chambers",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3096occ8",
+     "occs": [
+      "w3096occ8",
+      "w2656occ5"
+     ],
+     "line": 204,
+     "text": "genesis chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     51,
+     51
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     93,
+     93
+    ],
+    [
+     204,
+     204
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "genesis chambers",
+     "status": "described",
+     "facts": 5
+    },
+    {
+     "surface": "Genesis chambers",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    51,
+    65,
+    87,
+    93,
+    95,
+    204
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 65,
+     "words": "genesis chambers",
+     "ref": null,
+     "place": "genesis chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 65,
+     "words": "primary manufacturing complex",
+     "ref": null,
+     "place": "genesis chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 65,
+     "words": "breeding facilities",
+     "ref": null,
+     "place": "genesis chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 65,
+     "words": "command centers",
+     "ref": null,
+     "place": "genesis chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 204,
+     "words": "from the genesis chambers",
+     "ref": "age_of_servitude/the_first_coming#w63occ15",
+     "place": "genesis chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 93,
+     "words": "Genesis chambers",
+     "ref": "age_of_servitude/the_first_coming#w3182",
+     "place": "Genesis chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 93,
+     "words": "crystalline wombs",
+     "ref": "age_of_servitude/the_first_coming#w36occ3",
+     "place": "Genesis chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 93,
+     "words": "one entire wing",
+     "ref": "age_of_servitude/the_first_coming#w556occ2",
+     "place": "Genesis chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 95,
+     "words": "vast chambers",
+     "ref": "age_of_servitude/the_first_coming#w2181occ2",
+     "place": "Genesis chambers",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 51,
+     "kind": "surroundings",
+     "words": "deep within the Citadel's core",
+     "occ": [
+      "w494",
+      "w258occ2",
+      "w20occ23",
+      "w2985occ3",
+      "p117occ3",
+      "w104"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w494",
+     "in_pass2": false
+    },
+    {
+     "line": 87,
+     "kind": "surroundings",
+     "words": "serve both Igigi life support and Reptilian genesis chambers",
+     "occ": [
+      "w282",
+      "w689occ2",
+      "w3093occ4",
+      "w452",
+      "w2349occ2",
+      "w24occ12",
+      "w3095occ5",
+      "w3096occ5",
+      "w2656occ2"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w282",
+     "in_pass2": false
+    },
+    {
+     "line": 93,
+     "kind": "appearance",
+     "words": "crystalline wombs where Reptilian embryos would develop",
+     "occ": [
+      "w36occ3",
+      "w3120occ2",
+      "w29",
+      "w3095occ6",
+      "w3119occ2",
+      "w704occ6",
+      "w1972"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w36occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "lined one entire wing",
+     "occ": [
+      "w3183",
+      "w556occ2",
+      "w381occ2",
+      "w3184"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3183",
+     "in_pass2": true
+    },
+    {
+     "line": 204,
+     "kind": "surroundings",
+     "words": "march from the genesis chambers toward their assigned positions",
+     "occ": [
+      "w3392",
+      "w63occ15",
+      "w20occ93",
+      "w3096occ8",
+      "w2656occ5",
+      "w174occ3",
+      "w48occ25",
+      "w3393",
+      "w2082occ2"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3392",
+     "in_pass2": true
+    },
+    {
+     "line": 65,
+     "kind": "alias",
+     "words": "primary manufacturing complex",
+     "occ": [],
+     "ref": null,
+     "in_pass2": false
+    },
+    {
+     "line": 65,
+     "kind": "alias",
+     "words": "breeding facilities",
+     "occ": [],
+     "ref": null,
+     "in_pass2": false
+    },
+    {
+     "line": 65,
+     "kind": "alias",
+     "words": "command centers",
+     "occ": [],
+     "ref": null,
+     "in_pass2": false
+    },
+    {
+     "line": 93,
+     "kind": "function",
+     "words": "where Reptilian embryos would develop at accelerated rates",
+     "occ": [
+      "w29",
+      "w3095occ6",
+      "w3119occ2",
+      "w704occ6",
+      "w1972",
+      "w220occ3",
+      "w2235occ2",
+      "w3185"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w29",
+     "in_pass2": false
+    },
+    {
+     "line": 95,
+     "kind": "surroundings",
+     "words": "vast chambers where Igigi could reproduce under controlled conditions",
+     "occ": [
+      "w2181occ2",
+      "w2656occ4",
+      "w29occ2",
+      "w3093occ5",
+      "w78",
+      "w3196",
+      "w976",
+      "w3197",
+      "w752"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2181occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 204,
+     "kind": "function",
+     "words": "creatures were tools, and tools should perform their function without complaint or hesitation",
+     "occ": [
+      "w1436",
+      "w365occ18",
+      "w2862",
+      "p26occ102",
+      "w24occ31",
+      "w2862occ2",
+      "w818occ5",
+      "w3395",
+      "w48occ26",
+      "w3276occ2",
+      "w356occ3",
+      "w3396",
+      "w386occ4",
+      "w1099"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w1436",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.8,
+    "truncated": false,
+    "prompt_tokens": 1129,
+    "generated_tokens": 216,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\n51 | surroundings | deep within the Citadel's core\n87 | surroundings | serve both Igigi life support and Reptilian genesis chambers\n93 | appearance | crystalline wombs where Reptilian embryos would develop\n93 | surroundings | lined one entire wing\n204 | surroundings | march from the genesis chambers toward their assigned positions\n65 | alias | primary manufacturing complex\n65 | alias | breeding facilities\n65 | alias | command centers\n93 | function | where Reptilian embryos would develop at accelerated rates\n95 | surroundings | vast chambers where Igigi could reproduce under controlled conditions\n204 | function | creatures were tools, and tools should perform their function without complaint or hesitation"
+  },
+  {
+   "key": "crystalline wombs",
+   "variants": [
+    {
+     "surface": "crystalline wombs",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w36occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w36occ2",
+     "occs": [
+      "w36occ2",
+      "w3120"
+     ],
+     "line": 51,
+     "text": "crystalline wombs",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w36occ3",
+     "occs": [
+      "w36occ3",
+      "w3120occ2"
+     ],
+     "line": 93,
+     "text": "crystalline wombs",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w36occ4",
+     "occs": [
+      "w36occ4",
+      "w3120occ3"
+     ],
+     "line": 196,
+     "text": "crystalline wombs",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     51,
+     51
+    ],
+    [
+     93,
+     93
+    ],
+    [
+     196,
+     196
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "crystalline wombs",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    51,
+    93,
+    196
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 93,
+     "words": "Genesis chambers",
+     "ref": "age_of_servitude/the_first_coming#w3182",
+     "place": "crystalline wombs",
+     "verdict": "yes"
+    },
+    {
+     "line": 93,
+     "words": "crystalline wombs",
+     "ref": "age_of_servitude/the_first_coming#w36occ3",
+     "place": "crystalline wombs",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 51,
+     "kind": "surroundings",
+     "words": "processed Earth biology",
+     "occ": [
+      "w3110occ2",
+      "w116",
+      "w1194"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3110occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "Genesis chambers",
+     "occ": [
+      "w3182",
+      "w2656occ3"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3182",
+     "in_pass2": true
+    },
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "accelerated rates",
+     "occ": [
+      "w2235occ2",
+      "w3185"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2235occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "Earth's indigenous reptiles",
+     "occ": [
+      "w116occ2",
+      "p117occ4",
+      "w3065occ6",
+      "w3188"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w116occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "Anunnaki modifications",
+     "occ": [
+      "w2976occ5",
+      "w3190"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2976occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "labor, warfare, and—most importantly—obedience",
+     "occ": [
+      "w3192",
+      "p26occ37",
+      "w3193",
+      "p26occ38",
+      "w24occ15",
+      "p9occ17",
+      "w183occ2",
+      "w2798",
+      "p9occ18",
+      "w3194"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3192",
+     "in_pass2": false
+    },
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "hundreds of other Reptilians",
+     "occ": [
+      "w713occ2",
+      "w38occ44",
+      "w199occ6",
+      "w3366"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w713occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "various stages of maturation",
+     "occ": [
+      "w1343occ2",
+      "w3367",
+      "w38occ45",
+      "w3218occ2"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w1343occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "nearly complete—five hundred warriors",
+     "occ": [
+      "w2109",
+      "w2639occ3",
+      "p9occ35",
+      "w1670occ2",
+      "w297occ4",
+      "w3368"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2109",
+     "in_pass2": false
+    },
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "performance data from the first batch",
+     "occ": [
+      "w3371",
+      "w1804",
+      "w63occ14",
+      "w20occ86",
+      "w70occ7",
+      "w3372"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3371",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 884,
+    "generated_tokens": 140,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\n51 | surroundings | processed Earth biology\n93 | surroundings | Genesis chambers\n93 | surroundings | accelerated rates\n93 | surroundings | Earth's indigenous reptiles\n93 | surroundings | Anunnaki modifications\n93 | surroundings | labor, warfare, and—most importantly—obedience\n196 | surroundings | hundreds of other Reptilians\n196 | surroundings | various stages of maturation\n196 | surroundings | nearly complete—five hundred warriors\n196 | surroundings | performance data from the first batch"
+  },
+  {
+   "key": "manufacturing complex",
+   "variants": [
+    {
+     "surface": "manufacturing complex",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3090occ4"
+    },
+    {
+     "surface": "Manufacturing complex",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3169occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3090occ3",
+     "occs": [
+      "w3090occ3",
+      "w1313"
+     ],
+     "line": 69,
+     "text": "manufacturing complex",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3090occ4",
+     "occs": [
+      "w3090occ4",
+      "w1313occ2"
+     ],
+     "line": 89,
+     "text": "manufacturing complex",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3169occ2",
+     "occs": [
+      "w3169occ2",
+      "w1313occ6"
+     ],
+     "line": 101,
+     "text": "Manufacturing complex",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3090occ5",
+     "occs": [
+      "w3090occ5",
+      "w1313occ7"
+     ],
+     "line": 152,
+     "text": "manufacturing complex",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3090occ6",
+     "occs": [
+      "w3090occ6",
+      "w1313occ8"
+     ],
+     "line": 160,
+     "text": "manufacturing complex",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3090occ7",
+     "occs": [
+      "w3090occ7",
+      "w1313occ9"
+     ],
+     "line": 200,
+     "text": "manufacturing complex",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     69,
+     69
+    ],
+    [
+     89,
+     89
+    ],
+    [
+     101,
+     101
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     200,
+     200
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "manufacturing complex",
+     "status": "described",
+     "facts": 5
+    },
+    {
+     "surface": "Manufacturing complex",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    69,
+    89,
+    101,
+    152,
+    160,
+    200
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 89,
+     "words": "Not elegant—efficiency rarely was—but functional",
+     "ref": "age_of_servitude/the_first_coming#w1028occ2",
+     "place": "manufacturing complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 89,
+     "words": "Massive structures of stone and processed minerals",
+     "ref": "age_of_servitude/the_first_coming#w455",
+     "place": "manufacturing complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 89,
+     "words": "geometric patterns that focused vrill-energy and amplified Anunnaki consciousness-touch",
+     "ref": "age_of_servitude/the_first_coming#w1175occ2",
+     "place": "manufacturing complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 152,
+     "words": "heading toward the manufacturing complex",
+     "ref": "age_of_servitude/the_first_coming#w3306",
+     "place": "manufacturing complex",
+     "verdict": "no"
+    },
+    {
+     "line": 160,
+     "words": "the manufacturing complex's layout",
+     "ref": "age_of_servitude/the_first_coming#w20occ75",
+     "place": "manufacturing complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 101,
+     "words": "Manufacturing complex",
+     "ref": "age_of_servitude/the_first_coming#w3169occ2",
+     "place": "Manufacturing complex",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 69,
+     "kind": "surroundings",
+     "words": "edge of what would become the primary manufacturing complex",
+     "occ": [
+      "w561",
+      "w38occ12",
+      "w205",
+      "w704occ2",
+      "w363",
+      "w20occ25",
+      "w948occ4",
+      "w3090occ3",
+      "w1313"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w561",
+     "in_pass2": false
+    },
+    {
+     "line": 89,
+     "kind": "appearance",
+     "words": "Massive structures of stone and processed minerals, their surfaces covered in geometric patterns that focused vrill-energy and amplified Anunnaki consciousness-touch",
+     "occ": [
+      "w455",
+      "w779occ2",
+      "w38occ21",
+      "w340occ4",
+      "w24occ13",
+      "w3110occ4",
+      "w472",
+      "p26occ34",
+      "w48occ6",
+      "w1380",
+      "w3180",
+      "w19occ7",
+      "w1175occ2",
+      "w97occ5",
+      "w60occ18",
+      "w404",
+      "w92occ7",
+      "p189occ9",
+      "w375occ3",
+      "w24occ14",
+      "w598",
+      "w2976occ4",
+      "w30occ6",
+      "p189occ10",
+      "w597occ3"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w455",
+     "in_pass2": true
+    },
+    {
+     "line": 89,
+     "kind": "surroundings",
+     "words": "skeleton of the manufacturing complex stood",
+     "occ": [
+      "w1188",
+      "w38occ20",
+      "w20occ32",
+      "w3090occ4",
+      "w1313occ2",
+      "w464occ3"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w1188",
+     "in_pass2": false
+    },
+    {
+     "line": 101,
+     "kind": "function",
+     "words": "Manufacturing complex operational. Ready for workforce deployment.",
+     "occ": [
+      "w3169occ2",
+      "w1313occ6",
+      "w3212",
+      "p123occ34",
+      "w3213",
+      "w324occ18",
+      "w3079occ3",
+      "w3080occ4",
+      "p123occ35"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3169occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "heading toward the manufacturing complex that would become their prison and home",
+     "occ": [
+      "w3306",
+      "w174occ2",
+      "w20occ69",
+      "w3090occ5",
+      "w1313occ7",
+      "w60occ31",
+      "w704occ14",
+      "w363occ3",
+      "w48occ18",
+      "w3307",
+      "w24occ25",
+      "w2709"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3306",
+     "in_pass2": true
+    },
+    {
+     "line": 160,
+     "kind": "surroundings",
+     "words": "processing the manufacturing complex's layout",
+     "occ": [
+      "w2074occ3",
+      "w20occ75",
+      "w3090occ6",
+      "w1313occ8",
+      "p117occ14",
+      "w3323"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2074occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 200,
+     "kind": "surroundings",
+     "words": "Assign patrol routes around manufacturing complex",
+     "occ": [
+      "w3375",
+      "w3376",
+      "w3377",
+      "w267occ2",
+      "w3090occ7",
+      "w1313occ9"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3375",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.1,
+    "truncated": false,
+    "prompt_tokens": 1143,
+    "generated_tokens": 180,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | yes\nf6 | yes\n69 | surroundings | edge of what would become the primary manufacturing complex\n89 | appearance | Massive structures of stone and processed minerals, their surfaces covered in geometric patterns that focused vrill-energy and amplified Anunnaki consciousness-touch\n89 | surroundings | skeleton of the manufacturing complex stood\n101 | function | Manufacturing complex operational. Ready for workforce deployment.\n152 | surroundings | heading toward the manufacturing complex that would become their prison and home\n160 | surroundings | processing the manufacturing complex's layout\n200 | surroundings | Assign patrol routes around manufacturing complex"
+  },
+  {
+   "key": "complex",
+   "variants": [
+    {
+     "surface": "complex",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w1313occ4"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w1313",
+     "occs": [
+      "w1313"
+     ],
+     "line": 69,
+     "text": "complex",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w1313occ2",
+     "occs": [
+      "w1313occ2"
+     ],
+     "line": 89,
+     "text": "complex",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w1313occ3",
+     "occs": [
+      "w1313occ3"
+     ],
+     "line": 91,
+     "text": "complex",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w1313occ4",
+     "occs": [
+      "w1313occ4"
+     ],
+     "line": 97,
+     "text": "complex",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w1313occ5",
+     "occs": [
+      "w1313occ5"
+     ],
+     "line": 99,
+     "text": "complex",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w1313occ6",
+     "occs": [
+      "w1313occ6"
+     ],
+     "line": 101,
+     "text": "complex",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w1313occ7",
+     "occs": [
+      "w1313occ7"
+     ],
+     "line": 152,
+     "text": "complex",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w1313occ8",
+     "occs": [
+      "w1313occ8"
+     ],
+     "line": 160,
+     "text": "complex",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w1313occ9",
+     "occs": [
+      "w1313occ9"
+     ],
+     "line": 200,
+     "text": "complex",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     69,
+     69
+    ],
+    [
+     89,
+     93
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     101,
+     101
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     200,
+     200
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "complex",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    69,
+    89,
+    91,
+    93,
+    97,
+    99,
+    101,
+    152,
+    160,
+    200
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 97,
+     "words": "Command centers formed the complex's heart",
+     "ref": "age_of_servitude/the_first_coming#w3205",
+     "place": "complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 97,
+     "words": "spaces where Anunnaki overseers could coordinate operations",
+     "ref": "age_of_servitude/the_first_coming#w21",
+     "place": "complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 97,
+     "words": "interface with the Crimson Citadel's tactical consciousness",
+     "ref": "age_of_servitude/the_first_coming#w3206",
+     "place": "complex",
+     "verdict": "no"
+    },
+    {
+     "line": 97,
+     "words": "monitor both construction progress and indigenous biological activities",
+     "ref": "age_of_servitude/the_first_coming#w674occ2",
+     "place": "complex",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "deep beneath the complex",
+     "ref": "age_of_servitude/the_first_coming#w494occ3",
+     "place": "complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "vrill-extraction infrastructure",
+     "ref": "age_of_servitude/the_first_coming#w92occ8",
+     "place": "complex",
+     "verdict": "no"
+    },
+    {
+     "line": 99,
+     "words": "facilities were ready",
+     "ref": "age_of_servitude/the_first_coming#w3097occ5",
+     "place": "complex",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 69,
+     "kind": "place",
+     "words": "primary manufacturing complex",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 89,
+     "kind": "place",
+     "words": "skeleton of the manufacturing complex",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 91,
+     "kind": "place",
+     "words": "the complex",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 97,
+     "kind": "place",
+     "words": "Command centers formed the complex's heart",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 99,
+     "kind": "place",
+     "words": "deep beneath the complex",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 101,
+     "kind": "place",
+     "words": "Manufacturing complex operational",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 152,
+     "kind": "place",
+     "words": "manufacturing complex",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 160,
+     "kind": "place",
+     "words": "manufacturing complex's layout",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 200,
+     "kind": "place",
+     "words": "manufacturing complex",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.1,
+    "truncated": false,
+    "prompt_tokens": 1399,
+    "generated_tokens": 170,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\nf7 | yes\n69 | place | primary manufacturing complex\n89 | place | skeleton of the manufacturing complex\n91 | place | the complex\n97 | place | Command centers formed the complex's heart\n99 | place | deep beneath the complex\n101 | place | Manufacturing complex operational\n152 | place | manufacturing complex\n160 | place | manufacturing complex's layout\n200 | place | manufacturing complex"
+  },
+  {
+   "key": "landing site gamma",
+   "variants": [
+    {
+     "surface": "Landing Site Gamma",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Landing Site Gamma",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "northern continental mass",
+   "variants": [
+    {
+     "surface": "Northern Continental Mass",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Northern Continental Mass",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "bedrock",
+   "variants": [
+    {
+     "surface": "bedrock",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3159",
+     "occs": [
+      "w3159"
+     ],
+     "line": 81,
+     "text": "Bedrock",
+     "pass1": "missing"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w350",
+     "occs": [
+      "w350"
+     ],
+     "line": 144,
+     "text": "bedrock",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     81,
+     81
+    ],
+    [
+     144,
+     144
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "primary manufacturing complex",
+   "variants": [
+    {
+     "surface": "primary manufacturing complex",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w948occ4"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w948occ4",
+     "occs": [
+      "w948occ4",
+      "w3090occ3",
+      "w1313"
+     ],
+     "line": 69,
+     "text": "primary manufacturing complex",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     69,
+     69
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "primary manufacturing complex",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    65,
+    69,
+    71
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 65,
+     "words": "primary manufacturing complex",
+     "ref": null,
+     "place": "primary manufacturing complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 69,
+     "words": "edge of what would become the primary manufacturing complex",
+     "ref": "age_of_servitude/the_first_coming#w561",
+     "place": "primary manufacturing complex",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "Distant from the largest indigenous population concentrations",
+     "ref": "age_of_servitude/the_first_coming#w3122",
+     "place": "primary manufacturing complex",
+     "verdict": "no"
+    },
+    {
+     "line": 71,
+     "words": "Proximate to mineral deposits required for Reptilian genesis",
+     "ref": "age_of_servitude/the_first_coming#w3124",
+     "place": "primary manufacturing complex",
+     "verdict": "no"
+    },
+    {
+     "line": 71,
+     "words": "Adequate water sources for Igigi breeding facilities",
+     "ref": "age_of_servitude/the_first_coming#w3125",
+     "place": "primary manufacturing complex",
+     "verdict": "no"
+    },
+    {
+     "line": 71,
+     "words": "Defensible terrain should containment become necessary",
+     "ref": "age_of_servitude/the_first_coming#w3127",
+     "place": "primary manufacturing complex",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 65,
+     "kind": "function",
+     "words": "constructing the primary manufacturing complex",
+     "occ": [],
+     "ref": null,
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 69,
+     "kind": "place",
+     "words": "edge of what would become the primary manufacturing complex",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 800,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n65 | function | constructing the primary manufacturing complex\n69 | place | edge of what would become the primary manufacturing complex"
+  },
+  {
+   "key": "breeding facilities",
+   "variants": [
+    {
+     "surface": "breeding facilities",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3126occ6"
+    },
+    {
+     "surface": "Breeding facilities",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3195"
+    },
+    {
+     "surface": "the breeding facilities",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w20occ119"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3126",
+     "occs": [
+      "w3126",
+      "w3097occ2"
+     ],
+     "line": 71,
+     "text": "breeding facilities",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3195",
+     "occs": [
+      "w3195",
+      "w3097occ4"
+     ],
+     "line": 95,
+     "text": "Breeding facilities",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3126occ5",
+     "occs": [
+      "w3126occ5",
+      "w3097occ7"
+     ],
+     "line": 158,
+     "text": "breeding facilities",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3126occ6",
+     "occs": [
+      "w3126occ6",
+      "w3097occ8"
+     ],
+     "line": 228,
+     "text": "breeding facilities",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3126occ10",
+     "occs": [
+      "w3126occ10",
+      "w3097occ10"
+     ],
+     "line": 258,
+     "text": "breeding facilities",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ],
+    [
+     95,
+     95
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     228,
+     228
+    ],
+    [
+     258,
+     258
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "breeding facilities",
+     "status": "described",
+     "facts": 8
+    },
+    {
+     "surface": "Breeding facilities",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "the breeding facilities",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    65,
+    71,
+    95,
+    121,
+    158,
+    228,
+    230,
+    258
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 65,
+     "words": "primary manufacturing complex, genesis chambers, breeding facilities, and command centers",
+     "ref": null,
+     "place": "breeding facilities",
+     "verdict": "no"
+    },
+    {
+     "line": 121,
+     "words": "breeding facilities",
+     "ref": null,
+     "place": "breeding facilities",
+     "verdict": "no"
+    },
+    {
+     "line": 228,
+     "words": "breeding facilities",
+     "ref": "age_of_servitude/the_first_coming#w3126occ6",
+     "place": "breeding facilities",
+     "verdict": "yes"
+    },
+    {
+     "line": 228,
+     "words": "Clean",
+     "ref": "age_of_servitude/the_first_coming#w3414",
+     "place": "breeding facilities",
+     "verdict": "yes"
+    },
+    {
+     "line": 228,
+     "words": "Well-maintained",
+     "ref": "age_of_servitude/the_first_coming#w3415",
+     "place": "breeding facilities",
+     "verdict": "yes"
+    },
+    {
+     "line": 228,
+     "words": "The Anunnaki understood that healthy livestock produced better yields",
+     "ref": "age_of_servitude/the_first_coming#w10occ39",
+     "place": "breeding facilities",
+     "verdict": "no"
+    },
+    {
+     "line": 228,
+     "words": "The Igigi were fed adequately, housed in spaces that mimicked their former homeworld's environmental parameters, given access to medical care that prevented disease from reducing population numbers",
+     "ref": "age_of_servitude/the_first_coming#w10occ40",
+     "place": "breeding facilities",
+     "verdict": "yes"
+    },
+    {
+     "line": 230,
+     "words": "They were treated with the same care one might give valuable breeding animals",
+     "ref": "age_of_servitude/the_first_coming#w257occ11",
+     "place": "breeding facilities",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "vast chambers",
+     "ref": "age_of_servitude/the_first_coming#w2181occ2",
+     "place": "Breeding facilities",
+     "verdict": "yes"
+    },
+    {
+     "line": 95,
+     "words": "controlled conditions",
+     "ref": "age_of_servitude/the_first_coming#w3197",
+     "place": "Breeding facilities",
+     "verdict": "yes"
+    },
+    {
+     "line": 95,
+     "words": "another wing",
+     "ref": "age_of_servitude/the_first_coming#w1484",
+     "place": "Breeding facilities",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "Adequate water sources for Igigi breeding facilities. Defensible terrain should containment become necessary.",
+     "occ": [
+      "w3125",
+      "w571occ2",
+      "w2077",
+      "w324occ10",
+      "w3093occ2",
+      "w3126",
+      "w3097occ2",
+      "p7occ35",
+      "w3127",
+      "w3128",
+      "w818occ2",
+      "w3056occ2",
+      "w363occ2",
+      "w979occ2",
+      "p7occ36"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3125",
+     "in_pass2": false
+    },
+    {
+     "line": 95,
+     "kind": "appearance",
+     "words": "vast chambers where Igigi could reproduce under controlled conditions",
+     "occ": [
+      "w2181occ2",
+      "w2656occ4",
+      "w29occ2",
+      "w3093occ5",
+      "w78",
+      "w3196",
+      "w976",
+      "w3197",
+      "w752"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2181occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 95,
+     "kind": "surroundings",
+     "words": "occupied another wing",
+     "occ": [
+      "w2681",
+      "w1484",
+      "w3184occ2"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2681",
+     "in_pass2": true
+    },
+    {
+     "line": 228,
+     "kind": "appearance",
+     "words": "Clean. Well-maintained.",
+     "occ": [
+      "w3414",
+      "p7occ170",
+      "w3415",
+      "p189occ38",
+      "w47",
+      "p7occ171"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3414",
+     "in_pass2": true
+    },
+    {
+     "line": 228,
+     "kind": "surroundings",
+     "words": "The Igigi were fed adequately, housed in spaces that mimicked their former homeworld's environmental parameters, given access to medical care that prevented disease from reducing population numbers.",
+     "occ": [
+      "w10occ40",
+      "w3093occ22",
+      "w365occ24",
+      "w3419",
+      "w3420",
+      "p26occ108",
+      "w2453occ2",
+      "w19occ22",
+      "w21occ2",
+      "w60occ43",
+      "w1887",
+      "w48occ28",
+      "w3279occ3",
+      "w3280occ2",
+      "p117occ20",
+      "w3421",
+      "w756occ5",
+      "p26occ109",
+      "w791occ2",
+      "w2032",
+      "w71occ43",
+      "w3422",
+      "w3423",
+      "w60occ44",
+      "w3424",
+      "w3425",
+      "w63occ16",
+      "w3426",
+      "w2713occ7",
+      "w3427",
+      "p7occ173"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w10occ40",
+     "in_pass2": true
+    },
+    {
+     "line": 230,
+     "kind": "function",
+     "words": "treated with the same care one might give valuable breeding animals",
+     "occ": [
+      "w3428",
+      "w88occ18",
+      "w20occ98",
+      "w1018occ3",
+      "w3423occ2",
+      "w556occ3",
+      "w242occ3",
+      "w761",
+      "w1806",
+      "w3126occ7",
+      "w3429"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3428",
+     "in_pass2": true
+    },
+    {
+     "line": 258,
+     "kind": "surroundings",
+     "words": "Outside the breeding facilities, Reptilian guards marched their patrol routes.",
+     "occ": [
+      "w3475",
+      "w20occ119",
+      "w3126occ10",
+      "w3097occ10",
+      "p26occ126",
+      "w3095occ11",
+      "w3476",
+      "w3477",
+      "w48occ33",
+      "w3376occ2",
+      "w3377occ2",
+      "p7occ193"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3475",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 65,
+     "kind": "other",
+     "words": "primary manufacturing complex, genesis chambers, breeding facilities, and command centers",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 121,
+     "kind": "place",
+     "words": "breeding facilities",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 158,
+     "kind": "place",
+     "words": "breeding facilities",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.8,
+    "truncated": false,
+    "prompt_tokens": 1245,
+    "generated_tokens": 262,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | no\nf7 | yes\nf8 | no\nf9 | yes\nf10 | yes\nf11 | yes\n65 | other | primary manufacturing complex, genesis chambers, breeding facilities, and command centers\n71 | surroundings | Adequate water sources for Igigi breeding facilities. Defensible terrain should containment become necessary.\n95 | appearance | vast chambers where Igigi could reproduce under controlled conditions\n95 | surroundings | occupied another wing\n121 | place | breeding facilities\n158 | place | breeding facilities\n228 | appearance | Clean. Well-maintained.\n228 | surroundings | The Igigi were fed adequately, housed in spaces that mimicked their former homeworld's environmental parameters, given access to medical care that prevented disease from reducing population numbers.\n230 | function | treated with the same care one might give valuable breeding animals\n258 | surroundings | Outside the breeding facilities, Reptilian guards marched their patrol routes."
+  },
+  {
+   "key": "command centers",
+   "variants": [
+    {
+     "surface": "command centers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": null
+    },
+    {
+     "surface": "Command centers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3205"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3205",
+     "occs": [
+      "w3205",
+      "w2756"
+     ],
+     "line": 97,
+     "text": "Command centers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     97,
+     97
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "command centers",
+     "status": "described",
+     "facts": 1
+    },
+    {
+     "surface": "Command centers",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    65,
+    97
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 65,
+     "words": "command centers",
+     "ref": null,
+     "place": "command centers",
+     "verdict": "yes"
+    },
+    {
+     "line": 97,
+     "words": "Command centers",
+     "ref": "age_of_servitude/the_first_coming#w3205",
+     "place": "Command centers",
+     "verdict": "yes"
+    },
+    {
+     "line": 97,
+     "words": "formed the complex's heart",
+     "ref": "age_of_servitude/the_first_coming#w419",
+     "place": "Command centers",
+     "verdict": "yes"
+    },
+    {
+     "line": 97,
+     "words": "spaces where Anunnaki overseers could coordinate operations, interface with the Crimson Citadel's tactical consciousness, and monitor both construction progress and indigenous biological activities",
+     "ref": "age_of_servitude/the_first_coming#w21",
+     "place": "Command centers",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 97,
+     "kind": "function",
+     "words": "coordinate operations, interface with the Crimson Citadel's tactical consciousness, and monitor both construction progress and indigenous biological activities",
+     "occ": [
+      "w2818",
+      "w2993occ5",
+      "p26occ41",
+      "w3206",
+      "w88occ8",
+      "w20occ38",
+      "w2984occ3",
+      "w2985occ4",
+      "p117occ6",
+      "w2992occ3",
+      "w30occ7",
+      "p26occ42",
+      "w24occ16",
+      "w674occ2",
+      "w689occ3",
+      "w2668occ6",
+      "w2433",
+      "w24occ17",
+      "w3065occ7",
+      "w1040occ3",
+      "w2451"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2818",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 718,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n97 | function | coordinate operations, interface with the Crimson Citadel's tactical consciousness, and monitor both construction progress and indigenous biological activities"
+  },
+  {
+   "key": "mineral deposits",
+   "variants": [
+    {
+     "surface": "mineral deposits",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w436"
+    },
+    {
+     "surface": "Mineral deposits",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3173"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w436",
+     "occs": [
+      "w436",
+      "w2148"
+     ],
+     "line": 71,
+     "text": "mineral deposits",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3173",
+     "occs": [
+      "w3173",
+      "w2148occ2"
+     ],
+     "line": 87,
+     "text": "Mineral deposits",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ],
+    [
+     87,
+     87
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mineral deposits",
+     "status": "described",
+     "facts": 1
+    },
+    {
+     "surface": "Mineral deposits",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    71,
+    87,
+    89
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 71,
+     "words": "Defensible terrain",
+     "ref": "age_of_servitude/the_first_coming#w3127",
+     "place": "mineral deposits",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "The ground didn't just move—it reorganized",
+     "ref": "age_of_servitude/the_first_coming#w10occ14",
+     "place": "Mineral deposits",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "Stone flowed like liquid",
+     "ref": "age_of_servitude/the_first_coming#w2395",
+     "place": "Mineral deposits",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "Mineral deposits rose from deep earth",
+     "ref": "age_of_servitude/the_first_coming#w3173",
+     "place": "Mineral deposits",
+     "verdict": "yes"
+    },
+    {
+     "line": 87,
+     "words": "already processed into materials required for construction",
+     "ref": "age_of_servitude/the_first_coming#w858occ3",
+     "place": "Mineral deposits",
+     "verdict": "yes"
+    },
+    {
+     "line": 87,
+     "words": "Water diverted from underground aquifers",
+     "ref": "age_of_servitude/the_first_coming#w208",
+     "place": "Mineral deposits",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "creating channels",
+     "ref": "age_of_servitude/the_first_coming#w588",
+     "place": "Mineral deposits",
+     "verdict": "no"
+    },
+    {
+     "line": 89,
+     "words": "Massive structures of stone and processed minerals",
+     "ref": "age_of_servitude/the_first_coming#w455",
+     "place": "Mineral deposits",
+     "verdict": "yes"
+    },
+    {
+     "line": 89,
+     "words": "surfaces covered in geometric patterns",
+     "ref": "age_of_servitude/the_first_coming#w1380",
+     "place": "Mineral deposits",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 71,
+     "kind": "place",
+     "words": "mineral deposits",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 87,
+     "kind": "place",
+     "words": "Mineral deposits rose from deep earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 87,
+     "kind": "other",
+     "words": "already processed into materials required for construction",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 89,
+     "kind": "other",
+     "words": "Massive structures of stone and processed minerals",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 89,
+     "kind": "other",
+     "words": "surfaces covered in geometric patterns",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 911,
+    "generated_tokens": 112,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | yes\nf6 | no\nf7 | no\nf8 | yes\nf9 | yes\n71 | place | mineral deposits\n87 | place | Mineral deposits rose from deep earth\n87 | other | already processed into materials required for construction\n89 | other | Massive structures of stone and processed minerals\n89 | other | surfaces covered in geometric patterns"
+  },
+  {
+   "key": "water sources",
+   "variants": [
+    {
+     "surface": "water sources",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w571occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w571occ2",
+     "occs": [
+      "w571occ2",
+      "w2077"
+     ],
+     "line": 71,
+     "text": "water sources",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "water sources",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    71
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 71,
+     "words": "Adequate water sources",
+     "ref": "age_of_servitude/the_first_coming#w3125",
+     "place": "water sources",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 71,
+     "kind": "function",
+     "words": "Adequate water sources",
+     "occ": [
+      "w3125",
+      "w571occ2",
+      "w2077"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3125",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 640,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n71 | function | Adequate water sources"
+  },
+  {
+   "key": "terrain",
+   "variants": [
+    {
+     "surface": "terrain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3128"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3128",
+     "occs": [
+      "w3128"
+     ],
+     "line": 71,
+     "text": "terrain",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     71,
+     71
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "terrain",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    71
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 71,
+     "words": "Defensible terrain",
+     "ref": "age_of_servitude/the_first_coming#w3127",
+     "place": "terrain",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "Distant from the largest indigenous population concentrations. Proximate to mineral deposits required for Reptilian genesis. Adequate water sources for Igigi breeding facilities. Defensible terrain should containment become necessary.",
+     "occ": [
+      "w3122",
+      "w63occ4",
+      "w20occ26",
+      "w1422",
+      "w3065occ3",
+      "w2713occ3",
+      "w3123",
+      "p7occ33",
+      "w3124",
+      "w71occ6",
+      "w436",
+      "w2148",
+      "w376",
+      "w324occ9",
+      "w3095occ3",
+      "w3096occ3",
+      "p7occ34",
+      "w3125",
+      "w571occ2",
+      "w2077",
+      "w324occ10",
+      "w3093occ2",
+      "w3126",
+      "w3097occ2",
+      "p7occ35",
+      "w3127",
+      "w3128",
+      "w818occ2",
+      "w3056occ2",
+      "w363occ2",
+      "w979occ2",
+      "p7occ36"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3122",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 630,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n71 | surroundings | Distant from the largest indigenous population concentrations. Proximate to mineral deposits required for Reptilian genesis. Adequate water sources for Igigi breeding facilities. Defensible terrain should containment become necessary."
+  },
+  {
+   "key": "foundations",
+   "variants": [
+    {
+     "surface": "foundations",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w2611"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w2611",
+     "occs": [
+      "w2611"
+     ],
+     "line": 87,
+     "text": "foundations",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "foundations",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    87,
+    89
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 87,
+     "words": "The ground didn't just move—it reorganized",
+     "ref": "age_of_servitude/the_first_coming#w10occ14",
+     "place": "foundations",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "Stone flowed like liquid",
+     "ref": "age_of_servitude/the_first_coming#w2395",
+     "place": "foundations",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "Mineral deposits rose from deep earth",
+     "ref": "age_of_servitude/the_first_coming#w3173",
+     "place": "foundations",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "Water diverted from underground aquifers",
+     "ref": "age_of_servitude/the_first_coming#w208",
+     "place": "foundations",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "foundations that would support structures",
+     "ref": "age_of_servitude/the_first_coming#w2611",
+     "place": "foundations",
+     "verdict": "yes"
+    },
+    {
+     "line": 89,
+     "words": "Massive structures of stone and processed minerals",
+     "ref": "age_of_servitude/the_first_coming#w455",
+     "place": "foundations",
+     "verdict": "no"
+    },
+    {
+     "line": 89,
+     "words": "geometric patterns that focused vrill-energy and amplified Anunnaki consciousness-touch",
+     "ref": "age_of_servitude/the_first_coming#w1175occ2",
+     "place": "foundations",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 87,
+     "kind": "place",
+     "words": "foundations that would support structures designed to last millennia",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 89,
+     "kind": "place",
+     "words": "Massive structures of stone and processed minerals",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 807,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\nf7 | no\n87 | place | foundations that would support structures designed to last millennia\n89 | place | Massive structures of stone and processed minerals"
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "Water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w208"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 19,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w571occ2",
+     "occs": [
+      "w571occ2"
+     ],
+     "line": 71,
+     "text": "water",
+     "pass1": "missing"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w208",
+     "occs": [
+      "w208"
+     ],
+     "line": 87,
+     "text": "Water",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w208occ2",
+     "occs": [
+      "w208occ2"
+     ],
+     "line": 142,
+     "text": "Water",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w208occ3",
+     "occs": [
+      "w208occ3"
+     ],
+     "line": 154,
+     "text": "Water",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "underground aquifers",
+   "variants": [
+    {
+     "surface": "underground aquifers",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w2146"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w2146",
+     "occs": [
+      "w2146",
+      "w3176"
+     ],
+     "line": 87,
+     "text": "underground aquifers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground aquifers",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    87
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 87,
+     "words": "Water diverted from underground aquifers",
+     "ref": "age_of_servitude/the_first_coming#w208",
+     "place": "underground aquifers",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 87,
+     "kind": "place",
+     "words": "underground aquifers",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 667,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n87 | place | underground aquifers"
+  },
+  {
+   "key": "channels",
+   "variants": [
+    {
+     "surface": "channels",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w138"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w138",
+     "occs": [
+      "w138"
+     ],
+     "line": 87,
+     "text": "channels",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w138occ2",
+     "occs": [
+      "w138occ2"
+     ],
+     "line": 103,
+     "text": "channels",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w138occ3",
+     "occs": [
+      "w138occ3"
+     ],
+     "line": 138,
+     "text": "channels",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w138occ4",
+     "occs": [
+      "w138occ4"
+     ],
+     "line": 156,
+     "text": "channels",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w138occ5",
+     "occs": [
+      "w138occ5"
+     ],
+     "line": 242,
+     "text": "channels",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     87,
+     87
+    ],
+    [
+     103,
+     103
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     242,
+     242
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "channels",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    87,
+    103,
+    138,
+    156,
+    242
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 87,
+     "words": "Water diverted from underground aquifers, creating channels that would serve both Igigi life support and Reptilian genesis chambers",
+     "ref": "age_of_servitude/the_first_coming#w208",
+     "place": "channels",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 12,
+     "kind": "function",
+     "words": "Water diverted from underground aquifers, creating channels that would serve both Igigi life support and Reptilian genesis chambers",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 14,
+     "kind": "function",
+     "words": "carried through consciousness-channels that made physical communication seem primitive",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 18,
+     "kind": "function",
+     "words": "Through consciousness-channels that connected all Igigi",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 22,
+     "kind": "function",
+     "words": "Consciousness-commands flooded through established channels",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 26,
+     "kind": "function",
+     "words": "The translation doesn't carry clearly through Anunnaki consciousness-channels",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 1068,
+    "generated_tokens": 128,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\nf1 | yes\n12 | function | Water diverted from underground aquifers, creating channels that would serve both Igigi life support and Reptilian genesis chambers\n14 | function | carried through consciousness-channels that made physical communication seem primitive\n18 | function | Through consciousness-channels that connected all Igigi\n22 | function | Consciousness-commands flooded through established channels\n26 | function | The translation doesn't carry clearly through Anunnaki consciousness-channels"
+  },
+  {
+   "key": "massive structures",
+   "variants": [
+    {
+     "surface": "Massive structures",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w455"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w455",
+     "occs": [
+      "w455",
+      "w779occ2"
+     ],
+     "line": 89,
+     "text": "Massive structures",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     89,
+     89
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Massive structures",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    89
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 89,
+     "words": "skeleton of the manufacturing complex",
+     "ref": "age_of_servitude/the_first_coming#w1188",
+     "place": "Massive structures",
+     "verdict": "no"
+    },
+    {
+     "line": 89,
+     "words": "Massive structures of stone and processed minerals",
+     "ref": "age_of_servitude/the_first_coming#w455",
+     "place": "Massive structures",
+     "verdict": "yes"
+    },
+    {
+     "line": 89,
+     "words": "surfaces covered in geometric patterns",
+     "ref": "age_of_servitude/the_first_coming#w1380",
+     "place": "Massive structures",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 89,
+     "kind": "appearance",
+     "words": "Massive structures of stone and processed minerals",
+     "occ": [
+      "w455",
+      "w779occ2",
+      "w38occ21",
+      "w340occ4",
+      "w24occ13",
+      "w3110occ4",
+      "w472"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w455",
+     "in_pass2": true
+    },
+    {
+     "line": 89,
+     "kind": "surroundings",
+     "words": "surfaces covered in geometric patterns that focused vrill-energy and amplified Anunnaki consciousness-touch",
+     "occ": [
+      "w1380",
+      "w3180",
+      "w19occ7",
+      "w1175occ2",
+      "w97occ5",
+      "w60occ18",
+      "w404",
+      "w92occ7",
+      "p189occ9",
+      "w375occ3",
+      "w24occ14",
+      "w598",
+      "w2976occ4",
+      "w30occ6",
+      "p189occ10",
+      "w597occ3"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w1380",
+     "in_pass2": true
+    },
+    {
+     "line": 89,
+     "kind": "function",
+     "words": "functional",
+     "occ": [
+      "w3179"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3179",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 672,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\n89 | appearance | Massive structures of stone and processed minerals\n89 | surroundings | surfaces covered in geometric patterns that focused vrill-energy and amplified Anunnaki consciousness-touch\n89 | function | functional"
+  },
+  {
+   "key": "vast chambers",
+   "variants": [
+    {
+     "surface": "vast chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w2181occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w2181occ2",
+     "occs": [
+      "w2181occ2",
+      "w2656occ4"
+     ],
+     "line": 95,
+     "text": "vast chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     95,
+     95
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "vast chambers",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    95
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 95,
+     "words": "vast chambers",
+     "ref": "age_of_servitude/the_first_coming#w2181occ2",
+     "place": "vast chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 95,
+     "words": "controlled conditions",
+     "ref": "age_of_servitude/the_first_coming#w3197",
+     "place": "vast chambers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 95,
+     "kind": "surroundings",
+     "words": "Breeding facilities occupied another wing",
+     "occ": [
+      "w3195",
+      "w3097occ4",
+      "w2681",
+      "w1484",
+      "w3184occ2"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3195",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 648,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n95 | surroundings | Breeding facilities occupied another wing"
+  },
+  {
+   "key": "vrill-extraction infrastructure",
+   "variants": [
+    {
+     "surface": "vrill-extraction infrastructure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w92occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w92occ8",
+     "occs": [
+      "w92occ8",
+      "p189occ11",
+      "w3026occ7",
+      "w59occ4"
+     ],
+     "line": 99,
+     "text": "vrill-extraction infrastructure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     99,
+     99
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "vrill-extraction infrastructure",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    99
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 99,
+     "words": "deep beneath the complex",
+     "ref": "age_of_servitude/the_first_coming#w494occ3",
+     "place": "vrill-extraction infrastructure",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "hidden from all but Anunnaki perception",
+     "ref": "age_of_servitude/the_first_coming#w2715",
+     "place": "vrill-extraction infrastructure",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "vrill-extraction infrastructure",
+     "ref": "age_of_servitude/the_first_coming#w92occ8",
+     "place": "vrill-extraction infrastructure",
+     "verdict": "yes"
+    },
+    {
+     "line": 99,
+     "words": "facilities",
+     "ref": "age_of_servitude/the_first_coming#w3097occ5",
+     "place": "vrill-extraction infrastructure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "deep beneath the complex, hidden from all but Anunnaki perception",
+     "occ": [
+      "w494occ3",
+      "w341occ3",
+      "w20occ39",
+      "w1313occ5",
+      "p26occ43",
+      "w2715",
+      "w63occ10",
+      "w148occ2",
+      "w55occ7",
+      "w2976occ7",
+      "w3112occ3"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w494occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 99,
+     "kind": "function",
+     "words": "ready for energy harvesting",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 99,
+     "kind": "function",
+     "words": "ready for troublesome indigenous biologicals",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 693,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n99 | surroundings | deep beneath the complex, hidden from all but Anunnaki perception\n99 | function | ready for energy harvesting\n99 | function | ready for troublesome indigenous biologicals"
+  },
+  {
+   "key": "igigi transport vessel",
+   "variants": [
+    {
+     "surface": "Igigi Transport Vessel",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Igigi Transport Vessel",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "transport pods",
+   "variants": [
+    {
+     "surface": "transport pods",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3115",
+     "occs": [
+      "w3115",
+      "w3116"
+     ],
+     "line": 51,
+     "text": "Transport pods",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     51,
+     51
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "transport pods",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    51
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 662,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Transport pods"
+  },
+  {
+   "key": "transport pod",
+   "variants": [
+    {
+     "surface": "transport pod",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3094occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3094occ3",
+     "occs": [
+      "w3094occ3",
+      "w3238"
+     ],
+     "line": 126,
+     "text": "transport pod",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3094occ4",
+     "occs": [
+      "w3094occ4",
+      "w3238occ2"
+     ],
+     "line": 136,
+     "text": "transport pod",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3094occ5",
+     "occs": [
+      "w3094occ5",
+      "w3238occ5"
+     ],
+     "line": 152,
+     "text": "transport pod",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "transport pod",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    126,
+    136,
+    138,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 126,
+     "words": "transport pod's interior wall",
+     "ref": "age_of_servitude/the_first_coming#w3094occ3",
+     "place": "transport pod",
+     "verdict": "yes"
+    },
+    {
+     "line": 136,
+     "words": "Around them in the transport pod",
+     "ref": "age_of_servitude/the_first_coming#w1207",
+     "place": "transport pod",
+     "verdict": "yes"
+    },
+    {
+     "line": 136,
+     "words": "hundreds of other Igigi",
+     "ref": "age_of_servitude/the_first_coming#w713",
+     "place": "transport pod",
+     "verdict": "no"
+    },
+    {
+     "line": 138,
+     "words": "exterior shielding",
+     "ref": "age_of_servitude/the_first_coming#w3268",
+     "place": "transport pod",
+     "verdict": "yes"
+    },
+    {
+     "line": 138,
+     "words": "atmosphere",
+     "ref": "age_of_servitude/the_first_coming#w1244",
+     "place": "transport pod",
+     "verdict": "no"
+    },
+    {
+     "line": 138,
+     "words": "pod",
+     "ref": "age_of_servitude/the_first_coming#w3238occ3",
+     "place": "transport pod",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 126,
+     "kind": "surroundings",
+     "words": "interior wall",
+     "occ": [
+      "w2062occ2",
+      "w1709"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2062occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "Around them in the transport pod",
+     "occ": [
+      "w1207",
+      "w147occ4",
+      "w19occ10",
+      "w20occ56",
+      "w3094occ4",
+      "w3238occ2"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 138,
+     "kind": "surroundings",
+     "words": "exterior shielding",
+     "occ": [
+      "w3268",
+      "w3269"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3268",
+     "in_pass2": true
+    },
+    {
+     "line": 152,
+     "kind": "function",
+     "words": "deceleration systems engaged",
+     "occ": [
+      "w3301",
+      "w2649occ4",
+      "w2015"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3301",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 942,
+    "generated_tokens": 88,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | yes\nf5 | no\nf6 | yes\n126 | surroundings | interior wall\n136 | surroundings | Around them in the transport pod\n138 | surroundings | exterior shielding\n152 | function | deceleration systems engaged"
+  },
+  {
+   "key": "restraint station",
+   "variants": [
+    {
+     "surface": "restraint station",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w2350"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w2350",
+     "occs": [
+      "w2350",
+      "w3255"
+     ],
+     "line": 132,
+     "text": "restraint station",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "restraint station",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    132
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 132,
+     "words": "restraint station",
+     "ref": "age_of_servitude/the_first_coming#w2350",
+     "place": "restraint station",
+     "verdict": "no"
+    },
+    {
+     "line": 132,
+     "words": "bio-lumuminescent skin flickered with patterns",
+     "ref": "age_of_servitude/the_first_coming#w3034occ2",
+     "place": "restraint station",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 132,
+     "kind": "surroundings",
+     "words": "adjacent restraint station",
+     "occ": [
+      "w3254",
+      "w2350",
+      "w3255"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3254",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 667,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n132 | surroundings | adjacent restraint station"
+  },
+  {
+   "key": "region of space",
+   "variants": [
+    {
+     "surface": "region of space",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3072occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3072occ2",
+     "occs": [
+      "w3072occ2",
+      "w38occ34",
+      "w190"
+     ],
+     "line": 140,
+     "text": "region of space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     140,
+     140
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "region of space",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    140,
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 142,
+     "words": "Water",
+     "ref": "age_of_servitude/the_first_coming#w208occ2",
+     "place": "region of space",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "stone",
+     "ref": "age_of_servitude/the_first_coming#w340occ6",
+     "place": "region of space",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "Green growing things",
+     "ref": "age_of_servitude/the_first_coming#w2149",
+     "place": "region of space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 140,
+     "kind": "function",
+     "words": "To build another piece of whatever vast infrastructure the Anunnaki were constructing across this region of space",
+     "occ": [
+      "w684occ2",
+      "w706",
+      "w1484occ4",
+      "w2553",
+      "w38occ33",
+      "w1836",
+      "w2181occ3",
+      "w59occ5",
+      "w20occ61",
+      "w2976occ12",
+      "w365occ9",
+      "w2807",
+      "w84occ8",
+      "w530occ4",
+      "w3072occ2",
+      "w38occ34",
+      "w190"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w684occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 685,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n140 | function | to build another piece of whatever vast infrastructure the Anunnaki were constructing across this region of space"
+  },
+  {
+   "key": "green growing things",
+   "variants": [
+    {
+     "surface": "Green growing things",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w2149"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w2149",
+     "occs": [
+      "w2149",
+      "w1032",
+      "w1112"
+     ],
+     "line": 142,
+     "text": "Green growing things",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "forests",
+   "variants": [
+    {
+     "surface": "Forests",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w439"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w439",
+     "occs": [
+      "w439"
+     ],
+     "line": 144,
+     "text": "Forests",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     144,
+     144
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "oceans",
+   "variants": [
+    {
+     "surface": "Oceans",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3283"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3283",
+     "occs": [
+      "w3283"
+     ],
+     "line": 144,
+     "text": "Oceans",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     144,
+     144
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mountains",
+   "variants": [
+    {
+     "surface": "Mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3285"
+    },
+    {
+     "surface": "mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w2184"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3285",
+     "occs": [
+      "w3285"
+     ],
+     "line": 144,
+     "text": "Mountains",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w2184",
+     "occs": [
+      "w2184"
+     ],
+     "line": 160,
+     "text": "mountains",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     144,
+     144
+    ],
+    [
+     160,
+     160
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mountains",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "mountains",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    144,
+    160
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 144,
+     "words": "Mountains that rose like the bones of sleeping gods",
+     "ref": "age_of_servitude/the_first_coming#w3285",
+     "place": "Mountains",
+     "verdict": "yes"
+    },
+    {
+     "line": 144,
+     "words": "Mountains that rose",
+     "ref": "age_of_servitude/the_first_coming#w3285",
+     "place": "Mountains",
+     "verdict": "yes"
+    },
+    {
+     "line": 144,
+     "words": "Forests that stretched to horizons",
+     "ref": "age_of_servitude/the_first_coming#w439",
+     "place": "Mountains",
+     "verdict": "no"
+    },
+    {
+     "line": 144,
+     "words": "Oceans that shimmered with bioluminescence",
+     "ref": "age_of_servitude/the_first_coming#w3283",
+     "place": "Mountains",
+     "verdict": "no"
+    },
+    {
+     "line": 160,
+     "words": "distant mountains",
+     "ref": "age_of_servitude/the_first_coming#w1707occ2",
+     "place": "mountains",
+     "verdict": "yes"
+    },
+    {
+     "line": 160,
+     "words": "terrible beauty",
+     "ref": "age_of_servitude/the_first_coming#w2697occ4",
+     "place": "mountains",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 144,
+     "kind": "appearance",
+     "words": "Mountains that rose like the bones of sleeping gods",
+     "occ": [
+      "w3285",
+      "w60occ29",
+      "w422occ2",
+      "w32occ5",
+      "w20occ66",
+      "w3286",
+      "w38occ35",
+      "w1125occ2",
+      "w3287"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w3285",
+     "in_pass2": true
+    },
+    {
+     "line": 160,
+     "kind": "spatial",
+     "words": "the distant mountains",
+     "occ": [
+      "w20occ76",
+      "w1707occ2",
+      "w2184"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w20occ76",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 841,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\n144 | appearance | Mountains that rose like the bones of sleeping gods\n160 | spatial | the distant mountains"
+  },
+  {
+   "key": "earth's atmosphere",
+   "variants": [
+    {
+     "surface": "Earth's atmosphere",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/the_first_coming#w116occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w116occ3",
+     "occs": [
+      "w116occ3",
+      "p117occ13",
+      "w1244occ2"
+     ],
+     "line": 154,
+     "text": "Earth's atmosphere",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "morning light",
+   "variants": [
+    {
+     "surface": "morning light",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w1671"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w1671",
+     "occs": [
+      "w1671",
+      "w1136occ2"
+     ],
+     "line": 156,
+     "text": "morning light",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     156,
+     156
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "genesis chamber complex",
+   "variants": [
+    {
+     "surface": "Genesis Chamber Complex",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Genesis Chamber Complex",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "genesis chamber",
+   "variants": [
+    {
+     "surface": "genesis chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3096occ7"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3096occ7",
+     "occs": [
+      "w3096occ7",
+      "w2662"
+     ],
+     "line": 196,
+     "text": "genesis chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     196,
+     196
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "genesis chamber",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    196
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 196,
+     "words": "hundreds of other Reptilians in various stages of maturation",
+     "ref": "age_of_servitude/the_first_coming#w713occ2",
+     "place": "genesis chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 196,
+     "words": "genesis chamber",
+     "ref": "age_of_servitude/the_first_coming#w3096occ7",
+     "place": "genesis chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 196,
+     "words": "Ninurta moved through the genesis chamber",
+     "ref": "age_of_servitude/the_first_coming#w3151occ5",
+     "place": "genesis chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "hundreds of other Reptilians in various stages of maturation",
+     "occ": [
+      "w713occ2",
+      "w38occ44",
+      "w199occ6",
+      "w3366",
+      "w19occ17",
+      "w1343occ2",
+      "w3367",
+      "w38occ45",
+      "w3218occ2"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w713occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 693,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n196 | surroundings | hundreds of other Reptilians in various stages of maturation"
+  },
+  {
+   "key": "security positions",
+   "variants": [
+    {
+     "surface": "security positions",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w1821"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w1821",
+     "occs": [
+      "w1821",
+      "w2082"
+     ],
+     "line": 200,
+     "text": "security positions",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     200,
+     200
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "security positions",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    200
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 200,
+     "kind": "function",
+     "words": "security positions",
+     "occ": [
+      "w1821",
+      "w2082"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w1821",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 625,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n200 | function | security positions"
+  },
+  {
+   "key": "patrol routes",
+   "variants": [
+    {
+     "surface": "patrol routes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3376"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3376",
+     "occs": [
+      "w3376",
+      "w3377"
+     ],
+     "line": 200,
+     "text": "patrol routes",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w3376occ2",
+     "occs": [
+      "w3376occ2",
+      "w3377occ2"
+     ],
+     "line": 258,
+     "text": "patrol routes",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     200,
+     200
+    ],
+    [
+     258,
+     258
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "patrol routes",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    200,
+    258
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 733,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | unclear"
+  },
+  {
+   "key": "breeding chambers",
+   "variants": [
+    {
+     "surface": "breeding chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w3126occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3126occ8",
+     "occs": [
+      "w3126occ8",
+      "w2656occ6"
+     ],
+     "line": 238,
+     "text": "breeding chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     238,
+     238
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "breeding chambers",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    238
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 238,
+     "words": "Around them in the breeding chambers",
+     "ref": "age_of_servitude/the_first_coming#w1207occ3",
+     "place": "breeding chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 238,
+     "words": "The Anunnaki had calculated optimal population growth rates and implemented breeding programs designed to maximize workforce expansion while maintaining genetic diversity. Pairs were selected based on compatibility matrices. Reproduction was scheduled according to labor requirements.",
+     "ref": "age_of_servitude/the_first_coming#w10occ41",
+     "place": "breeding chambers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 238,
+     "kind": "surroundings",
+     "words": "hundreds of other Igigi families existed in various states of reproduction",
+     "occ": [
+      "w713occ3",
+      "w38occ49",
+      "w199occ8",
+      "w3093occ24",
+      "w3435",
+      "w18",
+      "w19occ24",
+      "w1343occ3",
+      "w965occ2",
+      "w38occ50",
+      "w3436"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w713occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 705,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n238 | surroundings | hundreds of other Igigi families existed in various states of reproduction"
+  },
+  {
+   "key": "facility",
+   "variants": [
+    {
+     "surface": "the facility",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w20occ106"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w3446",
+     "occs": [
+      "w3446"
+     ],
+     "line": 242,
+     "text": "facility",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     242,
+     242
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the facility",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    242,
+    244
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 244,
+     "words": "infrastructure for resource extraction",
+     "ref": "age_of_servitude/the_first_coming#w59occ6",
+     "place": "the facility",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "networks for controlling conquered populations",
+     "ref": "age_of_servitude/the_first_coming#w37",
+     "place": "the facility",
+     "verdict": "no"
+    },
+    {
+     "line": 244,
+     "words": "monuments to their own terrible perfection",
+     "ref": "age_of_servitude/the_first_coming#w2299",
+     "place": "the facility",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 242,
+     "kind": "place",
+     "words": "the facility's operational frequencies",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 738,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n242 | place | the facility's operational frequencies"
+  },
+  {
+   "key": "seven sites",
+   "variants": [
+    {
+     "surface": "Seven sites",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w2021occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w2021occ2",
+     "occs": [
+      "w2021occ2",
+      "w1359"
+     ],
+     "line": 242,
+     "text": "Seven sites",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     242,
+     242
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Seven sites",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    242
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 242,
+     "words": "across the planet",
+     "ref": "age_of_servitude/the_first_coming#w84occ11",
+     "place": "Seven sites",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 242,
+     "kind": "place",
+     "words": "Seven sites identified across the planet",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 657,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n242 | place | Seven sites identified across the planet"
+  },
+  {
+   "key": "our world",
+   "variants": [
+    {
+     "surface": "our world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w315occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w315occ3",
+     "occs": [
+      "w315occ3",
+      "w510occ9"
+     ],
+     "line": 246,
+     "text": "our world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     246,
+     246
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "our world",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    246
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | our world"
+  },
+  {
+   "key": "every world",
+   "variants": [
+    {
+     "surface": "every world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w1116"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w1116",
+     "occs": [
+      "w1116",
+      "w510occ10"
+     ],
+     "line": 246,
+     "text": "every world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     246,
+     246
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "every world",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    246
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 635,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | every world"
+  },
+  {
+   "key": "small blue world",
+   "variants": [
+    {
+     "surface": "this small blue world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_first_coming#w530occ9"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_first_coming#w1634",
+     "occs": [
+      "w1634",
+      "w449occ2",
+      "w510occ2"
+     ],
+     "line": 29,
+     "text": "small blue world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_first_coming#w1634occ2",
+     "occs": [
+      "w1634occ2",
+      "w449occ3",
+      "w510occ11"
+     ],
+     "line": 258,
+     "text": "small blue world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     29,
+     29
+    ],
+    [
+     258,
+     258
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "this small blue world",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    29,
+    258
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 258,
+     "words": "across this small blue world",
+     "ref": "age_of_servitude/the_first_coming#w84occ12",
+     "place": "this small blue world",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 29,
+     "kind": "function",
+     "words": "was hers by cosmic law",
+     "occ": [
+      "w69occ2",
+      "w3019",
+      "w618occ2",
+      "w58",
+      "w3020"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w69occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 258,
+     "kind": "surroundings",
+     "words": "high above in orbital position",
+     "occ": [
+      "w2758",
+      "w1213",
+      "w19occ29",
+      "w2977occ6",
+      "w274occ3"
+     ],
+     "ref": "age_of_servitude/the_first_coming#w2758",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 709,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n29 | function | was hers by cosmic law\n258 | surroundings | high above in orbital position"
+  }
+ ],
+ "counts": {
+  "subjects": 50,
+  "read": 34,
+  "occurrences": 101,
+  "pass1_model": 56,
+  "pass1_text match": 39,
+  "pass1_missing": 6,
+  "usage": {
+   "place": 71,
+   "figurative": 4,
+   "adjective": 0,
+   "other": 0,
+   "unclear": 0,
+   "null": 26
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 67,
+   "no": 56,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 12,
+   "surroundings": 44,
+   "spatial": 2,
+   "former_state": 0,
+   "function": 14,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 3
+  },
+  "missed_descriptions": 23,
+  "unverified": 37,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 5,
+  "model_seconds": 62.3
+ },
+ "seconds_this_run": 62.8
+}

@@ -1,0 +1,2638 @@
+{
+ "chapter": "the_vigil_of_the_anchor/the_mountains_shadow",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ2",
+   "surface": "the Plains Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    4
+   ],
+   "context_lines": [
+    4,
+    6
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 4,
+     "aspect": "new place",
+     "words": "the Hub Mountains"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ11",
+   "surface": "the Hub Mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "appearance",
+     "words": "distant, jagged line",
+     "occ": [
+      "w1707",
+      "p26occ6",
+      "w11110",
+      "w1372"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1707"
+    },
+    {
+     "line": 6,
+     "aspect": "spatial",
+     "words": "fixed on",
+     "occ": [
+      "w1916",
+      "w605"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1916"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the Hub Mountains",
+     "occ": [
+      "w20occ11",
+      "w13950",
+      "w3285"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ11"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 548,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w9436occ2",
+   "surface": "camp",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    101,
+    103,
+    105
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 103,
+     "aspect": "light_atmosphere",
+     "words": "cold, pink sky",
+     "occ": [
+      "w2268occ4",
+      "p26occ92",
+      "w14024",
+      "w445occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w2268occ4"
+    },
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "camp",
+     "occ": [
+      "w9436occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w9436occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 505,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ4",
+   "surface": "a granite bluff",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "structure",
+     "words": "a granite bluff",
+     "occ": [
+      "w27occ4",
+      "w2554",
+      "w13964"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ4"
+    },
+    {
+     "line": 8,
+     "aspect": "material",
+     "words": "granite",
+     "occ": [
+      "w2554"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w2554"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "dark",
+     "occ": [
+      "w1698"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1698"
+    },
+    {
+     "line": 8,
+     "aspect": "spatial",
+     "words": "in the lee of",
+     "occ": [
+      "w19",
+      "w20occ14",
+      "w12451",
+      "w38occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w19"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 582,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ22",
+   "surface": "the Forest",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    18,
+    135
+   ],
+   "context_lines": [
+    16,
+    18,
+    20,
+    133,
+    135,
+    137
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 18,
+     "aspect": "new place",
+     "words": "the Plains"
+    },
+    {
+     "line": 18,
+     "aspect": "new place",
+     "words": "Luminaire"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 18,
+     "aspect": "new place",
+     "words": "the Forest",
+     "occ": [
+      "w20occ22",
+      "w2444"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ22"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 756,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ88",
+   "surface": "the path",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    101,
+    103,
+    105
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 103,
+     "aspect": "light_atmosphere",
+     "words": "cold, pink sky",
+     "occ": [
+      "w2268occ4",
+      "p26occ92",
+      "w14024",
+      "w445occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w2268occ4"
+    },
+    {
+     "line": 103,
+     "aspect": "spatial",
+     "words": "beside him",
+     "occ": [
+      "w2217occ3",
+      "w3149occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w2217occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 506,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ32",
+   "surface": "the mountain peaks",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    34
+   ],
+   "context_lines": [
+    32,
+    34,
+    36
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 34,
+     "aspect": "light_atmosphere",
+     "words": "his gaze forward on the mountain peaks",
+     "occ": [
+      "w136occ10",
+      "w1648",
+      "w1994",
+      "w605occ2",
+      "w20occ32",
+      "w717",
+      "w2577"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w136occ10"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 487,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ16",
+   "surface": "The Plains Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    46
+   ],
+   "context_lines": [
+    44,
+    46,
+    48
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 46,
+     "aspect": "new place",
+     "words": "The Plains Needle",
+     "occ": [
+      "w10occ16",
+      "w13762occ3",
+      "w3448occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ16"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 549,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w976occ2",
+   "surface": "under the skeletal branches of a lightning-struck tree",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    64
+   ],
+   "context_lines": [
+    62,
+    64,
+    66
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "spatial",
+     "words": "under the skeletal branches of a lightning-struck tree",
+     "occ": [
+      "w976occ2",
+      "w20occ60",
+      "w1033",
+      "w5484",
+      "w38occ25",
+      "w27occ56",
+      "w6078",
+      "p189occ4",
+      "w2118occ2",
+      "w1371"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w976occ2"
+    },
+    {
+     "line": 64,
+     "aspect": "vegetation",
+     "words": "skeletal branches",
+     "occ": [
+      "w1033",
+      "w5484"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1033"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "lightning-struck",
+     "occ": [
+      "w6078",
+      "p189occ4",
+      "w2118occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w6078"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ71",
+   "surface": "a functional Void Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    83
+   ],
+   "context_lines": [
+    82,
+    83,
+    85
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 83,
+     "aspect": "new place",
+     "words": "a functional Void Spire",
+     "occ": [
+      "w27occ71",
+      "w3179",
+      "w5570occ2",
+      "w11128occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ71"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ86",
+   "surface": "a cold, pink sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    101,
+    103,
+    105
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 103,
+     "aspect": "light_atmosphere",
+     "words": "cold, pink sky",
+     "occ": [
+      "w2268occ4",
+      "p26occ92",
+      "w14024",
+      "w445occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w2268occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ92",
+   "surface": "the den",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    109
+   ],
+   "context_lines": [
+    107,
+    109,
+    111
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 523,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ97",
+   "surface": "the Needles",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    111
+   ],
+   "context_lines": [
+    109,
+    111,
+    113
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 111,
+     "aspect": "new place",
+     "words": "the Needles",
+     "occ": [
+      "w20occ97",
+      "w4176"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ97"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 520,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ91",
+   "surface": "a library",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    111
+   ],
+   "context_lines": [
+    109,
+    111,
+    113
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 111,
+     "aspect": "new place",
+     "words": "the Needles",
+     "occ": [
+      "w20occ97",
+      "w4176"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ97"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 519,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ186",
+   "surface": "the mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    211
+   ],
+   "context_lines": [
+    209,
+    211,
+    213
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 211,
+     "aspect": "appearance",
+     "words": "cruel slash in the mountain’s face",
+     "occ": [
+      "w4854occ2",
+      "w8064",
+      "w19occ41",
+      "w20occ186",
+      "w717occ5",
+      "p4552occ54",
+      "w625occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w4854occ2"
+    },
+    {
+     "line": 211,
+     "aspect": "shape_size",
+     "words": "narrow gouge",
+     "occ": [
+      "w7153",
+      "w10943"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w7153"
+    },
+    {
+     "line": 211,
+     "aspect": "material",
+     "words": "shattered black basalt",
+     "occ": [
+      "w307occ2",
+      "w2923occ2",
+      "w4604"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w307occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 213,
+     "aspect": "new place",
+     "words": "The Hub Valley",
+     "occ": [
+      "w10occ57",
+      "w13950occ8",
+      "w4151"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ57"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 468,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ130",
+   "surface": "the Hub valley",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    155
+   ],
+   "context_lines": [
+    153,
+    155,
+    157
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 155,
+     "aspect": "new place",
+     "words": "the Hub valley",
+     "occ": [
+      "w20occ130",
+      "w13950occ6",
+      "w2643"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ130"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10361",
+   "surface": "rocky, stubborn foothills",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    195
+   ],
+   "context_lines": [
+    194,
+    195,
+    197
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 195,
+     "aspect": "appearance",
+     "words": "rocky, stubborn foothills",
+     "occ": [
+      "w10361",
+      "p26occ185",
+      "w2592",
+      "w10664"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10361"
+    },
+    {
+     "line": 195,
+     "aspect": "terrain",
+     "words": "jagged black teeth",
+     "occ": [
+      "w11110occ2",
+      "w2923",
+      "w7008occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w11110occ2"
+    },
+    {
+     "line": 195,
+     "aspect": "light_atmosphere",
+     "words": "air grew thin and tasted of iron and old ice",
+     "occ": [
+      "w1245occ6",
+      "w954",
+      "w955occ3",
+      "w24occ32",
+      "w3678",
+      "w38occ83",
+      "w3390",
+      "w24occ33",
+      "w2286occ2",
+      "w1030"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1245occ6"
+    },
+    {
+     "line": 197,
+     "aspect": "vegetation",
+     "words": "Stunted, thorned shrubs",
+     "occ": [
+      "w14083",
+      "p26occ188",
+      "w14084",
+      "w14085"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w14083"
+    },
+    {
+     "line": 197,
+     "aspect": "light_atmosphere",
+     "words": "racing bruised clouds",
+     "occ": [
+      "w10769",
+      "w10885",
+      "w1144"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10769"
+    },
+    {
+     "line": 197,
+     "aspect": "light_atmosphere",
+     "words": "color of a healing wound",
+     "occ": [
+      "w1504",
+      "w38occ85",
+      "w27occ169",
+      "w417occ2",
+      "w3571"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1504"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 87,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w11110occ2",
+   "surface": "jagged black teeth of the Hub Mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    195
+   ],
+   "context_lines": [
+    194,
+    195,
+    197
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 195,
+     "aspect": "terrain",
+     "words": "rocky, stubborn foothills",
+     "occ": [
+      "w10361",
+      "p26occ185",
+      "w2592",
+      "w10664"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10361"
+    },
+    {
+     "line": 195,
+     "aspect": "light_atmosphere",
+     "words": "air grew thin and tasted of iron and old ice",
+     "occ": [
+      "w1245occ6",
+      "w954",
+      "w955occ3",
+      "w24occ32",
+      "w3678",
+      "w38occ83",
+      "w3390",
+      "w24occ33",
+      "w2286occ2",
+      "w1030"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1245occ6"
+    },
+    {
+     "line": 195,
+     "aspect": "spatial",
+     "words": "toward the jagged black teeth of the Hub Mountains",
+     "occ": [
+      "w174occ3",
+      "w20occ170",
+      "w11110occ2",
+      "w2923",
+      "w7008occ2",
+      "w38occ84",
+      "w20occ171",
+      "w13950occ7",
+      "w3285occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w174occ3"
+    },
+    {
+     "line": 195,
+     "aspect": "appearance",
+     "words": "jagged black teeth of the Hub Mountains",
+     "occ": [
+      "w11110occ2",
+      "w2923",
+      "w7008occ2",
+      "w38occ84",
+      "w20occ171",
+      "w13950occ7",
+      "w3285occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w11110occ2"
+    },
+    {
+     "line": 197,
+     "aspect": "vegetation",
+     "words": "Stunted, thorned shrubs",
+     "occ": [
+      "w14083",
+      "p26occ188",
+      "w14084",
+      "w14085"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w14083"
+    },
+    {
+     "line": 197,
+     "aspect": "terrain",
+     "words": "cracks in the stone",
+     "occ": [
+      "w629",
+      "w19occ39",
+      "w20occ174",
+      "w340occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w629"
+    },
+    {
+     "line": 197,
+     "aspect": "light_atmosphere",
+     "words": "The wind didn’t whistle—it screamed through canyons",
+     "occ": [
+      "w10occ53",
+      "w579occ4",
+      "w695occ10",
+      "p10997occ22",
+      "w14086",
+      "p9occ18",
+      "w281occ30",
+      "w5241",
+      "w35occ4",
+      "w14087"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ53"
+    },
+    {
+     "line": 197,
+     "aspect": "light_atmosphere",
+     "words": "The sky, when visible between the racing bruised clouds, was the color of a healing wound",
+     "occ": [
+      "w10occ54",
+      "w445occ3",
+      "p26occ191",
+      "w722occ2",
+      "w1552occ3",
+      "w22occ2",
+      "w20occ175",
+      "w10769",
+      "w10885",
+      "w1144",
+      "p26occ192",
+      "w69occ54",
+      "w20occ176",
+      "w1504",
+      "w38occ85",
+      "w27occ169",
+      "w417occ2",
+      "w3571"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ54"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 512,
+    "generated_tokens": 140,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w14087",
+   "surface": "canyons",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    197
+   ],
+   "context_lines": [
+    195,
+    197,
+    199
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 197,
+     "aspect": "vegetation",
+     "words": "Stunted, thorned shrubs",
+     "occ": [
+      "w14083",
+      "p26occ188",
+      "w14084",
+      "w14085"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w14083"
+    },
+    {
+     "line": 197,
+     "aspect": "light_atmosphere",
+     "words": "The wind didn’t whistle—it screamed",
+     "occ": [
+      "w10occ53",
+      "w579occ4",
+      "w695occ10",
+      "p10997occ22",
+      "w14086",
+      "p9occ18",
+      "w281occ30",
+      "w5241"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ53"
+    },
+    {
+     "line": 197,
+     "aspect": "light_atmosphere",
+     "words": "The sky, when visible between the racing bruised clouds, was the color of a healing wound",
+     "occ": [
+      "w10occ54",
+      "w445occ3",
+      "p26occ191",
+      "w722occ2",
+      "w1552occ3",
+      "w22occ2",
+      "w20occ175",
+      "w10769",
+      "w10885",
+      "w1144",
+      "p26occ192",
+      "w69occ54",
+      "w20occ176",
+      "w1504",
+      "w38occ85",
+      "w27occ169",
+      "w417occ2",
+      "w3571"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ54"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 197,
+     "aspect": "water",
+     "words": "none"
+    },
+    {
+     "line": 197,
+     "aspect": "new place",
+     "words": "the Hub Mountains"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 520,
+    "generated_tokens": 80,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ54",
+   "surface": "The sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    197
+   ],
+   "context_lines": [
+    195,
+    197,
+    199
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 197,
+     "aspect": "light_atmosphere",
+     "words": "racing bruised clouds",
+     "occ": [
+      "w10769",
+      "w10885",
+      "w1144"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10769"
+    },
+    {
+     "line": 197,
+     "aspect": "light_atmosphere",
+     "words": "The sky, when visible between the racing bruised clouds, was the color of a healing wound.",
+     "occ": [
+      "w10occ54",
+      "w445occ3",
+      "p26occ191",
+      "w722occ2",
+      "w1552occ3",
+      "w22occ2",
+      "w20occ175",
+      "w10769",
+      "w10885",
+      "w1144",
+      "p26occ192",
+      "w69occ54",
+      "w20occ176",
+      "w1504",
+      "w38occ85",
+      "w27occ169",
+      "w417occ2",
+      "w3571",
+      "p7occ218"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ54"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 519,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10772",
+   "surface": "sheltered lees",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    201
+   ],
+   "context_lines": [
+    199,
+    201,
+    203
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 201,
+     "aspect": "light_atmosphere",
+     "words": "wind’s scream",
+     "occ": [
+      "w579occ5",
+      "p4552occ51",
+      "w3638"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w579occ5"
+    },
+    {
+     "line": 201,
+     "aspect": "spatial",
+     "words": "sheltered lees",
+     "occ": [
+      "w10772",
+      "w14089"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10772"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 201,
+     "aspect": "new place",
+     "words": "Geralt",
+     "occ": [
+      "w6822occ33"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w6822occ33"
+    },
+    {
+     "line": 201,
+     "aspect": "new place",
+     "words": "the landscape",
+     "occ": [
+      "w20occ180",
+      "w782"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ180"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 547,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1138occ10",
+   "surface": "an outcrop",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    203
+   ],
+   "context_lines": [
+    201,
+    203,
+    205
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 203,
+     "aspect": "appearance",
+     "words": "silhouetted against a violet dusk",
+     "occ": [
+      "w5963",
+      "w197occ8",
+      "w27occ172",
+      "w7233",
+      "w5256"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w5963"
+    },
+    {
+     "line": 203,
+     "aspect": "spatial",
+     "words": "on an outcrop",
+     "occ": [
+      "w605occ13",
+      "w1138occ10",
+      "w14091"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w605occ13"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 610,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ185",
+   "surface": "the pass",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    211
+   ],
+   "context_lines": [
+    209,
+    211,
+    213
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 211,
+     "aspect": "appearance",
+     "words": "a cruel slash in the mountain’s face",
+     "occ": [
+      "w27occ179",
+      "w4854occ2",
+      "w8064",
+      "w19occ41",
+      "w20occ186",
+      "w717occ5",
+      "p4552occ54",
+      "w625occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ179"
+    },
+    {
+     "line": 211,
+     "aspect": "shape_size",
+     "words": "a narrow gouge",
+     "occ": [
+      "w27occ180",
+      "w7153",
+      "w10943"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ180"
+    },
+    {
+     "line": 211,
+     "aspect": "material",
+     "words": "shattered black basalt",
+     "occ": [
+      "w307occ2",
+      "w2923occ2",
+      "w4604"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w307occ2"
+    },
+    {
+     "line": 211,
+     "aspect": "spatial",
+     "words": "at the end of it",
+     "occ": [
+      "w220occ16",
+      "w20occ187",
+      "w1091occ2",
+      "w38occ93",
+      "w281occ33"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w220occ16"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 213,
+     "aspect": "new place",
+     "words": "The Hub Valley",
+     "occ": [
+      "w10occ57",
+      "w13950occ8",
+      "w4151"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ57"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 468,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ180",
+   "surface": "a narrow gouge",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    211
+   ],
+   "context_lines": [
+    209,
+    211,
+    213
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 211,
+     "aspect": "appearance",
+     "words": "a cruel slash in the mountain’s face",
+     "occ": [
+      "w27occ179",
+      "w4854occ2",
+      "w8064",
+      "w19occ41",
+      "w20occ186",
+      "w717occ5",
+      "p4552occ54",
+      "w625occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ179"
+    },
+    {
+     "line": 211,
+     "aspect": "shape_size",
+     "words": "narrow",
+     "occ": [
+      "w7153"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w7153"
+    },
+    {
+     "line": 211,
+     "aspect": "material",
+     "words": "shattered black basalt",
+     "occ": [
+      "w307occ2",
+      "w2923occ2",
+      "w4604"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w307occ2"
+    },
+    {
+     "line": 211,
+     "aspect": "terrain",
+     "words": "a narrow gouge",
+     "occ": [
+      "w27occ180",
+      "w7153",
+      "w10943"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ180"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 213,
+     "aspect": "new place",
+     "words": "The Hub Valley",
+     "occ": [
+      "w10occ57",
+      "w13950occ8",
+      "w4151"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ57"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 470,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ57",
+   "surface": "The Hub Valley",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    213
+   ],
+   "context_lines": [
+    211,
+    213,
+    215
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 211,
+     "aspect": "terrain",
+     "words": "a narrow gouge of shattered black basalt",
+     "occ": [
+      "w27occ180",
+      "w7153",
+      "w10943",
+      "w38occ92",
+      "w307occ2",
+      "w2923occ2",
+      "w4604"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ180"
+    },
+    {
+     "line": 215,
+     "aspect": "appearance",
+     "words": "not a valley of green or life",
+     "occ": [
+      "w51occ35",
+      "w27occ181",
+      "w2643occ2",
+      "w38occ94",
+      "w1119occ2",
+      "w386occ3",
+      "w452occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w51occ35"
+    },
+    {
+     "line": 215,
+     "aspect": "shape_size",
+     "words": "colossal, circular sinkhole, ten miles across",
+     "occ": [
+      "w11571",
+      "p26occ206",
+      "w8194",
+      "w11029",
+      "p26occ207",
+      "w1951occ2",
+      "w9385",
+      "w84occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w11571"
+    },
+    {
+     "line": 215,
+     "aspect": "structure",
+     "words": "walls sheer and dark",
+     "occ": [
+      "w1114",
+      "w1322",
+      "w24occ39",
+      "w1698occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1114"
+    },
+    {
+     "line": 215,
+     "aspect": "structure",
+     "words": "the Hub Needle",
+     "occ": [
+      "w20occ190",
+      "w13950occ9",
+      "w3448occ8"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ190"
+    },
+    {
+     "line": 215,
+     "aspect": "appearance",
+     "words": "thicker, darker, layered like some grotesque crystal growth",
+     "occ": [
+      "w11284",
+      "p26occ211",
+      "w11412",
+      "p26occ212",
+      "w2140",
+      "w32occ12",
+      "w544",
+      "w4528",
+      "w1113occ2",
+      "w1997"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w11284"
+    },
+    {
+     "line": 215,
+     "aspect": "light_atmosphere",
+     "words": "Pulsing, sickly green light",
+     "occ": [
+      "w14094",
+      "p26occ213",
+      "w11127",
+      "w1119occ3",
+      "w1136occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w14094"
+    },
+    {
+     "line": 215,
+     "aspect": "light_atmosphere",
+     "words": "illuminating the valley in nightmarish, periodic waves",
+     "occ": [
+      "w3494",
+      "w20occ193",
+      "w2643occ3",
+      "w19occ42",
+      "w14096",
+      "p26occ216",
+      "w14097",
+      "w1350"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w3494"
+    },
+    {
+     "line": 215,
+     "aspect": "light_atmosphere",
+     "words": "a subsonic vibration that made their teeth ache and their guts clench",
+     "occ": [
+      "w27occ184",
+      "w12913",
+      "w1473",
+      "w60occ25",
+      "w393occ4",
+      "w48occ8",
+      "w7008occ3",
+      "w2897",
+      "w24occ40",
+      "w48occ9",
+      "w14098",
+      "w13452"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ184"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 213,
+     "aspect": "new place",
+     "words": "The Hub Valley",
+     "occ": [
+      "w10occ57",
+      "w13950occ8",
+      "w4151"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ57"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.4,
+    "truncated": false,
+    "prompt_tokens": 563,
+    "generated_tokens": 160,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ182",
+   "surface": "a colossal, circular sinkhole",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    215
+   ],
+   "context_lines": [
+    213,
+    215,
+    217
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 215,
+     "aspect": "shape_size",
+     "words": "colossal, circular sinkhole",
+     "occ": [
+      "w11571",
+      "p26occ206",
+      "w8194",
+      "w11029"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w11571"
+    },
+    {
+     "line": 215,
+     "aspect": "shape_size",
+     "words": "ten miles across",
+     "occ": [
+      "w1951occ2",
+      "w9385",
+      "w84occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1951occ2"
+    },
+    {
+     "line": 215,
+     "aspect": "terrain",
+     "words": "walls sheer and dark",
+     "occ": [
+      "w1114",
+      "w1322",
+      "w24occ39",
+      "w1698occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1114"
+    },
+    {
+     "line": 215,
+     "aspect": "light_atmosphere",
+     "words": "Pulsing, sickly green light",
+     "occ": [
+      "w14094",
+      "p26occ213",
+      "w11127",
+      "w1119occ3",
+      "w1136occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w14094"
+    },
+    {
+     "line": 215,
+     "aspect": "light_atmosphere",
+     "words": "nightmarish, periodic waves",
+     "occ": [
+      "w14096",
+      "p26occ216",
+      "w14097",
+      "w1350"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w14096"
+    },
+    {
+     "line": 215,
+     "aspect": "light_atmosphere",
+     "words": "subsonic vibration",
+     "occ": [
+      "w12913",
+      "w1473"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w12913"
+    },
+    {
+     "line": 215,
+     "aspect": "surroundings",
+     "words": "the Hub Needle",
+     "occ": [
+      "w20occ190",
+      "w13950occ9",
+      "w3448occ8"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ190"
+    },
+    {
+     "line": 215,
+     "aspect": "structure",
+     "words": "the Hub Needle",
+     "occ": [
+      "w20occ190",
+      "w13950occ9",
+      "w3448occ8"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ190"
+    },
+    {
+     "line": 215,
+     "aspect": "material",
+     "words": "thicker, darker, layered like some grotesque crystal growth",
+     "occ": [
+      "w11284",
+      "p26occ211",
+      "w11412",
+      "p26occ212",
+      "w2140",
+      "w32occ12",
+      "w544",
+      "w4528",
+      "w1113occ2",
+      "w1997"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w11284"
+    },
+    {
+     "line": 215,
+     "aspect": "light_atmosphere",
+     "words": "pure, undiluted Vrill-drain",
+     "occ": [
+      "w39occ4",
+      "p26occ214",
+      "w14095",
+      "w1072occ2",
+      "p189occ28",
+      "w13649occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w39occ4"
+    },
+    {
+     "line": 215,
+     "aspect": "appearance",
+     "words": "infected spine of the planet itself",
+     "occ": [
+      "w8091",
+      "w7819occ2",
+      "w38occ95",
+      "w20occ189",
+      "w268occ2",
+      "w271occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w8091"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 530,
+    "generated_tokens": 152,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ190",
+   "surface": "the Hub Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    215,
+    269
+   ],
+   "context_lines": [
+    213,
+    215,
+    217,
+    267,
+    269,
+    271
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 215,
+     "aspect": "shape_size",
+     "words": "colossal, circular sinkhole, ten miles across",
+     "occ": [
+      "w11571",
+      "p26occ206",
+      "w8194",
+      "w11029",
+      "p26occ207",
+      "w1951occ2",
+      "w9385",
+      "w84occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w11571"
+    },
+    {
+     "line": 215,
+     "aspect": "terrain",
+     "words": "walls sheer and dark",
+     "occ": [
+      "w1114",
+      "w1322",
+      "w24occ39",
+      "w1698occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1114"
+    },
+    {
+     "line": 215,
+     "aspect": "appearance",
+     "words": "thicker, darker, layered like some grotesque crystal growth",
+     "occ": [
+      "w11284",
+      "p26occ211",
+      "w11412",
+      "p26occ212",
+      "w2140",
+      "w32occ12",
+      "w544",
+      "w4528",
+      "w1113occ2",
+      "w1997"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w11284"
+    },
+    {
+     "line": 215,
+     "aspect": "light_atmosphere",
+     "words": "Pulsing, sickly green light",
+     "occ": [
+      "w14094",
+      "p26occ213",
+      "w11127",
+      "w1119occ3",
+      "w1136occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w14094"
+    },
+    {
+     "line": 215,
+     "aspect": "light_atmosphere",
+     "words": "nightmarish, periodic waves",
+     "occ": [
+      "w14096",
+      "p26occ216",
+      "w14097",
+      "w1350"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w14096"
+    },
+    {
+     "line": 215,
+     "aspect": "light_atmosphere",
+     "words": "subsonic vibration",
+     "occ": [
+      "w12913",
+      "w1473"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w12913"
+    },
+    {
+     "line": 269,
+     "aspect": "spatial",
+     "words": "below",
+     "occ": [
+      "w416"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w416"
+    },
+    {
+     "line": 269,
+     "aspect": "light_atmosphere",
+     "words": "colorless affair",
+     "occ": [
+      "w14135",
+      "w14136"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w14135"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 633,
+    "generated_tokens": 114,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ223",
+   "surface": "the bedrock of the universe",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    243
+   ],
+   "context_lines": [
+    241,
+    243,
+    245
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 243,
+     "aspect": "light_atmosphere",
+     "words": "profound, unshakable calm flooded him",
+     "occ": [
+      "w3705occ4",
+      "p26occ245",
+      "w14115",
+      "w3914occ3",
+      "w1907",
+      "w3149occ17"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w3705occ4"
+    },
+    {
+     "line": 243,
+     "aspect": "light_atmosphere",
+     "words": "momentarily eclipsed all fear, all grief, all want",
+     "occ": [
+      "w6696",
+      "w796",
+      "w148occ3",
+      "w1397occ6",
+      "p26occ247",
+      "w148occ4",
+      "w2333occ4",
+      "p26occ248",
+      "w148occ5",
+      "w2294"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w6696"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 603,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ244",
+   "surface": "the forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    263
+   ],
+   "context_lines": [
+    261,
+    263,
+    265
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 263,
+     "aspect": "light_atmosphere",
+     "words": "The night was still cold",
+     "occ": [
+      "w10occ70",
+      "w1683occ6",
+      "w69occ75",
+      "w428occ4",
+      "w2268occ9"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ70"
+    },
+    {
+     "line": 263,
+     "aspect": "light_atmosphere",
+     "words": "the wind still screamed",
+     "occ": [
+      "w20occ241",
+      "w579occ8",
+      "w428occ5",
+      "w5241occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ241"
+    },
+    {
+     "line": 263,
+     "aspect": "surroundings",
+     "words": "the forest",
+     "occ": [
+      "w20occ244",
+      "w1413"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ244"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 560,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w14131",
+   "surface": "Kaer Morhen",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    263
+   ],
+   "context_lines": [
+    261,
+    263,
+    265
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 562,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ271",
+   "surface": "the valley rim",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    283
+   ],
+   "context_lines": [
+    281,
+    283,
+    285
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 283,
+     "aspect": "spatial",
+     "words": "at the valley rim",
+     "occ": [
+      "w220occ20",
+      "w20occ271",
+      "w2643occ5",
+      "w11067"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w220occ20"
+    },
+    {
+     "line": 285,
+     "aspect": "spatial",
+     "words": "at the rim",
+     "occ": [
+      "w220occ21",
+      "w20occ275",
+      "w11067occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w220occ21"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 519,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ289",
+   "surface": "the doomed valley",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    297
+   ],
+   "context_lines": [
+    295,
+    297,
+    299
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 297,
+     "aspect": "light_atmosphere",
+     "words": "The air of the doomed valley",
+     "occ": [
+      "w10occ89",
+      "w1245occ9",
+      "w38occ148",
+      "w20occ289",
+      "w5084",
+      "w2643occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w10occ89"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 479,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ293",
+   "surface": "the screaming, green-pulsed heart of the darkness",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    301
+   ],
+   "context_lines": [
+    299,
+    301,
+    303
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 301,
+     "aspect": "terrain",
+     "words": "treacherous path",
+     "occ": [
+      "w11442",
+      "w5188occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w11442"
+    },
+    {
+     "line": 301,
+     "aspect": "light_atmosphere",
+     "words": "screaming, green-pulsed heart of the darkness",
+     "occ": [
+      "w4663",
+      "p26occ303",
+      "w1119occ4",
+      "p189occ38",
+      "w2167occ3",
+      "w1922occ6",
+      "w38occ150",
+      "w20occ294",
+      "w1694occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w4663"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 301,
+     "aspect": "new place",
+     "words": "the last of the Light",
+     "occ": [
+      "w20occ295",
+      "w1234occ7",
+      "w38occ151",
+      "w20occ296",
+      "w6849occ16"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ295"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 457,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ297",
+   "surface": "the mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    303
+   ],
+   "context_lines": [
+    301,
+    303
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 303,
+     "aspect": "new place",
+     "words": "the mountains shadow",
+     "occ": [
+      "w20occ297",
+      "w2184occ2",
+      "w799occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ297"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 418,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ6",
+   "surface": "the tall grass",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w2144",
+   "surface": "cool stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ52",
+   "surface": "the cold mountain air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w1033",
+   "surface": "skeletal branches of a lightning-struck tree",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ113",
+   "surface": "the grass",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ116",
+   "surface": "the rocks",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w27occ191",
+   "surface": "a space of pure, structured resonance",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_mountains_shadow#w20occ210",
+   "surface": "the interior of a vast, dark crystal",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "the Hub Mountains",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ11"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ11"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Forest",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ22"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ22"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Plains Needle",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w10occ16"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w10occ16"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "a functional Void Spire",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w27occ71"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w27occ71"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Needles",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ97",
+    "the_vigil_of_the_anchor/the_mountains_shadow#w27occ91"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ97",
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ97"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Hub Valley",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ186",
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ185",
+    "the_vigil_of_the_anchor/the_mountains_shadow#w27occ180",
+    "the_vigil_of_the_anchor/the_mountains_shadow#w10occ57"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w10occ57",
+    "the_vigil_of_the_anchor/the_mountains_shadow#w10occ57",
+    "the_vigil_of_the_anchor/the_mountains_shadow#w10occ57",
+    "the_vigil_of_the_anchor/the_mountains_shadow#w10occ57"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Hub valley",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ130"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ130"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Geralt",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w10772"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w6822occ33"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the landscape",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w10772"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ180"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the last of the Light",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ293"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ295"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the mountains shadow",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ297"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_mountains_shadow#w20occ297"
+   ],
+   "already_discovered": false
+  }
+ ],
+ "counts": {
+  "places": 34,
+  "skipped": 8,
+  "described": 24,
+  "no description": 8,
+  "unresolved": 2,
+  "incomplete": 0,
+  "facts": 87,
+  "unverified": 5,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 4,
+  "model_seconds": 36.1
+ },
+ "seconds_total": 36.3,
+ "chapter_number": "044",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "0b2d0e9ddb98"
+ },
+ "source": {
+  "path": "book_08_the_vigil_of_the_anchor/044_the_mountains_shadow.md",
+  "sha256": "7a35f04046aa83db41e9d309d68e0b9e755b5d14d2479797462687e24d832b3a"
+ },
+ "discovery": {
+  "file": "044 locations.json",
+  "sha256": "0b2d0e9ddb9800be8c93cd5ca864572c533375ef4faac211d65cbb253fff6b5b",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

@@ -1,0 +1,9027 @@
+{
+ "chapter": "blood_and_legacy/the_hier",
+ "chapter_number": "061",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "d2e8e56613b9",
+  "descriptions_sha": "0e02c77eb209"
+ },
+ "source": {
+  "path": "book_11_blood_and_legacy/061_the_hier.md",
+  "sha256": "7561c006fb13ddfad4d32cc900c9afce37d8366155b8de5c4c8c06bf051c423f"
+ },
+ "subjects": [
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "the Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w20occ2"
+    },
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w116occ5"
+    },
+    {
+     "surface": "earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w1717occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 6,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 10,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 22,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 44,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ5",
+     "occs": [
+      "w116occ5"
+     ],
+     "line": 48,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 50,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ6",
+     "occs": [
+      "w116occ6"
+     ],
+     "line": 88,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 88,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ7",
+     "occs": [
+      "w116occ7"
+     ],
+     "line": 90,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ8",
+     "occs": [
+      "w116occ8"
+     ],
+     "line": 98,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ9",
+     "occs": [
+      "w116occ9"
+     ],
+     "line": 104,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ10",
+     "occs": [
+      "w116occ10"
+     ],
+     "line": 108,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ11",
+     "occs": [
+      "w116occ11"
+     ],
+     "line": 124,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ12",
+     "occs": [
+      "w116occ12"
+     ],
+     "line": 128,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 128,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ13",
+     "occs": [
+      "w116occ13"
+     ],
+     "line": 130,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ14",
+     "occs": [
+      "w116occ14"
+     ],
+     "line": 132,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ15",
+     "occs": [
+      "w116occ15"
+     ],
+     "line": 144,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ16",
+     "occs": [
+      "w116occ16"
+     ],
+     "line": 150,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ17",
+     "occs": [
+      "w116occ17"
+     ],
+     "line": 154,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ18",
+     "occs": [
+      "w116occ18"
+     ],
+     "line": 156,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ19",
+     "occs": [
+      "w116occ19"
+     ],
+     "line": 162,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1717occ4",
+     "occs": [
+      "w1717occ4"
+     ],
+     "line": 164,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ20",
+     "occs": [
+      "w116occ20"
+     ],
+     "line": 166,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ21",
+     "occs": [
+      "w116occ21"
+     ],
+     "line": 166,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1717occ5",
+     "occs": [
+      "w1717occ5"
+     ],
+     "line": 170,
+     "text": "earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ22",
+     "occs": [
+      "w116occ22"
+     ],
+     "line": 172,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ23",
+     "occs": [
+      "w116occ23"
+     ],
+     "line": 176,
+     "text": "Earth",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     162,
+     162
+    ],
+    [
+     164,
+     164
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     170,
+     170
+    ],
+    [
+     172,
+     172
+    ],
+    [
+     176,
+     176
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Earth",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "Earth",
+     "status": "described",
+     "facts": 14
+    },
+    {
+     "surface": "earth",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    10,
+    22,
+    44,
+    48,
+    50,
+    88,
+    90,
+    98,
+    104,
+    108,
+    124,
+    128,
+    130,
+    132,
+    142,
+    144,
+    150,
+    154,
+    156,
+    162,
+    164,
+    166
+   ],
+   "unread_lines": [
+    170,
+    172,
+    176
+   ],
+   "unlisted_occurrences": 3,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "High above the Earth",
+     "ref": "blood_and_legacy/the_hier#w11187",
+     "place": "the Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "the atmosphere thinned to whispers",
+     "ref": "blood_and_legacy/the_hier#w20occ3",
+     "place": "the Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "the void stretched toward distant stars",
+     "ref": "blood_and_legacy/the_hier#w20occ4",
+     "place": "the Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "The blue-green world turned slowly in the void, beautiful and fragile and utterly innocent of the forces that were converging upon it.",
+     "ref": "blood_and_legacy/the_hier#w10occ17",
+     "place": "Earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "below",
+     "ref": "blood_and_legacy/the_hier#w416occ3",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "below",
+     "ref": "blood_and_legacy/the_hier#w416occ4",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "a blue-green world that seemed to pulse with life and possibility",
+     "ref": "blood_and_legacy/the_hier#w27occ52",
+     "place": "Earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 128,
+     "words": "toward",
+     "ref": "blood_and_legacy/the_hier#w174occ4",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "Earth grew larger in their perception until it filled their entire field of awareness, its continents and oceans spread before them like a map of destiny waiting to be explored",
+     "ref": "blood_and_legacy/the_hier#w116occ12",
+     "place": "Earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 130,
+     "words": "the Earth's surface",
+     "ref": "blood_and_legacy/the_hier#w20occ299",
+     "place": "Earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 142,
+     "words": "Smoke rose from the horizon",
+     "ref": "blood_and_legacy/the_hier#w11687",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "the wind",
+     "ref": "blood_and_legacy/the_hier#w20occ320",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 144,
+     "words": "Earth too",
+     "ref": "blood_and_legacy/the_hier#w116occ15",
+     "place": "Earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 162,
+     "words": "across the Earth's surface",
+     "ref": "blood_and_legacy/the_hier#w84occ10",
+     "place": "Earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 162,
+     "words": "vast beyond anything in their previous experience",
+     "ref": "blood_and_legacy/the_hier#w2181occ5",
+     "place": "Earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 162,
+     "words": "The sheer diversity of human cultures, languages, and magical traditions was overwhelming, a tapestry of possibility and complexity that would have taken lifetimes to fully understand",
+     "ref": "blood_and_legacy/the_hier#w10occ60",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 166,
+     "words": "of Earth",
+     "ref": "blood_and_legacy/the_hier#w38occ208",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "blue-green world",
+     "ref": "blood_and_legacy/the_hier#w449occ3",
+     "place": "earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 128,
+     "words": "filled their entire field of awareness",
+     "ref": "blood_and_legacy/the_hier#w2924occ2",
+     "place": "earth",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "continents and oceans",
+     "ref": "blood_and_legacy/the_hier#w568",
+     "place": "earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 130,
+     "words": "crater",
+     "ref": "blood_and_legacy/the_hier#w1256",
+     "place": "earth",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "High above the Earth, where the atmosphere thinned to whispers and the void stretched toward distant stars",
+     "occ": [
+      "w11187",
+      "w1213",
+      "w20occ2",
+      "w116",
+      "p26",
+      "w29",
+      "w20occ3",
+      "w1244",
+      "w5137",
+      "w71",
+      "w4233",
+      "w24",
+      "w20occ4",
+      "w1123",
+      "w1020",
+      "w174",
+      "w1707",
+      "w1133"
+     ],
+     "ref": "blood_and_legacy/the_hier#w11187",
+     "in_pass2": true
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "its transparent walls offering an unobstructed view of the Earth below and the star fields beyond",
+     "occ": [
+      "w265occ3",
+      "w7298",
+      "w1114occ2",
+      "w2005",
+      "w1138",
+      "w9905",
+      "w7682",
+      "w38occ10",
+      "w20occ20",
+      "w116occ2",
+      "w416occ2",
+      "w24occ7",
+      "w20occ21",
+      "w3013",
+      "w3303",
+      "w378"
+     ],
+     "ref": "blood_and_legacy/the_hier#w265occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "appearance",
+     "words": "The blue-green world turned slowly in the void, beautiful and fragile and utterly innocent of the forces that were converging upon it",
+     "occ": [
+      "w10occ17",
+      "w449occ2",
+      "p189occ10",
+      "w1119",
+      "w510occ5",
+      "w793",
+      "w1122occ2",
+      "w19occ25",
+      "w20occ127",
+      "w1123occ2",
+      "p26occ65",
+      "w1056",
+      "w24occ39",
+      "w4906",
+      "w24occ40",
+      "w6036",
+      "w3687",
+      "w38occ70",
+      "w20occ128",
+      "w476occ3",
+      "w60occ57",
+      "w365occ7",
+      "w180",
+      "w2814occ2",
+      "w281occ15"
+     ],
+     "ref": "blood_and_legacy/the_hier#w10occ17",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "spatial",
+     "words": "below",
+     "occ": [
+      "w416occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w416occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 90,
+     "kind": "spatial",
+     "words": "below",
+     "occ": [
+      "w416occ4"
+     ],
+     "ref": "blood_and_legacy/the_hier#w416occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 128,
+     "kind": "appearance",
+     "words": "a blue-green world that seemed to pulse with life and possibility",
+     "occ": [
+      "w27occ52",
+      "w449occ3",
+      "p189occ13",
+      "w1119occ2",
+      "w510occ6",
+      "w60occ135",
+      "w780occ12",
+      "w71occ108",
+      "w1838occ3",
+      "w88occ41",
+      "w452occ7",
+      "w24occ80",
+      "w2419occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w27occ52",
+     "in_pass2": true
+    },
+    {
+     "line": 128,
+     "kind": "spatial",
+     "words": "toward",
+     "occ": [
+      "w174occ4"
+     ],
+     "ref": "blood_and_legacy/the_hier#w174occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 128,
+     "kind": "appearance",
+     "words": "Earth grew larger in their perception until it filled their entire field of awareness, its continents and oceans spread before them like a map of destiny waiting to be explored",
+     "occ": [
+      "w116occ12",
+      "w954occ3",
+      "w1452",
+      "w19occ51",
+      "w48occ29",
+      "w3112",
+      "w1098occ2",
+      "w281occ28",
+      "w2924occ2",
+      "w48occ30",
+      "w381occ9",
+      "w125",
+      "w38occ169",
+      "w83occ2",
+      "p26occ145",
+      "w265occ14",
+      "w568",
+      "w24occ81",
+      "w423",
+      "w440",
+      "w326occ8",
+      "w147occ16",
+      "w32occ12",
+      "w27occ53",
+      "w4589",
+      "w38occ170",
+      "w5542occ7",
+      "w1067",
+      "w71occ109",
+      "w368occ21",
+      "w2540"
+     ],
+     "ref": "blood_and_legacy/the_hier#w116occ12",
+     "in_pass2": true
+    },
+    {
+     "line": 130,
+     "kind": "surroundings",
+     "words": "the Earth's surface",
+     "occ": [
+      "w20occ299",
+      "w116occ13",
+      "p117occ26",
+      "w398occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ299",
+     "in_pass2": true
+    },
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "Smoke rose from the horizon",
+     "occ": [
+      "w11687",
+      "w422",
+      "w63occ26",
+      "w20occ321",
+      "w1613occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w11687",
+     "in_pass2": true
+    },
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "the wind",
+     "occ": [
+      "w20occ320",
+      "w579"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ320",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "across the Earth's surface",
+     "occ": [
+      "w84occ10",
+      "w20occ352",
+      "w116occ19",
+      "p117occ32",
+      "w398occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w84occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "vast beyond anything in their previous experience",
+     "occ": [
+      "w2181occ5",
+      "w378occ9",
+      "w3654occ4",
+      "w19occ67",
+      "w48occ41",
+      "w6268occ2",
+      "w769occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2181occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 128,
+     "kind": "appearance",
+     "words": "blue-green world",
+     "occ": [
+      "w449occ3",
+      "p189occ13",
+      "w1119occ2",
+      "w510occ6"
+     ],
+     "ref": "blood_and_legacy/the_hier#w449occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 128,
+     "kind": "surroundings",
+     "words": "filled their entire field of awareness",
+     "occ": [
+      "w2924occ2",
+      "w48occ30",
+      "w381occ9",
+      "w125",
+      "w38occ169",
+      "w83occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2924occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 128,
+     "kind": "surroundings",
+     "words": "continents and oceans",
+     "occ": [
+      "w568",
+      "w24occ81",
+      "w423"
+     ],
+     "ref": "blood_and_legacy/the_hier#w568",
+     "in_pass2": true
+    },
+    {
+     "line": 130,
+     "kind": "surroundings",
+     "words": "crater",
+     "occ": [
+      "w1256"
+     ],
+     "ref": "blood_and_legacy/the_hier#w1256",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 22,
+     "kind": "other",
+     "words": "the security of not just the Moon Kingdom but the entire Earth-Luna system",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 44,
+     "kind": "other",
+     "words": "And the Earth dwellers?",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 98,
+     "kind": "place",
+     "words": "send you to Earth instantly",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 104,
+     "kind": "place",
+     "words": "The heir who is awakening on Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 108,
+     "kind": "other",
+     "words": "Earth magic and lunar magic are two halves of a greater whole",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 124,
+     "kind": "other",
+     "words": "the civilization that had watched over Earth for three millennia",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 144,
+     "kind": "place",
+     "words": "Earth too",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 150,
+     "kind": "place",
+     "words": "We find this Keen of Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 154,
+     "kind": "other",
+     "words": "on Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 156,
+     "kind": "other",
+     "words": "Earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 162,
+     "kind": "other",
+     "words": "The sheer diversity of human cultures, languages, and magical traditions was overwhelming, a tapestry of possibility and complexity that would have taken lifetimes to fully understand",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 166,
+     "kind": "other",
+     "words": "of Earth",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 16.3,
+    "truncated": false,
+    "prompt_tokens": 3666,
+    "generated_tokens": 698,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | other\no4 | other\no5 | place\no6 | other\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | other\no13 | other\no14 | place\no15 | other\no16 | place\no17 | place\no18 | place\no19 | place\no20 | other\no21 | other\no22 | place\no23 | other\no24 | other\no25 | other\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | yes\nf8 | no\nf9 | yes\nf10 | yes\nf11 | no\nf12 | no\nf13 | yes\nf14 | yes\nf15 | yes\nf16 | no\nf17 | no\nf18 | yes\nf19 | no\nf20 | yes\nf21 | yes\n6 | surroundings | High above the Earth, where the atmosphere thinned to whispers and the void stretched toward distant stars\n10 | surroundings | its transparent walls offering an unobstructed view of the Earth below and the star fields beyond\n22 | other | the security of not just the Moon Kingdom but the entire Earth-Luna system\n44 | other | And the Earth dwellers?\n48 | appearance | The blue-green world turned slowly in the void, beautiful and fragile and utterly innocent of the forces that were converging upon it\n48 | spatial | below\n90 | spatial | below\n98 | place | send you to Earth instantly\n104 | place | The heir who is awakening on Earth\n108 | other | Earth magic and lunar magic are two halves of a greater whole\n124 | other | the civilization that had watched over Earth for three millennia\n128 | appearance | a blue-green world that seemed to pulse with life and possibility\n128 | spatial | toward\n128 | appearance | Earth grew larger in their perception until it filled their entire field of awareness, its continents and oceans spread before them like a map of destiny waiting to be explored\n130 | surroundings | the Earth's surface\n142 | surroundings | Smoke rose from the horizon\n142 | surroundings | the wind\n144 | place | Earth too\n150 | place | We find this Keen of Earth\n154 | other | on Earth\n156 | other | Earth magic\n162 | surroundings | across the Earth's surface\n162 | surroundings | vast beyond anything in their previous experience\n162 | other | The sheer diversity of human cultures, languages, and magical traditions was overwhelming, a tapestry of possibility and complexity that would have taken lifetimes to fully understand\n166 | other | of Earth\n128 | appearance | blue-green world\n128 | surroundings | filled their entire field of awareness\n128 | surroundings | continents and oceans\n130 | surroundings | crater"
+  },
+  {
+   "key": "atmosphere",
+   "variants": [
+    {
+     "surface": "the atmosphere",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w1244",
+     "occs": [
+      "w1244"
+     ],
+     "line": 6,
+     "text": "atmosphere",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "void",
+   "variants": [
+    {
+     "surface": "the void",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w1123",
+     "occs": [
+      "w1123"
+     ],
+     "line": 6,
+     "text": "void",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1123occ2",
+     "occs": [
+      "w1123occ2"
+     ],
+     "line": 48,
+     "text": "void",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1123occ3",
+     "occs": [
+      "w1123occ3"
+     ],
+     "line": 100,
+     "text": "void",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1123occ4",
+     "occs": [
+      "w1123occ4"
+     ],
+     "line": 108,
+     "text": "void",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1123occ5",
+     "occs": [
+      "w1123occ5"
+     ],
+     "line": 124,
+     "text": "void",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1123occ6",
+     "occs": [
+      "w1123occ6"
+     ],
+     "line": 132,
+     "text": "void",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the void",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    48,
+    100,
+    108,
+    124,
+    132
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "High above the Earth",
+     "ref": "blood_and_legacy/the_hier#w11187",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "where the atmosphere thinned to whispers",
+     "ref": "blood_and_legacy/the_hier#w29",
+     "place": "the void",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "the void stretched toward distant stars",
+     "ref": "blood_and_legacy/the_hier#w20occ4",
+     "place": "the void",
+     "verdict": "yes"
+    },
+    {
+     "line": 124,
+     "words": "the void",
+     "ref": "blood_and_legacy/the_hier#w20occ289",
+     "place": "the void",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 1311,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes"
+  },
+  {
+   "key": "distant stars",
+   "variants": [
+    {
+     "surface": "distant stars",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w1707"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w1707",
+     "occs": [
+      "w1707",
+      "w1133"
+     ],
+     "line": 6,
+     "text": "distant stars",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1707occ2",
+     "occs": [
+      "w1707occ2",
+      "w1133occ2"
+     ],
+     "line": 8,
+     "text": "distant stars",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "distant stars",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "atmosphere thinned to whispers",
+     "ref": "blood_and_legacy/the_hier#w1244",
+     "place": "distant stars",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "void stretched toward distant stars",
+     "ref": "blood_and_legacy/the_hier#w1123",
+     "place": "distant stars",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "faceted walls catching and refracting the light of distant stars",
+     "ref": "blood_and_legacy/the_hier#w15510",
+     "place": "distant stars",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "High above the Earth, where the atmosphere thinned to whispers and the void stretched toward distant stars",
+     "occ": [
+      "w11187",
+      "w1213",
+      "w20occ2",
+      "w116",
+      "p26",
+      "w29",
+      "w20occ3",
+      "w1244",
+      "w5137",
+      "w71",
+      "w4233",
+      "w24",
+      "w20occ4",
+      "w1123",
+      "w1020",
+      "w174",
+      "w1707",
+      "w1133"
+     ],
+     "ref": "blood_and_legacy/the_hier#w11187",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "their faceted walls catching and refracting the light of distant stars",
+     "occ": [
+      "w48",
+      "w15510",
+      "w1114",
+      "w4469",
+      "w24occ4",
+      "w9829",
+      "w20occ11",
+      "w1136",
+      "w38occ5",
+      "w1707occ2",
+      "w1133occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w48",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 850,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | no\nf2 | no\nf3 | no\n6 | surroundings | High above the Earth, where the atmosphere thinned to whispers and the void stretched toward distant stars\n8 | surroundings | their faceted walls catching and refracting the light of distant stars"
+  },
+  {
+   "key": "moon kingdom of lyraleth",
+   "variants": [
+    {
+     "surface": "the Moon Kingdom of Lyraleth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w20occ5"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w16116",
+     "occs": [
+      "w16116",
+      "w16224",
+      "w38",
+      "w17331"
+     ],
+     "line": 6,
+     "text": "Moon Kingdom of Lyraleth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Moon Kingdom of Lyraleth",
+     "status": "described",
+     "facts": 12
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "atmosphere thinned to whispers",
+     "ref": "blood_and_legacy/the_hier#w1244",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "void stretched toward distant stars",
+     "ref": "blood_and_legacy/the_hier#w1123",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "High above the Earth",
+     "ref": "blood_and_legacy/the_hier#w11187",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "suspended in its eternal dance",
+     "ref": "blood_and_legacy/the_hier#w2491",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "crystalline spires",
+     "ref": "blood_and_legacy/the_hier#w36",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "crystalline",
+     "ref": "blood_and_legacy/the_hier#w36",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "Towers of pure crystal",
+     "ref": "blood_and_legacy/the_hier#w17332",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "grew from the lunar surface",
+     "ref": "blood_and_legacy/the_hier#w954",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "pure crystal",
+     "ref": "blood_and_legacy/the_hier#w39",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "catching and refracting the light",
+     "ref": "blood_and_legacy/the_hier#w4469",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "cascades of color",
+     "ref": "blood_and_legacy/the_hier#w5481",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "painted the interior spaces with ever-shifting rainbows",
+     "ref": "blood_and_legacy/the_hier#w2046",
+     "place": "the Moon Kingdom of Lyraleth",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "High above the Earth",
+     "occ": [
+      "w11187",
+      "w1213",
+      "w20occ2",
+      "w116"
+     ],
+     "ref": "blood_and_legacy/the_hier#w11187",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "where the atmosphere thinned to whispers",
+     "occ": [
+      "w29",
+      "w20occ3",
+      "w1244",
+      "w5137",
+      "w71",
+      "w4233"
+     ],
+     "ref": "blood_and_legacy/the_hier#w29",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "and the void stretched toward distant stars",
+     "occ": [
+      "w24",
+      "w20occ4",
+      "w1123",
+      "w1020",
+      "w174",
+      "w1707",
+      "w1133"
+     ],
+     "ref": "blood_and_legacy/the_hier#w24",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "with the world below",
+     "occ": [
+      "w88",
+      "w20occ6",
+      "w510",
+      "w416"
+     ],
+     "ref": "blood_and_legacy/the_hier#w88",
+     "in_pass2": false
+    },
+    {
+     "line": 6,
+     "kind": "function",
+     "words": "it had served as humanity's secret guardian",
+     "occ": [
+      "w281",
+      "w98",
+      "w881",
+      "w52",
+      "w7416",
+      "p117",
+      "w4196",
+      "w9114"
+     ],
+     "ref": "blood_and_legacy/the_hier#w281",
+     "in_pass2": false
+    },
+    {
+     "line": 6,
+     "kind": "appearance",
+     "words": "a civilization of crystalline spires",
+     "occ": [
+      "w27",
+      "w709",
+      "w38occ2",
+      "w36",
+      "w2586"
+     ],
+     "ref": "blood_and_legacy/the_hier#w27",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "that watched over the terrestrial realm",
+     "occ": [
+      "w60",
+      "w555",
+      "w490",
+      "w20occ7",
+      "w14587",
+      "w5106"
+     ],
+     "ref": "blood_and_legacy/the_hier#w60",
+     "in_pass2": false
+    },
+    {
+     "line": 6,
+     "kind": "rule",
+     "words": "with the patient vigilance of those who understood cosmic cycles",
+     "occ": [
+      "w88occ2",
+      "w20occ8",
+      "w145",
+      "w8224",
+      "w38occ3",
+      "w407",
+      "w81",
+      "w1102",
+      "w58",
+      "w2583"
+     ],
+     "ref": "blood_and_legacy/the_hier#w88occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 6,
+     "kind": "rule",
+     "words": "measured not in seasons but in millennia",
+     "occ": [
+      "w2603",
+      "w51",
+      "w19occ2",
+      "w5828",
+      "w55",
+      "w19occ3",
+      "w491"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2603",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "The kingdom itself was a marvel",
+     "occ": [
+      "w10occ2",
+      "w16558",
+      "w271",
+      "w69",
+      "w27occ2",
+      "w14680"
+     ],
+     "ref": "blood_and_legacy/the_hier#w10occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "that transcended the boundaries between architecture and living art",
+     "occ": [
+      "w60occ2",
+      "w1658",
+      "w20occ9",
+      "w432",
+      "w22",
+      "w1186",
+      "w24occ3",
+      "w470",
+      "w1883"
+     ],
+     "ref": "blood_and_legacy/the_hier#w60occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "Towers of pure crystal",
+     "occ": [
+      "w17332",
+      "w38occ4",
+      "w39",
+      "w1113"
+     ],
+     "ref": "blood_and_legacy/the_hier#w17332",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "grew from the lunar surface",
+     "occ": [
+      "w954",
+      "w63",
+      "w20occ10",
+      "w16105occ2",
+      "w398"
+     ],
+     "ref": "blood_and_legacy/the_hier#w954",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "like frozen music",
+     "occ": [
+      "w32",
+      "w1921",
+      "w2562"
+     ],
+     "ref": "blood_and_legacy/the_hier#w32",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "their faceted walls",
+     "occ": [
+      "w48",
+      "w15510",
+      "w1114"
+     ],
+     "ref": "blood_and_legacy/the_hier#w48",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "function",
+     "words": "catching and refracting the light of distant stars",
+     "occ": [
+      "w4469",
+      "w24occ4",
+      "w9829",
+      "w20occ11",
+      "w1136",
+      "w38occ5",
+      "w1707occ2",
+      "w1133occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w4469",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "into cascades of color",
+     "occ": [
+      "w65",
+      "w5481",
+      "w38occ6",
+      "w1504"
+     ],
+     "ref": "blood_and_legacy/the_hier#w65",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "that painted the interior spaces with ever-shifting rainbows",
+     "occ": [
+      "w60occ3",
+      "w2046",
+      "w20occ12",
+      "w2062",
+      "w21",
+      "w88occ3",
+      "w1685",
+      "p189occ2",
+      "w173",
+      "w11481"
+     ],
+     "ref": "blood_and_legacy/the_hier#w60occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "function",
+     "words": "These structures were not built but cultivated",
+     "occ": [
+      "w522",
+      "w779",
+      "w365",
+      "w51occ2",
+      "w772",
+      "w55occ2",
+      "w4067"
+     ],
+     "ref": "blood_and_legacy/the_hier#w522",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "function",
+     "words": "grown through the application of lunar magic",
+     "occ": [
+      "w2871",
+      "w35",
+      "w20occ13",
+      "w4438",
+      "w38occ7",
+      "w16105occ3",
+      "w288"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2871",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "function",
+     "words": "that could persuade matter itself to take forms",
+     "occ": [
+      "w60occ4",
+      "w78",
+      "w17333",
+      "w1042",
+      "w271occ2",
+      "w71occ2",
+      "w3968",
+      "w456"
+     ],
+     "ref": "blood_and_legacy/the_hier#w60occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "function",
+     "words": "that served both beauty and function with equal perfection",
+     "occ": [
+      "w60occ5",
+      "w881occ2",
+      "w689",
+      "w2571",
+      "w24occ5",
+      "w3276",
+      "w88occ4",
+      "w2050",
+      "w3009"
+     ],
+     "ref": "blood_and_legacy/the_hier#w60occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 6,
+     "kind": "place",
+     "words": "the Moon Kingdom of Lyraleth",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.0,
+    "truncated": false,
+    "prompt_tokens": 920,
+    "generated_tokens": 339,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | yes\nf11 | yes\nf12 | yes\n6 | surroundings | High above the Earth\n6 | surroundings | where the atmosphere thinned to whispers\n6 | surroundings | and the void stretched toward distant stars\n6 | place | the Moon Kingdom of Lyraleth\n6 | surroundings | with the world below\n6 | function | it had served as humanity's secret guardian\n6 | appearance | a civilization of crystalline spires\n6 | surroundings | that watched over the terrestrial realm\n6 | rule | with the patient vigilance of those who understood cosmic cycles\n6 | rule | measured not in seasons but in millennia\n8 | appearance | The kingdom itself was a marvel\n8 | surroundings | that transcended the boundaries between architecture and living art\n8 | appearance | Towers of pure crystal\n8 | surroundings | grew from the lunar surface\n8 | appearance | like frozen music\n8 | appearance | their faceted walls\n8 | function | catching and refracting the light of distant stars\n8 | appearance | into cascades of color\n8 | surroundings | that painted the interior spaces with ever-shifting rainbows\n8 | function | These structures were not built but cultivated\n8 | function | grown through the application of lunar magic\n8 | function | that could persuade matter itself to take forms\n8 | function | that served both beauty and function with equal perfection"
+  },
+  {
+   "key": "crystalline spires",
+   "variants": [
+    {
+     "surface": "crystalline spires",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w36occ13"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w36",
+     "occs": [
+      "w36",
+      "w2586"
+     ],
+     "line": 6,
+     "text": "crystalline spires",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w36occ10",
+     "occs": [
+      "w36occ10",
+      "w2586occ2"
+     ],
+     "line": 124,
+     "text": "crystalline spires",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w36occ13",
+     "occs": [
+      "w36occ13",
+      "w2586occ3"
+     ],
+     "line": 174,
+     "text": "crystalline spires",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     174,
+     174
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "crystalline spires",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    124,
+    174
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 174,
+     "words": "darkened",
+     "ref": "blood_and_legacy/the_hier#w7537",
+     "place": "crystalline spires",
+     "verdict": "yes"
+    },
+    {
+     "line": 174,
+     "words": "crystalline spires",
+     "ref": "blood_and_legacy/the_hier#w36occ13",
+     "place": "crystalline spires",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 124,
+     "kind": "appearance",
+     "words": "the crystalline spires beginning to darken",
+     "occ": [
+      "w20occ285",
+      "w36occ10",
+      "w2586occ2",
+      "w859occ3",
+      "w71occ106",
+      "w17398"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ285",
+     "in_pass2": false
+    },
+    {
+     "line": 174,
+     "kind": "appearance",
+     "words": "its crystalline spires darkened",
+     "occ": [
+      "w265occ16",
+      "w36occ13",
+      "w2586occ3",
+      "w7537"
+     ],
+     "ref": "blood_and_legacy/the_hier#w265occ16",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 936,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\n124 | appearance | the crystalline spires beginning to darken\n174 | appearance | its crystalline spires darkened"
+  },
+  {
+   "key": "kingdom",
+   "variants": [
+    {
+     "surface": "kingdom",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w16558occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w16224",
+     "occs": [
+      "w16224"
+     ],
+     "line": 6,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16558",
+     "occs": [
+      "w16558"
+     ],
+     "line": 8,
+     "text": "kingdom",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16558occ2",
+     "occs": [
+      "w16558occ2"
+     ],
+     "line": 10,
+     "text": "kingdom",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ2",
+     "occs": [
+      "w16224occ2"
+     ],
+     "line": 20,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ3",
+     "occs": [
+      "w16224occ3"
+     ],
+     "line": 22,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16558occ3",
+     "occs": [
+      "w16558occ3"
+     ],
+     "line": 32,
+     "text": "kingdom",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ4",
+     "occs": [
+      "w16224occ4"
+     ],
+     "line": 34,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ5",
+     "occs": [
+      "w16224occ5"
+     ],
+     "line": 42,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16558occ4",
+     "occs": [
+      "w16558occ4"
+     ],
+     "line": 58,
+     "text": "kingdom",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ6",
+     "occs": [
+      "w16224occ6"
+     ],
+     "line": 62,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ7",
+     "occs": [
+      "w16224occ7"
+     ],
+     "line": 78,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ8",
+     "occs": [
+      "w16224occ8"
+     ],
+     "line": 80,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16558occ5",
+     "occs": [
+      "w16558occ5"
+     ],
+     "line": 82,
+     "text": "kingdom",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ9",
+     "occs": [
+      "w16224occ9"
+     ],
+     "line": 90,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16558occ6",
+     "occs": [
+      "w16558occ6"
+     ],
+     "line": 102,
+     "text": "kingdom",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ10",
+     "occs": [
+      "w16224occ10"
+     ],
+     "line": 114,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ11",
+     "occs": [
+      "w16224occ11"
+     ],
+     "line": 124,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ12",
+     "occs": [
+      "w16224occ12"
+     ],
+     "line": 144,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ13",
+     "occs": [
+      "w16224occ13"
+     ],
+     "line": 152,
+     "text": "Kingdom",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ14",
+     "occs": [
+      "w16224occ14"
+     ],
+     "line": 166,
+     "text": "Kingdom",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16558occ7",
+     "occs": [
+      "w16558occ7"
+     ],
+     "line": 172,
+     "text": "kingdom",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16224occ15",
+     "occs": [
+      "w16224occ15"
+     ],
+     "line": 174,
+     "text": "Kingdom",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     172,
+     172
+    ],
+    [
+     174,
+     174
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "kingdom",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    8,
+    10,
+    20,
+    22,
+    32,
+    34,
+    42,
+    58,
+    62,
+    78,
+    80,
+    82,
+    90,
+    102,
+    114,
+    124,
+    144,
+    152
+   ],
+   "unread_lines": [
+    166,
+    172,
+    174
+   ],
+   "unlisted_occurrences": 3,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.3,
+    "truncated": false,
+    "prompt_tokens": 2949,
+    "generated_tokens": 118,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | figurative\no5 | place\no6 | figurative\no7 | figurative\no8 | place\no9 | figurative\no10 | figurative\no11 | figurative\no12 | figurative\no13 | figurative\no14 | figurative\no15 | figurative\no16 | figurative\no17 | place\no18 | figurative\no19 | figurative"
+  },
+  {
+   "key": "towers of pure crystal",
+   "variants": [
+    {
+     "surface": "Towers of pure crystal",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w17332"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w17332",
+     "occs": [
+      "w17332",
+      "w38occ4",
+      "w39",
+      "w1113"
+     ],
+     "line": 8,
+     "text": "Towers of pure crystal",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Towers of pure crystal",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "Towers of pure crystal",
+     "ref": "blood_and_legacy/the_hier#w17332",
+     "place": "Towers of pure crystal",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "faceted walls",
+     "ref": "blood_and_legacy/the_hier#w15510",
+     "place": "Towers of pure crystal",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "catching and refracting the light of distant stars",
+     "ref": "blood_and_legacy/the_hier#w4469",
+     "place": "Towers of pure crystal",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "cascades of color",
+     "ref": "blood_and_legacy/the_hier#w5481",
+     "place": "Towers of pure crystal",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "ever-shifting rainbows",
+     "ref": "blood_and_legacy/the_hier#w1685",
+     "place": "Towers of pure crystal",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "not built but cultivated",
+     "ref": "blood_and_legacy/the_hier#w51occ2",
+     "place": "Towers of pure crystal",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "grown through the application of lunar magic",
+     "ref": "blood_and_legacy/the_hier#w2871",
+     "place": "Towers of pure crystal",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "lunar surface",
+     "ref": "blood_and_legacy/the_hier#w16105occ2",
+     "place": "Towers of pure crystal",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "Towers of pure crystal grew from the lunar surface like frozen music, their faceted walls catching and refracting the light of distant stars into cascades of color that painted the interior spaces with ever-shifting rainbows",
+     "occ": [
+      "w17332",
+      "w38occ4",
+      "w39",
+      "w1113",
+      "w954",
+      "w63",
+      "w20occ10",
+      "w16105occ2",
+      "w398",
+      "w32",
+      "w1921",
+      "w2562",
+      "p26occ5",
+      "w48",
+      "w15510",
+      "w1114",
+      "w4469",
+      "w24occ4",
+      "w9829",
+      "w20occ11",
+      "w1136",
+      "w38occ5",
+      "w1707occ2",
+      "w1133occ2",
+      "w65",
+      "w5481",
+      "w38occ6",
+      "w1504",
+      "w60occ3",
+      "w2046",
+      "w20occ12",
+      "w2062",
+      "w21",
+      "w88occ3",
+      "w1685",
+      "p189occ2",
+      "w173",
+      "w11481"
+     ],
+     "ref": "blood_and_legacy/the_hier#w17332",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "function",
+     "words": "served both beauty and function with equal perfection",
+     "occ": [
+      "w881occ2",
+      "w689",
+      "w2571",
+      "w24occ5",
+      "w3276",
+      "w88occ4",
+      "w2050",
+      "w3009"
+     ],
+     "ref": "blood_and_legacy/the_hier#w881occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "guardian",
+     "words": "lunar magic",
+     "occ": [
+      "w16105occ3",
+      "w288"
+     ],
+     "ref": "blood_and_legacy/the_hier#w16105occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 772,
+    "generated_tokens": 112,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\n8 | appearance | Towers of pure crystal grew from the lunar surface like frozen music, their faceted walls catching and refracting the light of distant stars into cascades of color that painted the interior spaces with ever-shifting rainbows\n8 | function | served both beauty and function with equal perfection\n8 | guardian | lunar magic"
+  },
+  {
+   "key": "lunar surface",
+   "variants": [
+    {
+     "surface": "the lunar surface",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ10"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w16105occ2",
+     "occs": [
+      "w16105occ2",
+      "w398"
+     ],
+     "line": 8,
+     "text": "lunar surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lunar surface",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "Towers of pure crystal grew from the lunar surface",
+     "ref": "blood_and_legacy/the_hier#w17332",
+     "place": "the lunar surface",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "faceted walls",
+     "ref": "blood_and_legacy/the_hier#w15510",
+     "place": "the lunar surface",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "catching and refracting the light of distant stars",
+     "ref": "blood_and_legacy/the_hier#w4469",
+     "place": "the lunar surface",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "cascades of color",
+     "ref": "blood_and_legacy/the_hier#w5481",
+     "place": "the lunar surface",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "ever-shifting rainbows",
+     "ref": "blood_and_legacy/the_hier#w1685",
+     "place": "the lunar surface",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "highest level of the palace",
+     "ref": "blood_and_legacy/the_hier#w2778",
+     "place": "the lunar surface",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "transparent walls",
+     "ref": "blood_and_legacy/the_hier#w7298",
+     "place": "the lunar surface",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "Earth below",
+     "ref": "blood_and_legacy/the_hier#w116occ2",
+     "place": "the lunar surface",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "star fields beyond",
+     "ref": "blood_and_legacy/the_hier#w3013",
+     "place": "the lunar surface",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "Towers of pure crystal grew from the lunar surface",
+     "occ": [
+      "w17332",
+      "w38occ4",
+      "w39",
+      "w1113",
+      "w954",
+      "w63",
+      "w20occ10",
+      "w16105occ2",
+      "w398"
+     ],
+     "ref": "blood_and_legacy/the_hier#w17332",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 893,
+    "generated_tokens": 64,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n8 | surroundings | Towers of pure crystal grew from the lunar surface"
+  },
+  {
+   "key": "interior spaces",
+   "variants": [
+    {
+     "surface": "the interior spaces",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ12"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w2062",
+     "occs": [
+      "w2062",
+      "w21"
+     ],
+     "line": 8,
+     "text": "interior spaces",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the interior spaces",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "cascades of color that painted the interior spaces with ever-shifting rainbows",
+     "ref": "blood_and_legacy/the_hier#w5481",
+     "place": "the interior spaces",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "Towers of pure crystal grew from the lunar surface",
+     "ref": "blood_and_legacy/the_hier#w17332",
+     "place": "the interior spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "faceted walls",
+     "ref": "blood_and_legacy/the_hier#w15510",
+     "place": "the interior spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "These structures were not built but cultivated",
+     "ref": "blood_and_legacy/the_hier#w522",
+     "place": "the interior spaces",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "lunar magic that could persuade matter itself",
+     "ref": "blood_and_legacy/the_hier#w16105occ3",
+     "place": "the interior spaces",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "Towers of pure crystal grew from the lunar surface",
+     "occ": [
+      "w17332",
+      "w38occ4",
+      "w39",
+      "w1113",
+      "w954",
+      "w63",
+      "w20occ10",
+      "w16105occ2",
+      "w398"
+     ],
+     "ref": "blood_and_legacy/the_hier#w17332",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 754,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n8 | surroundings | Towers of pure crystal grew from the lunar surface"
+  },
+  {
+   "key": "royal observatory",
+   "variants": [
+    {
+     "surface": "the Royal Observatory",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w20occ15"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w17334",
+     "occs": [
+      "w17334",
+      "w7288"
+     ],
+     "line": 10,
+     "text": "Royal Observatory",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Royal Observatory",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "the Royal Observatory",
+     "ref": "blood_and_legacy/the_hier#w20occ15",
+     "place": "the Royal Observatory",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "The Astral Resonance Chamber",
+     "ref": "blood_and_legacy/the_hier#w10occ3",
+     "place": "the Royal Observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "highest level of the palace",
+     "ref": "blood_and_legacy/the_hier#w2778",
+     "place": "the Royal Observatory",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "transparent walls",
+     "ref": "blood_and_legacy/the_hier#w7298",
+     "place": "the Royal Observatory",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "Earth below",
+     "ref": "blood_and_legacy/the_hier#w116occ2",
+     "place": "the Royal Observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "star fields beyond",
+     "ref": "blood_and_legacy/the_hier#w3013",
+     "place": "the Royal Observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "Towers of pure crystal",
+     "ref": "blood_and_legacy/the_hier#w17332",
+     "place": "the Royal Observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "light of distant stars",
+     "ref": "blood_and_legacy/the_hier#w1136",
+     "place": "the Royal Observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "cascades of color",
+     "ref": "blood_and_legacy/the_hier#w5481",
+     "place": "the Royal Observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "ever-shifting rainbows",
+     "ref": "blood_and_legacy/the_hier#w1685",
+     "place": "the Royal Observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "lunar surface",
+     "ref": "blood_and_legacy/the_hier#w16105occ2",
+     "place": "the Royal Observatory",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "function",
+     "words": "served as both palace and command center for the kingdom's far-reaching activities",
+     "occ": [
+      "w881occ3",
+      "w52occ2",
+      "w689occ2",
+      "w17335",
+      "w24occ6",
+      "w892",
+      "w2070",
+      "w324",
+      "w20occ16",
+      "w16558occ2",
+      "p117occ2",
+      "w2165",
+      "p189occ3",
+      "w767",
+      "w2451"
+     ],
+     "ref": "blood_and_legacy/the_hier#w881occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "Within the largest of these crystal growths",
+     "occ": [
+      "w1543",
+      "w20occ14",
+      "w1422",
+      "w38occ8",
+      "w511",
+      "w1113occ2",
+      "w2846"
+     ],
+     "ref": "blood_and_legacy/the_hier#w1543",
+     "in_pass2": false
+    },
+    {
+     "line": 10,
+     "kind": "appearance",
+     "words": "transparent walls offering an unobstructed view of the Earth below and the star fields beyond",
+     "occ": [
+      "w7298",
+      "w1114occ2",
+      "w2005",
+      "w1138",
+      "w9905",
+      "w7682",
+      "w38occ10",
+      "w20occ20",
+      "w116occ2",
+      "w416occ2",
+      "w24occ7",
+      "w20occ21",
+      "w3013",
+      "w3303",
+      "w378"
+     ],
+     "ref": "blood_and_legacy/the_hier#w7298",
+     "in_pass2": true
+    },
+    {
+     "line": 10,
+     "kind": "spatial",
+     "words": "highest level of the palace",
+     "occ": [
+      "w2778",
+      "w399",
+      "w38occ9",
+      "w20occ19",
+      "w17335occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2778",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 907,
+    "generated_tokens": 131,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n10 | function | served as both palace and command center for the kingdom's far-reaching activities\n10 | surroundings | Within the largest of these crystal growths\n10 | appearance | transparent walls offering an unobstructed view of the Earth below and the star fields beyond\n10 | spatial | highest level of the palace"
+  },
+  {
+   "key": "astral resonance chamber",
+   "variants": [
+    {
+     "surface": "The Astral Resonance Chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w10occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w17336",
+     "occs": [
+      "w17336",
+      "w6556",
+      "w4897"
+     ],
+     "line": 10,
+     "text": "Astral Resonance Chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Astral Resonance Chamber",
+     "status": "described",
+     "facts": 13
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "The Astral Resonance Chamber",
+     "ref": "blood_and_legacy/the_hier#w10occ3",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "highest level of the palace",
+     "ref": "blood_and_legacy/the_hier#w2778",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "transparent walls",
+     "ref": "blood_and_legacy/the_hier#w7298",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "offering an unobstructed view of the Earth below and the star fields beyond",
+     "ref": "blood_and_legacy/the_hier#w2005",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "Towers of pure crystal",
+     "ref": "blood_and_legacy/the_hier#w17332",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "pure crystal",
+     "ref": "blood_and_legacy/the_hier#w39",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "faceted walls",
+     "ref": "blood_and_legacy/the_hier#w15510",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "catching and refracting the light of distant stars",
+     "ref": "blood_and_legacy/the_hier#w4469",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "cascades of color",
+     "ref": "blood_and_legacy/the_hier#w5481",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "ever-shifting rainbows",
+     "ref": "blood_and_legacy/the_hier#w1685",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "lunar surface",
+     "ref": "blood_and_legacy/the_hier#w16105occ2",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "not built but cultivated",
+     "ref": "blood_and_legacy/the_hier#w51occ2",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "lunar magic",
+     "ref": "blood_and_legacy/the_hier#w16105occ3",
+     "place": "The Astral Resonance Chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "alias",
+     "words": "The Astral Resonance Chamber, as it was known to those few who were permitted access to its mysteries",
+     "occ": [
+      "w10occ3",
+      "w17336",
+      "w6556",
+      "w4897",
+      "p26occ9",
+      "w52occ3",
+      "w281occ2",
+      "w69occ2",
+      "w2772",
+      "w71occ3",
+      "w407occ2",
+      "w1514",
+      "w81occ2",
+      "w365occ2",
+      "w7571",
+      "w2032",
+      "w71occ4",
+      "w265occ2",
+      "w6440"
+     ],
+     "ref": "blood_and_legacy/the_hier#w10occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 956,
+    "generated_tokens": 102,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\n10 | alias | The Astral Resonance Chamber, as it was known to those few who were permitted access to its mysteries"
+  },
+  {
+   "key": "star fields",
+   "variants": [
+    {
+     "surface": "the star fields",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ21"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w3013",
+     "occs": [
+      "w3013",
+      "w3303"
+     ],
+     "line": 10,
+     "text": "star fields",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the star fields",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "the star fields",
+     "ref": "blood_and_legacy/the_hier#w20occ21",
+     "place": "the star fields",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "the Earth below and the star fields beyond",
+     "occ": [
+      "w20occ20",
+      "w116occ2",
+      "w416occ2",
+      "w24occ7",
+      "w20occ21",
+      "w3013",
+      "w3303",
+      "w378"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ20",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 688,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n10 | surroundings | the Earth below and the star fields beyond"
+  },
+  {
+   "key": "shadows",
+   "variants": [
+    {
+     "surface": "the shadows",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ22"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w2068",
+     "occs": [
+      "w2068"
+     ],
+     "line": 12,
+     "text": "shadows",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2068occ2",
+     "occs": [
+      "w2068occ2"
+     ],
+     "line": 66,
+     "text": "shadows",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2068occ3",
+     "occs": [
+      "w2068occ3"
+     ],
+     "line": 154,
+     "text": "shadows",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ23"
+    },
+    {
+     "surface": "chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w2662occ3"
+    },
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w10occ45"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w4897",
+     "occs": [
+      "w4897"
+     ],
+     "line": 10,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 12,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 18,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 30,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 38,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 58,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2662occ6",
+     "occs": [
+      "w2662occ6"
+     ],
+     "line": 62,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2662occ7",
+     "occs": [
+      "w2662occ7"
+     ],
+     "line": 72,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2662occ8",
+     "occs": [
+      "w2662occ8"
+     ],
+     "line": 86,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2662occ9",
+     "occs": [
+      "w2662occ9"
+     ],
+     "line": 118,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     118,
+     118
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 15
+    },
+    {
+     "surface": "chamber",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    12,
+    18,
+    30,
+    38,
+    58,
+    62,
+    72,
+    86,
+    118
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "the Royal Observatory",
+     "ref": "blood_and_legacy/the_hier#w20occ15",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "palace",
+     "ref": "blood_and_legacy/the_hier#w17335",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "command center",
+     "ref": "blood_and_legacy/the_hier#w892",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "Astral Resonance Chamber",
+     "ref": "blood_and_legacy/the_hier#w17336",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "highest level of the palace",
+     "ref": "blood_and_legacy/the_hier#w2778",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "transparent walls",
+     "ref": "blood_and_legacy/the_hier#w7298",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "in the chamber's corners",
+     "ref": "blood_and_legacy/the_hier#w19occ4",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 18,
+     "words": "Across the chamber",
+     "ref": "blood_and_legacy/the_hier#w3113",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "crystalline walls",
+     "ref": "blood_and_legacy/the_hier#w36occ5",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "normally steady glow",
+     "ref": "blood_and_legacy/the_hier#w6707",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "fluctuating",
+     "ref": "blood_and_legacy/the_hier#w12609",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "defensive systems",
+     "ref": "blood_and_legacy/the_hier#w2081",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "crystalline walls",
+     "ref": "blood_and_legacy/the_hier#w36occ7",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "prisms of pure light",
+     "ref": "blood_and_legacy/the_hier#w10048",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "in the light",
+     "ref": "blood_and_legacy/the_hier#w19occ30",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "chamber",
+     "ref": "blood_and_legacy/the_hier#w2662occ3",
+     "place": "chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "subtle shift in temperature and light",
+     "ref": "blood_and_legacy/the_hier#w1451",
+     "place": "chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 118,
+     "words": "light so intense that it seemed to contain entire galaxies of swirling energy",
+     "ref": "blood_and_legacy/the_hier#w1136occ8",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 118,
+     "words": "crystalline walls",
+     "ref": "blood_and_legacy/the_hier#w36occ9",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 118,
+     "words": "The Heart of Lyraleth reached its crescendo",
+     "ref": "blood_and_legacy/the_hier#w10occ44",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 118,
+     "words": "The chamber itself began to resonate with the same frequency",
+     "ref": "blood_and_legacy/the_hier#w10occ45",
+     "place": "The chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "the chamber's corners",
+     "occ": [
+      "w20occ23",
+      "w2662",
+      "p117occ3",
+      "w7073"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ23",
+     "in_pass2": true
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "Across the chamber",
+     "occ": [
+      "w3113",
+      "w20occ34",
+      "w2662occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w3113",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "moved through the chamber",
+     "occ": [
+      "w457occ3",
+      "w35occ6",
+      "w20occ79",
+      "w2662occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w457occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "the chamber's center",
+     "occ": [
+      "w20occ101",
+      "w2662occ4",
+      "p117occ8",
+      "w2070occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ101",
+     "in_pass2": false
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "the chamber's warning systems",
+     "occ": [
+      "w20occ152",
+      "w2662occ5",
+      "p117occ12",
+      "w1410",
+      "w2649"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ152",
+     "in_pass2": false
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "crystalline walls",
+     "occ": [
+      "w36occ5",
+      "w1114occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w36occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "normally steady glow",
+     "occ": [
+      "w6707",
+      "w348occ2",
+      "w1791"
+     ],
+     "ref": "blood_and_legacy/the_hier#w6707",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "fluctuating",
+     "occ": [
+      "w12609"
+     ],
+     "ref": "blood_and_legacy/the_hier#w12609",
+     "in_pass2": true
+    },
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "harmonics filling the chamber",
+     "occ": [
+      "w998occ3",
+      "w1008",
+      "w20occ158",
+      "w2662occ6"
+     ],
+     "ref": "blood_and_legacy/the_hier#w998occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "the chamber's defensive systems",
+     "occ": [
+      "w20occ172",
+      "w2662occ7",
+      "p117occ17",
+      "w2081",
+      "w2649occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ172",
+     "in_pass2": true
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "crystalline walls",
+     "occ": [
+      "w36occ7",
+      "w1114occ4"
+     ],
+     "ref": "blood_and_legacy/the_hier#w36occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "prisms of pure light",
+     "occ": [
+      "w10048",
+      "w38occ100",
+      "w39occ5",
+      "w1136occ5"
+     ],
+     "ref": "blood_and_legacy/the_hier#w10048",
+     "in_pass2": true
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "a section of the chamber",
+     "occ": [
+      "w27occ33",
+      "w4200",
+      "w38occ115",
+      "w20occ199",
+      "w2662occ8"
+     ],
+     "ref": "blood_and_legacy/the_hier#w27occ33",
+     "in_pass2": false
+    },
+    {
+     "line": 118,
+     "kind": "surroundings",
+     "words": "The chamber itself",
+     "occ": [
+      "w10occ45",
+      "w2662occ9",
+      "w271occ10"
+     ],
+     "ref": "blood_and_legacy/the_hier#w10occ45",
+     "in_pass2": true
+    },
+    {
+     "line": 118,
+     "kind": "surroundings",
+     "words": "crystalline walls",
+     "occ": [
+      "w36occ9",
+      "w1114occ5"
+     ],
+     "ref": "blood_and_legacy/the_hier#w36occ9",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 10,
+     "kind": "place",
+     "words": "The Astral Resonance Chamber",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.8,
+    "truncated": false,
+    "prompt_tokens": 2120,
+    "generated_tokens": 330,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | yes\nf7 | yes\nf8 | no\nf9 | yes\nf10 | yes\nf11 | yes\nf12 | yes\nf13 | yes\nf14 | yes\nf15 | yes\nf16 | yes\nf17 | yes\nf18 | no\nf19 | yes\nf20 | no\nf21 | yes\n10 | place | The Astral Resonance Chamber\n12 | surroundings | the chamber's corners\n18 | surroundings | Across the chamber\n30 | surroundings | moved through the chamber\n38 | surroundings | the chamber's center\n58 | surroundings | the chamber's warning systems\n58 | surroundings | crystalline walls\n58 | surroundings | normally steady glow\n58 | surroundings | fluctuating\n62 | surroundings | harmonics filling the chamber\n72 | surroundings | the chamber's defensive systems\n72 | surroundings | crystalline walls\n72 | surroundings | prisms of pure light\n86 | surroundings | a section of the chamber\n118 | surroundings | The chamber itself\n118 | surroundings | crystalline walls"
+  },
+  {
+   "key": "ethereal realm",
+   "variants": [
+    {
+     "surface": "the ethereal realm",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ324"
+    },
+    {
+     "surface": "the Ethereal Realm",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w20occ29"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w191",
+     "occs": [
+      "w191",
+      "w5106occ2"
+     ],
+     "line": 12,
+     "text": "ethereal realm",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w11",
+     "occs": [
+      "w11",
+      "w14"
+     ],
+     "line": 14,
+     "text": "Ethereal Realm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w191occ3",
+     "occs": [
+      "w191occ3",
+      "w5106occ7"
+     ],
+     "line": 136,
+     "text": "ethereal realm",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w191occ4",
+     "occs": [
+      "w191occ4",
+      "w5106occ8"
+     ],
+     "line": 144,
+     "text": "ethereal realm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     144,
+     144
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ethereal realm",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "the Ethereal Realm",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    14,
+    136,
+    144
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 144,
+     "words": "disturbances in the ethereal realm",
+     "ref": "blood_and_legacy/the_hier#w5462occ2",
+     "place": "the ethereal realm",
+     "verdict": "yes"
+    },
+    {
+     "line": 144,
+     "words": "widespread chaos and destruction",
+     "ref": "blood_and_legacy/the_hier#w17408",
+     "place": "the ethereal realm",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 1091,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | no"
+  },
+  {
+   "key": "instrument panel",
+   "variants": [
+    {
+     "surface": "The instrument panel",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w10occ6"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w2742",
+     "occs": [
+      "w2742",
+      "w12992"
+     ],
+     "line": 16,
+     "text": "instrument panel",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The instrument panel",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "patterns of energy and force that painted a picture of cosmic movements vast beyond human comprehension",
+     "ref": "blood_and_legacy/the_hier#w97",
+     "place": "The instrument panel",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "appearance",
+     "words": "patterns of energy and force",
+     "occ": [
+      "w97",
+      "w38occ20",
+      "w375",
+      "w24occ14",
+      "w620"
+     ],
+     "ref": "blood_and_legacy/the_hier#w97",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 668,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n16 | appearance | patterns of energy and force"
+  },
+  {
+   "key": "moon kingdom",
+   "variants": [
+    {
+     "surface": "the Moon Kingdom",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w20occ43"
+    },
+    {
+     "surface": "The Moon Kingdom",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w10occ66"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w16116",
+     "occs": [
+      "w16116",
+      "w16224"
+     ],
+     "line": 6,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ2",
+     "occs": [
+      "w16116occ2",
+      "w16224occ2"
+     ],
+     "line": 20,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ3",
+     "occs": [
+      "w16116occ3",
+      "w16224occ3"
+     ],
+     "line": 22,
+     "text": "Moon Kingdom",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ4",
+     "occs": [
+      "w16116occ4",
+      "w16224occ4"
+     ],
+     "line": 34,
+     "text": "Moon Kingdom",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ5",
+     "occs": [
+      "w16116occ5",
+      "w16224occ5"
+     ],
+     "line": 42,
+     "text": "Moon Kingdom",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ6",
+     "occs": [
+      "w16116occ6",
+      "w16224occ6"
+     ],
+     "line": 62,
+     "text": "Moon Kingdom",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ7",
+     "occs": [
+      "w16116occ7",
+      "w16224occ7"
+     ],
+     "line": 78,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ8",
+     "occs": [
+      "w16116occ8",
+      "w16224occ8"
+     ],
+     "line": 80,
+     "text": "Moon Kingdom",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ9",
+     "occs": [
+      "w16116occ9",
+      "w16224occ9"
+     ],
+     "line": 90,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ10",
+     "occs": [
+      "w16116occ10",
+      "w16224occ10"
+     ],
+     "line": 114,
+     "text": "Moon Kingdom",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ11",
+     "occs": [
+      "w16116occ11",
+      "w16224occ11"
+     ],
+     "line": 124,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ12",
+     "occs": [
+      "w16116occ12",
+      "w16224occ12"
+     ],
+     "line": 144,
+     "text": "Moon Kingdom",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ13",
+     "occs": [
+      "w16116occ13",
+      "w16224occ13"
+     ],
+     "line": 152,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ14",
+     "occs": [
+      "w16116occ14",
+      "w16224occ14"
+     ],
+     "line": 166,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16116occ15",
+     "occs": [
+      "w16116occ15",
+      "w16224occ15"
+     ],
+     "line": 174,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     174,
+     174
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Moon Kingdom",
+     "status": "described",
+     "facts": 1
+    },
+    {
+     "surface": "The Moon Kingdom",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    20,
+    22,
+    34,
+    42,
+    62,
+    78,
+    80,
+    90,
+    114,
+    124,
+    144,
+    152,
+    166,
+    174
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 124,
+     "words": "crystalline spires",
+     "ref": "blood_and_legacy/the_hier#w36occ10",
+     "place": "the Moon Kingdom",
+     "verdict": "yes"
+    },
+    {
+     "line": 174,
+     "words": "crystalline spires darkened",
+     "ref": "blood_and_legacy/the_hier#w36occ13",
+     "place": "The Moon Kingdom",
+     "verdict": "yes"
+    },
+    {
+     "line": 174,
+     "words": "spires",
+     "ref": "blood_and_legacy/the_hier#w2586occ3",
+     "place": "The Moon Kingdom",
+     "verdict": "yes"
+    },
+    {
+     "line": 174,
+     "words": "cosmic winds",
+     "ref": "blood_and_legacy/the_hier#w58occ20",
+     "place": "The Moon Kingdom",
+     "verdict": "no"
+    },
+    {
+     "line": 174,
+     "words": "gone",
+     "ref": "blood_and_legacy/the_hier#w4321",
+     "place": "The Moon Kingdom",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 124,
+     "kind": "appearance",
+     "words": "crystalline spires",
+     "occ": [
+      "w36occ10",
+      "w2586occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w36occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 174,
+     "kind": "appearance",
+     "words": "crystalline spires darkened",
+     "occ": [
+      "w36occ13",
+      "w2586occ3",
+      "w7537"
+     ],
+     "ref": "blood_and_legacy/the_hier#w36occ13",
+     "in_pass2": true
+    },
+    {
+     "line": 174,
+     "kind": "appearance",
+     "words": "spires",
+     "occ": [
+      "w2586occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2586occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 174,
+     "kind": "surroundings",
+     "words": "cosmic winds",
+     "occ": [
+      "w58occ20",
+      "w5557occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w58occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 174,
+     "kind": "former_state",
+     "words": "gone",
+     "occ": [
+      "w4321"
+     ],
+     "ref": "blood_and_legacy/the_hier#w4321",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.2,
+    "truncated": false,
+    "prompt_tokens": 2554,
+    "generated_tokens": 228,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the Moon Kingdom of Lyraleth\no2 | figurative | the Moon Kingdom's founding\no3 | place | the Moon Kingdom\no4 | place | the Moon Kingdom\no5 | place | the Moon Kingdom\no6 | place | the Moon Kingdom's defenses\no7 | place | the Moon Kingdom\no8 | place | the Moon Kingdom\no9 | place | the Moon Kingdom\no10 | place | the Moon Kingdom's history\no11 | place | the Moon Kingdom\no12 | place | the Moon Kingdom\no13 | place | the Moon Kingdom\no14 | place | the Moon Kingdom\no15 | place | The Moon Kingdom\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | yes\n124 | appearance | crystalline spires\n174 | appearance | crystalline spires darkened\n174 | appearance | spires\n174 | surroundings | cosmic winds\n174 | former_state | gone"
+  },
+  {
+   "key": "primary display",
+   "variants": [
+    {
+     "surface": "the primary display",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ56"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w948occ2",
+     "occs": [
+      "w948occ2",
+      "w5595"
+     ],
+     "line": 24,
+     "text": "primary display",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the primary display",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 24,
+     "words": "streams of crystalline light",
+     "ref": "blood_and_legacy/the_hier#w528",
+     "place": "the primary display",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "three-dimensional models",
+     "ref": "blood_and_legacy/the_hier#w696occ2",
+     "place": "the primary display",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "at the edge of the display",
+     "ref": "blood_and_legacy/the_hier#w220occ3",
+     "place": "the primary display",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "streams of crystalline light formed three-dimensional models of stellar movements and gravitational influences that stretched across the solar system",
+     "occ": [
+      "w528",
+      "w38occ38",
+      "w36occ2",
+      "w1136occ3",
+      "w419",
+      "w696occ2",
+      "p189occ8",
+      "w95",
+      "w5674",
+      "w38occ39",
+      "w3071",
+      "w477occ2",
+      "w24occ23",
+      "w4124",
+      "w17354",
+      "w60occ25",
+      "w1020occ2",
+      "w84",
+      "w20occ57",
+      "w3083occ3",
+      "w382occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w528",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 695,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\n24 | surroundings | streams of crystalline light formed three-dimensional models of stellar movements and gravitational influences that stretched across the solar system"
+  },
+  {
+   "key": "nibiru",
+   "variants": [
+    {
+     "surface": "Nibiru",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w4120occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w4120",
+     "occs": [
+      "w4120"
+     ],
+     "line": 26,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w4120occ2",
+     "occs": [
+      "w4120occ2"
+     ],
+     "line": 28,
+     "text": "Nibiru",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w4120occ3",
+     "occs": [
+      "w4120occ3"
+     ],
+     "line": 40,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w4120occ4",
+     "occs": [
+      "w4120occ4"
+     ],
+     "line": 46,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Nibiru",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    26,
+    28,
+    40,
+    46
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "crystalline air",
+     "ref": "blood_and_legacy/the_hier#w36occ3",
+     "place": "Nibiru",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "the world that was not a world",
+     "ref": "blood_and_legacy/the_hier#w20occ67",
+     "place": "Nibiru",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "the planet that followed no orbit known to natural law",
+     "ref": "blood_and_legacy/the_hier#w20occ68",
+     "place": "Nibiru",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "regions of space so distant",
+     "ref": "blood_and_legacy/the_hier#w459",
+     "place": "Nibiru",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "inner solar system",
+     "ref": "blood_and_legacy/the_hier#w5954",
+     "place": "Nibiru",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 26,
+     "kind": "alias",
+     "words": "The Wanderer",
+     "occ": [
+      "w10occ8",
+      "w17356"
+     ],
+     "ref": "blood_and_legacy/the_hier#w10occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "the world that was not a world",
+     "occ": [
+      "w20occ67",
+      "w510occ2",
+      "w60occ28",
+      "w69occ10",
+      "w51occ9",
+      "w27occ12",
+      "w510occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ67",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "the crystalline air",
+     "occ": [
+      "w20occ66",
+      "w36occ3",
+      "w1245"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ66",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "rule",
+     "words": "the planet that followed no orbit known to natural law",
+     "occ": [
+      "w20occ68",
+      "w268",
+      "w60occ29",
+      "w801",
+      "w828occ2",
+      "w266",
+      "w2772occ3",
+      "w71occ22",
+      "w1888",
+      "w3020"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ68",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "regions of space so distant",
+     "occ": [
+      "w459",
+      "w38occ45",
+      "w190",
+      "w559",
+      "w1707occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w459",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "spatial",
+     "words": "inner solar system",
+     "occ": [
+      "w5954",
+      "w3083occ5",
+      "w382occ4"
+     ],
+     "ref": "blood_and_legacy/the_hier#w5954",
+     "in_pass2": true
+    },
+    {
+     "line": 40,
+     "kind": "function",
+     "words": "eclipse the Sun",
+     "occ": [
+      "w5594",
+      "w20occ109",
+      "w13764"
+     ],
+     "ref": "blood_and_legacy/the_hier#w5594",
+     "in_pass2": false
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "the lunar tides",
+     "occ": [
+      "w20occ110",
+      "w16105occ8",
+      "w8729occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ110",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "normal space-time",
+     "occ": [
+      "w5638occ3",
+      "w190occ2",
+      "p176",
+      "w328occ4"
+     ],
+     "ref": "blood_and_legacy/the_hier#w5638occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 1086,
+    "generated_tokens": 141,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\n26 | alias | The Wanderer\n28 | appearance | the world that was not a world\n28 | surroundings | the crystalline air\n28 | rule | the planet that followed no orbit known to natural law\n28 | surroundings | regions of space so distant\n28 | spatial | inner solar system\n40 | function | eclipse the Sun\n40 | surroundings | the lunar tides\n46 | surroundings | normal space-time"
+  },
+  {
+   "key": "crystalline air",
+   "variants": [
+    {
+     "surface": "crystalline air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w36occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w36occ3",
+     "occs": [
+      "w36occ3",
+      "w1245"
+     ],
+     "line": 28,
+     "text": "crystalline air",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "lunar realm",
+   "variants": [
+    {
+     "surface": "lunar realm",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w16105occ5"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w16105occ5",
+     "occs": [
+      "w16105occ5",
+      "w5106occ3"
+     ],
+     "line": 30,
+     "text": "lunar realm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "lunar realm",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 30,
+     "kind": "alias",
+     "words": "Queen Lyralei Moonheart",
+     "occ": [
+      "w2978occ2",
+      "w17359",
+      "w17360"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2978occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "function",
+     "words": "sovereign of the lunar realm",
+     "occ": [
+      "w16594",
+      "w38occ48",
+      "w20occ77",
+      "w16105occ5",
+      "w5106occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w16594",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "guardian",
+     "words": "guardian of prophecies",
+     "occ": [
+      "w9114occ2",
+      "w38occ49",
+      "w17327"
+     ],
+     "ref": "blood_and_legacy/the_hier#w9114occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 688,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n30 | alias | Queen Lyralei Moonheart\n30 | function | sovereign of the lunar realm\n30 | guardian | guardian of prophecies"
+  },
+  {
+   "key": "throne",
+   "variants": [
+    {
+     "surface": "throne",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w5637occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w5637",
+     "occs": [
+      "w5637"
+     ],
+     "line": 30,
+     "text": "throne",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w5637occ2",
+     "occs": [
+      "w5637occ2"
+     ],
+     "line": 34,
+     "text": "throne",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w5637occ3",
+     "occs": [
+      "w5637occ3"
+     ],
+     "line": 38,
+     "text": "throne",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w5637occ4",
+     "occs": [
+      "w5637occ4"
+     ],
+     "line": 50,
+     "text": "throne",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w5637occ5",
+     "occs": [
+      "w5637occ5"
+     ],
+     "line": 56,
+     "text": "throne",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w5637occ6",
+     "occs": [
+      "w5637occ6"
+     ],
+     "line": 98,
+     "text": "throne",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w5637occ7",
+     "occs": [
+      "w5637occ7"
+     ],
+     "line": 104,
+     "text": "throne",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w5637occ8",
+     "occs": [
+      "w5637occ8"
+     ],
+     "line": 168,
+     "text": "throne",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w5637occ9",
+     "occs": [
+      "w5637occ9"
+     ],
+     "line": 174,
+     "text": "throne",
+     "pass1": "text match",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     174,
+     174
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "throne",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30,
+    34,
+    38,
+    50,
+    56,
+    98,
+    104,
+    168,
+    174
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "throne that stood at the chamber's center",
+     "ref": "blood_and_legacy/the_hier#w5637occ3",
+     "place": "throne",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "crystalline structure",
+     "ref": "blood_and_legacy/the_hier#w36occ4",
+     "place": "throne",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "seeming to pulse with the same rhythms that governed the phases of the moon itself",
+     "ref": "blood_and_legacy/the_hier#w4112",
+     "place": "throne",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "appearance",
+     "words": "its crystalline structure",
+     "occ": [
+      "w265occ8",
+      "w36occ4",
+      "w1594"
+     ],
+     "ref": "blood_and_legacy/the_hier#w265occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "seeming to pulse with the same rhythms that governed the phases of the moon itself",
+     "occ": [
+      "w4112",
+      "w71occ29",
+      "w1838",
+      "w88occ11",
+      "w20occ102",
+      "w1018",
+      "w2096",
+      "w60occ45",
+      "w3023",
+      "w20occ103",
+      "w17366",
+      "w38occ61",
+      "w20occ104",
+      "w269",
+      "w271occ7"
+     ],
+     "ref": "blood_and_legacy/the_hier#w4112",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 30,
+     "kind": "other",
+     "words": "claimed the throne",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 34,
+     "kind": "other",
+     "words": "lunar throne",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 38,
+     "kind": "place",
+     "words": "the throne that stood at the chamber's center",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 50,
+     "kind": "other",
+     "words": "the throne will pass",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 56,
+     "kind": "other",
+     "words": "The throne was never meant to remain here forever",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 98,
+     "kind": "other",
+     "words": "every ruler who had ever held the lunar throne",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 104,
+     "kind": "other",
+     "words": "The throne must pass",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 168,
+     "kind": "other",
+     "words": "The lunar throne had passed",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 174,
+     "kind": "other",
+     "words": "The throne had passed",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.0,
+    "truncated": false,
+    "prompt_tokens": 1849,
+    "generated_tokens": 197,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | other\no3 | place\no4 | other\no5 | other\no6 | other\no7 | other\no8 | other\no9 | other\nf1 | yes\nf2 | yes\nf3 | yes\n30 | other | claimed the throne\n34 | other | lunar throne\n38 | place | the throne that stood at the chamber's center\n38 | appearance | its crystalline structure\n38 | surroundings | seeming to pulse with the same rhythms that governed the phases of the moon itself\n50 | other | the throne will pass\n56 | other | The throne was never meant to remain here forever\n98 | other | every ruler who had ever held the lunar throne\n104 | other | The throne must pass\n168 | other | The lunar throne had passed\n174 | other | The throne had passed"
+  },
+  {
+   "key": "lunar shadow",
+   "variants": [
+    {
+     "surface": "lunar shadow",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w16105occ10"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w16105occ10",
+     "occs": [
+      "w16105occ10",
+      "w799occ4"
+     ],
+     "line": 50,
+     "text": "lunar shadow",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w16105occ21",
+     "occs": [
+      "w16105occ21",
+      "w799occ9"
+     ],
+     "line": 128,
+     "text": "lunar shadow",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "terrestrial earth magic",
+   "variants": [
+    {
+     "surface": "terrestrial earth magic",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w14587occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w14587occ3",
+     "occs": [
+      "w14587occ3",
+      "w1717",
+      "w288occ4"
+     ],
+     "line": 50,
+     "text": "terrestrial earth magic",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w14587occ4",
+     "occs": [
+      "w14587occ4",
+      "w1717occ3",
+      "w288occ13"
+     ],
+     "line": 128,
+     "text": "terrestrial earth magic",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystalline walls",
+   "variants": [
+    {
+     "surface": "crystalline walls",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w36occ5"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w36occ5",
+     "occs": [
+      "w36occ5",
+      "w1114occ3"
+     ],
+     "line": 58,
+     "text": "crystalline walls",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w36occ7",
+     "occs": [
+      "w36occ7",
+      "w1114occ4"
+     ],
+     "line": 72,
+     "text": "crystalline walls",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w36occ9",
+     "occs": [
+      "w36occ9",
+      "w1114occ5"
+     ],
+     "line": 118,
+     "text": "crystalline walls",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     118,
+     118
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "window",
+   "variants": [
+    {
+     "surface": "the window",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ167"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w2983",
+     "occs": [
+      "w2983"
+     ],
+     "line": 48,
+     "text": "window",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2983occ2",
+     "occs": [
+      "w2983occ2"
+     ],
+     "line": 68,
+     "text": "window",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ],
+    [
+     68,
+     68
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the window",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    48,
+    68
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 68,
+     "words": "the window",
+     "ref": "blood_and_legacy/the_hier#w20occ167",
+     "place": "the window",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "turned from the window",
+     "ref": "blood_and_legacy/the_hier#w793occ2",
+     "place": "the window",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 48,
+     "kind": "appearance",
+     "words": "great crystal window",
+     "occ": [
+      "w261",
+      "w1113occ3",
+      "w2983"
+     ],
+     "ref": "blood_and_legacy/the_hier#w261",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "function",
+     "words": "offered an unobstructed view of the Earth below",
+     "occ": [
+      "w2255",
+      "w1138occ4",
+      "w9905occ2",
+      "w7682occ2",
+      "w38occ69",
+      "w20occ126",
+      "w116occ5",
+      "w416occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2255",
+     "in_pass2": false
+    },
+    {
+     "line": 68,
+     "kind": "surroundings",
+     "words": "Queen Lyralei turned from the window",
+     "occ": [
+      "w2978occ10",
+      "w17359occ2",
+      "w793occ2",
+      "w63occ10",
+      "w20occ167",
+      "w2983occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2978occ10",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 805,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\n48 | appearance | great crystal window\n48 | function | offered an unobstructed view of the Earth below\n68 | surroundings | Queen Lyralei turned from the window"
+  },
+  {
+   "key": "cosmic warfare",
+   "variants": [
+    {
+     "surface": "cosmic warfare",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w58occ9"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w58occ9",
+     "occs": [
+      "w58occ9",
+      "w3193"
+     ],
+     "line": 74,
+     "text": "cosmic warfare",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     74,
+     74
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "kingdom's infrastructure",
+   "variants": [
+    {
+     "surface": "the kingdom's infrastructure",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ198"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w16558occ5",
+     "occs": [
+      "w16558occ5",
+      "p117occ18",
+      "w59"
+     ],
+     "line": 82,
+     "text": "kingdom's infrastructure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     82
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the kingdom's infrastructure",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    82
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 82,
+     "kind": "appearance",
+     "words": "the kingdom's infrastructure",
+     "occ": [
+      "w20occ198",
+      "w16558occ5",
+      "p117occ18",
+      "w59"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ198",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 668,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n82 | appearance | the kingdom's infrastructure"
+  },
+  {
+   "key": "section of the chamber",
+   "variants": [
+    {
+     "surface": "a section of the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w27occ33"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w4200",
+     "occs": [
+      "w4200",
+      "w38occ115",
+      "w20occ199",
+      "w2662occ8"
+     ],
+     "line": 86,
+     "text": "section of the chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     86,
+     86
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a section of the chamber",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    86
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 86,
+     "words": "hidden from view by veils of crystallized moonlight",
+     "ref": "blood_and_legacy/the_hier#w2715",
+     "place": "a section of the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "devices and instruments",
+     "ref": "blood_and_legacy/the_hier#w7747",
+     "place": "a section of the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "a section of the chamber",
+     "ref": "blood_and_legacy/the_hier#w27occ33",
+     "place": "a section of the chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "hidden from view by veils of crystallized moonlight",
+     "occ": [
+      "w2715",
+      "w63occ13",
+      "w7682occ3",
+      "w618occ6",
+      "w16404",
+      "w38occ116",
+      "w471",
+      "w12721occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2715",
+     "in_pass2": true
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "revealing devices and instruments that neither Thang nor Rongtai had ever seen before",
+     "occ": [
+      "w4195occ2",
+      "w7747",
+      "w24occ56",
+      "w4513occ6",
+      "w60occ96",
+      "w3651",
+      "w17125occ12",
+      "w7866",
+      "w17130occ10",
+      "w98occ46",
+      "w1685occ2",
+      "w1376",
+      "w326occ4"
+     ],
+     "ref": "blood_and_legacy/the_hier#w4195occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 86,
+     "kind": "function",
+     "words": "that had been prepared for a crisis exactly like this one and kept ready for use by hands that might never live to see their purpose fulfilled",
+     "occ": [
+      "w60occ97",
+      "w98occ47",
+      "w244occ21",
+      "w1773occ2",
+      "w324occ23",
+      "w27occ34",
+      "w5423occ4",
+      "w1139",
+      "w32occ7",
+      "w530occ7",
+      "w556occ10",
+      "w24occ57",
+      "w61",
+      "w1419",
+      "w324occ24",
+      "w654occ2",
+      "w618occ7",
+      "w570",
+      "w60occ98",
+      "w242occ3",
+      "w1129occ3",
+      "w3411",
+      "w71occ73",
+      "w1118occ2",
+      "w48occ19",
+      "w292occ4",
+      "w5292"
+     ],
+     "ref": "blood_and_legacy/the_hier#w60occ97",
+     "in_pass2": false
+    },
+    {
+     "line": 86,
+     "kind": "former_state",
+     "words": "that had been hidden from view by veils of crystallized moonlight",
+     "occ": [
+      "w60occ95",
+      "w98occ45",
+      "w244occ20",
+      "w2715",
+      "w63occ13",
+      "w7682occ3",
+      "w618occ6",
+      "w16404",
+      "w38occ116",
+      "w471",
+      "w12721occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w60occ95",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 706,
+    "generated_tokens": 113,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\n86 | surroundings | hidden from view by veils of crystallized moonlight\n86 | surroundings | revealing devices and instruments that neither Thang nor Rongtai had ever seen before\n86 | function | that had been prepared for a crisis exactly like this one and kept ready for use by hands that might never live to see their purpose fulfilled\n86 | former_state | that had been hidden from view by veils of crystallized moonlight"
+  },
+  {
+   "key": "veils of crystallized moonlight",
+   "variants": [
+    {
+     "surface": "veils of crystallized moonlight",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w16404"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w16404",
+     "occs": [
+      "w16404",
+      "w38occ116",
+      "w471",
+      "w12721occ2"
+     ],
+     "line": 86,
+     "text": "veils of crystallized moonlight",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     86,
+     86
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "artifacts",
+   "variants": [
+    {
+     "surface": "artifacts",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w9177"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w9177",
+     "occs": [
+      "w9177"
+     ],
+     "line": 86,
+     "text": "artifacts",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w9177occ2",
+     "occs": [
+      "w9177occ2"
+     ],
+     "line": 96,
+     "text": "artifacts",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     86,
+     86
+    ],
+    [
+     96,
+     96
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "central device",
+   "variants": [
+    {
+     "surface": "the central device",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ215"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w2636",
+     "occs": [
+      "w2636",
+      "w5561occ2"
+     ],
+     "line": 96,
+     "text": "central device",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     96,
+     96
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the central device",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    96,
+    98
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 96,
+     "words": "crystalline construct",
+     "ref": "blood_and_legacy/the_hier#w36occ8",
+     "place": "the central device",
+     "verdict": "yes"
+    },
+    {
+     "line": 96,
+     "words": "beautiful and terrible",
+     "ref": "blood_and_legacy/the_hier#w1056occ2",
+     "place": "the central device",
+     "verdict": "yes"
+    },
+    {
+     "line": 96,
+     "words": "pulsed with energies",
+     "ref": "blood_and_legacy/the_hier#w2167",
+     "place": "the central device",
+     "verdict": "yes"
+    },
+    {
+     "line": 98,
+     "words": "controls",
+     "ref": "blood_and_legacy/the_hier#w8173",
+     "place": "the central device",
+     "verdict": "no"
+    },
+    {
+     "line": 98,
+     "words": "across cosmic distances",
+     "ref": "blood_and_legacy/the_hier#w84occ2",
+     "place": "the central device",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 96,
+     "kind": "appearance",
+     "words": "a crystalline construct",
+     "occ": [
+      "w27occ40",
+      "w36occ8",
+      "w8978"
+     ],
+     "ref": "blood_and_legacy/the_hier#w27occ40",
+     "in_pass2": true
+    },
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "among the hidden artifacts",
+     "occ": [
+      "w666occ2",
+      "w20occ216",
+      "w2715occ2",
+      "w9177occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w666occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 96,
+     "kind": "appearance",
+     "words": "beautiful and terrible",
+     "occ": [
+      "w1056occ2",
+      "w24occ62",
+      "w2697occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w1056occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 96,
+     "kind": "function",
+     "words": "pulsed with energies",
+     "occ": [
+      "w2167",
+      "w88occ29",
+      "w6055"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2167",
+     "in_pass2": true
+    },
+    {
+     "line": 96,
+     "kind": "function",
+     "words": "draw upon the very essence of lunar existence itself",
+     "occ": [
+      "w2791",
+      "w2814occ7",
+      "w20occ217",
+      "w1593occ3",
+      "w497occ2",
+      "w38occ129",
+      "w16105occ17",
+      "w377occ6",
+      "w271occ8"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2791",
+     "in_pass2": false
+    },
+    {
+     "line": 96,
+     "kind": "former_state",
+     "words": "a creation that embodied the highest achievements of lunar magical engineering",
+     "occ": [
+      "w27occ41",
+      "w924occ2",
+      "w60occ105",
+      "w1057",
+      "w20occ219",
+      "w2778occ2",
+      "w6242",
+      "w38occ130",
+      "w16105occ18",
+      "w374occ11",
+      "w2716"
+     ],
+     "ref": "blood_and_legacy/the_hier#w27occ41",
+     "in_pass2": false
+    },
+    {
+     "line": 96,
+     "kind": "function",
+     "words": "carrying the promise of ultimate sacrifice",
+     "occ": [
+      "w163occ7",
+      "w20occ220",
+      "w2467",
+      "w38occ131",
+      "w1235occ3",
+      "w2895"
+     ],
+     "ref": "blood_and_legacy/the_hier#w163occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 98,
+     "kind": "function",
+     "words": "send you to Earth instantly",
+     "occ": [
+      "w854",
+      "w1279occ4",
+      "w71occ84",
+      "w116occ8",
+      "w5212"
+     ],
+     "ref": "blood_and_legacy/the_hier#w854",
+     "in_pass2": false
+    },
+    {
+     "line": 98,
+     "kind": "function",
+     "words": "transmitted across cosmic distances",
+     "occ": [
+      "w6374",
+      "w84occ2",
+      "w58occ11",
+      "w1965"
+     ],
+     "ref": "blood_and_legacy/the_hier#w6374",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 804,
+    "generated_tokens": 135,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\n96 | appearance | a crystalline construct\n96 | surroundings | among the hidden artifacts\n96 | appearance | beautiful and terrible\n96 | function | pulsed with energies\n96 | function | draw upon the very essence of lunar existence itself\n96 | former_state | a creation that embodied the highest achievements of lunar magical engineering\n96 | function | carrying the promise of ultimate sacrifice\n98 | function | send you to Earth instantly\n98 | function | transmitted across cosmic distances"
+  },
+  {
+   "key": "heart of lyraleth",
+   "variants": [
+    {
+     "surface": "the Heart of Lyraleth",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w20occ221"
+    },
+    {
+     "surface": "The Heart of Lyraleth",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w10occ38"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w11917",
+     "occs": [
+      "w11917",
+      "w38occ132",
+      "w17331occ2"
+     ],
+     "line": 98,
+     "text": "Heart of Lyraleth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w11917occ2",
+     "occs": [
+      "w11917occ2",
+      "w38occ138",
+      "w17331occ3"
+     ],
+     "line": 100,
+     "text": "Heart of Lyraleth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w11917occ3",
+     "occs": [
+      "w11917occ3",
+      "w38occ142",
+      "w17331occ4"
+     ],
+     "line": 106,
+     "text": "Heart of Lyraleth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w11917occ4",
+     "occs": [
+      "w11917occ4",
+      "w38occ157",
+      "w17331occ5"
+     ],
+     "line": 118,
+     "text": "Heart of Lyraleth",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     98,
+     98
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     118,
+     118
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Heart of Lyraleth",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "The Heart of Lyraleth",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    96,
+    98,
+    100,
+    106,
+    118
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 96,
+     "words": "crystalline construct",
+     "ref": "blood_and_legacy/the_hier#w36occ8",
+     "place": "the Heart of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 96,
+     "words": "pulsed with energies",
+     "ref": "blood_and_legacy/the_hier#w2167",
+     "place": "the Heart of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 98,
+     "words": "concentrated essence",
+     "ref": "blood_and_legacy/the_hier#w1362",
+     "place": "the Heart of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 98,
+     "words": "controls",
+     "ref": "blood_and_legacy/the_hier#w8173",
+     "place": "the Heart of Lyraleth",
+     "verdict": "no"
+    },
+    {
+     "line": 98,
+     "words": "harmonics",
+     "ref": "blood_and_legacy/the_hier#w998occ4",
+     "place": "the Heart of Lyraleth",
+     "verdict": "no"
+    },
+    {
+     "line": 100,
+     "words": "powered by life force itself",
+     "ref": "blood_and_legacy/the_hier#w13965",
+     "place": "the Heart of Lyraleth",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 96,
+     "kind": "appearance",
+     "words": "a crystalline construct",
+     "occ": [
+      "w27occ40",
+      "w36occ8",
+      "w8978"
+     ],
+     "ref": "blood_and_legacy/the_hier#w27occ40",
+     "in_pass2": true
+    },
+    {
+     "line": 96,
+     "kind": "function",
+     "words": "pulsed with energies",
+     "occ": [
+      "w2167",
+      "w88occ29",
+      "w6055"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2167",
+     "in_pass2": true
+    },
+    {
+     "line": 98,
+     "kind": "appearance",
+     "words": "the Heart of Lyraleth",
+     "occ": [
+      "w20occ221",
+      "w11917",
+      "w38occ132",
+      "w17331occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ221",
+     "in_pass2": false
+    },
+    {
+     "line": 98,
+     "kind": "function",
+     "words": "controls",
+     "occ": [
+      "w8173"
+     ],
+     "ref": "blood_and_legacy/the_hier#w8173",
+     "in_pass2": true
+    },
+    {
+     "line": 98,
+     "kind": "surroundings",
+     "words": "harmonics",
+     "occ": [
+      "w998occ4"
+     ],
+     "ref": "blood_and_legacy/the_hier#w998occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 100,
+     "kind": "function",
+     "words": "powered by life force itself",
+     "occ": [
+      "w13965",
+      "w618occ9",
+      "w452occ3",
+      "w620occ5",
+      "w271occ9"
+     ],
+     "ref": "blood_and_legacy/the_hier#w13965",
+     "in_pass2": true
+    },
+    {
+     "line": 106,
+     "kind": "appearance",
+     "words": "the crystal",
+     "occ": [
+      "w20occ245",
+      "w1113occ5"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ245",
+     "in_pass2": false
+    },
+    {
+     "line": 106,
+     "kind": "function",
+     "words": "controls",
+     "occ": [
+      "w8173occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w8173occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 118,
+     "kind": "appearance",
+     "words": "the crystal blazing with light",
+     "occ": [
+      "w20occ272",
+      "w1113occ9",
+      "w5582",
+      "w88occ37",
+      "w1136occ8"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ272",
+     "in_pass2": false
+    },
+    {
+     "line": 118,
+     "kind": "surroundings",
+     "words": "The chamber itself",
+     "occ": [
+      "w10occ45",
+      "w2662occ9",
+      "w271occ10"
+     ],
+     "ref": "blood_and_legacy/the_hier#w10occ45",
+     "in_pass2": false
+    },
+    {
+     "line": 118,
+     "kind": "function",
+     "words": "the crystalline walls singing",
+     "occ": [
+      "w20occ274",
+      "w36occ9",
+      "w1114occ5",
+      "w2588"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ274",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.8,
+    "truncated": false,
+    "prompt_tokens": 1198,
+    "generated_tokens": 160,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\nf6 | yes\n96 | appearance | a crystalline construct\n96 | function | pulsed with energies\n98 | appearance | the Heart of Lyraleth\n98 | function | controls\n98 | surroundings | harmonics\n100 | function | powered by life force itself\n106 | appearance | the crystal\n106 | function | controls\n118 | appearance | the crystal blazing with light\n118 | surroundings | the chamber itself\n118 | function | the crystalline walls singing"
+  },
+  {
+   "key": "controls of the heart of lyraleth",
+   "variants": [
+    {
+     "surface": "the controls of the Heart of Lyraleth",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w20occ243"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w8173occ2",
+     "occs": [
+      "w8173occ2",
+      "w38occ141",
+      "w20occ244",
+      "w11917occ3",
+      "w38occ142",
+      "w17331occ4"
+     ],
+     "line": 106,
+     "text": "controls of the Heart of Lyraleth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     106,
+     106
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the controls of the Heart of Lyraleth",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    106
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 106,
+     "words": "the controls of the Heart of Lyraleth",
+     "ref": "blood_and_legacy/the_hier#w20occ243",
+     "place": "the controls of the Heart of Lyraleth",
+     "verdict": "yes"
+    },
+    {
+     "line": 106,
+     "words": "the crystal",
+     "ref": "blood_and_legacy/the_hier#w20occ245",
+     "place": "the controls of the Heart of Lyraleth",
+     "verdict": "no"
+    },
+    {
+     "line": 106,
+     "words": "energies that made the very air seem to sing",
+     "ref": "blood_and_legacy/the_hier#w6055occ3",
+     "place": "the controls of the Heart of Lyraleth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 106,
+     "kind": "surroundings",
+     "words": "the very air seem to sing",
+     "occ": [
+      "w20occ246",
+      "w1593occ5",
+      "w1245occ2",
+      "w1705",
+      "w71occ92",
+      "w2738occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ246",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 729,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n106 | surroundings | the very air seem to sing"
+  },
+  {
+   "key": "crystal",
+   "variants": [
+    {
+     "surface": "the crystal",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ245"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w1113",
+     "occs": [
+      "w1113"
+     ],
+     "line": 8,
+     "text": "crystal",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1113occ2",
+     "occs": [
+      "w1113occ2"
+     ],
+     "line": 10,
+     "text": "crystal",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1113occ3",
+     "occs": [
+      "w1113occ3"
+     ],
+     "line": 48,
+     "text": "crystal",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1113occ4",
+     "occs": [
+      "w1113occ4"
+     ],
+     "line": 60,
+     "text": "crystal",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1113occ5",
+     "occs": [
+      "w1113occ5"
+     ],
+     "line": 106,
+     "text": "crystal",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1113occ6",
+     "occs": [
+      "w1113occ6"
+     ],
+     "line": 106,
+     "text": "crystal",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1113occ7",
+     "occs": [
+      "w1113occ7"
+     ],
+     "line": 108,
+     "text": "crystal",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1113occ8",
+     "occs": [
+      "w1113occ8"
+     ],
+     "line": 114,
+     "text": "crystal",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1113occ9",
+     "occs": [
+      "w1113occ9"
+     ],
+     "line": 118,
+     "text": "crystal",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     118,
+     118
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "interstellar space",
+   "variants": [
+    {
+     "surface": "interstellar space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w7694"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w7694",
+     "occs": [
+      "w7694",
+      "w190occ7"
+     ],
+     "line": 126,
+     "text": "interstellar space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "interstellar space",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 126,
+     "words": "darkness",
+     "ref": "blood_and_legacy/the_hier#w1694occ2",
+     "place": "interstellar space",
+     "verdict": "no"
+    },
+    {
+     "line": 126,
+     "words": "cosmic winds",
+     "ref": "blood_and_legacy/the_hier#w58occ16",
+     "place": "interstellar space",
+     "verdict": "no"
+    },
+    {
+     "line": 126,
+     "words": "vast distances",
+     "ref": "blood_and_legacy/the_hier#w2181occ4",
+     "place": "interstellar space",
+     "verdict": "no"
+    },
+    {
+     "line": 126,
+     "words": "gravitational songs",
+     "ref": "blood_and_legacy/the_hier#w4124occ4",
+     "place": "interstellar space",
+     "verdict": "no"
+    },
+    {
+     "line": 126,
+     "words": "solar systems",
+     "ref": "blood_and_legacy/the_hier#w3083occ7",
+     "place": "interstellar space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 126,
+     "kind": "place",
+     "words": "interstellar space",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 732,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n126 | place | interstellar space"
+  },
+  {
+   "key": "continents",
+   "variants": [
+    {
+     "surface": "continents",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w568"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w568",
+     "occs": [
+      "w568"
+     ],
+     "line": 128,
+     "text": "continents",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "continents",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 128,
+     "words": "blue-green world",
+     "ref": "blood_and_legacy/the_hier#w449occ3",
+     "place": "continents",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "spread before them",
+     "ref": "blood_and_legacy/the_hier#w440",
+     "place": "continents",
+     "verdict": "yes"
+    },
+    {
+     "line": 128,
+     "words": "continents and oceans",
+     "ref": "blood_and_legacy/the_hier#w568",
+     "place": "continents",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 128,
+     "kind": "place",
+     "words": "continents and oceans spread before them like a map of destiny waiting to be explored",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 709,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\n128 | place | continents and oceans spread before them like a map of destiny waiting to be explored"
+  },
+  {
+   "key": "oceans",
+   "variants": [
+    {
+     "surface": "oceans",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w423"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w423",
+     "occs": [
+      "w423"
+     ],
+     "line": 128,
+     "text": "oceans",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "oceans",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 128,
+     "words": "blue-green world",
+     "ref": "blood_and_legacy/the_hier#w449occ3",
+     "place": "oceans",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "pulse with life",
+     "ref": "blood_and_legacy/the_hier#w1838occ3",
+     "place": "oceans",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "spread before them",
+     "ref": "blood_and_legacy/the_hier#w440",
+     "place": "oceans",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "continents and oceans",
+     "ref": "blood_and_legacy/the_hier#w568",
+     "place": "oceans",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 128,
+     "kind": "place",
+     "words": "continents and oceans spread before them like a map of destiny waiting to be explored",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 722,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n128 | place | continents and oceans spread before them like a map of destiny waiting to be explored"
+  },
+  {
+   "key": "earth's surface",
+   "variants": [
+    {
+     "surface": "Earth's surface",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w116occ13"
+    },
+    {
+     "surface": "the Earth's surface",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w20occ352"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ13",
+     "occs": [
+      "w116occ13",
+      "p117occ26",
+      "w398occ2"
+     ],
+     "line": 130,
+     "text": "Earth's surface",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ19",
+     "occs": [
+      "w116occ19",
+      "p117occ32",
+      "w398occ3"
+     ],
+     "line": 162,
+     "text": "Earth's surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     130,
+     130
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth's surface",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "the Earth's surface",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    130,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 130,
+     "words": "crater that would be visible from orbit",
+     "ref": "blood_and_legacy/the_hier#w1256",
+     "place": "Earth's surface",
+     "verdict": "no"
+    },
+    {
+     "line": 130,
+     "words": "harmless light and sound",
+     "ref": "blood_and_legacy/the_hier#w2302",
+     "place": "Earth's surface",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "vast beyond anything in their previous experience",
+     "ref": "blood_and_legacy/the_hier#w2181occ5",
+     "place": "the Earth's surface",
+     "verdict": "yes"
+    },
+    {
+     "line": 162,
+     "words": "its population numbering in the billions rather than the carefully maintained thousands that had characterized lunar civilization",
+     "ref": "blood_and_legacy/the_hier#w265occ15",
+     "place": "the Earth's surface",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 130,
+     "kind": "surroundings",
+     "words": "crater that would be visible from orbit",
+     "occ": [
+      "w1256",
+      "w60occ137",
+      "w704occ20",
+      "w368occ22",
+      "w1552occ2",
+      "w63occ20",
+      "w266occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w1256",
+     "in_pass2": true
+    },
+    {
+     "line": 130,
+     "kind": "function",
+     "words": "fields that absorbed the kinetic energy and transformed it into harmless light and sound",
+     "occ": [
+      "w3303occ3",
+      "w60occ138",
+      "w3704occ2",
+      "w20occ301",
+      "w9908",
+      "w375occ7",
+      "w24occ84",
+      "w483",
+      "w281occ29",
+      "w65occ12",
+      "w2302",
+      "w1136occ11",
+      "w24occ85",
+      "w567"
+     ],
+     "ref": "blood_and_legacy/the_hier#w3303occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "vast beyond anything in their previous experience",
+     "occ": [
+      "w2181occ5",
+      "w378occ9",
+      "w3654occ4",
+      "w19occ67",
+      "w48occ41",
+      "w6268occ2",
+      "w769occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2181occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "inhabitant",
+     "words": "population numbering in the billions rather than the carefully maintained thousands that had characterized lunar civilization",
+     "occ": [
+      "w2713occ2",
+      "w10426",
+      "w19occ68",
+      "w20occ355",
+      "w11920occ3",
+      "w252occ2",
+      "w253occ7",
+      "w20occ356",
+      "w486occ3",
+      "w47",
+      "w2890",
+      "w60occ167",
+      "w98occ81",
+      "w2258occ2",
+      "w16105occ25",
+      "w709occ13"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2713occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 843,
+    "generated_tokens": 103,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\n130 | surroundings | crater that would be visible from orbit\n130 | function | fields that absorbed the kinetic energy and transformed it into harmless light and sound\n162 | surroundings | vast beyond anything in their previous experience\n162 | inhabitant | population numbering in the billions rather than the carefully maintained thousands that had characterized lunar civilization"
+  },
+  {
+   "key": "landscape",
+   "variants": [
+    {
+     "surface": "a landscape",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w27occ55"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w782",
+     "occs": [
+      "w782"
+     ],
+     "line": 134,
+     "text": "landscape",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w782occ2",
+     "occs": [
+      "w782occ2"
+     ],
+     "line": 152,
+     "text": "landscape",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w782occ3",
+     "occs": [
+      "w782occ3"
+     ],
+     "line": 172,
+     "text": "landscape",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     134,
+     134
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     172,
+     172
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a landscape",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    134,
+    152,
+    172
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 134,
+     "words": "a landscape that seemed strangely familiar despite being utterly alien",
+     "ref": "blood_and_legacy/the_hier#w27occ55",
+     "place": "a landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 134,
+     "words": "Rolling hills stretched to the horizon",
+     "ref": "blood_and_legacy/the_hier#w17404",
+     "place": "a landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 134,
+     "words": "covered with vegetation that spoke of a world where life had been allowed to flourish without the careful cultivation that characterized lunar agriculture",
+     "ref": "blood_and_legacy/the_hier#w3180",
+     "place": "a landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 134,
+     "words": "The sky was blue instead of the star-scattered black they were accustomed to",
+     "ref": "blood_and_legacy/the_hier#w10occ50",
+     "place": "a landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 134,
+     "words": "the light that illuminated everything came from a single golden star rather than the reflected radiance of earthlight",
+     "ref": "blood_and_legacy/the_hier#w20occ310",
+     "place": "a landscape",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "Rolling hills stretched to the horizon, covered with vegetation that spoke of a world where life had been allowed to flourish without the careful cultivation that characterized lunar agriculture. The sky was blue instead of the star-scattered black they were accustomed to, and the light that illuminated everything came from a single golden star rather than the reflected radiance of earthlight.",
+     "occ": [
+      "w17404",
+      "w11247",
+      "w1020occ4",
+      "w71occ112",
+      "w20occ307",
+      "w1613",
+      "p26occ152",
+      "w3180",
+      "w88occ44",
+      "w433",
+      "w60occ141",
+      "w2216occ9",
+      "w38occ173",
+      "w27occ56",
+      "w510occ8",
+      "w29occ3",
+      "w452occ8",
+      "w98occ65",
+      "w244occ25",
+      "w280occ4",
+      "w71occ113",
+      "w17405",
+      "w356",
+      "w20occ308",
+      "w1580occ2",
+      "w17185",
+      "w60occ142",
+      "w2258",
+      "w16105occ22",
+      "w17406",
+      "p7occ137",
+      "w10occ50",
+      "w445",
+      "w69occ42",
+      "w449occ4",
+      "w4357occ2",
+      "w38occ174",
+      "w20occ309",
+      "w3013occ2",
+      "p189occ14",
+      "w783occ2",
+      "w2923",
+      "w139occ25",
+      "w365occ26",
+      "w7644",
+      "w71occ114",
+      "p26occ153",
+      "w24occ87",
+      "w20occ310",
+      "w1136occ12",
+      "w60occ143",
+      "w9927",
+      "w649occ4",
+      "w849",
+      "w63occ22",
+      "w27occ57",
+      "w1201",
+      "w3008occ2",
+      "w3013occ3",
+      "w252",
+      "w253occ5",
+      "w20occ311",
+      "w1653occ2",
+      "w1728occ2",
+      "w38occ175",
+      "w17407",
+      "p7occ138"
+     ],
+     "ref": "blood_and_legacy/the_hier#w17404",
+     "in_pass2": true
+    },
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "following the sounds of conflict toward what they hoped would be their first encounter with the terrestrial civilization they had sworn to protect",
+     "occ": [
+      "w2362occ3",
+      "w20occ336",
+      "w1704occ2",
+      "w38occ188",
+      "w1563occ3",
+      "w174occ6",
+      "w205occ14",
+      "w139occ29",
+      "w1874occ3",
+      "w704occ23",
+      "w368occ24",
+      "w48occ39",
+      "w70occ3",
+      "w5736",
+      "w88occ47",
+      "w20occ337",
+      "w14587occ5",
+      "w709occ12",
+      "w139occ30",
+      "w98occ74",
+      "w8944occ2",
+      "w71occ126",
+      "w3463"
+     ],
+     "ref": "blood_and_legacy/the_hier#w2362occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 172,
+     "kind": "surroundings",
+     "words": "the smoke of burning villages and the sounds of impossible conflicts serving as their guide",
+     "occ": [
+      "w20occ382",
+      "w7928",
+      "w38occ220",
+      "w4858",
+      "w17413",
+      "w24occ106",
+      "w20occ383",
+      "w1704occ3",
+      "w38occ221",
+      "w802",
+      "w2637",
+      "w2839",
+      "w52occ30",
+      "w48occ45",
+      "w683occ3"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ382",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.9,
+    "truncated": false,
+    "prompt_tokens": 1117,
+    "generated_tokens": 168,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\n134 | surroundings | Rolling hills stretched to the horizon, covered with vegetation that spoke of a world where life had been allowed to flourish without the careful cultivation that characterized lunar agriculture. The sky was blue instead of the star-scattered black they were accustomed to, and the light that illuminated everything came from a single golden star rather than the reflected radiance of earthlight.\n152 | surroundings | following the sounds of conflict toward what they hoped would be their first encounter with the terrestrial civilization they had sworn to protect\n172 | surroundings | the smoke of burning villages and the sounds of impossible conflicts serving as their guide"
+  },
+  {
+   "key": "rolling hills",
+   "variants": [
+    {
+     "surface": "Rolling hills",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w17404"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w17404",
+     "occs": [
+      "w17404",
+      "w11247"
+     ],
+     "line": 134,
+     "text": "Rolling hills",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Rolling hills",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    134
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 134,
+     "words": "landscape that seemed strangely familiar despite being utterly alien",
+     "ref": "blood_and_legacy/the_hier#w782",
+     "place": "Rolling hills",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "Rolling hills stretched to the horizon",
+     "ref": "blood_and_legacy/the_hier#w17404",
+     "place": "Rolling hills",
+     "verdict": "yes"
+    },
+    {
+     "line": 134,
+     "words": "covered with vegetation that spoke of a world where life had been allowed to flourish without the careful cultivation that characterized lunar agriculture",
+     "ref": "blood_and_legacy/the_hier#w3180",
+     "place": "Rolling hills",
+     "verdict": "yes"
+    },
+    {
+     "line": 134,
+     "words": "The sky was blue instead of the star-scattered black they were accustomed to",
+     "ref": "blood_and_legacy/the_hier#w10occ50",
+     "place": "Rolling hills",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "the light that illuminated everything came from a single golden star rather than the reflected radiance of earthlight",
+     "ref": "blood_and_legacy/the_hier#w20occ310",
+     "place": "Rolling hills",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "a landscape that seemed strangely familiar despite being utterly alien",
+     "occ": [
+      "w27occ55",
+      "w782",
+      "w60occ140",
+      "w780occ13",
+      "w2659",
+      "w2932occ2",
+      "w2100occ2",
+      "w80occ5",
+      "w6036occ2",
+      "w3010"
+     ],
+     "ref": "blood_and_legacy/the_hier#w27occ55",
+     "in_pass2": true
+    },
+    {
+     "line": 134,
+     "kind": "appearance",
+     "words": "Rolling hills stretched to the horizon, covered with vegetation that spoke of a world where life had been allowed to flourish without the careful cultivation that characterized lunar agriculture",
+     "occ": [
+      "w17404",
+      "w11247",
+      "w1020occ4",
+      "w71occ112",
+      "w20occ307",
+      "w1613",
+      "p26occ152",
+      "w3180",
+      "w88occ44",
+      "w433",
+      "w60occ141",
+      "w2216occ9",
+      "w38occ173",
+      "w27occ56",
+      "w510occ8",
+      "w29occ3",
+      "w452occ8",
+      "w98occ65",
+      "w244occ25",
+      "w280occ4",
+      "w71occ113",
+      "w17405",
+      "w356",
+      "w20occ308",
+      "w1580occ2",
+      "w17185",
+      "w60occ142",
+      "w2258",
+      "w16105occ22",
+      "w17406"
+     ],
+     "ref": "blood_and_legacy/the_hier#w17404",
+     "in_pass2": true
+    },
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "The sky was blue instead of the star-scattered black they were accustomed to",
+     "occ": [
+      "w10occ50",
+      "w445",
+      "w69occ42",
+      "w449occ4",
+      "w4357occ2",
+      "w38occ174",
+      "w20occ309",
+      "w3013occ2",
+      "p189occ14",
+      "w783occ2",
+      "w2923",
+      "w139occ25",
+      "w365occ26",
+      "w7644",
+      "w71occ114"
+     ],
+     "ref": "blood_and_legacy/the_hier#w10occ50",
+     "in_pass2": true
+    },
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "the light that illuminated everything came from a single golden star rather than the reflected radiance of earthlight",
+     "occ": [
+      "w20occ310",
+      "w1136occ12",
+      "w60occ143",
+      "w9927",
+      "w649occ4",
+      "w849",
+      "w63occ22",
+      "w27occ57",
+      "w1201",
+      "w3008occ2",
+      "w3013occ3",
+      "w252",
+      "w253occ5",
+      "w20occ311",
+      "w1653occ2",
+      "w1728occ2",
+      "w38occ175",
+      "w17407"
+     ],
+     "ref": "blood_and_legacy/the_hier#w20occ310",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 799,
+    "generated_tokens": 133,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\n134 | surroundings | a landscape that seemed strangely familiar despite being utterly alien\n134 | appearance | Rolling hills stretched to the horizon, covered with vegetation that spoke of a world where life had been allowed to flourish without the careful cultivation that characterized lunar agriculture\n134 | surroundings | The sky was blue instead of the star-scattered black they were accustomed to\n134 | surroundings | the light that illuminated everything came from a single golden star rather than the reflected radiance of earthlight"
+  },
+  {
+   "key": "horizon",
+   "variants": [
+    {
+     "surface": "the horizon",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ307"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w1613",
+     "occs": [
+      "w1613"
+     ],
+     "line": 134,
+     "text": "horizon",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1613occ2",
+     "occs": [
+      "w1613occ2"
+     ],
+     "line": 142,
+     "text": "horizon",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     134,
+     134
+    ],
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the horizon",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    134,
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 134,
+     "words": "Rolling hills",
+     "ref": "blood_and_legacy/the_hier#w17404",
+     "place": "the horizon",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "vegetation that spoke of a world where life had been allowed to flourish without the careful cultivation that characterized lunar agriculture",
+     "ref": "blood_and_legacy/the_hier#w433",
+     "place": "the horizon",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "Smoke rose from the horizon",
+     "ref": "blood_and_legacy/the_hier#w11687",
+     "place": "the horizon",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "Rolling hills stretched to the horizon, covered with vegetation that spoke of a world where life had been allowed to flourish without the careful cultivation that characterized lunar agriculture",
+     "occ": [
+      "w17404",
+      "w11247",
+      "w1020occ4",
+      "w71occ112",
+      "w20occ307",
+      "w1613",
+      "p26occ152",
+      "w3180",
+      "w88occ44",
+      "w433",
+      "w60occ141",
+      "w2216occ9",
+      "w38occ173",
+      "w27occ56",
+      "w510occ8",
+      "w29occ3",
+      "w452occ8",
+      "w98occ65",
+      "w244occ25",
+      "w280occ4",
+      "w71occ113",
+      "w17405",
+      "w356",
+      "w20occ308",
+      "w1580occ2",
+      "w17185",
+      "w60occ142",
+      "w2258",
+      "w16105occ22",
+      "w17406"
+     ],
+     "ref": "blood_and_legacy/the_hier#w17404",
+     "in_pass2": true
+    },
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "Smoke rose from the horizon, and the magical resonances in the air spoke of powers awakening in response to desperate need",
+     "occ": [
+      "w11687",
+      "w422",
+      "w63occ26",
+      "w20occ321",
+      "w1613occ2",
+      "p26occ160",
+      "w24occ89",
+      "w20occ322",
+      "w374occ12",
+      "w1044occ2",
+      "w19occ55",
+      "w20occ323",
+      "w1245occ3",
+      "w2216occ10",
+      "w38occ181",
+      "w6164occ4",
+      "w6039occ3",
+      "w19occ56",
+      "w581occ2",
+      "w71occ121",
+      "w2402occ2",
+      "w537occ5"
+     ],
+     "ref": "blood_and_legacy/the_hier#w11687",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 834,
+    "generated_tokens": 92,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | yes\n134 | surroundings | Rolling hills stretched to the horizon, covered with vegetation that spoke of a world where life had been allowed to flourish without the careful cultivation that characterized lunar agriculture\n142 | surroundings | Smoke rose from the horizon, and the magical resonances in the air spoke of powers awakening in response to desperate need"
+  },
+  {
+   "key": "sky",
+   "variants": [
+    {
+     "surface": "The sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w10occ50"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w445",
+     "occs": [
+      "w445"
+     ],
+     "line": 134,
+     "text": "sky",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The sky",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    134
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 134,
+     "words": "The sky was blue instead of the star-scattered black they were accustomed to",
+     "ref": "blood_and_legacy/the_hier#w10occ50",
+     "place": "The sky",
+     "verdict": "yes"
+    },
+    {
+     "line": 134,
+     "words": "the light that illuminated everything came from a single golden star rather than the reflected radiance of earthlight",
+     "ref": "blood_and_legacy/the_hier#w20occ310",
+     "place": "The sky",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 733,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | The sky was blue instead of the star-scattered black they were accustomed to\nf1 | yes\nf2 | no"
+  },
+  {
+   "key": "single golden star",
+   "variants": [
+    {
+     "surface": "a single golden star",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w27occ57"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w1201",
+     "occs": [
+      "w1201",
+      "w3008occ2",
+      "w3013occ3"
+     ],
+     "line": 134,
+     "text": "single golden star",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crater",
+   "variants": [
+    {
+     "surface": "the crater",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ318"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w1256",
+     "occs": [
+      "w1256"
+     ],
+     "line": 130,
+     "text": "crater",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1256occ2",
+     "occs": [
+      "w1256occ2"
+     ],
+     "line": 142,
+     "text": "crater",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     130,
+     130
+    ],
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the crater",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    130,
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 142,
+     "words": "crater",
+     "ref": "blood_and_legacy/the_hier#w1256occ2",
+     "place": "the crater",
+     "verdict": "yes"
+    },
+    {
+     "line": 142,
+     "words": "marked their arrival",
+     "ref": "blood_and_legacy/the_hier#w2125occ3",
+     "place": "the crater",
+     "verdict": "yes"
+    },
+    {
+     "line": 142,
+     "words": "distant sounds of conflict carried on the wind",
+     "ref": "blood_and_legacy/the_hier#w1707occ5",
+     "place": "the crater",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "Smoke rose from the horizon",
+     "ref": "blood_and_legacy/the_hier#w11687",
+     "place": "the crater",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "magical resonances in the air",
+     "ref": "blood_and_legacy/the_hier#w374occ12",
+     "place": "the crater",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 130,
+     "kind": "function",
+     "words": "create a crater",
+     "occ": [
+      "w708",
+      "w27occ54",
+      "w1256"
+     ],
+     "ref": "blood_and_legacy/the_hier#w708",
+     "in_pass2": false
+    },
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "Smoke rose from the horizon",
+     "occ": [
+      "w11687",
+      "w422",
+      "w63occ26",
+      "w20occ321",
+      "w1613occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w11687",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 801,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n130 | function | create a crater\n142 | surroundings | Smoke rose from the horizon"
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "the air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ323"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 28,
+     "text": "air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1245occ2",
+     "occs": [
+      "w1245occ2"
+     ],
+     "line": 106,
+     "text": "air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w1245occ3",
+     "occs": [
+      "w1245occ3"
+     ],
+     "line": 142,
+     "text": "air",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "unfamiliar landscape",
+   "variants": [
+    {
+     "surface": "the unfamiliar landscape",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ335"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w1326",
+     "occs": [
+      "w1326",
+      "w782occ2"
+     ],
+     "line": 152,
+     "text": "unfamiliar landscape",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the unfamiliar landscape",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 152,
+     "words": "unfamiliar landscape",
+     "ref": "blood_and_legacy/the_hier#w1326",
+     "place": "the unfamiliar landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 152,
+     "words": "alien world",
+     "ref": "blood_and_legacy/the_hier#w3010occ2",
+     "place": "the unfamiliar landscape",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "unfamiliar landscape",
+     "occ": [
+      "w1326",
+      "w782occ2"
+     ],
+     "ref": "blood_and_legacy/the_hier#w1326",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 734,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n152 | surroundings | unfamiliar landscape"
+  },
+  {
+   "key": "universe",
+   "variants": [
+    {
+     "surface": "the universe",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ343"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w3472",
+     "occs": [
+      "w3472"
+     ],
+     "line": 46,
+     "text": "universe",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w3472occ2",
+     "occs": [
+      "w3472occ2"
+     ],
+     "line": 80,
+     "text": "universe",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w3472occ3",
+     "occs": [
+      "w3472occ3"
+     ],
+     "line": 110,
+     "text": "universe",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w3472occ4",
+     "occs": [
+      "w3472occ4"
+     ],
+     "line": 152,
+     "text": "universe",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     110,
+     110
+    ],
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the universe",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    80,
+    110,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 152,
+     "words": "the depths of grief and loss",
+     "ref": "blood_and_legacy/the_hier#w20occ341",
+     "place": "the universe",
+     "verdict": "no"
+    },
+    {
+     "line": 152,
+     "words": "the unfamiliar landscape",
+     "ref": "blood_and_legacy/the_hier#w20occ335",
+     "place": "the universe",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 1117,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\nf1 | no\nf2 | no"
+  },
+  {
+   "key": "cosmos",
+   "variants": [
+    {
+     "surface": "the cosmos",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w20occ374"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w6808",
+     "occs": [
+      "w6808"
+     ],
+     "line": 24,
+     "text": "cosmos",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w6808occ2",
+     "occs": [
+      "w6808occ2"
+     ],
+     "line": 34,
+     "text": "cosmos",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w6808occ3",
+     "occs": [
+      "w6808occ3"
+     ],
+     "line": 118,
+     "text": "cosmos",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w6808occ4",
+     "occs": [
+      "w6808occ4"
+     ],
+     "line": 170,
+     "text": "cosmos",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cosmos",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    34,
+    118,
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 170,
+     "words": "the cosmos itself waited to see what would emerge",
+     "ref": "blood_and_legacy/the_hier#w20occ374",
+     "place": "the cosmos",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 170,
+     "kind": "function",
+     "words": "waited to see what would emerge",
+     "occ": [
+      "w1920",
+      "w71occ143",
+      "w1118occ3",
+      "w205occ17",
+      "w704occ32",
+      "w1903"
+     ],
+     "ref": "blood_and_legacy/the_hier#w1920",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 1068,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | place\nf1 | yes\n170 | function | waited to see what would emerge"
+  },
+  {
+   "key": "future",
+   "variants": [
+    {
+     "surface": "The future",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w10occ65"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w2638",
+     "occs": [
+      "w2638"
+     ],
+     "line": 14,
+     "text": "future",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2638occ2",
+     "occs": [
+      "w2638occ2"
+     ],
+     "line": 104,
+     "text": "future",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2638occ3",
+     "occs": [
+      "w2638occ3"
+     ],
+     "line": 170,
+     "text": "future",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2638occ4",
+     "occs": [
+      "w2638occ4"
+     ],
+     "line": 172,
+     "text": "future",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_hier#w2638occ5",
+     "occs": [
+      "w2638occ5"
+     ],
+     "line": 176,
+     "text": "future",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     170,
+     170
+    ],
+    [
+     172,
+     172
+    ],
+    [
+     176,
+     176
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth's landscape",
+   "variants": [
+    {
+     "surface": "Earth's landscape",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_hier#w116occ22"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w116occ22",
+     "occs": [
+      "w116occ22",
+      "p117occ34",
+      "w782occ3"
+     ],
+     "line": 172,
+     "text": "Earth's landscape",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     172,
+     172
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth's landscape",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    172
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 172,
+     "words": "smoke of burning villages",
+     "ref": "blood_and_legacy/the_hier#w7928",
+     "place": "Earth's landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 172,
+     "words": "sounds of impossible conflicts",
+     "ref": "blood_and_legacy/the_hier#w1704occ3",
+     "place": "Earth's landscape",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 172,
+     "kind": "surroundings",
+     "words": "smoke of burning villages and the sounds of impossible conflicts",
+     "occ": [
+      "w7928",
+      "w38occ220",
+      "w4858",
+      "w17413",
+      "w24occ106",
+      "w20occ383",
+      "w1704occ3",
+      "w38occ221",
+      "w802",
+      "w2637"
+     ],
+     "ref": "blood_and_legacy/the_hier#w7928",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 715,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n172 | surroundings | smoke of burning villages and the sounds of impossible conflicts"
+  },
+  {
+   "key": "villages",
+   "variants": [
+    {
+     "surface": "villages",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_hier#w17413"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_hier#w17413",
+     "occs": [
+      "w17413"
+     ],
+     "line": 172,
+     "text": "villages",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     172,
+     172
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "villages",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    172
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 698,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | burning villages"
+  }
+ ],
+ "counts": {
+  "subjects": 53,
+  "read": 40,
+  "occurrences": 182,
+  "pass1_model": 82,
+  "pass1_text match": 60,
+  "pass1_missing": 40,
+  "usage": {
+   "place": 102,
+   "figurative": 21,
+   "adjective": 0,
+   "other": 19,
+   "unclear": 0,
+   "null": 40
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 96,
+   "no": 95,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 29,
+   "surroundings": 66,
+   "spatial": 5,
+   "former_state": 3,
+   "function": 25,
+   "guardian": 2,
+   "inhabitant": 1,
+   "rule": 3,
+   "alias": 3
+  },
+  "missed_descriptions": 24,
+  "unverified": 26,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 104.6
+ },
+ "seconds_this_run": 104.8
+}

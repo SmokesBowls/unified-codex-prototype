@@ -1,0 +1,5634 @@
+{
+ "chapter": "the_nameless_one/dragonmail",
+ "chapter_number": "026",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "a1dfcfc85f38",
+  "descriptions_sha": "e2f8dc81aaa0"
+ },
+ "source": {
+  "path": "book_05_the_nameless_one/026_dragonmail.md",
+  "sha256": "f80d6745ea90034d3eedeff77df6a4f1cf345ee996156ee658807b9eed6e95a0"
+ },
+ "subjects": [
+  {
+   "key": "compound tunnels",
+   "variants": [
+    {
+     "surface": "Compound Tunnels",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w8009"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8009",
+     "occs": [
+      "w8009",
+      "w7038"
+     ],
+     "line": 9,
+     "text": "Compound Tunnels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Compound Tunnels",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 751,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Compound Tunnels / Subterranean Caverns"
+  },
+  {
+   "key": "subterranean caverns",
+   "variants": [
+    {
+     "surface": "Subterranean Caverns",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w4155"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w4155",
+     "occs": [
+      "w4155",
+      "w4157"
+     ],
+     "line": 9,
+     "text": "Subterranean Caverns",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Subterranean Caverns",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 753,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Compound Tunnels / Subterranean Caverns"
+  },
+  {
+   "key": "normal reality",
+   "variants": [
+    {
+     "surface": "normal reality",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w5638occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w5638",
+     "occs": [
+      "w5638",
+      "w62"
+     ],
+     "line": 12,
+     "text": "normal reality",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w5638occ3",
+     "occs": [
+      "w5638occ3",
+      "w62occ2"
+     ],
+     "line": 87,
+     "text": "normal reality",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ],
+    [
+     87,
+     87
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "normal reality",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    87
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 87,
+     "words": "adjacent to normal reality",
+     "ref": "the_nameless_one/dragonmail#w3254occ2",
+     "place": "normal reality",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 87,
+     "kind": "surroundings",
+     "words": "adjacent to normal reality",
+     "occ": [
+      "w3254occ2",
+      "w71occ35",
+      "w5638occ3",
+      "w62occ2"
+     ],
+     "ref": "the_nameless_one/dragonmail#w3254occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 831,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | yes\n87 | surroundings | adjacent to normal reality"
+  },
+  {
+   "key": "compound",
+   "variants": [
+    {
+     "surface": "compound",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w6541occ2"
+    },
+    {
+     "surface": "the compound",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w20occ123"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8009",
+     "occs": [
+      "w8009"
+     ],
+     "line": 9,
+     "text": "Compound",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w6541",
+     "occs": [
+      "w6541"
+     ],
+     "line": 23,
+     "text": "compound",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w6541occ2",
+     "occs": [
+      "w6541occ2"
+     ],
+     "line": 41,
+     "text": "compound",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w6541occ3",
+     "occs": [
+      "w6541occ3"
+     ],
+     "line": 47,
+     "text": "compound",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w6541occ4",
+     "occs": [
+      "w6541occ4"
+     ],
+     "line": 77,
+     "text": "compound",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w6541occ5",
+     "occs": [
+      "w6541occ5"
+     ],
+     "line": 342,
+     "text": "compound",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w6541occ6",
+     "occs": [
+      "w6541occ6"
+     ],
+     "line": 390,
+     "text": "compound",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w6541occ7",
+     "occs": [
+      "w6541occ7"
+     ],
+     "line": 400,
+     "text": "compound",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ],
+    [
+     23,
+     23
+    ],
+    [
+     41,
+     41
+    ],
+    [
+     47,
+     47
+    ],
+    [
+     77,
+     77
+    ],
+    [
+     342,
+     342
+    ],
+    [
+     390,
+     390
+    ],
+    [
+     400,
+     400
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "compound",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "the compound",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    23,
+    41,
+    43,
+    47,
+    77,
+    342,
+    390,
+    400
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 41,
+     "words": "compound",
+     "ref": "the_nameless_one/dragonmail#w6541occ2",
+     "place": "compound",
+     "verdict": "yes"
+    },
+    {
+     "line": 41,
+     "words": "deeper sections",
+     "ref": "the_nameless_one/dragonmail#w847",
+     "place": "compound",
+     "verdict": "yes"
+    },
+    {
+     "line": 41,
+     "words": "sealed by Anunnaki authority",
+     "ref": "the_nameless_one/dragonmail#w5138",
+     "place": "compound",
+     "verdict": "yes"
+    },
+    {
+     "line": 43,
+     "words": "empty passages",
+     "ref": "the_nameless_one/dragonmail#w6677",
+     "place": "compound",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 9,
+     "kind": "surroundings",
+     "words": "Compound Tunnels / Subterranean Caverns",
+     "occ": [
+      "w8009",
+      "w7038",
+      "p4439",
+      "w4155",
+      "w4157"
+     ],
+     "ref": "the_nameless_one/dragonmail#w8009",
+     "in_pass2": false
+    },
+    {
+     "line": 23,
+     "kind": "former_state",
+     "words": "prison",
+     "occ": [
+      "w3307"
+     ],
+     "ref": "the_nameless_one/dragonmail#w3307",
+     "in_pass2": false
+    },
+    {
+     "line": 41,
+     "kind": "surroundings",
+     "words": "deeper sections",
+     "occ": [
+      "w847",
+      "w7583"
+     ],
+     "ref": "the_nameless_one/dragonmail#w847",
+     "in_pass2": true
+    },
+    {
+     "line": 41,
+     "kind": "former_state",
+     "words": "off-limits",
+     "occ": [
+      "w4222",
+      "p189occ8",
+      "w5217"
+     ],
+     "ref": "the_nameless_one/dragonmail#w4222",
+     "in_pass2": false
+    },
+    {
+     "line": 41,
+     "kind": "guardian",
+     "words": "Anunnaki authority",
+     "occ": [
+      "w2976",
+      "w1523"
+     ],
+     "ref": "the_nameless_one/dragonmail#w2976",
+     "in_pass2": true
+    },
+    {
+     "line": 47,
+     "kind": "surroundings",
+     "words": "geological layers",
+     "occ": [
+      "w475",
+      "w1029"
+     ],
+     "ref": "the_nameless_one/dragonmail#w475",
+     "in_pass2": false
+    },
+    {
+     "line": 47,
+     "kind": "former_state",
+     "words": "compound's construction",
+     "occ": [
+      "w6541occ3",
+      "p117occ7",
+      "w2668occ2"
+     ],
+     "ref": "the_nameless_one/dragonmail#w6541occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 47,
+     "kind": "surroundings",
+     "words": "formations older than human civilization",
+     "occ": [
+      "w1389",
+      "w4204",
+      "w253occ3",
+      "w5447",
+      "w709"
+     ],
+     "ref": "the_nameless_one/dragonmail#w1389",
+     "in_pass2": false
+    },
+    {
+     "line": 47,
+     "kind": "surroundings",
+     "words": "rock that predated the Anunnaki's arrival entirely",
+     "occ": [
+      "w632",
+      "w60occ21",
+      "w2996",
+      "w20occ17",
+      "w2976occ2",
+      "p117occ8",
+      "w1369",
+      "w525"
+     ],
+     "ref": "the_nameless_one/dragonmail#w632",
+     "in_pass2": false
+    },
+    {
+     "line": 47,
+     "kind": "surroundings",
+     "words": "mineral scents",
+     "occ": [
+      "w436",
+      "w3309"
+     ],
+     "ref": "the_nameless_one/dragonmail#w436",
+     "in_pass2": false
+    },
+    {
+     "line": 77,
+     "kind": "appearance",
+     "words": "living stone",
+     "occ": [
+      "w470",
+      "w340occ4"
+     ],
+     "ref": "the_nameless_one/dragonmail#w470",
+     "in_pass2": false
+    },
+    {
+     "line": 77,
+     "kind": "surroundings",
+     "words": "Bioluminescent growths",
+     "occ": [
+      "w7375",
+      "w2846"
+     ],
+     "ref": "the_nameless_one/dragonmail#w7375",
+     "in_pass2": false
+    },
+    {
+     "line": 77,
+     "kind": "surroundings",
+     "words": "night sky",
+     "occ": [
+      "w1683",
+      "w445"
+     ],
+     "ref": "the_nameless_one/dragonmail#w1683",
+     "in_pass2": false
+    },
+    {
+     "line": 342,
+     "kind": "spatial",
+     "words": "east of your compound",
+     "occ": [
+      "w8963",
+      "w38occ52",
+      "w3890occ9",
+      "w6541occ5"
+     ],
+     "ref": "the_nameless_one/dragonmail#w8963",
+     "in_pass2": false
+    },
+    {
+     "line": 390,
+     "kind": "surroundings",
+     "words": "compound",
+     "occ": [
+      "w6541occ6"
+     ],
+     "ref": "the_nameless_one/dragonmail#w6541occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 400,
+     "kind": "spatial",
+     "words": "East of your compound",
+     "occ": [
+      "w9003",
+      "w38occ58",
+      "w3890occ16",
+      "w6541occ7"
+     ],
+     "ref": "the_nameless_one/dragonmail#w9003",
+     "in_pass2": false
+    },
+    {
+     "line": 400,
+     "kind": "surroundings",
+     "words": "Ancient ruins",
+     "occ": [
+      "w3709",
+      "w1110occ3"
+     ],
+     "ref": "the_nameless_one/dragonmail#w3709",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.5,
+    "truncated": false,
+    "prompt_tokens": 1487,
+    "generated_tokens": 234,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n9 | surroundings | Compound Tunnels / Subterranean Caverns\n23 | former_state | prison\n41 | surroundings | deeper sections\n41 | former_state | off-limits\n41 | guardian | Anunnaki authority\n47 | surroundings | geological layers\n47 | former_state | compound's construction\n47 | surroundings | formations older than human civilization\n47 | surroundings | rock that predated the Anunnaki's arrival entirely\n47 | surroundings | mineral scents\n77 | appearance | living stone\n77 | surroundings | Bioluminescent growths\n77 | surroundings | night sky\n342 | spatial | east of your compound\n390 | surroundings | compound\n400 | spatial | east of your compound\n400 | surroundings | Ancient ruins"
+  },
+  {
+   "key": "dormitories",
+   "variants": [
+    {
+     "surface": "dormitories",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w8491"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8491",
+     "occs": [
+      "w8491"
+     ],
+     "line": 25,
+     "text": "dormitories",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     25,
+     25
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "dormitories",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    25
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 25,
+     "words": "The dormitories were rebuilt as individual dwellings",
+     "ref": "the_nameless_one/dragonmail#w10occ7",
+     "place": "dormitories",
+     "verdict": "yes"
+    },
+    {
+     "line": 25,
+     "words": "Gardens were planted in spaces that had known only stone and despair",
+     "ref": "the_nameless_one/dragonmail#w2035",
+     "place": "dormitories",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 25,
+     "kind": "former_state",
+     "words": "were rebuilt as individual dwellings",
+     "occ": [
+      "w365",
+      "w2415",
+      "w52occ2",
+      "w1336",
+      "w2633"
+     ],
+     "ref": "the_nameless_one/dragonmail#w365",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 657,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n25 | former_state | were rebuilt as individual dwellings"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w340occ2"
+    },
+    {
+     "surface": "Stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w2395"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 25,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w2395",
+     "occs": [
+      "w2395"
+     ],
+     "line": 47,
+     "text": "Stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 51,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 69,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 77,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 211,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     25,
+     25
+    ],
+    [
+     47,
+     47
+    ],
+    [
+     49,
+     53
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     77,
+     77
+    ],
+    [
+     211,
+     211
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "passages",
+   "variants": [
+    {
+     "surface": "passages",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w2737occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w2737",
+     "occs": [
+      "w2737"
+     ],
+     "line": 43,
+     "text": "passages",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w2737occ2",
+     "occs": [
+      "w2737occ2"
+     ],
+     "line": 69,
+     "text": "passages",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     43,
+     43
+    ],
+    [
+     69,
+     69
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "passages",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    43,
+    69
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 69,
+     "words": "narrowed",
+     "ref": "the_nameless_one/dragonmail#w7788",
+     "place": "passages",
+     "verdict": "no"
+    },
+    {
+     "line": 69,
+     "words": "stone",
+     "ref": "the_nameless_one/dragonmail#w340occ3",
+     "place": "passages",
+     "verdict": "no"
+    },
+    {
+     "line": 69,
+     "words": "through passages",
+     "ref": "the_nameless_one/dragonmail#w35occ8",
+     "place": "passages",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 43,
+     "kind": "surroundings",
+     "words": "empty passages waiting to reveal whatever secrets they'd hidden",
+     "occ": [
+      "w6677",
+      "w2737",
+      "w1067",
+      "w71occ19",
+      "w2886",
+      "w1836",
+      "w4027",
+      "w139occ4",
+      "p1772occ3",
+      "w2715"
+     ],
+     "ref": "the_nameless_one/dragonmail#w6677",
+     "in_pass2": false
+    },
+    {
+     "line": 69,
+     "kind": "surroundings",
+     "words": "passages that narrowed until he moved sideways, until stone pressed against his chest and back simultaneously",
+     "occ": [
+      "w2737occ2",
+      "w60occ28",
+      "w7788",
+      "w1098",
+      "w161occ5",
+      "w457",
+      "w8644",
+      "p26occ34",
+      "w1098occ2",
+      "w340occ3",
+      "w952",
+      "w197",
+      "w136occ4",
+      "w1927",
+      "w24occ15",
+      "w276",
+      "w251"
+     ],
+     "ref": "the_nameless_one/dragonmail#w2737occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 702,
+    "generated_tokens": 64,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | yes\n43 | surroundings | empty passages waiting to reveal whatever secrets they'd hidden\n69 | surroundings | passages that narrowed until he moved sideways, until stone pressed against his chest and back simultaneously"
+  },
+  {
+   "key": "crystalline chamber",
+   "variants": [
+    {
+     "surface": "crystalline chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w36"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w36",
+     "occs": [
+      "w36",
+      "w2662"
+     ],
+     "line": 45,
+     "text": "crystalline chamber",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     45,
+     45
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "crystalline chamber",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    45,
+    47
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 45,
+     "words": "crystalline chamber's visions",
+     "ref": "the_nameless_one/dragonmail#w36",
+     "place": "crystalline chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 47,
+     "words": "geological layers",
+     "ref": "the_nameless_one/dragonmail#w475",
+     "place": "crystalline chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 47,
+     "words": "Stone",
+     "ref": "the_nameless_one/dragonmail#w2395",
+     "place": "crystalline chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 47,
+     "words": "formations",
+     "ref": "the_nameless_one/dragonmail#w1389",
+     "place": "crystalline chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 47,
+     "words": "rock",
+     "ref": "the_nameless_one/dragonmail#w632",
+     "place": "crystalline chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 45,
+     "kind": "former_state",
+     "words": "crystalline chamber's visions",
+     "occ": [
+      "w36",
+      "w2662",
+      "p117occ5",
+      "w8823"
+     ],
+     "ref": "the_nameless_one/dragonmail#w36",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 796,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n45 | former_state | crystalline chamber's visions"
+  },
+  {
+   "key": "geological layers",
+   "variants": [
+    {
+     "surface": "geological layers",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w475"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w475",
+     "occs": [
+      "w475",
+      "w1029"
+     ],
+     "line": 47,
+     "text": "geological layers",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     47,
+     47
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "geological layers",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    47
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 47,
+     "words": "levels",
+     "ref": "the_nameless_one/dragonmail#w4055",
+     "place": "geological layers",
+     "verdict": "no"
+    },
+    {
+     "line": 47,
+     "words": "Stone that dated from the compound's construction",
+     "ref": "the_nameless_one/dragonmail#w2395",
+     "place": "geological layers",
+     "verdict": "no"
+    },
+    {
+     "line": 47,
+     "words": "formations older than human civilization",
+     "ref": "the_nameless_one/dragonmail#w1389",
+     "place": "geological layers",
+     "verdict": "no"
+    },
+    {
+     "line": 47,
+     "words": "rock that predated the Anunnaki's arrival entirely",
+     "ref": "the_nameless_one/dragonmail#w632",
+     "place": "geological layers",
+     "verdict": "no"
+    },
+    {
+     "line": 47,
+     "words": "The air grew cooler",
+     "ref": "the_nameless_one/dragonmail#w10occ13",
+     "place": "geological layers",
+     "verdict": "no"
+    },
+    {
+     "line": 47,
+     "words": "mineral scents that spoke of water",
+     "ref": "the_nameless_one/dragonmail#w436",
+     "place": "geological layers",
+     "verdict": "no"
+    },
+    {
+     "line": 47,
+     "words": "time and patience measured in eons",
+     "ref": "the_nameless_one/dragonmail#w328occ3",
+     "place": "geological layers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 47,
+     "kind": "figurative",
+     "words": "geological layers like pages in history book",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 747,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n47 | figurative | geological layers like pages in history book"
+  },
+  {
+   "key": "rock",
+   "variants": [
+    {
+     "surface": "rock",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w632"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w632",
+     "occs": [
+      "w632"
+     ],
+     "line": 47,
+     "text": "rock",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     47,
+     47
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystalline formations",
+   "variants": [
+    {
+     "surface": "crystalline formations",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w36occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w36occ2",
+     "occs": [
+      "w36occ2",
+      "w1389occ2"
+     ],
+     "line": 59,
+     "text": "crystalline formations",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     59,
+     59
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w20occ26"
+    },
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w10occ51"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 45,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 59,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 73,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 79,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 211,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     45,
+     45
+    ],
+    [
+     59,
+     59
+    ],
+    [
+     71,
+     75
+    ],
+    [
+     77,
+     81
+    ],
+    [
+     211,
+     211
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 7
+    },
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    45,
+    59,
+    71,
+    73,
+    75,
+    77,
+    79,
+    81,
+    211
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 77,
+     "words": "Bioluminescent growths covered the walls like stars scattered across night sky",
+     "ref": "the_nameless_one/dragonmail#w7375",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 77,
+     "words": "providing light that was just sufficient to see but insufficient to banish mystery",
+     "ref": "the_nameless_one/dragonmail#w535",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 77,
+     "words": "carved from living stone",
+     "ref": "the_nameless_one/dragonmail#w443",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 77,
+     "words": "existed deep beneath the compound's foundations",
+     "ref": "the_nameless_one/dragonmail#w18occ2",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 79,
+     "words": "in the chamber's center",
+     "ref": "the_nameless_one/dragonmail#w19occ9",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "Not large. Perhaps twenty feet across. But deep",
+     "ref": "the_nameless_one/dragonmail#w1028occ3",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "darkness that suggested the water descended far beyond sight",
+     "ref": "the_nameless_one/dragonmail#w1694",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 211,
+     "words": "translucent",
+     "ref": "the_nameless_one/dragonmail#w1225",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 211,
+     "words": "layers of reality stacked like pages in book",
+     "ref": "the_nameless_one/dragonmail#w1029occ2",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 211,
+     "words": "stone walls",
+     "ref": "the_nameless_one/dragonmail#w340occ5",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 211,
+     "words": "bioluminescent growths",
+     "ref": "the_nameless_one/dragonmail#w1720occ2",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 211,
+     "words": "pond's water",
+     "ref": "the_nameless_one/dragonmail#w8804occ10",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 211,
+     "words": "around him",
+     "ref": "the_nameless_one/dragonmail#w267occ2",
+     "place": "The chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 45,
+     "kind": "figurative",
+     "words": "crystalline chamber's visions",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 59,
+     "kind": "place",
+     "words": "the chamber we built",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 73,
+     "kind": "place",
+     "words": "a chamber that stole breath and replaced it with wonder",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 79,
+     "kind": "place",
+     "words": "in the chamber's center—a pond",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 211,
+     "kind": "place",
+     "words": "The chamber around him had transformed",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.8,
+    "truncated": false,
+    "prompt_tokens": 1264,
+    "generated_tokens": 159,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | yes\nf11 | yes\nf12 | yes\nf13 | yes\n45 | figurative | crystalline chamber's visions\n59 | place | the chamber we built\n73 | place | a chamber that stole breath and replaced it with wonder\n79 | place | in the chamber's center—a pond\n211 | place | The chamber around him had transformed"
+  },
+  {
+   "key": "space",
+   "variants": [
+    {
+     "surface": "space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w190occ3"
+    },
+    {
+     "surface": "the space",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w20occ68"
+    }
+   ],
+   "types": [
+    "structure",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w190",
+     "occs": [
+      "w190"
+     ],
+     "line": 77,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ2",
+     "occs": [
+      "w190occ2"
+     ],
+     "line": 87,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ3",
+     "occs": [
+      "w190occ3"
+     ],
+     "line": 209,
+     "text": "space",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ4",
+     "occs": [
+      "w190occ4"
+     ],
+     "line": 217,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ5",
+     "occs": [
+      "w190occ5"
+     ],
+     "line": 221,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ6",
+     "occs": [
+      "w190occ6"
+     ],
+     "line": 221,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ7",
+     "occs": [
+      "w190occ7"
+     ],
+     "line": 227,
+     "text": "space",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ8",
+     "occs": [
+      "w190occ8"
+     ],
+     "line": 262,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ9",
+     "occs": [
+      "w190occ9"
+     ],
+     "line": 276,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ10",
+     "occs": [
+      "w190occ10"
+     ],
+     "line": 282,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ11",
+     "occs": [
+      "w190occ11"
+     ],
+     "line": 284,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ12",
+     "occs": [
+      "w190occ12"
+     ],
+     "line": 410,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w190occ13",
+     "occs": [
+      "w190occ13"
+     ],
+     "line": 426,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     77,
+     77
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     209,
+     209
+    ],
+    [
+     217,
+     217
+    ],
+    [
+     221,
+     221
+    ],
+    [
+     227,
+     227
+    ],
+    [
+     262,
+     262
+    ],
+    [
+     276,
+     276
+    ],
+    [
+     282,
+     282
+    ],
+    [
+     284,
+     284
+    ],
+    [
+     410,
+     410
+    ],
+    [
+     424,
+     428
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "space",
+     "status": "described",
+     "facts": 5
+    },
+    {
+     "surface": "the space",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    77,
+    87,
+    209,
+    211,
+    217,
+    221,
+    227,
+    229,
+    262,
+    276,
+    282,
+    284,
+    410,
+    424,
+    426,
+    428
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 209,
+     "words": "meaningless in space",
+     "ref": "the_nameless_one/dragonmail#w2374occ2",
+     "place": "space",
+     "verdict": "yes"
+    },
+    {
+     "line": 209,
+     "words": "physical laws were suggestions rather than requirements",
+     "ref": "the_nameless_one/dragonmail#w192occ14",
+     "place": "space",
+     "verdict": "no"
+    },
+    {
+     "line": 211,
+     "words": "stone walls",
+     "ref": "the_nameless_one/dragonmail#w340occ5",
+     "place": "space",
+     "verdict": "no"
+    },
+    {
+     "line": 211,
+     "words": "bioluminescent growths blazed with intensities",
+     "ref": "the_nameless_one/dragonmail#w1720occ2",
+     "place": "space",
+     "verdict": "no"
+    },
+    {
+     "line": 211,
+     "words": "pond's water",
+     "ref": "the_nameless_one/dragonmail#w8804occ10",
+     "place": "space",
+     "verdict": "no"
+    },
+    {
+     "line": 227,
+     "words": "deep and vast and carrying weight that made reality ripple",
+     "ref": "the_nameless_one/dragonmail#w494occ4",
+     "place": "the space",
+     "verdict": "yes"
+    },
+    {
+     "line": 227,
+     "words": "Where flesh cannot intrude. Where truth can be shared without physical limitations.",
+     "ref": "the_nameless_one/dragonmail#w2273",
+     "place": "the space",
+     "verdict": "yes"
+    },
+    {
+     "line": 229,
+     "words": "from the Library's depths",
+     "ref": "the_nameless_one/dragonmail#w63occ20",
+     "place": "the space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.4,
+    "truncated": false,
+    "prompt_tokens": 1912,
+    "generated_tokens": 109,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | yes\nf7 | yes\nf8 | no"
+  },
+  {
+   "key": "deep beneath the compound's foundations",
+   "variants": [
+    {
+     "surface": "deep beneath the compound's foundations",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w494occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w494occ2",
+     "occs": [
+      "w494occ2",
+      "w341",
+      "w20occ24",
+      "w6541occ4",
+      "p117occ11",
+      "w2611"
+     ],
+     "line": 77,
+     "text": "deep beneath the compound's foundations",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     77,
+     77
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "deep beneath the compound's foundations",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    77,
+    79
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 77,
+     "words": "vast—impossibly vast",
+     "ref": "the_nameless_one/dragonmail#w2181",
+     "place": "deep beneath the compound's foundations",
+     "verdict": "no"
+    },
+    {
+     "line": 77,
+     "words": "living stone",
+     "ref": "the_nameless_one/dragonmail#w470",
+     "place": "deep beneath the compound's foundations",
+     "verdict": "yes"
+    },
+    {
+     "line": 77,
+     "words": "Bioluminescent growths covered the walls like stars scattered across night sky",
+     "ref": "the_nameless_one/dragonmail#w7375",
+     "place": "deep beneath the compound's foundations",
+     "verdict": "yes"
+    },
+    {
+     "line": 77,
+     "words": "providing light that was just sufficient to see but insufficient to banish mystery",
+     "ref": "the_nameless_one/dragonmail#w535",
+     "place": "deep beneath the compound's foundations",
+     "verdict": "yes"
+    },
+    {
+     "line": 79,
+     "words": "a pond",
+     "ref": "the_nameless_one/dragonmail#w27occ3",
+     "place": "deep beneath the compound's foundations",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 77,
+     "kind": "surroundings",
+     "words": "deep beneath the compound's foundations",
+     "occ": [
+      "w494occ2",
+      "w341",
+      "w20occ24",
+      "w6541occ4",
+      "p117occ11",
+      "w2611"
+     ],
+     "ref": "the_nameless_one/dragonmail#w494occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 77,
+     "kind": "appearance",
+     "words": "carved from living stone",
+     "occ": [
+      "w443",
+      "w63occ7",
+      "w470",
+      "w340occ4"
+     ],
+     "ref": "the_nameless_one/dragonmail#w443",
+     "in_pass2": true
+    },
+    {
+     "line": 77,
+     "kind": "appearance",
+     "words": "Bioluminescent growths covered the walls like stars scattered across night sky",
+     "occ": [
+      "w7375",
+      "w2846",
+      "w3180",
+      "w20occ25",
+      "w1114",
+      "w32occ4",
+      "w1133",
+      "w783",
+      "w84",
+      "w1683",
+      "w445"
+     ],
+     "ref": "the_nameless_one/dragonmail#w7375",
+     "in_pass2": true
+    },
+    {
+     "line": 77,
+     "kind": "surroundings",
+     "words": "providing light that was just sufficient to see but insufficient to banish mystery",
+     "occ": [
+      "w535",
+      "w1136",
+      "w60occ32",
+      "w69occ3",
+      "w1079occ2",
+      "w2640",
+      "w71occ30",
+      "w1118",
+      "w55occ5",
+      "w3909",
+      "w71occ31",
+      "w8836",
+      "w5846"
+     ],
+     "ref": "the_nameless_one/dragonmail#w535",
+     "in_pass2": true
+    },
+    {
+     "line": 79,
+     "kind": "surroundings",
+     "words": "a pond",
+     "occ": [
+      "w27occ3",
+      "w8804occ3"
+     ],
+     "ref": "the_nameless_one/dragonmail#w27occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 746,
+    "generated_tokens": 101,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\n77 | surroundings | deep beneath the compound's foundations\n77 | appearance | carved from living stone\n77 | appearance | Bioluminescent growths covered the walls like stars scattered across night sky\n77 | surroundings | providing light that was just sufficient to see but insufficient to banish mystery\n79 | surroundings | a pond"
+  },
+  {
+   "key": "carved from living stone",
+   "variants": [
+    {
+     "surface": "carved from living stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w443"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w443",
+     "occs": [
+      "w443",
+      "w63occ7",
+      "w470",
+      "w340occ4"
+     ],
+     "line": 77,
+     "text": "carved from living stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     77,
+     77
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "bioluminescent growths",
+   "variants": [
+    {
+     "surface": "Bioluminescent growths",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w7375"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w7375",
+     "occs": [
+      "w7375",
+      "w2846"
+     ],
+     "line": 77,
+     "text": "Bioluminescent growths",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w1720occ2",
+     "occs": [
+      "w1720occ2",
+      "w2846occ2"
+     ],
+     "line": 211,
+     "text": "bioluminescent growths",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     77,
+     77
+    ],
+    [
+     211,
+     211
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "pond",
+   "variants": [
+    {
+     "surface": "a pond",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w27occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8804",
+     "occs": [
+      "w8804"
+     ],
+     "line": 12,
+     "text": "pond",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ2",
+     "occs": [
+      "w8804occ2"
+     ],
+     "line": 15,
+     "text": "pond",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ3",
+     "occs": [
+      "w8804occ3"
+     ],
+     "line": 79,
+     "text": "pond",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ4",
+     "occs": [
+      "w8804occ4"
+     ],
+     "line": 93,
+     "text": "pond",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ5",
+     "occs": [
+      "w8804occ5"
+     ],
+     "line": 95,
+     "text": "pond",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ6",
+     "occs": [
+      "w8804occ6"
+     ],
+     "line": 97,
+     "text": "pond",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8847",
+     "occs": [
+      "w8847"
+     ],
+     "line": 108,
+     "text": "Pond",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ7",
+     "occs": [
+      "w8804occ7"
+     ],
+     "line": 111,
+     "text": "pond",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ8",
+     "occs": [
+      "w8804occ8"
+     ],
+     "line": 156,
+     "text": "pond",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ9",
+     "occs": [
+      "w8804occ9"
+     ],
+     "line": 203,
+     "text": "pond",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ10",
+     "occs": [
+      "w8804occ10"
+     ],
+     "line": 211,
+     "text": "pond",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ],
+    [
+     77,
+     81
+    ],
+    [
+     93,
+     93
+    ],
+    [
+     95,
+     95
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     107,
+     114
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     203,
+     203
+    ],
+    [
+     211,
+     211
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a pond",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    77,
+    79,
+    81,
+    93,
+    95,
+    97,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    156,
+    203,
+    211
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 79,
+     "words": "in the chamber's center",
+     "ref": "the_nameless_one/dragonmail#w19occ9",
+     "place": "a pond",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "Not large",
+     "ref": "the_nameless_one/dragonmail#w1028occ3",
+     "place": "a pond",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "twenty feet across",
+     "ref": "the_nameless_one/dragonmail#w465",
+     "place": "a pond",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "deep",
+     "ref": "the_nameless_one/dragonmail#w494occ3",
+     "place": "a pond",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "darkness",
+     "ref": "the_nameless_one/dragonmail#w1694",
+     "place": "a pond",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "the water",
+     "ref": "the_nameless_one/dragonmail#w20occ29",
+     "place": "a pond",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "aquifers or underground rivers",
+     "ref": "the_nameless_one/dragonmail#w3176",
+     "place": "a pond",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 1761,
+    "generated_tokens": 92,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | no"
+  },
+  {
+   "key": "bottom",
+   "variants": [
+    {
+     "surface": "the bottom",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w20occ28"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8136",
+     "occs": [
+      "w8136"
+     ],
+     "line": 81,
+     "text": "bottom",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     81,
+     81
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the bottom",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    81,
+    83
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 81,
+     "words": "Not large. Perhaps twenty feet across.",
+     "ref": "the_nameless_one/dragonmail#w1028occ3",
+     "place": "the bottom",
+     "verdict": "no"
+    },
+    {
+     "line": 81,
+     "words": "bottom dropping away into darkness",
+     "ref": "the_nameless_one/dragonmail#w8136",
+     "place": "the bottom",
+     "verdict": "yes"
+    },
+    {
+     "line": 81,
+     "words": "connecting to aquifers or underground rivers or spaces",
+     "ref": "the_nameless_one/dragonmail#w5092",
+     "place": "the bottom",
+     "verdict": "no"
+    },
+    {
+     "line": 83,
+     "words": "Glass-smooth.",
+     "ref": "the_nameless_one/dragonmail#w8837",
+     "place": "the bottom",
+     "verdict": "no"
+    },
+    {
+     "line": 83,
+     "words": "Reflecting the bioluminescent lights with mirror precision",
+     "ref": "the_nameless_one/dragonmail#w8838",
+     "place": "the bottom",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 81,
+     "kind": "appearance",
+     "words": "Not large. Perhaps twenty feet across. But deep—the Nameless One could see the bottom dropping away into darkness",
+     "occ": [
+      "w1028occ3",
+      "w2123",
+      "p7occ79",
+      "w3300",
+      "w465",
+      "w342",
+      "w84occ2",
+      "p7occ80",
+      "w285occ4",
+      "w494occ3",
+      "p9occ16",
+      "w20occ27",
+      "w6821occ8",
+      "w621occ8",
+      "w78occ6",
+      "w1118occ2",
+      "w20occ28",
+      "w8136",
+      "w5703",
+      "w1264",
+      "w65",
+      "w1694"
+     ],
+     "ref": "the_nameless_one/dragonmail#w1028occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 81,
+     "kind": "surroundings",
+     "words": "connecting to aquifers or underground rivers or spaces that existed beyond conventional mapping",
+     "occ": [
+      "w5092",
+      "w71occ32",
+      "w3176",
+      "w386occ3",
+      "w2146",
+      "w442",
+      "w386occ4",
+      "w21occ2",
+      "w60occ34",
+      "w18occ3",
+      "w378occ4",
+      "w5174",
+      "w2773"
+     ],
+     "ref": "the_nameless_one/dragonmail#w5092",
+     "in_pass2": true
+    },
+    {
+     "line": 83,
+     "kind": "surroundings",
+     "words": "The surface was perfectly still despite the trickling sound that had led him here. Glass-smooth. Reflecting the bioluminescent lights with mirror precision that made it difficult to determine where water ended and reflection began.",
+     "occ": [
+      "w10occ25",
+      "w398",
+      "w69occ4",
+      "w1905",
+      "w428",
+      "w2100",
+      "w20occ30",
+      "w7274occ3",
+      "w567occ7",
+      "w60occ35",
+      "w98occ13",
+      "w529",
+      "w3149occ3",
+      "w675",
+      "p7occ82",
+      "w8837",
+      "p189occ13",
+      "w2732",
+      "p7occ83",
+      "w8838",
+      "w20occ31",
+      "w1720",
+      "w3781",
+      "w88occ11",
+      "w4582",
+      "w153",
+      "w60occ36",
+      "w393",
+      "w281occ10",
+      "w3403",
+      "w71occ33",
+      "w5985",
+      "w29occ2",
+      "w571occ7",
+      "w5375",
+      "w24occ18",
+      "w4908",
+      "w577occ3",
+      "p7occ84"
+     ],
+     "ref": "the_nameless_one/dragonmail#w10occ25",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 754,
+    "generated_tokens": 128,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n81 | appearance | Not large. Perhaps twenty feet across. But deep—the Nameless One could see the bottom dropping away into darkness\n81 | surroundings | connecting to aquifers or underground rivers or spaces that existed beyond conventional mapping\n83 | surroundings | The surface was perfectly still despite the trickling sound that had led him here. Glass-smooth. Reflecting the bioluminescent lights with mirror precision that made it difficult to determine where water ended and reflection began."
+  },
+  {
+   "key": "surface",
+   "variants": [
+    {
+     "surface": "The surface",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w10occ25"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w398",
+     "occs": [
+      "w398"
+     ],
+     "line": 83,
+     "text": "surface",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w5701",
+     "occs": [
+      "w5701"
+     ],
+     "line": 87,
+     "text": "Surface",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w398occ2",
+     "occs": [
+      "w398occ2"
+     ],
+     "line": 95,
+     "text": "surface",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w398occ3",
+     "occs": [
+      "w398occ3"
+     ],
+     "line": 97,
+     "text": "surface",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     83,
+     83
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     95,
+     95
+    ],
+    [
+     97,
+     97
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "pond's edge",
+   "variants": [
+    {
+     "surface": "the pond's edge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w20occ33"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ4",
+     "occs": [
+      "w8804occ4",
+      "p117occ15",
+      "w561"
+     ],
+     "line": 93,
+     "text": "pond's edge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ8",
+     "occs": [
+      "w8804occ8",
+      "p117occ22",
+      "w561occ3"
+     ],
+     "line": 156,
+     "text": "pond's edge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8804occ9",
+     "occs": [
+      "w8804occ9",
+      "p117occ30",
+      "w561occ4"
+     ],
+     "line": 203,
+     "text": "pond's edge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     93,
+     93
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     203,
+     203
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the pond's edge",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    93,
+    95,
+    156,
+    203
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 93,
+     "words": "danger and safety, threat and invitation, fear and desperate hope all tangled together until they became indistinguishable",
+     "ref": "the_nameless_one/dragonmail#w3479",
+     "place": "the pond's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "surface that felt like water but somehow... more. Denser. More aware.",
+     "ref": "the_nameless_one/dragonmail#w398occ2",
+     "place": "the pond's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "As though the pond itself possessed consciousness, possessed purpose, possessed patience that had waited through ages for this specific moment.",
+     "ref": "the_nameless_one/dragonmail#w764",
+     "place": "the pond's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 156,
+     "words": "feeling the weight of choice that transcended simple yes or no.",
+     "ref": "the_nameless_one/dragonmail#w1790",
+     "place": "the pond's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 203,
+     "words": "His body collapsed at the pond's edge, empty shell that continued breathing through autonomic function alone.",
+     "ref": "the_nameless_one/dragonmail#w3129occ3",
+     "place": "the pond's edge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "every sense screaming contradictory warnings—danger and safety, threat and invitation, fear and desperate hope all tangled together until they became indistinguishable",
+     "occ": [
+      "w1116occ2",
+      "w611occ2",
+      "w4663",
+      "w8842",
+      "w7716",
+      "p9occ17",
+      "w3479",
+      "w24occ20",
+      "w1065",
+      "p26occ43",
+      "w788",
+      "w24occ21",
+      "w2705occ2",
+      "p26occ44",
+      "w1397",
+      "w24occ22",
+      "w2402",
+      "w3297",
+      "w148",
+      "w8843",
+      "w1230occ3",
+      "w1098occ4",
+      "w139occ5",
+      "w329occ2",
+      "w2837"
+     ],
+     "ref": "the_nameless_one/dragonmail#w1116occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 95,
+     "kind": "surroundings",
+     "words": "surface that felt like water but somehow... more. Denser. More aware. As though the pond itself possessed consciousness, possessed purpose, possessed patience that had waited through ages for this specific moment",
+     "occ": [
+      "w398occ2",
+      "w60occ39",
+      "w1077occ4",
+      "w32occ5",
+      "w571occ10",
+      "w55occ6",
+      "w1595",
+      "p7occ103",
+      "p7occ104",
+      "p7occ105",
+      "w359occ3",
+      "p7occ106",
+      "w8845",
+      "p7occ107",
+      "w1167",
+      "w1827",
+      "p7occ108",
+      "w764",
+      "w247",
+      "w20occ35",
+      "w8804occ5",
+      "w271occ3",
+      "w2414",
+      "w30occ3",
+      "p26occ45",
+      "w2414occ2",
+      "w292occ2",
+      "p26occ46",
+      "w2414occ3",
+      "w474occ2",
+      "w60occ40",
+      "w98occ14",
+      "w1920",
+      "w35occ9",
+      "w5109",
+      "w324occ7",
+      "w530occ4",
+      "w1206",
+      "w573occ2"
+     ],
+     "ref": "the_nameless_one/dragonmail#w398occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 156,
+     "kind": "surroundings",
+     "words": "looking at beings composed of his planet's shattered past, feeling the weight of choice that transcended simple yes or no",
+     "occ": [
+      "w2281",
+      "w220occ6",
+      "w325occ2",
+      "w469occ2",
+      "w38occ25",
+      "w136occ14",
+      "w268",
+      "p117occ23",
+      "w307occ3",
+      "w2282",
+      "p26occ78",
+      "w1790",
+      "w20occ50",
+      "w343occ2",
+      "w38occ26",
+      "w294occ2",
+      "w60occ50",
+      "w1658occ5",
+      "w985occ2",
+      "w3901",
+      "w386occ6",
+      "w828occ6"
+     ],
+     "ref": "the_nameless_one/dragonmail#w2281",
+     "in_pass2": true
+    },
+    {
+     "line": 203,
+     "kind": "surroundings",
+     "words": "empty shell that continued breathing through autonomic function alone",
+     "occ": [
+      "w6677occ2",
+      "w4737",
+      "w60occ63",
+      "w659occ2",
+      "w587",
+      "w35occ17",
+      "w7613",
+      "w3276",
+      "w353occ2"
+     ],
+     "ref": "the_nameless_one/dragonmail#w6677occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.6,
+    "truncated": false,
+    "prompt_tokens": 944,
+    "generated_tokens": 164,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n93 | surroundings | every sense screaming contradictory warnings—danger and safety, threat and invitation, fear and desperate hope all tangled together until they became indistinguishable\n95 | surroundings | surface that felt like water but somehow... more. Denser. More aware. As though the pond itself possessed consciousness, possessed purpose, possessed patience that had waited through ages for this specific moment\n156 | surroundings | looking at beings composed of his planet's shattered past, feeling the weight of choice that transcended simple yes or no\n203 | surroundings | empty shell that continued breathing through autonomic function alone"
+  },
+  {
+   "key": "water's edge",
+   "variants": [
+    {
+     "surface": "the water's edge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w20occ34"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w571occ9",
+     "occs": [
+      "w571occ9",
+      "p117occ16",
+      "w561occ2"
+     ],
+     "line": 95,
+     "text": "water's edge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     95,
+     95
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the water's edge",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    95,
+    97
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 95,
+     "words": "surface that felt like water but somehow... more. Denser. More aware.",
+     "ref": "the_nameless_one/dragonmail#w398occ2",
+     "place": "the water's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "the water's edge",
+     "ref": "the_nameless_one/dragonmail#w20occ34",
+     "place": "the water's edge",
+     "verdict": "yes"
+    },
+    {
+     "line": 97,
+     "words": "The water rippled at his touch despite there being no physical disturbance to create ripples.",
+     "ref": "the_nameless_one/dragonmail#w10occ29",
+     "place": "the water's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 97,
+     "words": "Waves spread outward in perfect circles, growing larger, intensifying, until the entire pond's surface churned with motion that had no physical source.",
+     "ref": "the_nameless_one/dragonmail#w583",
+     "place": "the water's edge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 95,
+     "kind": "surroundings",
+     "words": "the water's edge",
+     "occ": [
+      "w20occ34",
+      "w571occ9",
+      "p117occ16",
+      "w561occ2"
+     ],
+     "ref": "the_nameless_one/dragonmail#w20occ34",
+     "in_pass2": true
+    },
+    {
+     "line": 97,
+     "kind": "surroundings",
+     "words": "the entire pond's surface",
+     "occ": [
+      "w20occ36",
+      "w381",
+      "w8804occ6",
+      "p117occ17",
+      "w398occ3"
+     ],
+     "ref": "the_nameless_one/dragonmail#w20occ36",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 784,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\n95 | surroundings | the water's edge\n97 | surroundings | the entire pond's surface"
+  },
+  {
+   "key": "subterranean cavern",
+   "variants": [
+    {
+     "surface": "Subterranean Cavern",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w4155occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w4155occ2",
+     "occs": [
+      "w4155occ2",
+      "w7191"
+     ],
+     "line": 108,
+     "text": "Subterranean Cavern",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     107,
+     114
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Subterranean Cavern",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 108,
+     "kind": "surroundings",
+     "words": "Subterranean Cavern / Portal Pond",
+     "occ": [
+      "w4155occ2",
+      "w7191",
+      "p4439occ2",
+      "w8846",
+      "w8847"
+     ],
+     "ref": "the_nameless_one/dragonmail#w4155occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 747,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n108 | surroundings | Subterranean Cavern / Portal Pond"
+  },
+  {
+   "key": "portal pond",
+   "variants": [
+    {
+     "surface": "Portal Pond",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w8846"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w2280occ2",
+     "occs": [
+      "w2280occ2",
+      "w8804occ2"
+     ],
+     "line": 15,
+     "text": "portal pond",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8846",
+     "occs": [
+      "w8846",
+      "w8847"
+     ],
+     "line": 108,
+     "text": "Portal Pond",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ],
+    [
+     107,
+     114
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Portal Pond",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 15,
+     "kind": "function",
+     "words": "subterranean portal pond",
+     "occ": [
+      "w5430occ2",
+      "w2280occ2",
+      "w8804occ2"
+     ],
+     "ref": "the_nameless_one/dragonmail#w5430occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 108,
+     "kind": "surroundings",
+     "words": "Subterranean Cavern",
+     "occ": [
+      "w4155occ2",
+      "w7191"
+     ],
+     "ref": "the_nameless_one/dragonmail#w4155occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 954,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n15 | function | subterranean portal pond\n108 | surroundings | Subterranean Cavern"
+  },
+  {
+   "key": "nephoretti",
+   "variants": [
+    {
+     "surface": "the Nephoretti",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w20occ54"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w688",
+     "occs": [
+      "w688"
+     ],
+     "line": 61,
+     "text": "Nephoretti",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ2",
+     "occs": [
+      "w688occ2"
+     ],
+     "line": 110,
+     "text": "Nephoretti",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ3",
+     "occs": [
+      "w688occ3"
+     ],
+     "line": 111,
+     "text": "Nephoretti",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ4",
+     "occs": [
+      "w688occ4"
+     ],
+     "line": 114,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ5",
+     "occs": [
+      "w688occ5"
+     ],
+     "line": 116,
+     "text": "Nephoretti",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ6",
+     "occs": [
+      "w688occ6"
+     ],
+     "line": 126,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ7",
+     "occs": [
+      "w688occ7"
+     ],
+     "line": 142,
+     "text": "Nephoretti",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ8",
+     "occs": [
+      "w688occ8"
+     ],
+     "line": 168,
+     "text": "Nephoretti",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ9",
+     "occs": [
+      "w688occ9"
+     ],
+     "line": 178,
+     "text": "Nephoretti",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ10",
+     "occs": [
+      "w688occ10"
+     ],
+     "line": 180,
+     "text": "Nephoretti",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ11",
+     "occs": [
+      "w688occ11"
+     ],
+     "line": 221,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ12",
+     "occs": [
+      "w688occ12"
+     ],
+     "line": 233,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ13",
+     "occs": [
+      "w688occ13"
+     ],
+     "line": 326,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ14",
+     "occs": [
+      "w688occ14"
+     ],
+     "line": 326,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ15",
+     "occs": [
+      "w688occ15"
+     ],
+     "line": 342,
+     "text": "Nephoretti",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w688occ16",
+     "occs": [
+      "w688occ16"
+     ],
+     "line": 400,
+     "text": "Nephoretti",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     59,
+     63
+    ],
+    [
+     107,
+     114
+    ],
+    [
+     116,
+     116
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     178,
+     178
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     221,
+     221
+    ],
+    [
+     233,
+     233
+    ],
+    [
+     326,
+     326
+    ],
+    [
+     342,
+     342
+    ],
+    [
+     400,
+     400
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mist",
+   "variants": [
+    {
+     "surface": "mist",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w1363"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w1363",
+     "occs": [
+      "w1363"
+     ],
+     "line": 116,
+     "text": "mist",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     116,
+     116
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "liquid light",
+   "variants": [
+    {
+     "surface": "liquid light",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w33"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w33",
+     "occs": [
+      "w33",
+      "w1136occ2"
+     ],
+     "line": 120,
+     "text": "liquid light",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     120,
+     120
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "child of earth",
+   "variants": [
+    {
+     "surface": "Child of Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w8854"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8854",
+     "occs": [
+      "w8854",
+      "w38occ19",
+      "w116"
+     ],
+     "line": 122,
+     "text": "Child of Earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Child of Earth",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    120,
+    122
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 120,
+     "words": "Flowing forms composed of liquid light that shifted through colors no physical spectrum could contain",
+     "ref": "the_nameless_one/dragonmail#w8852",
+     "place": "Child of Earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 120,
+     "kind": "appearance",
+     "words": "Flowing forms composed of liquid light that shifted through colors no physical spectrum could contain",
+     "occ": [
+      "w8852",
+      "w456",
+      "w469",
+      "w38occ17",
+      "w33",
+      "w1136occ2",
+      "w60occ44",
+      "w1572",
+      "w35occ11",
+      "w1382",
+      "w828occ4",
+      "w192occ7",
+      "w6786",
+      "w78occ9",
+      "w1656"
+     ],
+     "ref": "the_nameless_one/dragonmail#w8852",
+     "in_pass2": true
+    },
+    {
+     "line": 122,
+     "kind": "alias",
+     "words": "Child of Earth",
+     "occ": [
+      "w8854",
+      "w38occ19",
+      "w116"
+     ],
+     "ref": "the_nameless_one/dragonmail#w8854",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "inhabitant",
+     "words": "Survivor of those who killed us",
+     "occ": [
+      "w8857",
+      "w38occ20",
+      "w407occ2",
+      "w81",
+      "w3661",
+      "w361occ2"
+     ],
+     "ref": "the_nameless_one/dragonmail#w8857",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 122,
+     "kind": "former_state",
+     "words": "Species a memory of something lost when Tiamat shattered",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 699,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n120 | appearance | Flowing forms composed of liquid light that shifted through colors no physical spectrum could contain\n122 | alias | Child of Earth\n122 | former_state | Species a memory of something lost when Tiamat shattered\n122 | inhabitant | Survivor of those who killed us"
+  },
+  {
+   "key": "multiple realms",
+   "variants": [
+    {
+     "surface": "multiple realms",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w1860"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w1860",
+     "occs": [
+      "w1860",
+      "w284"
+     ],
+     "line": 128,
+     "text": "multiple realms",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w1860occ2",
+     "occs": [
+      "w1860occ2",
+      "w284occ4"
+     ],
+     "line": 221,
+     "text": "multiple realms",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     128,
+     128
+    ],
+    [
+     221,
+     221
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "multiple realms",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    128,
+    221
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 128,
+     "words": "adjacent to your perception",
+     "ref": "the_nameless_one/dragonmail#w3254occ3",
+     "place": "multiple realms",
+     "verdict": "yes"
+    },
+    {
+     "line": 221,
+     "words": "exists in multiple realms simultaneously",
+     "ref": "the_nameless_one/dragonmail#w1981occ3",
+     "place": "multiple realms",
+     "verdict": "yes"
+    },
+    {
+     "line": 221,
+     "words": "physical space",
+     "ref": "the_nameless_one/dragonmail#w192occ16",
+     "place": "multiple realms",
+     "verdict": "no"
+    },
+    {
+     "line": 221,
+     "words": "The space between spaces",
+     "ref": "the_nameless_one/dragonmail#w10occ58",
+     "place": "multiple realms",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 128,
+     "kind": "rule",
+     "words": "Bound to single realm when multiple realms exist adjacent to your perception",
+     "occ": [
+      "w8859",
+      "w71occ43",
+      "w1201",
+      "w5106occ2",
+      "w722occ3",
+      "w1860",
+      "w284",
+      "w660",
+      "w3254occ3",
+      "w71occ44",
+      "w3890occ2",
+      "w3112"
+     ],
+     "ref": "the_nameless_one/dragonmail#w8859",
+     "in_pass2": true
+    },
+    {
+     "line": 221,
+     "kind": "surroundings",
+     "words": "The space between spaces where consciousness can move unbound by flesh",
+     "occ": [
+      "w10occ58",
+      "w190occ6",
+      "w22occ4",
+      "w21occ8",
+      "w29occ4",
+      "w30occ9",
+      "w641occ2",
+      "w578occ3",
+      "w8906",
+      "w618occ9",
+      "w790occ5"
+     ],
+     "ref": "the_nameless_one/dragonmail#w10occ58",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 221,
+     "kind": "place",
+     "words": "The Library exists in multiple realms simultaneously",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 769,
+    "generated_tokens": 82,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | yes\n128 | rule | Bound to single realm when multiple realms exist adjacent to your perception\n221 | place | The Library exists in multiple realms simultaneously\n221 | surroundings | The space between spaces where consciousness can move unbound by flesh"
+  },
+  {
+   "key": "aeon keepers",
+   "variants": [
+    {
+     "surface": "The Aeon Keepers",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w10occ34"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w45",
+     "occs": [
+      "w45",
+      "w46"
+     ],
+     "line": 134,
+     "text": "Aeon Keepers",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w45occ2",
+     "occs": [
+      "w45occ2",
+      "w46occ2"
+     ],
+     "line": 150,
+     "text": "Aeon Keepers",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w45occ3",
+     "occs": [
+      "w45occ3",
+      "w46occ3"
+     ],
+     "line": 160,
+     "text": "Aeon Keepers",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w45occ4",
+     "occs": [
+      "w45occ4",
+      "w46occ4"
+     ],
+     "line": 195,
+     "text": "Aeon Keepers",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w45occ5",
+     "occs": [
+      "w45occ5",
+      "w46occ5"
+     ],
+     "line": 196,
+     "text": "Aeon Keepers",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w45occ6",
+     "occs": [
+      "w45occ6",
+      "w46occ6"
+     ],
+     "line": 199,
+     "text": "Aeon Keepers",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w45occ7",
+     "occs": [
+      "w45occ7",
+      "w46occ7"
+     ],
+     "line": 231,
+     "text": "Aeon Keepers",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w45occ9",
+     "occs": [
+      "w45occ9",
+      "w46occ8"
+     ],
+     "line": 254,
+     "text": "Aeon Keepers",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w45occ13",
+     "occs": [
+      "w45occ13",
+      "w46occ12"
+     ],
+     "line": 298,
+     "text": "Aeon Keepers",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w45occ22",
+     "occs": [
+      "w45occ22",
+      "w46occ14"
+     ],
+     "line": 416,
+     "text": "Aeon Keepers",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     134,
+     134
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     192,
+     199
+    ],
+    [
+     229,
+     233
+    ],
+    [
+     251,
+     258
+    ],
+    [
+     298,
+     298
+    ],
+    [
+     416,
+     416
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Aeon Keepers",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    134,
+    150,
+    160,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    229,
+    231,
+    233,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    298,
+    416
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 1579,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | place\no5 | place\no6 | figurative\no7 | place\no8 | place\no9 | figurative\no10 | figurative"
+  },
+  {
+   "key": "ethereal spaces",
+   "variants": [
+    {
+     "surface": "Ethereal spaces",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w11occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w11occ4",
+     "occs": [
+      "w11occ4",
+      "w21occ4"
+     ],
+     "line": 146,
+     "text": "Ethereal spaces",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     146,
+     146
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ethereal spaces",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    146
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 627,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Ethereal spaces"
+  },
+  {
+   "key": "scarred one",
+   "variants": [
+    {
+     "surface": "the scarred one",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w20occ56"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w4618",
+     "occs": [
+      "w4618",
+      "w556occ2"
+     ],
+     "line": 45,
+     "text": "scarred one",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w4618occ2",
+     "occs": [
+      "w4618occ2",
+      "w556occ6"
+     ],
+     "line": 170,
+     "text": "scarred one",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     45,
+     45
+    ],
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "oreck",
+   "variants": [
+    {
+     "surface": "Oreck",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w8879"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8879",
+     "occs": [
+      "w8879"
+     ],
+     "line": 170,
+     "text": "Oreck",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8879occ2",
+     "occs": [
+      "w8879occ2"
+     ],
+     "line": 390,
+     "text": "Oreck",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     170,
+     170
+    ],
+    [
+     390,
+     390
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "library",
+   "variants": [
+    {
+     "surface": "the library",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": null
+    },
+    {
+     "surface": "The Library",
+     "types": [
+      "region",
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w10occ55"
+    },
+    {
+     "surface": "this Library",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w530occ14"
+    },
+    {
+     "surface": "This Library",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w1999occ9"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8886",
+     "occs": [
+      "w8886"
+     ],
+     "line": 193,
+     "text": "Library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ2",
+     "occs": [
+      "w8886occ2"
+     ],
+     "line": 196,
+     "text": "Library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ3",
+     "occs": [
+      "w8886occ3"
+     ],
+     "line": 215,
+     "text": "Library",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ4",
+     "occs": [
+      "w8886occ4"
+     ],
+     "line": 221,
+     "text": "Library",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ5",
+     "occs": [
+      "w8886occ5"
+     ],
+     "line": 229,
+     "text": "Library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ6",
+     "occs": [
+      "w8886occ6"
+     ],
+     "line": 252,
+     "text": "Library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ7",
+     "occs": [
+      "w8886occ7"
+     ],
+     "line": 262,
+     "text": "Library",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ8",
+     "occs": [
+      "w8886occ8"
+     ],
+     "line": 272,
+     "text": "Library",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ9",
+     "occs": [
+      "w8886occ9"
+     ],
+     "line": 282,
+     "text": "Library",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ10",
+     "occs": [
+      "w8886occ10"
+     ],
+     "line": 282,
+     "text": "Library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ11",
+     "occs": [
+      "w8886occ11"
+     ],
+     "line": 326,
+     "text": "Library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ12",
+     "occs": [
+      "w8886occ12"
+     ],
+     "line": 410,
+     "text": "Library",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ13",
+     "occs": [
+      "w8886occ13"
+     ],
+     "line": 414,
+     "text": "Library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ14",
+     "occs": [
+      "w8886occ14"
+     ],
+     "line": 424,
+     "text": "Library",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     192,
+     199
+    ],
+    [
+     213,
+     217
+    ],
+    [
+     221,
+     221
+    ],
+    [
+     229,
+     229
+    ],
+    [
+     251,
+     258
+    ],
+    [
+     262,
+     262
+    ],
+    [
+     272,
+     272
+    ],
+    [
+     282,
+     282
+    ],
+    [
+     326,
+     326
+    ],
+    [
+     410,
+     410
+    ],
+    [
+     412,
+     416
+    ],
+    [
+     424,
+     424
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the library",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "The Library",
+     "status": "described",
+     "facts": 8
+    },
+    {
+     "surface": "this Library",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "This Library",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    213,
+    215,
+    217,
+    219,
+    221,
+    229,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    262,
+    272,
+    282,
+    284,
+    326,
+    410,
+    412,
+    414,
+    416,
+    424
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 217,
+     "words": "Shelves stretched to infinity in all directions, loaded with books that seemed to shift and reform when observed directly",
+     "ref": "the_nameless_one/dragonmail#w8898",
+     "place": "The Library",
+     "verdict": "yes"
+    },
+    {
+     "line": 217,
+     "words": "architecture was impossible—staircases that led up and down simultaneously, doorways that opened onto spaces larger than the rooms they connected to, windows that showed views of places and times that couldn't coexist",
+     "ref": "the_nameless_one/dragonmail#w1186occ2",
+     "place": "The Library",
+     "verdict": "yes"
+    },
+    {
+     "line": 219,
+     "words": "empty",
+     "ref": "the_nameless_one/dragonmail#w6677occ3",
+     "place": "The Library",
+     "verdict": "yes"
+    },
+    {
+     "line": 221,
+     "words": "exists in multiple realms simultaneously",
+     "ref": "the_nameless_one/dragonmail#w1981occ3",
+     "place": "The Library",
+     "verdict": "yes"
+    },
+    {
+     "line": 221,
+     "words": "What you see in physical space is projection",
+     "ref": "the_nameless_one/dragonmail#w411occ10",
+     "place": "The Library",
+     "verdict": "yes"
+    },
+    {
+     "line": 221,
+     "words": "The space between spaces",
+     "ref": "the_nameless_one/dragonmail#w10occ58",
+     "place": "The Library",
+     "verdict": "yes"
+    },
+    {
+     "line": 262,
+     "words": "In its center, suspended in space that defied physics",
+     "ref": "the_nameless_one/dragonmail#w379occ2",
+     "place": "The Library",
+     "verdict": "yes"
+    },
+    {
+     "line": 424,
+     "words": "started to collapse or perhaps simply release him",
+     "ref": "the_nameless_one/dragonmail#w2466occ2",
+     "place": "The Library",
+     "verdict": "yes"
+    },
+    {
+     "line": 282,
+     "words": "impossible architecture",
+     "ref": "the_nameless_one/dragonmail#w802occ5",
+     "place": "This Library",
+     "verdict": "yes"
+    },
+    {
+     "line": 282,
+     "words": "surrounding them",
+     "ref": "the_nameless_one/dragonmail#w2685",
+     "place": "This Library",
+     "verdict": "yes"
+    },
+    {
+     "line": 284,
+     "words": "space",
+     "ref": "the_nameless_one/dragonmail#w190occ11",
+     "place": "This Library",
+     "verdict": "yes"
+    },
+    {
+     "line": 284,
+     "words": "where they currently stood",
+     "ref": "the_nameless_one/dragonmail#w29occ7",
+     "place": "This Library",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 217,
+     "kind": "appearance",
+     "words": "Shelves stretched to infinity in all directions, loaded with books that seemed to shift and reform when observed directly",
+     "occ": [
+      "w8898",
+      "w1020",
+      "w71occ59",
+      "w6778",
+      "w19occ19",
+      "w148occ2",
+      "w1308",
+      "p26occ106",
+      "w4047",
+      "w88occ21",
+      "w8899",
+      "w60occ67",
+      "w780occ3",
+      "w71occ60",
+      "w73",
+      "w24occ37",
+      "w6047",
+      "w722occ7",
+      "w108",
+      "w2272occ4"
+     ],
+     "ref": "the_nameless_one/dragonmail#w8898",
+     "in_pass2": true
+    },
+    {
+     "line": 217,
+     "kind": "surroundings",
+     "words": "architecture was impossible—staircases that led up and down simultaneously, doorways that opened onto spaces larger than the rooms they connected to, windows that showed views of places and times that couldn't coexist",
+     "occ": [
+      "w1186occ2",
+      "w69occ11",
+      "w802occ2",
+      "p9occ36",
+      "w8900",
+      "w60occ68",
+      "w529occ2",
+      "w1006",
+      "w24occ38",
+      "w402",
+      "w251occ3",
+      "p26occ107",
+      "w6634",
+      "w60occ69",
+      "w1407occ3",
+      "w503",
+      "w21occ7",
+      "w1452occ2",
+      "w253occ10",
+      "w20occ63",
+      "w8901",
+      "w139occ12",
+      "w1007",
+      "w71occ61",
+      "p26occ108",
+      "w409",
+      "w60occ70",
+      "w5518occ2",
+      "w8902",
+      "w38occ33",
+      "w951",
+      "w24occ39",
+      "w853",
+      "w60occ71",
+      "w78occ16",
+      "p395occ8",
+      "w8903"
+     ],
+     "ref": "the_nameless_one/dragonmail#w1186occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 219,
+     "kind": "appearance",
+     "words": "empty",
+     "occ": [
+      "w6677occ3"
+     ],
+     "ref": "the_nameless_one/dragonmail#w6677occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 221,
+     "kind": "rule",
+     "words": "exists in multiple realms simultaneously",
+     "occ": [
+      "w1981occ3",
+      "w19occ20",
+      "w1860occ2",
+      "w284occ4",
+      "w251occ4"
+     ],
+     "ref": "the_nameless_one/dragonmail#w1981occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 221,
+     "kind": "surroundings",
+     "words": "What you see in physical space is projection",
+     "occ": [
+      "w411occ10",
+      "w1279occ16",
+      "w1118occ4",
+      "w19occ21",
+      "w192occ16",
+      "w190occ5",
+      "w237occ6",
+      "w3485"
+     ],
+     "ref": "the_nameless_one/dragonmail#w411occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 221,
+     "kind": "surroundings",
+     "words": "The space between spaces",
+     "occ": [
+      "w10occ58",
+      "w190occ6",
+      "w22occ4",
+      "w21occ8"
+     ],
+     "ref": "the_nameless_one/dragonmail#w10occ58",
+     "in_pass2": true
+    },
+    {
+     "line": 262,
+     "kind": "spatial",
+     "words": "In its center, suspended in space that defied physics",
+     "occ": [
+      "w379occ2",
+      "w265occ2",
+      "w2070occ2",
+      "p26occ133",
+      "w2491",
+      "w19occ25",
+      "w190occ8",
+      "w60occ78",
+      "w5763",
+      "w2997"
+     ],
+     "ref": "the_nameless_one/dragonmail#w379occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 424,
+     "kind": "former_state",
+     "words": "started to collapse or perhaps simply release him",
+     "occ": [
+      "w2466occ2",
+      "w71occ105",
+      "w2479",
+      "w386occ14",
+      "w839occ9",
+      "w837occ4",
+      "w1076occ2",
+      "w3149occ14"
+     ],
+     "ref": "the_nameless_one/dragonmail#w2466occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 282,
+     "kind": "surroundings",
+     "words": "impossible architecture",
+     "occ": [
+      "w802occ5",
+      "w1186occ4"
+     ],
+     "ref": "the_nameless_one/dragonmail#w802occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 282,
+     "kind": "surroundings",
+     "words": "surrounding them",
+     "occ": [
+      "w2685",
+      "w147occ12"
+     ],
+     "ref": "the_nameless_one/dragonmail#w2685",
+     "in_pass2": true
+    },
+    {
+     "line": 284,
+     "kind": "surroundings",
+     "words": "space",
+     "occ": [
+      "w190occ11"
+     ],
+     "ref": "the_nameless_one/dragonmail#w190occ11",
+     "in_pass2": true
+    },
+    {
+     "line": 284,
+     "kind": "surroundings",
+     "words": "where they currently stood",
+     "occ": [
+      "w29occ7",
+      "w139occ15",
+      "w3955occ2",
+      "w464occ4"
+     ],
+     "ref": "the_nameless_one/dragonmail#w29occ7",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 8.0,
+    "truncated": false,
+    "prompt_tokens": 2180,
+    "generated_tokens": 331,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | yes\nf11 | yes\nf12 | yes\n217 | appearance | Shelves stretched to infinity in all directions, loaded with books that seemed to shift and reform when observed directly\n217 | surroundings | architecture was impossible—staircases that led up and down simultaneously, doorways that opened onto spaces larger than the rooms they connected to, windows that showed views of places and times that couldn't coexist\n219 | appearance | empty\n221 | rule | exists in multiple realms simultaneously\n221 | surroundings | What you see in physical space is projection\n221 | surroundings | The space between spaces\n262 | spatial | In its center, suspended in space that defied physics\n424 | former_state | started to collapse or perhaps simply release him\n282 | surroundings | impossible architecture\n282 | surroundings | surrounding them\n284 | surroundings | space\n284 | surroundings | where they currently stood"
+  },
+  {
+   "key": "ethereal library",
+   "variants": [
+    {
+     "surface": "The Ethereal Library",
+     "types": [
+      "region",
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w10occ48"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w11occ5",
+     "occs": [
+      "w11occ5",
+      "w8886"
+     ],
+     "line": 193,
+     "text": "Ethereal Library",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w11occ6",
+     "occs": [
+      "w11occ6",
+      "w8886occ2"
+     ],
+     "line": 196,
+     "text": "Ethereal Library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w11occ8",
+     "occs": [
+      "w11occ8",
+      "w8886occ6"
+     ],
+     "line": 252,
+     "text": "Ethereal Library",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     192,
+     199
+    ],
+    [
+     251,
+     258
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Ethereal Library",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 972,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place"
+  },
+  {
+   "key": "physical space",
+   "variants": [
+    {
+     "surface": "physical space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w192occ16"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w192occ16",
+     "occs": [
+      "w192occ16",
+      "w190occ5"
+     ],
+     "line": 221,
+     "text": "physical space",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     221,
+     221
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "physical space",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    221,
+    223
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 221,
+     "words": "in multiple realms simultaneously",
+     "ref": "the_nameless_one/dragonmail#w19occ20",
+     "place": "physical space",
+     "verdict": "no"
+    },
+    {
+     "line": 221,
+     "words": "in physical space",
+     "ref": "the_nameless_one/dragonmail#w19occ21",
+     "place": "physical space",
+     "verdict": "no"
+    },
+    {
+     "line": 223,
+     "words": "impossible architecture",
+     "ref": "the_nameless_one/dragonmail#w802occ3",
+     "place": "physical space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 221,
+     "kind": "other",
+     "words": "The Library exists in multiple realms simultaneously. What you see in physical space is projection. This—this is the truth of it. The space between spaces where consciousness can move unbound by flesh.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 223,
+     "kind": "other",
+     "words": "The Nameless One—or rather, his spirit, his consciousness wearing form composed of pure awareness—turned slowly, taking in the impossible architecture with senses that transcended normal perception.",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 724,
+    "generated_tokens": 108,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\nf1 | no\nf2 | no\nf3 | no\n221 | other | The Library exists in multiple realms simultaneously. What you see in physical space is projection. This—this is the truth of it. The space between spaces where consciousness can move unbound by flesh.\n223 | other | The Nameless One—or rather, his spirit, his consciousness wearing form composed of pure awareness—turned slowly, taking in the impossible architecture with senses that transcended normal perception."
+  },
+  {
+   "key": "library's depths",
+   "variants": [
+    {
+     "surface": "the Library's depths",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w20occ69"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ5",
+     "occs": [
+      "w8886occ5",
+      "p117occ33",
+      "w1088occ2"
+     ],
+     "line": 229,
+     "text": "Library's depths",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     229,
+     229
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Library's depths",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    229
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 229,
+     "kind": "place",
+     "words": "the Library's depths",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 618,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n229 | place | the Library's depths"
+  },
+  {
+   "key": "fragments",
+   "variants": [
+    {
+     "surface": "the fragments",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w20occ135"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w1950",
+     "occs": [
+      "w1950"
+     ],
+     "line": 324,
+     "text": "fragments",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w1950occ2",
+     "occs": [
+      "w1950occ2"
+     ],
+     "line": 336,
+     "text": "fragments",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w1950occ3",
+     "occs": [
+      "w1950occ3"
+     ],
+     "line": 342,
+     "text": "fragments",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w1950occ4",
+     "occs": [
+      "w1950occ4"
+     ],
+     "line": 348,
+     "text": "fragments",
+     "pass1": "missing"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w1950occ5",
+     "occs": [
+      "w1950occ5"
+     ],
+     "line": 428,
+     "text": "fragments",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w1950occ6",
+     "occs": [
+      "w1950occ6"
+     ],
+     "line": 430,
+     "text": "fragments",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     324,
+     324
+    ],
+    [
+     336,
+     336
+    ],
+    [
+     342,
+     342
+    ],
+    [
+     348,
+     348
+    ],
+    [
+     428,
+     428
+    ],
+    [
+     430,
+     430
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "east of your compound",
+   "variants": [
+    {
+     "surface": "East of your compound",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w9003"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8963",
+     "occs": [
+      "w8963",
+      "w38occ52",
+      "w3890occ9",
+      "w6541occ5"
+     ],
+     "line": 342,
+     "text": "east of your compound",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_nameless_one/dragonmail#w9003",
+     "occs": [
+      "w9003",
+      "w38occ58",
+      "w3890occ16",
+      "w6541occ7"
+     ],
+     "line": 400,
+     "text": "East of your compound",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     342,
+     342
+    ],
+    [
+     400,
+     400
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "East of your compound",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    342,
+    400
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 342,
+     "kind": "surroundings",
+     "words": "ruins east of your compound",
+     "occ": [
+      "w1110occ2",
+      "w8963",
+      "w38occ52",
+      "w3890occ9",
+      "w6541occ5"
+     ],
+     "ref": "the_nameless_one/dragonmail#w1110occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 400,
+     "kind": "surroundings",
+     "words": "East of your compound. Ancient ruins predating Anunnaki occupation.",
+     "occ": [
+      "w9003",
+      "w38occ58",
+      "w3890occ16",
+      "w6541occ7",
+      "p123occ123",
+      "w3709",
+      "w1110occ3",
+      "w9004",
+      "w2976occ13",
+      "w3203",
+      "p123occ124"
+     ],
+     "ref": "the_nameless_one/dragonmail#w9003",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 729,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\n342 | surroundings | ruins east of your compound\n400 | surroundings | East of your compound. Ancient ruins predating Anunnaki occupation."
+  },
+  {
+   "key": "ancient ruins",
+   "variants": [
+    {
+     "surface": "Ancient ruins",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_nameless_one/dragonmail#w3709"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w3709",
+     "occs": [
+      "w3709",
+      "w1110occ3"
+     ],
+     "line": 400,
+     "text": "Ancient ruins",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     400,
+     400
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ancient ruins",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    400
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 400,
+     "kind": "place",
+     "words": "East of your compound. Ancient ruins predating Anunnaki occupation. The Nephoretti have hidden me there",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 642,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n400 | place | East of your compound. Ancient ruins predating Anunnaki occupation. The Nephoretti have hidden me there"
+  },
+  {
+   "key": "library's architecture",
+   "variants": [
+    {
+     "surface": "the Library's architecture",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_nameless_one/dragonmail#w20occ130"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_nameless_one/dragonmail#w8886occ13",
+     "occs": [
+      "w8886occ13",
+      "p117occ63",
+      "w1186occ5"
+     ],
+     "line": 414,
+     "text": "Library's architecture",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     412,
+     416
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Library's architecture",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    412,
+    414,
+    416
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 414,
+     "words": "the Library's architecture",
+     "ref": "the_nameless_one/dragonmail#w20occ130",
+     "place": "the Library's architecture",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 414,
+     "kind": "surroundings",
+     "words": "contained power",
+     "occ": [
+      "w2655",
+      "w2566occ9"
+     ],
+     "ref": "the_nameless_one/dragonmail#w2655",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 653,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n414 | surroundings | contained power"
+  }
+ ],
+ "counts": {
+  "subjects": 40,
+  "read": 28,
+  "occurrences": 135,
+  "pass1_model": 53,
+  "pass1_text match": 34,
+  "pass1_missing": 48,
+  "usage": {
+   "place": 82,
+   "figurative": 9,
+   "adjective": 0,
+   "other": 1,
+   "unclear": 0,
+   "null": 43
+  },
+  "type_conflicts": 4,
+  "pass2_judged": {
+   "yes": 48,
+   "no": 42,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 7,
+   "surroundings": 37,
+   "spatial": 3,
+   "former_state": 6,
+   "function": 1,
+   "guardian": 1,
+   "inhabitant": 1,
+   "rule": 2,
+   "alias": 1
+  },
+  "missed_descriptions": 19,
+  "unverified": 12,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 55.1
+ },
+ "seconds_this_run": 55.1
+}

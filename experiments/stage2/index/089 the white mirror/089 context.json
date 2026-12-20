@@ -1,0 +1,6556 @@
+{
+ "chapter": "ancestral_debt/the_white_mirror",
+ "chapter_number": "089",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "7ff3bacc2a60",
+  "descriptions_sha": "1e4c5c6ad51b"
+ },
+ "source": {
+  "path": "book_17_ancestral_debt/089_the_white_mirror.md",
+  "sha256": "4c8c87d8d230fd86cd32daea66d2fc05ca9e710da7d26c7e50d93b8e8d60e344"
+ },
+ "subjects": [
+  {
+   "key": "northern peaks",
+   "variants": [
+    {
+     "surface": "The northern peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w10occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w958",
+     "occs": [
+      "w958",
+      "w2577"
+     ],
+     "line": 6,
+     "text": "northern peaks",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The northern peaks",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "rose before them like the bones of ancient titans",
+     "ref": "ancestral_debt/the_white_mirror#w422",
+     "place": "The northern peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "snow-covered slopes gleaming in the pale morning light",
+     "ref": "ancestral_debt/the_white_mirror#w2130",
+     "place": "The northern peaks",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "dominated the horizon",
+     "ref": "ancestral_debt/the_white_mirror#w2585",
+     "place": "The northern peaks",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "lost in clouds that seemed to spiral with unnatural precision",
+     "ref": "ancestral_debt/the_white_mirror#w314",
+     "place": "The northern peaks",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "appearance",
+     "words": "The northern peaks rose before them like the bones of ancient titans, their snow-covered slopes gleaming in the pale morning light. Mount Gruulith dominated the horizon, its summit lost in clouds that seemed to spiral with unnatural precision.",
+     "occ": [
+      "w10occ2",
+      "w958",
+      "w2577",
+      "w422",
+      "w326",
+      "w147",
+      "w32",
+      "w20occ2",
+      "w3286",
+      "w38",
+      "w821",
+      "w426",
+      "p26",
+      "w48",
+      "w2130",
+      "p189occ2",
+      "w3180",
+      "w438",
+      "w7564",
+      "w19",
+      "w20occ3",
+      "w4951",
+      "w1671",
+      "w1136",
+      "p7",
+      "w19219",
+      "w4465",
+      "w2585",
+      "w20occ4",
+      "w1613",
+      "p26occ2",
+      "w265",
+      "w11424",
+      "w314",
+      "w19occ2",
+      "w1144",
+      "w60",
+      "w780",
+      "w71",
+      "w1906",
+      "w88",
+      "w6027",
+      "w153",
+      "p7occ2"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 712,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\n6 | appearance | The northern peaks rose before them like the bones of ancient titans, their snow-covered slopes gleaming in the pale morning light. Mount Gruulith dominated the horizon, its summit lost in clouds that seemed to spiral with unnatural precision."
+  },
+  {
+   "key": "peaks",
+   "variants": [
+    {
+     "surface": "peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w2577occ7"
+    },
+    {
+     "surface": "the peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ25"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2577",
+     "occs": [
+      "w2577"
+     ],
+     "line": 6,
+     "text": "peaks",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2577occ2",
+     "occs": [
+      "w2577occ2"
+     ],
+     "line": 14,
+     "text": "peaks",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2577occ3",
+     "occs": [
+      "w2577occ3"
+     ],
+     "line": 20,
+     "text": "peaks",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2577occ4",
+     "occs": [
+      "w2577occ4"
+     ],
+     "line": 26,
+     "text": "peaks",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2577occ5",
+     "occs": [
+      "w2577occ5"
+     ],
+     "line": 196,
+     "text": "peaks",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2577occ6",
+     "occs": [
+      "w2577occ6"
+     ],
+     "line": 210,
+     "text": "peaks",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2577occ7",
+     "occs": [
+      "w2577occ7"
+     ],
+     "line": 216,
+     "text": "peaks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     196,
+     196
+    ],
+    [
+     210,
+     210
+    ],
+    [
+     216,
+     216
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "peaks",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "the peaks",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    14,
+    20,
+    26,
+    196,
+    210,
+    216
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 216,
+     "words": "As the sun began its descent behind the peaks",
+     "ref": "ancestral_debt/the_white_mirror#w764occ3",
+     "place": "peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 216,
+     "words": "casting long shadows across their path",
+     "ref": "ancestral_debt/the_white_mirror#w798occ2",
+     "place": "peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "boulders arranged in patterns",
+     "ref": "ancestral_debt/the_white_mirror#w19224",
+     "place": "the peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "snow formations",
+     "ref": "ancestral_debt/the_white_mirror#w2130occ3",
+     "place": "the peaks",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "between the peaks",
+     "ref": "ancestral_debt/the_white_mirror#w22",
+     "place": "the peaks",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "appearance",
+     "words": "The northern peaks rose before them like the bones of ancient titans, their snow-covered slopes gleaming in the pale morning light.",
+     "occ": [
+      "w10occ2",
+      "w958",
+      "w2577",
+      "w422",
+      "w326",
+      "w147",
+      "w32",
+      "w20occ2",
+      "w3286",
+      "w38",
+      "w821",
+      "w426",
+      "p26",
+      "w48",
+      "w2130",
+      "p189occ2",
+      "w3180",
+      "w438",
+      "w7564",
+      "w19",
+      "w20occ3",
+      "w4951",
+      "w1671",
+      "w1136",
+      "p7"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "The centaur warrior's breath misted in the frigid air as he studied the peaks ahead.",
+     "occ": [
+      "w10occ5",
+      "w18679",
+      "w4326",
+      "p117occ2",
+      "w2163occ2",
+      "w19220",
+      "w19occ6",
+      "w20occ13",
+      "w7618",
+      "w1245occ3",
+      "w52",
+      "w161occ2",
+      "w5817",
+      "w20occ14",
+      "w2577occ2",
+      "w1807",
+      "p7occ9"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "Avalanches were common in these peaks, but this felt different. Purposeful.",
+     "occ": [
+      "w19222",
+      "w365",
+      "w6540",
+      "w19occ8",
+      "w511",
+      "w2577occ3",
+      "p26occ19",
+      "w55occ2",
+      "w530",
+      "w1077",
+      "w390",
+      "p7occ15",
+      "w5705",
+      "p7occ16"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w19222",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "boulders arranged in patterns that shouldn't occur naturally, snow formations that defied wind patterns, and the occasional glimpse of something massive moving between the peaks.",
+     "occ": [
+      "w19224",
+      "w1884",
+      "w19occ9",
+      "w97",
+      "w60occ2",
+      "w818",
+      "p395",
+      "w3381",
+      "w2906",
+      "p26occ23",
+      "w2130occ3",
+      "w1389",
+      "w60occ3",
+      "w5763",
+      "w579",
+      "w97occ2",
+      "p26occ24",
+      "w24occ5",
+      "w20occ24",
+      "w7924",
+      "w5581",
+      "w38occ6",
+      "w128occ2",
+      "w420",
+      "w789",
+      "w22",
+      "w20occ25",
+      "w2577occ4",
+      "p7occ19"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w19224",
+     "in_pass2": true
+    },
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "Behind them, Mount Gruulith faded into the clouds, its peaks holding secrets that would remain unspoken.",
+     "occ": [
+      "w1578",
+      "w147occ9",
+      "p26occ175",
+      "w19219occ2",
+      "w4465occ2",
+      "w7650",
+      "w65occ7",
+      "w20occ163",
+      "w1144occ2",
+      "p26occ176",
+      "w265occ25",
+      "w2577occ5",
+      "w2162",
+      "w4027",
+      "w60occ28",
+      "w704occ3",
+      "w3111occ2",
+      "w7365",
+      "p7occ176"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1578",
+     "in_pass2": false
+    },
+    {
+     "line": 210,
+     "kind": "surroundings",
+     "words": "The path wound downward, leaving the highest peaks behind as they descended toward lands where reality grew thin and choices became manifest.",
+     "occ": [
+      "w10occ70",
+      "w5188occ7",
+      "w3571",
+      "w1004",
+      "p26occ187",
+      "w1715occ2",
+      "w20occ180",
+      "w2778",
+      "w2577occ6",
+      "w2506",
+      "w52occ23",
+      "w139occ16",
+      "w2155",
+      "w174occ2",
+      "w5346",
+      "w29occ5",
+      "w62occ2",
+      "w954",
+      "w955occ2",
+      "w24occ44",
+      "w1699",
+      "w329occ2",
+      "w692occ2",
+      "p7occ183"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ70",
+     "in_pass2": false
+    },
+    {
+     "line": 216,
+     "kind": "surroundings",
+     "words": "As the sun began its descent behind the peaks, casting long shadows across their path, the small company pressed on.",
+     "occ": [
+      "w764occ3",
+      "w20occ190",
+      "w797",
+      "w577occ3",
+      "w265occ28",
+      "w1682",
+      "w2506occ2",
+      "w20occ191",
+      "w2577occ7",
+      "p26occ196",
+      "w798occ2",
+      "w2024",
+      "w2068occ2",
+      "w84occ5",
+      "w48occ20",
+      "w5188occ8",
+      "p26occ197",
+      "w20occ192",
+      "w1634",
+      "w11479",
+      "w952occ2",
+      "w605occ4",
+      "p7occ189"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w764occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.0,
+    "truncated": false,
+    "prompt_tokens": 1261,
+    "generated_tokens": 267,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n6 | appearance | The northern peaks rose before them like the bones of ancient titans, their snow-covered slopes gleaming in the pale morning light.\n14 | surroundings | The centaur warrior's breath misted in the frigid air as he studied the peaks ahead.\n20 | surroundings | Avalanches were common in these peaks, but this felt different. Purposeful.\n26 | surroundings | boulders arranged in patterns that shouldn't occur naturally, snow formations that defied wind patterns, and the occasional glimpse of something massive moving between the peaks.\n196 | surroundings | Behind them, Mount Gruulith faded into the clouds, its peaks holding secrets that would remain unspoken.\n210 | surroundings | The path wound downward, leaving the highest peaks behind as they descended toward lands where reality grew thin and choices became manifest.\n216 | surroundings | As the sun began its descent behind the peaks, casting long shadows across their path, the small company pressed on."
+  },
+  {
+   "key": "snow-covered slopes",
+   "variants": [
+    {
+     "surface": "snow-covered slopes",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w2130"
+    },
+    {
+     "surface": "the snow-covered slopes",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ21"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2130",
+     "occs": [
+      "w2130",
+      "p189occ2",
+      "w3180",
+      "w438"
+     ],
+     "line": 6,
+     "text": "snow-covered slopes",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2130occ2",
+     "occs": [
+      "w2130occ2",
+      "p189occ3",
+      "w3180occ2",
+      "w438occ2"
+     ],
+     "line": 22,
+     "text": "snow-covered slopes",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     22,
+     22
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mount gruulith",
+   "variants": [
+    {
+     "surface": "Mount Gruulith",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_white_mirror#w19219"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w19219",
+     "occs": [
+      "w19219",
+      "w4465"
+     ],
+     "line": 6,
+     "text": "Mount Gruulith",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w19219occ2",
+     "occs": [
+      "w19219occ2",
+      "w4465occ2"
+     ],
+     "line": 196,
+     "text": "Mount Gruulith",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     196,
+     196
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mount Gruulith",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    196
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "northern peaks rose before them like the bones of ancient titans",
+     "ref": "ancestral_debt/the_white_mirror#w958",
+     "place": "Mount Gruulith",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "snow-covered slopes gleaming in the pale morning light",
+     "ref": "ancestral_debt/the_white_mirror#w2130",
+     "place": "Mount Gruulith",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "dominated the horizon",
+     "ref": "ancestral_debt/the_white_mirror#w2585",
+     "place": "Mount Gruulith",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "pale morning light",
+     "ref": "ancestral_debt/the_white_mirror#w4951",
+     "place": "Mount Gruulith",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "summit lost in clouds",
+     "ref": "ancestral_debt/the_white_mirror#w11424",
+     "place": "Mount Gruulith",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "clouds that seemed to spiral with unnatural precision",
+     "ref": "ancestral_debt/the_white_mirror#w1144",
+     "place": "Mount Gruulith",
+     "verdict": "no"
+    },
+    {
+     "line": 196,
+     "words": "Behind them",
+     "ref": "ancestral_debt/the_white_mirror#w1578",
+     "place": "Mount Gruulith",
+     "verdict": "no"
+    },
+    {
+     "line": 196,
+     "words": "faded into the clouds",
+     "ref": "ancestral_debt/the_white_mirror#w7650",
+     "place": "Mount Gruulith",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "northern peaks rose before them like the bones of ancient titans",
+     "occ": [
+      "w958",
+      "w2577",
+      "w422",
+      "w326",
+      "w147",
+      "w32",
+      "w20occ2",
+      "w3286",
+      "w38",
+      "w821",
+      "w426"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w958",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "their snow-covered slopes gleaming in the pale morning light",
+     "occ": [
+      "w48",
+      "w2130",
+      "p189occ2",
+      "w3180",
+      "w438",
+      "w7564",
+      "w19",
+      "w20occ3",
+      "w4951",
+      "w1671",
+      "w1136"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w48",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "function",
+     "words": "Mount Gruulith dominated the horizon",
+     "occ": [
+      "w19219",
+      "w4465",
+      "w2585",
+      "w20occ4",
+      "w1613"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w19219",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "its summit lost in clouds that seemed to spiral with unnatural precision",
+     "occ": [
+      "w265",
+      "w11424",
+      "w314",
+      "w19occ2",
+      "w1144",
+      "w60",
+      "w780",
+      "w71",
+      "w1906",
+      "w88",
+      "w6027",
+      "w153"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w265",
+     "in_pass2": true
+    },
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "Behind them, Mount Gruulith faded into the clouds",
+     "occ": [
+      "w1578",
+      "w147occ9",
+      "p26occ175",
+      "w19219occ2",
+      "w4465occ2",
+      "w7650",
+      "w65occ7",
+      "w20occ163",
+      "w1144occ2"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1578",
+     "in_pass2": true
+    },
+    {
+     "line": 196,
+     "kind": "surroundings",
+     "words": "its peaks holding secrets that would remain unspoken",
+     "occ": [
+      "w265occ25",
+      "w2577occ5",
+      "w2162",
+      "w4027",
+      "w60occ28",
+      "w704occ3",
+      "w3111occ2",
+      "w7365"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w265occ25",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 867,
+    "generated_tokens": 146,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | no\nf5 | yes\nf6 | no\nf7 | no\nf8 | no\n6 | surroundings | northern peaks rose before them like the bones of ancient titans\n6 | surroundings | their snow-covered slopes gleaming in the pale morning light\n6 | function | Mount Gruulith dominated the horizon\n6 | surroundings | its summit lost in clouds that seemed to spiral with unnatural precision\n196 | surroundings | Behind them, Mount Gruulith faded into the clouds\n196 | surroundings | its peaks holding secrets that would remain unspoken"
+  },
+  {
+   "key": "clouds",
+   "variants": [
+    {
+     "surface": "clouds",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w1144occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w1144",
+     "occs": [
+      "w1144"
+     ],
+     "line": 6,
+     "text": "clouds",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w1144occ2",
+     "occs": [
+      "w1144occ2"
+     ],
+     "line": 196,
+     "text": "clouds",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     196,
+     196
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nephoretti marshlands",
+   "variants": [
+    {
+     "surface": "the Nephoretti marshlands",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ5"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w688",
+     "occs": [
+      "w688",
+      "w18960"
+     ],
+     "line": 6,
+     "text": "Nephoretti marshlands",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Nephoretti marshlands",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "former_state",
+     "words": "the Nephoretti marshlands",
+     "occ": [
+      "w20occ5",
+      "w688",
+      "w18960"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n6 | former_state | the Nephoretti marshlands"
+  },
+  {
+   "key": "mountain air",
+   "variants": [
+    {
+     "surface": "mountain air",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w717occ5"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w717",
+     "occs": [
+      "w717",
+      "w1245"
+     ],
+     "line": 8,
+     "text": "mountain air",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w717occ5",
+     "occs": [
+      "w717occ5",
+      "w1245occ7"
+     ],
+     "line": 186,
+     "text": "mountain air",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     186,
+     186
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain air",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    186
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 186,
+     "words": "casting strange shadows in the mountain air",
+     "ref": "ancestral_debt/the_white_mirror#w798",
+     "place": "mountain air",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "thin mountain air",
+     "occ": [
+      "w955",
+      "w717",
+      "w1245"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w955",
+     "in_pass2": false
+    },
+    {
+     "line": 186,
+     "kind": "surroundings",
+     "words": "strange shadows in the mountain air",
+     "occ": [
+      "w1546",
+      "w2068",
+      "w19occ27",
+      "w20occ157",
+      "w717occ5",
+      "w1245occ7"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1546",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 760,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n8 | surroundings | thin mountain air\n186 | surroundings | strange shadows in the mountain air"
+  },
+  {
+   "key": "armor",
+   "variants": [
+    {
+     "surface": "the armor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ65"
+    },
+    {
+     "surface": "The armor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w10occ26"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457",
+     "occs": [
+      "w7457"
+     ],
+     "line": 8,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ2",
+     "occs": [
+      "w7457occ2"
+     ],
+     "line": 12,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ3",
+     "occs": [
+      "w7457occ3"
+     ],
+     "line": 16,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ4",
+     "occs": [
+      "w7457occ4"
+     ],
+     "line": 18,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ5",
+     "occs": [
+      "w7457occ5"
+     ],
+     "line": 30,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ6",
+     "occs": [
+      "w7457occ6"
+     ],
+     "line": 58,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ7",
+     "occs": [
+      "w7457occ7"
+     ],
+     "line": 62,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ8",
+     "occs": [
+      "w7457occ8"
+     ],
+     "line": 68,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ9",
+     "occs": [
+      "w7457occ9"
+     ],
+     "line": 70,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ10",
+     "occs": [
+      "w7457occ10"
+     ],
+     "line": 74,
+     "text": "armor",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ11",
+     "occs": [
+      "w7457occ11"
+     ],
+     "line": 74,
+     "text": "armor",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ12",
+     "occs": [
+      "w7457occ12"
+     ],
+     "line": 80,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ13",
+     "occs": [
+      "w7457occ13"
+     ],
+     "line": 82,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ14",
+     "occs": [
+      "w7457occ14"
+     ],
+     "line": 84,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ15",
+     "occs": [
+      "w7457occ15"
+     ],
+     "line": 86,
+     "text": "armor",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ16",
+     "occs": [
+      "w7457occ16"
+     ],
+     "line": 86,
+     "text": "armor",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ17",
+     "occs": [
+      "w7457occ17"
+     ],
+     "line": 96,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ18",
+     "occs": [
+      "w7457occ18"
+     ],
+     "line": 98,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ19",
+     "occs": [
+      "w7457occ19"
+     ],
+     "line": 104,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ20",
+     "occs": [
+      "w7457occ20"
+     ],
+     "line": 106,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ21",
+     "occs": [
+      "w7457occ21"
+     ],
+     "line": 108,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ22",
+     "occs": [
+      "w7457occ22"
+     ],
+     "line": 110,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ23",
+     "occs": [
+      "w7457occ23"
+     ],
+     "line": 122,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ24",
+     "occs": [
+      "w7457occ24"
+     ],
+     "line": 132,
+     "text": "armor",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ25",
+     "occs": [
+      "w7457occ25"
+     ],
+     "line": 134,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ26",
+     "occs": [
+      "w7457occ26"
+     ],
+     "line": 134,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ27",
+     "occs": [
+      "w7457occ27"
+     ],
+     "line": 136,
+     "text": "armor",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ28",
+     "occs": [
+      "w7457occ28"
+     ],
+     "line": 140,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ29",
+     "occs": [
+      "w7457occ29"
+     ],
+     "line": 144,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ30",
+     "occs": [
+      "w7457occ30"
+     ],
+     "line": 158,
+     "text": "armor",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ31",
+     "occs": [
+      "w7457occ31"
+     ],
+     "line": 160,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ32",
+     "occs": [
+      "w7457occ32"
+     ],
+     "line": 170,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ33",
+     "occs": [
+      "w7457occ33"
+     ],
+     "line": 180,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ34",
+     "occs": [
+      "w7457occ34"
+     ],
+     "line": 186,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ35",
+     "occs": [
+      "w7457occ35"
+     ],
+     "line": 190,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ36",
+     "occs": [
+      "w7457occ36"
+     ],
+     "line": 196,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ37",
+     "occs": [
+      "w7457occ37"
+     ],
+     "line": 206,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ38",
+     "occs": [
+      "w7457occ38"
+     ],
+     "line": 208,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ39",
+     "occs": [
+      "w7457occ39"
+     ],
+     "line": 212,
+     "text": "armor",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7457occ40",
+     "occs": [
+      "w7457occ40"
+     ],
+     "line": 224,
+     "text": "armor",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     110,
+     110
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     134,
+     134
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     170,
+     170
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     190,
+     190
+    ],
+    [
+     196,
+     196
+    ],
+    [
+     206,
+     206
+    ],
+    [
+     208,
+     208
+    ],
+    [
+     212,
+     212
+    ],
+    [
+     224,
+     224
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the armor",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "The armor",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    12,
+    16,
+    18,
+    30,
+    58,
+    62,
+    68,
+    70,
+    74,
+    80,
+    82,
+    84,
+    86,
+    96,
+    98,
+    104,
+    106,
+    108,
+    110,
+    122,
+    132,
+    134,
+    136,
+    140,
+    144,
+    158,
+    160,
+    170,
+    180,
+    186,
+    190,
+    196,
+    206,
+    208,
+    212,
+    224
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 10,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 74,
+     "words": "hollow shell",
+     "ref": "ancestral_debt/the_white_mirror#w7604",
+     "place": "the armor",
+     "verdict": "no"
+    },
+    {
+     "line": 74,
+     "words": "Dragon Mail",
+     "ref": "ancestral_debt/the_white_mirror#w4535occ8",
+     "place": "the armor",
+     "verdict": "yes"
+    },
+    {
+     "line": 84,
+     "words": "rippling like water",
+     "ref": "ancestral_debt/the_white_mirror#w1946",
+     "place": "The armor",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "energy",
+     "ref": "ancestral_debt/the_white_mirror#w375",
+     "place": "The armor",
+     "verdict": "yes"
+    },
+    {
+     "line": 86,
+     "words": "Tendrils",
+     "ref": "ancestral_debt/the_white_mirror#w12172",
+     "place": "The armor",
+     "verdict": "yes"
+    },
+    {
+     "line": 86,
+     "words": "deeper than the physical",
+     "ref": "ancestral_debt/the_white_mirror#w847occ3",
+     "place": "The armor",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 74,
+     "kind": "appearance",
+     "words": "the armor had consumed him entirely, leaving only a hollow shell that moved with mechanical purpose",
+     "occ": [
+      "w20occ65",
+      "w7457occ10",
+      "w98occ10",
+      "w5555",
+      "w3149occ2",
+      "w525",
+      "p26occ73",
+      "w1715",
+      "w507",
+      "w27occ12",
+      "w7604",
+      "w4737",
+      "w60occ11",
+      "w457",
+      "w88occ17",
+      "w5604",
+      "w292"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ65",
+     "in_pass2": true
+    },
+    {
+     "line": 84,
+     "kind": "surroundings",
+     "words": "The mirrors shifted, their surfaces rippling like water",
+     "occ": [
+      "w10occ25",
+      "w4760occ3",
+      "w1572occ2",
+      "p26occ77",
+      "w48occ8",
+      "w1380",
+      "w1946",
+      "w32occ4",
+      "w571"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ25",
+     "in_pass2": true
+    },
+    {
+     "line": 86,
+     "kind": "appearance",
+     "words": "Tendrils of energy connected them at levels deeper than the physical",
+     "occ": [
+      "w12172",
+      "w38occ18",
+      "w375",
+      "w1007",
+      "w147occ4",
+      "w220occ3",
+      "w4055",
+      "w847occ3",
+      "w253",
+      "w20occ74",
+      "w192occ2"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w12172",
+     "in_pass2": true
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "deeper than the physical",
+     "occ": [
+      "w847occ3",
+      "w253",
+      "w20occ74",
+      "w192occ2"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w847occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 86,
+     "kind": "appearance",
+     "words": "Tendrils",
+     "occ": [
+      "w12172"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w12172",
+     "in_pass2": true
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "deeper than the physical",
+     "occ": [
+      "w847occ3",
+      "w253",
+      "w20occ74",
+      "w192occ2"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w847occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 104,
+     "kind": "appearance",
+     "words": "Instead of the living, responsive metal Tran knew, this version was perfect, cold, lifeless",
+     "occ": [
+      "w1025",
+      "w38occ24",
+      "w20occ89",
+      "w470occ2",
+      "p26occ94",
+      "w2563",
+      "w6899",
+      "w5453occ26",
+      "w2776",
+      "p26occ95",
+      "w530occ5",
+      "w13537occ2",
+      "w69occ20",
+      "w585occ2",
+      "p26occ96",
+      "w2268occ3",
+      "p26occ97",
+      "w5884"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1025",
+     "in_pass2": false
+    },
+    {
+     "line": 106,
+     "kind": "appearance",
+     "words": "The armor and bearer united by removing all that makes you flawed",
+     "occ": [
+      "w10occ34",
+      "w7457occ20",
+      "w24occ15",
+      "w18316occ4",
+      "w2945occ2",
+      "w618occ5",
+      "w6574",
+      "w148occ2",
+      "w60occ18",
+      "w3932",
+      "w1279occ14",
+      "w4761"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ34",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "appearance",
+     "words": "warm and vibrant from Tran and his armor",
+     "occ": [
+      "w2261",
+      "w24occ22",
+      "w11145",
+      "w63occ12",
+      "w5453occ37",
+      "w24occ23",
+      "w136occ21",
+      "w7457occ27"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w2261",
+     "in_pass2": false
+    },
+    {
+     "line": 158,
+     "kind": "appearance",
+     "words": "its consciousness expanding once again",
+     "occ": [
+      "w265occ22",
+      "w30occ10",
+      "w2177",
+      "w351",
+      "w239occ5"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w265occ22",
+     "in_pass2": false
+    },
+    {
+     "line": 158,
+     "kind": "appearance",
+     "words": "the armor's awareness was nearly complete",
+     "occ": [
+      "w20occ136",
+      "w7457occ30",
+      "p117occ27",
+      "w83occ2",
+      "w69occ27",
+      "w2109occ2",
+      "w2639"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ136",
+     "in_pass2": false
+    },
+    {
+     "line": 186,
+     "kind": "appearance",
+     "words": "Four fragments pulsed in steady rhythm across his chest",
+     "occ": [
+      "w1434occ3",
+      "w1950occ11",
+      "w2167occ5",
+      "w19occ26",
+      "w348",
+      "w2060occ2",
+      "w84occ4",
+      "w136occ28",
+      "w1927occ4"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1434occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 186,
+     "kind": "appearance",
+     "words": "The armor felt... different. More present, more aware, more genuinely partnered with his own consciousness",
+     "occ": [
+      "w10occ63",
+      "w7457occ34",
+      "w1077occ12",
+      "p7occ165",
+      "p7occ166",
+      "p7occ167",
+      "w390occ6",
+      "p7occ168",
+      "w1167",
+      "w681occ2",
+      "p26occ170",
+      "w359occ8",
+      "w1827",
+      "p26occ171",
+      "w359occ9",
+      "w3620",
+      "w18525",
+      "w88occ40",
+      "w136occ29",
+      "w928occ4",
+      "w30occ12"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ63",
+     "in_pass2": false
+    },
+    {
+     "line": 212,
+     "kind": "appearance",
+     "words": "its four fragments creating a rhythm like a heartbeat",
+     "occ": [
+      "w265occ27",
+      "w296occ2",
+      "w1950occ13",
+      "w588occ3",
+      "w27occ26",
+      "w2060occ4",
+      "w32occ9",
+      "w27occ27",
+      "w1450"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w265occ27",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 108,
+     "kind": "place",
+     "words": "I let the armor consume me",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 110,
+     "kind": "place",
+     "words": "I am what happens when you consume the armor",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 140,
+     "kind": "place",
+     "words": "seize the armor's power while suppressing its consciousness",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 144,
+     "kind": "place",
+     "words": "The three fragments blazed with unified light",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 160,
+     "kind": "place",
+     "words": "The armor's gratitude for being accepted, flaws and all",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 180,
+     "kind": "place",
+     "words": "Four fragments unified had brought it close to full awareness",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 190,
+     "kind": "place",
+     "words": "The armor becomes complete, Zaron awakens fully",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 206,
+     "kind": "place",
+     "words": "What if the completion of the armor demanded a price neither of them had anticipated",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 224,
+     "kind": "place",
+     "words": "The armor pulsed once in response",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 14.2,
+    "truncated": false,
+    "prompt_tokens": 3494,
+    "generated_tokens": 583,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\no15 | place\no16 | place\no17 | place\no18 | place\no19 | place\no20 | place\no21 | place\no22 | place\no23 | place\no24 | place\no25 | place\no26 | place\no27 | place\no28 | place\no29 | place\no30 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | yes\nf5 | yes\nf6 | yes\n74 | appearance | the armor had consumed him entirely, leaving only a hollow shell that moved with mechanical purpose\n84 | surroundings | the mirrors shifted, their surfaces rippling like water\n86 | appearance | Tendrils of energy connected them at levels deeper than the physical\n86 | surroundings | deeper than the physical\n86 | appearance | Tendrils\n86 | surroundings | deeper than the physical\n104 | appearance | Instead of the living, responsive metal Tran knew, this version was perfect, cold, lifeless\n106 | appearance | The armor and bearer united by removing all that makes you flawed\n108 | place | I let the armor consume me\n110 | place | I am what happens when you consume the armor\n136 | appearance | warm and vibrant from Tran and his armor\n140 | place | seize the armor's power while suppressing its consciousness\n144 | place | The three fragments blazed with unified light\n158 | appearance | its consciousness expanding once again\n158 | appearance | the armor's awareness was nearly complete\n160 | place | The armor's gratitude for being accepted, flaws and all\n180 | place | Four fragments unified had brought it close to full awareness\n186 | appearance | Four fragments pulsed in steady rhythm across his chest\n186 | appearance | The armor felt... different. More present, more aware, more genuinely partnered with his own consciousness\n190 | place | The armor becomes complete, Zaron awakens fully\n206 | place | What if the completion of the armor demanded a price neither of them had anticipated\n212 | appearance | its four fragments creating a rhythm like a heartbeat\n224 | place | The armor pulsed once in response"
+  },
+  {
+   "key": "narrow mountain path",
+   "variants": [
+    {
+     "surface": "the narrow mountain path",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ12"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w7153",
+     "occs": [
+      "w7153",
+      "w717occ2",
+      "w5188"
+     ],
+     "line": 14,
+     "text": "narrow mountain path",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the narrow mountain path",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "narrow mountain path",
+     "ref": "ancestral_debt/the_white_mirror#w7153",
+     "place": "the narrow mountain path",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "mountain",
+     "ref": "ancestral_debt/the_white_mirror#w717occ2",
+     "place": "the narrow mountain path",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "frigid air",
+     "ref": "ancestral_debt/the_white_mirror#w7618",
+     "place": "the narrow mountain path",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "peaks",
+     "ref": "ancestral_debt/the_white_mirror#w2577occ2",
+     "place": "the narrow mountain path",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "frigid air",
+     "occ": [
+      "w7618",
+      "w1245occ3"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w7618",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "peaks ahead",
+     "occ": [
+      "w2577occ2",
+      "w1807"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w2577occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n14 | surroundings | frigid air\n14 | surroundings | peaks ahead"
+  },
+  {
+   "key": "mountain path",
+   "variants": [
+    {
+     "surface": "mountain path",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w717occ6"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w717occ2",
+     "occs": [
+      "w717occ2",
+      "w5188"
+     ],
+     "line": 14,
+     "text": "mountain path",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w717occ6",
+     "occs": [
+      "w717occ6",
+      "w5188occ5"
+     ],
+     "line": 188,
+     "text": "mountain path",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain path",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 188,
+     "words": "down the mountain path",
+     "ref": "ancestral_debt/the_white_mirror#w402",
+     "place": "mountain path",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "narrow mountain path",
+     "occ": [
+      "w7153",
+      "w717occ2",
+      "w5188"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w7153",
+     "in_pass2": false
+    },
+    {
+     "line": 188,
+     "kind": "surroundings",
+     "words": "down the mountain path",
+     "occ": [
+      "w402",
+      "w20occ158",
+      "w717occ6",
+      "w5188occ5"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w402",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 716,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n14 | surroundings | narrow mountain path\n188 | surroundings | down the mountain path"
+  },
+  {
+   "key": "dragon mail",
+   "variants": [
+    {
+     "surface": "The Dragon Mail",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_white_mirror#w10occ36"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535",
+     "occs": [
+      "w4535",
+      "w8918"
+     ],
+     "line": 6,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ2",
+     "occs": [
+      "w4535occ2",
+      "w8918occ2"
+     ],
+     "line": 16,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ3",
+     "occs": [
+      "w4535occ3",
+      "w8918occ3"
+     ],
+     "line": 30,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ4",
+     "occs": [
+      "w4535occ4",
+      "w8918occ4"
+     ],
+     "line": 40,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ5",
+     "occs": [
+      "w4535occ5",
+      "w8918occ5"
+     ],
+     "line": 56,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ6",
+     "occs": [
+      "w4535occ6",
+      "w8918occ6"
+     ],
+     "line": 58,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ7",
+     "occs": [
+      "w4535occ7",
+      "w8918occ7"
+     ],
+     "line": 66,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ8",
+     "occs": [
+      "w4535occ8",
+      "w8918occ8"
+     ],
+     "line": 74,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ9",
+     "occs": [
+      "w4535occ9",
+      "w8918occ9"
+     ],
+     "line": 78,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ10",
+     "occs": [
+      "w4535occ10",
+      "w8918occ10"
+     ],
+     "line": 90,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ11",
+     "occs": [
+      "w4535occ11",
+      "w8918occ11"
+     ],
+     "line": 98,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ12",
+     "occs": [
+      "w4535occ12",
+      "w8918occ12"
+     ],
+     "line": 104,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ13",
+     "occs": [
+      "w4535occ13",
+      "w8918occ13"
+     ],
+     "line": 112,
+     "text": "Dragon Mail",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ14",
+     "occs": [
+      "w4535occ14",
+      "w8918occ14"
+     ],
+     "line": 116,
+     "text": "Dragon Mail",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ15",
+     "occs": [
+      "w4535occ15",
+      "w8918occ15"
+     ],
+     "line": 120,
+     "text": "Dragon Mail",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ16",
+     "occs": [
+      "w4535occ16",
+      "w8918occ16"
+     ],
+     "line": 124,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ17",
+     "occs": [
+      "w4535occ17",
+      "w8918occ17"
+     ],
+     "line": 132,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ18",
+     "occs": [
+      "w4535occ18",
+      "w8918occ18"
+     ],
+     "line": 144,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ19",
+     "occs": [
+      "w4535occ19",
+      "w8918occ19"
+     ],
+     "line": 152,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ20",
+     "occs": [
+      "w4535occ20",
+      "w8918occ20"
+     ],
+     "line": 158,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ21",
+     "occs": [
+      "w4535occ21",
+      "w8918occ21"
+     ],
+     "line": 178,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ22",
+     "occs": [
+      "w4535occ22",
+      "w8918occ22"
+     ],
+     "line": 180,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ23",
+     "occs": [
+      "w4535occ23",
+      "w8918occ23"
+     ],
+     "line": 186,
+     "text": "Dragon Mail",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ24",
+     "occs": [
+      "w4535occ24",
+      "w8918occ24"
+     ],
+     "line": 194,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ25",
+     "occs": [
+      "w4535occ25",
+      "w8918occ25"
+     ],
+     "line": 206,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ26",
+     "occs": [
+      "w4535occ26",
+      "w8918occ26"
+     ],
+     "line": 212,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4535occ27",
+     "occs": [
+      "w4535occ27",
+      "w8918occ27"
+     ],
+     "line": 220,
+     "text": "Dragon Mail",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     112,
+     112
+    ],
+    [
+     116,
+     116
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     178,
+     178
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     194,
+     194
+    ],
+    [
+     206,
+     206
+    ],
+    [
+     212,
+     212
+    ],
+    [
+     220,
+     220
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Dragon Mail",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    16,
+    30,
+    40,
+    56,
+    58,
+    66,
+    74,
+    78,
+    90,
+    98,
+    104,
+    112,
+    116,
+    120,
+    124,
+    132,
+    144,
+    152,
+    158,
+    178,
+    180,
+    186,
+    194,
+    206,
+    212,
+    220
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 112,
+     "words": "The Dragon Mail on Tran's body",
+     "ref": "ancestral_debt/the_white_mirror#w10occ36",
+     "place": "The Dragon Mail",
+     "verdict": "yes"
+    },
+    {
+     "line": 112,
+     "words": "plates",
+     "ref": "ancestral_debt/the_white_mirror#w157occ4",
+     "place": "The Dragon Mail",
+     "verdict": "yes"
+    },
+    {
+     "line": 120,
+     "words": "The Dragon Mail thrummed with alarm",
+     "ref": "ancestral_debt/the_white_mirror#w10occ39",
+     "place": "The Dragon Mail",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 6,
+     "kind": "place",
+     "words": "the Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 16,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 30,
+     "kind": "place",
+     "words": "the Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 56,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 58,
+     "kind": "place",
+     "words": "the Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 66,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 74,
+     "kind": "place",
+     "words": "the Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 78,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 90,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 98,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 104,
+     "kind": "place",
+     "words": "the Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 112,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 116,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 120,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 124,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 132,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 144,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 152,
+     "kind": "place",
+     "words": "the Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 158,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 178,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 180,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 186,
+     "kind": "place",
+     "words": "the Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 194,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 206,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 212,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 220,
+     "kind": "place",
+     "words": "The Dragon Mail",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 10.5,
+    "truncated": false,
+    "prompt_tokens": 2913,
+    "generated_tokens": 426,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\no15 | place\no16 | place\no17 | place\no18 | place\no19 | place\no20 | place\no21 | place\no22 | place\no23 | place\no24 | place\no25 | place\no26 | place\no27 | place\nf1 | yes\nf2 | yes\nf3 | yes\n6 | place | the Dragon Mail\n16 | place | The Dragon Mail\n30 | place | the Dragon Mail\n40 | place | The Dragon Mail\n56 | place | The Dragon Mail\n58 | place | the Dragon Mail\n66 | place | The Dragon Mail\n74 | place | the Dragon Mail\n78 | place | The Dragon Mail\n90 | place | The Dragon Mail\n98 | place | The Dragon Mail\n104 | place | the Dragon Mail\n112 | place | The Dragon Mail\n116 | place | The Dragon Mail\n120 | place | The Dragon Mail\n124 | place | The Dragon Mail\n132 | place | The Dragon Mail\n144 | place | The Dragon Mail\n152 | place | the Dragon Mail\n158 | place | The Dragon Mail\n178 | place | The Dragon Mail\n180 | place | The Dragon Mail\n186 | place | the Dragon Mail\n194 | place | The Dragon Mail\n206 | place | The Dragon Mail\n212 | place | The Dragon Mail\n220 | place | The Dragon Mail"
+  },
+  {
+   "key": "mountains",
+   "variants": [
+    {
+     "surface": "the mountains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ18"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2184",
+     "occs": [
+      "w2184"
+     ],
+     "line": 20,
+     "text": "mountains",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2184occ2",
+     "occs": [
+      "w2184occ2"
+     ],
+     "line": 54,
+     "text": "mountains",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountains",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    22,
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "distant rumble echoed across the mountains",
+     "ref": "ancestral_debt/the_white_mirror#w1707",
+     "place": "the mountains",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "Avalanches were common in these peaks",
+     "ref": "ancestral_debt/the_white_mirror#w19222",
+     "place": "the mountains",
+     "verdict": "yes"
+    },
+    {
+     "line": 22,
+     "words": "peaceful appearance of the snow-covered slopes",
+     "ref": "ancestral_debt/the_white_mirror#w6646",
+     "place": "the mountains",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "distant rumble echoed across the mountains",
+     "occ": [
+      "w1707",
+      "w1855",
+      "w2236",
+      "w84occ2",
+      "w20occ18",
+      "w2184"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1707",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "Avalanches were common in these peaks",
+     "occ": [
+      "w19222",
+      "w365",
+      "w6540",
+      "w19occ8",
+      "w511",
+      "w2577occ3"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w19222",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "peaceful appearance of the snow-covered slopes",
+     "occ": [
+      "w6646",
+      "w1507",
+      "w38occ4",
+      "w20occ21",
+      "w2130occ2",
+      "p189occ3",
+      "w3180occ2",
+      "w438occ2"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w6646",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 759,
+    "generated_tokens": 65,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | yes\nf2 | yes\nf3 | no\n20 | surroundings | distant rumble echoed across the mountains\n20 | surroundings | Avalanches were common in these peaks\n22 | surroundings | peaceful appearance of the snow-covered slopes"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w340occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 20,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 52,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 176,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 218,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     176,
+     176
+    ],
+    [
+     218,
+     218
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "their territory",
+   "variants": [
+    {
+     "surface": "their territory",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w48occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w48occ4",
+     "occs": [
+      "w48occ4",
+      "w2710"
+     ],
+     "line": 24,
+     "text": "their territory",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their territory",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22,
+    24,
+    26
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 22,
+     "words": "peaceful appearance of the snow-covered slopes",
+     "ref": "ancestral_debt/the_white_mirror#w6646",
+     "place": "their territory",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "boulders arranged in patterns",
+     "ref": "ancestral_debt/the_white_mirror#w19224",
+     "place": "their territory",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "peaks",
+     "ref": "ancestral_debt/the_white_mirror#w2577occ4",
+     "place": "their territory",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "snow formations",
+     "ref": "ancestral_debt/the_white_mirror#w2130occ3",
+     "place": "their territory",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "alias",
+     "words": "their territory",
+     "occ": [
+      "w48occ4",
+      "w2710"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w48occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 747,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n24 | alias | their territory"
+  },
+  {
+   "key": "plateau",
+   "variants": [
+    {
+     "surface": "a plateau",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w27occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w11402",
+     "occs": [
+      "w11402"
+     ],
+     "line": 34,
+     "text": "plateau",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a plateau",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34,
+    36
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 34,
+     "words": "clearly artificial, its edges too perfect to be natural",
+     "ref": "ancestral_debt/the_white_mirror#w612",
+     "place": "a plateau",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "a structure that defied easy description: part monument, part dwelling",
+     "ref": "ancestral_debt/the_white_mirror#w27occ5",
+     "place": "a plateau",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "built from stones so massive they seemed impossible to move by any conventional means",
+     "ref": "ancestral_debt/the_white_mirror#w772",
+     "place": "a plateau",
+     "verdict": "no"
+    },
+    {
+     "line": 36,
+     "words": "outer boundary of Titanborn territory",
+     "ref": "ancestral_debt/the_white_mirror#w12468",
+     "place": "a plateau",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 34,
+     "kind": "appearance",
+     "words": "a plateau carved into the mountainside",
+     "occ": [
+      "w27occ4",
+      "w11402",
+      "w443",
+      "w65occ2",
+      "w20occ29",
+      "w5814"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w27occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "its edges too perfect to be natural",
+     "occ": [
+      "w265occ5",
+      "w203",
+      "w2041",
+      "w585",
+      "w71occ11",
+      "w368occ2",
+      "w1888"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w265occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "At its center stood a structure that defied easy description",
+     "occ": [
+      "w2094",
+      "w265occ6",
+      "w2070",
+      "w464",
+      "w27occ5",
+      "w1594",
+      "w60occ4",
+      "w5763occ2",
+      "w6693",
+      "w6073"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "appearance",
+     "words": "part monument, part dwelling",
+     "occ": [
+      "w1825",
+      "w4239",
+      "p26occ32",
+      "w1825occ2",
+      "w11847"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1825",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "appearance",
+     "words": "built from stones so massive they seemed impossible to move by any conventional means",
+     "occ": [
+      "w772",
+      "w63",
+      "w1886",
+      "w559",
+      "w420occ2",
+      "w139occ4",
+      "w780occ2",
+      "w802",
+      "w71occ12",
+      "w578",
+      "w618",
+      "w254",
+      "w5174",
+      "w842"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w772",
+     "in_pass2": true
+    },
+    {
+     "line": 36,
+     "kind": "surroundings",
+     "words": "The outer boundary of Titanborn territory",
+     "occ": [
+      "w10occ13",
+      "w12468",
+      "w1047",
+      "w38occ8",
+      "w19221occ4",
+      "w2710occ2"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ13",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 741,
+    "generated_tokens": 112,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n34 | appearance | a plateau carved into the mountainside\n34 | surroundings | its edges too perfect to be natural\n34 | surroundings | At its center stood a structure that defied easy description\n34 | appearance | part monument, part dwelling\n34 | appearance | built from stones so massive they seemed impossible to move by any conventional means\n36 | surroundings | The outer boundary of Titanborn territory"
+  },
+  {
+   "key": "mountainside",
+   "variants": [
+    {
+     "surface": "the mountainside",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ29"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w5814",
+     "occs": [
+      "w5814"
+     ],
+     "line": 34,
+     "text": "mountainside",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountainside",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 34,
+     "words": "plateau",
+     "ref": "ancestral_debt/the_white_mirror#w11402",
+     "place": "the mountainside",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "mountainside",
+     "ref": "ancestral_debt/the_white_mirror#w5814",
+     "place": "the mountainside",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "structure",
+     "ref": "ancestral_debt/the_white_mirror#w1594",
+     "place": "the mountainside",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "stones",
+     "ref": "ancestral_debt/the_white_mirror#w1886",
+     "place": "the mountainside",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "a plateau carved into the mountainside",
+     "occ": [
+      "w27occ4",
+      "w11402",
+      "w443",
+      "w65occ2",
+      "w20occ29",
+      "w5814"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w27occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 682,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\n34 | surroundings | a plateau carved into the mountainside"
+  },
+  {
+   "key": "structure",
+   "variants": [
+    {
+     "surface": "a structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w27occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w1594",
+     "occs": [
+      "w1594"
+     ],
+     "line": 34,
+     "text": "structure",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w1594occ2",
+     "occs": [
+      "w1594occ2"
+     ],
+     "line": 38,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w1594occ3",
+     "occs": [
+      "w1594occ3"
+     ],
+     "line": 46,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a structure",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34,
+    38,
+    46
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 34,
+     "words": "clearly artificial, its edges too perfect to be natural",
+     "ref": "ancestral_debt/the_white_mirror#w612",
+     "place": "a structure",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "part monument, part dwelling",
+     "ref": "ancestral_debt/the_white_mirror#w1825",
+     "place": "a structure",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "built from stones so massive they seemed impossible to move by any conventional means",
+     "ref": "ancestral_debt/the_white_mirror#w772",
+     "place": "a structure",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "At its center stood a structure",
+     "ref": "ancestral_debt/the_white_mirror#w2094",
+     "place": "a structure",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "plateau carved into the mountainside",
+     "ref": "ancestral_debt/the_white_mirror#w11402",
+     "place": "a structure",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 34,
+     "kind": "appearance",
+     "words": "part monument, part dwelling, built from stones so massive they seemed impossible to move by any conventional means",
+     "occ": [
+      "w1825",
+      "w4239",
+      "p26occ32",
+      "w1825occ2",
+      "w11847",
+      "p26occ33",
+      "w772",
+      "w63",
+      "w1886",
+      "w559",
+      "w420occ2",
+      "w139occ4",
+      "w780occ2",
+      "w802",
+      "w71occ12",
+      "w578",
+      "w618",
+      "w254",
+      "w5174",
+      "w842"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1825",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "plateau carved into the mountainside",
+     "occ": [
+      "w11402",
+      "w443",
+      "w65occ2",
+      "w20occ29",
+      "w5814"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w11402",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "spatial",
+     "words": "At its center",
+     "occ": [
+      "w2094",
+      "w265occ6",
+      "w2070"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "Snow cascaded from the structure's roof",
+     "occ": [
+      "w12039",
+      "w2138",
+      "w63occ3",
+      "w20occ32",
+      "w1594occ2",
+      "p117occ6",
+      "w10232"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w12039",
+     "in_pass2": false
+    },
+    {
+     "line": 38,
+     "kind": "spatial",
+     "words": "The entrance—a doorway three times the height of a normal man",
+     "occ": [
+      "w10occ14",
+      "w3573",
+      "p9occ6",
+      "w27occ6",
+      "w9098",
+      "w696occ2",
+      "w853",
+      "w20occ33",
+      "w2390",
+      "w38occ9",
+      "w27occ7",
+      "w5638",
+      "w10598"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ14",
+     "in_pass2": false
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "darkness beyond",
+     "occ": [
+      "w1694",
+      "w378"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1694",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "its ceiling lost in darkness above",
+     "occ": [
+      "w265occ7",
+      "w4928",
+      "w314occ2",
+      "w19occ10",
+      "w1694occ2",
+      "w1213"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w265occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "Massive columns supported the structure",
+     "occ": [
+      "w455",
+      "w14325",
+      "w6338",
+      "w20occ38",
+      "w1594occ3"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w455",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "each one carved with symbols that seemed to shift when viewed directly",
+     "occ": [
+      "w198occ5",
+      "w556",
+      "w443occ2",
+      "w88occ9",
+      "w6460",
+      "w60occ5",
+      "w780occ3",
+      "w71occ15",
+      "w73occ2",
+      "w722occ3",
+      "w5351",
+      "w2272"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w198occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.7,
+    "truncated": false,
+    "prompt_tokens": 918,
+    "generated_tokens": 168,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n34 | appearance | part monument, part dwelling, built from stones so massive they seemed impossible to move by any conventional means\n34 | surroundings | plateau carved into the mountainside\n34 | spatial | At its center\n38 | surroundings | Snow cascaded from the structure's roof\n38 | spatial | The entrance—a doorway three times the height of a normal man\n38 | surroundings | darkness beyond\n46 | surroundings | its ceiling lost in darkness above\n46 | surroundings | Massive columns supported the structure\n46 | surroundings | each one carved with symbols that seemed to shift when viewed directly"
+  },
+  {
+   "key": "stones",
+   "variants": [
+    {
+     "surface": "stones",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w1886"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w1886",
+     "occs": [
+      "w1886"
+     ],
+     "line": 34,
+     "text": "stones",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "structure's roof",
+   "variants": [
+    {
+     "surface": "the structure's roof",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ32"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w1594occ2",
+     "occs": [
+      "w1594occ2",
+      "p117occ6",
+      "w10232"
+     ],
+     "line": 38,
+     "text": "structure's roof",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the structure's roof",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "Snow cascaded from the structure's roof",
+     "ref": "ancestral_debt/the_white_mirror#w12039",
+     "place": "the structure's roof",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "doorway three times the height of a normal man",
+     "ref": "ancestral_debt/the_white_mirror#w9098",
+     "place": "the structure's roof",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "darkness beyond",
+     "ref": "ancestral_debt/the_white_mirror#w1694",
+     "place": "the structure's roof",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "Snow cascaded from the structure's roof",
+     "occ": [
+      "w12039",
+      "w2138",
+      "w63occ3",
+      "w20occ32",
+      "w1594occ2",
+      "p117occ6",
+      "w10232"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w12039",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 685,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n38 | surroundings | Snow cascaded from the structure's roof"
+  },
+  {
+   "key": "entrance",
+   "variants": [
+    {
+     "surface": "The entrance",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w10occ14"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w3573",
+     "occs": [
+      "w3573"
+     ],
+     "line": 38,
+     "text": "entrance",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w3573occ2",
+     "occs": [
+      "w3573occ2"
+     ],
+     "line": 178,
+     "text": "entrance",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ],
+    [
+     178,
+     178
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The entrance",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38,
+    178
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "darkness beyond",
+     "ref": "ancestral_debt/the_white_mirror#w1694",
+     "place": "The entrance",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "doorway three times the height of a normal man",
+     "ref": "ancestral_debt/the_white_mirror#w9098",
+     "place": "The entrance",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "structure's roof",
+     "ref": "ancestral_debt/the_white_mirror#w1594occ2",
+     "place": "The entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "Snow cascaded",
+     "ref": "ancestral_debt/the_white_mirror#w12039",
+     "place": "The entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "darkness",
+     "ref": "ancestral_debt/the_white_mirror#w1694",
+     "place": "The entrance",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "appearance",
+     "words": "a doorway three times the height of a normal man",
+     "occ": [
+      "w27occ6",
+      "w9098",
+      "w696occ2",
+      "w853",
+      "w20occ33",
+      "w2390",
+      "w38occ9",
+      "w27occ7",
+      "w5638",
+      "w10598"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w27occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "darkness beyond",
+     "occ": [
+      "w1694",
+      "w378"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1694",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "Snow cascaded from the structure's roof",
+     "occ": [
+      "w12039",
+      "w2138",
+      "w63occ3",
+      "w20occ32",
+      "w1594occ2",
+      "p117occ6",
+      "w10232"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w12039",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 788,
+    "generated_tokens": 73,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\n38 | appearance | a doorway three times the height of a normal man\n38 | surroundings | darkness beyond\n38 | surroundings | Snow cascaded from the structure's roof"
+  },
+  {
+   "key": "doorway",
+   "variants": [
+    {
+     "surface": "a doorway",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w27occ6"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w9098",
+     "occs": [
+      "w9098"
+     ],
+     "line": 38,
+     "text": "doorway",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a doorway",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "doorway three times the height of a normal man",
+     "ref": "ancestral_debt/the_white_mirror#w9098",
+     "place": "a doorway",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "darkness beyond",
+     "ref": "ancestral_debt/the_white_mirror#w1694",
+     "place": "a doorway",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "structure's roof",
+     "ref": "ancestral_debt/the_white_mirror#w1594occ2",
+     "place": "a doorway",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "appearance",
+     "words": "a doorway three times the height of a normal man",
+     "occ": [
+      "w27occ6",
+      "w9098",
+      "w696occ2",
+      "w853",
+      "w20occ33",
+      "w2390",
+      "w38occ9",
+      "w27occ7",
+      "w5638",
+      "w10598"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w27occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "darkness beyond",
+     "occ": [
+      "w1694",
+      "w378"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1694",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "function",
+     "words": "stood open",
+     "occ": [
+      "w464occ2",
+      "w4455"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w464occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n38 | appearance | a doorway three times the height of a normal man\n38 | surroundings | darkness beyond\n38 | function | stood open"
+  },
+  {
+   "key": "interior",
+   "variants": [
+    {
+     "surface": "The interior",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w10occ16"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2062",
+     "occs": [
+      "w2062"
+     ],
+     "line": 46,
+     "text": "interior",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The interior",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 46,
+     "words": "shadow",
+     "ref": "ancestral_debt/the_white_mirror#w799",
+     "place": "The interior",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "single vast chamber",
+     "ref": "ancestral_debt/the_white_mirror#w1201",
+     "place": "The interior",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "darkness above",
+     "ref": "ancestral_debt/the_white_mirror#w1694occ2",
+     "place": "The interior",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "Massive columns",
+     "ref": "ancestral_debt/the_white_mirror#w455",
+     "place": "The interior",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "structure",
+     "ref": "ancestral_debt/the_white_mirror#w1594occ3",
+     "place": "The interior",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "sunlight",
+     "ref": "ancestral_debt/the_white_mirror#w1400",
+     "place": "The interior",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "dim light",
+     "ref": "ancestral_debt/the_white_mirror#w2901",
+     "place": "The interior",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "enormous space",
+     "ref": "ancestral_debt/the_white_mirror#w823",
+     "place": "The interior",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "appearance",
+     "words": "a single vast chamber, its ceiling lost in darkness above",
+     "occ": [
+      "w27occ8",
+      "w1201",
+      "w2181",
+      "w2662",
+      "p26occ43",
+      "w265occ7",
+      "w4928",
+      "w314occ2",
+      "w19occ10",
+      "w1694occ2",
+      "w1213"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w27occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "Massive columns supported the structure",
+     "occ": [
+      "w455",
+      "w14325",
+      "w6338",
+      "w20occ38",
+      "w1594occ3"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w455",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "sunlight into shadow",
+     "occ": [
+      "w1400",
+      "w65occ3",
+      "w799"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1400",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "At the chamber's far end, barely visible in the dim light",
+     "occ": [
+      "w2094occ2",
+      "w20occ39",
+      "w2662occ2",
+      "p117occ8",
+      "w2165",
+      "w1091",
+      "p26occ45",
+      "w1249",
+      "w1552",
+      "w19occ11",
+      "w20occ40",
+      "w2901",
+      "w1136occ3"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w2094occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 745,
+    "generated_tokens": 101,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | no\nf7 | yes\nf8 | yes\n46 | appearance | a single vast chamber, its ceiling lost in darkness above\n46 | surroundings | Massive columns supported the structure\n46 | surroundings | sunlight into shadow\n48 | surroundings | At the chamber's far end, barely visible in the dim light"
+  },
+  {
+   "key": "single vast chamber",
+   "variants": [
+    {
+     "surface": "a single vast chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w27occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w1201",
+     "occs": [
+      "w1201",
+      "w2181",
+      "w2662"
+     ],
+     "line": 46,
+     "text": "single vast chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a single vast chamber",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 46,
+     "words": "interior was a single vast chamber",
+     "ref": "ancestral_debt/the_white_mirror#w2062",
+     "place": "a single vast chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "ceiling lost in darkness above",
+     "ref": "ancestral_debt/the_white_mirror#w4928",
+     "place": "a single vast chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "Massive columns supported the structure",
+     "ref": "ancestral_debt/the_white_mirror#w455",
+     "place": "a single vast chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "each one carved with symbols that seemed to shift when viewed directly",
+     "ref": "ancestral_debt/the_white_mirror#w198occ5",
+     "place": "a single vast chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "At the chamber's far end",
+     "ref": "ancestral_debt/the_white_mirror#w2094occ2",
+     "place": "a single vast chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "barely visible in the dim light",
+     "ref": "ancestral_debt/the_white_mirror#w1249",
+     "place": "a single vast chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "even the enormous space",
+     "ref": "ancestral_debt/the_white_mirror#w413",
+     "place": "a single vast chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "appearance",
+     "words": "a single vast chamber, its ceiling lost in darkness above",
+     "occ": [
+      "w27occ8",
+      "w1201",
+      "w2181",
+      "w2662",
+      "p26occ43",
+      "w265occ7",
+      "w4928",
+      "w314occ2",
+      "w19occ10",
+      "w1694occ2",
+      "w1213"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w27occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "Massive columns supported the structure, each one carved with symbols that seemed to shift when viewed directly",
+     "occ": [
+      "w455",
+      "w14325",
+      "w6338",
+      "w20occ38",
+      "w1594occ3",
+      "p26occ44",
+      "w198occ5",
+      "w556",
+      "w443occ2",
+      "w88occ9",
+      "w6460",
+      "w60occ5",
+      "w780occ3",
+      "w71occ15",
+      "w73occ2",
+      "w722occ3",
+      "w5351",
+      "w2272"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w455",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "spatial",
+     "words": "At the chamber's far end",
+     "occ": [
+      "w2094occ2",
+      "w20occ39",
+      "w2662occ2",
+      "p117occ8",
+      "w2165",
+      "w1091"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w2094occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "barely visible in the dim light",
+     "occ": [
+      "w1249",
+      "w1552",
+      "w19occ11",
+      "w20occ40",
+      "w2901",
+      "w1136occ3"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1249",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "even the enormous space",
+     "occ": [
+      "w413",
+      "w20occ41",
+      "w823",
+      "w190"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w413",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 772,
+    "generated_tokens": 115,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\n46 | appearance | a single vast chamber, its ceiling lost in darkness above\n46 | surroundings | Massive columns supported the structure, each one carved with symbols that seemed to shift when viewed directly\n48 | spatial | At the chamber's far end\n48 | surroundings | barely visible in the dim light\n48 | surroundings | even the enormous space"
+  },
+  {
+   "key": "massive columns",
+   "variants": [
+    {
+     "surface": "Massive columns",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w455"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w455",
+     "occs": [
+      "w455",
+      "w14325"
+     ],
+     "line": 46,
+     "text": "Massive columns",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Massive columns",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 46,
+     "words": "carved with symbols that seemed to shift when viewed directly",
+     "ref": "ancestral_debt/the_white_mirror#w443occ2",
+     "place": "Massive columns",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "Massive columns",
+     "ref": "ancestral_debt/the_white_mirror#w455",
+     "place": "Massive columns",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "supported the structure",
+     "ref": "ancestral_debt/the_white_mirror#w6338",
+     "place": "Massive columns",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "appearance",
+     "words": "Massive columns",
+     "occ": [
+      "w455",
+      "w14325"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w455",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "interior was a single vast chamber, its ceiling lost in darkness above",
+     "occ": [
+      "w2062",
+      "w69",
+      "w27occ8",
+      "w1201",
+      "w2181",
+      "w2662",
+      "p26occ43",
+      "w265occ7",
+      "w4928",
+      "w314occ2",
+      "w19occ10",
+      "w1694occ2",
+      "w1213"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w2062",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "function",
+     "words": "supported the structure",
+     "occ": [
+      "w6338",
+      "w20occ38",
+      "w1594occ3"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w6338",
+     "in_pass2": true
+    },
+    {
+     "line": 46,
+     "kind": "appearance",
+     "words": "carved with symbols that seemed to shift when viewed directly",
+     "occ": [
+      "w443occ2",
+      "w88occ9",
+      "w6460",
+      "w60occ5",
+      "w780occ3",
+      "w71occ15",
+      "w73occ2",
+      "w722occ3",
+      "w5351",
+      "w2272"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w443occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 675,
+    "generated_tokens": 72,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n46 | appearance | Massive columns\n46 | surroundings | interior was a single vast chamber, its ceiling lost in darkness above\n46 | function | supported the structure\n46 | appearance | carved with symbols that seemed to shift when viewed directly"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ59"
+    },
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w10occ33"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 46,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 48,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 52,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 70,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 72,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2662occ6",
+     "occs": [
+      "w2662occ6"
+     ],
+     "line": 102,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2662occ7",
+     "occs": [
+      "w2662occ7"
+     ],
+     "line": 138,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2662occ8",
+     "occs": [
+      "w2662occ8"
+     ],
+     "line": 164,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2662occ9",
+     "occs": [
+      "w2662occ9"
+     ],
+     "line": 172,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     136,
+     140
+    ],
+    [
+     164,
+     164
+    ],
+    [
+     172,
+     172
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    48,
+    52,
+    70,
+    72,
+    102,
+    136,
+    138,
+    140,
+    164,
+    172
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "air in the chamber shifted, becoming thick with possibility",
+     "ref": "ancestral_debt/the_white_mirror#w1245occ5",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "the chamber around them began to change",
+     "ref": "ancestral_debt/the_white_mirror#w20occ61",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "The walls became reflective",
+     "ref": "ancestral_debt/the_white_mirror#w10occ21",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "showing not just their physical forms but something deeper—the essence beneath appearance",
+     "ref": "ancestral_debt/the_white_mirror#w1633",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 102,
+     "words": "The chamber",
+     "ref": "ancestral_debt/the_white_mirror#w10occ33",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 102,
+     "words": "mirrors",
+     "ref": "ancestral_debt/the_white_mirror#w4760occ5",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "reflective surface",
+     "ref": "ancestral_debt/the_white_mirror#w5059occ2",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "one wall",
+     "ref": "ancestral_debt/the_white_mirror#w556occ6",
+     "place": "The chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "sunlight into shadow",
+     "occ": [
+      "w1400",
+      "w65occ3",
+      "w799"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1400",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "appearance",
+     "words": "a single vast chamber",
+     "occ": [
+      "w27occ8",
+      "w1201",
+      "w2181",
+      "w2662"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w27occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "appearance",
+     "words": "its ceiling lost in darkness above",
+     "occ": [
+      "w265occ7",
+      "w4928",
+      "w314occ2",
+      "w19occ10",
+      "w1694occ2",
+      "w1213"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w265occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "Massive columns supported the structure",
+     "occ": [
+      "w455",
+      "w14325",
+      "w6338",
+      "w20occ38",
+      "w1594occ3"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w455",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "spatial",
+     "words": "the chamber's far end",
+     "occ": [
+      "w20occ39",
+      "w2662occ2",
+      "p117occ8",
+      "w2165",
+      "w1091"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ39",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "barely visible in the dim light",
+     "occ": [
+      "w1249",
+      "w1552",
+      "w19occ11",
+      "w20occ40",
+      "w2901",
+      "w1136occ3"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1249",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "the entire chamber seemed to inhale with him",
+     "occ": [
+      "w20occ43",
+      "w381",
+      "w2662occ3",
+      "w780occ4",
+      "w71occ17",
+      "w19229",
+      "w88occ12",
+      "w3149"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ43",
+     "in_pass2": false
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "the air in the chamber shifted",
+     "occ": [
+      "w20occ58",
+      "w1245occ5",
+      "w19occ14",
+      "w20occ59",
+      "w2662occ4",
+      "w1572"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ58",
+     "in_pass2": true
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "the chamber around them began to change",
+     "occ": [
+      "w20occ61",
+      "w2662occ5",
+      "w267occ2",
+      "w147occ3",
+      "w577",
+      "w71occ22",
+      "w2352"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ61",
+     "in_pass2": true
+    },
+    {
+     "line": 72,
+     "kind": "appearance",
+     "words": "The walls became reflective",
+     "occ": [
+      "w10occ21",
+      "w1114",
+      "w329",
+      "w5059"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ21",
+     "in_pass2": true
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "showing not just their physical forms but something deeper—the essence beneath appearance",
+     "occ": [
+      "w1633",
+      "w51occ6",
+      "w1079occ2",
+      "w48occ7",
+      "w192",
+      "w456",
+      "w55occ8",
+      "w128occ6",
+      "w847occ2",
+      "p9occ11",
+      "w20occ62",
+      "w497",
+      "w341",
+      "w1507occ2"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1633",
+     "in_pass2": true
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "The chamber shifted again",
+     "occ": [
+      "w10occ33",
+      "w2662occ6",
+      "w1572occ4",
+      "w239occ3"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ33",
+     "in_pass2": true
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "the mirrors coalescing into a single vast reflective surface that dominated one wall",
+     "occ": [
+      "w20occ86",
+      "w4760occ5",
+      "w4533",
+      "w65occ5",
+      "w27occ14",
+      "w1201occ2",
+      "w2181occ2",
+      "w5059occ2",
+      "w398",
+      "w60occ15",
+      "w2585occ2",
+      "w556occ6",
+      "w1709"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ86",
+     "in_pass2": true
+    },
+    {
+     "line": 138,
+     "kind": "surroundings",
+     "words": "Kronocht's voice rumbled through the chamber",
+     "occ": [
+      "w19227occ9",
+      "p117occ24",
+      "w1472occ4",
+      "w2202occ3",
+      "w35occ5",
+      "w20occ112",
+      "w2662occ7"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w19227occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 164,
+     "kind": "surroundings",
+     "words": "The chamber trembled with his movement",
+     "occ": [
+      "w10occ54",
+      "w2662occ8",
+      "w2115occ2",
+      "w88occ33",
+      "w136occ25",
+      "w1276occ3"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w10occ54",
+     "in_pass2": false
+    },
+    {
+     "line": 172,
+     "kind": "spatial",
+     "words": "moving toward the chamber's exit",
+     "occ": [
+      "w789occ5",
+      "w174",
+      "w20occ146",
+      "w2662occ9",
+      "p117occ30",
+      "w9865"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w789occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.7,
+    "truncated": false,
+    "prompt_tokens": 1476,
+    "generated_tokens": 295,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | no\nf7 | no\nf8 | yes\n46 | surroundings | sunlight into shadow\n46 | appearance | a single vast chamber\n46 | appearance | its ceiling lost in darkness above\n46 | surroundings | Massive columns supported the structure\n48 | spatial | the chamber's far end\n48 | surroundings | barely visible in the dim light\n52 | surroundings | the entire chamber seemed to inhale with him\n70 | surroundings | the air in the chamber shifted\n72 | surroundings | the chamber around them began to change\n72 | appearance | The walls became reflective\n72 | surroundings | showing not just their physical forms but something deeper—the essence beneath appearance\n102 | surroundings | The chamber shifted again\n102 | surroundings | the mirrors coalescing into a single vast reflective surface that dominated one wall\n138 | surroundings | Kronocht's voice rumbled through the chamber\n164 | surroundings | The chamber trembled with his movement\n172 | spatial | moving toward the chamber's exit"
+  },
+  {
+   "key": "his skin",
+   "variants": [
+    {
+     "surface": "His skin",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w3129"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w136occ2",
+     "occs": [
+      "w136occ2",
+      "w1045"
+     ],
+     "line": 8,
+     "text": "his skin",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w3129",
+     "occs": [
+      "w3129",
+      "w1045occ2"
+     ],
+     "line": 52,
+     "text": "His skin",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "entire chamber",
+   "variants": [
+    {
+     "surface": "the entire chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ43"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w381",
+     "occs": [
+      "w381",
+      "w2662occ3"
+     ],
+     "line": 52,
+     "text": "entire chamber",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the entire chamber",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "living stone, craggy",
+     "ref": "ancestral_debt/the_white_mirror#w470",
+     "place": "the entire chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "gravity itself bent around his form",
+     "ref": "ancestral_debt/the_white_mirror#w1274",
+     "place": "the entire chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "the entire chamber",
+     "ref": "ancestral_debt/the_white_mirror#w20occ43",
+     "place": "the entire chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "as if gravity itself bent around his form",
+     "occ": [
+      "w52occ8",
+      "w75occ2",
+      "w1274",
+      "w271occ2",
+      "w1321",
+      "w267",
+      "w136occ9",
+      "w25"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w52occ8",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 687,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\nf3 | yes\n52 | surroundings | as if gravity itself bent around his form"
+  },
+  {
+   "key": "tran's skin",
+   "variants": [
+    {
+     "surface": "Tran's skin",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_white_mirror#w5453occ12"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w5453occ12",
+     "occs": [
+      "w5453occ12",
+      "p117occ13",
+      "w1045occ3"
+     ],
+     "line": 66,
+     "text": "Tran's skin",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w5453occ55",
+     "occs": [
+      "w5453occ55",
+      "p117occ37",
+      "w1045occ4"
+     ],
+     "line": 220,
+     "text": "Tran's skin",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ],
+    [
+     220,
+     220
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mirrors",
+   "variants": [
+    {
+     "surface": "the mirrors",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ63"
+    },
+    {
+     "surface": "The mirrors",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w10occ25"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4760",
+     "occs": [
+      "w4760"
+     ],
+     "line": 74,
+     "text": "mirrors",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4760occ2",
+     "occs": [
+      "w4760occ2"
+     ],
+     "line": 76,
+     "text": "mirrors",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4760occ3",
+     "occs": [
+      "w4760occ3"
+     ],
+     "line": 84,
+     "text": "mirrors",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4760occ4",
+     "occs": [
+      "w4760occ4"
+     ],
+     "line": 94,
+     "text": "mirrors",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4760occ5",
+     "occs": [
+      "w4760occ5"
+     ],
+     "line": 102,
+     "text": "mirrors",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w4760occ6",
+     "occs": [
+      "w4760occ6"
+     ],
+     "line": 218,
+     "text": "mirrors",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     74,
+     74
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     94,
+     94
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     218,
+     218
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mirrors",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "The mirrors",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    72,
+    74,
+    76,
+    84,
+    94,
+    102,
+    218
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 72,
+     "words": "the chamber around them",
+     "ref": "ancestral_debt/the_white_mirror#w20occ61",
+     "place": "the mirrors",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "The walls became reflective",
+     "ref": "ancestral_debt/the_white_mirror#w10occ21",
+     "place": "the mirrors",
+     "verdict": "yes"
+    },
+    {
+     "line": 74,
+     "words": "each reflection was different",
+     "ref": "ancestral_debt/the_white_mirror#w198occ6",
+     "place": "the mirrors",
+     "verdict": "yes"
+    },
+    {
+     "line": 74,
+     "words": "the mirrors",
+     "ref": "ancestral_debt/the_white_mirror#w20occ63",
+     "place": "the mirrors",
+     "verdict": "yes"
+    },
+    {
+     "line": 84,
+     "words": "surfaces rippling like water",
+     "ref": "ancestral_debt/the_white_mirror#w1380",
+     "place": "The mirrors",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 74,
+     "kind": "appearance",
+     "words": "multiplied infinitely",
+     "occ": [
+      "w2494",
+      "w7139"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w2494",
+     "in_pass2": false
+    },
+    {
+     "line": 74,
+     "kind": "surroundings",
+     "words": "the armor had consumed him entirely",
+     "occ": [
+      "w20occ65",
+      "w7457occ10",
+      "w98occ10",
+      "w5555",
+      "w3149occ2",
+      "w525"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ65",
+     "in_pass2": false
+    },
+    {
+     "line": 74,
+     "kind": "appearance",
+     "words": "a hollow shell",
+     "occ": [
+      "w27occ12",
+      "w7604",
+      "w4737"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w27occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 74,
+     "kind": "appearance",
+     "words": "aged beyond measure",
+     "occ": [
+      "w2858",
+      "w378occ2",
+      "w2042"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w2858",
+     "in_pass2": false
+    },
+    {
+     "line": 76,
+     "kind": "function",
+     "words": "show possibility",
+     "occ": [
+      "w1604",
+      "w2419occ2"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1604",
+     "in_pass2": false
+    },
+    {
+     "line": 84,
+     "kind": "appearance",
+     "words": "rippling like water",
+     "occ": [
+      "w1946",
+      "w32occ4",
+      "w571"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w1946",
+     "in_pass2": true
+    },
+    {
+     "line": 84,
+     "kind": "surroundings",
+     "words": "the present",
+     "occ": [
+      "w20occ72",
+      "w681"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ72",
+     "in_pass2": false
+    },
+    {
+     "line": 84,
+     "kind": "appearance",
+     "words": "the armor as it truly was",
+     "occ": [
+      "w20occ73",
+      "w7457occ14",
+      "w52occ13",
+      "w281occ12",
+      "w730occ4",
+      "w69occ8"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ73",
+     "in_pass2": false
+    },
+    {
+     "line": 94,
+     "kind": "function",
+     "words": "seeing the possible futures",
+     "occ": [
+      "w5997occ2",
+      "w20occ78",
+      "w238",
+      "w5517occ2"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w5997occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 102,
+     "kind": "appearance",
+     "words": "a single vast reflective surface",
+     "occ": [
+      "w27occ14",
+      "w1201occ2",
+      "w2181occ2",
+      "w5059occ2",
+      "w398"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w27occ14",
+     "in_pass2": false
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "dominated one wall",
+     "occ": [
+      "w2585occ2",
+      "w556occ6",
+      "w1709"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w2585occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 218,
+     "kind": "figurative",
+     "words": "clear as mirrors",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.0,
+    "truncated": false,
+    "prompt_tokens": 1074,
+    "generated_tokens": 176,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | place\no5 | place\no6 | figurative\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\n74 | appearance | multiplied infinitely\n74 | surroundings | the armor had consumed him entirely\n74 | appearance | a hollow shell\n74 | appearance | aged beyond measure\n76 | function | show possibility\n84 | appearance | rippling like water\n84 | surroundings | the present\n84 | appearance | the armor as it truly was\n94 | function | seeing the possible futures\n102 | appearance | a single vast reflective surface\n102 | surroundings | dominated one wall\n218 | figurative | clear as mirrors"
+  },
+  {
+   "key": "mountain",
+   "variants": [
+    {
+     "surface": "the mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w20occ147"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w717",
+     "occs": [
+      "w717"
+     ],
+     "line": 8,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w717occ2",
+     "occs": [
+      "w717occ2"
+     ],
+     "line": 14,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w717occ3",
+     "occs": [
+      "w717occ3"
+     ],
+     "line": 172,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w717occ4",
+     "occs": [
+      "w717occ4"
+     ],
+     "line": 178,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w717occ5",
+     "occs": [
+      "w717occ5"
+     ],
+     "line": 186,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w717occ6",
+     "occs": [
+      "w717occ6"
+     ],
+     "line": 188,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     172,
+     172
+    ],
+    [
+     178,
+     178
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountain",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    14,
+    172,
+    178,
+    186,
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 172,
+     "words": "steps that shook the mountain",
+     "ref": "ancestral_debt/the_white_mirror#w1401",
+     "place": "the mountain",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 1105,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective | thin mountain air\no2 | place | narrow mountain path\no3 | place | steps that shook the mountain\no4 | adjective | mountain light\no5 | place | mountain air\no6 | place | down the mountain path\nf1 | yes"
+  },
+  {
+   "key": "places",
+   "variants": [
+    {
+     "surface": "places",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w951"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w951",
+     "occs": [
+      "w951"
+     ],
+     "line": 176,
+     "text": "places",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w951occ2",
+     "occs": [
+      "w951occ2"
+     ],
+     "line": 184,
+     "text": "places",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "ancestral_debt/the_white_mirror#w951occ3",
+     "occs": [
+      "w951occ3"
+     ],
+     "line": 184,
+     "text": "places",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     176,
+     176
+    ],
+    [
+     184,
+     184
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "places",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    176,
+    184
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 176,
+     "kind": "surroundings",
+     "words": "places where only truth and stone can endure",
+     "occ": [
+      "w951",
+      "w29occ3",
+      "w507occ2",
+      "w1598occ12",
+      "w24occ38",
+      "w340occ3",
+      "w641occ3",
+      "w2956"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w951",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 184,
+     "kind": "figurative",
+     "words": "places between places, moments between moments",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 774,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\n176 | surroundings | places where only truth and stone can endure\n184 | figurative | places between places, moments between moments"
+  },
+  {
+   "key": "desert",
+   "variants": [
+    {
+     "surface": "desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w1508"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w1508",
+     "occs": [
+      "w1508"
+     ],
+     "line": 194,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     194,
+     194
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    194
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 194,
+     "kind": "surroundings",
+     "words": "the desert",
+     "occ": [
+      "w20occ161",
+      "w1508"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w20occ161",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 642,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n194 | surroundings | the desert"
+  },
+  {
+   "key": "highest peaks",
+   "variants": [
+    {
+     "surface": "highest peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w2778"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w2778",
+     "occs": [
+      "w2778",
+      "w2577occ6"
+     ],
+     "line": 210,
+     "text": "highest peaks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     210,
+     210
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "highest peaks",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    210
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 210,
+     "kind": "place",
+     "words": "the highest peaks",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 628,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n210 | place | the highest peaks"
+  },
+  {
+   "key": "lands",
+   "variants": [
+    {
+     "surface": "lands",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_white_mirror#w5346"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_white_mirror#w5346",
+     "occs": [
+      "w5346"
+     ],
+     "line": 210,
+     "text": "lands",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     210,
+     210
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "lands",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    210
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 210,
+     "words": "path wound downward",
+     "ref": "ancestral_debt/the_white_mirror#w5188occ7",
+     "place": "lands",
+     "verdict": "no"
+    },
+    {
+     "line": 210,
+     "words": "leaving the highest peaks behind",
+     "ref": "ancestral_debt/the_white_mirror#w1715occ2",
+     "place": "lands",
+     "verdict": "no"
+    },
+    {
+     "line": 210,
+     "words": "lands where reality grew thin",
+     "ref": "ancestral_debt/the_white_mirror#w5346",
+     "place": "lands",
+     "verdict": "yes"
+    },
+    {
+     "line": 210,
+     "words": "choices became manifest",
+     "ref": "ancestral_debt/the_white_mirror#w1699",
+     "place": "lands",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 210,
+     "kind": "surroundings",
+     "words": "reality grew thin and choices became manifest",
+     "occ": [
+      "w62occ2",
+      "w954",
+      "w955occ2",
+      "w24occ44",
+      "w1699",
+      "w329occ2",
+      "w692occ2"
+     ],
+     "ref": "ancestral_debt/the_white_mirror#w62occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 680,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\n210 | surroundings | reality grew thin and choices became manifest"
+  }
+ ],
+ "counts": {
+  "subjects": 34,
+  "read": 28,
+  "occurrences": 139,
+  "pass1_model": 46,
+  "pass1_text match": 74,
+  "pass1_missing": 19,
+  "usage": {
+   "place": 105,
+   "figurative": 9,
+   "adjective": 2,
+   "other": 0,
+   "unclear": 0,
+   "null": 23
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 54,
+   "no": 48,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 32,
+   "surroundings": 62,
+   "spatial": 5,
+   "former_state": 1,
+   "function": 5,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 1
+  },
+  "missed_descriptions": 44,
+  "unverified": 39,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 76.5
+ },
+ "seconds_this_run": 76.8
+}

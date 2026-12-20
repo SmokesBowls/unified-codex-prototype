@@ -1,0 +1,27 @@
+{
+ "model": "deepseek-r1:latest",
+ "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+ "options": {
+  "temperature": 0,
+  "top_p": 0.8,
+  "top_k": 20,
+  "presence_penalty": 0,
+  "num_ctx": 8192,
+  "num_predict": 3000
+ },
+ "think": false,
+ "chapter": "the_ragnarok/highland_giants",
+ "prompt_sha": {
+  "locations": "edabc38771f6",
+  "spatial": "6cc85df27f62"
+ },
+ "started": "2026-12-18T06:27:12-0800",
+ "wall_seconds": {
+  "locations": 588.0,
+  "spatial": 540.6
+ },
+ "exit": {
+  "locations": 0,
+  "spatial": 0
+ }
+}

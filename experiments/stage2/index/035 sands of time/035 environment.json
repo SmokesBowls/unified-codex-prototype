@@ -1,0 +1,8276 @@
+{
+ "basis": "environmental details stated in the text, chapter level; no ownership, placement or hierarchy",
+ "groups": {
+  "terrain": [
+   {
+    "line": 8,
+    "words": "ice wall",
+    "occ": [
+     "w1030occ2",
+     "w1709"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1030occ2",
+    "categories": [
+     "terrain",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 22,
+    "words": "ruins of a forgotten city",
+    "occ": [
+     "w1110",
+     "w38occ9",
+     "w27occ21",
+     "w2318",
+     "w2632"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1110",
+    "categories": [
+     "terrain",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 22,
+    "words": "sheer drop",
+    "occ": [
+     "w1322occ2",
+     "w8419"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1322occ2",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 24,
+    "words": "frozen tar",
+    "occ": [
+     "w1921occ4",
+     "w11577"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1921occ4",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 30,
+    "words": "path",
+    "occ": [
+     "w5188occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w5188occ3",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "base obscured by rubble",
+    "occ": [
+     "w2480",
+     "w2501",
+     "w618occ3",
+     "w2514"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2480",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "rubble",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2514"
+     },
+     {
+      "words": "base",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2480"
+     }
+    ]
+   },
+   {
+    "line": 36,
+    "words": "rubble pile",
+    "occ": [
+     "w2514occ3",
+     "w11602"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2514occ3",
+    "categories": [
+     "terrain",
+     "structure",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 42,
+    "words": "temporal tar",
+    "occ": [
+     "w133occ9",
+     "w11577occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w133occ9",
+    "categories": [
+     "terrain",
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 46,
+    "words": "frigid, knee-deep water flowing through a narrow, pitch-black tunnel carved in ancient ice",
+    "occ": [
+     "w7618",
+     "p26occ153",
+     "w11621",
+     "p189occ16",
+     "w494occ8",
+     "w571occ2",
+     "w94",
+     "w35occ14",
+     "w27occ51",
+     "w7153occ2",
+     "p26occ154",
+     "w8042",
+     "p189occ17",
+     "w2923",
+     "w2838occ7",
+     "w443",
+     "w19occ18",
+     "w821occ2",
+     "w1030occ13"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7618",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "frigid, knee-deep water flowing through a narrow, pitch-black tunnel",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w7618"
+     },
+     {
+      "words": "knee-deep water flowing through a narrow, pitch-black tunnel",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11621"
+     },
+     {
+      "words": "narrow, pitch-black tunnel carved in ancient ice",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w7153occ2"
+     },
+     {
+      "words": "narrow, pitch-black tunnel",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w7153occ2"
+     },
+     {
+      "words": "frigid, knee-deep water",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w7618"
+     },
+     {
+      "words": "pitch-black tunnel",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w8042"
+     },
+     {
+      "words": "ancient ice",
+      "categories": [
+       "material",
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w821occ2"
+     },
+     {
+      "words": "pitch-black",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w8042"
+     }
+    ]
+   },
+   {
+    "line": 48,
+    "words": "slick floor",
+    "occ": [
+     "w11165occ3",
+     "w3710"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11165occ3",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 58,
+    "words": "windswept plateau overlooking a valley choked with dense, alien forest",
+    "occ": [
+     "w11683",
+     "w11402",
+     "w2552occ2",
+     "w27occ87",
+     "w2643",
+     "w446occ3",
+     "w88occ26",
+     "w3098",
+     "p26occ213",
+     "w3010occ2",
+     "w1413"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11683",
+    "categories": [
+     "terrain",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "overlooking a valley choked with dense, alien forest",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2552occ2"
+     },
+     {
+      "words": "valley choked with dense, alien forest",
+      "categories": [
+       "surroundings",
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2643"
+     },
+     {
+      "words": "overlooking a valley",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2552occ2"
+     },
+     {
+      "words": "dense, alien forest",
+      "categories": [
+       "vegetation",
+       "material"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w3098"
+     },
+     {
+      "words": "windswept plateau",
+      "categories": [
+       "surroundings",
+       "terrain",
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11683"
+     },
+     {
+      "words": "valley",
+      "categories": [
+       "surroundings",
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2643"
+     }
+    ]
+   },
+   {
+    "line": 72,
+    "words": "jagged peaks",
+    "occ": [
+     "w11110occ8",
+     "w2577"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11110occ8",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 74,
+    "words": "Jagged shards of frozen moments jutted from the basin floor",
+    "occ": [
+     "w11340",
+     "w4846",
+     "w38occ48",
+     "w1921occ15",
+     "w1488occ10",
+     "w11744",
+     "w63occ18",
+     "w20occ297",
+     "w2623occ2",
+     "w3710occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11340",
+    "categories": [
+     "terrain",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "basin floor",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2623occ2"
+     }
+    ]
+   },
+   {
+    "line": 74,
+    "words": "razorback ridge",
+    "occ": [
+     "w11743",
+     "w3342"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11743",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "deck beneath him",
+    "occ": [
+     "w10953occ2",
+     "w341occ8",
+     "w3149occ18"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10953occ2",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "temporal shard – the warship deck",
+    "occ": [
+     "w133occ20",
+     "w10704occ6",
+     "p6277occ40",
+     "w20occ308",
+     "w11745occ2",
+     "w10953"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w133occ20",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the warship deck",
+      "categories": [
+       "terrain",
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w20occ308"
+     },
+     {
+      "words": "temporal shard",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w133occ20"
+     },
+     {
+      "words": "warship deck",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11745occ2"
+     }
+    ]
+   },
+   {
+    "line": 76,
+    "words": "the petrified forest",
+    "occ": [
+     "w20occ312",
+     "w11746occ2",
+     "w1413occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ312",
+    "categories": [
+     "terrain",
+     "vegetation"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "petrified forest",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11746occ2"
+     }
+    ]
+   },
+   {
+    "line": 88,
+    "words": "destabilized Nexus",
+    "occ": [
+     "w2523",
+     "w2766occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2523",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "Solid ground",
+    "occ": [
+     "w11180",
+     "w196occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11180",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 102,
+    "words": "jagged peaks clawing at a perpetually overcast sky",
+    "occ": [
+     "w11110occ10",
+     "w2577occ4",
+     "w7950occ2",
+     "w220occ20",
+     "w27occ153",
+     "w1826",
+     "w11810",
+     "w445"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11110occ10",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "perpetually overcast sky",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1826"
+     },
+     {
+      "words": "jagged peaks",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11110occ10"
+     }
+    ]
+   },
+   {
+    "line": 102,
+    "words": "raw rock face",
+    "occ": [
+     "w202occ10",
+     "w632occ2",
+     "w625occ8"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w202occ10",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 102,
+    "words": "its edges raw and sharp",
+    "occ": [
+     "w265occ39",
+     "w203occ3",
+     "w202occ9",
+     "w24occ33",
+     "w4707occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w265occ39",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 102,
+    "words": "slopes strewn with treacherous scree fields",
+    "occ": [
+     "w438",
+     "w10932",
+     "w88occ53",
+     "w11442",
+     "w4483",
+     "w3303"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w438",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 102,
+    "words": "patches of stubborn snow nestled beside hardy alpine blooms",
+    "occ": [
+     "w7377",
+     "w38occ71",
+     "w2592occ2",
+     "w2130",
+     "w11684occ2",
+     "w2217occ9",
+     "w10635",
+     "w11819",
+     "w2460"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7377",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "patches of stubborn snow",
+      "categories": [
+       "terrain",
+       "water"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w7377"
+     },
+     {
+      "words": "hardy alpine blooms",
+      "categories": [
+       "vegetation"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10635"
+     }
+    ]
+   },
+   {
+    "line": 118,
+    "words": "Stable ground",
+    "occ": [
+     "w10348occ3",
+     "w196occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10348occ3",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 150,
+    "words": "scrubland",
+    "occ": [
+     "w10596"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10596",
+    "categories": [
+     "terrain",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 152,
+    "words": "Shifting sands",
+    "occ": [
+     "w11901",
+     "w11798occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11901",
+    "categories": [
+     "terrain",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 152,
+    "words": "Razor-edged salt crusts",
+    "occ": [
+     "w11903",
+     "p189occ51",
+     "w10905",
+     "w11496occ2",
+     "w11904"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11903",
+    "categories": [
+     "terrain",
+     "structure",
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 152,
+    "words": "world dropped away into an ochre sea of dunes and cracked salt flats",
+    "occ": [
+     "w510occ4",
+     "w2913occ2",
+     "w1264occ6",
+     "w65occ66",
+     "w1138occ7",
+     "w11444occ2",
+     "w462",
+     "w38occ91",
+     "w2229",
+     "w24occ47",
+     "w2010occ4",
+     "w11496",
+     "w11898"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w510occ4",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "ochre sea of dunes and cracked salt flats",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11444occ2"
+     },
+     {
+      "words": "cracked salt flats",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2010occ4"
+     },
+     {
+      "words": "ochre sea of dunes",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11444occ2"
+     },
+     {
+      "words": "ochre sea",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11444occ2"
+     },
+     {
+      "words": "dunes",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2229"
+     }
+    ]
+   },
+   {
+    "line": 152,
+    "words": "ridges",
+    "occ": [
+     "w5196"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w5196",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 156,
+    "words": "abyss",
+    "occ": [
+     "w10632occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10632occ3",
+    "categories": [
+     "terrain",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 156,
+    "words": "edges smoothed by millennia of wind",
+    "occ": [
+     "w203occ4",
+     "w11555occ2",
+     "w618occ17",
+     "w491occ3",
+     "w38occ95",
+     "w579occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w203occ4",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 160,
+    "words": "crater floor",
+    "occ": [
+     "w1256occ3",
+     "w3710occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1256occ3",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 160,
+    "words": "fused glass",
+    "occ": [
+     "w4842occ3",
+     "w1227"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4842occ3",
+    "categories": [
+     "terrain",
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 170,
+    "words": "obsidian plain",
+    "occ": [
+     "w4603occ6",
+     "w11931occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4603occ6",
+    "categories": [
+     "terrain",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "vegetation": [
+   {
+    "line": 22,
+    "words": "colossal fungi",
+    "occ": [
+     "w11571",
+     "w7376"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11571",
+    "categories": [
+     "vegetation",
+     "appearance",
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 48,
+    "words": "frost-coated fur",
+    "occ": [
+     "w2137",
+     "p189occ21",
+     "w10886",
+     "w5784"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2137",
+    "categories": [
+     "vegetation",
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 74,
+    "words": "a forest petrified by lightning",
+    "occ": [
+     "w27occ118",
+     "w1413occ2",
+     "w11746",
+     "w618occ9",
+     "w6078"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ118",
+    "categories": [
+     "vegetation"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "forest",
+      "categories": [
+       "vegetation"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1413occ2"
+     }
+    ]
+   },
+   {
+    "line": 100,
+    "words": "pine sap",
+    "occ": [
+     "w11691occ2",
+     "w11804"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11691occ2",
+    "categories": [
+     "vegetation"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 152,
+    "words": "sparse grass clung stubbornly to rocky slopes",
+    "occ": [
+     "w11896",
+     "w11897",
+     "w7168occ2",
+     "w7923",
+     "w71occ78",
+     "w10361",
+     "w438occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11896",
+    "categories": [
+     "vegetation"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "rocky slopes",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10361"
+     },
+     {
+      "words": "sparse grass",
+      "categories": [
+       "vegetation"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11896"
+     }
+    ]
+   }
+  ],
+  "water": [
+   {
+    "line": 24,
+    "words": "distant drip of meltwater",
+    "occ": [
+     "w1707occ2",
+     "w7417",
+     "w38occ11",
+     "w11575"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1707occ2",
+    "categories": [
+     "water",
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 30,
+    "words": "drip of water",
+    "occ": [
+     "w7417occ2",
+     "w38occ14",
+     "w571"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7417occ2",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 50,
+    "words": "dripping water",
+    "occ": [
+     "w1170",
+     "w571occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1170",
+    "categories": [
+     "water",
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 50,
+    "words": "frozen grivet kit",
+    "occ": [
+     "w1921occ11",
+     "w11645",
+     "w11646"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1921occ11",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 74,
+    "words": "chaotic chroniton streams, twisting like liquid mercury",
+    "occ": [
+     "w1911occ7",
+     "w10964occ14",
+     "w528",
+     "p26occ274",
+     "w1223",
+     "w32occ12",
+     "w33",
+     "w11747"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1911occ7",
+    "categories": [
+     "water",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "chaotic chroniton streams",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1911occ7"
+     },
+     {
+      "words": "chroniton streams",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10964occ14"
+     }
+    ]
+   },
+   {
+    "line": 74,
+    "words": "a city street frozen in rain",
+    "occ": [
+     "w27occ119",
+     "w2632occ6",
+     "w11637occ4",
+     "w1921occ16",
+     "w19occ34",
+     "w2740occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ119",
+    "categories": [
+     "water",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "rain",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2740occ2"
+     }
+    ]
+   },
+   {
+    "line": 76,
+    "words": "chroniton streams below",
+    "occ": [
+     "w10964occ15",
+     "w528occ3",
+     "w416occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10964occ15",
+    "categories": [
+     "water",
+     "surroundings",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "chroniton streams",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10964occ15"
+     },
+     {
+      "words": "below",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w416occ4"
+     }
+    ]
+   },
+   {
+    "line": 76,
+    "words": "frozen city street",
+    "occ": [
+     "w1921occ17",
+     "w2632occ7",
+     "w11637occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1921occ17",
+    "categories": [
+     "water",
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "Water hung suspended mid-air",
+    "occ": [
+     "w208",
+     "w1364occ2",
+     "w2491occ3",
+     "w1173occ7",
+     "p189occ37",
+     "w1245occ12"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w208",
+    "categories": [
+     "water",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "a stream surged",
+    "occ": [
+     "w27occ123",
+     "w4816",
+     "w6938occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ123",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "stream surged",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4816"
+     }
+    ]
+   },
+   {
+    "line": 88,
+    "words": "The chroniton streams churned violently",
+    "occ": [
+     "w10occ150",
+     "w10964occ16",
+     "w528occ4",
+     "w8816occ2",
+     "w2122occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ150",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "chroniton streams churned violently",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10964occ16"
+     }
+    ]
+   },
+   {
+    "line": 90,
+    "words": "chaotic streams",
+    "occ": [
+     "w1911occ8",
+     "w528occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1911occ8",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "Cold, damp air",
+    "occ": [
+     "w5153occ2",
+     "p26occ374",
+     "w11693occ2",
+     "w1245occ15"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w5153occ2",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 146,
+    "words": "it drinks men whole",
+    "occ": [
+     "w281occ61",
+     "w11886",
+     "w7768",
+     "w2524occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w281occ61",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 160,
+    "words": "veined with streaks of sickly, phosphorescent green",
+    "occ": [
+     "w11923",
+     "w88occ64",
+     "w11924",
+     "w38occ101",
+     "w11127occ7",
+     "p26occ510",
+     "w11925",
+     "w1119occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11923",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "streaks of sickly, phosphorescent green",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11924"
+     },
+     {
+      "words": "phosphorescent green",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11925"
+     }
+    ]
+   }
+  ],
+  "structure": [
+   {
+    "line": 4,
+    "words": "The applicator",
+    "occ": [
+     "w10occ2",
+     "w10896"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 4,
+    "words": "The armor vibrated with wary interest",
+    "occ": [
+     "w10occ3",
+     "w7457",
+     "w1408",
+     "w88occ4",
+     "w8514",
+     "w1645"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 6,
+    "words": "applicator-structure",
+    "occ": [
+     "w10896occ3",
+     "p189occ3",
+     "w1594"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10896occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 6,
+    "words": "armor-power",
+    "occ": [
+     "w7457occ3",
+     "p189occ4",
+     "w2566occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7457occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 8,
+    "words": "armor",
+    "occ": [
+     "w7457occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7457occ4",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 10,
+    "words": "frozen waterfall",
+    "occ": [
+     "w1921occ3",
+     "w11512occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1921occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 16,
+    "words": "pulsing crystals",
+    "occ": [
+     "w2803occ2",
+     "w6263occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2803occ2",
+    "categories": [
+     "structure",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 18,
+    "words": "ice wall",
+    "occ": [
+     "w1030occ4",
+     "w1709occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1030occ4",
+    "categories": [
+     "structure",
+     "terrain",
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 26,
+    "words": "a colossal, vine-choked structure",
+    "occ": [
+     "w27occ22",
+     "w11571occ2",
+     "p26occ72",
+     "w11297",
+     "p189occ8",
+     "w446",
+     "w1594occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ22",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "colossal, vine-choked structure",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11571occ2"
+     },
+     {
+      "words": "vine-choked",
+      "categories": [
+       "vegetation"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11297"
+     },
+     {
+      "words": "colossal",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11571occ2"
+     }
+    ]
+   },
+   {
+    "line": 26,
+    "words": "crumbling buttress",
+    "occ": [
+     "w3718",
+     "w11583"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w3718",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "applicator structure",
+    "occ": [
+     "w10896occ13",
+     "w1594occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10896occ13",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "tripartite core",
+    "occ": [
+     "w10934occ4",
+     "w104occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10934occ4",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "armor",
+    "occ": [
+     "w7457occ12"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7457occ12",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 36,
+    "words": "applicator",
+    "occ": [
+     "w10896occ14"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10896occ14",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 36,
+    "words": "tripartite signature",
+    "occ": [
+     "w10934occ5",
+     "w2986occ7"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10934occ5",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 36,
+    "words": "ruins",
+    "occ": [
+     "w1110occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1110occ2",
+    "categories": [
+     "structure",
+     "surroundings",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 36,
+    "words": "armor",
+    "occ": [
+     "w7457occ13"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7457occ13",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 42,
+    "words": "anchor points",
+    "occ": [
+     "w278occ9",
+     "w950"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w278occ9",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 44,
+    "words": "Spire",
+    "occ": [
+     "w11128occ16"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11128occ16",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 48,
+    "words": "A crude archway",
+    "occ": [
+     "w233occ8",
+     "w614",
+     "w11597occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w233occ8",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "crude archway",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w614"
+     }
+    ]
+   },
+   {
+    "line": 54,
+    "words": "closing jaw",
+    "occ": [
+     "w7250",
+     "w8071"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7250",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 58,
+    "words": "crude stone huts clustered around a central plaza",
+    "occ": [
+     "w614occ3",
+     "w340occ4",
+     "w11685",
+     "w2578",
+     "w267occ5",
+     "w27occ90",
+     "w2636occ2",
+     "w11686"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w614occ3",
+    "categories": [
+     "structure",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "crude stone huts",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w614occ3"
+     },
+     {
+      "words": "central plaza",
+      "categories": [
+       "surroundings",
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2636occ2"
+     }
+    ]
+   },
+   {
+    "line": 60,
+    "words": "grivet carving",
+    "occ": [
+     "w11645occ6",
+     "w2757occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11645occ6",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 74,
+    "words": "the gateway",
+    "occ": [
+     "w20occ299",
+     "w8896occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ299",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 74,
+    "words": "a warship mid-explosion",
+    "occ": [
+     "w27occ117",
+     "w11745",
+     "w1173occ6",
+     "p189occ35",
+     "w3693"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ117",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "warship",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11745"
+     }
+    ]
+   },
+   {
+    "line": 80,
+    "words": "a jagged wound in reality",
+    "occ": [
+     "w27occ126",
+     "w11110occ9",
+     "w3571occ3",
+     "w19occ37",
+     "w62occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ126",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "jagged wound in reality",
+      "categories": [
+       "structure",
+       "spatial",
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11110occ9"
+     }
+    ]
+   },
+   {
+    "line": 80,
+    "words": "shimmering edges",
+    "occ": [
+     "w4844occ4",
+     "w203occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4844occ4",
+    "categories": [
+     "structure",
+     "light_atmosphere",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 90,
+    "words": "spire’s fractured chroniton code",
+    "occ": [
+     "w4655occ3",
+     "p4552occ72",
+     "w2541occ12",
+     "w10964occ18",
+     "w3186occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4655occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 90,
+    "words": "Star Needle spire",
+    "occ": [
+     "w6579",
+     "w3448",
+     "w4655occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6579",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 92,
+    "words": "The Star Needle spire",
+    "occ": [
+     "w10occ156",
+     "w6579occ2",
+     "w3448occ2",
+     "w4655occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ156",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Star Needle spire",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w6579occ2"
+     }
+    ]
+   },
+   {
+    "line": 92,
+    "words": "The spire",
+    "occ": [
+     "w10occ157",
+     "w4655occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ157",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 92,
+    "words": "its chroniton core",
+    "occ": [
+     "w265occ37",
+     "w10964occ19",
+     "w104occ18"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w265occ37",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 92,
+    "words": "a stable platform",
+    "occ": [
+     "w27occ143",
+     "w159occ3",
+     "w2842occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ143",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "stable platform",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w159occ3"
+     }
+    ]
+   },
+   {
+    "line": 96,
+    "words": "the spire’s reactivation",
+    "occ": [
+     "w20occ394",
+     "w4655occ8",
+     "p4552occ81",
+     "w11800"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ394",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "The Star Needle spire",
+    "occ": [
+     "w10occ165",
+     "w6579occ4",
+     "w3448occ4",
+     "w4655occ12"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ165",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "the spire’s silent hum",
+    "occ": [
+     "w20occ409",
+     "w4655occ13",
+     "p4552occ86",
+     "w2944occ6",
+     "w4495occ9"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ409",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "wreckage of his airship",
+    "occ": [
+     "w2529",
+     "w38occ67",
+     "w136occ83",
+     "w10889"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2529",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 102,
+    "words": "Rough-hewn stone walls rose seamlessly from the mountain",
+    "occ": [
+     "w11823",
+     "p189occ46",
+     "w4602",
+     "w340occ12",
+     "w1114occ2",
+     "w422",
+     "w9284",
+     "w63occ22",
+     "w20occ420",
+     "w717occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11823",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Rough-hewn stone walls",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11823"
+     }
+    ]
+   },
+   {
+    "line": 102,
+    "words": "timber scaffolding",
+    "occ": [
+     "w11825",
+     "w11826"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11825",
+    "categories": [
+     "structure",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 102,
+    "words": "a deep, unnatural crevice cleaving the mountainside",
+    "occ": [
+     "w27occ157",
+     "w494occ12",
+     "p26occ390",
+     "w6027occ2",
+     "w11821",
+     "w11822",
+     "w20occ418",
+     "w5814"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ157",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "deep, unnatural crevice cleaving the mountainside",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w494occ12"
+     },
+     {
+      "words": "a deep, unnatural crevice",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w27occ157"
+     }
+    ]
+   },
+   {
+    "line": 102,
+    "words": "a structure",
+    "occ": [
+     "w27occ158",
+     "w1594occ8"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ158",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 116,
+    "words": "sturdy, half-built dwelling integrated into the mountain scar",
+    "occ": [
+     "w11846",
+     "p26occ415",
+     "w1208",
+     "p189occ47",
+     "w772",
+     "w11847",
+     "w3547occ2",
+     "w65occ60",
+     "w20occ432",
+     "w717occ3",
+     "w7391occ16"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11846",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "integrated into the mountain scar",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w3547occ2"
+     }
+    ]
+   },
+   {
+    "line": 116,
+    "words": "the sturdy, half-built dwelling",
+    "occ": [
+     "w20occ431",
+     "w11846",
+     "p26occ415",
+     "w1208",
+     "p189occ47",
+     "w772",
+     "w11847"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ431",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 142,
+    "words": "the Edge of the World Chasm",
+    "occ": [
+     "w20occ458",
+     "w11875",
+     "w38occ89",
+     "w20occ459",
+     "w11876",
+     "w11877"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ458",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Edge of the World Chasm",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11875"
+     }
+    ]
+   },
+   {
+    "line": 156,
+    "words": "Star Needle",
+    "occ": [
+     "w6579occ9",
+     "w3448occ9"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6579occ9",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 162,
+    "words": "colossal, shattered spine of the city-ship",
+    "occ": [
+     "w11571occ3",
+     "p26occ532",
+     "w307occ5",
+     "w7819",
+     "w38occ108",
+     "w20occ537",
+     "w2632occ11",
+     "p189occ59",
+     "w7448occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11571occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "colossal, shattered spine",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11571occ3"
+     },
+     {
+      "words": "city-ship",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2632occ11"
+     },
+     {
+      "words": "colossal",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11571occ3"
+     }
+    ]
+   }
+  ],
+  "light_atmosphere": [
+   {
+    "line": 4,
+    "words": "humming with unstable energy",
+    "occ": [
+     "w6827",
+     "w88occ2",
+     "w4425",
+     "w375"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6827",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 6,
+    "words": "erratic pulsing",
+    "occ": [
+     "w11519",
+     "w2803"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11519",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 6,
+    "words": "Its light softened from jagged green to a steadier amber",
+    "occ": [
+     "w1403",
+     "w1136",
+     "w8101",
+     "w63",
+     "w11110occ2",
+     "w1119",
+     "w71occ3",
+     "w27occ8",
+     "w9051",
+     "w7781"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1403",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "light softened from jagged green to a steadier amber",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1136"
+     },
+     {
+      "words": "steadier amber",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w9051"
+     },
+     {
+      "words": "jagged green",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11110occ2"
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "words": "echoing sharply",
+    "occ": [
+     "w5486occ2",
+     "w7494occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w5486occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 16,
+    "words": "steady amber glow",
+    "occ": [
+     "w348",
+     "w7781occ2",
+     "w1791"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w348",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 18,
+    "words": "echoing",
+    "occ": [
+     "w5486occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w5486occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 20,
+    "words": "cold dark",
+    "occ": [
+     "w2268",
+     "w1698occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2268",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 22,
+    "words": "The air tasted metallic, thick with millennia of dust",
+    "occ": [
+     "w10occ27",
+     "w1245",
+     "w3678",
+     "w7271occ2",
+     "p26occ66",
+     "w6862occ2",
+     "w88occ13",
+     "w491",
+     "w38occ10",
+     "w2508"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ27",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "thick with millennia of dust",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w6862occ2"
+     },
+     {
+      "words": "millennia of dust",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w491"
+     }
+    ]
+   },
+   {
+    "line": 22,
+    "words": "Ambient temperature dropping rapidly",
+    "occ": [
+     "w11568",
+     "w2912",
+     "w5703",
+     "w3887"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11568",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 22,
+    "words": "bathed in an eerie bio-luminescent glow",
+    "occ": [
+     "w11569",
+     "w19occ8",
+     "w1138occ2",
+     "w11570",
+     "w3034",
+     "p189occ7",
+     "w3050",
+     "w1791occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11569",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "eerie bio-luminescent glow",
+      "categories": [
+       "light_atmosphere",
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11570"
+     }
+    ]
+   },
+   {
+    "line": 22,
+    "words": "Ice structure unstable",
+    "occ": [
+     "w5820",
+     "w1594occ2",
+     "w4425occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w5820",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 24,
+    "words": "Slow",
+    "occ": [
+     "w11578"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11578",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 24,
+    "words": "deep, sluggish pulse",
+    "occ": [
+     "w494occ3",
+     "p26occ70",
+     "w4057",
+     "w1838occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w494occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 24,
+    "words": "thick",
+    "occ": [
+     "w6862occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6862occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 26,
+    "words": "a faint, sickly green light",
+    "occ": [
+     "w27occ23",
+     "w1839occ2",
+     "p26occ73",
+     "w11127",
+     "w1119occ2",
+     "w1136occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ23",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "faint, sickly green light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1839occ2"
+     }
+    ]
+   },
+   {
+    "line": 30,
+    "words": "thick air",
+    "occ": [
+     "w6862occ5",
+     "w1245occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6862occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 36,
+    "words": "bone-jarring vibration",
+    "occ": [
+     "w1282",
+     "p189occ11",
+     "w9599occ2",
+     "w1473occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1282",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 36,
+    "words": "suffocating blanket of absolute stillness",
+    "occ": [
+     "w4672",
+     "w11604",
+     "w38occ20",
+     "w972occ2",
+     "w6647"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4672",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "absolute stillness",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w972occ2"
+     }
+    ]
+   },
+   {
+    "line": 38,
+    "words": "utter darkness pulsed with the Spire’s sickly green light",
+    "occ": [
+     "w4693",
+     "w1694",
+     "w2167occ7",
+     "w88occ19",
+     "w20occ135",
+     "w11128occ11",
+     "p4552occ30",
+     "w11127occ3",
+     "w1119occ4",
+     "w1136occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4693",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "sickly green light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11127occ3"
+     },
+     {
+      "words": "utter darkness",
+      "categories": [
+       "light_atmosphere",
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4693"
+     }
+    ]
+   },
+   {
+    "line": 42,
+    "words": "The air tasted metallic and rotten",
+    "occ": [
+     "w10occ50",
+     "w1245occ3",
+     "w3678occ2",
+     "w7271occ3",
+     "w24occ14",
+     "w11614"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ50",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "metallic and rotten",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w7271occ3"
+     }
+    ]
+   },
+   {
+    "line": 42,
+    "words": "Spire’s deafening thrum",
+    "occ": [
+     "w11128occ13",
+     "p4552occ34",
+     "w10972",
+     "w10926occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11128occ13",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 42,
+    "words": "flicker of clean, golden light",
+    "occ": [
+     "w2252occ2",
+     "w38occ28",
+     "w4719",
+     "p26occ148",
+     "w3008",
+     "w1136occ8"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2252occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "clean, golden light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4719"
+     },
+     {
+      "words": "golden light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w3008"
+     }
+    ]
+   },
+   {
+    "line": 46,
+    "words": "The roar of the collapsing sinkhole faded above them",
+    "occ": [
+     "w10occ63",
+     "w4626",
+     "w38occ30",
+     "w20occ160",
+     "w64",
+     "w11029occ11",
+     "w7650occ2",
+     "w1213",
+     "w147occ16"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ63",
+    "categories": [
+     "light_atmosphere",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "roar of the collapsing sinkhole",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4626"
+     }
+    ]
+   },
+   {
+    "line": 46,
+    "words": "darkness ahead",
+    "occ": [
+     "w1694occ2",
+     "w1807occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1694occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "darkness",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1694occ2"
+     }
+    ]
+   },
+   {
+    "line": 46,
+    "words": "soft rush of water",
+    "occ": [
+     "w1723",
+     "w11622",
+     "w38occ31",
+     "w571occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1723",
+    "categories": [
+     "light_atmosphere",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 46,
+    "words": "pale temporal light",
+    "occ": [
+     "w4951",
+     "w133occ10",
+     "w1136occ10"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4951",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 48,
+    "words": "shifting shadows",
+    "occ": [
+     "w173occ2",
+     "w2068occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w173occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 48,
+    "words": "unstable light",
+    "occ": [
+     "w4425occ3",
+     "w1136occ12"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4425occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 50,
+    "words": "chaotic sensory overload",
+    "occ": [
+     "w1911occ4",
+     "w1038",
+     "w11642"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1911occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 50,
+    "words": "fractured air",
+    "occ": [
+     "w2541occ6",
+     "w1245occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2541occ6",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 52,
+    "words": "swirling void-light",
+    "occ": [
+     "w6856occ3",
+     "w1123",
+     "p189occ26",
+     "w1136occ13"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6856occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 54,
+    "words": "shimmering edge",
+    "occ": [
+     "w4844",
+     "w561occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4844",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 56,
+    "words": "faint, stable gold light",
+    "occ": [
+     "w1839occ3",
+     "p26occ209",
+     "w159occ2",
+     "w7454",
+     "w1136occ15"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1839occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 58,
+    "words": "The air smelled of pine resin and damp earth",
+    "occ": [
+     "w10occ85",
+     "w1245occ7",
+     "w11690",
+     "w38occ39",
+     "w11691",
+     "w11692",
+     "w24occ20",
+     "w11693",
+     "w1717"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ85",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "air smelled of pine resin and damp earth",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1245occ7"
+     }
+    ]
+   },
+   {
+    "line": 58,
+    "words": "The settlement pulsed with a faint, shimmering bubble",
+    "occ": [
+     "w10occ86",
+     "w10750occ5",
+     "w2167occ14",
+     "w88occ27",
+     "w27occ91",
+     "w1839occ4",
+     "p26occ216",
+     "w4844occ2",
+     "w10584"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ86",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "faint, shimmering bubble",
+      "categories": [
+       "light_atmosphere",
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1839occ4"
+     },
+     {
+      "words": "shimmering bubble",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4844occ2"
+     }
+    ]
+   },
+   {
+    "line": 58,
+    "words": "faint ghost-images overlapping the scene",
+    "occ": [
+     "w1839occ5",
+     "w10957",
+     "p189occ29",
+     "w2334",
+     "w11480",
+     "w20occ226",
+     "w6124occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1839occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "ghost-images overlapping the scene",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10957"
+     },
+     {
+      "words": "ghost-images",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10957"
+     }
+    ]
+   },
+   {
+    "line": 60,
+    "words": "The world shifted subtly – sounds sharpened, colors deepened",
+    "occ": [
+     "w10occ93",
+     "w510",
+     "w1572occ2",
+     "w4564",
+     "p6277occ31",
+     "w1704",
+     "w8487",
+     "p26occ222",
+     "w1382",
+     "w5125"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ93",
+    "categories": [
+     "light_atmosphere",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 62,
+    "words": "The air around the carving seemed to shimmer",
+    "occ": [
+     "w10occ99",
+     "w1245occ8",
+     "w267occ6",
+     "w20occ258",
+     "w2757occ8",
+     "w780",
+     "w71occ45",
+     "w1237"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ99",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "shimmer",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1237"
+     }
+    ]
+   },
+   {
+    "line": 62,
+    "words": "Its light pulsed faintly",
+    "occ": [
+     "w1403occ4",
+     "w1136occ16",
+     "w2167occ15",
+     "w9112occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1403occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 62,
+    "words": "sun-warmed rocks",
+    "occ": [
+     "w797occ2",
+     "p176occ2",
+     "w3312",
+     "w2326"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w797occ2",
+    "categories": [
+     "light_atmosphere",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 64,
+    "words": "The oppressive weight lifted",
+    "occ": [
+     "w10occ104",
+     "w6853occ3",
+     "w343occ3",
+     "w2259"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ104",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 64,
+    "words": "Katherine's favorite sun-warmth",
+    "occ": [
+     "w11648occ9",
+     "p117occ19",
+     "w11721",
+     "w797occ4",
+     "p189occ31",
+     "w1744occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11648occ9",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 64,
+    "words": "A faint, golden light",
+    "occ": [
+     "w233occ14",
+     "w1839occ6",
+     "p26occ232",
+     "w3008occ5",
+     "w1136occ17"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w233occ14",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "faint, golden light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1839occ6"
+     }
+    ]
+   },
+   {
+    "line": 66,
+    "words": "air shimmered",
+    "occ": [
+     "w1245occ9",
+     "w3284"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1245occ9",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 66,
+    "words": "colder dissonance",
+    "occ": [
+     "w6962",
+     "w4834occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6962",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 70,
+    "words": "air grew thick",
+    "occ": [
+     "w1245occ10",
+     "w954",
+     "w6862occ8"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1245occ10",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 70,
+    "words": "A faint, discordant hum vibrated in his bones",
+    "occ": [
+     "w233occ16",
+     "w1839occ8",
+     "p26occ246",
+     "w4902occ5",
+     "w4495occ5",
+     "w1408occ5",
+     "w19occ32",
+     "w136occ55",
+     "w3286occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w233occ16",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 70,
+    "words": "valley gloom",
+    "occ": [
+     "w2643occ4",
+     "w6989"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2643occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 70,
+    "words": "silent pressure",
+    "occ": [
+     "w2944occ4",
+     "w527occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2944occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 70,
+    "words": "reality seemed thin, frayed",
+    "occ": [
+     "w62occ3",
+     "w780occ3",
+     "w955",
+     "p26occ245",
+     "w6736occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w62occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 74,
+    "words": "Time didn't flow here; it shattered",
+    "occ": [
+     "w15occ4",
+     "w695occ6",
+     "p395occ13",
+     "w287occ3",
+     "w675occ6",
+     "p3141occ6",
+     "w281occ39",
+     "w307"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w15occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 74,
+    "words": "a raw, swirling vortex of fractured light",
+    "occ": [
+     "w27occ120",
+     "w202occ7",
+     "p26occ275",
+     "w6856occ5",
+     "w1942occ4",
+     "w38occ49",
+     "w2541occ8",
+     "w1136occ20"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ120",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "raw, swirling vortex of fractured light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w202occ7"
+     },
+     {
+      "words": "fractured light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2541occ8"
+     }
+    ]
+   },
+   {
+    "line": 76,
+    "words": "The vortex loomed, its fractured light humming with terrifying power",
+    "occ": [
+     "w10occ123",
+     "w1942occ7",
+     "w7974",
+     "p26occ290",
+     "w265occ33",
+     "w2541occ9",
+     "w1136occ21",
+     "w6827occ7",
+     "w88occ37",
+     "w4868",
+     "w2566occ11"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ123",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "fractured light humming with terrifying power",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2541occ9"
+     },
+     {
+      "words": "fractured light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2541occ9"
+     }
+    ]
+   },
+   {
+    "line": 76,
+    "words": "Instantly, the roar of battle assaulted him, phantom flames licking at his armor",
+    "occ": [
+     "w11749",
+     "p26occ277",
+     "w20occ309",
+     "w4626occ4",
+     "w38occ50",
+     "w5483occ2",
+     "w10971",
+     "w3149occ17",
+     "p26occ278",
+     "w11750",
+     "w11751",
+     "w11752",
+     "w220occ14",
+     "w136occ63",
+     "w7457occ27"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11749",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "roar of battle assaulted him, phantom flames licking at his armor",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4626occ4"
+     }
+    ]
+   },
+   {
+    "line": 76,
+    "words": "Silence pressed in, thick and suffocating",
+    "occ": [
+     "w663",
+     "w952occ4",
+     "w19occ35",
+     "p26occ281",
+     "w6862occ9",
+     "w24occ23",
+     "w4672occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w663",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "stillness",
+    "occ": [
+     "w6647occ7"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6647occ7",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 78,
+    "words": "The vortex leads to the unmaking point",
+    "occ": [
+     "w10occ125",
+     "w1942occ8",
+     "w6669occ3",
+     "w71occ53",
+     "w20occ322",
+     "w10277occ2",
+     "w279occ8"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ125",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 78,
+    "words": "Light swallowed him",
+    "occ": [
+     "w6849",
+     "w1936",
+     "w3149occ24"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6849",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 78,
+    "words": "swirling chaos",
+    "occ": [
+     "w6856occ6",
+     "w67occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6856occ6",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 80,
+    "words": "Not empty space, but negation",
+    "occ": [
+     "w1028occ10",
+     "w6677",
+     "w190occ2",
+     "p26occ297",
+     "w55occ17",
+     "w8063"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1028occ10",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "negation",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w8063"
+     }
+    ]
+   },
+   {
+    "line": 80,
+    "words": "The air hummed with absence",
+    "occ": [
+     "w10occ132",
+     "w1245occ13",
+     "w2680",
+     "w88occ40",
+     "w1703"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ132",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "absence",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1703"
+     }
+    ]
+   },
+   {
+    "line": 80,
+    "words": "anti-presence",
+    "occ": [
+     "w11760",
+     "p189occ38",
+     "w863occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11760",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 80,
+    "words": "devouring light and sound",
+    "occ": [
+     "w11761",
+     "w1136occ22",
+     "w24occ25",
+     "w567occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11761",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 80,
+    "words": "Silently",
+    "occ": [
+     "w11762"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11762",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 80,
+    "words": "thick with unmade potential",
+    "occ": [
+     "w6862occ10",
+     "w88occ41",
+     "w4888occ3",
+     "w40occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6862occ10",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "unmade potential",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4888occ3"
+     }
+    ]
+   },
+   {
+    "line": 80,
+    "words": "absolute darkness",
+    "occ": [
+     "w972occ4",
+     "w1694occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w972occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 82,
+    "words": "rippling outward",
+    "occ": [
+     "w1946",
+     "w589occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1946",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 82,
+    "words": "A shockwave of golden light erupted",
+    "occ": [
+     "w233occ18",
+     "w9911occ2",
+     "w38occ55",
+     "w3008occ7",
+     "w1136occ23",
+     "w3694"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w233occ18",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "A shockwave of golden light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w233occ18"
+     },
+     {
+      "words": "shockwave of golden light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w9911occ2"
+     }
+    ]
+   },
+   {
+    "line": 82,
+    "words": "shrieking in silent agony",
+    "occ": [
+     "w9849",
+     "w19occ38",
+     "w2944occ5",
+     "w4850"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w9849",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 84,
+    "words": "fingers plunging into the anti-light",
+    "occ": [
+     "w1757occ3",
+     "w11620occ2",
+     "w65occ47",
+     "w20occ343",
+     "w11760occ2",
+     "p189occ40",
+     "w1136occ24"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1757occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 88,
+    "words": "The hunt had changed",
+    "occ": [
+     "w10occ152",
+     "w4970occ3",
+     "w98occ7",
+     "w99"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ152",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 88,
+    "words": "pulsing sickly violet",
+    "occ": [
+     "w2803occ3",
+     "w11127occ6",
+     "w7233"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2803occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 88,
+    "words": "New fracture points shimmered into existence",
+    "occ": [
+     "w5887",
+     "w4355occ19",
+     "w950occ4",
+     "w3284occ2",
+     "w65occ50",
+     "w377occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w5887",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 90,
+    "words": "days stretched into subjective years",
+    "occ": [
+     "w2003occ4",
+     "w1020occ2",
+     "w65occ53",
+     "w1692",
+     "w144"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2003occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 90,
+    "words": "shimmering strand of corrupted light",
+    "occ": [
+     "w4844occ5",
+     "w11789",
+     "w38occ59",
+     "w4792occ7",
+     "w1136occ27"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4844occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 92,
+    "words": "vortex-light",
+    "occ": [
+     "w1942occ12",
+     "p189occ43",
+     "w1136occ28"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1942occ12",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 92,
+    "words": "shimmering",
+    "occ": [
+     "w4844occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4844occ6",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 94,
+    "words": "shattered light",
+    "occ": [
+     "w307occ3",
+     "w1136occ29"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w307occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 98,
+    "words": "Nexus’s chaotic energy",
+    "occ": [
+     "w2766occ11",
+     "p4552occ82",
+     "w1911occ9",
+     "w375occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2766occ11",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 98,
+    "words": "calibrated field",
+    "occ": [
+     "w5213occ2",
+     "w125"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w5213occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "The spire’s light",
+    "occ": [
+     "w10occ161",
+     "w4655occ11",
+     "p4552occ84",
+     "w1136occ30"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ161",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "clear, resonant beacon",
+    "occ": [
+     "w1867occ3",
+     "p26occ380",
+     "w1409occ6",
+     "w10707occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1867occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "harsh, grey daylight filtering through shattered trees",
+    "occ": [
+     "w6145",
+     "p26occ377",
+     "w1388",
+     "w2114",
+     "w3540",
+     "w35occ32",
+     "w307occ4",
+     "w1714"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6145",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "harsh, grey daylight",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w6145"
+     },
+     {
+      "words": "shattered trees",
+      "categories": [
+       "vegetation"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w307occ4"
+     }
+    ]
+   },
+   {
+    "line": 150,
+    "words": "sudden heat",
+    "occ": [
+     "w2308",
+     "w536"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2308",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 150,
+    "words": "harsh sun",
+    "occ": [
+     "w6145occ2",
+     "w797occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6145occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 152,
+    "words": "The air itself tasted of ash and ancient dust",
+    "occ": [
+     "w10occ185",
+     "w1245occ18",
+     "w271occ12",
+     "w3678occ4",
+     "w38occ92",
+     "w447",
+     "w24occ48",
+     "w821occ5",
+     "w2508occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ185",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "air itself tasted of ash and ancient dust",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1245occ18"
+     },
+     {
+      "words": "ash and ancient dust",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w447"
+     }
+    ]
+   },
+   {
+    "line": 152,
+    "words": "Heat shimmered like a living thing, distorting the horizon",
+    "occ": [
+     "w5150",
+     "w3284occ3",
+     "w32occ22",
+     "w27occ186",
+     "w470",
+     "w1271occ3",
+     "p26occ473",
+     "w11899",
+     "w20occ482",
+     "w1613"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w5150",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Heat shimmered like a living thing",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w5150"
+     },
+     {
+      "words": "distorting the horizon",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11899"
+     },
+     {
+      "words": "Heat",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w5150"
+     }
+    ]
+   },
+   {
+    "line": 152,
+    "words": "squinting against the glare",
+    "occ": [
+     "w7703",
+     "w197occ32",
+     "w20occ484",
+     "w7728"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7703",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "glare",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w7728"
+     }
+    ]
+   },
+   {
+    "line": 152,
+    "words": "sun’s hammer blows",
+    "occ": [
+     "w797occ6",
+     "p4552occ101",
+     "w8594",
+     "w11906"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w797occ6",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "sun",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w797occ6"
+     }
+    ]
+   },
+   {
+    "line": 160,
+    "words": "air hung thick",
+    "occ": [
+     "w1245occ19",
+     "w1364occ5",
+     "w6862occ13"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1245occ19",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 160,
+    "words": "lingering chroniton decay",
+    "occ": [
+     "w1712occ2",
+     "w10964occ24",
+     "w11129occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1712occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 160,
+    "words": "tasting of ozone and something older, metallic and sour",
+    "occ": [
+     "w6887",
+     "w38occ102",
+     "w9894occ2",
+     "w24occ52",
+     "w128occ3",
+     "w4204occ2",
+     "p26occ512",
+     "w7271occ5",
+     "w24occ53",
+     "w6848"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6887",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 162,
+    "words": "sickly green light",
+    "occ": [
+     "w11127occ8",
+     "w1119occ7",
+     "w1136occ31"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11127occ8",
+    "categories": [
+     "light_atmosphere",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 162,
+    "words": "oppressive gloom",
+    "occ": [
+     "w6853occ6",
+     "w6989occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6853occ6",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 164,
+    "words": "green light",
+    "occ": [
+     "w1119occ8",
+     "w1136occ34"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1119occ8",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 164,
+    "words": "deep, resonant empathy",
+    "occ": [
+     "w494occ15",
+     "p26occ556",
+     "w1409occ8",
+     "w7638"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w494occ15",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 170,
+    "words": "sickly green veins dimmed",
+    "occ": [
+     "w11127occ10",
+     "w1119occ10",
+     "w1423occ2",
+     "w1822occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11127occ10",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "sickly green veins",
+      "categories": [
+       "light_atmosphere",
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11127occ10"
+     }
+    ]
+   },
+   {
+    "line": 170,
+    "words": "faint, steady silver luminescence",
+    "occ": [
+     "w1839occ11",
+     "p26occ583",
+     "w348occ5",
+     "w7438",
+     "w7451"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1839occ11",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 170,
+    "words": "profound silence",
+    "occ": [
+     "w3705occ5",
+     "w665occ9"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w3705occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "surroundings": [
+   {
+    "line": 18,
+    "words": "narrow ice tunnel",
+    "occ": [
+     "w7153",
+     "w1030occ5",
+     "w2838"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7153",
+    "categories": [
+     "surroundings",
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "ice tunnel",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1030occ5"
+     }
+    ]
+   },
+   {
+    "line": 20,
+    "words": "Chronohounds",
+    "occ": [
+     "w11148occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11148occ5",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 26,
+    "words": "another corrupted Spire",
+    "occ": [
+     "w1484",
+     "w4792occ2",
+     "w11128occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1484",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "corrupted Spire",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4792occ2"
+     },
+     {
+      "words": "Spire",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11128occ2"
+     }
+    ]
+   },
+   {
+    "line": 26,
+    "words": "city’s center",
+    "occ": [
+     "w2632occ3",
+     "p4552occ22",
+     "w2070occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2632occ3",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 46,
+    "words": "ice walls glittered like fractured stars",
+    "occ": [
+     "w1030occ14",
+     "w1114",
+     "w11623",
+     "w32occ6",
+     "w2541occ3",
+     "w1133"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1030occ14",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 58,
+    "words": "Smoke curled lazily from chimneys",
+    "occ": [
+     "w11687",
+     "w7022",
+     "w11688",
+     "w63occ13",
+     "w11689"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11687",
+    "categories": [
+     "surroundings",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Smoke curled lazily",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11687"
+     },
+     {
+      "words": "chimneys",
+      "categories": [
+       "structure",
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11689"
+     },
+     {
+      "words": "Smoke",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11687"
+     }
+    ]
+   },
+   {
+    "line": 58,
+    "words": "cliff face behind the settlement",
+    "occ": [
+     "w624occ2",
+     "w625occ4",
+     "w2506occ2",
+     "w20occ231",
+     "w10750occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w624occ2",
+    "categories": [
+     "surroundings",
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "behind the settlement",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2506occ2"
+     }
+    ]
+   },
+   {
+    "line": 58,
+    "words": "Embedded high in the rock was a massive, weathered stone carving",
+    "occ": [
+     "w8144occ2",
+     "w2758",
+     "w19occ27",
+     "w20occ232",
+     "w632",
+     "w69occ33",
+     "w27occ94",
+     "w420",
+     "p26occ219",
+     "w1396",
+     "w340occ5",
+     "w2757occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w8144occ2",
+    "categories": [
+     "surroundings",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "a massive, weathered stone carving",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w27occ94"
+     },
+     {
+      "words": "massive, weathered stone carving",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w420"
+     },
+     {
+      "words": "Embedded high in the rock",
+      "categories": [
+       "spatial",
+       "material",
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w8144occ2"
+     },
+     {
+      "words": "stone carving",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w340occ5"
+     }
+    ]
+   },
+   {
+    "line": 60,
+    "words": "plaza",
+    "occ": [
+     "w11686occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11686occ2",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 62,
+    "words": "mist",
+    "occ": [
+     "w1363"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1363",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 62,
+    "words": "dust on her cheek",
+    "occ": [
+     "w2508occ3",
+     "w605occ17",
+     "w109occ33",
+     "w11718"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2508occ3",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "dust",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2508occ3"
+     }
+    ]
+   },
+   {
+    "line": 64,
+    "words": "as if seeing the settlement for the first time",
+    "occ": [
+     "w52occ10",
+     "w75occ2",
+     "w5997",
+     "w20occ261",
+     "w10750occ11",
+     "w324occ6",
+     "w20occ262",
+     "w70occ2",
+     "w328occ15"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w52occ10",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 68,
+    "words": "the valley below",
+    "occ": [
+     "w20occ269",
+     "w2643occ3",
+     "w416occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ269",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "valley below",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2643occ3"
+     },
+     {
+      "words": "below",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w416occ3"
+     }
+    ]
+   },
+   {
+    "line": 72,
+    "words": "mist",
+    "occ": [
+     "w1363occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1363occ2",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 74,
+    "words": "Chroniton winds screamed off the peaks",
+    "occ": [
+     "w11004occ3",
+     "w5557",
+     "w5241occ7",
+     "w4222occ5",
+     "w20occ293",
+     "w2577occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11004occ3",
+    "categories": [
+     "surroundings",
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Chroniton winds screamed",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11004occ3"
+     }
+    ]
+   },
+   {
+    "line": 80,
+    "words": "250 ghosts trapped mid-scream",
+    "occ": [
+     "w11511occ9",
+     "w4675",
+     "w3800occ4",
+     "w1173occ8",
+     "p189occ39",
+     "w3638occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11511occ9",
+    "categories": [
+     "surroundings",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 92,
+    "words": "the churning basin of fractured moments",
+    "occ": [
+     "w20occ381",
+     "w11799",
+     "w2623occ5",
+     "w38occ62",
+     "w2541occ14",
+     "w1488occ11"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ381",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "churning basin of fractured moments",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11799"
+     },
+     {
+      "words": "churning basin",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11799"
+     }
+    ]
+   },
+   {
+    "line": 100,
+    "words": "mountain wind",
+    "occ": [
+     "w717",
+     "w579"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w717",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 140,
+    "words": "wreck",
+    "occ": [
+     "w11057"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11057",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 142,
+    "words": "Crescent Mountains",
+    "occ": [
+     "w11861occ2",
+     "w3285occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11861occ2",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 142,
+    "words": "Lowland Desert",
+    "occ": [
+     "w11873",
+     "w2441"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11873",
+    "categories": [
+     "surroundings",
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 142,
+    "words": "the Scorch",
+    "occ": [
+     "w20occ457",
+     "w11870"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ457",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 150,
+    "words": "vast, argus-eyed desert",
+    "occ": [
+     "w2181occ6",
+     "p26occ467",
+     "w11894",
+     "p189occ50",
+     "w10072",
+     "w1508"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2181occ6",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 154,
+    "words": "skeletal remains of long-dead settlements",
+    "occ": [
+     "w1033occ2",
+     "w678",
+     "w38occ93",
+     "w2024occ2",
+     "p189occ52",
+     "w3669occ2",
+     "w4662"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1033occ2",
+    "categories": [
+     "surroundings",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 154,
+    "words": "cyclopean stone blocks half-buried in the dunes",
+    "occ": [
+     "w11909",
+     "w340occ15",
+     "w2470",
+     "w1208occ2",
+     "p189occ53",
+     "w493",
+     "w19occ64",
+     "w20occ494",
+     "w2229occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11909",
+    "categories": [
+     "surroundings",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "half-buried in the dunes",
+      "categories": [
+       "spatial",
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1208occ2"
+     },
+     {
+      "words": "cyclopean stone blocks",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11909"
+     },
+     {
+      "words": "dunes",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2229occ2"
+     }
+    ]
+   },
+   {
+    "line": 156,
+    "words": "gathering dusk",
+    "occ": [
+     "w1084",
+     "w5256occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1084",
+    "categories": [
+     "surroundings",
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "dusk",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w5256occ2"
+     }
+    ]
+   },
+   {
+    "line": 156,
+    "words": "graveyard",
+    "occ": [
+     "w11368"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11368",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 156,
+    "words": "dune overlooking",
+    "occ": [
+     "w4851",
+     "w2552occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4851",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 160,
+    "words": "the desert",
+    "occ": [
+     "w20occ521",
+     "w1508occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ521",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "desert",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1508occ3"
+     }
+    ]
+   },
+   {
+    "line": 168,
+    "words": "desert",
+    "occ": [
+     "w1508occ7"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1508occ7",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 170,
+    "words": "The desert",
+    "occ": [
+     "w10occ215",
+     "w1508occ8"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ215",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "desert",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1508occ8"
+     }
+    ]
+   }
+  ],
+  "material": [
+   {
+    "line": 4,
+    "words": "Embedded within the icefall pulsed a cluster of fist-sized crystals",
+    "occ": [
+     "w8144",
+     "w258",
+     "w20occ3",
+     "w11513",
+     "w2167",
+     "w27occ3",
+     "w2013",
+     "w38occ4",
+     "w623",
+     "p189occ2",
+     "w10677",
+     "w6263"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w8144",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "cluster of fist-sized crystals",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2013"
+     },
+     {
+      "words": "the icefall",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w20occ3"
+     }
+    ]
+   },
+   {
+    "line": 6,
+    "words": "applicator",
+    "occ": [
+     "w10896occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10896occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 6,
+    "words": "armor",
+    "occ": [
+     "w7457occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7457occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 10,
+    "words": "the ice",
+    "occ": [
+     "w20occ23",
+     "w1030occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ23",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 16,
+    "words": "bedrock",
+    "occ": [
+     "w350"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w350",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 20,
+    "words": "ice",
+    "occ": [
+     "w1030occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1030occ6",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 36,
+    "words": "frozen stone beneath their boots",
+    "occ": [
+     "w1921occ6",
+     "w340occ2",
+     "w341occ6",
+     "w48occ3",
+     "w11037occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1921occ6",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "frozen stone",
+      "categories": [
+       "terrain",
+       "material"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1921occ6"
+     }
+    ]
+   },
+   {
+    "line": 38,
+    "words": "the ancient stone",
+    "occ": [
+     "w20occ137",
+     "w821",
+     "w340occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ137",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ],
+    "contains": [
+     {
+      "words": "ancient stone",
+      "categories": [
+       "structure",
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w821"
+     }
+    ]
+   },
+   {
+    "line": 56,
+    "words": "ice tunnel",
+    "occ": [
+     "w1030occ18",
+     "w2838occ10"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1030occ18",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 56,
+    "words": "frozen cubs",
+    "occ": [
+     "w1921occ14",
+     "w11628occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1921occ14",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 62,
+    "words": "stone mother",
+    "occ": [
+     "w340occ8",
+     "w11697occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w340occ8",
+    "categories": [
+     "material",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 62,
+    "words": "carved grivet kit",
+    "occ": [
+     "w443occ2",
+     "w11645occ7",
+     "w11646occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w443occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 72,
+    "words": "ancient stone",
+    "occ": [
+     "w821occ3",
+     "w340occ11"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w821occ3",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 98,
+    "words": "cool, resonant surface of the Star Needle spire",
+    "occ": [
+     "w2144",
+     "p26occ365",
+     "w1409occ5",
+     "w398",
+     "w38occ64",
+     "w20occ397",
+     "w6579occ3",
+     "w3448occ3",
+     "w4655occ9"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2144",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "cool, resonant surface",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2144"
+     },
+     {
+      "words": "Star Needle spire",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w6579occ3"
+     }
+    ]
+   },
+   {
+    "line": 100,
+    "words": "twisted metal",
+    "occ": [
+     "w4034occ2",
+     "w6899occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4034occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 104,
+    "words": "the rugged, homespun clothes",
+    "occ": [
+     "w20occ421",
+     "w11833",
+     "p26occ401",
+     "w11834",
+     "w7169"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ421",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 162,
+    "words": "the fused glass",
+    "occ": [
+     "w20occ534",
+     "w4842occ4",
+     "w1227occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ534",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ],
+    "contains": [
+     {
+      "words": "fused glass",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4842occ4"
+     }
+    ]
+   },
+   {
+    "line": 162,
+    "words": "alloy ribcage",
+    "occ": [
+     "w4567",
+     "w11932"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4567",
+    "categories": [
+     "material",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 170,
+    "words": "the fused glass",
+    "occ": [
+     "w20occ583",
+     "w4842occ6",
+     "w1227occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ583",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ],
+    "contains": [
+     {
+      "words": "fused glass",
+      "categories": [
+       "material",
+       "terrain",
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4842occ6"
+     }
+    ]
+   }
+  ],
+  "appearance": [
+   {
+    "line": 4,
+    "words": "frozen waterfall plunged into a deep, dark pool",
+    "occ": [
+     "w1921occ2",
+     "w11512",
+     "w1066",
+     "w65",
+     "w27occ2",
+     "w494",
+     "p26occ2",
+     "w1698",
+     "w562"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1921occ2",
+    "categories": [
+     "appearance",
+     "water",
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "frozen waterfall",
+      "categories": [
+       "water",
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1921occ2"
+     },
+     {
+      "words": "deep, dark pool",
+      "categories": [
+       "water",
+       "appearance",
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w494"
+     },
+     {
+      "words": "deep, dark",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w494"
+     }
+    ]
+   },
+   {
+    "line": 4,
+    "words": "vast, filled with the groan of shifting ice and the scent of frozen stone",
+    "occ": [
+     "w2181",
+     "p26",
+     "w2924",
+     "w88",
+     "w20",
+     "w7160",
+     "w38occ2",
+     "w173",
+     "w1030",
+     "w24",
+     "w20occ2",
+     "w1315",
+     "w38occ3",
+     "w1921",
+     "w340"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2181",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "groan of shifting ice",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w7160"
+     },
+     {
+      "words": "scent of frozen stone",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1315"
+     },
+     {
+      "words": "frozen stone",
+      "categories": [
+       "terrain",
+       "material"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1921"
+     },
+     {
+      "words": "vast",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2181"
+     }
+    ]
+   },
+   {
+    "line": 6,
+    "words": "pulsed erratically, casting jagged shadows",
+    "occ": [
+     "w2167occ2",
+     "w11123",
+     "p26occ7",
+     "w798",
+     "w11110",
+     "w2068"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2167occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "casting jagged shadows",
+      "categories": [
+       "appearance",
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w798"
+     },
+     {
+      "words": "jagged shadows",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11110"
+     }
+    ]
+   },
+   {
+    "line": 22,
+    "words": "Crumbling towers clawed towards the cavern roof",
+    "occ": [
+     "w11572",
+     "w7706",
+     "w7172",
+     "w10915occ6",
+     "w20occ74",
+     "w7142occ5",
+     "w10232"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11572",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Crumbling towers",
+      "categories": [
+       "structure",
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11572"
+     },
+     {
+      "words": "cavern roof",
+      "categories": [
+       "surroundings",
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w7142occ5"
+     }
+    ]
+   },
+   {
+    "line": 22,
+    "words": "draped in thick ice vines",
+    "occ": [
+     "w11573",
+     "w19occ9",
+     "w6862",
+     "w1030occ9",
+     "w11574"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11573",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "thick ice vines",
+      "categories": [
+       "vegetation",
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w6862"
+     },
+     {
+      "words": "ice vines",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1030occ9"
+     }
+    ]
+   },
+   {
+    "line": 22,
+    "words": "vast, subterranean canyon",
+    "occ": [
+     "w2181occ2",
+     "p26occ62",
+     "w5430",
+     "w10662"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2181occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "collapsed archway choked with glowing ice-vines",
+    "occ": [
+     "w1910",
+     "w11597",
+     "w446occ2",
+     "w88occ17",
+     "w1837",
+     "w1030occ10",
+     "p189occ9",
+     "w11574occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1910",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "collapsed archway",
+      "categories": [
+       "structure",
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1910"
+     },
+     {
+      "words": "glowing ice-vines",
+      "categories": [
+       "vegetation",
+       "water",
+       "appearance",
+       "material"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1837"
+     }
+    ]
+   },
+   {
+    "line": 34,
+    "words": "corrupted Spire pulsed sickly green light",
+    "occ": [
+     "w4792occ3",
+     "w11128occ5",
+     "w2167occ5",
+     "w11127occ2",
+     "w1119occ3",
+     "w1136occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4792occ3",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "sickly green light",
+      "categories": [
+       "light_atmosphere",
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11127occ2"
+     },
+     {
+      "words": "corrupted Spire",
+      "categories": [
+       "surroundings",
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4792occ3"
+     }
+    ]
+   },
+   {
+    "line": 36,
+    "words": "Glowing ice-vines snapped like whips",
+    "occ": [
+     "w11603",
+     "w1030occ11",
+     "p189occ12",
+     "w11574occ3",
+     "w1229occ2",
+     "w32occ4",
+     "w7171"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11603",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Glowing ice-vines",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11603"
+     }
+    ]
+   },
+   {
+    "line": 38,
+    "words": "Spire's corrupted heart",
+    "occ": [
+     "w11128occ10",
+     "p117occ6",
+     "w4792occ4",
+     "w1922"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11128occ10",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 42,
+    "words": "Spire’s core pulsed – a monstrous, corrupted chroniton engine",
+    "occ": [
+     "w11128occ12",
+     "p4552occ32",
+     "w104occ8",
+     "w2167occ8",
+     "p6277occ16",
+     "w27occ46",
+     "w11610",
+     "p26occ140",
+     "w4792occ5",
+     "w10964occ6",
+     "w11611"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11128occ12",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "a monstrous, corrupted chroniton engine",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w27occ46"
+     },
+     {
+      "words": "Spire’s core",
+      "categories": [
+       "structure",
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11128occ12"
+     },
+     {
+      "words": "Spire",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11128occ12"
+     }
+    ]
+   },
+   {
+    "line": 42,
+    "words": "slick, obsidian platform encircling the pulsating core",
+    "occ": [
+     "w11165occ2",
+     "p26occ142",
+     "w4603",
+     "w2842",
+     "w11612",
+     "w20occ140",
+     "w11613",
+     "w104occ9"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11165occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "encircling the pulsating core",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11612"
+     },
+     {
+      "words": "obsidian platform",
+      "categories": [
+       "material",
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4603"
+     },
+     {
+      "words": "pulsating core",
+      "categories": [
+       "light_atmosphere",
+       "structure",
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11613"
+     }
+    ]
+   },
+   {
+    "line": 42,
+    "words": "monstrous, corrupted chroniton engine radiating waves of decay",
+    "occ": [
+     "w11610",
+     "p26occ140",
+     "w4792occ5",
+     "w10964occ6",
+     "w11611",
+     "w1367",
+     "w1350",
+     "w38occ25",
+     "w11129"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11610",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "waves of decay",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1350"
+     }
+    ]
+   },
+   {
+    "line": 42,
+    "words": "Three nexus points – bedrock, Spire housing, *and the corruption itself",
+    "occ": [
+     "w142",
+     "w3496",
+     "w950occ2",
+     "p10961occ3",
+     "w350occ2",
+     "p106occ36",
+     "w11128occ14",
+     "w8891",
+     "p106occ37",
+     "p6503occ33",
+     "w24occ15",
+     "w20occ145",
+     "w5265occ3",
+     "w271occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w142",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "corruption itself",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w5265occ3"
+     },
+     {
+      "words": "Spire housing",
+      "categories": [
+       "spatial",
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11128occ14"
+     },
+     {
+      "words": "nexus points",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w3496"
+     },
+     {
+      "words": "bedrock",
+      "categories": [
+       "spatial",
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w350occ2"
+     }
+    ]
+   },
+   {
+    "line": 42,
+    "words": "writhing mass of sickly light",
+    "occ": [
+     "w5603",
+     "w2496",
+     "w38occ26",
+     "w11127occ4",
+     "w1136occ7"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w5603",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "sickly light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11127occ4"
+     }
+    ]
+   },
+   {
+    "line": 44,
+    "words": "sickly green",
+    "occ": [
+     "w11127occ5",
+     "w1119occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11127occ5",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 44,
+    "words": "Stone cracked overhead",
+    "occ": [
+     "w2395",
+     "w2010",
+     "w6038"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2395",
+    "categories": [
+     "appearance",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Stone",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2395"
+     }
+    ]
+   },
+   {
+    "line": 44,
+    "words": "widening fissure beneath the core",
+    "occ": [
+     "w7240",
+     "w11114occ6",
+     "w341occ7",
+     "w20occ154",
+     "w104occ12"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7240",
+    "categories": [
+     "appearance",
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "beneath the core",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w341occ7"
+     }
+    ]
+   },
+   {
+    "line": 50,
+    "words": "a raw wound in reality",
+    "occ": [
+     "w27occ61",
+     "w202occ5",
+     "w3571",
+     "w19occ21",
+     "w62"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ61",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 58,
+    "words": "a stylized grivet mother protecting her kits",
+    "occ": [
+     "w27occ95",
+     "w10760",
+     "w11645occ4",
+     "w11697",
+     "w3344",
+     "w109occ25",
+     "w11698"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ95",
+    "categories": [
+     "appearance",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "stylized grivet mother protecting her kits",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10760"
+     }
+    ]
+   },
+   {
+    "line": 60,
+    "words": "glowing shard pinned to Geralt's overshirt",
+    "occ": [
+     "w1837occ3",
+     "w10704occ3",
+     "w10692occ2",
+     "w71occ42",
+     "w6822occ55",
+     "p117occ16",
+     "w11706"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1837occ3",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 60,
+    "words": "shimmering boundary",
+    "occ": [
+     "w4844occ3",
+     "w1047occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4844occ3",
+    "categories": [
+     "appearance",
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 62,
+    "words": "sacred stone",
+    "occ": [
+     "w2875",
+     "w340occ7"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2875",
+    "categories": [
+     "appearance",
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 64,
+    "words": "The plaza flickered",
+    "occ": [
+     "w10occ100",
+     "w11686occ3",
+     "w2048"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ100",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 72,
+    "words": "obsidian arch",
+    "occ": [
+     "w4603occ4",
+     "w11634occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4603occ4",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "droplets",
+    "occ": [
+     "w6410"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6410",
+    "categories": [
+     "appearance",
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 82,
+    "words": "The scar recoiled",
+    "occ": [
+     "w10occ134",
+     "w7391occ6",
+     "w5495occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ134",
+    "categories": [
+     "appearance",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 82,
+    "words": "The scar pulsed weakly, bleeding stolen time",
+    "occ": [
+     "w10occ137",
+     "w7391occ7",
+     "w2167occ20",
+     "w8068",
+     "p26occ312",
+     "w1145",
+     "w8140occ11",
+     "w328occ18"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ137",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "bleeding stolen time",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1145"
+     }
+    ]
+   },
+   {
+    "line": 84,
+    "words": "Xal'Zirith’s stain",
+    "occ": [
+     "w10250occ8",
+     "p10251occ8",
+     "p4791occ8",
+     "w8714occ8",
+     "w11426occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10250occ8",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 84,
+    "words": "The scar convulsed, thrashing like a speared eel",
+    "occ": [
+     "w10occ141",
+     "w7391occ12",
+     "w11773",
+     "p26occ323",
+     "w11774",
+     "w32occ14",
+     "w27occ133",
+     "w11775",
+     "w11776"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ141",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "The scar convulsed",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10occ141"
+     }
+    ]
+   },
+   {
+    "line": 84,
+    "words": "the scar still pulsed before him",
+    "occ": [
+     "w20occ340",
+     "w7391occ8",
+     "w428occ2",
+     "w2167occ21",
+     "w326occ9",
+     "w3149occ26"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ340",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 84,
+    "words": "the conceptual stain shattered",
+    "occ": [
+     "w20occ348",
+     "w977",
+     "w11426occ4",
+     "w307occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ348",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 86,
+    "words": "rain-locked street shard",
+    "occ": [
+     "w2740occ5",
+     "p189occ41",
+     "w4568occ4",
+     "w11637occ7",
+     "w10704occ9"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2740occ5",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 142,
+    "words": "jaggedly",
+    "occ": [
+     "w11878"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11878",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 160,
+    "words": "black and jagged",
+    "occ": [
+     "w2923occ2",
+     "w24occ51",
+     "w11110occ11"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2923occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 162,
+    "words": "twisted and blackened",
+    "occ": [
+     "w4034occ3",
+     "w24occ55",
+     "w6858"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4034occ3",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 162,
+    "words": "thick tendrils of viscous, shimmering darkness",
+    "occ": [
+     "w6862occ14",
+     "w7987",
+     "w38occ111",
+     "w4487",
+     "p26occ537",
+     "w4844occ7",
+     "w1694occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6862occ14",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 164,
+    "words": "trapped moments",
+    "occ": [
+     "w3800occ6",
+     "w1488occ12"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w3800occ6",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 168,
+    "words": "sickly green light flickering wildly",
+    "occ": [
+     "w11127occ9",
+     "w1119occ9",
+     "w1136occ35",
+     "w3548occ4",
+     "w5222occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11127occ9",
+    "categories": [
+     "appearance",
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "shape_size": [
+   {
+    "line": 34,
+    "words": "jagged fissure barely visible beneath the rubble",
+    "occ": [
+     "w11110occ4",
+     "w11114",
+     "w1249occ2",
+     "w1552",
+     "w341occ5",
+     "w20occ106",
+     "w2514occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11110occ4",
+    "categories": [
+     "shape_size",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "beneath the rubble",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w341occ5"
+     },
+     {
+      "words": "jagged fissure",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11110occ4"
+     },
+     {
+      "words": "barely visible",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1249occ2"
+     }
+    ]
+   },
+   {
+    "line": 48,
+    "words": "cavernous ice chamber",
+    "occ": [
+     "w11625",
+     "w1030occ15",
+     "w2662"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11625",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "cavernous",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11625"
+     },
+     {
+      "words": "ice",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1030occ15"
+     }
+    ]
+   },
+   {
+    "line": 76,
+    "words": "first temporal shard",
+    "occ": [
+     "w70occ3",
+     "w133occ20",
+     "w10704occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w70occ3",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 142,
+    "words": "The Highlands sprawled across its top corner",
+    "occ": [
+     "w10occ178",
+     "w11809occ2",
+     "w1341occ3",
+     "w84occ7",
+     "w265occ40",
+     "w8580",
+     "w7617occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10occ178",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Highlands",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11809occ2"
+     }
+    ]
+   },
+   {
+    "line": 142,
+    "words": "curling like a scar around its southern edge",
+    "occ": [
+     "w11356",
+     "w32occ21",
+     "w27occ179",
+     "w7391occ17",
+     "w267occ11",
+     "w265occ41",
+     "w3499occ2",
+     "w561occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11356",
+    "categories": [
+     "shape_size",
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 142,
+    "words": "a vast, ochre stain",
+    "occ": [
+     "w27occ178",
+     "w2181occ5",
+     "p26occ449",
+     "w11444",
+     "w11426occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w27occ178",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "ochre stain",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11444"
+     },
+     {
+      "words": "vast",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2181occ5"
+     }
+    ]
+   },
+   {
+    "line": 162,
+    "words": "the size of a house",
+    "occ": [
+     "w20occ540",
+     "w1502",
+     "w38occ110",
+     "w27occ203",
+     "w4579"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ540",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "spatial": [
+   {
+    "line": 18,
+    "words": "cavern’s rear",
+    "occ": [
+     "w7142occ4",
+     "p4552occ14",
+     "w9765"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w7142occ4",
+    "categories": [
+     "spatial",
+     "surroundings",
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 26,
+    "words": "far below",
+    "occ": [
+     "w2165",
+     "w416"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2165",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 26,
+    "words": "beneath it",
+    "occ": [
+     "w341occ3",
+     "w281occ8"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w341occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 28,
+    "words": "off the ledge",
+    "occ": [
+     "w4222occ4",
+     "w20occ90",
+     "w11075occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4222occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 30,
+    "words": "towards the central Spire",
+    "occ": [
+     "w10915occ8",
+     "w20occ97",
+     "w2636",
+     "w11128occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10915occ8",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 30,
+    "words": "beside Kaelen",
+    "occ": [
+     "w2217",
+     "w10929occ17"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2217",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 30,
+    "words": "deeper into the sinkhole",
+    "occ": [
+     "w847",
+     "w65occ13",
+     "w20occ101",
+     "w11029occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w847",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "near the Spire's core",
+    "occ": [
+     "w1226occ2",
+     "w20occ108",
+     "w11128occ6",
+     "p117occ2",
+     "w104occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1226occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 34,
+    "words": "directly ahead",
+    "occ": [
+     "w2272",
+     "w1807occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2272",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 36,
+    "words": "From the fissure",
+    "occ": [
+     "w6812",
+     "w20occ117",
+     "w11114occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6812",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "fissure",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11114occ3"
+     }
+    ]
+   },
+   {
+    "line": 38,
+    "words": "fissure",
+    "occ": [
+     "w11114occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11114occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 38,
+    "words": "dark abyss",
+    "occ": [
+     "w1698occ3",
+     "w10632"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1698occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 38,
+    "words": "Below",
+    "occ": [
+     "w2843occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2843occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 44,
+    "words": "abyss below the crumbling Spire",
+    "occ": [
+     "w10632occ2",
+     "w416occ2",
+     "w20occ159",
+     "w3718occ2",
+     "w11128occ17"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10632occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "below the crumbling Spire",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w416occ2"
+     },
+     {
+      "words": "crumbling Spire",
+      "categories": [
+       "appearance",
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w3718occ2"
+     }
+    ]
+   },
+   {
+    "line": 44,
+    "words": "deeper – towards the fracture locus",
+    "occ": [
+     "w847occ2",
+     "p10961occ4",
+     "w10915occ13",
+     "w20occ155",
+     "w4355occ2",
+     "w11542occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w847occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "towards the fracture locus",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10915occ13"
+     },
+     {
+      "words": "fracture locus",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4355occ2"
+     },
+     {
+      "words": "deeper",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w847occ2"
+     }
+    ]
+   },
+   {
+    "line": 46,
+    "words": "towards the locus fracture",
+    "occ": [
+     "w10915occ14",
+     "w20occ164",
+     "w11542occ3",
+     "w4355occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10915occ14",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 48,
+    "words": "chamber’s far end",
+    "occ": [
+     "w2662occ2",
+     "p4552occ41",
+     "w2165occ2",
+     "w1091occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2662occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 50,
+    "words": "chamber's chaotic center",
+    "occ": [
+     "w2662occ3",
+     "p117occ8",
+     "w1911occ5",
+     "w2070occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2662occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 50,
+    "words": "rain-lashed city street",
+    "occ": [
+     "w2740",
+     "p189occ23",
+     "w4865",
+     "w2632occ4",
+     "w11637"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2740",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "rain-lashed",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2740"
+     }
+    ]
+   },
+   {
+    "line": 50,
+    "words": "sun-drenched savannah",
+    "occ": [
+     "w797",
+     "p189occ22",
+     "w11635",
+     "w11636"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w797",
+    "categories": [
+     "spatial",
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "sun-drenched",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w797"
+     }
+    ]
+   },
+   {
+    "line": 50,
+    "words": "atop a jagged ice spire overlooking it",
+    "occ": [
+     "w8597",
+     "w27occ62",
+     "w11110occ6",
+     "w1030occ17",
+     "w4655",
+     "w2552",
+     "w281occ20"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w8597",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "atop a jagged ice spire",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w8597"
+     },
+     {
+      "words": "a jagged ice spire",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w27occ62"
+     },
+     {
+      "words": "jagged ice spire",
+      "categories": [
+       "structure",
+       "surroundings",
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11110occ6"
+     },
+     {
+      "words": "overlooking it",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2552"
+     }
+    ]
+   },
+   {
+    "line": 54,
+    "words": "fracture's edge",
+    "occ": [
+     "w4355occ13",
+     "p117occ9",
+     "w561"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w4355occ13",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 58,
+    "words": "Below, nestled against a sheer cliff face",
+    "occ": [
+     "w2843occ4",
+     "p26occ214",
+     "w11684",
+     "w197occ17",
+     "w27occ88",
+     "w1322occ4",
+     "w624",
+     "w625occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2843occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "sheer cliff face",
+      "categories": [
+       "surroundings",
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1322occ4"
+     },
+     {
+      "words": "cliff face",
+      "categories": [
+       "surroundings",
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w624"
+     }
+    ]
+   },
+   {
+    "line": 60,
+    "words": "settlement's edge",
+    "occ": [
+     "w10750occ9",
+     "p117occ15",
+     "w561occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10750occ9",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 60,
+    "words": "parting like cold water",
+    "occ": [
+     "w6014",
+     "w32occ10",
+     "w2268occ4",
+     "w571occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6014",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 62,
+    "words": "beside her",
+    "occ": [
+     "w2217occ5",
+     "w109occ27"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2217occ5",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 66,
+    "words": "High above",
+    "occ": [
+     "w11187occ2",
+     "w1213occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11187occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 66,
+    "words": "cliff path",
+    "occ": [
+     "w624occ3",
+     "w5188occ8"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w624occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 66,
+    "words": "deeper in the valley’s shadowed heart",
+    "occ": [
+     "w847occ4",
+     "w19occ31",
+     "w20occ266",
+     "w2643occ2",
+     "p4552occ51",
+     "w11727",
+     "w1922occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w847occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "shadowed heart",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11727"
+     }
+    ]
+   },
+   {
+    "line": 68,
+    "words": "near a collapsed obsidian archway",
+    "occ": [
+     "w1226occ4",
+     "w27occ105",
+     "w1910occ4",
+     "w4603occ2",
+     "w11597occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1226occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "a collapsed obsidian archway",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w27occ105"
+     },
+     {
+      "words": "collapsed obsidian archway",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1910occ4"
+     }
+    ]
+   },
+   {
+    "line": 68,
+    "words": "on the plateau",
+    "occ": [
+     "w605occ19",
+     "w20occ268",
+     "w11402occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w605occ19",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "plateau",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11402occ2"
+     }
+    ]
+   },
+   {
+    "line": 70,
+    "words": "Near the obsidian arch",
+    "occ": [
+     "w8576",
+     "w20occ274",
+     "w4603occ3",
+     "w11634occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w8576",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 72,
+    "words": "Beyond those peaks",
+    "occ": [
+     "w6790",
+     "w407",
+     "w2577occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6790",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 72,
+    "words": "deeper into the valley",
+    "occ": [
+     "w847occ6",
+     "w65occ39",
+     "w20occ287",
+     "w2643occ5"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w847occ6",
+    "categories": [
+     "spatial",
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 74,
+    "words": "At the basin's heart",
+    "occ": [
+     "w2094occ2",
+     "w20occ298",
+     "w2623occ3",
+     "p117occ21",
+     "w1922occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2094occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 74,
+    "words": "Below sprawled a vast, impossible basin – the Fracture Nexus",
+    "occ": [
+     "w2843occ5",
+     "w1341occ2",
+     "w27occ116",
+     "w2181occ3",
+     "p26occ271",
+     "w802occ3",
+     "w2623",
+     "p6277occ38",
+     "w20occ296",
+     "w3946occ2",
+     "w2766occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2843occ5",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Below sprawled a vast, impossible basin",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2843occ5"
+     },
+     {
+      "words": "a vast, impossible basin",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w27occ116"
+     },
+     {
+      "words": "vast, impossible basin",
+      "categories": [
+       "surroundings",
+       "terrain",
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2181occ3"
+     }
+    ]
+   },
+   {
+    "line": 74,
+    "words": "Between them",
+    "occ": [
+     "w6001",
+     "w147occ22"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6001",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "Halfway across",
+    "occ": [
+     "w11113",
+     "w84occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11113",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "the final shard before the vortex",
+    "occ": [
+     "w20occ315",
+     "w1046occ5",
+     "w10704occ8",
+     "w326occ8",
+     "w20occ316",
+     "w1942occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ315",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "before the vortex",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w326occ8"
+     }
+    ]
+   },
+   {
+    "line": 76,
+    "words": "the rain-locked street",
+    "occ": [
+     "w20occ317",
+     "w2740occ3",
+     "p189occ36",
+     "w4568occ3",
+     "w11637occ6"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ317",
+    "categories": [
+     "spatial",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "rain-locked street",
+      "categories": [
+       "surroundings",
+       "vegetation"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2740occ3"
+     }
+    ]
+   },
+   {
+    "line": 78,
+    "words": "beside him",
+    "occ": [
+     "w2217occ6",
+     "w3149occ21"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2217occ6",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 78,
+    "words": "leads to the unmaking point – Xal'Zirith’s scar",
+    "occ": [
+     "w6669occ3",
+     "w71occ53",
+     "w20occ322",
+     "w10277occ2",
+     "w279occ8",
+     "p10961occ11",
+     "w10250occ6",
+     "p10251occ6",
+     "p4791occ6",
+     "w8714occ6",
+     "w7391"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6669occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the unmaking point – Xal'Zirith’s scar",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w20occ322"
+     },
+     {
+      "words": "leads to the unmaking point",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w6669occ3"
+     },
+     {
+      "words": "the unmaking point",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w20occ322"
+     },
+     {
+      "words": "Xal'Zirith’s scar",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10250occ6"
+     }
+    ]
+   },
+   {
+    "line": 82,
+    "words": "backward through layers of compressed time",
+    "occ": [
+     "w1402",
+     "w35occ27",
+     "w1029occ3",
+     "w38occ56",
+     "w127",
+     "w328occ17"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1402",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 82,
+    "words": "impact point",
+    "occ": [
+     "w534occ2",
+     "w279occ9"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w534occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 84,
+    "words": "Beyond the fading scar",
+    "occ": [
+     "w6790occ2",
+     "w20occ349",
+     "w1650",
+     "w7391occ13"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6790occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 86,
+    "words": "behind him",
+    "occ": [
+     "w2506occ3",
+     "w3149occ27"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2506occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 88,
+    "words": "near the petrified forest shard",
+    "occ": [
+     "w1226occ5",
+     "w20occ358",
+     "w11746occ3",
+     "w1413occ4",
+     "w10704occ10"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1226occ5",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "petrified forest shard",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11746occ3"
+     }
+    ]
+   },
+   {
+    "line": 88,
+    "words": "A chroniton cascade",
+    "occ": [
+     "w233occ19",
+     "w10964occ17",
+     "w871"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w233occ19",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 90,
+    "words": "deeper eddies",
+    "occ": [
+     "w847occ8",
+     "w11672occ4"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w847occ8",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 94,
+    "words": "the warship frozen mid-explosion, the petrified forest, the rain-locked street",
+    "occ": [
+     "w20occ387",
+     "w11745occ3",
+     "w1921occ18",
+     "w1173occ9",
+     "p189occ44",
+     "w3693occ2",
+     "p26occ359",
+     "w20occ388",
+     "w11746occ4",
+     "w1413occ5",
+     "p26occ360",
+     "w20occ389",
+     "w2740occ6",
+     "p189occ45",
+     "w4568occ6",
+     "w11637occ8"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w20occ387",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the warship frozen mid-explosion",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w20occ387"
+     },
+     {
+      "words": "warship frozen mid-explosion",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11745occ3"
+     },
+     {
+      "words": "the rain-locked street",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w20occ389"
+     },
+     {
+      "words": "the petrified forest",
+      "categories": [
+       "appearance",
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w20occ388"
+     },
+     {
+      "words": "frozen mid-explosion",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w1921occ18"
+     },
+     {
+      "words": "rain-locked street",
+      "categories": [
+       "water",
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2740occ6"
+     },
+     {
+      "words": "petrified forest",
+      "categories": [
+       "vegetation",
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11746occ4"
+     },
+     {
+      "words": "warship",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11745occ3"
+     }
+    ]
+   },
+   {
+    "line": 102,
+    "words": "Northward",
+    "occ": [
+     "w11808"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11808",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 102,
+    "words": "deepening bite of altitude",
+    "occ": [
+     "w6085",
+     "w10383",
+     "w38occ70",
+     "w4444"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6085",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 118,
+    "words": "After the crash... survivors scattered. We found this cleft.",
+    "occ": [
+     "w3467",
+     "w20occ433",
+     "w10400occ5",
+     "p123occ253",
+     "p123occ254",
+     "p123occ255",
+     "w903",
+     "w783occ2",
+     "p123occ256",
+     "w354occ5",
+     "w206occ2",
+     "w530occ11",
+     "w11849",
+     "p123occ257"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w3467",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "We found this cleft",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w354occ5"
+     },
+     {
+      "words": "this cleft",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w530occ11"
+     }
+    ]
+   },
+   {
+    "line": 140,
+    "words": "towards the Crescent Mountains",
+    "occ": [
+     "w10915occ33",
+     "w20occ453",
+     "w11861",
+     "w3285"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w10915occ33",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 140,
+    "words": "Back north",
+    "occ": [
+     "w2360",
+     "w6226"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2360",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 142,
+    "words": "North, through the Ironspire foothills, across that furnace-blasted wasteland, skirting the chasm’s lip, and up into the Giants’ domain",
+    "occ": [
+     "w5647",
+     "p26occ456",
+     "w35occ35",
+     "w20occ461",
+     "w2635occ3",
+     "w10664",
+     "p26occ457",
+     "w84occ8",
+     "w60occ16",
+     "w11879",
+     "p189occ49",
+     "w11880",
+     "w5721",
+     "p26occ458",
+     "w11881",
+     "w20occ462",
+     "w11882",
+     "p4552occ92",
+     "w11883",
+     "p26occ459",
+     "w24occ45",
+     "w1006occ7",
+     "w65occ62",
+     "w20occ463",
+     "w1378occ2",
+     "p4791occ10",
+     "w11884"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w5647",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "North, through the Ironspire foothills",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w5647"
+     },
+     {
+      "words": "skirting the chasm’s lip",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w11881"
+     },
+     {
+      "words": "Ironspire foothills",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w2635occ3"
+     }
+    ]
+   },
+   {
+    "line": 144,
+    "words": "Chasm edge",
+    "occ": [
+     "w11877occ2",
+     "w561occ7"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11877occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 150,
+    "words": "northward, towards the foothills",
+    "occ": [
+     "w11807occ2",
+     "p26occ464",
+     "w10915occ34",
+     "w20occ473",
+     "w10664occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11807occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "towards the foothills",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w10915occ34"
+     }
+    ]
+   },
+   {
+    "line": 152,
+    "words": "transition from foothills to the Scorch’s embrace",
+    "occ": [
+     "w1063occ3",
+     "w63occ27",
+     "w10664occ3",
+     "w71occ77",
+     "w20occ479",
+     "w11870occ3",
+     "p4552occ97",
+     "w9397occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1063occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 156,
+    "words": "crater’s shadow",
+    "occ": [
+     "w1256occ2",
+     "p4552occ106",
+     "w799occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w1256occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "shadow",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w799occ3"
+     }
+    ]
+   },
+   {
+    "line": 156,
+    "words": "overlooking a vast, unnatural depression – a crater miles wide",
+    "occ": [
+     "w2552occ4",
+     "w27occ194",
+     "w2181occ8",
+     "p26occ495",
+     "w6027occ3",
+     "w5194",
+     "p6277occ58",
+     "w27occ195",
+     "w1256",
+     "w9385",
+     "w5862"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2552occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "miles wide",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w9385"
+     }
+    ]
+   },
+   {
+    "line": 156,
+    "words": "its depth still profound",
+    "occ": [
+     "w265occ43",
+     "w3160",
+     "w428occ4",
+     "w3705occ2"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w265occ43",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "depth still profound",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w3160"
+     }
+    ]
+   },
+   {
+    "line": 156,
+    "words": "edge of his own history",
+    "occ": [
+     "w561occ8",
+     "w38occ98",
+     "w136occ108",
+     "w928occ12",
+     "w1603"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w561occ8",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 162,
+    "words": "partially buried in the obsidian plain",
+    "occ": [
+     "w2548occ2",
+     "w493occ3",
+     "w19occ68",
+     "w20occ535",
+     "w4603occ5",
+     "w11931"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w2548occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "obsidian plain",
+      "categories": [
+       "terrain",
+       "surroundings"
+      ],
+      "ref": "the_ragnarok/sands_of_time#w4603occ5"
+     }
+    ]
+   },
+   {
+    "line": 170,
+    "words": "chasm’s edge",
+    "occ": [
+     "w11882occ2",
+     "p4552occ125",
+     "w561occ10"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w11882occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 170,
+    "words": "north",
+    "occ": [
+     "w6226occ3"
+    ],
+    "ref": "the_ragnarok/sands_of_time#w6226occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ]
+ },
+ "counts": {
+  "description_copies": 1307,
+  "unique_spans": 584,
+  "entries": 362,
+  "nested": 222,
+  "by_category": {
+   "terrain": 35,
+   "vegetation": 5,
+   "water": 15,
+   "structure": 46,
+   "light_atmosphere": 99,
+   "surroundings": 31,
+   "material": 19,
+   "appearance": 39,
+   "shape_size": 7,
+   "spatial": 66
+  }
+ },
+ "chapter": "the_ragnarok/sands_of_time",
+ "chapter_number": "035",
+ "source": {
+  "path": "book_06_the_ragnarok/035_sands_of_time.md",
+  "sha256": "6e073686ff7f500a74733a84472332f45dff5d4ea7c5c784dbf9a166717f26c5"
+ },
+ "inputs": {
+  "descriptions_sha256": "978c6d150c8429b81c82dc2db4a446eeab21439751664b31555047810565181e",
+  "locations_sha256": "a20fe4911584563e0ed64af2f2181a4f490a1db519307fadc227a41f0d42a280"
+ }
+}

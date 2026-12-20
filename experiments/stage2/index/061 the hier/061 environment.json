@@ -1,0 +1,2407 @@
+{
+ "basis": "environmental details stated in the text, chapter level; no ownership, placement or hierarchy",
+ "groups": {
+  "terrain": [
+   {
+    "line": 134,
+    "words": "Rolling hills stretched to the horizon",
+    "occ": [
+     "w17404",
+     "w11247",
+     "w1020occ4",
+     "w71occ112",
+     "w20occ307",
+     "w1613"
+    ],
+    "ref": "blood_and_legacy/the_hier#w17404",
+    "categories": [
+     "terrain",
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Rolling hills",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "blood_and_legacy/the_hier#w17404"
+     }
+    ]
+   },
+   {
+    "line": 142,
+    "words": "crater",
+    "occ": [
+     "w1256occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w1256occ2",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "vegetation": [
+   {
+    "line": 134,
+    "words": "covered with vegetation that spoke of a world where life had been allowed to flourish without the careful cultivation that characterized lunar agriculture",
+    "occ": [
+     "w3180",
+     "w88occ44",
+     "w433",
+     "w60occ141",
+     "w2216occ9",
+     "w38occ173",
+     "w27occ56",
+     "w510occ8",
+     "w29occ3",
+     "w452occ8",
+     "w98occ65",
+     "w244occ25",
+     "w280occ4",
+     "w71occ113",
+     "w17405",
+     "w356",
+     "w20occ308",
+     "w1580occ2",
+     "w17185",
+     "w60occ142",
+     "w2258",
+     "w16105occ22",
+     "w17406"
+    ],
+    "ref": "blood_and_legacy/the_hier#w3180",
+    "categories": [
+     "vegetation"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "vegetation that spoke of a world where life had been allowed to flourish without the careful cultivation that characterized lunar agriculture",
+      "categories": [
+       "vegetation"
+      ],
+      "ref": "blood_and_legacy/the_hier#w433"
+     }
+    ]
+   }
+  ],
+  "water": [
+   {
+    "line": 126,
+    "words": "cosmic winds",
+    "occ": [
+     "w58occ16",
+     "w5557"
+    ],
+    "ref": "blood_and_legacy/the_hier#w58occ16",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "structure": [
+   {
+    "line": 6,
+    "words": "crystalline spires",
+    "occ": [
+     "w36",
+     "w2586"
+    ],
+    "ref": "blood_and_legacy/the_hier#w36",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "crystalline",
+      "categories": [
+       "material"
+      ],
+      "ref": "blood_and_legacy/the_hier#w36"
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "words": "Towers of pure crystal grew from the lunar surface",
+    "occ": [
+     "w17332",
+     "w38occ4",
+     "w39",
+     "w1113",
+     "w954",
+     "w63",
+     "w20occ10",
+     "w16105occ2",
+     "w398"
+    ],
+    "ref": "blood_and_legacy/the_hier#w17332",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "grew from the lunar surface",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "blood_and_legacy/the_hier#w954"
+     },
+     {
+      "words": "Towers of pure crystal",
+      "categories": [
+       "structure",
+       "appearance"
+      ],
+      "ref": "blood_and_legacy/the_hier#w17332"
+     },
+     {
+      "words": "lunar surface",
+      "categories": [
+       "surroundings",
+       "terrain"
+      ],
+      "ref": "blood_and_legacy/the_hier#w16105occ2"
+     },
+     {
+      "words": "pure crystal",
+      "categories": [
+       "material"
+      ],
+      "ref": "blood_and_legacy/the_hier#w39"
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "words": "These structures were not built but cultivated",
+    "occ": [
+     "w522",
+     "w779",
+     "w365",
+     "w51occ2",
+     "w772",
+     "w55occ2",
+     "w4067"
+    ],
+    "ref": "blood_and_legacy/the_hier#w522",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "not built but cultivated",
+      "categories": [
+       "structure"
+      ],
+      "ref": "blood_and_legacy/the_hier#w51occ2"
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "words": "The Astral Resonance Chamber",
+    "occ": [
+     "w10occ3",
+     "w17336",
+     "w6556",
+     "w4897"
+    ],
+    "ref": "blood_and_legacy/the_hier#w10occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "Astral Resonance Chamber",
+      "categories": [
+       "structure"
+      ],
+      "ref": "blood_and_legacy/the_hier#w17336"
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "words": "palace",
+    "occ": [
+     "w17335"
+    ],
+    "ref": "blood_and_legacy/the_hier#w17335",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 10,
+    "words": "the Royal Observatory",
+    "occ": [
+     "w20occ15",
+     "w17334",
+     "w7288"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ15",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 10,
+    "words": "transparent walls",
+    "occ": [
+     "w7298",
+     "w1114occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w7298",
+    "categories": [
+     "structure",
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 10,
+    "words": "command center",
+    "occ": [
+     "w892",
+     "w2070"
+    ],
+    "ref": "blood_and_legacy/the_hier#w892",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 30,
+    "words": "chamber",
+    "occ": [
+     "w2662occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2662occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 38,
+    "words": "throne that stood at the chamber's center",
+    "occ": [
+     "w5637occ3",
+     "w60occ44",
+     "w464occ3",
+     "w220occ4",
+     "w20occ101",
+     "w2662occ4",
+     "p117occ8",
+     "w2070occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w5637occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 72,
+    "words": "defensive systems",
+    "occ": [
+     "w2081",
+     "w2649occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2081",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 86,
+    "words": "devices and instruments",
+    "occ": [
+     "w7747",
+     "w24occ56",
+     "w4513occ6"
+    ],
+    "ref": "blood_and_legacy/the_hier#w7747",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 106,
+    "words": "the controls of the Heart of Lyraleth",
+    "occ": [
+     "w20occ243",
+     "w8173occ2",
+     "w38occ141",
+     "w20occ244",
+     "w11917occ3",
+     "w38occ142",
+     "w17331occ4"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ243",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 118,
+    "words": "crystalline walls",
+    "occ": [
+     "w36occ9",
+     "w1114occ5"
+    ],
+    "ref": "blood_and_legacy/the_hier#w36occ9",
+    "categories": [
+     "structure",
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 124,
+    "words": "crystalline spires",
+    "occ": [
+     "w36occ10",
+     "w2586occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w36occ10",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "light_atmosphere": [
+   {
+    "line": 6,
+    "words": "where the atmosphere thinned to whispers",
+    "occ": [
+     "w29",
+     "w20occ3",
+     "w1244",
+     "w5137",
+     "w71",
+     "w4233"
+    ],
+    "ref": "blood_and_legacy/the_hier#w29",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the atmosphere thinned to whispers",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "blood_and_legacy/the_hier#w20occ3"
+     },
+     {
+      "words": "atmosphere thinned to whispers",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "blood_and_legacy/the_hier#w1244"
+     },
+     {
+      "words": "the atmosphere",
+      "categories": [
+       "material"
+      ],
+      "ref": "blood_and_legacy/the_hier#w20occ3"
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "words": "faceted walls catching and refracting the light of distant stars",
+    "occ": [
+     "w15510",
+     "w1114",
+     "w4469",
+     "w24occ4",
+     "w9829",
+     "w20occ11",
+     "w1136",
+     "w38occ5",
+     "w1707occ2",
+     "w1133occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w15510",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "catching and refracting the light of distant stars",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "blood_and_legacy/the_hier#w4469"
+     },
+     {
+      "words": "catching and refracting the light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "blood_and_legacy/the_hier#w4469"
+     },
+     {
+      "words": "light of distant stars",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "blood_and_legacy/the_hier#w1136"
+     },
+     {
+      "words": "faceted walls",
+      "categories": [
+       "appearance",
+       "material"
+      ],
+      "ref": "blood_and_legacy/the_hier#w15510"
+     }
+    ]
+   },
+   {
+    "line": 28,
+    "words": "crystalline air",
+    "occ": [
+     "w36occ3",
+     "w1245"
+    ],
+    "ref": "blood_and_legacy/the_hier#w36occ3",
+    "categories": [
+     "light_atmosphere",
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 30,
+    "words": "subtle shift in temperature and light",
+    "occ": [
+     "w1451",
+     "w73",
+     "w19occ16",
+     "w2912",
+     "w24occ26",
+     "w1136occ4"
+    ],
+    "ref": "blood_and_legacy/the_hier#w1451",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 38,
+    "words": "seeming to pulse with the same rhythms that governed the phases of the moon itself",
+    "occ": [
+     "w4112",
+     "w71occ29",
+     "w1838",
+     "w88occ11",
+     "w20occ102",
+     "w1018",
+     "w2096",
+     "w60occ45",
+     "w3023",
+     "w20occ103",
+     "w17366",
+     "w38occ61",
+     "w20occ104",
+     "w269",
+     "w271occ7"
+    ],
+    "ref": "blood_and_legacy/the_hier#w4112",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 58,
+    "words": "fluctuating",
+    "occ": [
+     "w12609"
+    ],
+    "ref": "blood_and_legacy/the_hier#w12609",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 58,
+    "words": "normally steady glow",
+    "occ": [
+     "w6707",
+     "w348occ2",
+     "w1791"
+    ],
+    "ref": "blood_and_legacy/the_hier#w6707",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 72,
+    "words": "prisms of pure light",
+    "occ": [
+     "w10048",
+     "w38occ100",
+     "w39occ5",
+     "w1136occ5"
+    ],
+    "ref": "blood_and_legacy/the_hier#w10048",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 96,
+    "words": "pulsed with energies",
+    "occ": [
+     "w2167",
+     "w88occ29",
+     "w6055"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2167",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 98,
+    "words": "harmonics",
+    "occ": [
+     "w998occ4"
+    ],
+    "ref": "blood_and_legacy/the_hier#w998occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 106,
+    "words": "energies that made the very air seem to sing",
+    "occ": [
+     "w6055occ3",
+     "w60occ115",
+     "w393occ8",
+     "w20occ246",
+     "w1593occ5",
+     "w1245occ2",
+     "w1705",
+     "w71occ92",
+     "w2738occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w6055occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 118,
+    "words": "The Heart of Lyraleth reached its crescendo",
+    "occ": [
+     "w10occ44",
+     "w11917occ4",
+     "w38occ157",
+     "w17331occ5",
+     "w2612occ2",
+     "w265occ13",
+     "w13143"
+    ],
+    "ref": "blood_and_legacy/the_hier#w10occ44",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 118,
+    "words": "The chamber itself began to resonate with the same frequency",
+    "occ": [
+     "w10occ45",
+     "w2662occ9",
+     "w271occ10",
+     "w577occ6",
+     "w71occ101",
+     "w1506occ3",
+     "w88occ38",
+     "w20occ273",
+     "w1018occ3",
+     "w1015"
+    ],
+    "ref": "blood_and_legacy/the_hier#w10occ45",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 118,
+    "words": "light so intense that it seemed to contain entire galaxies of swirling energy",
+    "occ": [
+     "w1136occ8",
+     "w559occ4",
+     "w5236",
+     "w60occ123",
+     "w281occ27",
+     "w780occ11",
+     "w71occ100",
+     "w1656occ3",
+     "w381occ8",
+     "w10920occ2",
+     "w38occ158",
+     "w6856occ2",
+     "w375occ6"
+    ],
+    "ref": "blood_and_legacy/the_hier#w1136occ8",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 126,
+    "words": "darkness",
+    "occ": [
+     "w1694occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w1694occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 126,
+    "words": "vast distances",
+    "occ": [
+     "w2181occ4",
+     "w1965occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2181occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 126,
+    "words": "solar systems",
+    "occ": [
+     "w3083occ7",
+     "w2649occ4"
+    ],
+    "ref": "blood_and_legacy/the_hier#w3083occ7",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 126,
+    "words": "gravitational songs",
+    "occ": [
+     "w4124occ4",
+     "w6189"
+    ],
+    "ref": "blood_and_legacy/the_hier#w4124occ4",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 130,
+    "words": "harmless light and sound",
+    "occ": [
+     "w2302",
+     "w1136occ11",
+     "w24occ85",
+     "w567"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2302",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 134,
+    "words": "The sky was blue instead of the star-scattered black they were accustomed to",
+    "occ": [
+     "w10occ50",
+     "w445",
+     "w69occ42",
+     "w449occ4",
+     "w4357occ2",
+     "w38occ174",
+     "w20occ309",
+     "w3013occ2",
+     "p189occ14",
+     "w783occ2",
+     "w2923",
+     "w139occ25",
+     "w365occ26",
+     "w7644",
+     "w71occ114"
+    ],
+    "ref": "blood_and_legacy/the_hier#w10occ50",
+    "categories": [
+     "light_atmosphere",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 134,
+    "words": "the light that illuminated everything came from a single golden star rather than the reflected radiance of earthlight",
+    "occ": [
+     "w20occ310",
+     "w1136occ12",
+     "w60occ143",
+     "w9927",
+     "w649occ4",
+     "w849",
+     "w63occ22",
+     "w27occ57",
+     "w1201",
+     "w3008occ2",
+     "w3013occ3",
+     "w252",
+     "w253occ5",
+     "w20occ311",
+     "w1653occ2",
+     "w1728occ2",
+     "w38occ175",
+     "w17407"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ310",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "a single golden star",
+      "categories": [
+       "material"
+      ],
+      "ref": "blood_and_legacy/the_hier#w27occ57"
+     }
+    ]
+   },
+   {
+    "line": 142,
+    "words": "distant sounds of conflict carried on the wind",
+    "occ": [
+     "w1707occ5",
+     "w1704",
+     "w38occ180",
+     "w1563occ2",
+     "w331occ6",
+     "w605occ8",
+     "w20occ320",
+     "w579"
+    ],
+    "ref": "blood_and_legacy/the_hier#w1707occ5",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the wind",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "blood_and_legacy/the_hier#w20occ320"
+     }
+    ]
+   },
+   {
+    "line": 142,
+    "words": "magical resonances in the air",
+    "occ": [
+     "w374occ12",
+     "w1044occ2",
+     "w19occ55",
+     "w20occ323",
+     "w1245occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w374occ12",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the air",
+      "categories": [
+       "material"
+      ],
+      "ref": "blood_and_legacy/the_hier#w20occ323"
+     }
+    ]
+   },
+   {
+    "line": 144,
+    "words": "disturbances in the ethereal realm",
+    "occ": [
+     "w5462occ2",
+     "w19occ57",
+     "w20occ324",
+     "w191occ4",
+     "w5106occ8"
+    ],
+    "ref": "blood_and_legacy/the_hier#w5462occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 152,
+    "words": "the depths of grief and loss",
+    "occ": [
+     "w20occ341",
+     "w1088occ2",
+     "w38occ193",
+     "w2333occ5",
+     "w24occ93",
+     "w3516occ7"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ341",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 152,
+    "words": "alien world",
+    "occ": [
+     "w3010occ2",
+     "w510occ10"
+    ],
+    "ref": "blood_and_legacy/the_hier#w3010occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 162,
+    "words": "its population numbering in the billions rather than the carefully maintained thousands that had characterized lunar civilization",
+    "occ": [
+     "w265occ15",
+     "w2713occ2",
+     "w10426",
+     "w19occ68",
+     "w20occ355",
+     "w11920occ3",
+     "w252occ2",
+     "w253occ7",
+     "w20occ356",
+     "w486occ3",
+     "w47",
+     "w2890",
+     "w60occ167",
+     "w98occ81",
+     "w2258occ2",
+     "w16105occ25",
+     "w709occ13"
+    ],
+    "ref": "blood_and_legacy/the_hier#w265occ15",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 170,
+    "words": "the cosmos itself waited to see what would emerge",
+    "occ": [
+     "w20occ374",
+     "w6808occ4",
+     "w271occ11",
+     "w1920",
+     "w71occ143",
+     "w1118occ3",
+     "w205occ17",
+     "w704occ32",
+     "w1903"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ374",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 172,
+    "words": "sounds of impossible conflicts",
+    "occ": [
+     "w1704occ3",
+     "w38occ221",
+     "w802",
+     "w2637"
+    ],
+    "ref": "blood_and_legacy/the_hier#w1704occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "surroundings": [
+   {
+    "line": 6,
+    "words": "the void stretched toward distant stars",
+    "occ": [
+     "w20occ4",
+     "w1123",
+     "w1020",
+     "w174",
+     "w1707",
+     "w1133"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ4",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "void stretched toward distant stars",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "blood_and_legacy/the_hier#w1123"
+     }
+    ]
+   },
+   {
+    "line": 28,
+    "words": "regions of space so distant",
+    "occ": [
+     "w459",
+     "w38occ45",
+     "w190",
+     "w559",
+     "w1707occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w459",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 124,
+    "words": "the void",
+    "occ": [
+     "w20occ289",
+     "w1123occ5"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ289",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 142,
+    "words": "Smoke rose from the horizon",
+    "occ": [
+     "w11687",
+     "w422",
+     "w63occ26",
+     "w20occ321",
+     "w1613occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w11687",
+    "categories": [
+     "surroundings",
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 152,
+    "words": "the unfamiliar landscape",
+    "occ": [
+     "w20occ335",
+     "w1326",
+     "w782occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ335",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "unfamiliar landscape",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "blood_and_legacy/the_hier#w1326"
+     }
+    ]
+   },
+   {
+    "line": 162,
+    "words": "The sheer diversity of human cultures, languages, and magical traditions was overwhelming, a tapestry of possibility and complexity that would have taken lifetimes to fully understand",
+    "occ": [
+     "w10occ60",
+     "w1322",
+     "w3200",
+     "w38occ203",
+     "w5447occ4",
+     "w17412",
+     "p26occ183",
+     "w6056",
+     "p26occ184",
+     "w24occ95",
+     "w374occ15",
+     "w3601occ3",
+     "w69occ50",
+     "w1198occ2",
+     "p26occ185",
+     "w27occ63",
+     "w5128",
+     "w38occ204",
+     "w2419occ4",
+     "w24occ96",
+     "w974",
+     "w60occ168",
+     "w704occ24",
+     "w243occ14",
+     "w2694",
+     "w4359",
+     "w71occ134",
+     "w2867occ2",
+     "w737occ4"
+    ],
+    "ref": "blood_and_legacy/the_hier#w10occ60",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 172,
+    "words": "smoke of burning villages",
+    "occ": [
+     "w7928",
+     "w38occ220",
+     "w4858",
+     "w17413"
+    ],
+    "ref": "blood_and_legacy/the_hier#w7928",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 174,
+    "words": "cosmic winds",
+    "occ": [
+     "w58occ20",
+     "w5557occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w58occ20",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "material": [
+   {
+    "line": 8,
+    "words": "lunar magic that could persuade matter itself",
+    "occ": [
+     "w16105occ3",
+     "w288",
+     "w60occ4",
+     "w78",
+     "w17333",
+     "w1042",
+     "w271occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w16105occ3",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "lunar magic",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "blood_and_legacy/the_hier#w16105occ3"
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "words": "grown through the application of lunar magic",
+    "occ": [
+     "w2871",
+     "w35",
+     "w20occ13",
+     "w4438",
+     "w38occ7",
+     "w16105occ3",
+     "w288"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2871",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 12,
+    "words": "the shadows",
+    "occ": [
+     "w20occ22",
+     "w2068"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ22",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 38,
+    "words": "crystalline structure",
+    "occ": [
+     "w36occ4",
+     "w1594"
+    ],
+    "ref": "blood_and_legacy/the_hier#w36occ4",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 50,
+    "words": "terrestrial earth magic",
+    "occ": [
+     "w14587occ3",
+     "w1717",
+     "w288occ4"
+    ],
+    "ref": "blood_and_legacy/the_hier#w14587occ3",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 50,
+    "words": "lunar shadow",
+    "occ": [
+     "w16105occ10",
+     "w799occ4"
+    ],
+    "ref": "blood_and_legacy/the_hier#w16105occ10",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 58,
+    "words": "crystalline walls",
+    "occ": [
+     "w36occ5",
+     "w1114occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w36occ5",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 72,
+    "words": "crystalline walls",
+    "occ": [
+     "w36occ7",
+     "w1114occ4"
+    ],
+    "ref": "blood_and_legacy/the_hier#w36occ7",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 86,
+    "words": "artifacts",
+    "occ": [
+     "w9177"
+    ],
+    "ref": "blood_and_legacy/the_hier#w9177",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 98,
+    "words": "controls",
+    "occ": [
+     "w8173"
+    ],
+    "ref": "blood_and_legacy/the_hier#w8173",
+    "categories": [
+     "material",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 100,
+    "words": "powered by life force itself",
+    "occ": [
+     "w13965",
+     "w618occ9",
+     "w452occ3",
+     "w620occ5",
+     "w271occ9"
+    ],
+    "ref": "blood_and_legacy/the_hier#w13965",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 106,
+    "words": "the crystal",
+    "occ": [
+     "w20occ245",
+     "w1113occ5"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ245",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   }
+  ],
+  "appearance": [
+   {
+    "line": 8,
+    "words": "cascades of color that painted the interior spaces with ever-shifting rainbows",
+    "occ": [
+     "w5481",
+     "w38occ6",
+     "w1504",
+     "w60occ3",
+     "w2046",
+     "w20occ12",
+     "w2062",
+     "w21",
+     "w88occ3",
+     "w1685",
+     "p189occ2",
+     "w173",
+     "w11481"
+    ],
+    "ref": "blood_and_legacy/the_hier#w5481",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "painted the interior spaces with ever-shifting rainbows",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "blood_and_legacy/the_hier#w2046"
+     },
+     {
+      "words": "ever-shifting rainbows",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "blood_and_legacy/the_hier#w1685"
+     },
+     {
+      "words": "cascades of color",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "blood_and_legacy/the_hier#w5481"
+     }
+    ]
+   },
+   {
+    "line": 16,
+    "words": "patterns of energy and force that painted a picture of cosmic movements vast beyond human comprehension",
+    "occ": [
+     "w97",
+     "w38occ20",
+     "w375",
+     "w24occ14",
+     "w620",
+     "w60occ16",
+     "w2046occ2",
+     "w27occ8",
+     "w17342",
+     "w38occ21",
+     "w58occ3",
+     "w477",
+     "w2181",
+     "w378occ3",
+     "w5447occ2",
+     "w2935"
+    ],
+    "ref": "blood_and_legacy/the_hier#w97",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 24,
+    "words": "streams of crystalline light",
+    "occ": [
+     "w528",
+     "w38occ38",
+     "w36occ2",
+     "w1136occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w528",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 48,
+    "words": "The blue-green world turned slowly in the void, beautiful and fragile and utterly innocent of the forces that were converging upon it.",
+    "occ": [
+     "w10occ17",
+     "w449occ2",
+     "p189occ10",
+     "w1119",
+     "w510occ5",
+     "w793",
+     "w1122occ2",
+     "w19occ25",
+     "w20occ127",
+     "w1123occ2",
+     "p26occ65",
+     "w1056",
+     "w24occ39",
+     "w4906",
+     "w24occ40",
+     "w6036",
+     "w3687",
+     "w38occ70",
+     "w20occ128",
+     "w476occ3",
+     "w60occ57",
+     "w365occ7",
+     "w180",
+     "w2814occ2",
+     "w281occ15",
+     "p7occ53"
+    ],
+    "ref": "blood_and_legacy/the_hier#w10occ17",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 86,
+    "words": "hidden from view by veils of crystallized moonlight",
+    "occ": [
+     "w2715",
+     "w63occ13",
+     "w7682occ3",
+     "w618occ6",
+     "w16404",
+     "w38occ116",
+     "w471",
+     "w12721occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2715",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "veils of crystallized moonlight",
+      "categories": [
+       "material"
+      ],
+      "ref": "blood_and_legacy/the_hier#w16404"
+     }
+    ]
+   },
+   {
+    "line": 96,
+    "words": "beautiful and terrible",
+    "occ": [
+     "w1056occ2",
+     "w24occ62",
+     "w2697occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w1056occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 96,
+    "words": "crystalline construct",
+    "occ": [
+     "w36occ8",
+     "w8978"
+    ],
+    "ref": "blood_and_legacy/the_hier#w36occ8",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 98,
+    "words": "concentrated essence",
+    "occ": [
+     "w1362",
+     "w497occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w1362",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 128,
+    "words": "Earth grew larger in their perception until it filled their entire field of awareness, its continents and oceans spread before them like a map of destiny waiting to be explored",
+    "occ": [
+     "w116occ12",
+     "w954occ3",
+     "w1452",
+     "w19occ51",
+     "w48occ29",
+     "w3112",
+     "w1098occ2",
+     "w281occ28",
+     "w2924occ2",
+     "w48occ30",
+     "w381occ9",
+     "w125",
+     "w38occ169",
+     "w83occ2",
+     "p26occ145",
+     "w265occ14",
+     "w568",
+     "w24occ81",
+     "w423",
+     "w440",
+     "w326occ8",
+     "w147occ16",
+     "w32occ12",
+     "w27occ53",
+     "w4589",
+     "w38occ170",
+     "w5542occ7",
+     "w1067",
+     "w71occ109",
+     "w368occ21",
+     "w2540"
+    ],
+    "ref": "blood_and_legacy/the_hier#w116occ12",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "filled their entire field of awareness",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "blood_and_legacy/the_hier#w2924occ2"
+     },
+     {
+      "words": "continents and oceans",
+      "categories": [
+       "terrain",
+       "spatial",
+       "structure"
+      ],
+      "ref": "blood_and_legacy/the_hier#w568"
+     },
+     {
+      "words": "spread before them",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "blood_and_legacy/the_hier#w440"
+     }
+    ]
+   },
+   {
+    "line": 128,
+    "words": "a blue-green world that seemed to pulse with life and possibility",
+    "occ": [
+     "w27occ52",
+     "w449occ3",
+     "p189occ13",
+     "w1119occ2",
+     "w510occ6",
+     "w60occ135",
+     "w780occ12",
+     "w71occ108",
+     "w1838occ3",
+     "w88occ41",
+     "w452occ7",
+     "w24occ80",
+     "w2419occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w27occ52",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "blue-green world",
+      "categories": [
+       "light_atmosphere",
+       "appearance"
+      ],
+      "ref": "blood_and_legacy/the_hier#w449occ3"
+     },
+     {
+      "words": "pulse with life",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "blood_and_legacy/the_hier#w1838occ3"
+     }
+    ]
+   },
+   {
+    "line": 134,
+    "words": "a landscape that seemed strangely familiar despite being utterly alien",
+    "occ": [
+     "w27occ55",
+     "w782",
+     "w60occ140",
+     "w780occ13",
+     "w2659",
+     "w2932occ2",
+     "w2100occ2",
+     "w80occ5",
+     "w6036occ2",
+     "w3010"
+    ],
+    "ref": "blood_and_legacy/the_hier#w27occ55",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "landscape that seemed strangely familiar despite being utterly alien",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "blood_and_legacy/the_hier#w782"
+     }
+    ]
+   },
+   {
+    "line": 144,
+    "words": "widespread chaos and destruction",
+    "occ": [
+     "w17408",
+     "w67",
+     "w24occ90",
+     "w553"
+    ],
+    "ref": "blood_and_legacy/the_hier#w17408",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 174,
+    "words": "crystalline spires darkened",
+    "occ": [
+     "w36occ13",
+     "w2586occ3",
+     "w7537"
+    ],
+    "ref": "blood_and_legacy/the_hier#w36occ13",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "crystalline spires",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "blood_and_legacy/the_hier#w36occ13"
+     },
+     {
+      "words": "darkened",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "blood_and_legacy/the_hier#w7537"
+     },
+     {
+      "words": "spires",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "blood_and_legacy/the_hier#w2586occ3"
+     }
+    ]
+   }
+  ],
+  "shape_size": [
+   {
+    "line": 24,
+    "words": "three-dimensional models",
+    "occ": [
+     "w696occ2",
+     "p189occ8",
+     "w95",
+     "w5674"
+    ],
+    "ref": "blood_and_legacy/the_hier#w696occ2",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 28,
+    "words": "the world that was not a world",
+    "occ": [
+     "w20occ67",
+     "w510occ2",
+     "w60occ28",
+     "w69occ10",
+     "w51occ9",
+     "w27occ12",
+     "w510occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ67",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 28,
+    "words": "the planet that followed no orbit known to natural law",
+    "occ": [
+     "w20occ68",
+     "w268",
+     "w60occ29",
+     "w801",
+     "w828occ2",
+     "w266",
+     "w2772occ3",
+     "w71occ22",
+     "w1888",
+     "w3020"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ68",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 130,
+    "words": "crater that would be visible from orbit",
+    "occ": [
+     "w1256",
+     "w60occ137",
+     "w704occ20",
+     "w368occ22",
+     "w1552occ2",
+     "w63occ20",
+     "w266occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w1256",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "crater",
+      "categories": [
+       "structure"
+      ],
+      "ref": "blood_and_legacy/the_hier#w1256"
+     }
+    ]
+   },
+   {
+    "line": 162,
+    "words": "vast beyond anything in their previous experience",
+    "occ": [
+     "w2181occ5",
+     "w378occ9",
+     "w3654occ4",
+     "w19occ67",
+     "w48occ41",
+     "w6268occ2",
+     "w769occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2181occ5",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "spatial": [
+   {
+    "line": 6,
+    "words": "High above the Earth",
+    "occ": [
+     "w11187",
+     "w1213",
+     "w20occ2",
+     "w116"
+    ],
+    "ref": "blood_and_legacy/the_hier#w11187",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 6,
+    "words": "suspended in its eternal dance",
+    "occ": [
+     "w2491",
+     "w19",
+     "w265",
+     "w49",
+     "w4836"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2491",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 10,
+    "words": "offering an unobstructed view of the Earth below and the star fields beyond",
+    "occ": [
+     "w2005",
+     "w1138",
+     "w9905",
+     "w7682",
+     "w38occ10",
+     "w20occ20",
+     "w116occ2",
+     "w416occ2",
+     "w24occ7",
+     "w20occ21",
+     "w3013",
+     "w3303",
+     "w378"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2005",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "star fields beyond",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "blood_and_legacy/the_hier#w3013"
+     },
+     {
+      "words": "the star fields",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "blood_and_legacy/the_hier#w20occ21"
+     },
+     {
+      "words": "Earth below",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "blood_and_legacy/the_hier#w116occ2"
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "words": "highest level of the palace",
+    "occ": [
+     "w2778",
+     "w399",
+     "w38occ9",
+     "w20occ19",
+     "w17335occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2778",
+    "categories": [
+     "spatial",
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 12,
+    "words": "in the chamber's corners",
+    "occ": [
+     "w19occ4",
+     "w20occ23",
+     "w2662",
+     "p117occ3",
+     "w7073"
+    ],
+    "ref": "blood_and_legacy/the_hier#w19occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 18,
+    "words": "Across the chamber",
+    "occ": [
+     "w3113",
+     "w20occ34",
+     "w2662occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w3113",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 24,
+    "words": "at the edge of the display",
+    "occ": [
+     "w220occ3",
+     "w20occ61",
+     "w561",
+     "w38occ42",
+     "w20occ62",
+     "w5595occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w220occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 28,
+    "words": "inner solar system",
+    "occ": [
+     "w5954",
+     "w3083occ5",
+     "w382occ4"
+    ],
+    "ref": "blood_and_legacy/the_hier#w5954",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 48,
+    "words": "below",
+    "occ": [
+     "w416occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w416occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 68,
+    "words": "turned from the window",
+    "occ": [
+     "w793occ2",
+     "w63occ10",
+     "w20occ167",
+     "w2983occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w793occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the window",
+      "categories": [
+       "structure"
+      ],
+      "ref": "blood_and_legacy/the_hier#w20occ167"
+     }
+    ]
+   },
+   {
+    "line": 72,
+    "words": "in the light",
+    "occ": [
+     "w19occ30",
+     "w20occ177",
+     "w1136occ6"
+    ],
+    "ref": "blood_and_legacy/the_hier#w19occ30",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 86,
+    "words": "a section of the chamber",
+    "occ": [
+     "w27occ33",
+     "w4200",
+     "w38occ115",
+     "w20occ199",
+     "w2662occ8"
+    ],
+    "ref": "blood_and_legacy/the_hier#w27occ33",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 90,
+    "words": "below",
+    "occ": [
+     "w416occ4"
+    ],
+    "ref": "blood_and_legacy/the_hier#w416occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 98,
+    "words": "across cosmic distances",
+    "occ": [
+     "w84occ2",
+     "w58occ11",
+     "w1965"
+    ],
+    "ref": "blood_and_legacy/the_hier#w84occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 128,
+    "words": "toward",
+    "occ": [
+     "w174occ4"
+    ],
+    "ref": "blood_and_legacy/the_hier#w174occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 130,
+    "words": "the Earth's surface",
+    "occ": [
+     "w20occ299",
+     "w116occ13",
+     "p117occ26",
+     "w398occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w20occ299",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 142,
+    "words": "marked their arrival",
+    "occ": [
+     "w2125occ3",
+     "w48occ32",
+     "w1369"
+    ],
+    "ref": "blood_and_legacy/the_hier#w2125occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 144,
+    "words": "Earth too",
+    "occ": [
+     "w116occ15",
+     "w2041occ2"
+    ],
+    "ref": "blood_and_legacy/the_hier#w116occ15",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 162,
+    "words": "across the Earth's surface",
+    "occ": [
+     "w84occ10",
+     "w20occ352",
+     "w116occ19",
+     "p117occ32",
+     "w398occ3"
+    ],
+    "ref": "blood_and_legacy/the_hier#w84occ10",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 166,
+    "words": "of Earth",
+    "occ": [
+     "w38occ208",
+     "w116occ21"
+    ],
+    "ref": "blood_and_legacy/the_hier#w38occ208",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 174,
+    "words": "gone",
+    "occ": [
+     "w4321"
+    ],
+    "ref": "blood_and_legacy/the_hier#w4321",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ]
+ },
+ "counts": {
+  "description_copies": 192,
+  "unique_spans": 147,
+  "entries": 107,
+  "nested": 40,
+  "by_category": {
+   "terrain": 2,
+   "vegetation": 1,
+   "water": 1,
+   "structure": 15,
+   "light_atmosphere": 29,
+   "surroundings": 8,
+   "material": 12,
+   "appearance": 13,
+   "shape_size": 5,
+   "spatial": 21
+  }
+ },
+ "chapter": "blood_and_legacy/the_hier",
+ "chapter_number": "061",
+ "source": {
+  "path": "book_11_blood_and_legacy/061_the_hier.md",
+  "sha256": "7561c006fb13ddfad4d32cc900c9afce37d8366155b8de5c4c8c06bf051c423f"
+ },
+ "inputs": {
+  "descriptions_sha256": "0e02c77eb209c4fcc59fc932409c5c536d84f772957e808b61e34784226a2b3f",
+  "locations_sha256": "d2e8e56613b9ed59efcabfb449ae98b930c3de9dd718eda6dd4aca154671fbb8"
+ }
+}

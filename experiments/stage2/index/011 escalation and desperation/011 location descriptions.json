@@ -1,0 +1,2363 @@
+{
+ "chapter": "the_reckoning/escalation_and_desperation",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": null,
+   "surface": "Genesis Chambers",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    11
+   ],
+   "context_lines": [
+    10,
+    11,
+    12
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 11,
+     "aspect": "new place",
+     "words": "Genesis Chambers",
+     "occ": [],
+     "ref": null
+    },
+    {
+     "line": 11,
+     "aspect": "new place",
+     "words": "Crimson Citadel",
+     "occ": [],
+     "ref": null
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 399,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Crimson Citadel",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    11
+   ],
+   "context_lines": [
+    10,
+    11,
+    12
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 399,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ34",
+   "surface": "the desert",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    43
+   ],
+   "context_lines": [
+    41,
+    43,
+    45
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 43,
+     "aspect": "new place",
+     "words": "the desert",
+     "occ": [
+      "w20occ34",
+      "w1508occ5"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ34"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 471,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "desert Oasis Clans",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    13,
+    14,
+    15
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Singing Peaks",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    15
+   ],
+   "context_lines": [
+    14,
+    15,
+    16
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 15,
+     "aspect": "new place",
+     "words": "Singing Peaks",
+     "occ": [],
+     "ref": null
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 461,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w3096occ2",
+   "surface": "genesis chambers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    39
+   ],
+   "context_lines": [
+    37,
+    39,
+    41
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 39,
+     "aspect": "appearance",
+     "words": "hissed open",
+     "occ": [
+      "w4803",
+      "w4455"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4803"
+    },
+    {
+     "line": 39,
+     "aspect": "shape_size",
+     "words": "heavy angles",
+     "occ": [
+      "w4146occ2",
+      "w2651"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4146occ2"
+    },
+    {
+     "line": 39,
+     "aspect": "structure",
+     "words": "chamber walls",
+     "occ": [
+      "w2662",
+      "w1114"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2662"
+    },
+    {
+     "line": 39,
+     "aspect": "structure",
+     "words": "reinforced Adamantine supports",
+     "occ": [
+      "w4810",
+      "w4811",
+      "w4812"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4810"
+    },
+    {
+     "line": 39,
+     "aspect": "light_atmosphere",
+     "words": "sound wave",
+     "occ": [
+      "w567",
+      "w2499"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w567"
+    },
+    {
+     "line": 39,
+     "aspect": "terrain",
+     "words": "spider-webbed with fractures",
+     "occ": [
+      "w630",
+      "p189occ6",
+      "w4813",
+      "w88occ5",
+      "w4814"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w630"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 623,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w2976",
+   "surface": "Anunnaki archives",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    21,
+    23,
+    25
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 23,
+     "aspect": "new place",
+     "words": "Anunnaki archives",
+     "occ": [
+      "w2976",
+      "w303"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2976"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 664,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w1508occ2",
+   "surface": "desert Giant defenses",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    31
+   ],
+   "context_lines": [
+    29,
+    31,
+    33
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 31,
+     "aspect": "new place",
+     "words": "desert Giant defenses",
+     "occ": [
+      "w1508occ2",
+      "w1399",
+      "w3707"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 579,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w10occ19",
+   "surface": "The desert",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    64
+   ],
+   "context_lines": [
+    62,
+    64,
+    66
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "sand fused and melted",
+     "occ": [
+      "w1312occ2",
+      "w4842",
+      "w24occ27",
+      "w4843"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1312occ2"
+    },
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "air shimmering",
+     "occ": [
+      "w1245occ4",
+      "w4844"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1245occ4"
+    },
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "glass shards",
+     "occ": [
+      "w1227occ2",
+      "w4846"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1227occ2"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "sun into blinding, painful needles of light",
+     "occ": [
+      "w797",
+      "w65occ3",
+      "w4848",
+      "p26occ53",
+      "w1290",
+      "w4849",
+      "w38occ32",
+      "w1136"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w797"
+    },
+    {
+     "line": 64,
+     "aspect": "terrain",
+     "words": "desert",
+     "occ": [
+      "w1508occ6"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1508occ6"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "sand grains dance"
+    },
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "air tighten"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 69,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w3499",
+   "surface": "southern expanse",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    37
+   ],
+   "context_lines": [
+    35,
+    37,
+    39
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 37,
+     "aspect": "spatial",
+     "words": "southern expanse",
+     "occ": [
+      "w3499",
+      "w4799"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w3499"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 37,
+     "aspect": "new place",
+     "words": "Oasis Clans of the southern expanse",
+     "occ": [
+      "w4702occ2",
+      "w4703occ2",
+      "w38occ18",
+      "w20occ25",
+      "w3499",
+      "w4799"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4702occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ84",
+   "surface": "the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    90
+   ],
+   "context_lines": [
+    88,
+    90,
+    92
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 90,
+     "aspect": "appearance",
+     "words": "a large crystal formation near the ceiling",
+     "occ": [
+      "w27occ60",
+      "w2123",
+      "w1113",
+      "w152",
+      "w1226",
+      "w20occ85",
+      "w4928"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w27occ60"
+    },
+    {
+     "line": 90,
+     "aspect": "shape_size",
+     "words": "large",
+     "occ": [
+      "w2123"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2123"
+    },
+    {
+     "line": 90,
+     "aspect": "material",
+     "words": "crystal",
+     "occ": [
+      "w1113"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1113"
+    },
+    {
+     "line": 90,
+     "aspect": "light_atmosphere",
+     "words": "in the dark",
+     "occ": [
+      "w19occ22",
+      "w20occ86",
+      "w1698occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w19occ22"
+    },
+    {
+     "line": 92,
+     "aspect": "material",
+     "words": "glass",
+     "occ": [
+      "w1227occ4"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1227occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ36",
+   "surface": "the crumbling foundation",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    43
+   ],
+   "context_lines": [
+    41,
+    43,
+    45
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 43,
+     "aspect": "structure",
+     "words": "the crumbling foundation",
+     "occ": [
+      "w20occ36",
+      "w3718",
+      "w1992"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ36"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 43,
+     "aspect": "new place",
+     "words": "the desert",
+     "occ": [
+      "w20occ34",
+      "w1508occ5"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ34"
+    },
+    {
+     "line": 43,
+     "aspect": "new place",
+     "words": "Giant unity",
+     "occ": [
+      "w1399occ3",
+      "w2431"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1399occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 472,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Sun-Scorched Dunes",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    54
+   ],
+   "context_lines": [
+    53,
+    54,
+    55
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 417,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Grand Oasis Chamber",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    54
+   ],
+   "context_lines": [
+    53,
+    54,
+    55
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 413,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Desert Pyramid Complex",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    54
+   ],
+   "context_lines": [
+    53,
+    54,
+    55
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 413,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ70",
+   "surface": "the Grand Oasis Chamber",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    78
+   ],
+   "context_lines": [
+    76,
+    78,
+    80
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 78,
+     "aspect": "shape_size",
+     "words": "a vast, hidden geode-city",
+     "occ": [
+      "w27occ49",
+      "w2181occ3",
+      "p26occ81",
+      "w2715",
+      "w4898",
+      "p189occ16",
+      "w2632"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w27occ49"
+    },
+    {
+     "line": 78,
+     "aspect": "appearance",
+     "words": "beautiful, crystalline structures",
+     "occ": [
+      "w1056occ2",
+      "p26occ83",
+      "w36occ3",
+      "w779occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1056occ2"
+    },
+    {
+     "line": 78,
+     "aspect": "light_atmosphere",
+     "words": "singing a discordant, deadly song",
+     "occ": [
+      "w2588",
+      "w27occ51",
+      "w4902",
+      "p26occ84",
+      "w4903",
+      "w2881"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2588"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 78,
+     "aspect": "new place",
+     "words": "the Dregan",
+     "occ": [
+      "w20occ72",
+      "w4701occ6"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ72"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 584,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ52",
+   "surface": "the dune",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    68
+   ],
+   "context_lines": [
+    66,
+    68,
+    70
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 68,
+     "aspect": "appearance",
+     "words": "magnificent and horrifying",
+     "occ": [
+      "w1379occ2",
+      "w24occ28",
+      "w4852"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1379occ2"
+    },
+    {
+     "line": 68,
+     "aspect": "shape_size",
+     "words": "powerful, leonine build",
+     "occ": [
+      "w3341",
+      "p26occ54",
+      "w4853",
+      "w706"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w3341"
+    },
+    {
+     "line": 68,
+     "aspect": "shape_size",
+     "words": "vast, intricate wings",
+     "occ": [
+      "w2181occ2",
+      "p26occ55",
+      "w4742occ2",
+      "w4537"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2181occ2"
+    },
+    {
+     "line": 68,
+     "aspect": "material",
+     "words": "dense, earthen body",
+     "occ": [
+      "w3098occ3",
+      "p26occ57",
+      "w4857",
+      "w565occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w3098occ3"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "cold, ancient light",
+     "occ": [
+      "w2268occ3",
+      "p26occ59",
+      "w821occ2",
+      "w1136occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2268occ3"
+    },
+    {
+     "line": 68,
+     "aspect": "surroundings",
+     "words": "the Desert Giant",
+     "occ": [
+      "w20occ53",
+      "w2441",
+      "w1399occ4"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ53"
+    },
+    {
+     "line": 70,
+     "aspect": "terrain",
+     "words": "sandstone monolith",
+     "occ": [
+      "w2142",
+      "w4866"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2142"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 595,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w27occ45",
+   "surface": "a sandstone monolith",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    68,
+    70,
+    72
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 70,
+     "aspect": "shape_size",
+     "words": "multi-ton",
+     "occ": [
+      "w4830occ2",
+      "p189occ15",
+      "w4867"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4830occ2"
+    },
+    {
+     "line": 70,
+     "aspect": "material",
+     "words": "sandstone",
+     "occ": [
+      "w2142"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2142"
+    },
+    {
+     "line": 70,
+     "aspect": "structure",
+     "words": "monolith",
+     "occ": [
+      "w4866"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4866"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 621,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ57",
+   "surface": "the deep chambers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    72
+   ],
+   "context_lines": [
+    70,
+    72,
+    74
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 72,
+     "aspect": "spatial",
+     "words": "To the deep chambers",
+     "occ": [
+      "w684",
+      "w20occ57",
+      "w494occ3",
+      "w2656occ4"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w684"
+    },
+    {
+     "line": 74,
+     "aspect": "spatial",
+     "words": "underground sanctuary",
+     "occ": [
+      "w2146",
+      "w4884"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2146"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ86",
+   "surface": "the dark",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    90
+   ],
+   "context_lines": [
+    88,
+    90,
+    92
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 90,
+     "aspect": "light_atmosphere",
+     "words": "in the dark",
+     "occ": [
+      "w19occ22",
+      "w20occ86",
+      "w1698occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w19occ22"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ67",
+   "surface": "the tunnels",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 76,
+     "aspect": "light_atmosphere",
+     "words": "the dark",
+     "occ": [
+      "w20occ65",
+      "w1698"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ65"
+    },
+    {
+     "line": 76,
+     "aspect": "terrain",
+     "words": "the earth",
+     "occ": [
+      "w20occ63",
+      "w1717occ5"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ63"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "supports and barriers",
+     "occ": [
+      "w4812occ2",
+      "w24occ35",
+      "w3608"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4812occ2"
+    },
+    {
+     "line": 76,
+     "aspect": "material",
+     "words": "dust",
+     "occ": [
+      "w2508occ3"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2508occ3"
+    },
+    {
+     "line": 76,
+     "aspect": "light_atmosphere",
+     "words": "resonance",
+     "occ": [
+      "w496occ3"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w496occ3"
+    },
+    {
+     "line": 78,
+     "aspect": "shape_size",
+     "words": "a vast, hidden geode-city",
+     "occ": [
+      "w27occ49",
+      "w2181occ3",
+      "p26occ81",
+      "w2715",
+      "w4898",
+      "p189occ16",
+      "w2632"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w27occ49"
+    },
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "crystalline structures",
+     "occ": [
+      "w36occ3",
+      "w779occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w36occ3"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 76,
+     "aspect": "new place",
+     "words": "the underground sanctuary"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 76,
+     "aspect": "new place",
+     "words": "the tunnels",
+     "occ": [
+      "w20occ67",
+      "w4893"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ67"
+    },
+    {
+     "line": 78,
+     "aspect": "new place",
+     "words": "the Grand Oasis Chamber",
+     "occ": [
+      "w20occ70",
+      "w4896",
+      "w4702occ5",
+      "w4897"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ70"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 580,
+    "generated_tokens": 98,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ82",
+   "surface": "the deep oceans",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    86
+   ],
+   "context_lines": [
+    84,
+    86,
+    88
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 86,
+     "aspect": "water",
+     "words": "deep oceans",
+     "occ": [
+      "w494occ4",
+      "w423"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w494occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "light_atmosphere",
+     "words": "something moves in the deep oceans",
+     "occ": [
+      "w128occ2",
+      "w401",
+      "w19occ19",
+      "w20occ82",
+      "w494occ4",
+      "w423"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w128occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "the kha-touch",
+     "occ": [
+      "w20occ79",
+      "w4588occ2",
+      "p189occ17",
+      "w597"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ79"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 589,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "The Cradle of Tides",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    102,
+    103,
+    104
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 419,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Ison Reef",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    102,
+    103,
+    104
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 416,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Abyssal Grotto",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    102,
+    103,
+    104
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 418,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ174",
+   "surface": "the Ison Reef",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    145
+   ],
+   "context_lines": [
+    143,
+    145,
+    147
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 145,
+     "aspect": "water",
+     "words": "aquatic network",
+     "occ": [
+      "w515",
+      "w2800"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w515"
+    },
+    {
+     "line": 145,
+     "aspect": "spatial",
+     "words": "flowing from the Ison Reef to the Hallowmist mists",
+     "occ": [
+      "w94occ2",
+      "w63occ13",
+      "w20occ174",
+      "w4940occ2",
+      "w4941occ2",
+      "w71occ56",
+      "w20occ175",
+      "w5026",
+      "w4679"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w94occ2"
+    },
+    {
+     "line": 147,
+     "aspect": "structure",
+     "words": "The stone-kin offer shelter",
+     "occ": [
+      "w10occ53",
+      "w340occ11",
+      "p189occ36",
+      "w902occ3",
+      "w3854occ3",
+      "w1734"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w10occ53"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 145,
+     "aspect": "new place",
+     "words": "the Hallowmist mists",
+     "occ": [
+      "w20occ175",
+      "w5026",
+      "w4679"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ175"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 531,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ102",
+   "surface": "the mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    113
+   ],
+   "context_lines": [
+    111,
+    113,
+    115
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 113,
+     "aspect": "light_atmosphere",
+     "words": "dappled light filtering through the reef",
+     "occ": [
+      "w4952",
+      "w1136occ3",
+      "w3540",
+      "w35occ5",
+      "w20occ104",
+      "w4953"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4952"
+    },
+    {
+     "line": 113,
+     "aspect": "terrain",
+     "words": "mountain and desert fronts",
+     "occ": [
+      "w717",
+      "w24occ48",
+      "w1508occ8",
+      "w4948"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w717"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 661,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ180",
+   "surface": "the reef",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    149
+   ],
+   "context_lines": [
+    147,
+    149,
+    151
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 149,
+     "aspect": "terrain",
+     "words": "the reef",
+     "occ": [
+      "w20occ180",
+      "w4953occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ180"
+    },
+    {
+     "line": 149,
+     "aspect": "spatial",
+     "words": "hidden paths of the reef",
+     "occ": [
+      "w2715occ2",
+      "w917",
+      "w38occ74",
+      "w20occ180",
+      "w4953occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2715occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 149,
+     "aspect": "new place",
+     "words": "the Cradle of Tides"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 523,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ122",
+   "surface": "the deep Abyssal Grotto",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    121
+   ],
+   "context_lines": [
+    119,
+    121,
+    123
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 121,
+     "aspect": "light_atmosphere",
+     "words": "the coolness of the deep Abyssal Grotto",
+     "occ": [
+      "w20occ121",
+      "w4966",
+      "w38occ58",
+      "w20occ122",
+      "w494occ6",
+      "w4967",
+      "w4968"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ121"
+    },
+    {
+     "line": 121,
+     "aspect": "water",
+     "words": "the taste of plankton-rich water",
+     "occ": [
+      "w20occ123",
+      "w4347",
+      "w38occ59",
+      "w4969",
+      "p189occ32",
+      "w437",
+      "w571occ3"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ123"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 607,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ141",
+   "surface": "the underwater caves",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    129
+   ],
+   "context_lines": [
+    127,
+    129,
+    131
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 129,
+     "aspect": "light_atmosphere",
+     "words": "the comforting darkness",
+     "occ": [
+      "w20occ140",
+      "w4997",
+      "w1694"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ140"
+    },
+    {
+     "line": 129,
+     "aspect": "light_atmosphere",
+     "words": "sacred silence",
+     "occ": [
+      "w2875",
+      "w665occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w2875"
+    },
+    {
+     "line": 129,
+     "aspect": "surroundings",
+     "words": "their waters",
+     "occ": [
+      "w48occ28",
+      "w2741"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w48occ28"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 129,
+     "aspect": "new place",
+     "words": "the Abyssal Grotto",
+     "occ": [
+      "w20occ143",
+      "w4967occ2",
+      "w4968occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ143"
+    },
+    {
+     "line": 129,
+     "aspect": "new place",
+     "words": "Saltspire Lighthouse",
+     "occ": [
+      "w5000",
+      "w5001"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w5000"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 623,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ143",
+   "surface": "the Abyssal Grotto",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    129
+   ],
+   "context_lines": [
+    127,
+    129,
+    131
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 129,
+     "aspect": "light_atmosphere",
+     "words": "comforting darkness",
+     "occ": [
+      "w4997",
+      "w1694"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4997"
+    },
+    {
+     "line": 129,
+     "aspect": "structure",
+     "words": "underwater caves",
+     "occ": [
+      "w4998",
+      "w548"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4998"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 129,
+     "aspect": "new place",
+     "words": "Saltspire Lighthouse",
+     "occ": [
+      "w5000",
+      "w5001"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w5000"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 626,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w5000",
+   "surface": "Saltspire Lighthouse",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    129
+   ],
+   "context_lines": [
+    127,
+    129,
+    131
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 129,
+     "aspect": "light_atmosphere",
+     "words": "comforting darkness",
+     "occ": [
+      "w4997",
+      "w1694"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4997"
+    },
+    {
+     "line": 129,
+     "aspect": "structure",
+     "words": "Saltspire Lighthouse",
+     "occ": [
+      "w5000",
+      "w5001"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w5000"
+    },
+    {
+     "line": 129,
+     "aspect": "light_atmosphere",
+     "words": "strange lights",
+     "occ": [
+      "w1546",
+      "w3781"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w1546"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 129,
+     "aspect": "new place",
+     "words": "Abyssal Grotto",
+     "occ": [
+      "w4967occ2",
+      "w4968occ2"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4967occ2"
+    },
+    {
+     "line": 129,
+     "aspect": "new place",
+     "words": "underwater caves",
+     "occ": [
+      "w4998",
+      "w548"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w4998"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 625,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ157",
+   "surface": "the Crucible of the Anunnaki",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    139
+   ],
+   "context_lines": [
+    137,
+    139,
+    141
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 139,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ159",
+      "w2184"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ159"
+    },
+    {
+     "line": 139,
+     "aspect": "new place",
+     "words": "the deserts",
+     "occ": [
+      "w20occ160",
+      "w5021"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ160"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 589,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ159",
+   "surface": "the mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    139
+   ],
+   "context_lines": [
+    137,
+    139,
+    141
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 139,
+     "aspect": "surroundings",
+     "words": "the mountains",
+     "occ": [
+      "w20occ159",
+      "w2184"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ159"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 139,
+     "aspect": "new place",
+     "words": "the Crucible of the Anunnaki",
+     "occ": [
+      "w20occ157",
+      "w5018",
+      "w38occ71",
+      "w20occ158",
+      "w2976occ9"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ157"
+    },
+    {
+     "line": 139,
+     "aspect": "new place",
+     "words": "the deserts",
+     "occ": [
+      "w20occ160",
+      "w5021"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ160"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 583,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ160",
+   "surface": "the deserts",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    139
+   ],
+   "context_lines": [
+    137,
+    139,
+    141
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 139,
+     "aspect": "terrain",
+     "words": "the deserts",
+     "occ": [
+      "w20occ160",
+      "w5021"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ160"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 139,
+     "aspect": "new place",
+     "words": "the Crucible of the Anunnaki",
+     "occ": [
+      "w20occ157",
+      "w5018",
+      "w38occ71",
+      "w20occ158",
+      "w2976occ9"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ157"
+    },
+    {
+     "line": 139,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ159",
+      "w2184"
+     ],
+     "ref": "the_reckoning/escalation_and_desperation#w20occ159"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 584,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w10occ16",
+   "surface": "The Scream That Shatters Stone",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w27occ60",
+   "surface": "a large crystal formation",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ153",
+   "surface": "the bedrock of the world",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_reckoning/escalation_and_desperation#w20occ175",
+   "surface": "the Hallowmist mists",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Genesis Chambers",
+   "seen_in": [
+    null
+   ],
+   "refs": [
+    null
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Crimson Citadel",
+   "seen_in": [
+    null
+   ],
+   "refs": [
+    null
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the desert",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ34",
+    "the_reckoning/escalation_and_desperation#w20occ36"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w20occ34",
+    "the_reckoning/escalation_and_desperation#w20occ34"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Singing Peaks",
+   "seen_in": [
+    null
+   ],
+   "refs": [
+    null
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Anunnaki archives",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w2976"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w2976"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "desert Giant defenses",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w1508occ2"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w1508occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Oasis Clans of the southern expanse",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w3499"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w4702occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Giant unity",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ36"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w1399occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Dregan",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ70"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w20occ72"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the tunnels",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ67"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w20occ67"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Grand Oasis Chamber",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ67"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w20occ70"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the kha-touch",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ82"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w20occ79"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Hallowmist mists",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ174"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w20occ175"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Abyssal Grotto",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ141"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w20occ143"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Saltspire Lighthouse",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ141",
+    "the_reckoning/escalation_and_desperation#w20occ143"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w5000",
+    "the_reckoning/escalation_and_desperation#w5000"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Abyssal Grotto",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w5000"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w4967occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "underwater caves",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w5000"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w4998"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the mountains",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ157",
+    "the_reckoning/escalation_and_desperation#w20occ160"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w20occ159",
+    "the_reckoning/escalation_and_desperation#w20occ159"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the deserts",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ157",
+    "the_reckoning/escalation_and_desperation#w20occ159"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w20occ160",
+    "the_reckoning/escalation_and_desperation#w20occ160"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Crucible of the Anunnaki",
+   "seen_in": [
+    "the_reckoning/escalation_and_desperation#w20occ159",
+    "the_reckoning/escalation_and_desperation#w20occ160"
+   ],
+   "refs": [
+    "the_reckoning/escalation_and_desperation#w20occ157",
+    "the_reckoning/escalation_and_desperation#w20occ157"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 35,
+  "skipped": 4,
+  "described": 21,
+  "no description": 14,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 62,
+  "unverified": 4,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 5,
+  "model_seconds": 30.0
+ },
+ "seconds_total": 30.1,
+ "chapter_number": "011",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "817b2ed0cd5c"
+ },
+ "source": {
+  "path": "book_03_the_reckoning/011_escalation_and_desperation.md",
+  "sha256": "332664c4b6c2f8c38833f53f42518fffa970c77e904654645d74b59a01b22bd3"
+ },
+ "discovery": {
+  "file": "011 locations.json",
+  "sha256": "817b2ed0cd5c558da5fe6b504eb702e29bb7dfb32383f9f797ea807df51e0dda",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

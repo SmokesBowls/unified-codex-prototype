@@ -1,0 +1,5637 @@
+{
+ "chapter": "bureaucratic_debt/the_twilight_city",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w15267occ3",
+   "surface": "Umbrageous",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    326
+   ],
+   "context_lines": [
+    324,
+    326,
+    328
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 326,
+     "aspect": "new place",
+     "words": "Umbrageous",
+     "occ": [
+      "w15267occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w15267occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 498,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ254",
+   "surface": "the Ghost Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    360
+   ],
+   "context_lines": [
+    358,
+    360,
+    362
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 362,
+     "aspect": "light_atmosphere",
+     "words": "darkness of the orphaned spire",
+     "occ": [
+      "w1694occ3",
+      "w38occ116",
+      "w20occ257",
+      "w16099occ2",
+      "w4655occ4"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1694occ3"
+    },
+    {
+     "line": 362,
+     "aspect": "structure",
+     "words": "orphaned spire",
+     "occ": [
+      "w16099occ2",
+      "w4655occ4"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16099occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 497,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w27occ4",
+   "surface": "a plain of ash",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "a plain of ash",
+     "occ": [
+      "w27occ4",
+      "w11931",
+      "w38occ3",
+      "w447"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ4"
+    },
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "fine, grey powder",
+     "occ": [
+      "w1758",
+      "p26occ9",
+      "w1388",
+      "w4895"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1758"
+    },
+    {
+     "line": 10,
+     "aspect": "water",
+     "words": "a silent, never-ending drizzle",
+     "occ": [
+      "w27occ6",
+      "w2944",
+      "p26occ10",
+      "w1129",
+      "p189occ2",
+      "w3249",
+      "w15985"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ6"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "starless sky the color of a day-old bruise",
+     "occ": [
+      "w14151",
+      "w445",
+      "w20occ8",
+      "w1504occ2",
+      "w38occ5",
+      "w27occ8",
+      "w792",
+      "p189occ3",
+      "w2286",
+      "w15543"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w14151"
+    },
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "featureless",
+     "occ": [
+      "w4690"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4690"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "horizon obscured by a mist of its own making",
+     "occ": [
+      "w1613",
+      "w2501",
+      "w618",
+      "w27occ10",
+      "w1363",
+      "w38occ6",
+      "w265",
+      "w928",
+      "w1666"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1613"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "The air was cold, still",
+     "occ": [
+      "w10occ5",
+      "w1245",
+      "w69occ6",
+      "w2268",
+      "p26occ12",
+      "w428"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ5"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "carried a scent like old paper and damp stone",
+     "occ": [
+      "w331",
+      "w27occ11",
+      "w1315",
+      "w32",
+      "w2286occ2",
+      "w12922",
+      "w24occ2",
+      "w11693",
+      "w340"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w331"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the Ghost Spire"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "a perpetual, weary twilight"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 135,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w27occ7",
+   "surface": "a starless sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "a starless sky the color of a day-old bruise",
+     "occ": [
+      "w27occ7",
+      "w14151",
+      "w445",
+      "w20occ8",
+      "w1504occ2",
+      "w38occ5",
+      "w27occ8",
+      "w792",
+      "p189occ3",
+      "w2286",
+      "w15543"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ7"
+    },
+    {
+     "line": 10,
+     "aspect": "water",
+     "words": "a silent, never-ending drizzle",
+     "occ": [
+      "w27occ6",
+      "w2944",
+      "p26occ10",
+      "w1129",
+      "p189occ2",
+      "w3249",
+      "w15985"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ6"
+    },
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "The ground was featureless",
+     "occ": [
+      "w10occ4",
+      "w196",
+      "w69occ5",
+      "w4690"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ4"
+    },
+    {
+     "line": 10,
+     "aspect": "surroundings",
+     "words": "a horizon obscured by a mist of its own making",
+     "occ": [
+      "w27occ9",
+      "w1613",
+      "w2501",
+      "w618",
+      "w27occ10",
+      "w1363",
+      "w38occ6",
+      "w265",
+      "w928",
+      "w1666"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ9"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "The air was cold, still, and carried a scent like old paper and damp stone",
+     "occ": [
+      "w10occ5",
+      "w1245",
+      "w69occ6",
+      "w2268",
+      "p26occ12",
+      "w428",
+      "p26occ13",
+      "w24",
+      "w331",
+      "w27occ11",
+      "w1315",
+      "w32",
+      "w2286occ2",
+      "w12922",
+      "w24occ2",
+      "w11693",
+      "w340"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ5"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "Ambient light source: unknown",
+     "occ": [
+      "w11568",
+      "w1136occ2",
+      "w1477",
+      "p3030",
+      "w1087"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w11568"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "Illumination appears to be residual, reflected from distant cosmic structures",
+     "occ": [
+      "w15987",
+      "w14823",
+      "w71occ4",
+      "w368",
+      "w1261",
+      "p106occ3",
+      "w1653",
+      "w63occ2",
+      "w1707",
+      "w58",
+      "w779"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w15987"
+    },
+    {
+     "line": 12,
+     "aspect": "light_atmosphere",
+     "words": "local star absent for approximately 10,000 years",
+     "occ": [
+      "w5624",
+      "w3013",
+      "w4501",
+      "w324",
+      "w210",
+      "w3721",
+      "p106occ2",
+      "w4266",
+      "w144"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w5624"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "a plain of ash"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 527,
+    "generated_tokens": 151,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ57",
+   "surface": "The Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    178,
+    224
+   ],
+   "context_lines": [
+    176,
+    178,
+    180,
+    222,
+    224,
+    226
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 224,
+     "aspect": "light_atmosphere",
+     "words": "Power, vast and ancient",
+     "occ": [
+      "w6711",
+      "p26occ217",
+      "w2181occ4",
+      "w24occ34",
+      "w821"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w6711"
+    },
+    {
+     "line": 224,
+     "aspect": "structure",
+     "words": "The Spire’s energy",
+     "occ": [
+      "w10occ70",
+      "w11128occ11",
+      "p4552occ50",
+      "w375occ7"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ70"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 178,
+     "aspect": "new place",
+     "words": "The Spire",
+     "occ": [
+      "w10occ57",
+      "w11128occ10"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ57"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 630,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w27occ20",
+   "surface": "a range of jagged, black mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    30
+   ],
+   "context_lines": [
+    28,
+    30,
+    32
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 30,
+     "aspect": "appearance",
+     "words": "jagged, black mountains",
+     "occ": [
+      "w11110",
+      "p26occ35",
+      "w2923occ2",
+      "w2184"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w11110"
+    },
+    {
+     "line": 30,
+     "aspect": "appearance",
+     "words": "clawing at the twilight sky",
+     "occ": [
+      "w7950",
+      "w220occ3",
+      "w20occ18",
+      "w7891occ4",
+      "w445occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w7950"
+    },
+    {
+     "line": 30,
+     "aspect": "terrain",
+     "words": "foothills",
+     "occ": [
+      "w10664"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10664"
+    },
+    {
+     "line": 30,
+     "aspect": "structure",
+     "words": "City of Echoes",
+     "occ": [
+      "w15999",
+      "w38occ17",
+      "w12458"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w15999"
+    },
+    {
+     "line": 32,
+     "aspect": "structure",
+     "words": "Structures weren’t built; they were grown—smooth, flowing formations",
+     "occ": [
+      "w5889",
+      "w365occ2",
+      "p10997",
+      "w772",
+      "p3141",
+      "w139occ4",
+      "w365occ3",
+      "w2871",
+      "p9occ2",
+      "w2732",
+      "p26occ39",
+      "w94",
+      "w1389"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w5889"
+    },
+    {
+     "line": 32,
+     "aspect": "material",
+     "words": "pearlescent material",
+     "occ": [
+      "w16001",
+      "w2725"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16001"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 535,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ19",
+   "surface": "the Sundered Spine",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    30
+   ],
+   "context_lines": [
+    28,
+    30,
+    32
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 30,
+     "aspect": "appearance",
+     "words": "jagged, black mountains",
+     "occ": [
+      "w11110",
+      "p26occ35",
+      "w2923occ2",
+      "w2184"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w11110"
+    },
+    {
+     "line": 30,
+     "aspect": "appearance",
+     "words": "clawing at the twilight sky",
+     "occ": [
+      "w7950",
+      "w220occ3",
+      "w20occ18",
+      "w7891occ4",
+      "w445occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w7950"
+    },
+    {
+     "line": 30,
+     "aspect": "surroundings",
+     "words": "foothills",
+     "occ": [
+      "w10664"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10664"
+    },
+    {
+     "line": 30,
+     "aspect": "structure",
+     "words": "carved into the living rock",
+     "occ": [
+      "w443",
+      "w65occ3",
+      "w20occ20",
+      "w470",
+      "w632"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w443"
+    },
+    {
+     "line": 30,
+     "aspect": "structure",
+     "words": "the City of Echoes",
+     "occ": [
+      "w20occ21",
+      "w15999",
+      "w38occ17",
+      "w12458"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ21"
+    },
+    {
+     "line": 32,
+     "aspect": "appearance",
+     "words": "smooth, flowing formations",
+     "occ": [
+      "w2732",
+      "p26occ39",
+      "w94",
+      "w1389"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2732"
+    },
+    {
+     "line": 32,
+     "aspect": "material",
+     "words": "pearlescent material",
+     "occ": [
+      "w16001",
+      "w2725"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16001"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "caught the faint light",
+     "occ": [
+      "w1652",
+      "w20occ22",
+      "w1839occ2",
+      "w1136occ4"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1652"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "fractured it into soft rainbows",
+     "occ": [
+      "w2541",
+      "w281occ5",
+      "w65occ4",
+      "w1723",
+      "w11481"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2541"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 532,
+    "generated_tokens": 101,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ21",
+   "surface": "the City of Echoes",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    30
+   ],
+   "context_lines": [
+    28,
+    30,
+    32
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 30,
+     "aspect": "terrain",
+     "words": "foothills",
+     "occ": [
+      "w10664"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10664"
+    },
+    {
+     "line": 30,
+     "aspect": "structure",
+     "words": "carved into the living rock",
+     "occ": [
+      "w443",
+      "w65occ3",
+      "w20occ20",
+      "w470",
+      "w632"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w443"
+    },
+    {
+     "line": 30,
+     "aspect": "appearance",
+     "words": "glimmered",
+     "occ": [
+      "w11778"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w11778"
+    },
+    {
+     "line": 32,
+     "aspect": "appearance",
+     "words": "beautiful in a haunting, sepulchral way",
+     "occ": [
+      "w1056",
+      "w19occ5",
+      "w27occ21",
+      "w11919",
+      "p26occ38",
+      "w16000",
+      "w1104"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1056"
+    },
+    {
+     "line": 32,
+     "aspect": "structure",
+     "words": "Structures weren’t built; they were grown—smooth, flowing formations",
+     "occ": [
+      "w5889",
+      "w365occ2",
+      "p10997",
+      "w772",
+      "p3141",
+      "w139occ4",
+      "w365occ3",
+      "w2871",
+      "p9occ2",
+      "w2732",
+      "p26occ39",
+      "w94",
+      "w1389"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w5889"
+    },
+    {
+     "line": 32,
+     "aspect": "material",
+     "words": "pearlescent material",
+     "occ": [
+      "w16001",
+      "w2725"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16001"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "caught the faint light and fractured it into soft rainbows",
+     "occ": [
+      "w1652",
+      "w20occ22",
+      "w1839occ2",
+      "w1136occ4",
+      "w24occ6",
+      "w2541",
+      "w281occ5",
+      "w65occ4",
+      "w1723",
+      "w11481"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1652"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "nacreous white",
+     "occ": [
+      "w16003",
+      "w2131"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16003"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "emitting gentle pulses of light",
+     "occ": [
+      "w12603",
+      "w2718",
+      "w12840",
+      "w38occ19",
+      "w1136occ5"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w12603"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 30,
+     "aspect": "new place",
+     "words": "the Sundered Spine",
+     "occ": [
+      "w20occ19",
+      "w15997",
+      "w8656"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ19"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 532,
+    "generated_tokens": 132,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ9",
+   "surface": "The city",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    32
+   ],
+   "context_lines": [
+    30,
+    32,
+    34
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 30,
+     "aspect": "appearance",
+     "words": "jagged, black mountains",
+     "occ": [
+      "w11110",
+      "p26occ35",
+      "w2923occ2",
+      "w2184"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w11110"
+    },
+    {
+     "line": 30,
+     "aspect": "terrain",
+     "words": "foothills",
+     "occ": [
+      "w10664"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10664"
+    },
+    {
+     "line": 30,
+     "aspect": "structure",
+     "words": "carved into the living rock",
+     "occ": [
+      "w443",
+      "w65occ3",
+      "w20occ20",
+      "w470",
+      "w632"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w443"
+    },
+    {
+     "line": 32,
+     "aspect": "appearance",
+     "words": "beautiful in a haunting, sepulchral way",
+     "occ": [
+      "w1056",
+      "w19occ5",
+      "w27occ21",
+      "w11919",
+      "p26occ38",
+      "w16000",
+      "w1104"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1056"
+    },
+    {
+     "line": 32,
+     "aspect": "structure",
+     "words": "Structures weren’t built; they were grown—smooth, flowing formations",
+     "occ": [
+      "w5889",
+      "w365occ2",
+      "p10997",
+      "w772",
+      "p3141",
+      "w139occ4",
+      "w365occ3",
+      "w2871",
+      "p9occ2",
+      "w2732",
+      "p26occ39",
+      "w94",
+      "w1389"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w5889"
+    },
+    {
+     "line": 32,
+     "aspect": "material",
+     "words": "pearlescent material",
+     "occ": [
+      "w16001",
+      "w2725"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16001"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "caught the faint light and fractured it into soft rainbows",
+     "occ": [
+      "w1652",
+      "w20occ22",
+      "w1839occ2",
+      "w1136occ4",
+      "w24occ6",
+      "w2541",
+      "w281occ5",
+      "w65occ4",
+      "w1723",
+      "w11481"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1652"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "nacreous white",
+     "occ": [
+      "w16003",
+      "w2131"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16003"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "emitting gentle pulses of light",
+     "occ": [
+      "w12603",
+      "w2718",
+      "w12840",
+      "w38occ19",
+      "w1136occ5"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w12603"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 30,
+     "aspect": "new place",
+     "words": "the Sundered Spine",
+     "occ": [
+      "w20occ19",
+      "w15997",
+      "w8656"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ19"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 570,
+    "generated_tokens": 134,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ23",
+   "surface": "the streets",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    32
+   ],
+   "context_lines": [
+    30,
+    32,
+    34
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 32,
+     "aspect": "appearance",
+     "words": "beautiful in a haunting, sepulchral way",
+     "occ": [
+      "w1056",
+      "w19occ5",
+      "w27occ21",
+      "w11919",
+      "p26occ38",
+      "w16000",
+      "w1104"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1056"
+    },
+    {
+     "line": 32,
+     "aspect": "structure",
+     "words": "Structures weren’t built; they were grown—smooth, flowing formations",
+     "occ": [
+      "w5889",
+      "w365occ2",
+      "p10997",
+      "w772",
+      "p3141",
+      "w139occ4",
+      "w365occ3",
+      "w2871",
+      "p9occ2",
+      "w2732",
+      "p26occ39",
+      "w94",
+      "w1389"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w5889"
+    },
+    {
+     "line": 32,
+     "aspect": "material",
+     "words": "pearlescent material",
+     "occ": [
+      "w16001",
+      "w2725"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16001"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "caught the faint light and fractured it into soft rainbows",
+     "occ": [
+      "w1652",
+      "w20occ22",
+      "w1839occ2",
+      "w1136occ4",
+      "w24occ6",
+      "w2541",
+      "w281occ5",
+      "w65occ4",
+      "w1723",
+      "w11481"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1652"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "nacreous white",
+     "occ": [
+      "w16003",
+      "w2131"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16003"
+    },
+    {
+     "line": 32,
+     "aspect": "light_atmosphere",
+     "words": "emitting gentle pulses of light",
+     "occ": [
+      "w12603",
+      "w2718",
+      "w12840",
+      "w38occ19",
+      "w1136occ5"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w12603"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 570,
+    "generated_tokens": 92,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ25",
+   "surface": "the city’s main gate",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    34
+   ],
+   "context_lines": [
+    32,
+    34,
+    36
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 34,
+     "aspect": "new place",
+     "words": "the city’s main gate",
+     "occ": [
+      "w20occ25",
+      "w2632occ4",
+      "p4552occ9",
+      "w7435",
+      "w8675"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ25"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 554,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ30",
+   "surface": "the city’s heart",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    40
+   ],
+   "context_lines": [
+    38,
+    40,
+    42
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "shape_size",
+     "words": "a vast, natural amphitheater",
+     "occ": [
+      "w27occ27",
+      "w2181occ2",
+      "p26occ54",
+      "w1888",
+      "w16006"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ27"
+    },
+    {
+     "line": 40,
+     "aspect": "shape_size",
+     "words": "open to the sky",
+     "occ": [
+      "w4455",
+      "w71occ9",
+      "w20occ31",
+      "w445occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4455"
+    },
+    {
+     "line": 40,
+     "aspect": "shape_size",
+     "words": "at its center a single, massive tuning fork",
+     "occ": [
+      "w220occ4",
+      "w265occ6",
+      "w2070",
+      "w27occ28",
+      "w1201",
+      "p26occ56",
+      "w420",
+      "w13424",
+      "w13425"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w220occ4"
+    },
+    {
+     "line": 40,
+     "aspect": "shape_size",
+     "words": "three stories tall",
+     "occ": [
+      "w696",
+      "w8758",
+      "w468"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w696"
+    },
+    {
+     "line": 40,
+     "aspect": "material",
+     "words": "pearlescent material",
+     "occ": [
+      "w16001occ2",
+      "w2725occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16001occ2"
+    },
+    {
+     "line": 40,
+     "aspect": "material",
+     "words": "concentric rings of stone",
+     "occ": [
+      "w1257",
+      "w14380",
+      "w38occ23",
+      "w340occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1257"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "the city’s council",
+     "occ": [
+      "w20occ33",
+      "w2632occ6",
+      "p4552occ11",
+      "w2785"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ33"
+    },
+    {
+     "line": 40,
+     "aspect": "light_atmosphere",
+     "words": "Their light was steadier, deeper in hue",
+     "occ": [
+      "w293occ2",
+      "w1136occ9",
+      "w69occ13",
+      "w9051",
+      "p26occ60",
+      "w847",
+      "w19occ9",
+      "w13290"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w293occ2"
+    },
+    {
+     "line": 42,
+     "aspect": "light_atmosphere",
+     "words": "resonated in the hollow space",
+     "occ": [
+      "w1070",
+      "w19occ10",
+      "w20occ34",
+      "w7604",
+      "w190"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1070"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 612,
+    "generated_tokens": 115,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w27occ27",
+   "surface": "a vast, natural amphitheater",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    40
+   ],
+   "context_lines": [
+    38,
+    40,
+    42
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "shape_size",
+     "words": "a vast, natural amphitheater",
+     "occ": [
+      "w27occ27",
+      "w2181occ2",
+      "p26occ54",
+      "w1888",
+      "w16006"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ27"
+    },
+    {
+     "line": 40,
+     "aspect": "appearance",
+     "words": "open to the sky",
+     "occ": [
+      "w4455",
+      "w71occ9",
+      "w20occ31",
+      "w445occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4455"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "a single, massive tuning fork",
+     "occ": [
+      "w27occ28",
+      "w1201",
+      "p26occ56",
+      "w420",
+      "w13424",
+      "w13425"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ28"
+    },
+    {
+     "line": 40,
+     "aspect": "material",
+     "words": "pearlescent material",
+     "occ": [
+      "w16001occ2",
+      "w2725occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16001occ2"
+    },
+    {
+     "line": 40,
+     "aspect": "shape_size",
+     "words": "three stories tall",
+     "occ": [
+      "w696",
+      "w8758",
+      "w468"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w696"
+    },
+    {
+     "line": 40,
+     "aspect": "structure",
+     "words": "concentric rings of stone",
+     "occ": [
+      "w1257",
+      "w14380",
+      "w38occ23",
+      "w340occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1257"
+    },
+    {
+     "line": 42,
+     "aspect": "surroundings",
+     "words": "the Spire",
+     "occ": [
+      "w20occ35",
+      "w11128occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ35"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 615,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ31",
+   "surface": "the sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    40
+   ],
+   "context_lines": [
+    38,
+    40,
+    42
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "shape_size",
+     "words": "vast, natural amphitheater",
+     "occ": [
+      "w2181occ2",
+      "p26occ54",
+      "w1888",
+      "w16006"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2181occ2"
+    },
+    {
+     "line": 40,
+     "aspect": "spatial",
+     "words": "open to the sky",
+     "occ": [
+      "w4455",
+      "w71occ9",
+      "w20occ31",
+      "w445occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4455"
+    },
+    {
+     "line": 40,
+     "aspect": "light_atmosphere",
+     "words": "sky",
+     "occ": [
+      "w445occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w445occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 610,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ81",
+   "surface": "the city",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    88
+   ],
+   "context_lines": [
+    86,
+    88,
+    90
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 88,
+     "aspect": "new place",
+     "words": "the city",
+     "occ": [
+      "w20occ81",
+      "w2632occ8"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ81"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 446,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ47",
+   "surface": "the western approach",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    58
+   ],
+   "context_lines": [
+    56,
+    58,
+    60
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 58,
+     "aspect": "new place",
+     "words": "the western approach",
+     "occ": [
+      "w20occ47",
+      "w13877",
+      "w560"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ47"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ48",
+   "surface": "the Underchamber",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    60,
+    86
+   ],
+   "context_lines": [
+    58,
+    60,
+    62,
+    84,
+    86,
+    88
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 60,
+     "aspect": "spatial",
+     "words": "the Underchamber",
+     "occ": [
+      "w20occ48",
+      "w16013"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ48"
+    },
+    {
+     "line": 86,
+     "aspect": "light_atmosphere",
+     "words": "distant, muffled sounds",
+     "occ": [
+      "w1707occ2",
+      "p26occ88",
+      "w11172",
+      "w1704"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1707occ2"
+    },
+    {
+     "line": 86,
+     "aspect": "structure",
+     "words": "walls",
+     "occ": [
+      "w1114occ4"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1114occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "light_atmosphere",
+     "words": "deep, subsonic rhythm",
+     "occ": [
+      "w494occ3",
+      "p26occ89",
+      "w12913",
+      "w2060"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w494occ3"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 60,
+     "aspect": "spatial",
+     "words": "inside you (referring to the location relative to the speaker's internal state or the network connection)"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 628,
+    "generated_tokens": 72,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ50",
+   "surface": "the walls",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    60
+   ],
+   "context_lines": [
+    58,
+    60,
+    62
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 60,
+     "aspect": "structure",
+     "words": "the walls",
+     "occ": [
+      "w20occ50",
+      "w1114occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ50"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 464,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ51",
+   "surface": "the Echo Crown",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    64
+   ],
+   "context_lines": [
+    62,
+    64,
+    66
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "structure",
+     "words": "the Echo Crown",
+     "occ": [
+      "w20occ51",
+      "w9131occ3",
+      "w16005occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ51"
+    },
+    {
+     "line": 64,
+     "aspect": "material",
+     "words": "pearlescent walls",
+     "occ": [
+      "w16001occ3",
+      "w1114occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16001occ3"
+    },
+    {
+     "line": 64,
+     "aspect": "terrain",
+     "words": "raw, black stone",
+     "occ": [
+      "w202",
+      "p26occ71",
+      "w2923occ3",
+      "w340occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w202"
+    },
+    {
+     "line": 64,
+     "aspect": "surroundings",
+     "words": "mountain’s roots",
+     "occ": [
+      "w717",
+      "p4552occ18",
+      "w7780"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w717"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "air grew colder",
+     "occ": [
+      "w1245occ3",
+      "w954",
+      "w6962"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1245occ3"
+    },
+    {
+     "line": 66,
+     "aspect": "structure",
+     "words": "The Underchamber",
+     "occ": [
+      "w10occ17",
+      "w16013occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ17"
+    },
+    {
+     "line": 66,
+     "aspect": "appearance",
+     "words": "cave of frozen light",
+     "occ": [
+      "w4922",
+      "w38occ31",
+      "w1921",
+      "w1136occ15"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4922"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 456,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w1945",
+   "surface": "spiraling ramp",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    64
+   ],
+   "context_lines": [
+    62,
+    64,
+    66
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "structure",
+     "words": "spiraling ramp",
+     "occ": [
+      "w1945",
+      "w7851"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1945"
+    },
+    {
+     "line": 64,
+     "aspect": "spatial",
+     "words": "deep into the mountain’s roots",
+     "occ": [
+      "w494",
+      "w65occ5",
+      "w20occ52",
+      "w717",
+      "p4552occ18",
+      "w7780"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w494"
+    },
+    {
+     "line": 64,
+     "aspect": "material",
+     "words": "pearlescent walls",
+     "occ": [
+      "w16001occ3",
+      "w1114occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16001occ3"
+    },
+    {
+     "line": 64,
+     "aspect": "material",
+     "words": "raw, black stone",
+     "occ": [
+      "w202",
+      "p26occ71",
+      "w2923occ3",
+      "w340occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w202"
+    },
+    {
+     "line": 64,
+     "aspect": "terrain",
+     "words": "etched with swirling patterns",
+     "occ": [
+      "w4605",
+      "w88occ9",
+      "w6856occ2",
+      "w97occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4605"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 456,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ52",
+   "surface": "the mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    64
+   ],
+   "context_lines": [
+    62,
+    64,
+    66
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "structure",
+     "words": "the Echo Crown",
+     "occ": [
+      "w20occ51",
+      "w9131occ3",
+      "w16005occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ51"
+    },
+    {
+     "line": 64,
+     "aspect": "terrain",
+     "words": "the mountain’s roots",
+     "occ": [
+      "w20occ52",
+      "w717",
+      "p4552occ18",
+      "w7780"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ52"
+    },
+    {
+     "line": 64,
+     "aspect": "material",
+     "words": "raw, black stone",
+     "occ": [
+      "w202",
+      "p26occ71",
+      "w2923occ3",
+      "w340occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w202"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "pearlescent walls",
+     "occ": [
+      "w16001occ3",
+      "w1114occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16001occ3"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "swirling patterns",
+     "occ": [
+      "w6856occ2",
+      "w97occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w6856occ2"
+    },
+    {
+     "line": 66,
+     "aspect": "structure",
+     "words": "The Underchamber",
+     "occ": [
+      "w10occ17",
+      "w16013occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ17"
+    },
+    {
+     "line": 66,
+     "aspect": "structure",
+     "words": "a cave",
+     "occ": [
+      "w27occ38",
+      "w4922"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ38"
+    },
+    {
+     "line": 66,
+     "aspect": "light_atmosphere",
+     "words": "frozen light",
+     "occ": [
+      "w1921",
+      "w1136occ15"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1921"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 455,
+    "generated_tokens": 82,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ17",
+   "surface": "The Underchamber",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    66
+   ],
+   "context_lines": [
+    64,
+    66,
+    68
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "raw, black stone etched with swirling patterns",
+     "occ": [
+      "w202",
+      "p26occ71",
+      "w2923occ3",
+      "w340occ3",
+      "w4605",
+      "w88occ9",
+      "w6856occ2",
+      "w97occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w202"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "air grew colder",
+     "occ": [
+      "w1245occ3",
+      "w954",
+      "w6962"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1245occ3"
+    },
+    {
+     "line": 66,
+     "aspect": "appearance",
+     "words": "cave of frozen light",
+     "occ": [
+      "w4922",
+      "w38occ31",
+      "w1921",
+      "w1136occ15"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4922"
+    },
+    {
+     "line": 68,
+     "aspect": "shape_size",
+     "words": "Crystalline formations hung from the ceiling and rose from the floor",
+     "occ": [
+      "w6114",
+      "w1389occ2",
+      "w1364",
+      "w63occ7",
+      "w20occ56",
+      "w4928",
+      "w24occ13",
+      "w422",
+      "w63occ8",
+      "w20occ57",
+      "w3710"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w6114"
+    },
+    {
+     "line": 68,
+     "aspect": "appearance",
+     "words": "shimmering, holographic record",
+     "occ": [
+      "w4844",
+      "p26occ73",
+      "w7302",
+      "w9477"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4844"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "The air thrummed with sadness",
+     "occ": [
+      "w10occ18",
+      "w1245occ4",
+      "w12179",
+      "w88occ10",
+      "w3893"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ18"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 495,
+    "generated_tokens": 86,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w27occ38",
+   "surface": "a cave",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    66
+   ],
+   "context_lines": [
+    64,
+    66,
+    68
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 64,
+     "aspect": "appearance",
+     "words": "raw, black stone etched with swirling patterns",
+     "occ": [
+      "w202",
+      "p26occ71",
+      "w2923occ3",
+      "w340occ3",
+      "w4605",
+      "w88occ9",
+      "w6856occ2",
+      "w97occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w202"
+    },
+    {
+     "line": 64,
+     "aspect": "light_atmosphere",
+     "words": "pearlescent walls",
+     "occ": [
+      "w16001occ3",
+      "w1114occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16001occ3"
+    },
+    {
+     "line": 66,
+     "aspect": "appearance",
+     "words": "a cave of frozen light",
+     "occ": [
+      "w27occ38",
+      "w4922",
+      "w38occ31",
+      "w1921",
+      "w1136occ15"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ38"
+    },
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "Crystalline formations",
+     "occ": [
+      "w6114",
+      "w1389occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w6114"
+    },
+    {
+     "line": 68,
+     "aspect": "appearance",
+     "words": "shimmering, holographic record",
+     "occ": [
+      "w4844",
+      "p26occ73",
+      "w7302",
+      "w9477"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4844"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 493,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ56",
+   "surface": "the ceiling",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    68
+   ],
+   "context_lines": [
+    66,
+    68,
+    70
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 68,
+     "aspect": "appearance",
+     "words": "Crystalline formations hung from the ceiling",
+     "occ": [
+      "w6114",
+      "w1389occ2",
+      "w1364",
+      "w63occ7",
+      "w20occ56",
+      "w4928"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w6114"
+    },
+    {
+     "line": 68,
+     "aspect": "appearance",
+     "words": "shimmering, holographic record",
+     "occ": [
+      "w4844",
+      "p26occ73",
+      "w7302",
+      "w9477"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4844"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "The air thrummed with sadness",
+     "occ": [
+      "w10occ18",
+      "w1245occ4",
+      "w12179",
+      "w88occ10",
+      "w3893"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ18"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ57",
+   "surface": "the floor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    68
+   ],
+   "context_lines": [
+    66,
+    68,
+    70
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 68,
+     "aspect": "appearance",
+     "words": "Crystalline formations",
+     "occ": [
+      "w6114",
+      "w1389occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w6114"
+    },
+    {
+     "line": 68,
+     "aspect": "appearance",
+     "words": "shimmering",
+     "occ": [
+      "w4844"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4844"
+    },
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "ceiling",
+     "occ": [
+      "w4928"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4928"
+    },
+    {
+     "line": 68,
+     "aspect": "structure",
+     "words": "floor",
+     "occ": [
+      "w3710"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w3710"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "shimmering",
+     "occ": [
+      "w4844"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4844"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "The air thrummed with sadness",
+     "occ": [
+      "w10occ18",
+      "w1245occ4",
+      "w12179",
+      "w88occ10",
+      "w3893"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ18"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "frozen light"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ60",
+   "surface": "the archives",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    68,
+    70,
+    72
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 68,
+     "aspect": "appearance",
+     "words": "Crystalline formations hung from the ceiling and rose from the floor, each containing a shimmering, holographic record",
+     "occ": [
+      "w6114",
+      "w1389occ2",
+      "w1364",
+      "w63occ7",
+      "w20occ56",
+      "w4928",
+      "w24occ13",
+      "w422",
+      "w63occ8",
+      "w20occ57",
+      "w3710",
+      "p26occ72",
+      "w198",
+      "w1115",
+      "w27occ39",
+      "w4844",
+      "p26occ73",
+      "w7302",
+      "w9477"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w6114"
+    },
+    {
+     "line": 68,
+     "aspect": "light_atmosphere",
+     "words": "The air thrummed with sadness",
+     "occ": [
+      "w10occ18",
+      "w1245occ4",
+      "w12179",
+      "w88occ10",
+      "w3893"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ18"
+    },
+    {
+     "line": 70,
+     "aspect": "light_atmosphere",
+     "words": "his light pulsing softly",
+     "occ": [
+      "w136occ11",
+      "w1136occ16",
+      "w2803",
+      "w840"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w136occ11"
+    },
+    {
+     "line": 72,
+     "aspect": "appearance",
+     "words": "a star—brilliant and warm",
+     "occ": [
+      "w27occ44",
+      "w3013occ3",
+      "p9occ5",
+      "w7434",
+      "w24occ14",
+      "w2261"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ44"
+    },
+    {
+     "line": 72,
+     "aspect": "light_atmosphere",
+     "words": "its light tearing away into nothingness",
+     "occ": [
+      "w265occ7",
+      "w1136occ17",
+      "w3568",
+      "w1264occ3",
+      "w65occ6",
+      "w15538"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w265occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "the archives of our failures",
+     "occ": [
+      "w20occ60",
+      "w303",
+      "w38occ34",
+      "w315occ3",
+      "w2622"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ60"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 496,
+    "generated_tokens": 102,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ21",
+   "surface": "The Spire network",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    74
+   ],
+   "context_lines": [
+    72,
+    74,
+    76
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 72,
+     "aspect": "appearance",
+     "words": "a large, central crystal",
+     "occ": [
+      "w27occ43",
+      "w2123",
+      "p26occ77",
+      "w2636",
+      "w1113"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ43"
+    },
+    {
+     "line": 72,
+     "aspect": "light_atmosphere",
+     "words": "brilliant and warm",
+     "occ": [
+      "w7434",
+      "w24occ14",
+      "w2261"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w7434"
+    },
+    {
+     "line": 72,
+     "aspect": "light_atmosphere",
+     "words": "light tearing away into nothingness",
+     "occ": [
+      "w1136occ17",
+      "w3568",
+      "w1264occ3",
+      "w65occ6",
+      "w15538"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1136occ17"
+    },
+    {
+     "line": 76,
+     "aspect": "structure",
+     "words": "lines of flowing script etched into the crystal’s base",
+     "occ": [
+      "w1176",
+      "w38occ36",
+      "w94occ2",
+      "w6901",
+      "w4605occ2",
+      "w65occ7",
+      "w20occ64",
+      "w1113occ2",
+      "p4552occ19",
+      "w2480"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1176"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 74,
+     "aspect": "new place",
+     "words": "The Spire network",
+     "occ": [
+      "w10occ21",
+      "w11128occ5",
+      "w2800"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ21"
+    },
+    {
+     "line": 74,
+     "aspect": "new place",
+     "words": "All spires in the sector",
+     "occ": [
+      "w1071",
+      "w2586",
+      "w19occ15",
+      "w20occ63",
+      "w5522occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1071"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 542,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ63",
+   "surface": "the sector",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    74
+   ],
+   "context_lines": [
+    72,
+    74,
+    76
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 74,
+     "aspect": "new place",
+     "words": "the sector",
+     "occ": [
+      "w20occ63",
+      "w5522occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ63"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 540,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ70",
+   "surface": "the network",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    78
+   ],
+   "context_lines": [
+    76,
+    78,
+    80
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 506,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ27",
+   "surface": "The walls",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    86
+   ],
+   "context_lines": [
+    84,
+    86,
+    88
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 86,
+     "aspect": "light_atmosphere",
+     "words": "distant, muffled sounds of conflict",
+     "occ": [
+      "w1707occ2",
+      "p26occ88",
+      "w11172",
+      "w1704",
+      "w38occ41",
+      "w1563"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1707occ2"
+    },
+    {
+     "line": 86,
+     "aspect": "structure",
+     "words": "The walls",
+     "occ": [
+      "w10occ27",
+      "w1114occ4"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ27"
+    },
+    {
+     "line": 86,
+     "aspect": "light_atmosphere",
+     "words": "trembled with a deep, subsonic rhythm",
+     "occ": [
+      "w2115",
+      "w88occ13",
+      "w27occ51",
+      "w494occ3",
+      "p26occ89",
+      "w12913",
+      "w2060"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2115"
+    },
+    {
+     "line": 86,
+     "aspect": "surroundings",
+     "words": "the march of hundreds of heavy feet",
+     "occ": [
+      "w20occ80",
+      "w3392",
+      "w38occ42",
+      "w713",
+      "w38occ43",
+      "w4146occ2",
+      "w342"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ80"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 514,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w27occ57",
+   "surface": "a curved overlook",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    102
+   ],
+   "context_lines": [
+    100,
+    102,
+    104
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 102,
+     "aspect": "spatial",
+     "words": "at a curved overlook",
+     "occ": [
+      "w220occ9",
+      "w27occ57",
+      "w990",
+      "w14480"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w220occ9"
+    },
+    {
+     "line": 102,
+     "aspect": "appearance",
+     "words": "curved overlook",
+     "occ": [
+      "w990",
+      "w14480"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w990"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ89",
+   "surface": "the city’s lower terraces",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    102
+   ],
+   "context_lines": [
+    100,
+    102,
+    104
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 102,
+     "aspect": "appearance",
+     "words": "curved overlook",
+     "occ": [
+      "w990",
+      "w14480"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w990"
+    },
+    {
+     "line": 102,
+     "aspect": "terrain",
+     "words": "city’s lower terraces",
+     "occ": [
+      "w2632occ9",
+      "p4552occ25",
+      "w194",
+      "w2654"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2632occ9"
+    },
+    {
+     "line": 102,
+     "aspect": "spatial",
+     "words": "against the city’s lower terraces",
+     "occ": [
+      "w197",
+      "w20occ89",
+      "w2632occ9",
+      "p4552occ25",
+      "w194",
+      "w2654"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w197"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 472,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ90",
+   "surface": "the mountain heart",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    102
+   ],
+   "context_lines": [
+    100,
+    102,
+    104
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 102,
+     "aspect": "spatial",
+     "words": "toward the mountain heart",
+     "occ": [
+      "w174occ2",
+      "w20occ90",
+      "w717occ2",
+      "w1922occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w174occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ96",
+   "surface": "the Old Observatory",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    106
+   ],
+   "context_lines": [
+    104,
+    106,
+    108
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 106,
+     "aspect": "structure",
+     "words": "the spire entrance beneath",
+     "occ": [
+      "w20occ97",
+      "w4655",
+      "w3573",
+      "w341occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ97"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 106,
+     "aspect": "new place",
+     "words": "the Old Observatory",
+     "occ": [
+      "w20occ96",
+      "w15147",
+      "w7288"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ96"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 514,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ97",
+   "surface": "the spire entrance",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    106
+   ],
+   "context_lines": [
+    104,
+    106,
+    108
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 106,
+     "aspect": "light_atmosphere",
+     "words": "glowing barriers of light",
+     "occ": [
+      "w1837",
+      "w3608",
+      "w38occ51",
+      "w1136occ21"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1837"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 106,
+     "aspect": "spatial",
+     "words": "beneath the Old Observatory"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 106,
+     "aspect": "new place",
+     "words": "the Old Observatory",
+     "occ": [
+      "w20occ96",
+      "w15147",
+      "w7288"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ96"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 515,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ100",
+   "surface": "the spire",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    118
+   ],
+   "context_lines": [
+    116,
+    118,
+    120
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 118,
+     "aspect": "new place",
+     "words": "Lentharis",
+     "occ": [
+      "w15318occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w15318occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 441,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w27occ66",
+   "surface": "a silent hall",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    124
+   ],
+   "context_lines": [
+    122,
+    124,
+    126
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 124,
+     "aspect": "light_atmosphere",
+     "words": "silent hall",
+     "occ": [
+      "w2944occ7",
+      "w11988"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2944occ7"
+    },
+    {
+     "line": 124,
+     "aspect": "spatial",
+     "words": "in the back of his skull",
+     "occ": [
+      "w19occ22",
+      "w20occ105",
+      "w276occ3",
+      "w38occ57",
+      "w136occ26",
+      "w3343"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w19occ22"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 581,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ108",
+   "surface": "the entrance of the Old Observatory catacombs",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    132
+   ],
+   "context_lines": [
+    130,
+    132,
+    134
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 132,
+     "aspect": "appearance",
+     "words": "grand, crumbling archway leading into darkness",
+     "occ": [
+      "w7018",
+      "p26occ132",
+      "w3718",
+      "w11597",
+      "w6523",
+      "w65occ8",
+      "w1694"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w7018"
+    },
+    {
+     "line": 132,
+     "aspect": "water",
+     "words": "The Proto-Draco river was flowing into it, vanishing into the mountain’s belly",
+     "occ": [
+      "w10occ36",
+      "w13808occ9",
+      "p189occ18",
+      "w16017occ3",
+      "w1361",
+      "w69occ29",
+      "w94occ3",
+      "w65occ9",
+      "w281occ13",
+      "p26occ133",
+      "w7886",
+      "w65occ10",
+      "w20occ110",
+      "w717occ4",
+      "p4552occ32",
+      "w13909"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ36"
+    },
+    {
+     "line": 134,
+     "aspect": "spatial",
+     "words": "This is the throat",
+     "occ": [
+      "w1999occ5",
+      "w237occ24",
+      "w20occ111",
+      "w6875"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1999occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 454,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ110",
+   "surface": "the mountain’s belly",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    132
+   ],
+   "context_lines": [
+    130,
+    132,
+    134
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 132,
+     "aspect": "water",
+     "words": "The Proto-Draco river was flowing into it",
+     "occ": [
+      "w10occ36",
+      "w13808occ9",
+      "p189occ18",
+      "w16017occ3",
+      "w1361",
+      "w69occ29",
+      "w94occ3",
+      "w65occ9",
+      "w281occ13"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ36"
+    },
+    {
+     "line": 132,
+     "aspect": "light_atmosphere",
+     "words": "leading into darkness",
+     "occ": [
+      "w6523",
+      "w65occ8",
+      "w1694"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w6523"
+    },
+    {
+     "line": 132,
+     "aspect": "structure",
+     "words": "a grand, crumbling archway",
+     "occ": [
+      "w27occ69",
+      "w7018",
+      "p26occ132",
+      "w3718",
+      "w11597"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ69"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 132,
+     "aspect": "new place",
+     "words": "the Old Observatory catacombs",
+     "occ": [
+      "w20occ109",
+      "w15147occ2",
+      "w7288occ2",
+      "w16035"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ109"
+    },
+    {
+     "line": 132,
+     "aspect": "new place",
+     "words": "the mountain’s belly",
+     "occ": [
+      "w20occ110",
+      "w717occ4",
+      "p4552occ32",
+      "w13909"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ110"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 449,
+    "generated_tokens": 69,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ37",
+   "surface": "The catacombs",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    140
+   ],
+   "context_lines": [
+    138,
+    140,
+    142
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 140,
+     "aspect": "appearance",
+     "words": "nightmare of close-quarters panic",
+     "occ": [
+      "w4886",
+      "w38occ60",
+      "w1937",
+      "p189occ22",
+      "w8584",
+      "w4641occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4886"
+    },
+    {
+     "line": 140,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ4"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w340occ4"
+    },
+    {
+     "line": 140,
+     "aspect": "spatial",
+     "words": "deeper",
+     "occ": [
+      "w847occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w847occ2"
+    },
+    {
+     "line": 142,
+     "aspect": "terrain",
+     "words": "current of flesh",
+     "occ": [
+      "w580",
+      "w38occ61",
+      "w790"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w580"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ115",
+   "surface": "the tunnels",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    140
+   ],
+   "context_lines": [
+    138,
+    140,
+    142
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 140,
+     "aspect": "appearance",
+     "words": "nightmare of close-quarters panic",
+     "occ": [
+      "w4886",
+      "w38occ60",
+      "w1937",
+      "p189occ22",
+      "w8584",
+      "w4641occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4886"
+    },
+    {
+     "line": 140,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ4"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w340occ4"
+    },
+    {
+     "line": 140,
+     "aspect": "spatial",
+     "words": "deeper",
+     "occ": [
+      "w847occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w847occ2"
+    },
+    {
+     "line": 140,
+     "aspect": "structure",
+     "words": "tunnels",
+     "occ": [
+      "w4893"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4893"
+    },
+    {
+     "line": 142,
+     "aspect": "terrain",
+     "words": "current of flesh",
+     "occ": [
+      "w580",
+      "w38occ61",
+      "w790"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w580"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ41",
+   "surface": "The Resonance Pool Chamber",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    150
+   ],
+   "context_lines": [
+    148,
+    150,
+    152
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 148,
+     "aspect": "light_atmosphere",
+     "words": "soft, pulsing glow",
+     "occ": [
+      "w1723occ2",
+      "p26occ146",
+      "w2803occ2",
+      "w1791"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1723occ2"
+    },
+    {
+     "line": 152,
+     "aspect": "shape_size",
+     "words": "vast cavern",
+     "occ": [
+      "w2181occ3",
+      "w7142"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2181occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 148,
+     "aspect": "sound",
+     "words": "humming",
+     "occ": [
+      "w6827occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w6827occ3"
+    },
+    {
+     "line": 148,
+     "aspect": "sound",
+     "words": "deafening tone",
+     "occ": [
+      "w10972",
+      "w2377occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10972"
+    }
+   ],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 435,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ118",
+   "surface": "the vast cavern",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    152
+   ],
+   "context_lines": [
+    150,
+    152,
+    154
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 152,
+     "aspect": "appearance",
+     "words": "the vast cavern",
+     "occ": [
+      "w20occ118",
+      "w2181occ3",
+      "w7142"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ118"
+    },
+    {
+     "line": 154,
+     "aspect": "appearance",
+     "words": "a natural cathedral",
+     "occ": [
+      "w27occ78",
+      "w1888occ2",
+      "w2733"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ78"
+    },
+    {
+     "line": 154,
+     "aspect": "light_atmosphere",
+     "words": "lost in gloom",
+     "occ": [
+      "w314occ3",
+      "w19occ27",
+      "w6989"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w314occ3"
+    },
+    {
+     "line": 154,
+     "aspect": "water",
+     "words": "a lake of liquid",
+     "occ": [
+      "w27occ79",
+      "w12945",
+      "w38occ62",
+      "w33"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ79"
+    },
+    {
+     "line": 154,
+     "aspect": "water",
+     "words": "glowing with a serene, ethereal blue",
+     "occ": [
+      "w1837occ2",
+      "w88occ22",
+      "w27occ80",
+      "w4714",
+      "p26occ152",
+      "w191",
+      "w449occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1837occ2"
+    },
+    {
+     "line": 154,
+     "aspect": "structure",
+     "words": "suspended in a fragile web of energy filaments",
+     "occ": [
+      "w2491",
+      "w19occ28",
+      "w27occ81",
+      "w4906",
+      "w2815",
+      "w38occ63",
+      "w375occ4",
+      "w10993"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2491"
+    },
+    {
+     "line": 154,
+     "aspect": "light_atmosphere",
+     "words": "pulsed like captured lightning",
+     "occ": [
+      "w2167occ2",
+      "w32occ2",
+      "w2748",
+      "w6078"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2167occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 463,
+    "generated_tokens": 91,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ42",
+   "surface": "The chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    154,
+    300
+   ],
+   "context_lines": [
+    152,
+    154,
+    156,
+    298,
+    300,
+    302
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 152,
+     "aspect": "appearance",
+     "words": "vast cavern",
+     "occ": [
+      "w2181occ3",
+      "w7142"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2181occ3"
+    },
+    {
+     "line": 154,
+     "aspect": "structure",
+     "words": "natural cathedral",
+     "occ": [
+      "w1888occ2",
+      "w2733"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1888occ2"
+    },
+    {
+     "line": 154,
+     "aspect": "appearance",
+     "words": "ceiling lost in gloom",
+     "occ": [
+      "w4928occ2",
+      "w314occ3",
+      "w19occ27",
+      "w6989"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4928occ2"
+    },
+    {
+     "line": 154,
+     "aspect": "shape_size",
+     "words": "lake of liquid",
+     "occ": [
+      "w12945",
+      "w38occ62",
+      "w33"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w12945"
+    },
+    {
+     "line": 154,
+     "aspect": "water",
+     "words": "Resonance Pool",
+     "occ": [
+      "w6556occ2",
+      "w16038occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w6556occ2"
+    },
+    {
+     "line": 154,
+     "aspect": "appearance",
+     "words": "glowing with a serene, ethereal blue",
+     "occ": [
+      "w1837occ2",
+      "w88occ22",
+      "w27occ80",
+      "w4714",
+      "p26occ152",
+      "w191",
+      "w449occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1837occ2"
+    },
+    {
+     "line": 154,
+     "aspect": "structure",
+     "words": "fragile web of energy filaments",
+     "occ": [
+      "w4906",
+      "w2815",
+      "w38occ63",
+      "w375occ4",
+      "w10993"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w4906"
+    },
+    {
+     "line": 154,
+     "aspect": "light_atmosphere",
+     "words": "pulsed like captured lightning",
+     "occ": [
+      "w2167occ2",
+      "w32occ2",
+      "w2748",
+      "w6078"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2167occ2"
+    },
+    {
+     "line": 156,
+     "aspect": "light_atmosphere",
+     "words": "pools of swirling nebula",
+     "occ": [
+      "w232",
+      "w38occ69",
+      "w6856occ3",
+      "w4477"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w232"
+    },
+    {
+     "line": 298,
+     "aspect": "water",
+     "words": "Resonance Pool",
+     "occ": [
+      "w6556occ4",
+      "w16038occ10"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w6556occ4"
+    },
+    {
+     "line": 300,
+     "aspect": "structure",
+     "words": "The chamber",
+     "occ": [
+      "w10occ94",
+      "w2662occ5"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ94"
+    },
+    {
+     "line": 302,
+     "aspect": "water",
+     "words": "liquid light",
+     "occ": [
+      "w33occ6",
+      "w1136occ29"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w33occ6"
+    },
+    {
+     "line": 302,
+     "aspect": "shape_size",
+     "words": "vortex",
+     "occ": [
+      "w1942"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1942"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 152,
+     "aspect": "light_atmosphere",
+     "words": "gloom"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 693,
+    "generated_tokens": 160,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ43",
+   "surface": "The floor",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    154
+   ],
+   "context_lines": [
+    152,
+    154,
+    156
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 154,
+     "aspect": "appearance",
+     "words": "glowing with a serene, ethereal blue",
+     "occ": [
+      "w1837occ2",
+      "w88occ22",
+      "w27occ80",
+      "w4714",
+      "p26occ152",
+      "w191",
+      "w449occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1837occ2"
+    },
+    {
+     "line": 154,
+     "aspect": "shape_size",
+     "words": "a lake",
+     "occ": [
+      "w27occ79",
+      "w12945"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ79"
+    },
+    {
+     "line": 154,
+     "aspect": "material",
+     "words": "liquid",
+     "occ": [
+      "w33"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w33"
+    },
+    {
+     "line": 154,
+     "aspect": "terrain",
+     "words": "stabilized light",
+     "occ": [
+      "w1073",
+      "w1136occ22"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1073"
+    },
+    {
+     "line": 154,
+     "aspect": "water",
+     "words": "the Resonance Pool",
+     "occ": [
+      "w20occ120",
+      "w6556occ2",
+      "w16038occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ120"
+    },
+    {
+     "line": 154,
+     "aspect": "light_atmosphere",
+     "words": "glowing with a serene, ethereal blue",
+     "occ": [
+      "w1837occ2",
+      "w88occ22",
+      "w27occ80",
+      "w4714",
+      "p26occ152",
+      "w191",
+      "w449occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1837occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 566,
+    "generated_tokens": 72,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ120",
+   "surface": "the Resonance Pool",
+   "types": [
+    "structure",
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    154,
+    222,
+    298
+   ],
+   "context_lines": [
+    152,
+    154,
+    156,
+    220,
+    222,
+    224,
+    296,
+    298,
+    300
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 154,
+     "aspect": "appearance",
+     "words": "glowing with a serene, ethereal blue",
+     "occ": [
+      "w1837occ2",
+      "w88occ22",
+      "w27occ80",
+      "w4714",
+      "p26occ152",
+      "w191",
+      "w449occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1837occ2"
+    },
+    {
+     "line": 154,
+     "aspect": "shape_size",
+     "words": "a lake",
+     "occ": [
+      "w27occ79",
+      "w12945"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ79"
+    },
+    {
+     "line": 154,
+     "aspect": "material",
+     "words": "liquid",
+     "occ": [
+      "w33"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w33"
+    },
+    {
+     "line": 154,
+     "aspect": "structure",
+     "words": "a natural cathedral",
+     "occ": [
+      "w27occ78",
+      "w1888occ2",
+      "w2733"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ78"
+    },
+    {
+     "line": 154,
+     "aspect": "light_atmosphere",
+     "words": "its ceiling lost in gloom",
+     "occ": [
+      "w265occ12",
+      "w4928occ2",
+      "w314occ3",
+      "w19occ27",
+      "w6989"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w265occ12"
+    },
+    {
+     "line": 154,
+     "aspect": "spatial",
+     "words": "In its center",
+     "occ": [
+      "w379occ2",
+      "w265occ13",
+      "w2070occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w379occ2"
+    },
+    {
+     "line": 154,
+     "aspect": "structure",
+     "words": "a fragile web of energy filaments",
+     "occ": [
+      "w27occ81",
+      "w4906",
+      "w2815",
+      "w38occ63",
+      "w375occ4",
+      "w10993"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ81"
+    },
+    {
+     "line": 154,
+     "aspect": "light_atmosphere",
+     "words": "pulsed like captured lightning",
+     "occ": [
+      "w2167occ2",
+      "w32occ2",
+      "w2748",
+      "w6078"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2167occ2"
+    },
+    {
+     "line": 222,
+     "aspect": "spatial",
+     "words": "the edge of the Resonance Pool",
+     "occ": [
+      "w20occ180",
+      "w561occ2",
+      "w38occ83",
+      "w20occ181",
+      "w6556occ3",
+      "w16038occ5"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ180"
+    },
+    {
+     "line": 222,
+     "aspect": "appearance",
+     "words": "The liquid light",
+     "occ": [
+      "w10occ68",
+      "w33occ5",
+      "w1136occ27"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ68"
+    },
+    {
+     "line": 222,
+     "aspect": "material",
+     "words": "liquid",
+     "occ": [
+      "w33occ5"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w33occ5"
+    },
+    {
+     "line": 298,
+     "aspect": "appearance",
+     "words": "a stream of light",
+     "occ": [
+      "w27occ131",
+      "w4816",
+      "w38occ101",
+      "w1136occ28"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ131"
+    },
+    {
+     "line": 298,
+     "aspect": "spatial",
+     "words": "the heart of the Resonance Pool",
+     "occ": [
+      "w20occ221",
+      "w1922occ3",
+      "w38occ102",
+      "w20occ222",
+      "w6556occ4",
+      "w16038occ10"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ221"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 833,
+    "generated_tokens": 157,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ129",
+   "surface": "the Pool",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    164,
+    212,
+    226
+   ],
+   "context_lines": [
+    162,
+    164,
+    166,
+    210,
+    212,
+    214,
+    224,
+    226,
+    228
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 164,
+     "aspect": "spatial",
+     "words": "between the Pool and the tunnel mouth",
+     "occ": [
+      "w22occ3",
+      "w20occ129",
+      "w16038occ3",
+      "w24occ27",
+      "w20occ130",
+      "w2838occ2",
+      "w1406occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w22occ3"
+    },
+    {
+     "line": 212,
+     "aspect": "spatial",
+     "words": "toward the Pool",
+     "occ": [
+      "w174occ5",
+      "w20occ173",
+      "w16038occ4"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w174occ5"
+    },
+    {
+     "line": 226,
+     "aspect": "spatial",
+     "words": "In the Pool",
+     "occ": [
+      "w379occ3",
+      "w20occ183",
+      "w16038occ6"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w379occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 801,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ130",
+   "surface": "the tunnel mouth",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    164
+   ],
+   "context_lines": [
+    162,
+    164,
+    166
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 164,
+     "aspect": "structure",
+     "words": "the tunnel mouth",
+     "occ": [
+      "w20occ130",
+      "w2838occ2",
+      "w1406occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ130"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 164,
+     "aspect": "new place",
+     "words": "the Pool",
+     "occ": [
+      "w20occ129",
+      "w16038occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ129"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 525,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ143",
+   "surface": "the pool",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    176,
+    296
+   ],
+   "context_lines": [
+    174,
+    176,
+    178,
+    294,
+    296,
+    298
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 176,
+     "aspect": "appearance",
+     "words": "liquid light",
+     "occ": [
+      "w33occ3",
+      "w1136occ25"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w33occ3"
+    },
+    {
+     "line": 176,
+     "aspect": "spatial",
+     "words": "around Lentharis’s platform",
+     "occ": [
+      "w267occ5",
+      "w15318occ7",
+      "p4552occ38",
+      "w2842"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w267occ5"
+    },
+    {
+     "line": 296,
+     "aspect": "spatial",
+     "words": "by the pool",
+     "occ": [
+      "w618occ12",
+      "w20occ220",
+      "w562occ5"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w618occ12"
+    },
+    {
+     "line": 298,
+     "aspect": "appearance",
+     "words": "heart of the Resonance Pool",
+     "occ": [
+      "w1922occ3",
+      "w38occ102",
+      "w20occ222",
+      "w6556occ4",
+      "w16038occ10"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1922occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 728,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ114",
+   "surface": "The dragon armor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    352
+   ],
+   "context_lines": [
+    350,
+    352,
+    354
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 352,
+     "aspect": "shape_size",
+     "words": "plates shifting smoothly",
+     "occ": [
+      "w157occ2",
+      "w173occ3",
+      "w5310"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w157occ2"
+    },
+    {
+     "line": 352,
+     "aspect": "structure",
+     "words": "soundproof glass",
+     "occ": [
+      "w16102",
+      "w1227"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16102"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ167",
+   "surface": "the ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    204
+   ],
+   "context_lines": [
+    202,
+    204,
+    206
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 204,
+     "aspect": "terrain",
+     "words": "the ground",
+     "occ": [
+      "w20occ167",
+      "w196occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ167"
+    },
+    {
+     "line": 204,
+     "aspect": "appearance",
+     "words": "shadows he was trying to melt into",
+     "occ": [
+      "w2068",
+      "w161occ11",
+      "w69occ49",
+      "w1016occ2",
+      "w71occ56",
+      "w5151",
+      "w65occ19"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w2068"
+    },
+    {
+     "line": 204,
+     "aspect": "appearance",
+     "words": "corporeal darkness",
+     "occ": [
+      "w13929",
+      "w1694occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w13929"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 540,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ170",
+   "surface": "the building",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    206
+   ],
+   "context_lines": [
+    204,
+    206,
+    208
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 206,
+     "aspect": "structure",
+     "words": "the building",
+     "occ": [
+      "w20occ170",
+      "w899"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ170"
+    },
+    {
+     "line": 206,
+     "aspect": "light_atmosphere",
+     "words": "harmonic",
+     "occ": [
+      "w112occ4"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w112occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 529,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ176",
+   "surface": "the gates",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    214,
+    268
+   ],
+   "context_lines": [
+    212,
+    214,
+    215,
+    266,
+    268,
+    270
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 268,
+     "aspect": "light_atmosphere",
+     "words": "a furious roar in his head",
+     "occ": [
+      "w27occ122",
+      "w11946",
+      "w4626occ2",
+      "w19occ60",
+      "w136occ59",
+      "w1224occ7"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ122"
+    },
+    {
+     "line": 268,
+     "aspect": "structure",
+     "words": "pounding at the gates",
+     "occ": [
+      "w1881",
+      "w220occ15",
+      "w20occ203",
+      "w8396occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1881"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 214,
+     "aspect": "new place",
+     "words": "The enemy",
+     "occ": [
+      "w10occ66",
+      "w4113"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ66"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 559,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ187",
+   "surface": "the pool’s edge",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    236
+   ],
+   "context_lines": [
+    234,
+    236,
+    238
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 236,
+     "aspect": "spatial",
+     "words": "nearest the pool’s edge",
+     "occ": [
+      "w1398",
+      "w20occ187",
+      "w562occ4",
+      "p4552occ53",
+      "w561occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1398"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 506,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ202",
+   "surface": "the glowing shore",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    266
+   ],
+   "context_lines": [
+    264,
+    266,
+    268
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 266,
+     "aspect": "appearance",
+     "words": "glowing shore",
+     "occ": [
+      "w1837occ4",
+      "w1300"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1837occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 465,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ99",
+   "surface": "The Pool",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    306
+   ],
+   "context_lines": [
+    304,
+    306,
+    308
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 306,
+     "aspect": "appearance",
+     "words": "The Pool went dark, inert.",
+     "occ": [
+      "w10occ99",
+      "w16038occ11",
+      "w540",
+      "w1698occ4",
+      "p26occ285",
+      "w4778",
+      "p7occ309"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w10occ99"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 443,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ235",
+   "surface": "the dark pool",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    322
+   ],
+   "context_lines": [
+    320,
+    322,
+    324
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 322,
+     "aspect": "appearance",
+     "words": "dark pool",
+     "occ": [
+      "w1698occ5",
+      "w562occ6"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1698occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ103",
+   "surface": "The spire",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    326
+   ],
+   "context_lines": [
+    324,
+    326,
+    328
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 326,
+     "aspect": "new place",
+     "words": "Umbrageous",
+     "occ": [
+      "w15267occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w15267occ3"
+    },
+    {
+     "line": 326,
+     "aspect": "new place",
+     "words": "the network",
+     "occ": [
+      "w20occ236",
+      "w2800occ17"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ236"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 497,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w27occ140",
+   "surface": "a door",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    326
+   ],
+   "context_lines": [
+    324,
+    326,
+    328
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 326,
+     "aspect": "structure",
+     "words": "It is a door they can try to open again",
+     "occ": [
+      "w291occ38",
+      "w237occ38",
+      "w27occ140",
+      "w6984",
+      "w139occ22",
+      "w641occ8",
+      "w1782occ2",
+      "w71occ77",
+      "w4455occ2",
+      "w239occ5"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w291occ38"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 496,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w233occ21",
+   "surface": "A harmonic isolation barrier",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    332
+   ],
+   "context_lines": [
+    330,
+    332,
+    334
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 332,
+     "aspect": "structure",
+     "words": "A harmonic isolation barrier",
+     "occ": [
+      "w233occ21",
+      "w112occ5",
+      "w4161",
+      "w1240"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w233occ21"
+    },
+    {
+     "line": 332,
+     "aspect": "structure",
+     "words": "a prison of specific frequencies",
+     "occ": [
+      "w27occ141",
+      "w3307",
+      "w38occ109",
+      "w1206",
+      "w113"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w27occ141"
+    },
+    {
+     "line": 332,
+     "aspect": "light_atmosphere",
+     "words": "made of remembered light",
+     "occ": [
+      "w393occ6",
+      "w38occ108",
+      "w512occ3",
+      "w1136occ32"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w393occ6"
+    },
+    {
+     "line": 332,
+     "aspect": "spatial",
+     "words": "around its core processes",
+     "occ": [
+      "w267occ8",
+      "w265occ20",
+      "w104",
+      "w5251"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w267occ8"
+    },
+    {
+     "line": 334,
+     "aspect": "spatial",
+     "words": "to solitude",
+     "occ": [
+      "w71occ81",
+      "w6172"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w71occ81"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 332,
+     "aspect": "new place",
+     "words": "Solantri",
+     "occ": [
+      "w16002occ10"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w16002occ10"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 477,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ243",
+   "surface": "the harmonic cage",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    342
+   ],
+   "context_lines": [
+    340,
+    342,
+    344
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 342,
+     "aspect": "shape_size",
+     "words": "solidified around its core",
+     "occ": [
+      "w1210occ2",
+      "w267occ9",
+      "w265occ22",
+      "w104occ2"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1210occ2"
+    },
+    {
+     "line": 342,
+     "aspect": "light_atmosphere",
+     "words": "layers of resonant light",
+     "occ": [
+      "w1029occ2",
+      "w38occ114",
+      "w1409",
+      "w1136occ33"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w1029occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 508,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ247",
+   "surface": "the mines",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    348
+   ],
+   "context_lines": [
+    346,
+    348,
+    350
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 348,
+     "aspect": "new place",
+     "words": "the mines",
+     "occ": [
+      "w20occ247",
+      "w6830"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ247"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 481,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ253",
+   "surface": "the Shattered Mind",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    360
+   ],
+   "context_lines": [
+    358,
+    360,
+    362
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 362,
+     "aspect": "structure",
+     "words": "the orphaned spire",
+     "occ": [
+      "w20occ257",
+      "w16099occ2",
+      "w4655occ4"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ257"
+    },
+    {
+     "line": 362,
+     "aspect": "light_atmosphere",
+     "words": "the darkness",
+     "occ": [
+      "w20occ256",
+      "w1694occ3"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ256"
+    },
+    {
+     "line": 362,
+     "aspect": "light_atmosphere",
+     "words": "the silence in his head",
+     "occ": [
+      "w20occ258",
+      "w665occ2",
+      "w19occ78",
+      "w136occ90",
+      "w1224occ11"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ258"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 360,
+     "aspect": "new place",
+     "words": "the Ghost Spire",
+     "occ": [
+      "w20occ254",
+      "w11719occ2",
+      "w11128occ12"
+     ],
+     "ref": "bureaucratic_debt/the_twilight_city#w20occ254"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 497,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ263",
+   "surface": "the twilight city",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    368
+   ],
+   "context_lines": [
+    366,
+    368
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 416,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w27occ10",
+   "surface": "a mist",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w11693",
+   "surface": "damp stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ127",
+   "surface": "the air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w1257",
+   "surface": "concentric rings of stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w16001occ3",
+   "surface": "pearlescent walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w202",
+   "surface": "raw, black stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w6114",
+   "surface": "Crystalline formations",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w27occ43",
+   "surface": "a large, central crystal",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w27occ44",
+   "surface": "a star",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w1176",
+   "surface": "lines of flowing script",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ64",
+   "surface": "the crystal’s base",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w1837",
+   "surface": "glowing barriers of light",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w1694",
+   "surface": "darkness",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ36",
+   "surface": "The Proto-Draco river",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ126",
+   "surface": "the stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ219",
+   "surface": "the keening, half-made creatures",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ226",
+   "surface": "the maelstrom of light",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ232",
+   "surface": "the cold stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w10occ105",
+   "surface": "The architecture",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w136occ80",
+   "surface": "his nacreous skin",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_twilight_city#w20occ256",
+   "surface": "the darkness",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Umbrageous",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w15267occ3",
+    "bureaucratic_debt/the_twilight_city#w10occ103"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w15267occ3",
+    "bureaucratic_debt/the_twilight_city#w15267occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Spire",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w10occ57"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w10occ57"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Sundered Spine",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ21",
+    "bureaucratic_debt/the_twilight_city#w10occ9"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ19",
+    "bureaucratic_debt/the_twilight_city#w20occ19"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the city’s main gate",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ25"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ25"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the city",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ81"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ81"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the western approach",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ47"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ47"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the archives of our failures",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ60"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ60"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Spire network",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w10occ21"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w10occ21"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "All spires in the sector",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w10occ21"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w1071"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the sector",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ63"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ63"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Old Observatory",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ96",
+    "bureaucratic_debt/the_twilight_city#w20occ97"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ96",
+    "bureaucratic_debt/the_twilight_city#w20occ96"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Lentharis",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ100"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w15318occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Old Observatory catacombs",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ110"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ109"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the mountain’s belly",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ110"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ110"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Pool",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ130"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ129"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The enemy",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ176"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w10occ66"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the network",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w10occ103"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ236"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Solantri",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w233occ21"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w16002occ10"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the mines",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ247"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ247"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Ghost Spire",
+   "seen_in": [
+    "bureaucratic_debt/the_twilight_city#w20occ253"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_twilight_city#w20occ254"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 64,
+  "skipped": 21,
+  "described": 54,
+  "no description": 10,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 234,
+  "unverified": 7,
+  "unauthorized": 2,
+  "unparsed_lines": 0,
+  "new_candidates": 6,
+  "model_seconds": 78.5
+ },
+ "seconds_total": 78.7,
+ "chapter_number": "053",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "428248e838f4"
+ },
+ "source": {
+  "path": "book_09_bureaucratic_debt/053_the_twilight_city.md",
+  "sha256": "7f84b007967dc8dce0ba365789b76833a682ec094b4a37bfe2c447c921e005f0"
+ },
+ "discovery": {
+  "file": "053 locations.json",
+  "sha256": "428248e838f47ccdb36a639e5b7f3f8f783cfda4925f4413422ec1793601bffe",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

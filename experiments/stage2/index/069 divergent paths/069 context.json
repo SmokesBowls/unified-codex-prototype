@@ -1,0 +1,5440 @@
+{
+ "chapter": "forged_identity/divergent_paths",
+ "chapter_number": "069",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "f5459311e90c",
+  "descriptions_sha": "59acc5a555c1"
+ },
+ "source": {
+  "path": "book_12_forged_identity/069_divergent_paths.md",
+  "sha256": "b958358a747f77c0475b3e4ee8963dc5bdd583d279f11975484b6b744e156fa4"
+ },
+ "subjects": [
+  {
+   "key": "grotto of shattered blood",
+   "variants": [
+    {
+     "surface": "the Grotto of Shattered Blood",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/divergent_paths#w20occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w4968",
+     "occs": [
+      "w4968",
+      "w38occ3",
+      "w10922",
+      "w7258"
+     ],
+     "line": 8,
+     "text": "Grotto of Shattered Blood",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Grotto of Shattered Blood",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "ancient geometric channels carved into the bedrock beneath Sundrift",
+     "ref": "forged_identity/divergent_paths#w821",
+     "place": "the Grotto of Shattered Blood",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "the depths of the Grotto of Shattered Blood",
+     "occ": [
+      "w20",
+      "w1088",
+      "w38occ2",
+      "w20occ2",
+      "w4968",
+      "w38occ3",
+      "w10922",
+      "w7258"
+     ],
+     "ref": "forged_identity/divergent_paths#w20",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 814,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n8 | surroundings | the depths of the Grotto of Shattered Blood"
+  },
+  {
+   "key": "living bridge",
+   "variants": [
+    {
+     "surface": "a living bridge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w27"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w470",
+     "occs": [
+      "w470",
+      "w283"
+     ],
+     "line": 8,
+     "text": "living bridge",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a living bridge",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "living bridge",
+     "ref": "forged_identity/divergent_paths#w470",
+     "place": "a living bridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "spanned not just physical distance but the fundamental boundaries that normally separated individual awareness from collective understanding",
+     "ref": "forged_identity/divergent_paths#w2816",
+     "place": "a living bridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "ancient geometric channels carved into the bedrock beneath Sundrift",
+     "ref": "forged_identity/divergent_paths#w821",
+     "place": "a living bridge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 839,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | yes\nf2 | yes\nf3 | no"
+  },
+  {
+   "key": "bedrock beneath sundrift",
+   "variants": [
+    {
+     "surface": "the bedrock beneath Sundrift",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/divergent_paths#w20occ10"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w350",
+     "occs": [
+      "w350",
+      "w341",
+      "w11361"
+     ],
+     "line": 10,
+     "text": "bedrock beneath Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the bedrock beneath Sundrift",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "bedrock beneath Sundrift",
+     "ref": "forged_identity/divergent_paths#w350",
+     "place": "the bedrock beneath Sundrift",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "ancient geometric channels carved into the bedrock beneath Sundrift",
+     "ref": "forged_identity/divergent_paths#w821",
+     "place": "the bedrock beneath Sundrift",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "ancient geometric channels carved into the bedrock beneath Sundrift",
+     "occ": [
+      "w821",
+      "w1175",
+      "w138",
+      "w443",
+      "w65occ2",
+      "w20occ10",
+      "w350",
+      "w341",
+      "w11361"
+     ],
+     "ref": "forged_identity/divergent_paths#w821",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 711,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n10 | surroundings | ancient geometric channels carved into the bedrock beneath Sundrift"
+  },
+  {
+   "key": "sundrift",
+   "variants": [
+    {
+     "surface": "Sundrift",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/divergent_paths#w11361"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w11361",
+     "occs": [
+      "w11361"
+     ],
+     "line": 10,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w11361occ2",
+     "occs": [
+      "w11361occ2"
+     ],
+     "line": 28,
+     "text": "Sundrift",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w11361occ3",
+     "occs": [
+      "w11361occ3"
+     ],
+     "line": 52,
+     "text": "Sundrift",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sundrift",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    28,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "bedrock beneath Sundrift",
+     "ref": "forged_identity/divergent_paths#w350",
+     "place": "Sundrift",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "ancient geometric channels carved into the bedrock beneath Sundrift",
+     "ref": "forged_identity/divergent_paths#w821",
+     "place": "Sundrift",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "sanctuary",
+     "ref": "forged_identity/divergent_paths#w4884",
+     "place": "Sundrift",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "ancient geometric channels carved into the bedrock beneath Sundrift",
+     "occ": [
+      "w821",
+      "w1175",
+      "w138",
+      "w443",
+      "w65occ2",
+      "w20occ10",
+      "w350",
+      "w341",
+      "w11361"
+     ],
+     "ref": "forged_identity/divergent_paths#w821",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "crystalline structure and mysterious emanations of power",
+     "occ": [
+      "w36",
+      "w1594",
+      "w24occ16",
+      "w11364",
+      "w17658",
+      "w38occ34",
+      "w2566occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w36",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "appearance",
+     "words": "crystalline structure",
+     "occ": [
+      "w36occ3",
+      "w1594occ4"
+     ],
+     "ref": "forged_identity/divergent_paths#w36occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 1009,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | yes\n10 | surroundings | ancient geometric channels carved into the bedrock beneath Sundrift\n28 | appearance | crystalline structure and mysterious emanations of power\n52 | appearance | crystalline structure"
+  },
+  {
+   "key": "continent",
+   "variants": [
+    {
+     "surface": "the continent",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w20occ15"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w3498",
+     "occs": [
+      "w3498"
+     ],
+     "line": 14,
+     "text": "continent",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w3498occ2",
+     "occs": [
+      "w3498occ2"
+     ],
+     "line": 16,
+     "text": "continent",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w3498occ3",
+     "occs": [
+      "w3498occ3"
+     ],
+     "line": 18,
+     "text": "continent",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w3498occ4",
+     "occs": [
+      "w3498occ4"
+     ],
+     "line": 60,
+     "text": "continent",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w3498occ5",
+     "occs": [
+      "w3498occ5"
+     ],
+     "line": 74,
+     "text": "continent",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w3498occ6",
+     "occs": [
+      "w3498occ6"
+     ],
+     "line": 82,
+     "text": "continent",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w3498occ7",
+     "occs": [
+      "w3498occ7"
+     ],
+     "line": 90,
+     "text": "continent",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     90,
+     90
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the continent",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    16,
+    18,
+    60,
+    74,
+    82,
+    90
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "streams of possibility",
+     "ref": "forged_identity/divergent_paths#w528",
+     "place": "the continent",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "across the continent",
+     "ref": "forged_identity/divergent_paths#w84",
+     "place": "the continent",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "ancient installations scattered across the continent",
+     "ref": "forged_identity/divergent_paths#w821occ2",
+     "place": "the continent",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "across the continent",
+     "ref": "forged_identity/divergent_paths#w84occ3",
+     "place": "the continent",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "across the continent",
+     "ref": "forged_identity/divergent_paths#w84occ9",
+     "place": "the continent",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "streams of possibility that flowed across the continent like invisible rivers carrying information and potential between distant locations",
+     "occ": [
+      "w528",
+      "w38occ15",
+      "w2419",
+      "w60occ14",
+      "w31occ2",
+      "w84",
+      "w20occ15",
+      "w3498",
+      "w32occ2",
+      "w2263",
+      "w442",
+      "w163",
+      "w1799",
+      "w24occ3",
+      "w40",
+      "w22occ3",
+      "w1707",
+      "w2770"
+     ],
+     "ref": "forged_identity/divergent_paths#w528",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "ancient installations scattered across the continent",
+     "occ": [
+      "w821occ2",
+      "w8265",
+      "w783",
+      "w84occ2",
+      "w20occ19",
+      "w3498occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w821occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "Like dominoes falling across the continent",
+     "occ": [
+      "w639",
+      "w18184",
+      "w1134",
+      "w84occ3",
+      "w20occ23",
+      "w3498occ3"
+     ],
+     "ref": "forged_identity/divergent_paths#w639",
+     "in_pass2": true
+    },
+    {
+     "line": 60,
+     "kind": "surroundings",
+     "words": "eight other installations awakening across the continent",
+     "occ": [
+      "w2110",
+      "w199occ7",
+      "w8265occ3",
+      "w6039occ3",
+      "w84occ9",
+      "w20occ85",
+      "w3498occ4"
+     ],
+     "ref": "forged_identity/divergent_paths#w2110",
+     "in_pass2": true
+    },
+    {
+     "line": 74,
+     "kind": "surroundings",
+     "words": "other installations across the continent",
+     "occ": [
+      "w199occ8",
+      "w8265occ6",
+      "w84occ14",
+      "w20occ112",
+      "w3498occ5"
+     ],
+     "ref": "forged_identity/divergent_paths#w199occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 82,
+     "kind": "surroundings",
+     "words": "awakening activities across the continent",
+     "occ": [
+      "w6039occ4",
+      "w2451occ4",
+      "w84occ16",
+      "w20occ133",
+      "w3498occ6"
+     ],
+     "ref": "forged_identity/divergent_paths#w6039occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 90,
+     "kind": "surroundings",
+     "words": "individuals scattered across the continent",
+     "occ": [
+      "w1785occ4",
+      "w783occ2",
+      "w84occ18",
+      "w20occ137",
+      "w3498occ7"
+     ],
+     "ref": "forged_identity/divergent_paths#w1785occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.0,
+    "truncated": false,
+    "prompt_tokens": 1540,
+    "generated_tokens": 156,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n14 | surroundings | streams of possibility that flowed across the continent like invisible rivers carrying information and potential between distant locations\n16 | surroundings | ancient installations scattered across the continent\n18 | surroundings | Like dominoes falling across the continent\n60 | surroundings | eight other installations awakening across the continent\n74 | surroundings | other installations across the continent\n82 | surroundings | awakening activities across the continent\n90 | surroundings | individuals scattered across the continent"
+  },
+  {
+   "key": "locations",
+   "variants": [
+    {
+     "surface": "locations",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w2770occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w2770",
+     "occs": [
+      "w2770"
+     ],
+     "line": 14,
+     "text": "locations",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w2770occ2",
+     "occs": [
+      "w2770occ2"
+     ],
+     "line": 86,
+     "text": "locations",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w2770occ3",
+     "occs": [
+      "w2770occ3"
+     ],
+     "line": 86,
+     "text": "locations",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w2770occ4",
+     "occs": [
+      "w2770occ4"
+     ],
+     "line": 98,
+     "text": "locations",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w2770occ5",
+     "occs": [
+      "w2770occ5"
+     ],
+     "line": 100,
+     "text": "locations",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w2770occ6",
+     "occs": [
+      "w2770occ6"
+     ],
+     "line": 114,
+     "text": "locations",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w2770occ7",
+     "occs": [
+      "w2770occ7"
+     ],
+     "line": 146,
+     "text": "locations",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     146,
+     146
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "locations",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    86,
+    98,
+    100,
+    114,
+    146
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 98,
+     "words": "geometric water channels",
+     "ref": "forged_identity/divergent_paths#w1175occ2",
+     "place": "locations",
+     "verdict": "no"
+    },
+    {
+     "line": 98,
+     "words": "hundreds of miles from his physical position",
+     "ref": "forged_identity/divergent_paths#w713",
+     "place": "locations",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "invisible rivers carrying information and potential between distant locations",
+     "occ": [
+      "w2263",
+      "w442",
+      "w163",
+      "w1799",
+      "w24occ3",
+      "w40",
+      "w22occ3",
+      "w1707",
+      "w2770"
+     ],
+     "ref": "forged_identity/divergent_paths#w2263",
+     "in_pass2": false
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "territories that might be described as exile rather than simple distant geographic locations",
+     "occ": [
+      "w2438",
+      "w60occ137",
+      "w242",
+      "w368occ8",
+      "w4992",
+      "w52occ20",
+      "w17346",
+      "w252occ6",
+      "w253occ7",
+      "w985occ7",
+      "w1707occ3",
+      "w18200",
+      "w2770occ3"
+     ],
+     "ref": "forged_identity/divergent_paths#w2438",
+     "in_pass2": false
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "locations that existed beyond normal three-dimensional space",
+     "occ": [
+      "w2770occ2",
+      "w60occ136",
+      "w18occ5",
+      "w378occ9",
+      "w5638occ16",
+      "w696occ3",
+      "p189occ6",
+      "w95occ3",
+      "w190occ4"
+     ],
+     "ref": "forged_identity/divergent_paths#w2770occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 98,
+     "kind": "surroundings",
+     "words": "locations hundreds of miles from his physical position",
+     "occ": [
+      "w2770occ4",
+      "w713",
+      "w38occ117",
+      "w9385",
+      "w63occ13",
+      "w136occ66",
+      "w192occ5",
+      "w274"
+     ],
+     "ref": "forged_identity/divergent_paths#w2770occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 100,
+     "kind": "surroundings",
+     "words": "multiple locations",
+     "occ": [
+      "w1860occ4",
+      "w2770occ5"
+     ],
+     "ref": "forged_identity/divergent_paths#w1860occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 114,
+     "kind": "surroundings",
+     "words": "distance that separated their physical locations",
+     "occ": [
+      "w1516occ5",
+      "w60occ174",
+      "w851occ2",
+      "w48occ41",
+      "w192occ7",
+      "w2770occ6"
+     ],
+     "ref": "forged_identity/divergent_paths#w1516occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 146,
+     "kind": "surroundings",
+     "words": "scattered across dangerous territories",
+     "occ": [
+      "w783occ4",
+      "w84occ28",
+      "w910",
+      "w2438occ3"
+     ],
+     "ref": "forged_identity/divergent_paths#w783occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 1376,
+    "generated_tokens": 140,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | no\nf2 | no\n14 | surroundings | invisible rivers carrying information and potential between distant locations\n86 | surroundings | territories that might be described as exile rather than simple distant geographic locations\n86 | surroundings | locations that existed beyond normal three-dimensional space\n98 | surroundings | locations hundreds of miles from his physical position\n100 | surroundings | multiple locations\n114 | surroundings | distance that separated their physical locations\n146 | surroundings | scattered across dangerous territories"
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/divergent_paths#w116occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 14,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 68,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 106,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     106,
+     106
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    68,
+    106
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 918,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative"
+  },
+  {
+   "key": "ancient installations",
+   "variants": [
+    {
+     "surface": "the ancient installations",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w20occ18"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w821occ2",
+     "occs": [
+      "w821occ2",
+      "w8265"
+     ],
+     "line": 16,
+     "text": "ancient installations",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ancient installations",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "scattered across the continent",
+     "ref": "forged_identity/divergent_paths#w783",
+     "place": "the ancient installations",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "ancient installations",
+     "ref": "forged_identity/divergent_paths#w821occ2",
+     "place": "the ancient installations",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "scattered across the continent",
+     "occ": [
+      "w783",
+      "w84occ2",
+      "w20occ19",
+      "w3498occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w783",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 699,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n16 | surroundings | scattered across the continent"
+  },
+  {
+   "key": "three-dimensional space",
+   "variants": [
+    {
+     "surface": "three-dimensional space",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w696occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w696",
+     "occs": [
+      "w696",
+      "p189occ2",
+      "w95",
+      "w190"
+     ],
+     "line": 24,
+     "text": "three-dimensional space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w696occ2",
+     "occs": [
+      "w696occ2",
+      "p189occ3",
+      "w95occ2",
+      "w190occ2"
+     ],
+     "line": 36,
+     "text": "three-dimensional space",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w696occ3",
+     "occs": [
+      "w696occ3",
+      "p189occ6",
+      "w95occ3",
+      "w190occ4"
+     ],
+     "line": 86,
+     "text": "three-dimensional space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w696occ4",
+     "occs": [
+      "w696occ4",
+      "p189occ10",
+      "w95occ5",
+      "w190occ6"
+     ],
+     "line": 126,
+     "text": "three-dimensional space",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "three-dimensional space",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    36,
+    86,
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 1041,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place"
+  },
+  {
+   "key": "dimensional space",
+   "variants": [
+    {
+     "surface": "dimensional space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w95occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w95",
+     "occs": [
+      "w95",
+      "w190"
+     ],
+     "line": 24,
+     "text": "dimensional space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w95occ2",
+     "occs": [
+      "w95occ2",
+      "w190occ2"
+     ],
+     "line": 36,
+     "text": "dimensional space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w95occ3",
+     "occs": [
+      "w95occ3",
+      "w190occ4"
+     ],
+     "line": 86,
+     "text": "dimensional space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w95occ4",
+     "occs": [
+      "w95occ4",
+      "w190occ5"
+     ],
+     "line": 124,
+     "text": "dimensional space",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w95occ5",
+     "occs": [
+      "w95occ5",
+      "w190occ6"
+     ],
+     "line": 126,
+     "text": "dimensional space",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "dimensional space",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    36,
+    86,
+    124,
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 124,
+     "words": "disturbance in the network",
+     "ref": "forged_identity/divergent_paths#w1503",
+     "place": "dimensional space",
+     "verdict": "no"
+    },
+    {
+     "line": 124,
+     "words": "shock wave that rippled through dimensional space",
+     "ref": "forged_identity/divergent_paths#w482",
+     "place": "dimensional space",
+     "verdict": "yes"
+    },
+    {
+     "line": 126,
+     "words": "beyond normal three-dimensional space",
+     "ref": "forged_identity/divergent_paths#w378occ12",
+     "place": "dimensional space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "streams of possibility that flowed between moments and across distances that existed beyond normal three-dimensional space",
+     "occ": [
+      "w528occ2",
+      "w38occ31",
+      "w2419occ2",
+      "w60occ35",
+      "w31occ4",
+      "w22occ6",
+      "w1488",
+      "w24occ11",
+      "w84occ5",
+      "w1965occ3",
+      "w60occ36",
+      "w18",
+      "w378occ4",
+      "w5638occ5",
+      "w696",
+      "p189occ2",
+      "w95",
+      "w190"
+     ],
+     "ref": "forged_identity/divergent_paths#w528occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 36,
+     "kind": "surroundings",
+     "words": "Somewhere beyond the normal boundaries of three-dimensional space",
+     "occ": [
+      "w1832",
+      "w378occ6",
+      "w20occ47",
+      "w5638occ8",
+      "w432occ4",
+      "w38occ45",
+      "w696occ2",
+      "p189occ3",
+      "w95occ2",
+      "w190occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w1832",
+     "in_pass2": false
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "locations that existed beyond normal three-dimensional space, territories that might be described as exile",
+     "occ": [
+      "w2770occ2",
+      "w60occ136",
+      "w18occ5",
+      "w378occ9",
+      "w5638occ16",
+      "w696occ3",
+      "p189occ6",
+      "w95occ3",
+      "w190occ4",
+      "p26occ65",
+      "w2438",
+      "w60occ137",
+      "w242",
+      "w368occ8",
+      "w4992",
+      "w52occ20",
+      "w17346"
+     ],
+     "ref": "forged_identity/divergent_paths#w2770occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 124,
+     "kind": "function",
+     "words": "dimensional space",
+     "occ": [
+      "w95occ4",
+      "w190occ5"
+     ],
+     "ref": "forged_identity/divergent_paths#w95occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 126,
+     "kind": "surroundings",
+     "words": "territories that existed beyond normal three-dimensional space",
+     "occ": [
+      "w2438occ2",
+      "w60occ188",
+      "w18occ7",
+      "w378occ12",
+      "w5638occ17",
+      "w696occ4",
+      "p189occ10",
+      "w95occ5",
+      "w190occ6"
+     ],
+     "ref": "forged_identity/divergent_paths#w2438occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 1197,
+    "generated_tokens": 125,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | yes\nf3 | no\n24 | surroundings | streams of possibility that flowed between moments and across distances that existed beyond normal three-dimensional space\n36 | surroundings | Somewhere beyond the normal boundaries of three-dimensional space\n86 | surroundings | locations that existed beyond normal three-dimensional space, territories that might be described as exile\n124 | function | dimensional space\n126 | surroundings | territories that existed beyond normal three-dimensional space"
+  },
+  {
+   "key": "grotto",
+   "variants": [
+    {
+     "surface": "the Grotto",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/divergent_paths#w20occ31"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w4968",
+     "occs": [
+      "w4968"
+     ],
+     "line": 8,
+     "text": "Grotto",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w4968occ2",
+     "occs": [
+      "w4968occ2"
+     ],
+     "line": 26,
+     "text": "Grotto",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     26,
+     26
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Grotto",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    26
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "the depths of the Grotto of Shattered Blood",
+     "occ": [
+      "w20",
+      "w1088",
+      "w38occ2",
+      "w20occ2",
+      "w4968",
+      "w38occ3",
+      "w10922",
+      "w7258"
+     ],
+     "ref": "forged_identity/divergent_paths#w20",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "the depths of the Grotto",
+     "occ": [
+      "w20occ30",
+      "w1088occ3",
+      "w38occ32",
+      "w20occ31",
+      "w4968occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w20occ30",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 838,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\n8 | surroundings | the depths of the Grotto of Shattered Blood\n26 | surroundings | the depths of the Grotto"
+  },
+  {
+   "key": "star needle",
+   "variants": [
+    {
+     "surface": "Star Needle",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/divergent_paths#w6579"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w6579",
+     "occs": [
+      "w6579",
+      "w3448"
+     ],
+     "line": 28,
+     "text": "Star Needle",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ2",
+     "occs": [
+      "w6579occ2",
+      "w3448occ2"
+     ],
+     "line": 30,
+     "text": "Star Needle",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ3",
+     "occs": [
+      "w6579occ3",
+      "w3448occ3"
+     ],
+     "line": 32,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ4",
+     "occs": [
+      "w6579occ4",
+      "w3448occ4"
+     ],
+     "line": 52,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ5",
+     "occs": [
+      "w6579occ5",
+      "w3448occ5"
+     ],
+     "line": 54,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ6",
+     "occs": [
+      "w6579occ6",
+      "w3448occ8"
+     ],
+     "line": 60,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ7",
+     "occs": [
+      "w6579occ7",
+      "w3448occ13"
+     ],
+     "line": 68,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ8",
+     "occs": [
+      "w6579occ8",
+      "w3448occ21"
+     ],
+     "line": 88,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ9",
+     "occs": [
+      "w6579occ9",
+      "w3448occ25"
+     ],
+     "line": 124,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ10",
+     "occs": [
+      "w6579occ10",
+      "w3448occ26"
+     ],
+     "line": 128,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ11",
+     "occs": [
+      "w6579occ11",
+      "w3448occ28"
+     ],
+     "line": 140,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ12",
+     "occs": [
+      "w6579occ12",
+      "w3448occ32"
+     ],
+     "line": 152,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w6579occ13",
+     "occs": [
+      "w6579occ13",
+      "w3448occ33"
+     ],
+     "line": 154,
+     "text": "Star Needle",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Star Needle",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    30,
+    32,
+    52,
+    54,
+    60,
+    68,
+    88,
+    124,
+    128,
+    140,
+    152,
+    154
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "crystalline structure",
+     "ref": "forged_identity/divergent_paths#w36",
+     "place": "Star Needle",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "dominated the landscape",
+     "ref": "forged_identity/divergent_paths#w2585",
+     "place": "Star Needle",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "mysterious emanations of power",
+     "ref": "forged_identity/divergent_paths#w11364",
+     "place": "Star Needle",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "crystalline structure",
+     "ref": "forged_identity/divergent_paths#w36occ2",
+     "place": "Star Needle",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "crystalline structure",
+     "occ": [
+      "w36",
+      "w1594"
+     ],
+     "ref": "forged_identity/divergent_paths#w36",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "dominated the landscape of Sundrift Valley",
+     "occ": [
+      "w2585",
+      "w20occ35",
+      "w782",
+      "w38occ33",
+      "w11361occ2",
+      "w4151"
+     ],
+     "ref": "forged_identity/divergent_paths#w2585",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "function",
+     "words": "mysterious emanations of power",
+     "occ": [
+      "w11364",
+      "w17658",
+      "w38occ34",
+      "w2566occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w11364",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "crystalline structure",
+     "occ": [
+      "w36occ2",
+      "w1594occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w36occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 32,
+     "kind": "function",
+     "words": "communicating with him through frequencies",
+     "occ": [
+      "w2208",
+      "w88occ8",
+      "w3149occ2",
+      "w35occ6",
+      "w113occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w2208",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "appearance",
+     "words": "crystalline structure",
+     "occ": [
+      "w36occ3",
+      "w1594occ4"
+     ],
+     "ref": "forged_identity/divergent_paths#w36occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 54,
+     "kind": "function",
+     "words": "communicate with him through direct interface",
+     "occ": [
+      "w2817",
+      "w88occ15",
+      "w3149occ3",
+      "w35occ12",
+      "w647occ2",
+      "w3206occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w2817",
+     "in_pass2": false
+    },
+    {
+     "line": 60,
+     "kind": "appearance",
+     "words": "base of the Star Needle",
+     "occ": [
+      "w2480",
+      "w38occ71",
+      "w20occ81",
+      "w6579occ6",
+      "w3448occ8"
+     ],
+     "ref": "forged_identity/divergent_paths#w2480",
+     "in_pass2": false
+    },
+    {
+     "line": 68,
+     "kind": "function",
+     "words": "component of planetary defense networks",
+     "occ": [
+      "w5934occ2",
+      "w38occ84",
+      "w103occ2",
+      "w2083occ2",
+      "w37occ8"
+     ],
+     "ref": "forged_identity/divergent_paths#w5934occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 88,
+     "kind": "function",
+     "words": "confirmation carried harmonics",
+     "occ": [
+      "w1601",
+      "w331occ8",
+      "w998occ3"
+     ],
+     "ref": "forged_identity/divergent_paths#w1601",
+     "in_pass2": false
+    },
+    {
+     "line": 124,
+     "kind": "surroundings",
+     "words": "disturbance in the network",
+     "occ": [
+      "w1503",
+      "w19occ28",
+      "w20occ181",
+      "w2800occ13"
+     ],
+     "ref": "forged_identity/divergent_paths#w1503",
+     "in_pass2": false
+    },
+    {
+     "line": 128,
+     "kind": "function",
+     "words": "response carried something that felt almost like excitement",
+     "occ": [
+      "w581occ6",
+      "w331occ12",
+      "w128occ10",
+      "w60occ192",
+      "w1077occ5",
+      "w1080",
+      "w32occ4",
+      "w690"
+     ],
+     "ref": "forged_identity/divergent_paths#w581occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 140,
+     "kind": "function",
+     "words": "continued Tran's education in network coordination",
+     "occ": [
+      "w659occ6",
+      "w5453occ24",
+      "p117occ35",
+      "w5982occ3",
+      "w19occ31",
+      "w2800occ17",
+      "w1551occ25"
+     ],
+     "ref": "forged_identity/divergent_paths#w659occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "function",
+     "words": "preliminary education with the Star Needle",
+     "occ": [
+      "w6708occ4",
+      "w5982occ4",
+      "w88occ53",
+      "w20occ215",
+      "w6579occ12",
+      "w3448occ32"
+     ],
+     "ref": "forged_identity/divergent_paths#w6708occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 154,
+     "kind": "function",
+     "words": "final communication before he departed",
+     "occ": [
+      "w1046",
+      "w996occ16",
+      "w326occ6",
+      "w161occ51",
+      "w4243"
+     ],
+     "ref": "forged_identity/divergent_paths#w1046",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.5,
+    "truncated": false,
+    "prompt_tokens": 2137,
+    "generated_tokens": 260,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n28 | appearance | crystalline structure\n28 | surroundings | dominated the landscape of Sundrift Valley\n28 | function | mysterious emanations of power\n30 | appearance | crystalline structure\n32 | function | communicating with him through frequencies\n52 | appearance | crystalline structure\n54 | function | communicate with him through direct interface\n60 | appearance | base of the Star Needle\n68 | function | component of planetary defense networks\n88 | function | confirmation carried harmonics\n124 | surroundings | disturbance in the network\n128 | function | response carried something that felt almost like excitement\n140 | function | continued Tran's education in network coordination\n152 | function | preliminary education with the Star Needle\n154 | function | final communication before he departed"
+  },
+  {
+   "key": "landscape",
+   "variants": [
+    {
+     "surface": "the landscape",
+     "types": [],
+     "named": false,
+     "location_ref": null
+    },
+    {
+     "surface": "landscape",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w782"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w782",
+     "occs": [
+      "w782"
+     ],
+     "line": 28,
+     "text": "landscape",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w782occ2",
+     "occs": [
+      "w782occ2"
+     ],
+     "line": 52,
+     "text": "landscape",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "landscape",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "Star Needle",
+     "ref": "forged_identity/divergent_paths#w6579",
+     "place": "landscape",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "dominated the landscape",
+     "ref": "forged_identity/divergent_paths#w2585",
+     "place": "landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "crystalline structure",
+     "ref": "forged_identity/divergent_paths#w36",
+     "place": "landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "mysterious emanations of power",
+     "ref": "forged_identity/divergent_paths#w11364",
+     "place": "landscape",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "ancient installation",
+     "ref": "forged_identity/divergent_paths#w821occ3",
+     "place": "landscape",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "the landscape of Sundrift Valley",
+     "occ": [
+      "w20occ35",
+      "w782",
+      "w38occ33",
+      "w11361occ2",
+      "w4151"
+     ],
+     "ref": "forged_identity/divergent_paths#w20occ35",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "the landscape of Sundrift Valley",
+     "occ": [
+      "w20occ71",
+      "w782occ2",
+      "w38occ66",
+      "w11361occ3",
+      "w4151occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w20occ71",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 891,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\n28 | surroundings | the landscape of Sundrift Valley\n52 | surroundings | the landscape of Sundrift Valley"
+  },
+  {
+   "key": "sundrift valley",
+   "variants": [
+    {
+     "surface": "Sundrift Valley",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/divergent_paths#w11361occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w11361occ2",
+     "occs": [
+      "w11361occ2",
+      "w4151"
+     ],
+     "line": 28,
+     "text": "Sundrift Valley",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w11361occ3",
+     "occs": [
+      "w11361occ3",
+      "w4151occ2"
+     ],
+     "line": 52,
+     "text": "Sundrift Valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sundrift Valley",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "Star Needle",
+     "ref": "forged_identity/divergent_paths#w6579",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "dominated the landscape",
+     "ref": "forged_identity/divergent_paths#w2585",
+     "place": "Sundrift Valley",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "crystalline structure",
+     "ref": "forged_identity/divergent_paths#w36",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "Sundrift Valley",
+     "ref": "forged_identity/divergent_paths#w11361occ2",
+     "place": "Sundrift Valley",
+     "verdict": "yes"
+    },
+    {
+     "line": 52,
+     "words": "dominated the landscape",
+     "ref": "forged_identity/divergent_paths#w2585occ2",
+     "place": "Sundrift Valley",
+     "verdict": "yes"
+    },
+    {
+     "line": 52,
+     "words": "Sundrift Valley",
+     "ref": "forged_identity/divergent_paths#w11361occ3",
+     "place": "Sundrift Valley",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "the landscape of Sundrift Valley",
+     "occ": [
+      "w20occ35",
+      "w782",
+      "w38occ33",
+      "w11361occ2",
+      "w4151"
+     ],
+     "ref": "forged_identity/divergent_paths#w20occ35",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "with its crystalline structure and mysterious emanations of power",
+     "occ": [
+      "w88occ3",
+      "w265",
+      "w36",
+      "w1594",
+      "w24occ16",
+      "w11364",
+      "w17658",
+      "w38occ34",
+      "w2566occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w88occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "the landscape of Sundrift Valley",
+     "occ": [
+      "w20occ71",
+      "w782occ2",
+      "w38occ66",
+      "w11361occ3",
+      "w4151occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w20occ71",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 905,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | yes\nf5 | yes\nf6 | yes\n28 | surroundings | the landscape of Sundrift Valley\n28 | surroundings | with its crystalline structure and mysterious emanations of power\n52 | surroundings | the landscape of Sundrift Valley"
+  },
+  {
+   "key": "crystalline structure",
+   "variants": [
+    {
+     "surface": "the crystalline structure",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w20occ76"
+    },
+    {
+     "surface": "The crystalline structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w10occ21"
+    }
+   ],
+   "types": [
+    "material",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w36",
+     "occs": [
+      "w36",
+      "w1594"
+     ],
+     "line": 28,
+     "text": "crystalline structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w36occ2",
+     "occs": [
+      "w36occ2",
+      "w1594occ2"
+     ],
+     "line": 30,
+     "text": "crystalline structure",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w36occ3",
+     "occs": [
+      "w36occ3",
+      "w1594occ4"
+     ],
+     "line": 52,
+     "text": "crystalline structure",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w36occ4",
+     "occs": [
+      "w36occ4",
+      "w1594occ5"
+     ],
+     "line": 54,
+     "text": "crystalline structure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The crystalline structure",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    30,
+    52,
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "crystalline structure",
+     "ref": "forged_identity/divergent_paths#w36occ3",
+     "place": "The crystalline structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 52,
+     "words": "dominated the landscape",
+     "ref": "forged_identity/divergent_paths#w2585occ2",
+     "place": "The crystalline structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 54,
+     "words": "Star Needle",
+     "ref": "forged_identity/divergent_paths#w6579occ5",
+     "place": "The crystalline structure",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "installation",
+     "ref": "forged_identity/divergent_paths#w7576occ3",
+     "place": "The crystalline structure",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1102,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no"
+  },
+  {
+   "key": "nexus",
+   "variants": [
+    {
+     "surface": "nexus",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w3496"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w3496",
+     "occs": [
+      "w3496"
+     ],
+     "line": 34,
+     "text": "nexus",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "nexus",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34,
+    36
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 36,
+     "words": "beyond the normal boundaries of three-dimensional space",
+     "ref": "forged_identity/divergent_paths#w378occ6",
+     "place": "nexus",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 34,
+     "kind": "place",
+     "words": "a nexus forming. A place where time itself bends to allow learning that can't happen in linear sequence.",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 800,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n34 | place | a nexus forming. A place where time itself bends to allow learning that can't happen in linear sequence."
+  },
+  {
+   "key": "landscape of sundrift valley",
+   "variants": [
+    {
+     "surface": "the landscape of Sundrift Valley",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/divergent_paths#w20occ71"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w782",
+     "occs": [
+      "w782",
+      "w38occ33",
+      "w11361occ2",
+      "w4151"
+     ],
+     "line": 28,
+     "text": "landscape of Sundrift Valley",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w782occ2",
+     "occs": [
+      "w782occ2",
+      "w38occ66",
+      "w11361occ3",
+      "w4151occ2"
+     ],
+     "line": 52,
+     "text": "landscape of Sundrift Valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     52,
+     52
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the landscape of Sundrift Valley",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    52
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "crystalline structure",
+     "ref": "forged_identity/divergent_paths#w36occ3",
+     "place": "the landscape of Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "dominated the landscape of Sundrift Valley",
+     "ref": "forged_identity/divergent_paths#w2585occ2",
+     "place": "the landscape of Sundrift Valley",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "the landscape of Sundrift Valley",
+     "occ": [
+      "w20occ35",
+      "w782",
+      "w38occ33",
+      "w11361occ2",
+      "w4151"
+     ],
+     "ref": "forged_identity/divergent_paths#w20occ35",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "the landscape of Sundrift Valley",
+     "occ": [
+      "w20occ71",
+      "w782occ2",
+      "w38occ66",
+      "w11361occ3",
+      "w4151occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w20occ71",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 873,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\n28 | surroundings | the landscape of Sundrift Valley\n52 | surroundings | the landscape of Sundrift Valley"
+  },
+  {
+   "key": "installation",
+   "variants": [
+    {
+     "surface": "the installation",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w20occ72"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w7576",
+     "occs": [
+      "w7576"
+     ],
+     "line": 28,
+     "text": "installation",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w7576occ2",
+     "occs": [
+      "w7576occ2"
+     ],
+     "line": 32,
+     "text": "installation",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w7576occ3",
+     "occs": [
+      "w7576occ3"
+     ],
+     "line": 54,
+     "text": "installation",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w7576occ4",
+     "occs": [
+      "w7576occ4"
+     ],
+     "line": 60,
+     "text": "installation",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w7576occ5",
+     "occs": [
+      "w7576occ5"
+     ],
+     "line": 64,
+     "text": "installation",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w7576occ6",
+     "occs": [
+      "w7576occ6"
+     ],
+     "line": 68,
+     "text": "installation",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w7576occ7",
+     "occs": [
+      "w7576occ7"
+     ],
+     "line": 82,
+     "text": "installation",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w7576occ8",
+     "occs": [
+      "w7576occ8"
+     ],
+     "line": 146,
+     "text": "installation",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     146,
+     146
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the installation",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    32,
+    52,
+    54,
+    56,
+    60,
+    64,
+    68,
+    82,
+    146
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 52,
+     "words": "crystalline structure",
+     "ref": "forged_identity/divergent_paths#w36occ3",
+     "place": "the installation",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "landscape of Sundrift Valley",
+     "ref": "forged_identity/divergent_paths#w782occ2",
+     "place": "the installation",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "installation",
+     "ref": "forged_identity/divergent_paths#w7576occ3",
+     "place": "the installation",
+     "verdict": "yes"
+    },
+    {
+     "line": 54,
+     "words": "Star Needle",
+     "ref": "forged_identity/divergent_paths#w6579occ5",
+     "place": "the installation",
+     "verdict": "yes"
+    },
+    {
+     "line": 54,
+     "words": "frequencies that resonated",
+     "ref": "forged_identity/divergent_paths#w113occ3",
+     "place": "the installation",
+     "verdict": "no"
+    },
+    {
+     "line": 56,
+     "words": "Needle",
+     "ref": "forged_identity/divergent_paths#w3448occ6",
+     "place": "the installation",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "former_state",
+     "words": "The ancient installation was no longer simply a mysterious landmark or even a source of power",
+     "occ": [
+      "w10occ10",
+      "w821occ3",
+      "w7576",
+      "w69occ8",
+      "w828occ2",
+      "w1216occ2",
+      "w837occ4",
+      "w27occ8",
+      "w11364occ2",
+      "w14729",
+      "w386occ6",
+      "w413occ3",
+      "w27occ9",
+      "w1477",
+      "w38occ35",
+      "w2566occ3"
+     ],
+     "ref": "forged_identity/divergent_paths#w10occ10",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "function",
+     "words": "The installation was not simply recognizing his presence or even acknowledging his potential",
+     "occ": [
+      "w10occ14",
+      "w7576occ2",
+      "w69occ13",
+      "w51occ7",
+      "w837occ5",
+      "w1801",
+      "w136occ16",
+      "w863occ2",
+      "w386occ8",
+      "w413occ5",
+      "w6362",
+      "w136occ17",
+      "w40occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w10occ14",
+     "in_pass2": false
+    },
+    {
+     "line": 52,
+     "kind": "appearance",
+     "words": "The crystalline structure that had dominated the landscape of Sundrift Valley throughout his childhood",
+     "occ": [
+      "w10occ21",
+      "w36occ3",
+      "w1594occ4",
+      "w60occ78",
+      "w98occ20",
+      "w2585occ2",
+      "w20occ71",
+      "w782occ2",
+      "w38occ66",
+      "w11361occ3",
+      "w4151occ2",
+      "w946occ2",
+      "w136occ24",
+      "w17392occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w10occ21",
+     "in_pass2": true
+    },
+    {
+     "line": 60,
+     "kind": "function",
+     "words": "his prior experiences with the installation, impressive though they had seemed at the time, were merely preliminary contact",
+     "occ": [
+      "w136occ34",
+      "w6455",
+      "w6190occ2",
+      "w88occ17",
+      "w20occ82",
+      "w7576occ4",
+      "p26occ44",
+      "w3382",
+      "w247occ2",
+      "w139occ18",
+      "w98occ28",
+      "w780occ2",
+      "w220occ3",
+      "w20occ83",
+      "w328occ4",
+      "p26occ45",
+      "w365occ17",
+      "w742",
+      "w6708",
+      "w2055occ2"
+     ],
+     "ref": "forged_identity/divergent_paths#w136occ34",
+     "in_pass2": false
+    },
+    {
+     "line": 64,
+     "kind": "function",
+     "words": "The information that flowed into his consciousness through contact with the Needle revealed the true nature and purpose of the installation",
+     "occ": [
+      "w10occ24",
+      "w1799occ5",
+      "w60occ99",
+      "w31occ5",
+      "w65occ5",
+      "w136occ36",
+      "w30occ19",
+      "w35occ19",
+      "w2055occ3",
+      "w88occ19",
+      "w20occ89",
+      "w3448occ11",
+      "w6032occ2",
+      "w20occ90",
+      "w923",
+      "w922occ3",
+      "w24occ71",
+      "w292occ3",
+      "w38occ75",
+      "w20occ91",
+      "w7576occ5"
+     ],
+     "ref": "forged_identity/divergent_paths#w10occ24",
+     "in_pass2": false
+    },
+    {
+     "line": 68,
+     "kind": "function",
+     "words": "The Star Needle was not simply an isolated installation or even a local coordination center, but a component of planetary defense networks",
+     "occ": [
+      "w10occ26",
+      "w6579occ7",
+      "w3448occ13",
+      "w69occ32",
+      "w51occ18",
+      "w837occ10",
+      "w1138",
+      "w2157",
+      "w7576occ6",
+      "w386occ16",
+      "w413occ10",
+      "w27occ19",
+      "w5624",
+      "w1551occ5",
+      "w2070",
+      "p26occ51",
+      "w55occ17",
+      "w27occ20",
+      "w5934occ2",
+      "w38occ84",
+      "w103occ2",
+      "w2083occ2",
+      "w37occ8"
+     ],
+     "ref": "forged_identity/divergent_paths#w10occ26",
+     "in_pass2": false
+    },
+    {
+     "line": 82,
+     "kind": "function",
+     "words": "Through sustained contact with the Needle's consciousness, he began to perceive awakening activities across the continent",
+     "occ": [
+      "w1117occ6",
+      "w2452",
+      "w2055occ4",
+      "w88occ28",
+      "w20occ132",
+      "w3448occ19",
+      "p117occ15",
+      "w30occ22",
+      "p26occ60",
+      "w161occ25",
+      "w577occ5",
+      "w71occ68",
+      "w115occ4",
+      "w6039occ4",
+      "w2451occ4",
+      "w84occ16",
+      "w20occ133",
+      "w3498occ6"
+     ],
+     "ref": "forged_identity/divergent_paths#w1117occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 146,
+     "kind": "function",
+     "words": "Dragon Mail fragments,\" the installation informed him, its communication carrying data about ancient defense systems",
+     "occ": [
+      "w4535",
+      "w8918",
+      "w1950",
+      "p106occ31",
+      "p107occ54",
+      "w20occ205",
+      "w7576occ8",
+      "w2690",
+      "w3149occ20",
+      "p26occ104",
+      "w265occ8",
+      "w996occ15",
+      "w163occ11",
+      "w1804occ2",
+      "w937occ3",
+      "w821occ6",
+      "w2083occ12",
+      "w2649occ30"
+     ],
+     "ref": "forged_identity/divergent_paths#w4535",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 54,
+     "kind": "function",
+     "words": "The installation was not simply recognizing his presence or even acknowledging his potential",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.8,
+    "truncated": false,
+    "prompt_tokens": 1898,
+    "generated_tokens": 284,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | no\nf6 | yes\n28 | former_state | The ancient installation was no longer simply a mysterious landmark or even a source of power\n32 | function | The installation was not simply recognizing his presence or even acknowledging his potential\n52 | appearance | The crystalline structure that had dominated the landscape of Sundrift Valley throughout his childhood\n54 | function | The installation was not simply recognizing his presence or even acknowledging his potential\n60 | function | his prior experiences with the installation, impressive though they had seemed at the time, were merely preliminary contact\n64 | function | The information that flowed into his consciousness through contact with the Needle revealed the true nature and purpose of the installation\n68 | function | The Star Needle was not simply an isolated installation or even a local coordination center, but a component of planetary defense networks\n82 | function | Through sustained contact with the Needle's consciousness, he began to perceive awakening activities across the continent\n146 | function | \"Dragon Mail fragments,\" the installation informed him, its communication carrying data about ancient defense systems"
+  },
+  {
+   "key": "base of the star needle",
+   "variants": [
+    {
+     "surface": "the base of the Star Needle",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/divergent_paths#w20occ80"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w2480",
+     "occs": [
+      "w2480",
+      "w38occ71",
+      "w20occ81",
+      "w6579occ6",
+      "w3448occ8"
+     ],
+     "line": 60,
+     "text": "base of the Star Needle",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     60,
+     60
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the base of the Star Needle",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    60
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 60,
+     "words": "the base of the Star Needle",
+     "ref": "forged_identity/divergent_paths#w20occ80",
+     "place": "the base of the Star Needle",
+     "verdict": "yes"
+    },
+    {
+     "line": 60,
+     "words": "across the continent",
+     "ref": "forged_identity/divergent_paths#w84occ9",
+     "place": "the base of the Star Needle",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 60,
+     "kind": "surroundings",
+     "words": "across the continent",
+     "occ": [
+      "w84occ9",
+      "w20occ85",
+      "w3498occ4"
+     ],
+     "ref": "forged_identity/divergent_paths#w84occ9",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 714,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n60 | surroundings | across the continent"
+  },
+  {
+   "key": "nine primary installations",
+   "variants": [
+    {
+     "surface": "Nine primary installations",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w10505"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w10505",
+     "occs": [
+      "w10505",
+      "w948",
+      "w8265occ4"
+     ],
+     "line": 66,
+     "text": "Nine primary installations",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Nine primary installations",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 663,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Nine primary installations"
+  },
+  {
+   "key": "continental network",
+   "variants": [
+    {
+     "surface": "Continental network",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w18197"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w18197",
+     "occs": [
+      "w18197",
+      "w2800occ2"
+     ],
+     "line": 66,
+     "text": "Continental network",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Continental network",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 66,
+     "kind": "function",
+     "words": "Continental network management",
+     "occ": [
+      "w18197",
+      "w2800occ2",
+      "w3059"
+     ],
+     "ref": "forged_identity/divergent_paths#w18197",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 674,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n66 | function | Continental network management"
+  },
+  {
+   "key": "planetary",
+   "variants": [
+    {
+     "surface": "planetary",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w103occ6"
+    },
+    {
+     "surface": "Planetary",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w3001"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w103",
+     "occs": [
+      "w103"
+     ],
+     "line": 66,
+     "text": "planetary",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ2",
+     "occs": [
+      "w103occ2"
+     ],
+     "line": 68,
+     "text": "planetary",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ3",
+     "occs": [
+      "w103occ3"
+     ],
+     "line": 74,
+     "text": "planetary",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ4",
+     "occs": [
+      "w103occ4"
+     ],
+     "line": 80,
+     "text": "planetary",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ5",
+     "occs": [
+      "w103occ5"
+     ],
+     "line": 96,
+     "text": "planetary",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ6",
+     "occs": [
+      "w103occ6"
+     ],
+     "line": 100,
+     "text": "planetary",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w3001",
+     "occs": [
+      "w3001"
+     ],
+     "line": 106,
+     "text": "Planetary",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ7",
+     "occs": [
+      "w103occ7"
+     ],
+     "line": 132,
+     "text": "planetary",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ8",
+     "occs": [
+      "w103occ8"
+     ],
+     "line": 136,
+     "text": "planetary",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ9",
+     "occs": [
+      "w103occ9"
+     ],
+     "line": 140,
+     "text": "planetary",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ10",
+     "occs": [
+      "w103occ10"
+     ],
+     "line": 146,
+     "text": "planetary",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ11",
+     "occs": [
+      "w103occ11"
+     ],
+     "line": 148,
+     "text": "planetary",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ12",
+     "occs": [
+      "w103occ12"
+     ],
+     "line": 158,
+     "text": "planetary",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ13",
+     "occs": [
+      "w103occ13"
+     ],
+     "line": 162,
+     "text": "planetary",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ14",
+     "occs": [
+      "w103occ14"
+     ],
+     "line": 164,
+     "text": "planetary",
+     "pass1": "text match"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ15",
+     "occs": [
+      "w103occ15"
+     ],
+     "line": 166,
+     "text": "planetary",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     146,
+     146
+    ],
+    [
+     148,
+     148
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     162,
+     162
+    ],
+    [
+     164,
+     164
+    ],
+    [
+     166,
+     166
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "planetary",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "Planetary",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66,
+    68,
+    74,
+    80,
+    96,
+    100,
+    106,
+    132,
+    136,
+    140,
+    146,
+    148,
+    158,
+    162
+   ],
+   "unread_lines": [
+    164,
+    166
+   ],
+   "unlisted_occurrences": 2,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 66,
+     "kind": "function",
+     "words": "Designed for coordination of planetary defense",
+     "occ": [
+      "w9106",
+      "w324occ17",
+      "w1551occ4",
+      "w38occ80",
+      "w103",
+      "w2083"
+     ],
+     "ref": "forged_identity/divergent_paths#w9106",
+     "in_pass2": false
+    },
+    {
+     "line": 140,
+     "kind": "function",
+     "words": "effective management of planetary defense systems",
+     "occ": [
+      "w2796occ2",
+      "w3059occ4",
+      "w38occ161",
+      "w103occ9",
+      "w2083occ10",
+      "w2649occ24"
+     ],
+     "ref": "forged_identity/divergent_paths#w2796occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 68,
+     "kind": "figurative",
+     "words": "component of planetary defense networks",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 74,
+     "kind": "figurative",
+     "words": "true coordination of planetary defense networks",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 80,
+     "kind": "figurative",
+     "words": "coordination responsibilities that operated on scales encompassing planetary defense",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 96,
+     "kind": "figurative",
+     "words": "planetary activity",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 100,
+     "kind": "figurative",
+     "words": "threats that operated on continental or even planetary scales",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 106,
+     "kind": "figurative",
+     "words": "Planetary quarantine established",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 132,
+     "kind": "figurative",
+     "words": "scales that transcended planetary activity",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 136,
+     "kind": "figurative",
+     "words": "networks that operated on scales encompassing planetary defense",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 146,
+     "kind": "figurative",
+     "words": "planetary defense networks",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 148,
+     "kind": "figurative",
+     "words": "scales encompassing planetary protection",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 158,
+     "kind": "figurative",
+     "words": "coordination of planetary defense networks",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 162,
+     "kind": "figurative",
+     "words": "planetary defense requirements",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 8.4,
+    "truncated": false,
+    "prompt_tokens": 2304,
+    "generated_tokens": 347,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative\no7 | figurative\no8 | figurative\no9 | figurative\no10 | figurative\no11 | figurative\no12 | figurative\no13 | figurative\no14 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\n66 | function | Designed for coordination of planetary defense\n68 | figurative | component of planetary defense networks\n74 | figurative | true coordination of planetary defense networks\n80 | figurative | coordination responsibilities that operated on scales encompassing planetary defense\n96 | figurative | planetary activity\n100 | figurative | threats that operated on continental or even planetary scales\n106 | figurative | Planetary quarantine established\n132 | figurative | scales that transcended planetary activity\n136 | figurative | networks that operated on scales encompassing planetary defense\n140 | function | effective management of planetary defense systems\n146 | figurative | planetary defense networks\n148 | figurative | scales encompassing planetary protection\n158 | figurative | coordination of planetary defense networks\n162 | figurative | planetary defense requirements"
+  },
+  {
+   "key": "continental",
+   "variants": [
+    {
+     "surface": "continental",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w217occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w18197",
+     "occs": [
+      "w18197"
+     ],
+     "line": 66,
+     "text": "Continental",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w217",
+     "occs": [
+      "w217"
+     ],
+     "line": 84,
+     "text": "continental",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w217occ2",
+     "occs": [
+      "w217occ2"
+     ],
+     "line": 100,
+     "text": "continental",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w217occ3",
+     "occs": [
+      "w217occ3"
+     ],
+     "line": 140,
+     "text": "continental",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w217occ4",
+     "occs": [
+      "w217occ4"
+     ],
+     "line": 142,
+     "text": "continental",
+     "pass1": "missing",
+     "usage": "adjective"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "continental",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66,
+    84,
+    100,
+    140,
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 1134,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective\no2 | adjective\no3 | adjective\no4 | adjective\no5 | adjective"
+  },
+  {
+   "key": "geometric water channels",
+   "variants": [
+    {
+     "surface": "geometric water channels",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w1175occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w1175occ2",
+     "occs": [
+      "w1175occ2",
+      "w571",
+      "w138occ4"
+     ],
+     "line": 98,
+     "text": "geometric water channels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     98,
+     98
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "geometric water channels",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    98
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 98,
+     "words": "geometric water channels",
+     "ref": "forged_identity/divergent_paths#w1175occ2",
+     "place": "geometric water channels",
+     "verdict": "yes"
+    },
+    {
+     "line": 98,
+     "words": "that connected installations across vast distances",
+     "ref": "forged_identity/divergent_paths#w60occ151",
+     "place": "geometric water channels",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 98,
+     "kind": "surroundings",
+     "words": "that connected installations across vast distances",
+     "occ": [
+      "w60occ151",
+      "w1007occ6",
+      "w8265occ10",
+      "w84occ20",
+      "w2181occ4",
+      "w1965occ10"
+     ],
+     "ref": "forged_identity/divergent_paths#w60occ151",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 690,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n98 | surroundings | that connected installations across vast distances"
+  },
+  {
+   "key": "multiple locations",
+   "variants": [
+    {
+     "surface": "multiple locations",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w1860occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w1860occ4",
+     "occs": [
+      "w1860occ4",
+      "w2770occ5"
+     ],
+     "line": 100,
+     "text": "multiple locations",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "multiple locations",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    100
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 100,
+     "kind": "place",
+     "words": "multiple locations",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 675,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n100 | place | multiple locations"
+  },
+  {
+   "key": "galactic",
+   "variants": [
+    {
+     "surface": "Galactic",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w7505"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w7505",
+     "occs": [
+      "w7505"
+     ],
+     "line": 106,
+     "text": "Galactic",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w3018",
+     "occs": [
+      "w3018"
+     ],
+     "line": 166,
+     "text": "galactic",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     106,
+     106
+    ],
+    [
+     166,
+     166
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Galactic",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    106,
+    166
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 106,
+     "kind": "other",
+     "words": "Galactic intervention",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 166,
+     "kind": "other",
+     "words": "galactic conflicts",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 835,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\n106 | other | Galactic intervention\n166 | other | galactic conflicts"
+  },
+  {
+   "key": "river",
+   "variants": [
+    {
+     "surface": "a river",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w27occ22"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w1361",
+     "occs": [
+      "w1361"
+     ],
+     "line": 114,
+     "text": "river",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     114,
+     114
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a river",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    114
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 654,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative | Like joining a river instead of trying to dam it."
+  },
+  {
+   "key": "cosmic conflicts",
+   "variants": [
+    {
+     "surface": "cosmic conflicts",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w58occ23"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w58occ17",
+     "occs": [
+      "w58occ17",
+      "w2637occ2"
+     ],
+     "line": 118,
+     "text": "cosmic conflicts",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w58occ23",
+     "occs": [
+      "w58occ23",
+      "w2637occ3"
+     ],
+     "line": 162,
+     "text": "cosmic conflicts",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     118,
+     118
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cosmic conflicts",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    118,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 118,
+     "kind": "other",
+     "words": "cosmic conflicts",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 162,
+     "kind": "other",
+     "words": "cosmic conflicts",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 759,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n118 | other | cosmic conflicts\n162 | other | cosmic conflicts"
+  },
+  {
+   "key": "solar fire",
+   "variants": [
+    {
+     "surface": "solar fire",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w3083"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w3083",
+     "occs": [
+      "w3083",
+      "w3135"
+     ],
+     "line": 132,
+     "text": "solar fire",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sun",
+   "variants": [
+    {
+     "surface": "the Sun",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "forged_identity/divergent_paths#w20occ190"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w13764",
+     "occs": [
+      "w13764"
+     ],
+     "line": 134,
+     "text": "Sun",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Sun",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    134
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 134,
+     "kind": "alias",
+     "words": "The one who saved me twenty years ago. The teacher who flew into the Sun.",
+     "occ": [
+      "w10occ55",
+      "w556occ5",
+      "w81occ5",
+      "w808",
+      "w2410occ2",
+      "w465",
+      "w144occ2",
+      "w275",
+      "p123occ69",
+      "w10occ56",
+      "w5098occ2",
+      "w81occ6",
+      "w7949",
+      "w65occ9",
+      "w20occ190",
+      "w13764",
+      "p123occ70"
+     ],
+     "ref": "forged_identity/divergent_paths#w10occ55",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n134 | alias | The one who saved me twenty years ago. The teacher who flew into the Sun."
+  },
+  {
+   "key": "planetary defense systems",
+   "variants": [
+    {
+     "surface": "planetary defense systems",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w103occ9"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w103occ9",
+     "occs": [
+      "w103occ9",
+      "w2083occ10",
+      "w2649occ24"
+     ],
+     "line": 140,
+     "text": "planetary defense systems",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ14",
+     "occs": [
+      "w103occ14",
+      "w2083occ17",
+      "w2649occ34"
+     ],
+     "line": 164,
+     "text": "planetary defense systems",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     140,
+     140
+    ],
+    [
+     164,
+     164
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "planetary defense systems",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    140,
+    164
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 140,
+     "kind": "function",
+     "words": "effective management of planetary defense systems",
+     "occ": [
+      "w2796occ2",
+      "w3059occ4",
+      "w38occ161",
+      "w103occ9",
+      "w2083occ10",
+      "w2649occ24"
+     ],
+     "ref": "forged_identity/divergent_paths#w2796occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 164,
+     "kind": "function",
+     "words": "effective leadership of planetary defense systems",
+     "occ": [
+      "w2796occ4",
+      "w8020",
+      "w38occ184",
+      "w103occ14",
+      "w2083occ17",
+      "w2649occ34"
+     ],
+     "ref": "forged_identity/divergent_paths#w2796occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 816,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\n140 | function | effective management of planetary defense systems\n164 | function | effective leadership of planetary defense systems"
+  },
+  {
+   "key": "continental distances",
+   "variants": [
+    {
+     "surface": "continental distances",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w217occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w217occ3",
+     "occs": [
+      "w217occ3",
+      "w1965occ15"
+     ],
+     "line": 140,
+     "text": "continental distances",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w217occ4",
+     "occs": [
+      "w217occ4",
+      "w1965occ16"
+     ],
+     "line": 142,
+     "text": "continental distances",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     140,
+     140
+    ],
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "continental distances",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    140,
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 140,
+     "kind": "other",
+     "words": "resource allocation across continental distances",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 142,
+     "kind": "other",
+     "words": "activities spanning continental distances",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 767,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\n140 | other | resource allocation across continental distances\n142 | other | activities spanning continental distances"
+  },
+  {
+   "key": "dangerous territories",
+   "variants": [
+    {
+     "surface": "dangerous territories",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w910"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w910",
+     "occs": [
+      "w910",
+      "w2438occ3"
+     ],
+     "line": 146,
+     "text": "dangerous territories",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w910occ2",
+     "occs": [
+      "w910occ2",
+      "w2438occ4"
+     ],
+     "line": 146,
+     "text": "dangerous territories",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     146,
+     146
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "dangerous territories",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    146
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 146,
+     "kind": "surroundings",
+     "words": "scattered across dangerous territories",
+     "occ": [
+      "w783occ4",
+      "w84occ28",
+      "w910",
+      "w2438occ3"
+     ],
+     "ref": "forged_identity/divergent_paths#w783occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 737,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n146 | surroundings | scattered across dangerous territories"
+  },
+  {
+   "key": "cottage",
+   "variants": [
+    {
+     "surface": "the cottage",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w20occ212"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w17176",
+     "occs": [
+      "w17176"
+     ],
+     "line": 152,
+     "text": "cottage",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w17176occ2",
+     "occs": [
+      "w17176occ2"
+     ],
+     "line": 164,
+     "text": "cottage",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     152,
+     152
+    ],
+    [
+     164,
+     164
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cottage",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    152,
+    164
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 152,
+     "words": "the cottage",
+     "ref": "forged_identity/divergent_paths#w20occ212",
+     "place": "the cottage",
+     "verdict": "yes"
+    },
+    {
+     "line": 164,
+     "words": "the cottage",
+     "ref": "forged_identity/divergent_paths#w20occ224",
+     "place": "the cottage",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "where the figure who had fallen from stellar heights was completing his healing and preparation for the next phase of training",
+     "occ": [
+      "w29occ9",
+      "w20occ213",
+      "w6896occ4",
+      "w81occ7",
+      "w98occ62",
+      "w1374",
+      "w63occ17",
+      "w3071occ2",
+      "w8114occ2",
+      "w69occ66",
+      "w6774",
+      "w136occ91",
+      "w417occ3",
+      "w24occ173",
+      "w1576occ8",
+      "w324occ53",
+      "w20occ214",
+      "w1869",
+      "w3492occ3",
+      "w38occ173",
+      "w3387occ22"
+     ],
+     "ref": "forged_identity/divergent_paths#w29occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 164,
+     "kind": "surroundings",
+     "words": "where his advanced training would begin, prepared for instruction that would transform his preliminary network coordination abilities into the sophisticated capabilities necessary for effective leadership of planetary defense systems and resource management across impossible distances",
+     "occ": [
+      "w29occ10",
+      "w136occ101",
+      "w3036occ14",
+      "w3387occ28",
+      "w704occ45",
+      "w940occ2",
+      "p26occ113",
+      "w1773occ13",
+      "w324occ62",
+      "w1933occ10",
+      "w60occ242",
+      "w704occ46",
+      "w2044occ3",
+      "w136occ102",
+      "w6708occ5",
+      "w2800occ22",
+      "w1551occ35",
+      "w593occ20",
+      "w65occ11",
+      "w20occ225",
+      "w983occ5",
+      "w1740occ33",
+      "w979occ7",
+      "w324occ63",
+      "w2796occ4",
+      "w8020",
+      "w38occ184",
+      "w103occ14",
+      "w2083occ17",
+      "w2649occ34",
+      "w24occ189",
+      "w3025occ6",
+      "w3059occ6",
+      "w84occ30",
+      "w802occ7",
+      "w1965occ18"
+     ],
+     "ref": "forged_identity/divergent_paths#w29occ10",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 842,
+    "generated_tokens": 91,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n152 | surroundings | where the figure who had fallen from stellar heights was completing his healing and preparation for the next phase of training\n164 | surroundings | where his advanced training would begin, prepared for instruction that would transform his preliminary network coordination abilities into the sophisticated capabilities necessary for effective leadership of planetary defense systems and resource management across impossible distances"
+  },
+  {
+   "key": "stellar heights",
+   "variants": [
+    {
+     "surface": "stellar heights",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w3071occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w3071occ2",
+     "occs": [
+      "w3071occ2",
+      "w8114occ2"
+     ],
+     "line": 152,
+     "text": "stellar heights",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "stellar heights",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 152,
+     "kind": "figurative",
+     "words": "stellar heights",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 674,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n152 | figurative | stellar heights"
+  },
+  {
+   "key": "planetary defense networks",
+   "variants": [
+    {
+     "surface": "planetary defense networks",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w103occ12"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w103occ2",
+     "occs": [
+      "w103occ2",
+      "w2083occ2",
+      "w37occ8"
+     ],
+     "line": 68,
+     "text": "planetary defense networks",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ3",
+     "occs": [
+      "w103occ3",
+      "w2083occ3",
+      "w37occ9"
+     ],
+     "line": 74,
+     "text": "planetary defense networks",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ10",
+     "occs": [
+      "w103occ10",
+      "w2083occ11",
+      "w37occ19"
+     ],
+     "line": 146,
+     "text": "planetary defense networks",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "forged_identity/divergent_paths#w103occ12",
+     "occs": [
+      "w103occ12",
+      "w2083occ15",
+      "w37occ20"
+     ],
+     "line": 158,
+     "text": "planetary defense networks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     68,
+     68
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     146,
+     146
+    ],
+    [
+     158,
+     158
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "planetary defense networks",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    68,
+    74,
+    146,
+    158
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 1068,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place"
+  },
+  {
+   "key": "path",
+   "variants": [
+    {
+     "surface": "The path",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "forged_identity/divergent_paths#w10occ66"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "forged_identity/divergent_paths#w5188",
+     "occs": [
+      "w5188"
+     ],
+     "line": 164,
+     "text": "path",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     164,
+     164
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The path",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    164
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 164,
+     "words": "cottage",
+     "ref": "forged_identity/divergent_paths#w17176occ2",
+     "place": "The path",
+     "verdict": "no"
+    },
+    {
+     "line": 164,
+     "words": "path",
+     "ref": "forged_identity/divergent_paths#w5188",
+     "place": "The path",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 164,
+     "kind": "place",
+     "words": "The path ahead",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 709,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n164 | place | The path ahead"
+  }
+ ],
+ "counts": {
+  "subjects": 37,
+  "read": 36,
+  "occurrences": 114,
+  "pass1_model": 46,
+  "pass1_text match": 50,
+  "pass1_missing": 18,
+  "usage": {
+   "place": 84,
+   "figurative": 22,
+   "adjective": 5,
+   "other": 0,
+   "unclear": 0,
+   "null": 3
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 33,
+   "no": 24,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 7,
+   "surroundings": 38,
+   "spatial": 0,
+   "former_state": 1,
+   "function": 21,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 1
+  },
+  "missed_descriptions": 25,
+  "unverified": 23,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 62.2
+ },
+ "seconds_this_run": 62.5
+}

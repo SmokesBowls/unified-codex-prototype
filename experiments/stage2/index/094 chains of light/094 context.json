@@ -1,0 +1,5508 @@
+{
+ "chapter": "inquisition_of_yourself/chains_of_light",
+ "chapter_number": "094",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "1faacbfefdd0",
+  "descriptions_sha": "e08d537d8093"
+ },
+ "source": {
+  "path": "book_18_inquisition_of_yourself/094_chains_of_light.md",
+  "sha256": "690e8686315375fcb084fc9592c0025f7032144989a8336930de416c65d20bb5"
+ },
+ "subjects": [
+  {
+   "key": "void spire transit",
+   "variants": [
+    {
+     "surface": "The Void Spire transit",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w5570",
+     "occs": [
+      "w5570",
+      "w11128",
+      "w5095"
+     ],
+     "line": 4,
+     "text": "Void Spire transit",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Void Spire transit",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "chamber of polished obsidian and gold",
+     "ref": "inquisition_of_yourself/chains_of_light#w2662",
+     "place": "The Void Spire transit",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "The Mars Void Spire towered above them",
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ2",
+     "place": "The Void Spire transit",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "crystalline structure",
+     "ref": "inquisition_of_yourself/chains_of_light#w36",
+     "place": "The Void Spire transit",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "energies that felt wrong—corrupted, constrained, bent to purposes it was never meant to serve",
+     "ref": "inquisition_of_yourself/chains_of_light#w6055",
+     "place": "The Void Spire transit",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 4,
+     "kind": "other",
+     "words": "The Void Spire transit ended with jarring abruptness",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 742,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\n4 | other | The Void Spire transit ended with jarring abruptness"
+  },
+  {
+   "key": "chamber of polished obsidian and gold",
+   "variants": [
+    {
+     "surface": "a chamber of polished obsidian and gold",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w27"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2662",
+     "occs": [
+      "w2662",
+      "w38occ2",
+      "w2731",
+      "w4603",
+      "w24occ2",
+      "w7454"
+     ],
+     "line": 6,
+     "text": "chamber of polished obsidian and gold",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a chamber of polished obsidian and gold",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "chamber of polished obsidian and gold",
+     "ref": "inquisition_of_yourself/chains_of_light#w2662",
+     "place": "a chamber of polished obsidian and gold",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "The Mars Void Spire towered above them",
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ2",
+     "place": "a chamber of polished obsidian and gold",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "its crystalline structure",
+     "ref": "inquisition_of_yourself/chains_of_light#w265",
+     "place": "a chamber of polished obsidian and gold",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "energies that felt wrong—corrupted, constrained, bent to purposes it was never meant to serve",
+     "ref": "inquisition_of_yourself/chains_of_light#w6055",
+     "place": "a chamber of polished obsidian and gold",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "The Mars Void Spire towered above them",
+     "occ": [
+      "w10occ2",
+      "w13002",
+      "w5570occ2",
+      "w11128occ2",
+      "w7069",
+      "w1213",
+      "w147occ2"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 728,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n6 | surroundings | the Mars Void Spire towered above them"
+  },
+  {
+   "key": "umbrageous's ethereal pathways",
+   "variants": [
+    {
+     "surface": "Umbrageous's ethereal pathways",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w15267"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w15267",
+     "occs": [
+      "w15267",
+      "p117",
+      "w191",
+      "w122"
+     ],
+     "line": 6,
+     "text": "Umbrageous's ethereal pathways",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Umbrageous's ethereal pathways",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "chamber of polished obsidian and gold",
+     "ref": "inquisition_of_yourself/chains_of_light#w2662",
+     "place": "Umbrageous's ethereal pathways",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "The Mars Void Spire",
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ2",
+     "place": "Umbrageous's ethereal pathways",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "crystalline structure",
+     "ref": "inquisition_of_yourself/chains_of_light#w36",
+     "place": "Umbrageous's ethereal pathways",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "energies that felt wrong—corrupted, constrained, bent to purposes it was never meant to serve",
+     "ref": "inquisition_of_yourself/chains_of_light#w6055",
+     "place": "Umbrageous's ethereal pathways",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "distortion in the space around them",
+     "ref": "inquisition_of_yourself/chains_of_light#w2143",
+     "place": "Umbrageous's ethereal pathways",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 6,
+     "kind": "place",
+     "words": "Umbrageous's ethereal pathways",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 772,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n6 | place | Umbrageous's ethereal pathways"
+  },
+  {
+   "key": "mars void spire",
+   "variants": [
+    {
+     "surface": "The Mars Void Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w10occ2"
+    },
+    {
+     "surface": "the Mars Void Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ86"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w13002",
+     "occs": [
+      "w13002",
+      "w5570occ2",
+      "w11128occ2"
+     ],
+     "line": 6,
+     "text": "Mars Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w13002occ2",
+     "occs": [
+      "w13002occ2",
+      "w5570occ4",
+      "w11128occ4"
+     ],
+     "line": 48,
+     "text": "Mars Void Spire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w13002occ3",
+     "occs": [
+      "w13002occ3",
+      "w5570occ5",
+      "w11128occ5"
+     ],
+     "line": 174,
+     "text": "Mars Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     174,
+     174
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Mars Void Spire",
+     "status": "described",
+     "facts": 5
+    },
+    {
+     "surface": "the Mars Void Spire",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    48,
+    174
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "polished obsidian and gold",
+     "ref": "inquisition_of_yourself/chains_of_light#w2731",
+     "place": "The Mars Void Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "The Mars Void Spire",
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ2",
+     "place": "The Mars Void Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "towered above them",
+     "ref": "inquisition_of_yourself/chains_of_light#w7069",
+     "place": "The Mars Void Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "crystalline structure",
+     "ref": "inquisition_of_yourself/chains_of_light#w36",
+     "place": "The Mars Void Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "energies that felt wrong—corrupted, constrained, bent to purposes it was never meant to serve",
+     "ref": "inquisition_of_yourself/chains_of_light#w6055",
+     "place": "The Mars Void Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 174,
+     "words": "the Mars Void Spire",
+     "ref": "inquisition_of_yourself/chains_of_light#w20occ86",
+     "place": "the Mars Void Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 174,
+     "words": "carrying them away from the Mars Void Spire",
+     "ref": "inquisition_of_yourself/chains_of_light#w163occ2",
+     "place": "the Mars Void Spire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "appearance",
+     "words": "polished obsidian and gold",
+     "occ": [
+      "w2731",
+      "w4603",
+      "w24occ2",
+      "w7454"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w2731",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "towered above them",
+     "occ": [
+      "w7069",
+      "w1213",
+      "w147occ2"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w7069",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "appearance",
+     "words": "crystalline structure",
+     "occ": [
+      "w36",
+      "w1594"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w36",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "rule",
+     "words": "energies that felt wrong—corrupted, constrained, bent to purposes it was never meant to serve",
+     "occ": [
+      "w6055",
+      "w60",
+      "w1077",
+      "w1248",
+      "p9",
+      "w4792",
+      "p26occ3",
+      "w4343",
+      "p26occ4",
+      "w1321",
+      "w71occ2",
+      "w1193",
+      "w281",
+      "w69",
+      "w1129",
+      "w367",
+      "w71occ3",
+      "w282"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w6055",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "corridors that seemed to twist through impossible angles",
+     "occ": [
+      "w2206",
+      "w60occ11",
+      "w780occ2",
+      "w71occ15",
+      "w4211",
+      "w35occ4",
+      "w802",
+      "w2651"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w2206",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "former_state",
+     "words": "transformed from a neutral transit point into an Anunnaki stronghold",
+     "occ": [
+      "w483",
+      "w63occ4",
+      "w27occ3",
+      "w5282",
+      "w5095occ2",
+      "w279occ2",
+      "w65occ3",
+      "w1138occ2",
+      "w2976occ3",
+      "w18438"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w483",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "Every surface bore their technology, their symbols, their absolute control",
+     "occ": [
+      "w1797occ2",
+      "w398",
+      "w1509",
+      "w48occ4",
+      "w4126",
+      "p26occ25",
+      "w48occ5",
+      "w6460",
+      "p26occ26",
+      "w48occ6",
+      "w972",
+      "w687"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w1797occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 174,
+     "kind": "surroundings",
+     "words": "carrying them away from the Mars Void Spire",
+     "occ": [
+      "w163occ2",
+      "w147occ17",
+      "w1264occ2",
+      "w63occ11",
+      "w20occ86",
+      "w13002occ3",
+      "w5570occ5",
+      "w11128occ5"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w163occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.7,
+    "truncated": false,
+    "prompt_tokens": 950,
+    "generated_tokens": 168,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\n6 | appearance | polished obsidian and gold\n6 | surroundings | towered above them\n6 | appearance | crystalline structure\n6 | rule | energies that felt wrong—corrupted, constrained, bent to purposes it was never meant to serve\n48 | surroundings | corridors that seemed to twist through impossible angles\n48 | former_state | transformed from a neutral transit point into an Anunnaki stronghold\n48 | surroundings | Every surface bore their technology, their symbols, their absolute control\n174 | surroundings | carrying them away from the Mars Void Spire"
+  },
+  {
+   "key": "its crystalline structure",
+   "variants": [
+    {
+     "surface": "its crystalline structure",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w265"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w265",
+     "occs": [
+      "w265",
+      "w36",
+      "w1594"
+     ],
+     "line": 6,
+     "text": "its crystalline structure",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "space",
+   "variants": [
+    {
+     "surface": "the space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w190",
+     "occs": [
+      "w190"
+     ],
+     "line": 8,
+     "text": "space",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w190occ2",
+     "occs": [
+      "w190occ2"
+     ],
+     "line": 78,
+     "text": "space",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w190occ3",
+     "occs": [
+      "w190occ3"
+     ],
+     "line": 190,
+     "text": "space",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     190,
+     190
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the space",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    10,
+    78,
+    190
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "distortion in the space around them",
+     "ref": "inquisition_of_yourself/chains_of_light#w2143",
+     "place": "the space",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "The chamber",
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ3",
+     "place": "the space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 871,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\nf1 | yes\nf2 | no"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w10occ3"
+    },
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ4"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 6,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 10,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 14,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 28,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    10,
+    14,
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "too perfect",
+     "ref": "inquisition_of_yourself/chains_of_light#w2041",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "too prepared",
+     "ref": "inquisition_of_yourself/chains_of_light#w2041occ2",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "shadows between pillars",
+     "ref": "inquisition_of_yourself/chains_of_light#w2068",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "pillars",
+     "ref": "inquisition_of_yourself/chains_of_light#w2372",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "absorb light",
+     "ref": "inquisition_of_yourself/chains_of_light#w5220",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "glowing red eyes",
+     "ref": "inquisition_of_yourself/chains_of_light#w1837",
+     "place": "the chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "appearance",
+     "words": "a chamber of polished obsidian and gold",
+     "occ": [
+      "w27",
+      "w2662",
+      "w38occ2",
+      "w2731",
+      "w4603",
+      "w24occ2",
+      "w7454"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w27",
+     "in_pass2": false
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "too perfect, too prepared",
+     "occ": [
+      "w2041",
+      "w585",
+      "p26occ7",
+      "w2041occ2",
+      "w1773"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w2041",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "shadows between pillars",
+     "occ": [
+      "w2068",
+      "w22",
+      "w2372"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w2068",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "function",
+     "words": "walls were inscribed with geometric patterns that trapped spiritual energy",
+     "occ": [
+      "w1114occ2",
+      "w365",
+      "w4684",
+      "w88occ6",
+      "w1175",
+      "w97occ2",
+      "w60occ7",
+      "w3800",
+      "w10617occ3",
+      "w375occ2"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w1114occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 968,
+    "generated_tokens": 100,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n6 | appearance | a chamber of polished obsidian and gold\n10 | surroundings | too perfect, too prepared\n14 | surroundings | shadows between pillars\n28 | function | walls were inscribed with geometric patterns that trapped spiritual energy"
+  },
+  {
+   "key": "shadows between pillars",
+   "variants": [
+    {
+     "surface": "the shadows between pillars",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ5"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2068",
+     "occs": [
+      "w2068",
+      "w22",
+      "w2372"
+     ],
+     "line": 14,
+     "text": "shadows between pillars",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the shadows between pillars",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "shadows between pillars",
+     "ref": "inquisition_of_yourself/chains_of_light#w2068",
+     "place": "the shadows between pillars",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "seemed to absorb light rather than reflect it",
+     "ref": "inquisition_of_yourself/chains_of_light#w780",
+     "place": "the shadows between pillars",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "appearance",
+     "words": "figures in armor that seemed to absorb light rather than reflect it",
+     "occ": [
+      "w6892",
+      "w19occ4",
+      "w7457",
+      "w60occ2",
+      "w780",
+      "w71occ4",
+      "w5220",
+      "w1136occ2",
+      "w252",
+      "w253",
+      "w2727",
+      "w281occ3"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w6892",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 673,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n14 | appearance | figures in armor that seemed to absorb light rather than reflect it"
+  },
+  {
+   "key": "anunnaki soldiers",
+   "variants": [
+    {
+     "surface": "Anunnaki soldiers",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w2976"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976",
+     "occs": [
+      "w2976",
+      "w4818"
+     ],
+     "line": 14,
+     "text": "Anunnaki soldiers",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976occ9",
+     "occs": [
+      "w2976occ9",
+      "w4818occ5"
+     ],
+     "line": 174,
+     "text": "Anunnaki soldiers",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     174,
+     174
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w116"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 18,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 56,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 58,
+     "text": "Earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 162,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w116occ5",
+     "occs": [
+      "w116occ5"
+     ],
+     "line": 166,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w116occ6",
+     "occs": [
+      "w116occ6"
+     ],
+     "line": 180,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w116occ7",
+     "occs": [
+      "w116occ7"
+     ],
+     "line": 190,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     18,
+     18
+    ],
+    [
+     56,
+     60
+    ],
+    [
+     162,
+     162
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     190,
+     190
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    18,
+    56,
+    58,
+    60,
+    162,
+    166,
+    180,
+    190
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1166,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place"
+  },
+  {
+   "key": "every void spire",
+   "variants": [
+    {
+     "surface": "Every Void Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w1797"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1797",
+     "occs": [
+      "w1797",
+      "w5570occ3",
+      "w11128occ3"
+     ],
+     "line": 20,
+     "text": "Every Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Every Void Spire",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 20,
+     "kind": "other",
+     "words": "Every Void Spire",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 638,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n20 | other | Every Void Spire"
+  },
+  {
+   "key": "concealed positions",
+   "variants": [
+    {
+     "surface": "concealed positions",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w8490"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w8490",
+     "occs": [
+      "w8490",
+      "w2082"
+     ],
+     "line": 22,
+     "text": "concealed positions",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "concealed positions",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "concealed positions",
+     "occ": [
+      "w8490",
+      "w2082"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w8490",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 612,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n22 | surroundings | concealed positions"
+  },
+  {
+   "key": "walls",
+   "variants": [
+    {
+     "surface": "the walls",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ9"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1114",
+     "occs": [
+      "w1114"
+     ],
+     "line": 26,
+     "text": "walls",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1114occ2",
+     "occs": [
+      "w1114occ2"
+     ],
+     "line": 28,
+     "text": "walls",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1114occ3",
+     "occs": [
+      "w1114occ3"
+     ],
+     "line": 100,
+     "text": "walls",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     28
+    ],
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chamber walls",
+   "variants": [
+    {
+     "surface": "The chamber walls",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w10occ8"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2662occ4",
+     "occs": [
+      "w2662occ4",
+      "w1114occ2"
+     ],
+     "line": 28,
+     "text": "chamber walls",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "moon kingdom",
+   "variants": [
+    {
+     "surface": "the Moon Kingdom",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ11"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w16116",
+     "occs": [
+      "w16116",
+      "w16224"
+     ],
+     "line": 30,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Moon Kingdom",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 30,
+     "kind": "alias",
+     "words": "The Spirit Walker of the Moon Kingdom",
+     "occ": [
+      "w10occ9",
+      "w8871",
+      "w18134",
+      "w38occ7",
+      "w20occ11",
+      "w16116",
+      "w16224"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ9",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 640,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n30 | alias | The Spirit Walker of the Moon Kingdom"
+  },
+  {
+   "key": "anunnaki",
+   "variants": [
+    {
+     "surface": "Anunnaki",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w2976occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976",
+     "occs": [
+      "w2976"
+     ],
+     "line": 14,
+     "text": "Anunnaki",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976occ2",
+     "occs": [
+      "w2976occ2"
+     ],
+     "line": 34,
+     "text": "Anunnaki",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976occ3",
+     "occs": [
+      "w2976occ3"
+     ],
+     "line": 48,
+     "text": "Anunnaki",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976occ4",
+     "occs": [
+      "w2976occ4"
+     ],
+     "line": 92,
+     "text": "Anunnaki",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976occ5",
+     "occs": [
+      "w2976occ5"
+     ],
+     "line": 98,
+     "text": "Anunnaki",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976occ6",
+     "occs": [
+      "w2976occ6"
+     ],
+     "line": 132,
+     "text": "Anunnaki",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976occ7",
+     "occs": [
+      "w2976occ7"
+     ],
+     "line": 136,
+     "text": "Anunnaki",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976occ8",
+     "occs": [
+      "w2976occ8"
+     ],
+     "line": 168,
+     "text": "Anunnaki",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976occ9",
+     "occs": [
+      "w2976occ9"
+     ],
+     "line": 174,
+     "text": "Anunnaki",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2976occ10",
+     "occs": [
+      "w2976occ10"
+     ],
+     "line": 186,
+     "text": "Anunnaki",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     134,
+     138
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     174,
+     174
+    ],
+    [
+     186,
+     186
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystallized void energy",
+   "variants": [
+    {
+     "surface": "crystallized void energy",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w471"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w471",
+     "occs": [
+      "w471",
+      "w1123",
+      "w375occ3"
+     ],
+     "line": 44,
+     "text": "crystallized void energy",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     44,
+     44
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "corridors",
+   "variants": [
+    {
+     "surface": "corridors",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w2206"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2206",
+     "occs": [
+      "w2206"
+     ],
+     "line": 48,
+     "text": "corridors",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "corridors",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 48,
+     "words": "twist through impossible angles",
+     "ref": "inquisition_of_yourself/chains_of_light#w4211",
+     "place": "corridors",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "corridors",
+     "ref": "inquisition_of_yourself/chains_of_light#w2206",
+     "place": "corridors",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "Mars Void Spire's interior",
+     "ref": "inquisition_of_yourself/chains_of_light#w13002occ2",
+     "place": "corridors",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "seemed to twist through impossible angles",
+     "occ": [
+      "w780occ2",
+      "w71occ15",
+      "w4211",
+      "w35occ4",
+      "w802",
+      "w2651"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w780occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "The Mars Void Spire's interior had been completely reconfigured, transformed from a neutral transit point into an Anunnaki stronghold. Every surface bore their technology, their symbols, their absolute control.",
+     "occ": [
+      "w10occ15",
+      "w13002occ2",
+      "w5570occ4",
+      "w11128occ4",
+      "p117occ7",
+      "w2062",
+      "w98occ2",
+      "w244occ4",
+      "w2454occ2",
+      "w5682",
+      "p26occ24",
+      "w483",
+      "w63occ4",
+      "w27occ3",
+      "w5282",
+      "w5095occ2",
+      "w279occ2",
+      "w65occ3",
+      "w1138occ2",
+      "w2976occ3",
+      "w18438",
+      "p7occ33",
+      "w1797occ2",
+      "w398",
+      "w1509",
+      "w48occ4",
+      "w4126",
+      "p26occ25",
+      "w48occ5",
+      "w6460",
+      "p26occ26",
+      "w48occ6",
+      "w972",
+      "w687",
+      "p7occ34"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ15",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 660,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\n48 | surroundings | seemed to twist through impossible angles\n48 | surroundings | The Mars Void Spire's interior had been completely reconfigured, transformed from a neutral transit point into an Anunnaki stronghold. Every surface bore their technology, their symbols, their absolute control."
+  },
+  {
+   "key": "mars void spire's interior",
+   "variants": [
+    {
+     "surface": "The Mars Void Spire's interior",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w10occ15"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w13002occ2",
+     "occs": [
+      "w13002occ2",
+      "w5570occ4",
+      "w11128occ4",
+      "p117occ7",
+      "w2062"
+     ],
+     "line": 48,
+     "text": "Mars Void Spire's interior",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Mars Void Spire's interior",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 48,
+     "words": "corridors",
+     "ref": "inquisition_of_yourself/chains_of_light#w2206",
+     "place": "The Mars Void Spire's interior",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "Anunnaki stronghold",
+     "ref": "inquisition_of_yourself/chains_of_light#w2976occ3",
+     "place": "The Mars Void Spire's interior",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "their technology",
+     "ref": "inquisition_of_yourself/chains_of_light#w48occ4",
+     "place": "The Mars Void Spire's interior",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "their symbols",
+     "ref": "inquisition_of_yourself/chains_of_light#w48occ5",
+     "place": "The Mars Void Spire's interior",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "completely reconfigured, transformed from a neutral transit point into an Anunnaki stronghold",
+     "occ": [
+      "w2454occ2",
+      "w5682",
+      "p26occ24",
+      "w483",
+      "w63occ4",
+      "w27occ3",
+      "w5282",
+      "w5095occ2",
+      "w279occ2",
+      "w65occ3",
+      "w1138occ2",
+      "w2976occ3",
+      "w18438"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w2454occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 682,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\n48 | surroundings | completely reconfigured, transformed from a neutral transit point into an Anunnaki stronghold"
+  },
+  {
+   "key": "every surface",
+   "variants": [
+    {
+     "surface": "Every surface",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w1797occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1797occ2",
+     "occs": [
+      "w1797occ2",
+      "w398"
+     ],
+     "line": 48,
+     "text": "Every surface",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "martian surface",
+   "variants": [
+    {
+     "surface": "the Martian surface",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ22"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w13030",
+     "occs": [
+      "w13030",
+      "w398occ2"
+     ],
+     "line": 54,
+     "text": "Martian surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Martian surface",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 54,
+     "words": "red sands stretching to the horizon under a butterscotch sky",
+     "ref": "inquisition_of_yourself/chains_of_light#w794occ3",
+     "place": "the Martian surface",
+     "verdict": "yes"
+    },
+    {
+     "line": 54,
+     "words": "structures being built",
+     "ref": "inquisition_of_yourself/chains_of_light#w779",
+     "place": "the Martian surface",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 54,
+     "kind": "appearance",
+     "words": "red sands stretching to the horizon under a butterscotch sky",
+     "occ": [
+      "w794occ3",
+      "w11798",
+      "w1691",
+      "w71occ18",
+      "w20occ23",
+      "w1613",
+      "w976",
+      "w27occ5",
+      "w19402",
+      "w445"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w794occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "structures being built",
+     "occ": [
+      "w779",
+      "w80",
+      "w772"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w779",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 665,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n54 | appearance | red sands stretching to the horizon under a butterscotch sky\n54 | surroundings | structures being built"
+  },
+  {
+   "key": "red sands",
+   "variants": [
+    {
+     "surface": "red sands",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w794occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w794occ3",
+     "occs": [
+      "w794occ3",
+      "w11798"
+     ],
+     "line": 54,
+     "text": "red sands",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "butterscotch sky",
+   "variants": [
+    {
+     "surface": "a butterscotch sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w27occ5"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w19402",
+     "occs": [
+      "w19402",
+      "w445"
+     ],
+     "line": 54,
+     "text": "butterscotch sky",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a butterscotch sky",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 54,
+     "words": "red sands stretching to the horizon under a butterscotch sky",
+     "ref": "inquisition_of_yourself/chains_of_light#w794occ3",
+     "place": "a butterscotch sky",
+     "verdict": "yes"
+    },
+    {
+     "line": 54,
+     "words": "structures being built",
+     "ref": "inquisition_of_yourself/chains_of_light#w779",
+     "place": "a butterscotch sky",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 54,
+     "kind": "surroundings",
+     "words": "red sands stretching to the horizon under a butterscotch sky",
+     "occ": [
+      "w794occ3",
+      "w11798",
+      "w1691",
+      "w71occ18",
+      "w20occ23",
+      "w1613",
+      "w976",
+      "w27occ5",
+      "w19402",
+      "w445"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w794occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n54 | surroundings | red sands stretching to the horizon under a butterscotch sky"
+  },
+  {
+   "key": "structures",
+   "variants": [
+    {
+     "surface": "structures",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w779"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w779",
+     "occs": [
+      "w779"
+     ],
+     "line": 54,
+     "text": "structures",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "structures",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 54,
+     "words": "structures being built",
+     "ref": "inquisition_of_yourself/chains_of_light#w779",
+     "place": "structures",
+     "verdict": "yes"
+    },
+    {
+     "line": 54,
+     "words": "red sands stretching to the horizon",
+     "ref": "inquisition_of_yourself/chains_of_light#w794occ3",
+     "place": "structures",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "butterscotch sky",
+     "ref": "inquisition_of_yourself/chains_of_light#w19402",
+     "place": "structures",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 54,
+     "kind": "place",
+     "words": "structures being built",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 678,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n54 | place | structures being built"
+  },
+  {
+   "key": "forces",
+   "variants": [
+    {
+     "surface": "forces",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w476"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w476",
+     "occs": [
+      "w476"
+     ],
+     "line": 54,
+     "text": "forces",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w476occ2",
+     "occs": [
+      "w476occ2"
+     ],
+     "line": 74,
+     "text": "forces",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ],
+    [
+     74,
+     74
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "wasn't just an outpost",
+   "variants": [
+    {
+     "surface": "This wasn't just an outpost",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w1999occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "This wasn't just an outpost",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "staging ground",
+   "variants": [
+    {
+     "surface": "a staging ground",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w27occ6"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w9793",
+     "occs": [
+      "w9793",
+      "w196"
+     ],
+     "line": 54,
+     "text": "staging ground",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a staging ground",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 54,
+     "words": "red sands stretching to the horizon under a butterscotch sky",
+     "ref": "inquisition_of_yourself/chains_of_light#w794occ3",
+     "place": "a staging ground",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "structures being built",
+     "ref": "inquisition_of_yourself/chains_of_light#w779",
+     "place": "a staging ground",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "stretching to the horizon",
+     "ref": "inquisition_of_yourself/chains_of_light#w1691",
+     "place": "a staging ground",
+     "verdict": "no"
+    },
+    {
+     "line": 54,
+     "words": "activity out there",
+     "ref": "inquisition_of_yourself/chains_of_light#w224",
+     "place": "a staging ground",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 681,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | It was a staging ground\nf1 | no\nf2 | no\nf3 | no\nf4 | no"
+  },
+  {
+   "key": "earth's defenders",
+   "variants": [
+    {
+     "surface": "Earth's defenders",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w116occ3"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w116occ3",
+     "occs": [
+      "w116occ3",
+      "p117occ8",
+      "w5108"
+     ],
+     "line": 58,
+     "text": "Earth's defenders",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     60
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "detention block",
+   "variants": [
+    {
+     "surface": "a detention block",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w27occ7"
+    },
+    {
+     "surface": "the detention block",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ67"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w9518",
+     "occs": [
+      "w9518",
+      "w2481"
+     ],
+     "line": 62,
+     "text": "detention block",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w9518occ2",
+     "occs": [
+      "w9518occ2",
+      "w2481occ2"
+     ],
+     "line": 132,
+     "text": "detention block",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w9518occ3",
+     "occs": [
+      "w9518occ3",
+      "w2481occ3"
+     ],
+     "line": 146,
+     "text": "detention block",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w9518occ4",
+     "occs": [
+      "w9518occ4",
+      "w2481occ4"
+     ],
+     "line": 174,
+     "text": "detention block",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     146,
+     146
+    ],
+    [
+     174,
+     174
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a detention block",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "the detention block",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62,
+    132,
+    146,
+    174
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 62,
+     "words": "made conventional prisons look primitive",
+     "ref": "inquisition_of_yourself/chains_of_light#w393occ2",
+     "place": "a detention block",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "Each cell was a cube",
+     "ref": "inquisition_of_yourself/chains_of_light#w1051",
+     "place": "a detention block",
+     "verdict": "yes"
+    },
+    {
+     "line": 62,
+     "words": "pure energy fields",
+     "ref": "inquisition_of_yourself/chains_of_light#w39",
+     "place": "a detention block",
+     "verdict": "yes"
+    },
+    {
+     "line": 62,
+     "words": "beings from worlds he couldn't identify",
+     "ref": "inquisition_of_yourself/chains_of_light#w325occ3",
+     "place": "a detention block",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 929,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | no"
+  },
+  {
+   "key": "each cell",
+   "variants": [
+    {
+     "surface": "Each cell",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w1051"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1051",
+     "occs": [
+      "w1051",
+      "w11019"
+     ],
+     "line": 62,
+     "text": "Each cell",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Each cell",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 62,
+     "words": "cube of pure energy fields",
+     "ref": "inquisition_of_yourself/chains_of_light#w19404",
+     "place": "Each cell",
+     "verdict": "yes"
+    },
+    {
+     "line": 62,
+     "words": "cube",
+     "ref": "inquisition_of_yourself/chains_of_light#w19404",
+     "place": "Each cell",
+     "verdict": "yes"
+    },
+    {
+     "line": 62,
+     "words": "pure energy fields",
+     "ref": "inquisition_of_yourself/chains_of_light#w39",
+     "place": "Each cell",
+     "verdict": "yes"
+    },
+    {
+     "line": 62,
+     "words": "detention block",
+     "ref": "inquisition_of_yourself/chains_of_light#w9518",
+     "place": "Each cell",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 62,
+     "kind": "appearance",
+     "words": "a cube of pure energy fields",
+     "occ": [
+      "w27occ8",
+      "w19404",
+      "w38occ8",
+      "w39",
+      "w375occ4",
+      "w3303occ2"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w27occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 62,
+     "kind": "function",
+     "words": "designed to hold beings of immense power",
+     "occ": [
+      "w754occ2",
+      "w71occ21",
+      "w4685",
+      "w325occ2",
+      "w38occ9",
+      "w4882",
+      "w2566"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w754occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\n62 | appearance | a cube of pure energy fields\n62 | function | designed to hold beings of immense power"
+  },
+  {
+   "key": "pure energy fields",
+   "variants": [
+    {
+     "surface": "pure energy fields",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w39"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w39",
+     "occs": [
+      "w39",
+      "w375occ4",
+      "w3303occ2"
+     ],
+     "line": 62,
+     "text": "pure energy fields",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "other prisoners",
+   "variants": [
+    {
+     "surface": "other prisoners",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w199"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w199",
+     "occs": [
+      "w199",
+      "w53"
+     ],
+     "line": 62,
+     "text": "other prisoners",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "worlds",
+   "variants": [
+    {
+     "surface": "worlds",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w3155"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w3155",
+     "occs": [
+      "w3155"
+     ],
+     "line": 62,
+     "text": "worlds",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w3155occ2",
+     "occs": [
+      "w3155occ2"
+     ],
+     "line": 120,
+     "text": "worlds",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ],
+    [
+     118,
+     122
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "worlds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62,
+    118,
+    120,
+    122
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 62,
+     "kind": "inhabitant",
+     "words": "beings from worlds he couldn't identify",
+     "occ": [
+      "w325occ3",
+      "w63occ5",
+      "w3155",
+      "w161occ4",
+      "w78occ2",
+      "p395occ8",
+      "w3310"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w325occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 120,
+     "kind": "rule",
+     "words": "It's killing worlds",
+     "occ": [
+      "w291occ6",
+      "p117occ23",
+      "w5787",
+      "w3155occ2"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w291occ6",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 783,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\n62 | inhabitant | beings from worlds he couldn't identify\n120 | rule | It's killing worlds"
+  },
+  {
+   "key": "null fields in his cell",
+   "variants": [
+    {
+     "surface": "The null fields in his cell",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w10occ23"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w12993occ2",
+     "occs": [
+      "w12993occ2",
+      "w3303occ3",
+      "w19occ10",
+      "w136occ10",
+      "w11019occ2"
+     ],
+     "line": 70,
+     "text": "null fields in his cell",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The null fields in his cell",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "cells",
+     "ref": "inquisition_of_yourself/chains_of_light#w4572occ2",
+     "place": "The null fields in his cell",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 70,
+     "kind": "place",
+     "words": "The null fields in his cell",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 644,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n70 | place | The null fields in his cell"
+  },
+  {
+   "key": "his cell",
+   "variants": [
+    {
+     "surface": "his cell",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w136occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w136occ10",
+     "occs": [
+      "w136occ10",
+      "w11019occ2"
+     ],
+     "line": 70,
+     "text": "his cell",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w136occ13",
+     "occs": [
+      "w136occ13",
+      "w11019occ4"
+     ],
+     "line": 92,
+     "text": "his cell",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w136occ16",
+     "occs": [
+      "w136occ16",
+      "w11019occ9"
+     ],
+     "line": 176,
+     "text": "his cell",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w136occ18",
+     "occs": [
+      "w136occ18",
+      "w11019occ10"
+     ],
+     "line": 188,
+     "text": "his cell",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     176,
+     176
+    ],
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "his cell",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70,
+    72,
+    92,
+    176,
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 72,
+     "words": "transparent barrier",
+     "ref": "inquisition_of_yourself/chains_of_light#w7298",
+     "place": "his cell",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "across the corridor",
+     "ref": "inquisition_of_yourself/chains_of_light#w84",
+     "place": "his cell",
+     "verdict": "no"
+    },
+    {
+     "line": 188,
+     "words": "darkness",
+     "ref": "inquisition_of_yourself/chains_of_light#w1694occ2",
+     "place": "his cell",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "null fields",
+     "occ": [
+      "w12993occ2",
+      "w3303occ3"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w12993occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 92,
+     "kind": "surroundings",
+     "words": "back wall",
+     "occ": [
+      "w276",
+      "w1709"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w276",
+     "in_pass2": false
+    },
+    {
+     "line": 176,
+     "kind": "surroundings",
+     "words": "soldiers",
+     "occ": [
+      "w4818occ6"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w4818occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 188,
+     "kind": "surroundings",
+     "words": "darkness",
+     "occ": [
+      "w1694occ2"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w1694occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 985,
+    "generated_tokens": 67,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | no\nf3 | yes\n70 | surroundings | null fields\n92 | surroundings | back wall\n176 | surroundings | soldiers\n188 | surroundings | darkness"
+  },
+  {
+   "key": "corridor",
+   "variants": [
+    {
+     "surface": "the corridor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ33"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w7141",
+     "occs": [
+      "w7141"
+     ],
+     "line": 72,
+     "text": "corridor",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w7141occ2",
+     "occs": [
+      "w7141occ2"
+     ],
+     "line": 86,
+     "text": "corridor",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w7141occ3",
+     "occs": [
+      "w7141occ3"
+     ],
+     "line": 98,
+     "text": "corridor",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w7141occ4",
+     "occs": [
+      "w7141occ4"
+     ],
+     "line": 188,
+     "text": "corridor",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ],
+    [
+     84,
+     88
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the corridor",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    72,
+    84,
+    86,
+    88,
+    98,
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 72,
+     "words": "transparent barrier",
+     "ref": "inquisition_of_yourself/chains_of_light#w7298",
+     "place": "the corridor",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "across the corridor",
+     "ref": "inquisition_of_yourself/chains_of_light#w84",
+     "place": "the corridor",
+     "verdict": "yes"
+    },
+    {
+     "line": 86,
+     "words": "across the corridor",
+     "ref": "inquisition_of_yourself/chains_of_light#w84occ3",
+     "place": "the corridor",
+     "verdict": "yes"
+    },
+    {
+     "line": 98,
+     "words": "shadows in the corridor",
+     "ref": "inquisition_of_yourself/chains_of_light#w2068occ2",
+     "place": "the corridor",
+     "verdict": "yes"
+    },
+    {
+     "line": 98,
+     "words": "darkness",
+     "ref": "inquisition_of_yourself/chains_of_light#w1694",
+     "place": "the corridor",
+     "verdict": "yes"
+    },
+    {
+     "line": 98,
+     "words": "temperature dropped several degrees",
+     "ref": "inquisition_of_yourself/chains_of_light#w2912",
+     "place": "the corridor",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "a cell across the corridor",
+     "occ": [
+      "w27occ12",
+      "w11019occ3",
+      "w84",
+      "w20occ33",
+      "w7141"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w27occ12",
+     "in_pass2": true
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "across the corridor",
+     "occ": [
+      "w84occ3",
+      "w20occ41",
+      "w7141occ2"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w84occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 98,
+     "kind": "surroundings",
+     "words": "The shadows in the corridor",
+     "occ": [
+      "w10occ32",
+      "w2068occ2",
+      "w19occ14",
+      "w20occ47",
+      "w7141occ3"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ32",
+     "in_pass2": true
+    },
+    {
+     "line": 188,
+     "kind": "surroundings",
+     "words": "across the corridor",
+     "occ": [
+      "w84occ5",
+      "w20occ96",
+      "w7141occ4"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w84occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 1025,
+    "generated_tokens": 91,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\n72 | surroundings | a cell across the corridor\n86 | surroundings | across the corridor\n98 | surroundings | The shadows in the corridor\n188 | surroundings | across the corridor"
+  },
+  {
+   "key": "their cells",
+   "variants": [
+    {
+     "surface": "their cells",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w48occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w48occ8",
+     "occs": [
+      "w48occ8",
+      "w4572occ3"
+     ],
+     "line": 74,
+     "text": "their cells",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w48occ10",
+     "occs": [
+      "w48occ10",
+      "w4572occ4"
+     ],
+     "line": 104,
+     "text": "their cells",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w48occ15",
+     "occs": [
+      "w48occ15",
+      "w4572occ6"
+     ],
+     "line": 128,
+     "text": "their cells",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     74,
+     74
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their cells",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    72,
+    74,
+    104,
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 72,
+     "words": "transparent barrier",
+     "ref": "inquisition_of_yourself/chains_of_light#w7298",
+     "place": "their cells",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "cell",
+     "ref": "inquisition_of_yourself/chains_of_light#w11019occ3",
+     "place": "their cells",
+     "verdict": "yes"
+    },
+    {
+     "line": 74,
+     "words": "cells",
+     "ref": "inquisition_of_yourself/chains_of_light#w4572occ3",
+     "place": "their cells",
+     "verdict": "yes"
+    },
+    {
+     "line": 104,
+     "words": "cells",
+     "ref": "inquisition_of_yourself/chains_of_light#w4572occ4",
+     "place": "their cells",
+     "verdict": "yes"
+    },
+    {
+     "line": 128,
+     "words": "cells",
+     "ref": "inquisition_of_yourself/chains_of_light#w4572occ6",
+     "place": "their cells",
+     "verdict": "yes"
+    },
+    {
+     "line": 128,
+     "words": "lights flickered",
+     "ref": "inquisition_of_yourself/chains_of_light#w3781",
+     "place": "their cells",
+     "verdict": "no"
+    },
+    {
+     "line": 128,
+     "words": "energy fields of their cells",
+     "ref": "inquisition_of_yourself/chains_of_light#w375occ7",
+     "place": "their cells",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 74,
+     "kind": "surroundings",
+     "words": "standing between their cells",
+     "occ": [
+      "w1529",
+      "w22occ3",
+      "w48occ8",
+      "w4572occ3"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w1529",
+     "in_pass2": true
+    },
+    {
+     "line": 104,
+     "kind": "surroundings",
+     "words": "moved between their cells",
+     "occ": [
+      "w457occ2",
+      "w22occ4",
+      "w48occ10",
+      "w4572occ4"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w457occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 128,
+     "kind": "function",
+     "words": "The energy fields of their cells wavered for just a moment",
+     "occ": [
+      "w10occ41",
+      "w375occ7",
+      "w3303occ6",
+      "w38occ21",
+      "w48occ15",
+      "w4572occ6",
+      "w8699",
+      "w324occ8",
+      "w1079occ3",
+      "w27occ18",
+      "w573occ3"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ41",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 940,
+    "generated_tokens": 91,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | no\nf7 | yes\n74 | surroundings | standing between their cells\n104 | surroundings | moved between their cells\n128 | function | The energy fields of their cells wavered for just a moment"
+  },
+  {
+   "key": "crimson citadel",
+   "variants": [
+    {
+     "surface": "the Crimson Citadel",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ36"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2984",
+     "occs": [
+      "w2984",
+      "w2985"
+     ],
+     "line": 74,
+     "text": "Crimson Citadel",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     74,
+     74
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Crimson Citadel",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    74
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 631,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | at the Crimson Citadel"
+  },
+  {
+   "key": "their energy cage",
+   "variants": [
+    {
+     "surface": "their energy cage",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w48occ9"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w48occ9",
+     "occs": [
+      "w48occ9",
+      "w375occ6",
+      "w4538"
+     ],
+     "line": 84,
+     "text": "their energy cage",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     84,
+     84
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their energy cage",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    84
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 84,
+     "words": "their energy cage",
+     "ref": "inquisition_of_yourself/chains_of_light#w48occ9",
+     "place": "their energy cage",
+     "verdict": "yes"
+    },
+    {
+     "line": 84,
+     "words": "The silence that followed was oppressive",
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ31",
+     "place": "their energy cage",
+     "verdict": "no"
+    },
+    {
+     "line": 84,
+     "words": "subtle hum of the containment fields",
+     "ref": "inquisition_of_yourself/chains_of_light#w1451",
+     "place": "their energy cage",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 84,
+     "kind": "surroundings",
+     "words": "The silence that followed was oppressive, broken only by the subtle hum of the containment fields",
+     "occ": [
+      "w10occ31",
+      "w665",
+      "w60occ17",
+      "w801occ2",
+      "w69occ12",
+      "w6853",
+      "p26occ42",
+      "w2530",
+      "w507occ4",
+      "w618",
+      "w20occ39",
+      "w1451",
+      "w4495",
+      "w38occ14",
+      "w20occ40",
+      "w3056occ2",
+      "w3303occ4"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ31",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 655,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n84 | surroundings | The silence that followed was oppressive, broken only by the subtle hum of the containment fields"
+  },
+  {
+   "key": "barrier",
+   "variants": [
+    {
+     "surface": "the barrier",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ80"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1240",
+     "occs": [
+      "w1240"
+     ],
+     "line": 72,
+     "text": "barrier",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1240occ2",
+     "occs": [
+      "w1240occ2"
+     ],
+     "line": 88,
+     "text": "barrier",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1240occ3",
+     "occs": [
+      "w1240occ3"
+     ],
+     "line": 152,
+     "text": "barrier",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1240occ4",
+     "occs": [
+      "w1240occ4"
+     ],
+     "line": 152,
+     "text": "barrier",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1240occ5",
+     "occs": [
+      "w1240occ5"
+     ],
+     "line": 166,
+     "text": "barrier",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     166,
+     166
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the barrier",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    72,
+    88,
+    152,
+    166
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 166,
+     "words": "the barrier",
+     "ref": "inquisition_of_yourself/chains_of_light#w20occ80",
+     "place": "the barrier",
+     "verdict": "yes"
+    },
+    {
+     "line": 166,
+     "words": "outside",
+     "ref": "inquisition_of_yourself/chains_of_light#w3299",
+     "place": "the barrier",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 72,
+     "kind": "appearance",
+     "words": "transparent barrier",
+     "occ": [
+      "w7298",
+      "w1240"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w7298",
+     "in_pass2": false
+    },
+    {
+     "line": 88,
+     "kind": "function",
+     "words": "analyze and adapt to his temporal signature",
+     "occ": [
+      "w9603",
+      "w24occ10",
+      "w538",
+      "w71occ29",
+      "w136occ12",
+      "w133occ6",
+      "w2986occ2"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w9603",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "appearance",
+     "words": "shadow-light energy pouring into the barrier",
+     "occ": [
+      "w799occ4",
+      "p189occ4",
+      "w1136occ5",
+      "w375occ10",
+      "w11007",
+      "w65occ8",
+      "w20occ78",
+      "w1240occ3"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w799occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "former_state",
+     "words": "began to fail",
+     "occ": [
+      "w577occ5",
+      "w71occ44",
+      "w5226"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w577occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 166,
+     "kind": "function",
+     "words": "free us both",
+     "occ": [
+      "w3903occ2",
+      "w361occ3",
+      "w689occ4"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w3903occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 152,
+     "kind": "function",
+     "words": "resist, adapted",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 933,
+    "generated_tokens": 101,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | yes\nf2 | no\n72 | appearance | transparent barrier\n88 | function | analyze and adapt to his temporal signature\n152 | appearance | shadow-light energy pouring into the barrier\n152 | function | resist, adapted\n152 | former_state | began to fail\n166 | function | free us both"
+  },
+  {
+   "key": "back wall of his cell",
+   "variants": [
+    {
+     "surface": "the back wall of his cell",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ43"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w276",
+     "occs": [
+      "w276",
+      "w1709",
+      "w38occ15",
+      "w136occ13",
+      "w11019occ4"
+     ],
+     "line": 92,
+     "text": "back wall of his cell",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     92,
+     92
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the back wall of his cell",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    92
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 92,
+     "words": "the red curse pulsing angrily in his veins",
+     "ref": "inquisition_of_yourself/chains_of_light#w20occ44",
+     "place": "the back wall of his cell",
+     "verdict": "no"
+    },
+    {
+     "line": 92,
+     "words": "back wall of his cell",
+     "ref": "inquisition_of_yourself/chains_of_light#w276",
+     "place": "the back wall of his cell",
+     "verdict": "yes"
+    },
+    {
+     "line": 92,
+     "words": "his cell",
+     "ref": "inquisition_of_yourself/chains_of_light#w136occ13",
+     "place": "the back wall of his cell",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 92,
+     "kind": "surroundings",
+     "words": "the red curse pulsing angrily in his veins",
+     "occ": [
+      "w20occ44",
+      "w794occ4",
+      "w4749occ2",
+      "w2803occ2",
+      "w11139",
+      "w19occ13",
+      "w136occ14",
+      "w1423"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w20occ44",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 681,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\n92 | surroundings | the red curse pulsing angrily in his veins"
+  },
+  {
+   "key": "shadows",
+   "variants": [
+    {
+     "surface": "The shadows",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w10occ46"
+    },
+    {
+     "surface": "the shadows",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ75"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2068",
+     "occs": [
+      "w2068"
+     ],
+     "line": 14,
+     "text": "shadows",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2068occ2",
+     "occs": [
+      "w2068occ2"
+     ],
+     "line": 98,
+     "text": "shadows",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2068occ3",
+     "occs": [
+      "w2068occ3"
+     ],
+     "line": 144,
+     "text": "shadows",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2068occ4",
+     "occs": [
+      "w2068occ4"
+     ],
+     "line": 150,
+     "text": "shadows",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w2068occ5",
+     "occs": [
+      "w2068occ5"
+     ],
+     "line": 174,
+     "text": "shadows",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     174,
+     174
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "cell walls",
+   "variants": [
+    {
+     "surface": "the cell walls",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ52"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w11019occ5",
+     "occs": [
+      "w11019occ5",
+      "w1114occ3"
+     ],
+     "line": 100,
+     "text": "cell walls",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cell walls",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    100
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 100,
+     "words": "cell walls",
+     "ref": "inquisition_of_yourself/chains_of_light#w11019occ5",
+     "place": "the cell walls",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 100,
+     "kind": "place",
+     "words": "the cell walls",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 644,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n100 | place | the cell walls"
+  },
+  {
+   "key": "cells",
+   "variants": [
+    {
+     "surface": "the cells",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ60"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w4572",
+     "occs": [
+      "w4572"
+     ],
+     "line": 64,
+     "text": "cells",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w4572occ2",
+     "occs": [
+      "w4572occ2"
+     ],
+     "line": 70,
+     "text": "cells",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w4572occ3",
+     "occs": [
+      "w4572occ3"
+     ],
+     "line": 74,
+     "text": "cells",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w4572occ4",
+     "occs": [
+      "w4572occ4"
+     ],
+     "line": 104,
+     "text": "cells",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w4572occ5",
+     "occs": [
+      "w4572occ5"
+     ],
+     "line": 116,
+     "text": "cells",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w4572occ6",
+     "occs": [
+      "w4572occ6"
+     ],
+     "line": 128,
+     "text": "cells",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     64,
+     64
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     116,
+     116
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cells",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    64,
+    70,
+    74,
+    104,
+    116,
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 116,
+     "words": "Without windows, without natural light",
+     "ref": "inquisition_of_yourself/chains_of_light#w5856",
+     "place": "the cells",
+     "verdict": "yes"
+    },
+    {
+     "line": 116,
+     "words": "impossible to tell if hours or days were passing",
+     "ref": "inquisition_of_yourself/chains_of_light#w802occ2",
+     "place": "the cells",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1094,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | yes\nf2 | yes"
+  },
+  {
+   "key": "facility",
+   "variants": [
+    {
+     "surface": "the facility",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ64"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w3446",
+     "occs": [
+      "w3446"
+     ],
+     "line": 124,
+     "text": "facility",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w3446occ2",
+     "occs": [
+      "w3446occ2"
+     ],
+     "line": 144,
+     "text": "facility",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     124,
+     124
+    ],
+    [
+     144,
+     144
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the facility",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    124,
+    144
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 124,
+     "words": "the facility",
+     "ref": "inquisition_of_yourself/chains_of_light#w20occ64",
+     "place": "the facility",
+     "verdict": "yes"
+    },
+    {
+     "line": 144,
+     "words": "the facility",
+     "ref": "inquisition_of_yourself/chains_of_light#w20occ74",
+     "place": "the facility",
+     "verdict": "yes"
+    },
+    {
+     "line": 144,
+     "words": "energy fields flickered",
+     "ref": "inquisition_of_yourself/chains_of_light#w375occ9",
+     "place": "the facility",
+     "verdict": "no"
+    },
+    {
+     "line": 144,
+     "words": "the facility's power grid",
+     "ref": "inquisition_of_yourself/chains_of_light#w20occ74",
+     "place": "the facility",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 124,
+     "kind": "surroundings",
+     "words": "alarms began blaring throughout the facility",
+     "occ": [
+      "w10490",
+      "w577occ3",
+      "w19411",
+      "w946",
+      "w20occ64",
+      "w3446"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w10490",
+     "in_pass2": true
+    },
+    {
+     "line": 144,
+     "kind": "surroundings",
+     "words": "the facility's power grid clearly under strain",
+     "occ": [
+      "w20occ74",
+      "w3446occ2",
+      "p117occ28",
+      "w2566occ2",
+      "w8629",
+      "w612occ3",
+      "w976occ2",
+      "w7276"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w20occ74",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 741,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | yes\n124 | surroundings | alarms began blaring throughout the facility\n144 | surroundings | the facility's power grid clearly under strain"
+  },
+  {
+   "key": "entrance",
+   "variants": [
+    {
+     "surface": "the entrance",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ66"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w3573",
+     "occs": [
+      "w3573"
+     ],
+     "line": 126,
+     "text": "entrance",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the entrance",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 126,
+     "kind": "surroundings",
+     "words": "The perimeter defenses",
+     "occ": [
+      "w10occ39",
+      "w3536",
+      "w3707"
+     ],
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ39",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 606,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n126 | surroundings | the perimeter defenses"
+  },
+  {
+   "key": "sections 7 through 12",
+   "variants": [
+    {
+     "surface": "sections 7 through 12",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w7583"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w7583",
+     "occs": [
+      "w7583",
+      "w3332",
+      "w35occ6",
+      "w3408"
+     ],
+     "line": 130,
+     "text": "sections 7 through 12",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     130,
+     130
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "sections 7 through 12",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    130
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 623,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | sections 7 through 12"
+  },
+  {
+   "key": "keen's cell",
+   "variants": [
+    {
+     "surface": "Keen's cell",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w6613occ17"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w6613occ17",
+     "occs": [
+      "w6613occ17",
+      "p117occ29",
+      "w11019occ6"
+     ],
+     "line": 150,
+     "text": "Keen's cell",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     150,
+     150
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Keen's cell",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    150,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 150,
+     "words": "The shadows here—they're different. Wrong.",
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ46",
+     "place": "Keen's cell",
+     "verdict": "no"
+    },
+    {
+     "line": 152,
+     "words": "Keen's containment field",
+     "ref": "inquisition_of_yourself/chains_of_light#w6613occ18",
+     "place": "Keen's cell",
+     "verdict": "no"
+    },
+    {
+     "line": 152,
+     "words": "shadow-light energy",
+     "ref": "inquisition_of_yourself/chains_of_light#w799occ4",
+     "place": "Keen's cell",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 150,
+     "kind": "place",
+     "words": "Keen's cell",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 152,
+     "kind": "place",
+     "words": "Keen's containment field",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 734,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n150 | place | Keen's cell\n152 | place | Keen's containment field"
+  },
+  {
+   "key": "keen's containment field",
+   "variants": [
+    {
+     "surface": "Keen's containment field",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w6613occ18"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w6613occ18",
+     "occs": [
+      "w6613occ18",
+      "p117occ30",
+      "w3056occ4",
+      "w125occ2"
+     ],
+     "line": 152,
+     "text": "Keen's containment field",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Keen's containment field",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    150,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 150,
+     "words": "The shadows here—they're different. Wrong.",
+     "ref": "inquisition_of_yourself/chains_of_light#w10occ46",
+     "place": "Keen's containment field",
+     "verdict": "no"
+    },
+    {
+     "line": 152,
+     "words": "Keen's containment field",
+     "ref": "inquisition_of_yourself/chains_of_light#w6613occ18",
+     "place": "Keen's containment field",
+     "verdict": "yes"
+    },
+    {
+     "line": 152,
+     "words": "shadow-light energy",
+     "ref": "inquisition_of_yourself/chains_of_light#w799occ4",
+     "place": "Keen's containment field",
+     "verdict": "no"
+    },
+    {
+     "line": 152,
+     "words": "barrier",
+     "ref": "inquisition_of_yourself/chains_of_light#w1240occ3",
+     "place": "Keen's containment field",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 150,
+     "kind": "other",
+     "words": "Keen's cell",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 152,
+     "kind": "place",
+     "words": "Keen's containment field",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 152,
+     "kind": "other",
+     "words": "shadow-light energy",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 152,
+     "kind": "other",
+     "words": "barrier",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 735,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | yes\n150 | other | Keen's cell\n152 | place | Keen's containment field\n152 | other | shadow-light energy\n152 | other | barrier"
+  },
+  {
+   "key": "viên's cell",
+   "variants": [
+    {
+     "surface": "Viên's cell",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w5454occ23"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w5454occ23",
+     "occs": [
+      "w5454occ23",
+      "p117occ32",
+      "w11019occ8"
+     ],
+     "line": 156,
+     "text": "Viên's cell",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     156,
+     156
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Viên's cell",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    156
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 621,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Viên's cell"
+  },
+  {
+   "key": "shadow realm",
+   "variants": [
+    {
+     "surface": "the shadow realm",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ87"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w799occ7",
+     "occs": [
+      "w799occ7",
+      "w5106"
+     ],
+     "line": 176,
+     "text": "shadow realm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     176,
+     176
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the shadow realm",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    174,
+    176
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 174,
+     "words": "shadow-light",
+     "ref": "inquisition_of_yourself/chains_of_light#w799occ5",
+     "place": "the shadow realm",
+     "verdict": "no"
+    },
+    {
+     "line": 174,
+     "words": "shadows",
+     "ref": "inquisition_of_yourself/chains_of_light#w2068occ5",
+     "place": "the shadow realm",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 176,
+     "kind": "place",
+     "words": "the shadow realm",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 711,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n176 | place | the shadow realm"
+  },
+  {
+   "key": "martian desert",
+   "variants": [
+    {
+     "surface": "the Martian desert",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ99"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w13030occ2",
+     "occs": [
+      "w13030occ2",
+      "w1508"
+     ],
+     "line": 190,
+     "text": "Martian desert",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     190,
+     190
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Martian desert",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    190
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 649,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Somewhere in the Martian desert"
+  },
+  {
+   "key": "depths of space",
+   "variants": [
+    {
+     "surface": "the depths of space",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/chains_of_light#w20occ100"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/chains_of_light#w1088",
+     "occs": [
+      "w1088",
+      "w38occ34",
+      "w190occ3"
+     ],
+     "line": 190,
+     "text": "depths of space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     190,
+     190
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the depths of space",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    190
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 190,
+     "words": "in the depths of space",
+     "ref": "inquisition_of_yourself/chains_of_light#w19occ28",
+     "place": "the depths of space",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 190,
+     "kind": "place",
+     "words": "the depths of space",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 669,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n190 | place | the depths of space"
+  }
+ ],
+ "counts": {
+  "subjects": 53,
+  "read": 39,
+  "occurrences": 104,
+  "pass1_model": 67,
+  "pass1_text match": 20,
+  "pass1_missing": 17,
+  "usage": {
+   "place": 72,
+   "figurative": 2,
+   "adjective": 0,
+   "other": 0,
+   "unclear": 0,
+   "null": 30
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 52,
+   "no": 46,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 8,
+   "surroundings": 28,
+   "spatial": 0,
+   "former_state": 2,
+   "function": 5,
+   "guardian": 0,
+   "inhabitant": 1,
+   "rule": 2,
+   "alias": 1
+  },
+  "missed_descriptions": 11,
+  "unverified": 15,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 1,
+  "model_seconds": 43.8
+ },
+ "seconds_this_run": 43.9
+}

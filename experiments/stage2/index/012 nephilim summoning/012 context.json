@@ -1,0 +1,3305 @@
+{
+ "chapter": "the_reckoning/nephilim_summoning",
+ "chapter_number": "012",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "e78f452b9d2b",
+  "descriptions_sha": "f0302b4b7520"
+ },
+ "source": {
+  "path": "book_03_the_reckoning/012_nephilim_summoning.md",
+  "sha256": "04809a4149a6f80975ee31af9089f3de8b5d436cc94896fb2bb93a21b50c1d9f"
+ },
+ "subjects": [
+  {
+   "key": "ruins of central valley",
+   "variants": [
+    {
+     "surface": "Ruins of Central Valley",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Ruins of Central Valley",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "central valley",
+   "variants": [
+    {
+     "surface": "central valley",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w2636occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2636",
+     "occs": [
+      "w2636",
+      "w2643"
+     ],
+     "line": 15,
+     "text": "central valley",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2636occ2",
+     "occs": [
+      "w2636occ2",
+      "w2643occ2"
+     ],
+     "line": 17,
+     "text": "central valley",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2636occ3",
+     "occs": [
+      "w2636occ3",
+      "w2643occ4"
+     ],
+     "line": 128,
+     "text": "central valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ],
+    [
+     17,
+     17
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "central valley",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 128,
+     "words": "encompassed the entire central valley",
+     "ref": "the_reckoning/nephilim_summoning#w5129occ2",
+     "place": "central valley",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 1016,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes"
+  },
+  {
+   "key": "garden",
+   "variants": [
+    {
+     "surface": "the Garden",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/nephilim_summoning#w20occ11"
+    },
+    {
+     "surface": "Garden",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/nephilim_summoning#w1677occ5"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1677",
+     "occs": [
+      "w1677"
+     ],
+     "line": 15,
+     "text": "Garden",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1677occ2",
+     "occs": [
+      "w1677occ2"
+     ],
+     "line": 17,
+     "text": "Garden",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1677occ3",
+     "occs": [
+      "w1677occ3"
+     ],
+     "line": 19,
+     "text": "Garden",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1677occ4",
+     "occs": [
+      "w1677occ4"
+     ],
+     "line": 45,
+     "text": "Garden",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1677occ5",
+     "occs": [
+      "w1677occ5"
+     ],
+     "line": 53,
+     "text": "Garden",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ],
+    [
+     17,
+     17
+    ],
+    [
+     19,
+     19
+    ],
+    [
+     45,
+     45
+    ],
+    [
+     53,
+     53
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Garden",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "Garden",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    45,
+    53
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 17,
+     "words": "scarred by millennia of occupation",
+     "ref": "the_reckoning/nephilim_summoning#w4618",
+     "place": "the Garden",
+     "verdict": "no"
+    },
+    {
+     "line": 17,
+     "words": "faint resonance of the cooperation that had built paradise",
+     "ref": "the_reckoning/nephilim_summoning#w1839",
+     "place": "the Garden",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 1355,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | figurative\no4 | figurative\no5 | figurative\nf1 | no\nf2 | no"
+  },
+  {
+   "key": "planetary consciousness",
+   "variants": [
+    {
+     "surface": "planetary consciousness",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w103occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w103occ2",
+     "occs": [
+      "w103occ2",
+      "w30occ4"
+     ],
+     "line": 47,
+     "text": "planetary consciousness",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w103occ4",
+     "occs": [
+      "w103occ4",
+      "w30occ7"
+     ],
+     "line": 59,
+     "text": "planetary consciousness",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w103occ5",
+     "occs": [
+      "w103occ5",
+      "w30occ8"
+     ],
+     "line": 61,
+     "text": "planetary consciousness",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w103occ6",
+     "occs": [
+      "w103occ6",
+      "w30occ9"
+     ],
+     "line": 67,
+     "text": "planetary consciousness",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w103occ8",
+     "occs": [
+      "w103occ8",
+      "w30occ13"
+     ],
+     "line": 90,
+     "text": "planetary consciousness",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w103occ9",
+     "occs": [
+      "w103occ9",
+      "w30occ16"
+     ],
+     "line": 104,
+     "text": "planetary consciousness",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     47,
+     47
+    ],
+    [
+     59,
+     59
+    ],
+    [
+     61,
+     61
+    ],
+    [
+     67,
+     67
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     104,
+     104
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "planetary consciousness",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    47,
+    59,
+    61,
+    67,
+    90,
+    104
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 90,
+     "words": "dawn",
+     "ref": "the_reckoning/nephilim_summoning#w1674",
+     "place": "planetary consciousness",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "day",
+     "ref": "the_reckoning/nephilim_summoning#w792",
+     "place": "planetary consciousness",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "geological memory",
+     "ref": "the_reckoning/nephilim_summoning#w475occ5",
+     "place": "planetary consciousness",
+     "verdict": "yes"
+    },
+    {
+     "line": 90,
+     "words": "Tiamat's shattered remnants",
+     "ref": "the_reckoning/nephilim_summoning#w308",
+     "place": "planetary consciousness",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 1188,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no"
+  },
+  {
+   "key": "ruins of what had once been the garden's central valley",
+   "variants": [
+    {
+     "surface": "the ruins of what had once been the Garden's central valley",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/nephilim_summoning#w20occ6"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1110occ2",
+     "occs": [
+      "w1110occ2",
+      "w38occ2",
+      "w205",
+      "w98",
+      "w351",
+      "w244",
+      "w20occ7",
+      "w1677occ2",
+      "p117occ4",
+      "w2636occ2",
+      "w2643occ2"
+     ],
+     "line": 17,
+     "text": "ruins of what had once been the Garden's central valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     17,
+     17
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ruins of what had once been the Garden's central valley",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    17
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 17,
+     "words": "scarred",
+     "ref": "the_reckoning/nephilim_summoning#w4618",
+     "place": "the ruins of what had once been the Garden's central valley",
+     "verdict": "yes"
+    },
+    {
+     "line": 17,
+     "words": "faint resonance",
+     "ref": "the_reckoning/nephilim_summoning#w1839",
+     "place": "the ruins of what had once been the Garden's central valley",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 17,
+     "kind": "appearance",
+     "words": "the ruins of what had once been the Garden's central valley, now scarred by millennia of occupation but still carrying faint resonance of the cooperation that had built paradise",
+     "occ": [
+      "w20occ6",
+      "w1110occ2",
+      "w38occ2",
+      "w205",
+      "w98",
+      "w351",
+      "w244",
+      "w20occ7",
+      "w1677occ2",
+      "p117occ4",
+      "w2636occ2",
+      "w2643occ2",
+      "p26occ7",
+      "w362",
+      "w4618",
+      "w618",
+      "w491",
+      "w38occ3",
+      "w3203",
+      "w55",
+      "w428occ2",
+      "w163",
+      "w1839",
+      "w496",
+      "w38occ4",
+      "w20occ8",
+      "w931",
+      "w60",
+      "w98occ2",
+      "w772",
+      "w2950"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ6",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 670,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n17 | appearance | the ruins of what had once been the Garden's central valley, now scarred by millennia of occupation but still carrying faint resonance of the cooperation that had built paradise"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w340occ5"
+    },
+    {
+     "surface": "the stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w20occ38"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 19,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 25,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 45,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 63,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 94,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 96,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w340occ7",
+     "occs": [
+      "w340occ7"
+     ],
+     "line": 120,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w340occ8",
+     "occs": [
+      "w340occ8"
+     ],
+     "line": 120,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w340occ9",
+     "occs": [
+      "w340occ9"
+     ],
+     "line": 132,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     25,
+     25
+    ],
+    [
+     45,
+     45
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     94,
+     94
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     132,
+     132
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "desert",
+   "variants": [
+    {
+     "surface": "desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w1508occ3"
+    },
+    {
+     "surface": "The desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w10occ5"
+    },
+    {
+     "surface": "Desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w2441"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1508",
+     "occs": [
+      "w1508"
+     ],
+     "line": 19,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1508occ2",
+     "occs": [
+      "w1508occ2"
+     ],
+     "line": 25,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2441",
+     "occs": [
+      "w2441"
+     ],
+     "line": 86,
+     "text": "Desert",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1508occ3",
+     "occs": [
+      "w1508occ3"
+     ],
+     "line": 120,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     25,
+     25
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "The desert",
+     "status": "unresolved",
+     "facts": 0
+    },
+    {
+     "surface": "Desert",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    19,
+    25,
+    86,
+    120
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 120,
+     "words": "Heat sufficient to melt stone",
+     "ref": "the_reckoning/nephilim_summoning#w5150",
+     "place": "desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 120,
+     "words": "desert",
+     "ref": "the_reckoning/nephilim_summoning#w1508occ3",
+     "place": "desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 120,
+     "words": "temperatures that liquefied their stone-flesh",
+     "ref": "the_reckoning/nephilim_summoning#w2833",
+     "place": "desert",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 19,
+     "kind": "inhabitant",
+     "words": "Saresh limped forward for the desert tribes",
+     "occ": [
+      "w4829",
+      "w5050",
+      "w1994",
+      "w324",
+      "w20occ14",
+      "w1508",
+      "w4393"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w4829",
+     "in_pass2": false
+    },
+    {
+     "line": 120,
+     "kind": "surroundings",
+     "words": "The desert and ash populations would need to endure temperatures",
+     "occ": [
+      "w10occ37",
+      "w1508occ3",
+      "w24occ21",
+      "w447",
+      "w3066occ4",
+      "w704occ8",
+      "w537occ4",
+      "w71occ29",
+      "w2956",
+      "w2833"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ37",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 25,
+     "kind": "surroundings",
+     "words": "their environments into reflective prisons",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 86,
+     "kind": "adjective",
+     "words": "Desert populations offered heat-focusing techniques",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 1053,
+    "generated_tokens": 92,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | adjective\no4 | place\nf1 | yes\nf2 | yes\nf3 | yes\n19 | inhabitant | Saresh limped forward for the desert tribes\n25 | surroundings | their environments into reflective prisons\n86 | adjective | Desert populations offered heat-focusing techniques\n120 | surroundings | The desert and ash populations would need to endure temperatures"
+  },
+  {
+   "key": "forest",
+   "variants": [
+    {
+     "surface": "Forest",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w2444occ4"
+    },
+    {
+     "surface": "The Forest",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/nephilim_summoning#w10occ8"
+    },
+    {
+     "surface": "forest",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w1413"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2444",
+     "occs": [
+      "w2444"
+     ],
+     "line": 19,
+     "text": "Forest",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2444occ2",
+     "occs": [
+      "w2444occ2"
+     ],
+     "line": 27,
+     "text": "Forest",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2444occ3",
+     "occs": [
+      "w2444occ3"
+     ],
+     "line": 43,
+     "text": "Forest",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2444occ4",
+     "occs": [
+      "w2444occ4"
+     ],
+     "line": 86,
+     "text": "Forest",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1413",
+     "occs": [
+      "w1413"
+     ],
+     "line": 122,
+     "text": "forest",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     27,
+     27
+    ],
+    [
+     43,
+     43
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Forest",
+     "status": "unresolved",
+     "facts": 0
+    },
+    {
+     "surface": "The Forest",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "forest",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    19,
+    27,
+    43,
+    86,
+    122
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 19,
+     "kind": "inhabitant",
+     "words": "Representatives from Forest",
+     "occ": [
+      "w5051",
+      "w63occ2",
+      "w2444"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w5051",
+     "in_pass2": false
+    },
+    {
+     "line": 27,
+     "kind": "inhabitant",
+     "words": "The Forest Giants",
+     "occ": [
+      "w10occ8",
+      "w2444occ2",
+      "w1378occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 43,
+     "kind": "inhabitant",
+     "words": "a Forest Giant",
+     "occ": [
+      "w27occ4",
+      "w2444occ3",
+      "w1399occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w27occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 86,
+     "kind": "function",
+     "words": "Forest Giants connected through living root systems",
+     "occ": [
+      "w2444occ4",
+      "w1378occ6",
+      "w1007",
+      "w35occ8",
+      "w470",
+      "w2648",
+      "w2649occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2444occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "inhabitant",
+     "words": "forest tribes",
+     "occ": [
+      "w1413",
+      "w4393occ9"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1413",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 1045,
+    "generated_tokens": 103,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n19 | inhabitant | Representatives from Forest\n27 | inhabitant | The Forest Giants\n43 | inhabitant | a Forest Giant\n86 | function | Forest Giants connected through living root systems\n122 | inhabitant | forest tribes"
+  },
+  {
+   "key": "mountain",
+   "variants": [
+    {
+     "surface": "Mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/nephilim_summoning#w2439occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2439",
+     "occs": [
+      "w2439"
+     ],
+     "line": 19,
+     "text": "Mountain",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2439occ2",
+     "occs": [
+      "w2439occ2"
+     ],
+     "line": 31,
+     "text": "Mountain",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2439occ3",
+     "occs": [
+      "w2439occ3"
+     ],
+     "line": 86,
+     "text": "Mountain",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2439occ4",
+     "occs": [
+      "w2439occ4"
+     ],
+     "line": 124,
+     "text": "Mountain",
+     "pass1": "model",
+     "usage": "adjective"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     31,
+     31
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     124,
+     124
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mountain",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    19,
+    31,
+    86,
+    124
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 985,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective\no2 | adjective\no3 | adjective\no4 | adjective"
+  },
+  {
+   "key": "highland",
+   "variants": [
+    {
+     "surface": "Highland",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/nephilim_summoning#w4023occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w4023",
+     "occs": [
+      "w4023"
+     ],
+     "line": 19,
+     "text": "Highland",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w4023occ2",
+     "occs": [
+      "w4023occ2"
+     ],
+     "line": 27,
+     "text": "Highland",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w4023occ3",
+     "occs": [
+      "w4023occ3"
+     ],
+     "line": 124,
+     "text": "Highland",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     27,
+     27
+    ],
+    [
+     124,
+     124
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Highland",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    19,
+    27,
+    124
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 19,
+     "kind": "inhabitant",
+     "words": "Representatives from Forest, Mountain, Highland, and Subterranean populations",
+     "occ": [
+      "w5051",
+      "w63occ2",
+      "w2444",
+      "p26occ11",
+      "w2439",
+      "p26occ12",
+      "w4023",
+      "p26occ13",
+      "w24occ4",
+      "w4155",
+      "w3066"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w5051",
+     "in_pass2": false
+    },
+    {
+     "line": 27,
+     "kind": "inhabitant",
+     "words": "The Highland tribes",
+     "occ": [
+      "w10occ9",
+      "w4023occ2",
+      "w4393occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 124,
+     "kind": "inhabitant",
+     "words": "The Highland and Mountain Giants",
+     "occ": [
+      "w10occ39",
+      "w4023occ3",
+      "w24occ23",
+      "w2439occ4",
+      "w1378occ8"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ39",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 839,
+    "generated_tokens": 73,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\n19 | inhabitant | Representatives from Forest, Mountain, Highland, and Subterranean populations\n27 | inhabitant | The Highland tribes\n124 | inhabitant | The Highland and Mountain Giants"
+  },
+  {
+   "key": "subterranean",
+   "variants": [
+    {
+     "surface": "Subterranean",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/nephilim_summoning#w4155occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w4155",
+     "occs": [
+      "w4155"
+     ],
+     "line": 19,
+     "text": "Subterranean",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w4155occ2",
+     "occs": [
+      "w4155occ2"
+     ],
+     "line": 27,
+     "text": "Subterranean",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w4155occ3",
+     "occs": [
+      "w4155occ3"
+     ],
+     "line": 51,
+     "text": "Subterranean",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w4155occ4",
+     "occs": [
+      "w4155occ4"
+     ],
+     "line": 86,
+     "text": "Subterranean",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w4155occ5",
+     "occs": [
+      "w4155occ5"
+     ],
+     "line": 126,
+     "text": "Subterranean",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     27,
+     27
+    ],
+    [
+     51,
+     51
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Subterranean",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    19,
+    27,
+    51,
+    86,
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 19,
+     "kind": "inhabitant",
+     "words": "Representatives from Forest, Mountain, Highland, and Subterranean populations",
+     "occ": [
+      "w5051",
+      "w63occ2",
+      "w2444",
+      "p26occ11",
+      "w2439",
+      "p26occ12",
+      "w4023",
+      "p26occ13",
+      "w24occ4",
+      "w4155",
+      "w3066"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w5051",
+     "in_pass2": false
+    },
+    {
+     "line": 27,
+     "kind": "surroundings",
+     "words": "protected by depth and darkness",
+     "occ": [
+      "w5063",
+      "w618occ5",
+      "w3160",
+      "w24occ8",
+      "w1694"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w5063",
+     "in_pass2": false
+    },
+    {
+     "line": 51,
+     "kind": "inhabitant",
+     "words": "a Subterranean Giant",
+     "occ": [
+      "w27occ5",
+      "w4155occ3",
+      "w1399occ6"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w27occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 86,
+     "kind": "inhabitant",
+     "words": "Even the Subterranean tribes",
+     "occ": [
+      "w843occ2",
+      "w20occ78",
+      "w4155occ4",
+      "w4393occ8"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w843occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 126,
+     "kind": "inhabitant",
+     "words": "The Subterranean populations",
+     "occ": [
+      "w10occ40",
+      "w4155occ5",
+      "w3066occ5"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ40",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 1075,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n19 | inhabitant | Representatives from Forest, Mountain, Highland, and Subterranean populations\n27 | surroundings | protected by depth and darkness\n51 | inhabitant | a Subterranean Giant\n86 | inhabitant | Even the Subterranean tribes\n126 | inhabitant | The Subterranean populations"
+  },
+  {
+   "key": "ocean",
+   "variants": [
+    {
+     "surface": "ocean",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w1255occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1255",
+     "occs": [
+      "w1255"
+     ],
+     "line": 31,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1255occ2",
+     "occs": [
+      "w1255occ2"
+     ],
+     "line": 33,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1255occ3",
+     "occs": [
+      "w1255occ3"
+     ],
+     "line": 47,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1255occ4",
+     "occs": [
+      "w1255occ4"
+     ],
+     "line": 86,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1255occ5",
+     "occs": [
+      "w1255occ5"
+     ],
+     "line": 122,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "adjective"
+    }
+   ],
+   "paragraphs": [
+    [
+     31,
+     31
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     47,
+     47
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ocean",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    31,
+    33,
+    47,
+    86,
+    122
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 1056,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | adjective\no4 | figurative\no5 | adjective"
+  },
+  {
+   "key": "valley",
+   "variants": [
+    {
+     "surface": "this valley",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w530occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2643",
+     "occs": [
+      "w2643"
+     ],
+     "line": 15,
+     "text": "valley",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2643occ2",
+     "occs": [
+      "w2643occ2"
+     ],
+     "line": 17,
+     "text": "valley",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2643occ3",
+     "occs": [
+      "w2643occ3"
+     ],
+     "line": 45,
+     "text": "valley",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2643occ4",
+     "occs": [
+      "w2643occ4"
+     ],
+     "line": 128,
+     "text": "valley",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ],
+    [
+     17,
+     17
+    ],
+    [
+     45,
+     45
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "this valley",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    45,
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 45,
+     "words": "encoded in this valley's consciousness",
+     "ref": "the_reckoning/nephilim_summoning#w1592",
+     "place": "this valley",
+     "verdict": "yes"
+    },
+    {
+     "line": 45,
+     "words": "stone beneath our feet",
+     "ref": "the_reckoning/nephilim_summoning#w340occ3",
+     "place": "this valley",
+     "verdict": "yes"
+    },
+    {
+     "line": 45,
+     "words": "water that flows through ancient channels",
+     "ref": "the_reckoning/nephilim_summoning#w571",
+     "place": "this valley",
+     "verdict": "yes"
+    },
+    {
+     "line": 45,
+     "words": "in this valley",
+     "ref": "the_reckoning/nephilim_summoning#w19occ3",
+     "place": "this valley",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 1181,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes"
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "the water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w20occ39"
+    },
+    {
+     "surface": "water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w571occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 45,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w571occ2",
+     "occs": [
+      "w571occ2"
+     ],
+     "line": 94,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w571occ3",
+     "occs": [
+      "w571occ3"
+     ],
+     "line": 96,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w571occ4",
+     "occs": [
+      "w571occ4"
+     ],
+     "line": 122,
+     "text": "water",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     45,
+     45
+    ],
+    [
+     94,
+     94
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nephoretti",
+   "variants": [
+    {
+     "surface": "Nephoretti",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/nephilim_summoning#w688occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w688",
+     "occs": [
+      "w688"
+     ],
+     "line": 45,
+     "text": "Nephoretti",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w688occ2",
+     "occs": [
+      "w688occ2"
+     ],
+     "line": 49,
+     "text": "Nephoretti",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w688occ3",
+     "occs": [
+      "w688occ3"
+     ],
+     "line": 53,
+     "text": "Nephoretti",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w688occ4",
+     "occs": [
+      "w688occ4"
+     ],
+     "line": 110,
+     "text": "Nephoretti",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     45,
+     45
+    ],
+    [
+     49,
+     49
+    ],
+    [
+     53,
+     53
+    ],
+    [
+     110,
+     110
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Nephoretti",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    45,
+    49,
+    53,
+    110
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 997,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\nf1 | no"
+  },
+  {
+   "key": "ethereal realm",
+   "variants": [
+    {
+     "surface": "Ethereal Realm",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/nephilim_summoning#w11"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w11",
+     "occs": [
+      "w11",
+      "w14"
+     ],
+     "line": 49,
+     "text": "Ethereal Realm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w11occ4",
+     "occs": [
+      "w11occ4",
+      "w14occ2"
+     ],
+     "line": 108,
+     "text": "Ethereal Realm",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     49,
+     49
+    ],
+    [
+     108,
+     108
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ethereal Realm",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    49,
+    108
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 728,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no"
+  },
+  {
+   "key": "veil",
+   "variants": [
+    {
+     "surface": "Veil",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/nephilim_summoning#w187"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w187",
+     "occs": [
+      "w187"
+     ],
+     "line": 51,
+     "text": "Veil",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w187occ2",
+     "occs": [
+      "w187occ2"
+     ],
+     "line": 61,
+     "text": "Veil",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w187occ3",
+     "occs": [
+      "w187occ3"
+     ],
+     "line": 104,
+     "text": "Veil",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w187occ4",
+     "occs": [
+      "w187occ4"
+     ],
+     "line": 106,
+     "text": "Veil",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     51,
+     51
+    ],
+    [
+     61,
+     61
+    ],
+    [
+     104,
+     108
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Veil",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    51,
+    61,
+    104,
+    106,
+    108
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 935,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place"
+  },
+  {
+   "key": "planetary matrix",
+   "variants": [
+    {
+     "surface": "planetary matrix",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w103occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w103occ3",
+     "occs": [
+      "w103occ3",
+      "w5100"
+     ],
+     "line": 53,
+     "text": "planetary matrix",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     53,
+     53
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "planetary matrix",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    53
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 53,
+     "kind": "former_state",
+     "words": "become part of the planetary matrix",
+     "occ": [
+      "w363occ2",
+      "w1825",
+      "w38occ19",
+      "w20occ54",
+      "w103occ3",
+      "w5100"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w363occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 669,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n53 | former_state | become part of the planetary matrix"
+  },
+  {
+   "key": "needle structures",
+   "variants": [
+    {
+     "surface": "Needle structures",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "the_reckoning/nephilim_summoning#w3448"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w3448",
+     "occs": [
+      "w3448",
+      "w779occ2"
+     ],
+     "line": 57,
+     "text": "Needle structures",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     57,
+     57
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Needle structures",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    57
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 57,
+     "kind": "function",
+     "words": "maintaining Needle structures",
+     "occ": [
+      "w264",
+      "w3448",
+      "w779occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w264",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 667,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n57 | function | maintaining Needle structures"
+  },
+  {
+   "key": "physical realm",
+   "variants": [
+    {
+     "surface": "physical realm",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w192"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w192",
+     "occs": [
+      "w192",
+      "w5106"
+     ],
+     "line": 57,
+     "text": "physical realm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w192occ4",
+     "occs": [
+      "w192occ4",
+      "w5106occ2"
+     ],
+     "line": 104,
+     "text": "physical realm",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     57,
+     57
+    ],
+    [
+     104,
+     104
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "physical realm",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    57,
+    104
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 104,
+     "words": "Veil between physical realm and Ethereal",
+     "ref": "the_reckoning/nephilim_summoning#w187occ3",
+     "place": "physical realm",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 57,
+     "kind": "guardian",
+     "words": "Guardians made of pure vrill-energy",
+     "occ": [
+      "w5104",
+      "w393occ3",
+      "w38occ21",
+      "w39",
+      "w92",
+      "p176occ5",
+      "w375"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w5104",
+     "in_pass2": false
+    },
+    {
+     "line": 104,
+     "kind": "surroundings",
+     "words": "The Veil between physical realm and Ethereal",
+     "occ": [
+      "w10occ33",
+      "w187occ3",
+      "w22occ2",
+      "w192occ4",
+      "w5106occ2",
+      "w24occ18",
+      "w11occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ33",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 777,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | yes\n57 | guardian | Guardians made of pure vrill-energy\n104 | surroundings | The Veil between physical realm and Ethereal"
+  },
+  {
+   "key": "world",
+   "variants": [
+    {
+     "surface": "world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w510"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w510",
+     "occs": [
+      "w510"
+     ],
+     "line": 59,
+     "text": "world",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w510occ2",
+     "occs": [
+      "w510occ2"
+     ],
+     "line": 67,
+     "text": "world",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w510occ3",
+     "occs": [
+      "w510occ3"
+     ],
+     "line": 90,
+     "text": "world",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     59,
+     59
+    ],
+    [
+     67,
+     67
+    ],
+    [
+     90,
+     90
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "world",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    59,
+    67,
+    90
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 796,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place"
+  },
+  {
+   "key": "cosmic law",
+   "variants": [
+    {
+     "surface": "cosmic law",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w58"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w58",
+     "occs": [
+      "w58",
+      "w3020"
+     ],
+     "line": 63,
+     "text": "cosmic law",
+     "pass1": "model"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w58occ3",
+     "occs": [
+      "w58occ3",
+      "w3020occ2"
+     ],
+     "line": 134,
+     "text": "cosmic law",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     63,
+     63
+    ],
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "central valley ruins",
+   "variants": [
+    {
+     "surface": "Central Valley Ruins",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2636",
+     "occs": [
+      "w2636",
+      "w2643",
+      "w1110"
+     ],
+     "line": 15,
+     "text": "central valley ruins",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     15
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Central Valley Ruins",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 15,
+     "kind": "surroundings",
+     "words": "the central valley ruins",
+     "occ": [
+      "w20",
+      "w2636",
+      "w2643",
+      "w1110"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 826,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n15 | surroundings | the central valley ruins"
+  },
+  {
+   "key": "planetary consciousness network",
+   "variants": [
+    {
+     "surface": "Planetary Consciousness Network",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Planetary Consciousness Network",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "deep-earth",
+   "variants": [
+    {
+     "surface": "deep-earth",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w494occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w494occ3",
+     "occs": [
+      "w494occ3",
+      "p189occ22",
+      "w1717"
+     ],
+     "line": 86,
+     "text": "deep-earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "the_reckoning/nephilim_summoning#w494occ4",
+     "occs": [
+      "w494occ4",
+      "p189occ27",
+      "w1717occ2"
+     ],
+     "line": 126,
+     "text": "deep-earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     86,
+     86
+    ],
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "deep-earth",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    86,
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 86,
+     "kind": "other",
+     "words": "deep-earth minerals",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 126,
+     "kind": "other",
+     "words": "deep-earth forces",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 744,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\n86 | other | deep-earth minerals\n126 | other | deep-earth forces"
+  },
+  {
+   "key": "storm",
+   "variants": [
+    {
+     "surface": "storm",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w4716"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w4716",
+     "occs": [
+      "w4716"
+     ],
+     "line": 94,
+     "text": "storm",
+     "pass1": "model",
+     "usage": "adjective"
+    }
+   ],
+   "paragraphs": [
+    [
+     94,
+     94
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "storm",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    94
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 646,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective | storm's wisdom"
+  },
+  {
+   "key": "quantum structures",
+   "variants": [
+    {
+     "surface": "quantum structures",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w150"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w150",
+     "occs": [
+      "w150",
+      "w779occ3"
+     ],
+     "line": 94,
+     "text": "quantum structures",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     94,
+     94
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "quantum structures",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    94
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 94,
+     "words": "quantum structures",
+     "ref": "the_reckoning/nephilim_summoning#w150",
+     "place": "quantum structures",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 94,
+     "kind": "other",
+     "words": "quantum structures",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 645,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n94 | other | quantum structures"
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w1245"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 96,
+     "text": "air",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     96,
+     96
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "territory",
+   "variants": [
+    {
+     "surface": "territory",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w2710"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w2710",
+     "occs": [
+      "w2710"
+     ],
+     "line": 112,
+     "text": "territory",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     112,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "territory",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    112
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 112,
+     "kind": "surroundings",
+     "words": "every territory",
+     "occ": [
+      "w1116occ4",
+      "w2710"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1116occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 622,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n112 | surroundings | every territory"
+  },
+  {
+   "key": "ritual space",
+   "variants": [
+    {
+     "surface": "ritual space",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "the_reckoning/nephilim_summoning#w4089occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "the_reckoning/nephilim_summoning#w4089occ2",
+     "occs": [
+      "w4089occ2",
+      "w190"
+     ],
+     "line": 128,
+     "text": "ritual space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     128,
+     128
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ritual space",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    128
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 128,
+     "words": "encompassed the entire central valley",
+     "ref": "the_reckoning/nephilim_summoning#w5129occ2",
+     "place": "ritual space",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 128,
+     "kind": "surroundings",
+     "words": "entire central valley",
+     "occ": [
+      "w381occ2",
+      "w2636occ3",
+      "w2643occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w381occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 642,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n128 | surroundings | entire central valley"
+  }
+ ],
+ "counts": {
+  "subjects": 30,
+  "read": 24,
+  "occurrences": 85,
+  "pass1_model": 43,
+  "pass1_text match": 38,
+  "pass1_missing": 4,
+  "usage": {
+   "place": 49,
+   "figurative": 12,
+   "adjective": 8,
+   "other": 0,
+   "unclear": 0,
+   "null": 16
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 14,
+   "no": 5,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 1,
+   "surroundings": 6,
+   "spatial": 0,
+   "former_state": 1,
+   "function": 2,
+   "guardian": 1,
+   "inhabitant": 12,
+   "rule": 0,
+   "alias": 0
+  },
+  "missed_descriptions": 3,
+  "unverified": 5,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 2,
+  "model_seconds": 26.8
+ },
+ "seconds_this_run": 27.2
+}

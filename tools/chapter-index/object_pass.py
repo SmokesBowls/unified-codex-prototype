@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Objects a chapter mentions, as the book words them. The model identifies; Python verifies and indexes.
+"""Objects (or, with --kind locations, places) a chapter mentions, as the book words them. The model identifies;
+Python verifies and indexes.
 
 Coverage, not ranking (owner 2026-12-16): ordinary objects and named artifacts alike, once-mentioned ones included.
 Nothing is ranked, filtered by importance, owned, valued or promoted into Codex records.
@@ -14,8 +15,20 @@ Nothing is ranked, filtered by importance, owned, valued or promoted into Codex 
            '*Ordinary Gloves*') are NOT merged: they are listed as variants of each other, because styling can mark
            a relic. Counts are information only.
 
+Locations (owner 2026-12-18): the same pass with its own prompt and four differences, all locations-only (objects
+keep their prompt, settings and behaviour):
+  type        the model gives each place a type (structure, terrain, region, material, not_place, ambiguous) for the
+              mention it cites; Python adds named/unnamed from capitalisation and Codex matches.
+  rejected    a surface of only articles/determiners or punctuation ('the', 'The') is never a candidate.
+  text match  other exact occurrences of a surface are evidence that the words occur, listed apart and never typed:
+              they are not proof of the same place.
+  cut-off     when a reply hits the token cap, the lines after the last line it reached are asked again; whatever stays
+              unread is recorded as incomplete, never treated as done.
+Identification only: no coordinates, sizes or relations between places. Writes '<NNN> locations.md/.json'.
+
 Usage (repo root):
-  python3 tools/chapter-index/object_pass.py --ledger DIR --out DIR (--chapter KEY ... | --all) [--chunk 6000] [--think]
+  python3 tools/chapter-index/object_pass.py --ledger DIR --out DIR (--chapter KEY ... | --all) [--kind objects|locations]
+      [--chunk 6000] [--think]
 
 Resumable: a chapter whose '<NNN> objects.json' already holds the same source sha256 and settings is skipped, so an
 interrupted --all run continues where it stopped. A chapter whose model call fails is reported and left for the next run.
@@ -54,11 +67,32 @@ Not objects: people, creatures, body parts, places, landscape, weather, light, s
 Format example (made-up words, not from these lines):
 12 | brass lantern
 12 | the Saltwick ledger | ?"""
+LOCATIONS_PROMPT = """You list places and environment. Below are numbered lines from a novel.
+List every place the lines mention, named or unnamed, and the environment it is made of. Give each one a type:
+structure  a building, room, hall, corridor, stair, door, gate, bridge, camp or any other built or carved space
+terrain    land and natural features: mountain, peak, ridge, slope, valley, cave, chasm, river, plain, shore, sky
+region     a settlement, city, region, realm, world or other larger area
+material   what the surroundings are made of or covered with: stone, ice, sand, snow, water, mist, grass, trees
+not_place  you thought of it but it is not a place (a person, creature, carried object, body part, idea)
+ambiguous  the line does not settle it
+- Copy the words exactly as written in the line, keeping the words that belong to the place's name.
+  Never copy these instructions: a line you list must contain those exact words.
+- List each different place once per line, even if the line names it several times.
+- One line per place:  <line number> | <exact words> | <type>
+- Do not say where it is, how big it is or how places connect. No explanations.
+Format example (made-up words, not from these lines):
+7 | the Brindlewatch granary | structure
+7 | a narrow ravine | terrain
+9 | moss | material
+9 | the Ashen Reach | region"""
+LOCATION_TYPES = ("structure", "terrain", "region", "material", "not_place", "ambiguous")
+DETERMINERS = {"the", "a", "an", "this", "that", "these", "those"}
+PROMPTS = {"objects": PROMPT, "locations": LOCATIONS_PROMPT}
 
 
-def chat(user: str, think: bool) -> dict:
-    body = {"model": MODEL, "stream": False, "think": think, "options": OPTIONS,
-            "messages": [{"role": "system", "content": PROMPT}, {"role": "user", "content": user}]}
+def chat(user: str, think: bool, prompt: str = PROMPT, model: str | None = None, options: dict | None = None) -> dict:
+    body = {"model": model or MODEL, "stream": False, "think": think, "options": options or OPTIONS,
+            "messages": [{"role": "system", "content": prompt}, {"role": "user", "content": user}]}
     req = urllib.request.Request("http://localhost:11434/api/chat", json.dumps(body).encode(),
                                  {"Content-Type": "application/json"})
     for wait in (30, 60, None):  # another Ollama client can hold the card; see chapter_run.chat
@@ -116,7 +150,7 @@ def styling(line: str, s: int, e: int) -> list[str]:
     return flags
 
 
-def parse(text: str, lines: dict, rejected: list | None = None) -> list[dict]:
+def parse(text: str, lines: dict, rejected: list | None = None, typed: bool = False) -> list[dict]:
     out = []
     for raw in text.splitlines():
         parts = [p.strip() for p in raw.strip().strip("-•").split("|")]
@@ -125,19 +159,55 @@ def parse(text: str, lines: dict, rejected: list | None = None) -> list[dict]:
                 rejected.append(raw.strip()[:200])  # not in '<line> | <words>' form
             continue
         out.append({"line": int(parts[0].strip("[]")), "words": parts[1].strip("\"'*` "),
-                    "unsure": len(parts) > 2 and parts[2].strip() == "?"})
+                    "unsure": len(parts) > 2 and parts[2].strip() == "?"}
+                   | ({"type": parts[2].strip().lower() if len(parts) > 2 and parts[2].strip() not in ("", "?")
+                       else None} if typed else {}))
     return out
 
 
+def named(line: str, s: int, surface: str) -> bool:
+    """A capitalised word that is not just the sentence's first word ('The stairwell' no, 'The Echo Tower' yes)."""
+    words = re.findall(r"[^\W\d_][\w'’-]*", surface)
+    initial = s == 0 or bool(re.search(r"[.!?\"“”*:—]\s*$", line[:s]))
+    return any(w[:1].isupper() and (i > 0 or not initial) and w.lower() not in DETERMINERS
+               for i, w in enumerate(words))
+
+
+def kind_defaults(kind: str) -> tuple[str, dict]:
+    """Model and options a kind runs with unless given. Locations (owner 2026-12-18): qwen3.5:9b, the provisional
+    working model, at temperature 0 and presence_penalty 0 as compared on ch036. Objects keep MODEL and OPTIONS."""
+    if kind == "locations":
+        return "qwen3.5:9b", {**OPTIONS, "temperature": 0, "presence_penalty": 0}
+    return MODEL, OPTIONS
+
+
 def run(chapter_text: list[str], occ: list[dict], line_offsets: list[int], key: str, cap: int, think: bool,
-        codex_names: dict | None = None) -> dict:
+        codex_names: dict | None = None, prompt: str = PROMPT, model: str | None = None,
+        options: dict | None = None) -> dict:
+    locations = prompt == LOCATIONS_PROMPT
     # the chapter's two heading lines ('book 6', 'chapter 036-...') are structure, not text (as in chapter_index)
     lines = {i: t for i, t in enumerate(chapter_text, 1) if t.strip() and i > 2}
-    calls, mentions, unverified, unparsed = [], [], [], []
-    for part in chunks(lines, cap):
-        c = chat("\n\n".join(f"[{n}] {lines[n]}" for n in part), think)
+    calls, mentions, unverified, unparsed, rejected, incomplete = [], [], [], [], [], []
+    queue = chunks(lines, cap)
+    while queue:
+        part = queue.pop(0)
+        c = chat("\n\n".join(f"[{n}] {lines[n]}" for n in part), think, prompt,
+                 **({"model": model, "options": options} if model else {}))
         calls.append({k: v for k, v in c.items() if k != "content"} | {"lines": [part[0], part[-1]]})
-        for m in parse(c["content"], lines, unparsed):
+        found = parse(c["content"], lines, unparsed, typed=locations)
+        if locations and c["truncated"]:
+            reached = [m["line"] for m in found if m["line"] in part]
+            last = max(reached) if reached else None
+            rest = [n for n in part if last is not None and n > last]
+            incomplete.append({"lines": [last, last] if last else [part[0], part[-1]],
+                               "reason": "reply cut off at the token cap while listing this line" if last
+                               else "reply cut off before reaching any line"})
+            if rest:
+                queue.insert(0, rest)  # ask again for the lines it never reached
+        for m in found:
+            if locations and not any(w.lower() not in DETERMINERS for w in re.findall(r"\w+", m["words"])):
+                rejected.append(m | {"reason": "only articles or punctuation"})
+                continue
             starts = find_all(lines.get(m["line"], ""), m["words"]) if m["line"] in part else []
             if not starts:
                 unverified.append(m)
@@ -146,7 +216,10 @@ def run(chapter_text: list[str], occ: list[dict], line_offsets: list[int], key: 
             for s in starts:
                 e = s + span_len(line, s, m["words"])
                 mentions.append({"line": m["line"], "start": s, "end": e, "surface": line[s:e],
-                                 "unsure": m["unsure"], "source": "model"})
+                                 "unsure": m["unsure"], "source": "model",
+                                 **({"type": m["type"] if m["type"] in LOCATION_TYPES else None,
+                                     "type_given": m["type"], "named": named(line, s, line[s:e])}
+                                    if locations else {})})
     # consolidate: dedupe spans, then attach every other exact (same-case) occurrence of each surface
     seen = {(x["line"], x["start"]) for x in mentions}
     unsure = {x["surface"]: x["unsure"] for x in mentions}
@@ -171,7 +244,8 @@ def run(chapter_text: list[str], occ: list[dict], line_offsets: list[int], key: 
         ent["lines"] = sorted(set(ent["lines"]) | {x["line"]})
         ent["styling"] |= set(styling(chapter_text[x["line"] - 1], x["start"], x["end"]))
         ent["mentions"].append({"line": x["line"], "occ": ids, "ref": f"{key}#{ids[0]}" if ids else None,
-                                "source": x["source"]})
+                                "source": x["source"],
+                                **({k: x[k] for k in ("type", "type_given", "named")} if "named" in x else {})})
     variants = {}
     for s in entries:
         variants.setdefault(re.sub(r"\s+", " ", fold(s)).strip("*_ "), []).append(s)
@@ -181,7 +255,18 @@ def run(chapter_text: list[str], occ: list[dict], line_offsets: list[int], key: 
         if hit:  # labelled, not dropped: the creator decides
             ent["codex_name"] = hit
         ent["variants"] = [v for v in variants[re.sub(r"\s+", " ", fold(s)).strip("*_ ")] if v != s]
-    return {"chapter": key, "think": think, "basis": "identification only: no owner, value, rank or approval",
+        if locations:  # only the model's own mentions are typed; a text match is evidence the words occur, no more
+            typed = [m for m in ent["mentions"] if m["source"] == "model"]
+            ent["types"] = sorted({m["type"] or "untyped" for m in typed})
+            ent["named"] = any(m["named"] for m in typed) or "location" in (ent.get("codex_name") or "")
+            ent["model_count"], ent["text_match_count"] = len(typed), ent["count"] - len(typed)
+            # temporary location identity: the first occurrence the model cited (unofficial ledger id); the
+            # description pass and any later record link to this, never to the surface text
+            ent["location_ref"] = next((m["ref"] for m in typed if m["ref"]), None)
+    extra = {}
+    if locations:
+        extra = {"rejected": rejected, "incomplete": incomplete}
+    res = {"chapter": key, "think": think, "basis": "identification only: no owner, value, rank or approval",
             "entries": list(entries.values()), "unverified": unverified, "unparsed": unparsed, "calls": calls,
             "counts": {"entries": len(entries), "mentions": len(uniq),
                        "model_mentions": sum(1 for x in uniq.values() if x["source"] == "model"),
@@ -189,16 +274,69 @@ def run(chapter_text: list[str], occ: list[dict], line_offsets: list[int], key: 
                        "unsure_entries": sum(1 for e in entries.values() if e["unsure"]),
                        "unverified": len(unverified), "unparsed_lines": len(unparsed),
                        "calls": len(calls), "truncated_calls": sum(1 for c in calls if c["truncated"])}}
+    if locations:
+        res.update(extra)
+        res["counts"].update(rejected=len(rejected), incomplete_lines=len(incomplete),
+                             named_entries=sum(1 for e in entries.values() if e["named"]),
+                             **{f"type_{t}": sum(1 for e in entries.values() if t in e["types"])
+                                for t in LOCATION_TYPES + ("untyped",)})
+    return res
 
 
-def note_md(res: dict) -> str:
-    out = ["---", f"chapter_number: '{res['chapter_number']}'", f"chapter: {res['chapter']}", "index_kind: objects", f"source: {res['source']['path']}",
+def locations_md(res: dict) -> list[str]:
+    out = []
+    if res.get("incomplete"):
+        out += ["> [!warning] Incomplete extraction", "> The model's reply was cut off; places on these lines may be "
+                "missing: " + "; ".join(f"L{i['lines'][0]}" + (f"–{i['lines'][1]}" if i["lines"][1] != i["lines"][0]
+                                                                    else "") + f" ({i['reason']})"
+                                            for i in res["incomplete"]), ""]
+    ents = res["entries"]
+    out += ["Type: the model's reading of the mention it cited. Named: a capitalised word beyond the sentence's first "
+            "word, or a Codex Locations match. Text matches: the same words elsewhere in the chapter, listed as "
+            "evidence that the words occur, not proof of the same place and never typed.", "",
+            "| type | named | unnamed |", "|---|---|---|"]
+    order = LOCATION_TYPES + ("untyped",)
+    for t in order:
+        n = [e for e in ents if t in e["types"]]
+        if n:
+            out.append(f"| {t} | {sum(1 for e in n if e['named'])} | {sum(1 for e in n if not e['named'])} |")
+    heads = {"structure": "Architectural spaces and structures", "terrain": "Terrain and environmental features",
+             "region": "Settlements, regions and larger environments", "material": "Environmental materials and vegetation",
+             "not_place": "Not locations (kept for review)", "ambiguous": "Ambiguous (kept for review)",
+             "untyped": "Untyped (the model gave no known type)"}
+    for t in order:
+        group = sorted((e for e in ents if e["types"] and e["types"][0] == t), key=lambda e: e["lines"][0])
+        if not group:
+            continue
+        out += ["", f"## {heads[t]}", ""]
+        for e in group:
+            flags = ", ".join((["named"] if e["named"] else []) + [f"also typed {x}" for x in e["types"][1:]]
+                              + e["styling"] + [f"variant of {v}" for v in e["variants"]]
+                              + ([f"also a Codex name: {e['codex_name']}"] if e.get("codex_name") else []))
+            model = [m for m in e["mentions"] if m["source"] == "model"]
+            other = [m for m in e["mentions"] if m["source"] != "model"]
+            out.append(f"- **{e['surface']}**" + (f" [{flags}]" if flags else "") + ": "
+                       + ", ".join(m["ref"] or f"L{m['line']}" for m in model)
+                       + (f" · text matches ×{len(other)}: " + ", ".join(m["ref"] or f"L{m['line']}" for m in other[:6])
+                          + (" …" if len(other) > 6 else "") if other else ""))
+    if res.get("rejected"):
+        out += ["", "## Rejected candidates", ""]
+        out += [f"- L{r['line']}: {r['words']!r} ({r['reason']})" for r in res["rejected"]]
+    return out
+
+
+def note_md(res: dict, kind: str = "objects") -> str:
+    out = ["---", f"chapter_number: '{res['chapter_number']}'", f"chapter: {res['chapter']}", f"index_kind: {kind}", f"source: {res['source']['path']}",
            f"source_sha256: {res['source']['sha256']}", "index_basis: identification only",
            "ids: temporary (unofficial Lexicon ledger)", "tags:", "- codex/index", "---", "",
-           f"# Objects · {res['chapter']}", "",
-           "Identification only: every object the text mentions, as worded. No owner, value, rank or approval.",
+           f"# {kind.capitalize()} · {res['chapter']}", "",
+           ("Identification only: every object the text mentions, as worded. No owner, value, rank or approval."
+            if kind == "objects" else
+            "Identification only: every place the text mentions, as worded. No coordinates, size or connections."),
            "Count is information, not priority. `?` = the model was unsure; kept for review.", ""]
-    for e in sorted(res["entries"], key=lambda e: e["lines"][0]):
+    if kind == "locations":
+        out += locations_md(res)
+    for e in sorted(res["entries"], key=lambda e: e["lines"][0]) if kind != "locations" else []:
         flags = ", ".join(e["styling"] + (["?"] if e["unsure"] else []) + [f"variant of {v}" for v in e["variants"]]
                           + ([f"also a Codex name: {e['codex_name']}"] if e.get("codex_name") else []))
         refs = ", ".join(m["ref"] or f"L{m['line']}" for m in e["mentions"][:6]) + (" …" if len(e["mentions"]) > 6 else "")
@@ -207,15 +345,15 @@ def note_md(res: dict) -> str:
     if res["unverified"]:
         out += ["", "## Not found in the cited line (kept for review)", ""]
         out += [f"- L{u['line']}: {u['words']}" + (" | ?" if u["unsure"] else "") for u in res["unverified"]]
-    if res["calls"] and any(c["truncated"] for c in res["calls"]):
+    if kind != "locations" and res["calls"] and any(c["truncated"] for c in res["calls"]):
         cut = [f"{c['lines'][0]}–{c['lines'][1]}" for c in res["calls"] if c["truncated"]]
-        out += ["", f"> Output cut off at the token cap for lines {', '.join(cut)}: objects late in those lines may be missing."]
+        out += ["", f"> Output cut off at the token cap for lines {', '.join(cut)}: {kind} late in those lines may be missing."]
     return "\n".join(out) + "\n"
 
 
 def settings(a) -> dict:
-    return {"model": MODEL, "options": OPTIONS, "chunk": a.chunk, "think": a.think, "prompt_sha": __import__(
-        "hashlib").sha256(PROMPT.encode()).hexdigest()[:12]}
+    return {"model": a.model, "options": a.options, "chunk": a.chunk, "think": a.think, "prompt_sha": __import__(
+        "hashlib").sha256(PROMPTS[a.kind].encode()).hexdigest()[:12]}
 
 
 def done(base: str, meta: dict, cfg: dict) -> dict | None:
@@ -228,7 +366,7 @@ def done(base: str, meta: dict, cfg: dict) -> dict | None:
 
 def process(meta: dict, a, names: dict, cfg: dict) -> tuple[dict, bool]:
     folder, num = chapter_folder(meta)
-    base = os.path.join(a.out, folder, f"{num} objects" + (" (think)" if a.think else ""))
+    base = os.path.join(a.out, folder, f"{num} {a.kind}" + (" (think)" if a.think else ""))
     old = done(base, meta, cfg)
     if old:
         return old, False
@@ -240,14 +378,15 @@ def process(meta: dict, a, names: dict, cfg: dict) -> tuple[dict, bool]:
         pos += len(ln) + 1
     occ = read_occurrences(os.path.join(a.ledger, "chapters", meta["chapter_key"], "occurrences.tsv"))
     t = time.time()
-    res = run(text, occ, offsets, meta["chapter_key"], a.chunk, a.think, names)
+    res = run(text, occ, offsets, meta["chapter_key"], a.chunk, a.think, names, PROMPTS[a.kind],
+              **({"model": a.model, "options": a.options} if a.kind != "objects" else {}))
     res["seconds_total"] = round(time.time() - t, 1)
     res["chapter_number"] = num
     res["source"] = {"path": meta["path"], "sha256": meta["sha256"]}
     res["settings"] = cfg
     os.makedirs(os.path.dirname(base), exist_ok=True)
     json.dump(res, open(base + ".json.part", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-    open(base + ".md", "w", encoding="utf-8").write(note_md(res))
+    open(base + ".md", "w", encoding="utf-8").write(note_md(res, a.kind))
     os.replace(base + ".json.part", base + ".json")  # the .json is the checkpoint: written last
     return res, True
 
@@ -258,10 +397,22 @@ def main(argv=None) -> int:
     ap.add_argument("--out", required=True)
     ap.add_argument("--chapter", action="append")
     ap.add_argument("--all", action="store_true", help="every chapter of the ledger, resuming finished ones")
+    ap.add_argument("--kind", choices=sorted(PROMPTS), default="objects")
     ap.add_argument("--chunk", type=int, default=6000)
     ap.add_argument("--think", action="store_true")
+    ap.add_argument("--model", help="Ollama tag (default: the kind's own, see kind_defaults)")
+    ap.add_argument("--option", action="append", default=[], help="name=number over the kind's options")
     ap.add_argument("--vault", default=os.path.join(os.path.dirname(os.path.dirname(HERE)), "codex_vault"))
     a = ap.parse_args(argv)
+    model, a.options = kind_defaults(a.kind)
+    a.model = a.model or model
+    a.options = dict(a.options)
+    for o in a.option:
+        k, v = o.split("=", 1)
+        if k not in a.options:
+            print(f"unknown option {k}; known: {sorted(a.options)}", file=sys.stderr)
+            return 2
+        a.options[k] = float(v) if "." in v else int(v)
     manifest = json.load(open(os.path.join(a.ledger, "manifest.json"), encoding="utf-8"))
     a.source_root = manifest["source_root"]
     chapters = {c["chapter_key"]: c for c in manifest["chapters"]}
@@ -271,8 +422,11 @@ def main(argv=None) -> int:
         return 2
     import chapter_index
     _, tok = chapter_index.lexicon(chapter_index.DEFAULT_ENGAIN)
+    # objects: flag surfaces that are another kind of Codex entry; locations: flag every Codex entry, so a named
+    # place links to its Locations note (a label for the creator, not a merge)
     names = {" ".join(form).lower(): f"{v['group'][:-1].lower()} {v['title']}"
-             for form, v in chapter_index.codex_names(a.vault, tok).items() if v["group"] != "Objects"}
+             for form, v in chapter_index.codex_names(a.vault, tok).items()
+             if a.kind != "objects" or v["group"] != "Objects"}
     cfg = settings(a)
     report = {"settings": cfg, "ledger_chapters": len(chapters), "processed": [], "resumed": [], "failed": []}
     t0 = time.time()
@@ -293,7 +447,7 @@ def main(argv=None) -> int:
                          "truncated_calls", "seconds")}
     report["wall_seconds_this_run"] = round(time.time() - t0, 1)
     os.makedirs(a.out, exist_ok=True)
-    json.dump(report, open(os.path.join(a.out, "objects_run.json"), "w", encoding="utf-8"), indent=1)
+    json.dump(report, open(os.path.join(a.out, f"{a.kind}_run.json"), "w", encoding="utf-8"), indent=1)
     print(json.dumps(report["totals"]), f"failed {len(report['failed'])}")
     return 1 if report["failed"] else 0
 

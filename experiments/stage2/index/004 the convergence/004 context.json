@@ -1,0 +1,7727 @@
+{
+ "chapter": "book_of_genesis/the_convergence",
+ "chapter_number": "004",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "87776b6615c4",
+  "descriptions_sha": "6806fd96fe38"
+ },
+ "source": {
+  "path": "book_01_book_of_genesis/004_the_convergence.md",
+  "sha256": "421829830d13cf031477540bab03b0b200eb101507a88e8d23510775c13864d5"
+ },
+ "subjects": [
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "the earth",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_convergence#w20occ83"
+    },
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_convergence#w116"
+    }
+   ],
+   "types": [
+    "material",
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 4,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 14,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 24,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1717occ4",
+     "occs": [
+      "w1717occ4"
+     ],
+     "line": 30,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1717occ5",
+     "occs": [
+      "w1717occ5"
+     ],
+     "line": 66,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1717occ6",
+     "occs": [
+      "w1717occ6"
+     ],
+     "line": 76,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 84,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     84,
+     84
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    14,
+    24,
+    30,
+    66,
+    76,
+    84
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 84,
+     "words": "descended to Earth's core",
+     "ref": "book_of_genesis/the_convergence#w2155occ2",
+     "place": "Earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 1278,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | adjective\no5 | place\no6 | place\no7 | figurative\nf1 | no"
+  },
+  {
+   "key": "water's edge",
+   "variants": [
+    {
+     "surface": "the water's edge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w571",
+     "occs": [
+      "w571",
+      "p117",
+      "w561"
+     ],
+     "line": 4,
+     "text": "water's edge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the water's edge",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "the earth itself",
+     "ref": "book_of_genesis/the_convergence#w20occ2",
+     "place": "the water's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "the water's edge",
+     "ref": "book_of_genesis/the_convergence#w20occ3",
+     "place": "the water's edge",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "sand",
+     "ref": "book_of_genesis/the_convergence#w1312",
+     "place": "the water's edge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "where Kyreth and Torhh had been working water-patterns each dawn",
+     "occ": [
+      "w29",
+      "w1846",
+      "w24",
+      "w1711",
+      "w98",
+      "w244",
+      "w635",
+      "w571occ2",
+      "p189",
+      "w97",
+      "w198",
+      "w1674"
+     ],
+     "ref": "book_of_genesis/the_convergence#w29",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 747,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\n4 | surroundings | where Kyreth and Torhh had been working water-patterns each dawn"
+  },
+  {
+   "key": "interior of the island",
+   "variants": [
+    {
+     "surface": "the interior of the island",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2062",
+     "occs": [
+      "w2062",
+      "w38occ2",
+      "w20occ5",
+      "w2063"
+     ],
+     "line": 4,
+     "text": "interior of the island",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the interior of the island",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "interior of the island",
+     "ref": "book_of_genesis/the_convergence#w2062",
+     "place": "the interior of the island",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "water's edge",
+     "ref": "book_of_genesis/the_convergence#w571",
+     "place": "the interior of the island",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "deep ocean",
+     "ref": "book_of_genesis/the_convergence#w494",
+     "place": "the interior of the island",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "water's edge",
+     "occ": [
+      "w571",
+      "p117",
+      "w561"
+     ],
+     "ref": "book_of_genesis/the_convergence#w571",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 685,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n4 | surroundings | water's edge"
+  },
+  {
+   "key": "island",
+   "variants": [
+    {
+     "surface": "the island",
+     "types": [
+      "region",
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ5"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2063",
+     "occs": [
+      "w2063"
+     ],
+     "line": 4,
+     "text": "island",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2063occ2",
+     "occs": [
+      "w2063occ2"
+     ],
+     "line": 8,
+     "text": "island",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2063occ3",
+     "occs": [
+      "w2063occ3"
+     ],
+     "line": 14,
+     "text": "island",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2063occ4",
+     "occs": [
+      "w2063occ4"
+     ],
+     "line": 50,
+     "text": "island",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2063occ5",
+     "occs": [
+      "w2063occ5"
+     ],
+     "line": 162,
+     "text": "island",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the island",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6,
+    8,
+    14,
+    50,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "water's edge",
+     "ref": "book_of_genesis/the_convergence#w571",
+     "place": "the island",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "interior of the island",
+     "ref": "book_of_genesis/the_convergence#w2062",
+     "place": "the island",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "sand",
+     "ref": "book_of_genesis/the_convergence#w1312",
+     "place": "the island",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "higher slopes",
+     "ref": "book_of_genesis/the_convergence#w193occ3",
+     "place": "the island",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "sun-exposed beaches",
+     "ref": "book_of_genesis/the_convergence#w797",
+     "place": "the island",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "caves and crevices",
+     "ref": "book_of_genesis/the_convergence#w548",
+     "place": "the island",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "vegetation",
+     "ref": "book_of_genesis/the_convergence#w433occ2",
+     "place": "the island",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "tree line",
+     "ref": "book_of_genesis/the_convergence#w1371occ4",
+     "place": "the island",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "water's edge",
+     "occ": [
+      "w571",
+      "p117",
+      "w561"
+     ],
+     "ref": "book_of_genesis/the_convergence#w571",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "interior of the island",
+     "occ": [
+      "w2062",
+      "w38occ2",
+      "w20occ5",
+      "w2063"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2062",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "sand",
+     "occ": [
+      "w1312"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1312",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "sand",
+     "occ": [
+      "w1312occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1312occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "island's geological structure",
+     "occ": [
+      "w2063occ3",
+      "p117occ5",
+      "w475",
+      "w1594"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2063occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "seismic disturbance across the entire island",
+     "occ": [
+      "w2075occ2",
+      "w1503",
+      "w84occ2",
+      "w20occ58",
+      "w381",
+      "w2063occ4"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2075occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "higher slopes",
+     "occ": [
+      "w193occ3",
+      "w438occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w193occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "sun-exposed beaches",
+     "occ": [
+      "w797",
+      "p189occ69",
+      "w2442",
+      "w2072occ3"
+     ],
+     "ref": "book_of_genesis/the_convergence#w797",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "caves and crevices",
+     "occ": [
+      "w548",
+      "w24occ32",
+      "w2151occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w548",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "vegetation",
+     "occ": [
+      "w433occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w433occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "tree line",
+     "occ": [
+      "w1371occ4",
+      "w1372occ5"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1371occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.1,
+    "truncated": false,
+    "prompt_tokens": 1194,
+    "generated_tokens": 166,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n4 | surroundings | water's edge\n4 | surroundings | interior of the island\n6 | surroundings | sand\n14 | surroundings | sand\n14 | surroundings | island's geological structure\n50 | surroundings | seismic disturbance across the entire island\n162 | surroundings | higher slopes\n162 | surroundings | sun-exposed beaches\n162 | surroundings | caves and crevices\n162 | surroundings | vegetation\n162 | surroundings | tree line"
+  },
+  {
+   "key": "sand",
+   "variants": [
+    {
+     "surface": "sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1312"
+    },
+    {
+     "surface": "the sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ16"
+    },
+    {
+     "surface": "Sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w2218"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1312",
+     "occs": [
+      "w1312"
+     ],
+     "line": 6,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ2",
+     "occs": [
+      "w1312occ2"
+     ],
+     "line": 14,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ3",
+     "occs": [
+      "w1312occ3"
+     ],
+     "line": 20,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ4",
+     "occs": [
+      "w1312occ4"
+     ],
+     "line": 36,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ5",
+     "occs": [
+      "w1312occ5"
+     ],
+     "line": 44,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ6",
+     "occs": [
+      "w1312occ6"
+     ],
+     "line": 60,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ7",
+     "occs": [
+      "w1312occ7"
+     ],
+     "line": 62,
+     "text": "sand",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2218",
+     "occs": [
+      "w2218"
+     ],
+     "line": 64,
+     "text": "Sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ8",
+     "occs": [
+      "w1312occ8"
+     ],
+     "line": 68,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ9",
+     "occs": [
+      "w1312occ9"
+     ],
+     "line": 72,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ10",
+     "occs": [
+      "w1312occ10"
+     ],
+     "line": 72,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ11",
+     "occs": [
+      "w1312occ11"
+     ],
+     "line": 98,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ12",
+     "occs": [
+      "w1312occ12"
+     ],
+     "line": 102,
+     "text": "sand",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ13",
+     "occs": [
+      "w1312occ13"
+     ],
+     "line": 122,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ14",
+     "occs": [
+      "w1312occ14"
+     ],
+     "line": 138,
+     "text": "sand",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     62,
+     66
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     138,
+     138
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "forest",
+   "variants": [
+    {
+     "surface": "the forest",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ6"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1413",
+     "occs": [
+      "w1413"
+     ],
+     "line": 8,
+     "text": "forest",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1413occ2",
+     "occs": [
+      "w1413occ2"
+     ],
+     "line": 16,
+     "text": "forest",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1413occ3",
+     "occs": [
+      "w1413occ3"
+     ],
+     "line": 24,
+     "text": "forest",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1413occ4",
+     "occs": [
+      "w1413occ4"
+     ],
+     "line": 72,
+     "text": "forest",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2444",
+     "occs": [
+      "w2444"
+     ],
+     "line": 162,
+     "text": "Forest",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "island's center",
+   "variants": [
+    {
+     "surface": "the island's center",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ10"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2063occ2",
+     "occs": [
+      "w2063occ2",
+      "p117occ3",
+      "w2070"
+     ],
+     "line": 8,
+     "text": "island's center",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the island's center",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "beaches",
+     "ref": "book_of_genesis/the_convergence#w2072",
+     "place": "the island's center",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "the mountain",
+     "ref": "book_of_genesis/the_convergence#w20occ11",
+     "place": "the island's center",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "rose like a sleeping titan",
+     "ref": "book_of_genesis/the_convergence#w422",
+     "place": "the island's center",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "toward the island's center",
+     "ref": "book_of_genesis/the_convergence#w174",
+     "place": "the island's center",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "from the beaches",
+     "ref": "book_of_genesis/the_convergence#w63occ3",
+     "place": "the island's center",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "the mountain that rose like a sleeping titan from the beaches",
+     "occ": [
+      "w20occ11",
+      "w717",
+      "w60occ4",
+      "w422",
+      "w32occ2",
+      "w27occ3",
+      "w1125",
+      "w2071",
+      "w63occ3",
+      "w20occ12",
+      "w2072"
+     ],
+     "ref": "book_of_genesis/the_convergence#w20occ11",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 688,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\n8 | surroundings | the mountain that rose like a sleeping titan from the beaches"
+  },
+  {
+   "key": "mountain",
+   "variants": [
+    {
+     "surface": "the mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ11"
+    },
+    {
+     "surface": "The mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w10occ53"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w717",
+     "occs": [
+      "w717"
+     ],
+     "line": 8,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ2",
+     "occs": [
+      "w717occ2"
+     ],
+     "line": 22,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ3",
+     "occs": [
+      "w717occ3"
+     ],
+     "line": 28,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ4",
+     "occs": [
+      "w717occ4"
+     ],
+     "line": 32,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ5",
+     "occs": [
+      "w717occ5"
+     ],
+     "line": 40,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ6",
+     "occs": [
+      "w717occ6"
+     ],
+     "line": 52,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ7",
+     "occs": [
+      "w717occ7"
+     ],
+     "line": 56,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ8",
+     "occs": [
+      "w717occ8"
+     ],
+     "line": 76,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ9",
+     "occs": [
+      "w717occ9"
+     ],
+     "line": 92,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ10",
+     "occs": [
+      "w717occ10"
+     ],
+     "line": 96,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ11",
+     "occs": [
+      "w717occ11"
+     ],
+     "line": 96,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ12",
+     "occs": [
+      "w717occ12"
+     ],
+     "line": 106,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ13",
+     "occs": [
+      "w717occ13"
+     ],
+     "line": 112,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ14",
+     "occs": [
+      "w717occ14"
+     ],
+     "line": 112,
+     "text": "mountain",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ15",
+     "occs": [
+      "w717occ15"
+     ],
+     "line": 122,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ16",
+     "occs": [
+      "w717occ16"
+     ],
+     "line": 140,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ17",
+     "occs": [
+      "w717occ17"
+     ],
+     "line": 152,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ18",
+     "occs": [
+      "w717occ18"
+     ],
+     "line": 154,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2439",
+     "occs": [
+      "w2439"
+     ],
+     "line": 162,
+     "text": "Mountain",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     20,
+     24
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     112,
+     112
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountain",
+     "status": "described",
+     "facts": 12
+    },
+    {
+     "surface": "The mountain",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    20,
+    22,
+    24,
+    28,
+    32,
+    34,
+    40,
+    52,
+    56,
+    76,
+    92,
+    96,
+    106,
+    112,
+    122,
+    140,
+    152,
+    154,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "rose like a sleeping titan",
+     "ref": "book_of_genesis/the_convergence#w422",
+     "place": "the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "beaches",
+     "ref": "book_of_genesis/the_convergence#w2072",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "twenty, thirty, forty massive beings",
+     "ref": "book_of_genesis/the_convergence#w465occ2",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "descended from the mountain",
+     "ref": "book_of_genesis/the_convergence#w2155",
+     "place": "the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 32,
+     "words": "converging on the beaches",
+     "ref": "book_of_genesis/the_convergence#w180",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "stopped at the tree line",
+     "ref": "book_of_genesis/the_convergence#w2158",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "largest",
+     "ref": "book_of_genesis/the_convergence#w1422",
+     "place": "the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 40,
+     "words": "charcoal-grey flesh",
+     "ref": "book_of_genesis/the_convergence#w1387occ3",
+     "place": "the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 40,
+     "words": "white striations",
+     "ref": "book_of_genesis/the_convergence#w2131occ2",
+     "place": "the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 40,
+     "words": "deep as glacial ice",
+     "ref": "book_of_genesis/the_convergence#w494occ4",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "gestured toward the kneeling Giant",
+     "ref": "book_of_genesis/the_convergence#w2197",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "assembled at the tree line",
+     "ref": "book_of_genesis/the_convergence#w1549occ2",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 152,
+     "words": "burnt-red desert forms",
+     "ref": "book_of_genesis/the_convergence#w1385occ7",
+     "place": "The mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 152,
+     "words": "copper-grey underground Giant",
+     "ref": "book_of_genesis/the_convergence#w1386occ2",
+     "place": "The mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 152,
+     "words": "mineral deposits that sparkled in afternoon light",
+     "ref": "book_of_genesis/the_convergence#w436occ2",
+     "place": "The mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 152,
+     "words": "loose semicircle",
+     "ref": "book_of_genesis/the_convergence#w1416occ2",
+     "place": "The mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 152,
+     "words": "afternoon light",
+     "ref": "book_of_genesis/the_convergence#w1738",
+     "place": "The mountain",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "beaches",
+     "occ": [
+      "w2072"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2072",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "function",
+     "words": "trembled",
+     "occ": [
+      "w2115"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2115",
+     "in_pass2": false
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "moving with the deliberate patience of mountain stone",
+     "occ": [
+      "w789",
+      "w88occ3",
+      "w20occ30",
+      "w1852occ2",
+      "w474",
+      "w38occ7",
+      "w717occ3",
+      "w340occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w789",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "descended from the mountain",
+     "occ": [
+      "w2155",
+      "w63occ11",
+      "w20occ34",
+      "w717occ4"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2155",
+     "in_pass2": true
+    },
+    {
+     "line": 40,
+     "kind": "appearance",
+     "words": "charcoal-grey flesh bore white striations",
+     "occ": [
+      "w1387occ3",
+      "p189occ19",
+      "w1388occ4",
+      "w790occ2",
+      "w1509occ2",
+      "w2131occ2",
+      "w2141occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1387occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "gestured toward the kneeling Giant",
+     "occ": [
+      "w2197",
+      "w174occ6",
+      "w20occ63",
+      "w1956occ2",
+      "w1399occ8"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2197",
+     "in_pass2": true
+    },
+    {
+     "line": 56,
+     "kind": "surroundings",
+     "words": "kneeling mountain Giant",
+     "occ": [
+      "w1956occ3",
+      "w717occ7",
+      "w1399occ11"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1956occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 76,
+     "kind": "surroundings",
+     "words": "mountain Giant who had first knelt",
+     "occ": [
+      "w717occ8",
+      "w1399occ15",
+      "w81occ2",
+      "w98occ16",
+      "w70occ6",
+      "w564occ5"
+     ],
+     "ref": "book_of_genesis/the_convergence#w717occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 92,
+     "kind": "surroundings",
+     "words": "mountain Giant made another sound",
+     "occ": [
+      "w717occ9",
+      "w1399occ22",
+      "w393occ7",
+      "w1484occ2",
+      "w567occ6"
+     ],
+     "ref": "book_of_genesis/the_convergence#w717occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "mountain Giants want to approach",
+     "occ": [
+      "w717occ10",
+      "w1378occ12",
+      "w2294",
+      "w71occ21",
+      "w560"
+     ],
+     "ref": "book_of_genesis/the_convergence#w717occ10",
+     "in_pass2": false
+    },
+    {
+     "line": 106,
+     "kind": "surroundings",
+     "words": "mountain cities",
+     "occ": [
+      "w717occ12",
+      "w718"
+     ],
+     "ref": "book_of_genesis/the_convergence#w717occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 112,
+     "kind": "surroundings",
+     "words": "mountain Giant holding Senareth",
+     "occ": [
+      "w717occ13",
+      "w1399occ24",
+      "w2162occ2",
+      "w1097occ23"
+     ],
+     "ref": "book_of_genesis/the_convergence#w717occ13",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "surroundings",
+     "words": "mountain Giant to lower them",
+     "occ": [
+      "w717occ15",
+      "w1399occ27",
+      "w71occ27",
+      "w194",
+      "w147occ15"
+     ],
+     "ref": "book_of_genesis/the_convergence#w717occ15",
+     "in_pass2": false
+    },
+    {
+     "line": 140,
+     "kind": "surroundings",
+     "words": "mountain Giant had made",
+     "occ": [
+      "w717occ16",
+      "w1399occ31",
+      "w98occ26",
+      "w393occ10"
+     ],
+     "ref": "book_of_genesis/the_convergence#w717occ16",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "mountain Giant approached Senareth",
+     "occ": [
+      "w717occ17",
+      "w1399occ33",
+      "w1579occ4",
+      "w1097occ34"
+     ],
+     "ref": "book_of_genesis/the_convergence#w717occ17",
+     "in_pass2": false
+    },
+    {
+     "line": 154,
+     "kind": "surroundings",
+     "words": "mountain ones",
+     "occ": [
+      "w717occ18",
+      "w1377occ4"
+     ],
+     "ref": "book_of_genesis/the_convergence#w717occ18",
+     "in_pass2": false
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "Mountain Giants claimed the higher slopes",
+     "occ": [
+      "w2439",
+      "w1378occ21",
+      "w2440",
+      "w20occ139",
+      "w193occ3",
+      "w438occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2439",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 9.7,
+    "truncated": false,
+    "prompt_tokens": 2674,
+    "generated_tokens": 384,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\no15 | place\no16 | place\no17 | place\no18 | place\no19 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\n8 | surroundings | beaches\n22 | function | trembled\n28 | appearance | moving with the deliberate patience of mountain stone\n32 | surroundings | descended from the mountain\n40 | appearance | charcoal-grey flesh bore white striations\n52 | surroundings | gestured toward the kneeling Giant\n56 | surroundings | kneeling mountain Giant\n76 | surroundings | mountain Giant who had first knelt\n92 | surroundings | mountain Giant made another sound\n96 | surroundings | mountain Giants want to approach\n106 | surroundings | mountain cities\n112 | surroundings | mountain Giant holding Senareth\n122 | surroundings | mountain Giant to lower them\n140 | surroundings | mountain Giant had made\n152 | surroundings | mountain Giant approached Senareth\n154 | surroundings | mountain ones\n162 | surroundings | Mountain Giants claimed the higher slopes"
+  },
+  {
+   "key": "beaches",
+   "variants": [
+    {
+     "surface": "the beaches",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ12"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2072",
+     "occs": [
+      "w2072"
+     ],
+     "line": 8,
+     "text": "beaches",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2072occ2",
+     "occs": [
+      "w2072occ2"
+     ],
+     "line": 32,
+     "text": "beaches",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2072occ3",
+     "occs": [
+      "w2072occ3"
+     ],
+     "line": 162,
+     "text": "beaches",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the beaches",
+     "status": "described",
+     "facts": 14
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    30,
+    32,
+    34,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "the island's center",
+     "ref": "book_of_genesis/the_convergence#w20occ10",
+     "place": "the beaches",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "the mountain",
+     "ref": "book_of_genesis/the_convergence#w20occ11",
+     "place": "the beaches",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "the beaches",
+     "ref": "book_of_genesis/the_convergence#w20occ12",
+     "place": "the beaches",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "stone-flesh",
+     "ref": "book_of_genesis/the_convergence#w340occ3",
+     "place": "the beaches",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "desert sandstone",
+     "ref": "book_of_genesis/the_convergence#w1508",
+     "place": "the beaches",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "cool coastal morning",
+     "ref": "book_of_genesis/the_convergence#w2144",
+     "place": "the beaches",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "Copper-grey forms",
+     "ref": "book_of_genesis/the_convergence#w2145",
+     "place": "the beaches",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "mineral deposits",
+     "ref": "book_of_genesis/the_convergence#w436",
+     "place": "the beaches",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "Green-brown Giants",
+     "ref": "book_of_genesis/the_convergence#w2149",
+     "place": "the beaches",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "moss growing in the crevices",
+     "ref": "book_of_genesis/the_convergence#w2150",
+     "place": "the beaches",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "small plants sprouting from their shoulders",
+     "ref": "book_of_genesis/the_convergence#w1634occ2",
+     "place": "the beaches",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "converging on the beaches",
+     "ref": "book_of_genesis/the_convergence#w180",
+     "place": "the beaches",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "stopped at the tree line",
+     "ref": "book_of_genesis/the_convergence#w2158",
+     "place": "the beaches",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "forming a semicircle",
+     "ref": "book_of_genesis/the_convergence#w120",
+     "place": "the beaches",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "toward the mountain that rose like a sleeping titan from the beaches",
+     "occ": [
+      "w174occ2",
+      "w20occ11",
+      "w717",
+      "w60occ4",
+      "w422",
+      "w32occ2",
+      "w27occ3",
+      "w1125",
+      "w2071",
+      "w63occ3",
+      "w20occ12",
+      "w2072"
+     ],
+     "ref": "book_of_genesis/the_convergence#w174occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "converging on the beaches where the Nephoretti had landed nine days ago",
+     "occ": [
+      "w180",
+      "w605occ4",
+      "w20occ35",
+      "w2072occ2",
+      "w29occ2",
+      "w20occ36",
+      "w688occ4",
+      "w98occ8",
+      "w1353",
+      "w2057occ2",
+      "w2003",
+      "w275"
+     ],
+     "ref": "book_of_genesis/the_convergence#w180",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "function",
+     "words": "Desert Giants spread across the sun-exposed beaches",
+     "occ": [
+      "w2441",
+      "w1378occ22",
+      "w440",
+      "w84occ6",
+      "w20occ140",
+      "w797",
+      "p189occ69",
+      "w2442",
+      "w2072occ3"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2441",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.8,
+    "truncated": false,
+    "prompt_tokens": 1173,
+    "generated_tokens": 145,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | yes\nf13 | no\nf14 | no\n8 | surroundings | toward the mountain that rose like a sleeping titan from the beaches\n32 | surroundings | converging on the beaches where the Nephoretti had landed nine days ago\n162 | function | Desert Giants spread across the sun-exposed beaches"
+  },
+  {
+   "key": "inland",
+   "variants": [
+    {
+     "surface": "inland",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w608"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w608",
+     "occs": [
+      "w608"
+     ],
+     "line": 10,
+     "text": "inland",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "inland",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "inland",
+     "occ": [
+      "w608"
+     ],
+     "ref": "book_of_genesis/the_convergence#w608",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 604,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n10 | surroundings | inland"
+  },
+  {
+   "key": "island's geological structure",
+   "variants": [
+    {
+     "surface": "the island's geological structure",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ17"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2063occ3",
+     "occs": [
+      "w2063occ3",
+      "p117occ5",
+      "w475",
+      "w1594"
+     ],
+     "line": 14,
+     "text": "island's geological structure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the island's geological structure",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "stone and compressed sediment",
+     "ref": "book_of_genesis/the_convergence#w340",
+     "place": "the island's geological structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "downward into the island's geological structure",
+     "ref": "book_of_genesis/the_convergence#w1004",
+     "place": "the island's geological structure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "function",
+     "words": "extending consciousness-touch downward into the island's geological structure",
+     "occ": [
+      "w959",
+      "w30occ2",
+      "p189occ7",
+      "w597",
+      "w1004",
+      "w65",
+      "w20occ17",
+      "w2063occ3",
+      "p117occ5",
+      "w475",
+      "w1594"
+     ],
+     "ref": "book_of_genesis/the_convergence#w959",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 673,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n14 | function | extending consciousness-touch downward into the island's geological structure"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w340"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 14,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 28,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 30,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 48,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 56,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 62,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ7",
+     "occs": [
+      "w340occ7"
+     ],
+     "line": 68,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ8",
+     "occs": [
+      "w340occ8"
+     ],
+     "line": 78,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ9",
+     "occs": [
+      "w340occ9"
+     ],
+     "line": 82,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ10",
+     "occs": [
+      "w340occ10"
+     ],
+     "line": 104,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ11",
+     "occs": [
+      "w340occ11"
+     ],
+     "line": 108,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ12",
+     "occs": [
+      "w340occ12"
+     ],
+     "line": 128,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2395",
+     "occs": [
+      "w2395"
+     ],
+     "line": 142,
+     "text": "Stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ13",
+     "occs": [
+      "w340occ13"
+     ],
+     "line": 168,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     168,
+     168
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "compressed sediment",
+   "variants": [
+    {
+     "surface": "compressed sediment",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w127"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w127",
+     "occs": [
+      "w127",
+      "w2091"
+     ],
+     "line": 14,
+     "text": "compressed sediment",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "tree line",
+   "variants": [
+    {
+     "surface": "the tree line",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ20"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1371",
+     "occs": [
+      "w1371",
+      "w1372"
+     ],
+     "line": 16,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1371occ2",
+     "occs": [
+      "w1371occ2",
+      "w1372occ2"
+     ],
+     "line": 34,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1371occ3",
+     "occs": [
+      "w1371occ3",
+      "w1372occ3"
+     ],
+     "line": 52,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1371occ4",
+     "occs": [
+      "w1371occ4",
+      "w1372occ5"
+     ],
+     "line": 162,
+     "text": "tree line",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the tree line",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16,
+    34,
+    52,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "the forest",
+     "ref": "book_of_genesis/the_convergence#w20occ22",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 16,
+     "words": "backing toward the tree line",
+     "ref": "book_of_genesis/the_convergence#w2098",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "stopped at the tree line",
+     "ref": "book_of_genesis/the_convergence#w2158",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "forming a semicircle",
+     "ref": "book_of_genesis/the_convergence#w120",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 52,
+     "words": "assembled at the tree line",
+     "ref": "book_of_genesis/the_convergence#w1549occ2",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "at the tree line",
+     "ref": "book_of_genesis/the_convergence#w220occ14",
+     "place": "the tree line",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "the tree line",
+     "ref": "book_of_genesis/the_convergence#w20occ144",
+     "place": "the tree line",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "the forest",
+     "occ": [
+      "w20occ22",
+      "w1413occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w20occ22",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "backing toward the tree line",
+     "occ": [
+      "w2098",
+      "w174occ3",
+      "w20occ20",
+      "w1371",
+      "w1372"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2098",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "stopped at the tree line",
+     "occ": [
+      "w2158",
+      "w220occ3",
+      "w20occ37",
+      "w1371occ2",
+      "w1372occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2158",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "forming a semicircle",
+     "occ": [
+      "w120",
+      "w27occ8",
+      "w1417"
+     ],
+     "ref": "book_of_genesis/the_convergence#w120",
+     "in_pass2": true
+    },
+    {
+     "line": 52,
+     "kind": "surroundings",
+     "words": "assembled at the tree line",
+     "occ": [
+      "w1549occ2",
+      "w220occ4",
+      "w20occ60",
+      "w1371occ3",
+      "w1372occ3"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1549occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "at the tree line",
+     "occ": [
+      "w220occ14",
+      "w20occ144",
+      "w1371occ4",
+      "w1372occ5"
+     ],
+     "ref": "book_of_genesis/the_convergence#w220occ14",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "the tree line",
+     "occ": [
+      "w20occ144",
+      "w1371occ4",
+      "w1372occ5"
+     ],
+     "ref": "book_of_genesis/the_convergence#w20occ144",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 1044,
+    "generated_tokens": 128,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n16 | surroundings | the forest\n16 | surroundings | backing toward the tree line\n34 | surroundings | stopped at the tree line\n34 | surroundings | forming a semicircle\n52 | surroundings | assembled at the tree line\n162 | surroundings | at the tree line\n162 | surroundings | the tree line"
+  },
+  {
+   "key": "beach",
+   "variants": [
+    {
+     "surface": "the beach",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ24"
+    },
+    {
+     "surface": "beach",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1342occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1342",
+     "occs": [
+      "w1342"
+     ],
+     "line": 20,
+     "text": "beach",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1342occ2",
+     "occs": [
+      "w1342occ2"
+     ],
+     "line": 72,
+     "text": "beach",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1342occ3",
+     "occs": [
+      "w1342occ3"
+     ],
+     "line": 134,
+     "text": "beach",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the beach",
+     "status": "described",
+     "facts": 8
+    },
+    {
+     "surface": "beach",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    72,
+    134
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "ribbon of soft light against the sand",
+     "ref": "book_of_genesis/the_convergence#w2113",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "sand",
+     "ref": "book_of_genesis/the_convergence#w1312occ3",
+     "place": "the beach",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "visible even in daylight",
+     "ref": "book_of_genesis/the_convergence#w1552occ2",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "vegetation",
+     "ref": "book_of_genesis/the_convergence#w433",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "wet sand",
+     "ref": "book_of_genesis/the_convergence#w1152",
+     "place": "the beach",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "waterline",
+     "ref": "book_of_genesis/the_convergence#w2237",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "tidal rhythms",
+     "ref": "book_of_genesis/the_convergence#w231",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "underground water flows",
+     "ref": "book_of_genesis/the_convergence#w2146occ3",
+     "place": "the beach",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "waves barely moving",
+     "ref": "book_of_genesis/the_convergence#w1350occ2",
+     "place": "beach",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "wind dying to whisper",
+     "ref": "book_of_genesis/the_convergence#w579occ4",
+     "place": "beach",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "The beach",
+     "ref": "book_of_genesis/the_convergence#w10occ47",
+     "place": "beach",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "loose clusters along the shoreline",
+     "occ": [
+      "w1416",
+      "w1512",
+      "w430",
+      "w20occ25",
+      "w2112"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1416",
+     "in_pass2": false
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "ribbon of soft light against the sand",
+     "occ": [
+      "w2113",
+      "w38occ3",
+      "w1723",
+      "w1136",
+      "w197occ3",
+      "w20occ26",
+      "w1312occ3"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2113",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "visible even in daylight",
+     "occ": [
+      "w1552occ2",
+      "w413",
+      "w19occ2",
+      "w2114"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1552occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "near where sand met vegetation",
+     "occ": [
+      "w1226",
+      "w29occ3",
+      "w1312occ9",
+      "w461occ2",
+      "w433"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1226",
+     "in_pass2": true
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "wet sand at the waterline",
+     "occ": [
+      "w1152",
+      "w1312occ10",
+      "w220occ6",
+      "w20occ80",
+      "w2237"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1152",
+     "in_pass2": true
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "incorporating tidal rhythms and underground water flows",
+     "occ": [
+      "w2238",
+      "w231",
+      "w2096occ2",
+      "w24occ12",
+      "w2146occ3",
+      "w571occ4",
+      "w358occ3"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2238",
+     "in_pass2": true
+    },
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "waves barely moving, wind dying to whisper",
+     "occ": [
+      "w1350occ2",
+      "w1249",
+      "w789occ3",
+      "p26occ152",
+      "w579occ4",
+      "w1620",
+      "w71occ29",
+      "w1232"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1350occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "tableau unfolding",
+     "occ": [
+      "w2384",
+      "w2234occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2384",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.0,
+    "truncated": false,
+    "prompt_tokens": 988,
+    "generated_tokens": 167,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | yes\n20 | surroundings | loose clusters along the shoreline\n20 | surroundings | ribbon of soft light against the sand\n20 | surroundings | visible even in daylight\n72 | surroundings | near where sand met vegetation\n72 | surroundings | wet sand at the waterline\n72 | surroundings | incorporating tidal rhythms and underground water flows\n134 | surroundings | waves barely moving, wind dying to whisper\n134 | surroundings | tableau unfolding"
+  },
+  {
+   "key": "shoreline",
+   "variants": [
+    {
+     "surface": "the shoreline",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ25"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2112",
+     "occs": [
+      "w2112"
+     ],
+     "line": 20,
+     "text": "shoreline",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the shoreline",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "ribbon of soft light against the sand",
+     "ref": "book_of_genesis/the_convergence#w2113",
+     "place": "the shoreline",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "sand",
+     "ref": "book_of_genesis/the_convergence#w1312occ3",
+     "place": "the shoreline",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "visible even in daylight",
+     "ref": "book_of_genesis/the_convergence#w1552occ2",
+     "place": "the shoreline",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "loose clusters along the shoreline",
+     "occ": [
+      "w1416",
+      "w1512",
+      "w430",
+      "w20occ25",
+      "w2112"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1416",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 693,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n20 | surroundings | loose clusters along the shoreline"
+  },
+  {
+   "key": "slopes",
+   "variants": [
+    {
+     "surface": "the slopes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ27"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w438",
+     "occs": [
+      "w438"
+     ],
+     "line": 24,
+     "text": "slopes",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w438occ2",
+     "occs": [
+      "w438occ2"
+     ],
+     "line": 162,
+     "text": "slopes",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the slopes",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 24,
+     "words": "the slopes",
+     "ref": "book_of_genesis/the_convergence#w20occ27",
+     "place": "the slopes",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "Trees",
+     "ref": "book_of_genesis/the_convergence#w1858",
+     "place": "the slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "sound of splintering wood",
+     "ref": "book_of_genesis/the_convergence#w567occ2",
+     "place": "the slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "displaced earth",
+     "ref": "book_of_genesis/the_convergence#w2128",
+     "place": "the slopes",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "Trees swayed violently as forms too large to be natural crashed through the forest, their passage marked by the sound of splintering wood and displaced earth.",
+     "occ": [
+      "w1858",
+      "w1859",
+      "w2122",
+      "w52occ3",
+      "w456occ2",
+      "w2041",
+      "w2123",
+      "w71occ4",
+      "w368",
+      "w1888",
+      "w2124",
+      "w35occ4",
+      "w20occ28",
+      "w1413occ3",
+      "p26occ23",
+      "w48occ5",
+      "w1718",
+      "w2125",
+      "w618",
+      "w20occ29",
+      "w567occ2",
+      "w38occ4",
+      "w2126",
+      "w2127",
+      "w24occ5",
+      "w2128",
+      "w1717occ3",
+      "p7occ27"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1858",
+     "in_pass2": true
+    },
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "Mountain Giants claimed the higher slopes.",
+     "occ": [
+      "w2439",
+      "w1378occ21",
+      "w2440",
+      "w20occ139",
+      "w193occ3",
+      "w438occ2",
+      "p7occ233"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2439",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 812,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n24 | surroundings | Trees swayed violently as forms too large to be natural crashed through the forest, their passage marked by the sound of splintering wood and displaced earth.\n162 | surroundings | Mountain Giants claimed the higher slopes."
+  },
+  {
+   "key": "crystallized snow",
+   "variants": [
+    {
+     "surface": "crystallized snow",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w471"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w471",
+     "occs": [
+      "w471",
+      "w2130"
+     ],
+     "line": 28,
+     "text": "crystallized snow",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mountain stone",
+   "variants": [
+    {
+     "surface": "mountain stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w717occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w717occ3",
+     "occs": [
+      "w717occ3",
+      "w340occ2"
+     ],
+     "line": 28,
+     "text": "mountain stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "cliff faces",
+   "variants": [
+    {
+     "surface": "cliff faces",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w624"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w624",
+     "occs": [
+      "w624",
+      "w773"
+     ],
+     "line": 28,
+     "text": "cliff faces",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cliff faces",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "charcoal-grey skin shot through with veins of what looked like crystallized snow, patterns of white that caught sunlight and scattered it into prismatic fragments",
+     "ref": "book_of_genesis/the_convergence#w1387occ2",
+     "place": "cliff faces",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "Forty-five feet tall at least",
+     "ref": "book_of_genesis/the_convergence#w2133",
+     "place": "cliff faces",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "moving with the deliberate patience of mountain stone",
+     "ref": "book_of_genesis/the_convergence#w789",
+     "place": "cliff faces",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "Their surfaces bore the texture of cliff faces weathered by ten thousand winters",
+     "ref": "book_of_genesis/the_convergence#w293occ3",
+     "place": "cliff faces",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "small avalanches of frost cascaded from their shoulders",
+     "ref": "book_of_genesis/the_convergence#w1634",
+     "place": "cliff faces",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "stone-flesh carried the layered striations of desert sandstone",
+     "ref": "book_of_genesis/the_convergence#w340occ3",
+     "place": "cliff faces",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "bodies that seemed to shimmer in heat-distortion even on this cool coastal morning",
+     "ref": "book_of_genesis/the_convergence#w316",
+     "place": "cliff faces",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "Copper-grey forms",
+     "ref": "book_of_genesis/the_convergence#w2145",
+     "place": "cliff faces",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "their surfaces mottled with mineral deposits that suggested deep earth and volcanic vents",
+     "ref": "book_of_genesis/the_convergence#w48occ7",
+     "place": "cliff faces",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "Green-brown Giants whose skin resembled ancient bark",
+     "ref": "book_of_genesis/the_convergence#w2149",
+     "place": "cliff faces",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "moss growing in the crevices of their joints, small plants sprouting from their shoulders like living gardens",
+     "ref": "book_of_genesis/the_convergence#w2150",
+     "place": "cliff faces",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "charcoal-grey skin shot through with veins of what looked like crystallized snow, patterns of white that caught sunlight and scattered it into prismatic fragments",
+     "occ": [
+      "w1387occ2",
+      "p189occ8",
+      "w1388occ2",
+      "w1045",
+      "w1651",
+      "w35occ5",
+      "w88occ2",
+      "w1423",
+      "w38occ5",
+      "w205",
+      "w1132",
+      "w32occ4",
+      "w471",
+      "w2130",
+      "p26occ24",
+      "w97occ3",
+      "w38occ6",
+      "w2131",
+      "w60occ9",
+      "w1652occ2",
+      "w1400",
+      "w24occ6",
+      "w783occ2",
+      "w281occ2",
+      "w65occ2",
+      "w2132",
+      "w1950"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1387occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "Forty-five feet tall at least",
+     "occ": [
+      "w2133",
+      "p189occ9",
+      "w1670",
+      "w342occ2",
+      "w468",
+      "w220occ2",
+      "w2095occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2133",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "moving with the deliberate patience of mountain stone that had learned to walk",
+     "occ": [
+      "w789",
+      "w88occ3",
+      "w20occ30",
+      "w1852occ2",
+      "w474",
+      "w38occ7",
+      "w717occ3",
+      "w340occ2",
+      "w60occ10",
+      "w98occ7",
+      "w2134",
+      "w71occ5",
+      "w726"
+     ],
+     "ref": "book_of_genesis/the_convergence#w789",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "Their surfaces bore the texture of cliff faces weathered by ten thousand winters",
+     "occ": [
+      "w293occ3",
+      "w1380",
+      "w1509",
+      "w20occ31",
+      "w1510",
+      "w38occ8",
+      "w624",
+      "w773",
+      "w1396",
+      "w618occ2",
+      "w1951",
+      "w143occ2",
+      "w2135"
+     ],
+     "ref": "book_of_genesis/the_convergence#w293occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "small avalanches of frost cascaded from their shoulders",
+     "occ": [
+      "w1634",
+      "w2136",
+      "w38occ9",
+      "w2137",
+      "w2138",
+      "w63occ9",
+      "w48occ6",
+      "w1391"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1634",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "stone-flesh carried the layered striations of desert sandstone",
+     "occ": [
+      "w340occ3",
+      "p189occ11",
+      "w790",
+      "w331occ2",
+      "w20occ32",
+      "w2140",
+      "w2141",
+      "w38occ10",
+      "w1508",
+      "w2142"
+     ],
+     "ref": "book_of_genesis/the_convergence#w340occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "bodies that seemed to shimmer in heat-distortion even on this cool coastal morning",
+     "occ": [
+      "w316",
+      "w60occ11",
+      "w780",
+      "w71occ6",
+      "w1237",
+      "w19occ4",
+      "w536",
+      "p189occ12",
+      "w2143",
+      "w413occ2",
+      "w605occ3",
+      "w530",
+      "w2144",
+      "w458",
+      "w1671"
+     ],
+     "ref": "book_of_genesis/the_convergence#w316",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "Copper-grey forms",
+     "occ": [
+      "w2145",
+      "p189occ13",
+      "w1388occ3",
+      "w456occ3"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2145",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "their surfaces mottled with mineral deposits that suggested deep earth and volcanic vents",
+     "occ": [
+      "w48occ7",
+      "w1380occ2",
+      "w1381",
+      "w88occ5",
+      "w436",
+      "w2148",
+      "w60occ13",
+      "w1562",
+      "w494occ3",
+      "w1717occ4",
+      "w24occ8",
+      "w1511occ2",
+      "w230"
+     ],
+     "ref": "book_of_genesis/the_convergence#w48occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "Green-brown Giants whose skin resembled ancient bark",
+     "occ": [
+      "w2149",
+      "p189occ14",
+      "w1120",
+      "w1378occ4",
+      "w131occ2",
+      "w1045occ2",
+      "w1394",
+      "w821",
+      "w1395"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2149",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "moss growing in the crevices of their joints, small plants sprouting from their shoulders like living gardens",
+     "occ": [
+      "w2150",
+      "w1032",
+      "w19occ5",
+      "w20occ33",
+      "w2151",
+      "w38occ11",
+      "w48occ8",
+      "w1320",
+      "p26occ31",
+      "w1634occ2",
+      "w2152",
+      "w2153",
+      "w63occ10",
+      "w48occ9",
+      "w1391occ2",
+      "w32occ5",
+      "w470",
+      "w2154"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2150",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.0,
+    "truncated": false,
+    "prompt_tokens": 1012,
+    "generated_tokens": 274,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n28 | appearance | charcoal-grey skin shot through with veins of what looked like crystallized snow, patterns of white that caught sunlight and scattered it into prismatic fragments\n28 | appearance | Forty-five feet tall at least\n28 | appearance | moving with the deliberate patience of mountain stone that had learned to walk\n28 | appearance | Their surfaces bore the texture of cliff faces weathered by ten thousand winters\n28 | appearance | small avalanches of frost cascaded from their shoulders\n30 | appearance | stone-flesh carried the layered striations of desert sandstone\n30 | appearance | bodies that seemed to shimmer in heat-distortion even on this cool coastal morning\n30 | appearance | Copper-grey forms\n30 | appearance | their surfaces mottled with mineral deposits that suggested deep earth and volcanic vents\n30 | appearance | Green-brown Giants whose skin resembled ancient bark\n30 | appearance | moss growing in the crevices of their joints, small plants sprouting from their shoulders like living gardens"
+  },
+  {
+   "key": "frost",
+   "variants": [
+    {
+     "surface": "frost",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w2137"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2137",
+     "occs": [
+      "w2137"
+     ],
+     "line": 28,
+     "text": "frost",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "desert sandstone",
+   "variants": [
+    {
+     "surface": "desert sandstone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1508"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1508",
+     "occs": [
+      "w1508",
+      "w2142"
+     ],
+     "line": 30,
+     "text": "desert sandstone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "bodies",
+   "variants": [
+    {
+     "surface": "bodies",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w316occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w316",
+     "occs": [
+      "w316"
+     ],
+     "line": 30,
+     "text": "bodies",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w316occ2",
+     "occs": [
+      "w316occ2"
+     ],
+     "line": 88,
+     "text": "bodies",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ],
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "heat-distortion",
+   "variants": [
+    {
+     "surface": "heat-distortion",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w536"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w536",
+     "occs": [
+      "w536",
+      "p189occ12",
+      "w2143"
+     ],
+     "line": 30,
+     "text": "heat-distortion",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "underground",
+   "variants": [
+    {
+     "surface": "underground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w2146occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2146",
+     "occs": [
+      "w2146"
+     ],
+     "line": 30,
+     "text": "underground",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2146occ2",
+     "occs": [
+      "w2146occ2"
+     ],
+     "line": 72,
+     "text": "underground",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2146occ3",
+     "occs": [
+      "w2146occ3"
+     ],
+     "line": 72,
+     "text": "underground",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2146occ4",
+     "occs": [
+      "w2146occ4"
+     ],
+     "line": 152,
+     "text": "underground",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2146occ5",
+     "occs": [
+      "w2146occ5"
+     ],
+     "line": 154,
+     "text": "underground",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w531",
+     "occs": [
+      "w531"
+     ],
+     "line": 162,
+     "text": "Underground",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30,
+    72,
+    152,
+    154,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 72,
+     "words": "wet sand",
+     "ref": "book_of_genesis/the_convergence#w1152",
+     "place": "underground",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "waterline",
+     "ref": "book_of_genesis/the_convergence#w2237",
+     "place": "underground",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "underground water flows",
+     "ref": "book_of_genesis/the_convergence#w2146occ3",
+     "place": "underground",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "plants",
+     "ref": "book_of_genesis/the_convergence#w2152occ2",
+     "place": "underground",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 1198,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no"
+  },
+  {
+   "key": "deep earth",
+   "variants": [
+    {
+     "surface": "deep earth",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w494occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w494occ3",
+     "occs": [
+      "w494occ3",
+      "w1717occ4"
+     ],
+     "line": 30,
+     "text": "deep earth",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "deep earth",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30,
+    32
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 30,
+     "words": "stone-flesh",
+     "ref": "book_of_genesis/the_convergence#w340occ3",
+     "place": "deep earth",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "mineral deposits",
+     "ref": "book_of_genesis/the_convergence#w436",
+     "place": "deep earth",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "volcanic vents",
+     "ref": "book_of_genesis/the_convergence#w1511occ2",
+     "place": "deep earth",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "moss growing in the crevices of their joints",
+     "ref": "book_of_genesis/the_convergence#w2150",
+     "place": "deep earth",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "small plants sprouting from their shoulders like living gardens",
+     "ref": "book_of_genesis/the_convergence#w1634occ2",
+     "place": "deep earth",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "from the mountain",
+     "ref": "book_of_genesis/the_convergence#w63occ11",
+     "place": "deep earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 30,
+     "kind": "other",
+     "words": "deep earth",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 831,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n30 | other | deep earth"
+  },
+  {
+   "key": "volcanic vents",
+   "variants": [
+    {
+     "surface": "volcanic vents",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1511occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1511occ2",
+     "occs": [
+      "w1511occ2",
+      "w230"
+     ],
+     "line": 30,
+     "text": "volcanic vents",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "volcanic vents",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30,
+    32
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 30,
+     "words": "stone-flesh",
+     "ref": "book_of_genesis/the_convergence#w340occ3",
+     "place": "volcanic vents",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "mineral deposits",
+     "ref": "book_of_genesis/the_convergence#w436",
+     "place": "volcanic vents",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "deep earth",
+     "ref": "book_of_genesis/the_convergence#w494occ3",
+     "place": "volcanic vents",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "from the mountain",
+     "ref": "book_of_genesis/the_convergence#w63occ11",
+     "place": "volcanic vents",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "on the beaches",
+     "ref": "book_of_genesis/the_convergence#w605occ4",
+     "place": "volcanic vents",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 30,
+     "kind": "other",
+     "words": "volcanic vents",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 807,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n30 | other | volcanic vents"
+  },
+  {
+   "key": "ancient bark",
+   "variants": [
+    {
+     "surface": "ancient bark",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w821"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w821",
+     "occs": [
+      "w821",
+      "w1395"
+     ],
+     "line": 30,
+     "text": "ancient bark",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "moss",
+   "variants": [
+    {
+     "surface": "moss",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w2150"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2150",
+     "occs": [
+      "w2150"
+     ],
+     "line": 30,
+     "text": "moss",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crevices",
+   "variants": [
+    {
+     "surface": "crevices",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w2151occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2151",
+     "occs": [
+      "w2151"
+     ],
+     "line": 30,
+     "text": "crevices",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2151occ2",
+     "occs": [
+      "w2151occ2"
+     ],
+     "line": 162,
+     "text": "crevices",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "crevices",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 162,
+     "words": "sunset painted the sky in shades their newly-formed eyes found beautiful",
+     "ref": "book_of_genesis/the_convergence#w1654",
+     "place": "crevices",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "higher slopes",
+     "ref": "book_of_genesis/the_convergence#w193occ3",
+     "place": "crevices",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "sun-exposed beaches",
+     "ref": "book_of_genesis/the_convergence#w797",
+     "place": "crevices",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "caves",
+     "ref": "book_of_genesis/the_convergence#w548",
+     "place": "crevices",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "crevices",
+     "ref": "book_of_genesis/the_convergence#w2151occ2",
+     "place": "crevices",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "vegetation",
+     "ref": "book_of_genesis/the_convergence#w433occ2",
+     "place": "crevices",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "tree line",
+     "ref": "book_of_genesis/the_convergence#w1371occ4",
+     "place": "crevices",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "moss growing in the crevices of their joints",
+     "occ": [
+      "w2150",
+      "w1032",
+      "w19occ5",
+      "w20occ33",
+      "w2151",
+      "w38occ11",
+      "w48occ8",
+      "w1320"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2150",
+     "in_pass2": false
+    },
+    {
+     "line": 162,
+     "kind": "function",
+     "words": "Underground Giants investigated caves and crevices",
+     "occ": [
+      "w531",
+      "w1378occ23",
+      "w2443",
+      "w548",
+      "w24occ32",
+      "w2151occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w531",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 905,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n30 | appearance | moss growing in the crevices of their joints\n162 | function | Underground Giants investigated caves and crevices"
+  },
+  {
+   "key": "ocean",
+   "variants": [
+    {
+     "surface": "the ocean",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ39"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1255",
+     "occs": [
+      "w1255"
+     ],
+     "line": 4,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1255occ2",
+     "occs": [
+      "w1255occ2"
+     ],
+     "line": 36,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1255occ3",
+     "occs": [
+      "w1255occ3"
+     ],
+     "line": 54,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1255occ4",
+     "occs": [
+      "w1255occ4"
+     ],
+     "line": 68,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1255occ5",
+     "occs": [
+      "w1255occ5"
+     ],
+     "line": 96,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1255occ6",
+     "occs": [
+      "w1255occ6"
+     ],
+     "line": 112,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1255occ7",
+     "occs": [
+      "w1255occ7"
+     ],
+     "line": 116,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1255occ8",
+     "occs": [
+      "w1255occ8"
+     ],
+     "line": 128,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1255occ9",
+     "occs": [
+      "w1255occ9"
+     ],
+     "line": 144,
+     "text": "ocean",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     112,
+     112
+    ],
+    [
+     116,
+     116
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     144,
+     144
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ocean",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    36,
+    54,
+    68,
+    96,
+    112,
+    116,
+    128,
+    144
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 36,
+     "words": "waves lapping against sand",
+     "ref": "book_of_genesis/the_convergence#w1350",
+     "place": "the ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 36,
+     "words": "The silence was absolute",
+     "ref": "book_of_genesis/the_convergence#w10occ8",
+     "place": "the ocean",
+     "verdict": "no"
+    },
+    {
+     "line": 36,
+     "words": "reality itself was holding its breath",
+     "ref": "book_of_genesis/the_convergence#w62",
+     "place": "the ocean",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 1519,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | adjective\no4 | figurative\no5 | adjective\no6 | place\no7 | adjective\no8 | adjective\no9 | figurative\nf1 | no\nf2 | no\nf3 | no"
+  },
+  {
+   "key": "waves",
+   "variants": [
+    {
+     "surface": "waves",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1350"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1350",
+     "occs": [
+      "w1350"
+     ],
+     "line": 36,
+     "text": "waves",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1350occ2",
+     "occs": [
+      "w1350occ2"
+     ],
+     "line": 134,
+     "text": "waves",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     36,
+     36
+    ],
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "glacial ice",
+   "variants": [
+    {
+     "surface": "glacial ice",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w2172"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2172",
+     "occs": [
+      "w2172",
+      "w1030"
+     ],
+     "line": 40,
+     "text": "glacial ice",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "entire island",
+   "variants": [
+    {
+     "surface": "the entire island",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ58"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w381",
+     "occs": [
+      "w381",
+      "w2063occ4"
+     ],
+     "line": 50,
+     "text": "entire island",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the entire island",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    50
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "seismic disturbance across the entire island",
+     "occ": [
+      "w2075occ2",
+      "w1503",
+      "w84occ2",
+      "w20occ58",
+      "w381",
+      "w2063occ4"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2075occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 634,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n50 | surroundings | seismic disturbance across the entire island"
+  },
+  {
+   "key": "jade-green cluster",
+   "variants": [
+    {
+     "surface": "the jade-green cluster",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ126"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1384occ5",
+     "occs": [
+      "w1384occ5",
+      "p189occ20",
+      "w1119occ2",
+      "w2013"
+     ],
+     "line": 54,
+     "text": "jade-green cluster",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1384occ8",
+     "occs": [
+      "w1384occ8",
+      "p189occ40",
+      "w1119occ4",
+      "w2013occ2"
+     ],
+     "line": 90,
+     "text": "jade-green cluster",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1384occ14",
+     "occs": [
+      "w1384occ14",
+      "p189occ49",
+      "w1119occ7",
+      "w2013occ3"
+     ],
+     "line": 114,
+     "text": "jade-green cluster",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1384occ18",
+     "occs": [
+      "w1384occ18",
+      "p189occ63",
+      "w1119occ10",
+      "w2013occ4"
+     ],
+     "line": 150,
+     "text": "jade-green cluster",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     150,
+     150
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the jade-green cluster",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    54,
+    90,
+    114,
+    150
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 150,
+     "words": "jade-green cluster",
+     "ref": "book_of_genesis/the_convergence#w1384occ18",
+     "place": "the jade-green cluster",
+     "verdict": "yes"
+    },
+    {
+     "line": 150,
+     "words": "jade-greens",
+     "ref": "book_of_genesis/the_convergence#w1384occ19",
+     "place": "the jade-green cluster",
+     "verdict": "no"
+    },
+    {
+     "line": 150,
+     "words": "atmosphere had transformed",
+     "ref": "book_of_genesis/the_convergence#w1244",
+     "place": "the jade-green cluster",
+     "verdict": "no"
+    },
+    {
+     "line": 150,
+     "words": "retreated to the jade-green cluster",
+     "ref": "book_of_genesis/the_convergence#w546",
+     "place": "the jade-green cluster",
+     "verdict": "no"
+    },
+    {
+     "line": 150,
+     "words": "gathered close around Torhh",
+     "ref": "book_of_genesis/the_convergence#w866",
+     "place": "the jade-green cluster",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 150,
+     "kind": "surroundings",
+     "words": "the atmosphere had transformed",
+     "occ": [
+      "w20occ127",
+      "w1244",
+      "w98occ27",
+      "w483occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w20occ127",
+     "in_pass2": true
+    },
+    {
+     "line": 150,
+     "kind": "inhabitant",
+     "words": "The jade-greens gathered close around Torhh",
+     "occ": [
+      "w10occ52",
+      "w1384occ19",
+      "p189occ64",
+      "w1725occ10",
+      "w866",
+      "w1937occ4",
+      "w267",
+      "w1711occ16"
+     ],
+     "ref": "book_of_genesis/the_convergence#w10occ52",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 54,
+     "kind": "place",
+     "words": "the jade-green cluster",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 90,
+     "kind": "place",
+     "words": "the jade-green cluster",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 114,
+     "kind": "place",
+     "words": "the jade-green cluster",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 150,
+     "kind": "place",
+     "words": "the jade-green cluster",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 996,
+    "generated_tokens": 115,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n54 | place | the jade-green cluster\n90 | place | the jade-green cluster\n114 | place | the jade-green cluster\n150 | place | the jade-green cluster\n150 | surroundings | the atmosphere had transformed\n150 | inhabitant | the jade-greens gathered close around Torhh"
+  },
+  {
+   "key": "stone corridors",
+   "variants": [
+    {
+     "surface": "stone corridors",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w340occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ5",
+     "occs": [
+      "w340occ5",
+      "w2206"
+     ],
+     "line": 56,
+     "text": "stone corridors",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     56
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "stone corridors",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    56
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 56,
+     "words": "overtones like wind through stone corridors",
+     "ref": "book_of_genesis/the_convergence#w2205",
+     "place": "stone corridors",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 56,
+     "kind": "figurative",
+     "words": "wind through stone corridors",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 638,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n56 | figurative | wind through stone corridors"
+  },
+  {
+   "key": "wind-carved stone",
+   "variants": [
+    {
+     "surface": "wind-carved stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w579occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w579occ2",
+     "occs": [
+      "w579occ2",
+      "p189occ27",
+      "w443",
+      "w340occ6"
+     ],
+     "line": 62,
+     "text": "wind-carved stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sand-river flows",
+   "variants": [
+    {
+     "surface": "sand-river flows",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1312occ7"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1312occ7",
+     "occs": [
+      "w1312occ7",
+      "p189occ28",
+      "w1361",
+      "w358occ2"
+     ],
+     "line": 62,
+     "text": "sand-river flows",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "sand-river flows",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62,
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 62,
+     "words": "desert",
+     "ref": "book_of_genesis/the_convergence#w1508occ2",
+     "place": "sand-river flows",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "sand",
+     "ref": "book_of_genesis/the_convergence#w1312occ7",
+     "place": "sand-river flows",
+     "verdict": "no"
+    },
+    {
+     "line": 64,
+     "words": "Sand began to move.",
+     "ref": "book_of_genesis/the_convergence#w2218",
+     "place": "sand-river flows",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 62,
+     "kind": "other",
+     "words": "sand-river flows",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 64,
+     "kind": "other",
+     "words": "Sand",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 697,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\nf3 | yes\n62 | other | sand-river flows\n64 | other | Sand"
+  },
+  {
+   "key": "shaped earth",
+   "variants": [
+    {
+     "surface": "shaped earth",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w352"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w352",
+     "occs": [
+      "w352",
+      "w1717occ5"
+     ],
+     "line": 66,
+     "text": "shaped earth",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "desert formations",
+   "variants": [
+    {
+     "surface": "desert formations",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1508occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1508occ3",
+     "occs": [
+      "w1508occ3",
+      "w1389"
+     ],
+     "line": 68,
+     "text": "desert formations",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     68,
+     68
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert formations",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66,
+    68
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 68,
+     "words": "stone that had once been sand that had once been coral",
+     "ref": "book_of_genesis/the_convergence#w340occ7",
+     "place": "desert formations",
+     "verdict": "yes"
+    },
+    {
+     "line": 66,
+     "words": "shaped earth",
+     "ref": "book_of_genesis/the_convergence#w352",
+     "place": "desert formations",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "more complex this time",
+     "ref": "book_of_genesis/the_convergence#w359occ5",
+     "place": "desert formations",
+     "verdict": "no"
+    },
+    {
+     "line": 68,
+     "words": "variations that incorporated elements of the original design while introducing new geometries",
+     "ref": "book_of_genesis/the_convergence#w1505",
+     "place": "desert formations",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 68,
+     "kind": "surroundings",
+     "words": "of dunes that remembered ocean floors, of stone that had once been sand that had once been coral",
+     "occ": [
+      "w38occ29",
+      "w2229",
+      "w60occ28",
+      "w512",
+      "w1255occ4",
+      "w2230",
+      "p26occ78",
+      "w38occ30",
+      "w340occ7",
+      "w60occ29",
+      "w98occ13",
+      "w351",
+      "w244occ4",
+      "w1312occ8",
+      "w60occ30",
+      "w98occ14",
+      "w351occ2",
+      "w244occ5",
+      "w1390"
+     ],
+     "ref": "book_of_genesis/the_convergence#w38occ29",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 779,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n68 | surroundings | of dunes that remembered ocean floors, of stone that had once been sand that had once been coral"
+  },
+  {
+   "key": "dunes",
+   "variants": [
+    {
+     "surface": "dunes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w2229"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2229",
+     "occs": [
+      "w2229"
+     ],
+     "line": 68,
+     "text": "dunes",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     68,
+     68
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "dunes",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    68
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 68,
+     "kind": "figurative",
+     "words": "dunes that remembered ocean floors",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 660,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n68 | figurative | dunes that remembered ocean floors"
+  },
+  {
+   "key": "ocean floors",
+   "variants": [
+    {
+     "surface": "ocean floors",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1255occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1255occ4",
+     "occs": [
+      "w1255occ4",
+      "w2230"
+     ],
+     "line": 68,
+     "text": "ocean floors",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     68,
+     68
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ocean floors",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    68
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "of dunes that remembered ocean floors",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 660,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\n12 | surroundings | of dunes that remembered ocean floors"
+  },
+  {
+   "key": "coral",
+   "variants": [
+    {
+     "surface": "coral",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1390"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1390",
+     "occs": [
+      "w1390"
+     ],
+     "line": 68,
+     "text": "coral",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1390occ2",
+     "occs": [
+      "w1390occ2"
+     ],
+     "line": 144,
+     "text": "coral",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     68,
+     68
+    ],
+    [
+     144,
+     144
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "green-brown forest",
+   "variants": [
+    {
+     "surface": "The green-brown forest",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w10occ19"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1119occ3",
+     "occs": [
+      "w1119occ3",
+      "p189occ30",
+      "w1120occ2",
+      "w1413occ4"
+     ],
+     "line": 72,
+     "text": "green-brown forest",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The green-brown forest",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    72
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 72,
+     "words": "green-brown forest",
+     "ref": "book_of_genesis/the_convergence#w1119occ3",
+     "place": "The green-brown forest",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "vegetation",
+     "ref": "book_of_genesis/the_convergence#w433",
+     "place": "The green-brown forest",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "wet sand at the waterline",
+     "ref": "book_of_genesis/the_convergence#w1152",
+     "place": "The green-brown forest",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "underground water flows",
+     "ref": "book_of_genesis/the_convergence#w2146occ3",
+     "place": "The green-brown forest",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "The green-brown forest Giants knelt near where sand met vegetation",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 711,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n72 | place | The green-brown forest Giants knelt near where sand met vegetation"
+  },
+  {
+   "key": "vegetation",
+   "variants": [
+    {
+     "surface": "vegetation",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w433"
+    },
+    {
+     "surface": "the vegetation",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ141"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w433",
+     "occs": [
+      "w433"
+     ],
+     "line": 72,
+     "text": "vegetation",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w433occ2",
+     "occs": [
+      "w433occ2"
+     ],
+     "line": 162,
+     "text": "vegetation",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ],
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "waterline",
+   "variants": [
+    {
+     "surface": "the waterline",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ80"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2237",
+     "occs": [
+      "w2237"
+     ],
+     "line": 72,
+     "text": "waterline",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the waterline",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    72
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 72,
+     "words": "vegetation",
+     "ref": "book_of_genesis/the_convergence#w433",
+     "place": "the waterline",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "sand",
+     "ref": "book_of_genesis/the_convergence#w1312occ9",
+     "place": "the waterline",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "waterline",
+     "ref": "book_of_genesis/the_convergence#w2237",
+     "place": "the waterline",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "wet sand",
+     "ref": "book_of_genesis/the_convergence#w1152",
+     "place": "the waterline",
+     "verdict": "yes"
+    },
+    {
+     "line": 72,
+     "words": "underground water flows",
+     "ref": "book_of_genesis/the_convergence#w2146occ3",
+     "place": "the waterline",
+     "verdict": "no"
+    },
+    {
+     "line": 72,
+     "words": "tidal rhythms",
+     "ref": "book_of_genesis/the_convergence#w231",
+     "place": "the waterline",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "green-brown forest Giants knelt near where sand met vegetation",
+     "occ": [
+      "w1119occ3",
+      "p189occ30",
+      "w1120occ2",
+      "w1413occ4",
+      "w1378occ10",
+      "w564occ4",
+      "w1226",
+      "w29occ3",
+      "w1312occ9",
+      "w461occ2",
+      "w433"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1119occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 72,
+     "kind": "surroundings",
+     "words": "their designs incorporating tidal rhythms and underground water flows",
+     "occ": [
+      "w48occ18",
+      "w2214occ2",
+      "w2238",
+      "w231",
+      "w2096occ2",
+      "w24occ12",
+      "w2146occ3",
+      "w571occ4",
+      "w358occ3"
+     ],
+     "ref": "book_of_genesis/the_convergence#w48occ18",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 716,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\n72 | surroundings | green-brown forest Giants knelt near where sand met vegetation\n72 | surroundings | their designs incorporating tidal rhythms and underground water flows"
+  },
+  {
+   "key": "stone flesh",
+   "variants": [
+    {
+     "surface": "stone flesh",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w340occ9"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ9",
+     "occs": [
+      "w340occ9",
+      "w790occ3"
+     ],
+     "line": 82,
+     "text": "stone flesh",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     82
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "glacial crevasses",
+   "variants": [
+    {
+     "surface": "glacial crevasses",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w2172occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2172occ2",
+     "occs": [
+      "w2172occ2",
+      "w2267"
+     ],
+     "line": 84,
+     "text": "glacial crevasses",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     84,
+     84
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "glacial crevasses",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    84
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 84,
+     "words": "cold and ancient and absolutely aware",
+     "ref": "book_of_genesis/the_convergence#w2268",
+     "place": "glacial crevasses",
+     "verdict": "no"
+    },
+    {
+     "line": 84,
+     "words": "descended to Earth's core",
+     "ref": "book_of_genesis/the_convergence#w2155occ2",
+     "place": "glacial crevasses",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 84,
+     "kind": "figurative",
+     "words": "glacial crevasses that descended to Earth's core, cold and ancient and absolutely aware",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 670,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\n84 | figurative | glacial crevasses that descended to Earth's core, cold and ancient and absolutely aware"
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "the air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ88"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 88,
+     "text": "air",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "akashic records",
+   "variants": [
+    {
+     "surface": "The Akashic Records",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_convergence#w10occ25"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w259",
+     "occs": [
+      "w259",
+      "w260"
+     ],
+     "line": 88,
+     "text": "Akashic Records",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Akashic Records",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "crystalline library",
+     "ref": "book_of_genesis/the_convergence#w36occ2",
+     "place": "The Akashic Records",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "shimmer-distortions",
+     "ref": "book_of_genesis/the_convergence#w1237occ2",
+     "place": "The Akashic Records",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "geometric representations",
+     "ref": "book_of_genesis/the_convergence#w1175",
+     "place": "The Akashic Records",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 88,
+     "kind": "appearance",
+     "words": "crystalline library",
+     "occ": [
+      "w36occ2",
+      "w262"
+     ],
+     "ref": "book_of_genesis/the_convergence#w36occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 719,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n88 | appearance | crystalline library"
+  },
+  {
+   "key": "falling stars",
+   "variants": [
+    {
+     "surface": "falling stars",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1134occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1134occ2",
+     "occs": [
+      "w1134occ2",
+      "w1133"
+     ],
+     "line": 88,
+     "text": "falling stars",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "falling stars",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "shimmer-distortions",
+     "ref": "book_of_genesis/the_convergence#w1237occ2",
+     "place": "falling stars",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "geometric representations",
+     "ref": "book_of_genesis/the_convergence#w1175",
+     "place": "falling stars",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 88,
+     "kind": "alias",
+     "words": "falling stars",
+     "occ": [
+      "w1134occ2",
+      "w1133"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1134occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 709,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n88 | alias | falling stars"
+  },
+  {
+   "key": "burnt-red desert",
+   "variants": [
+    {
+     "surface": "burnt-red desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1385occ6"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1385occ6",
+     "occs": [
+      "w1385occ6",
+      "p189occ42",
+      "w794occ4",
+      "w1508occ4"
+     ],
+     "line": 98,
+     "text": "burnt-red desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w1385occ7",
+     "occs": [
+      "w1385occ7",
+      "p189occ65",
+      "w794occ5",
+      "w1508occ5"
+     ],
+     "line": 152,
+     "text": "burnt-red desert",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     98,
+     98
+    ],
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "burnt-red desert",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    98,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 98,
+     "words": "burnt-red desert",
+     "ref": "book_of_genesis/the_convergence#w1385occ6",
+     "place": "burnt-red desert",
+     "verdict": "no"
+    },
+    {
+     "line": 98,
+     "words": "sandstone flesh",
+     "ref": "book_of_genesis/the_convergence#w2142occ2",
+     "place": "burnt-red desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 98,
+     "words": "sand",
+     "ref": "book_of_genesis/the_convergence#w1312occ11",
+     "place": "burnt-red desert",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 98,
+     "kind": "appearance",
+     "words": "sandstone flesh",
+     "occ": [
+      "w2142occ2",
+      "w790occ4"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2142occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 98,
+     "kind": "surroundings",
+     "words": "burnt-red desert",
+     "occ": [
+      "w1385occ6",
+      "p189occ42",
+      "w794occ4",
+      "w1508occ4"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1385occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 98,
+     "kind": "inhabitant",
+     "words": "Giants",
+     "occ": [
+      "w1378occ13"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1378occ13",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "appearance",
+     "words": "burnt-red desert forms",
+     "occ": [
+      "w1385occ7",
+      "p189occ65",
+      "w794occ5",
+      "w1508occ5",
+      "w456occ4"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1385occ7",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 765,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\nf3 | yes\n98 | appearance | sandstone flesh\n98 | surroundings | burnt-red desert\n98 | inhabitant | Giants\n152 | appearance | burnt-red desert forms"
+  },
+  {
+   "key": "land",
+   "variants": [
+    {
+     "surface": "land",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w460"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w460",
+     "occs": [
+      "w460"
+     ],
+     "line": 104,
+     "text": "land",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w460occ2",
+     "occs": [
+      "w460occ2"
+     ],
+     "line": 112,
+     "text": "land",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     104,
+     104
+    ],
+    [
+     112,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "land",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    104,
+    112
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 104,
+     "kind": "former_state",
+     "words": "Driven from land",
+     "occ": [
+      "w2314",
+      "w63occ17",
+      "w460"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2314",
+     "in_pass2": false
+    },
+    {
+     "line": 112,
+     "kind": "surroundings",
+     "words": "ocean onto land",
+     "occ": [
+      "w1255occ6",
+      "w503occ3",
+      "w460occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w1255occ6",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 797,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\n104 | former_state | Driven from land\n112 | surroundings | ocean onto land"
+  },
+  {
+   "key": "tiamat's shores",
+   "variants": [
+    {
+     "surface": "Tiamat's shores",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_convergence#w308"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w308",
+     "occs": [
+      "w308",
+      "p117occ22",
+      "w2323"
+     ],
+     "line": 106,
+     "text": "Tiamat's shores",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     106,
+     106
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Tiamat's shores",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    106
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 106,
+     "kind": "former_state",
+     "words": "chased away",
+     "occ": [
+      "w2312occ2",
+      "w1264occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w2312occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 681,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n106 | former_state | chased away"
+  },
+  {
+   "key": "tiamat's mountain cities",
+   "variants": [
+    {
+     "surface": "Tiamat's mountain cities",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w308occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w308occ3",
+     "occs": [
+      "w308occ3",
+      "p117occ24",
+      "w717occ14",
+      "w718occ2"
+     ],
+     "line": 112,
+     "text": "Tiamat's mountain cities",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     112,
+     112
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Tiamat's mountain cities",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    112,
+    114
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 114,
+     "words": "jade-green cluster",
+     "ref": "book_of_genesis/the_convergence#w1384occ14",
+     "place": "Tiamat's mountain cities",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 112,
+     "kind": "other",
+     "words": "Tiamat's mountain cities",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 747,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n112 | other | Tiamat's mountain cities"
+  },
+  {
+   "key": "shallow water",
+   "variants": [
+    {
+     "surface": "the shallow water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ116"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w2388",
+     "occs": [
+      "w2388",
+      "w571occ6"
+     ],
+     "line": 138,
+     "text": "shallow water",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     138,
+     138
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "stone-flesh",
+   "variants": [
+    {
+     "surface": "Stone-flesh",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w2395"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ3",
+     "occs": [
+      "w340occ3",
+      "p189occ11",
+      "w790"
+     ],
+     "line": 30,
+     "text": "stone-flesh",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w340occ10",
+     "occs": [
+      "w340occ10",
+      "p189occ47",
+      "w790occ5"
+     ],
+     "line": 104,
+     "text": "stone-flesh",
+     "pass1": "missing"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w2395",
+     "occs": [
+      "w2395",
+      "p189occ60",
+      "w790occ6"
+     ],
+     "line": 142,
+     "text": "Stone-flesh",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ocean depths",
+   "variants": [
+    {
+     "surface": "ocean depths",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1255occ9"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1255occ9",
+     "occs": [
+      "w1255occ9",
+      "w1088"
+     ],
+     "line": 144,
+     "text": "ocean depths",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     144,
+     144
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ocean depths",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    144
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 144,
+     "kind": "figurative",
+     "words": "echoes of ocean depths",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 675,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n144 | figurative | echoes of ocean depths"
+  },
+  {
+   "key": "coral forests",
+   "variants": [
+    {
+     "surface": "coral forests",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1390occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1390occ2",
+     "occs": [
+      "w1390occ2",
+      "w2401"
+     ],
+     "line": 144,
+     "text": "coral forests",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     144,
+     144
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "coral forests",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    144
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 144,
+     "kind": "former_state",
+     "words": "that no longer existed",
+     "occ": [
+      "w60occ62",
+      "w828occ3",
+      "w1216",
+      "w18occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w60occ62",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n144 | former_state | that no longer existed"
+  },
+  {
+   "key": "afternoon light",
+   "variants": [
+    {
+     "surface": "afternoon light",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w1738"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1738",
+     "occs": [
+      "w1738",
+      "w1136occ2"
+     ],
+     "line": 152,
+     "text": "afternoon light",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "surface",
+   "variants": [
+    {
+     "surface": "the surface",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ131"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w398",
+     "occs": [
+      "w398"
+     ],
+     "line": 16,
+     "text": "surface",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w398occ2",
+     "occs": [
+      "w398occ2"
+     ],
+     "line": 152,
+     "text": "surface",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_convergence#w398occ3",
+     "occs": [
+      "w398occ3"
+     ],
+     "line": 154,
+     "text": "surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the surface",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16,
+    152,
+    154
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "inhabitant",
+     "words": "The surface Giants",
+     "occ": [
+      "w10occ4",
+      "w398",
+      "w1378occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w10occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "appearance",
+     "words": "whose surface carried mineral deposits that sparkled in afternoon light",
+     "occ": [
+      "w131occ5",
+      "w398occ2",
+      "w331occ7",
+      "w436occ2",
+      "w2148occ2",
+      "w60occ66",
+      "w2424",
+      "w19occ30",
+      "w1738",
+      "w1136occ2"
+     ],
+     "ref": "book_of_genesis/the_convergence#w131occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 154,
+     "kind": "inhabitant",
+     "words": "the surface Giants",
+     "occ": [
+      "w20occ131",
+      "w398occ3",
+      "w1378occ19"
+     ],
+     "ref": "book_of_genesis/the_convergence#w20occ131",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 818,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\n16 | inhabitant | The surface Giants\n152 | appearance | whose surface carried mineral deposits that sparkled in afternoon light\n154 | inhabitant | the surface Giants"
+  },
+  {
+   "key": "higher slopes",
+   "variants": [
+    {
+     "surface": "the higher slopes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ139"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w193occ3",
+     "occs": [
+      "w193occ3",
+      "w438occ2"
+     ],
+     "line": 162,
+     "text": "higher slopes",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the higher slopes",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 162,
+     "words": "across the island",
+     "ref": "book_of_genesis/the_convergence#w84occ5",
+     "place": "the higher slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "the higher slopes",
+     "ref": "book_of_genesis/the_convergence#w20occ139",
+     "place": "the higher slopes",
+     "verdict": "yes"
+    },
+    {
+     "line": 162,
+     "words": "the sun-exposed beaches",
+     "ref": "book_of_genesis/the_convergence#w20occ140",
+     "place": "the higher slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "caves and crevices",
+     "ref": "book_of_genesis/the_convergence#w548",
+     "place": "the higher slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 162,
+     "words": "the tree line",
+     "ref": "book_of_genesis/the_convergence#w20occ144",
+     "place": "the higher slopes",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "across the island",
+     "occ": [
+      "w84occ5",
+      "w20occ138",
+      "w2063occ5"
+     ],
+     "ref": "book_of_genesis/the_convergence#w84occ5",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 735,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n162 | surroundings | across the island"
+  },
+  {
+   "key": "sun-exposed beaches",
+   "variants": [
+    {
+     "surface": "the sun-exposed beaches",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ140"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w797",
+     "occs": [
+      "w797",
+      "p189occ69",
+      "w2442",
+      "w2072occ3"
+     ],
+     "line": 162,
+     "text": "sun-exposed beaches",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the sun-exposed beaches",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 162,
+     "words": "sun-exposed beaches",
+     "ref": "book_of_genesis/the_convergence#w797",
+     "place": "the sun-exposed beaches",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 162,
+     "kind": "surroundings",
+     "words": "the higher slopes. Desert Giants spread across the sun-exposed beaches. Underground Giants investigated caves and crevices. Forest Giants merged with the vegetation. And the jade-greens... the jade-greens maintained their watchful distance at the tree line, present but not participating, observing but not trusting.",
+     "occ": [
+      "w20occ139",
+      "w193occ3",
+      "w438occ2",
+      "p7occ233",
+      "w2441",
+      "w1378occ22",
+      "w440",
+      "w84occ6",
+      "w20occ140",
+      "w797",
+      "p189occ69",
+      "w2442",
+      "w2072occ3",
+      "p7occ234",
+      "w531",
+      "w1378occ23",
+      "w2443",
+      "w548",
+      "w24occ32",
+      "w2151occ2",
+      "p7occ235",
+      "w2444",
+      "w1378occ24",
+      "w850",
+      "w88occ33",
+      "w20occ141",
+      "w433occ2",
+      "p7occ236",
+      "w658occ7",
+      "w20occ142",
+      "w1384occ21",
+      "p189occ70",
+      "w1725occ12",
+      "p7occ237",
+      "p7occ238",
+      "p7occ239",
+      "w20occ143",
+      "w1384occ22",
+      "p189occ71",
+      "w1725occ13",
+      "w47occ3",
+      "w48occ41",
+      "w2445",
+      "w1516occ4",
+      "w220occ14",
+      "w20occ144",
+      "w1371occ4",
+      "w1372occ5",
+      "p26occ183",
+      "w681occ3",
+      "w55occ29",
+      "w51occ17",
+      "w2007",
+      "p26occ184",
+      "w2018",
+      "w55occ30",
+      "w51occ18",
+      "w2256occ2",
+      "p7occ240"
+     ],
+     "ref": "book_of_genesis/the_convergence#w20occ139",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 690,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n162 | surroundings | the higher slopes. Desert Giants spread across the sun-exposed beaches. Underground Giants investigated caves and crevices. Forest Giants merged with the vegetation. And the jade-greens... the jade-greens maintained their watchful distance at the tree line, present but not participating, observing but not trusting."
+  },
+  {
+   "key": "caves",
+   "variants": [
+    {
+     "surface": "caves",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w548"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w548",
+     "occs": [
+      "w548"
+     ],
+     "line": 162,
+     "text": "caves",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "caves",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 162,
+     "kind": "place",
+     "words": "caves and crevices",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\n162 | place | caves and crevices"
+  },
+  {
+   "key": "gathering dark",
+   "variants": [
+    {
+     "surface": "the gathering dark",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_convergence#w20occ146"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1084occ2",
+     "occs": [
+      "w1084occ2",
+      "w1698"
+     ],
+     "line": 166,
+     "text": "gathering dark",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     166,
+     166
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "garden",
+   "variants": [
+    {
+     "surface": "The Garden",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_convergence#w10occ56"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_convergence#w1677",
+     "occs": [
+      "w1677"
+     ],
+     "line": 170,
+     "text": "Garden",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     168,
+     172
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Garden",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    168,
+    170,
+    172
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 170,
+     "words": "The Garden's foundation was taking shape",
+     "ref": "book_of_genesis/the_convergence#w10occ56",
+     "place": "The Garden",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 170,
+     "kind": "former_state",
+     "words": "The Garden's foundation was taking shape",
+     "occ": [
+      "w10occ56",
+      "w1677",
+      "p117occ31",
+      "w1992",
+      "w69occ23",
+      "w947occ2",
+      "w716occ3"
+     ],
+     "ref": "book_of_genesis/the_convergence#w10occ56",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 642,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n170 | former_state | The Garden's foundation was taking shape"
+  }
+ ],
+ "counts": {
+  "subjects": 66,
+  "read": 42,
+  "occurrences": 160,
+  "pass1_model": 96,
+  "pass1_text match": 31,
+  "pass1_missing": 33,
+  "usage": {
+   "place": 76,
+   "figurative": 18,
+   "adjective": 5,
+   "other": 0,
+   "unclear": 0,
+   "null": 61
+  },
+  "type_conflicts": 2,
+  "pass2_judged": {
+   "yes": 34,
+   "no": 121,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 18,
+   "surroundings": 58,
+   "spatial": 0,
+   "former_state": 4,
+   "function": 4,
+   "guardian": 0,
+   "inhabitant": 4,
+   "rule": 0,
+   "alias": 1
+  },
+  "missed_descriptions": 26,
+  "unverified": 16,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 74.1
+ },
+ "seconds_this_run": 74.5
+}

@@ -1,0 +1,4786 @@
+{
+ "chapter": "lessons_of_inheritance/lunar_inheritance",
+ "chapter_number": "076",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "d1eb2057ea2f",
+  "descriptions_sha": "2030e65e7ada"
+ },
+ "source": {
+  "path": "book_14_lessons_of_inheritance/076_lunar_inheritance.md",
+  "sha256": "1421a58ece6f8684bf4dccf1846aab708989bf3be2bae849d3502a926f32494f"
+ },
+ "subjects": [
+  {
+   "key": "foundation chamber",
+   "variants": [
+    {
+     "surface": "The Foundation Chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w10occ2"
+    },
+    {
+     "surface": "the Foundation Chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ34"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2805",
+     "occs": [
+      "w2805",
+      "w4897"
+     ],
+     "line": 6,
+     "text": "Foundation Chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2805occ2",
+     "occs": [
+      "w2805occ2",
+      "w4897occ2"
+     ],
+     "line": 30,
+     "text": "Foundation Chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2805occ3",
+     "occs": [
+      "w2805occ3",
+      "w4897occ3"
+     ],
+     "line": 82,
+     "text": "Foundation Chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2805occ4",
+     "occs": [
+      "w2805occ4",
+      "w4897occ4"
+     ],
+     "line": 110,
+     "text": "Foundation Chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2805occ5",
+     "occs": [
+      "w2805occ5",
+      "w4897occ5"
+     ],
+     "line": 134,
+     "text": "Foundation Chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2805occ6",
+     "occs": [
+      "w2805occ6",
+      "w4897occ6"
+     ],
+     "line": 138,
+     "text": "Foundation Chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2805occ7",
+     "occs": [
+      "w2805occ7",
+      "w4897occ7"
+     ],
+     "line": 152,
+     "text": "Foundation Chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     110,
+     110
+    ],
+    [
+     134,
+     134
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Foundation Chamber",
+     "status": "described",
+     "facts": 7
+    },
+    {
+     "surface": "the Foundation Chamber",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    30,
+    82,
+    110,
+    134,
+    138,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "living stone walls pulsing with the slow, satisfied rhythm of geological contentment",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w470",
+     "place": "The Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "The Foundation Chamber",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w10occ2",
+     "place": "The Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "within her consciousness",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w258",
+     "place": "The Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "streams of information flowing through her awareness like underground rivers",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w528",
+     "place": "The Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "The Foundation Chamber pulsed with satisfaction",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w10occ43",
+     "place": "The Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 134,
+     "words": "its living stone walls resonating with approval",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w265occ15",
+     "place": "The Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 134,
+     "words": "within its crystalline depths",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w258occ7",
+     "place": "The Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "living stone walls",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w470occ3",
+     "place": "the Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "transparent",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w7298",
+     "place": "the Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "underground spaces",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2146occ2",
+     "place": "the Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "the vast cosmos beyond",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ36",
+     "place": "the Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "Stars wheeled overhead",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5928",
+     "place": "the Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "threads of light connected world to world",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5093",
+     "place": "the Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "the ruins of the quantum beacon network",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ90",
+     "place": "the Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 82,
+     "words": "cosmic observatory",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w58occ22",
+     "place": "the Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 110,
+     "words": "the cosmic observatory",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ125",
+     "place": "the Foundation Chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 110,
+     "words": "the more familiar environment of the Foundation Chamber",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ126",
+     "place": "the Foundation Chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 152,
+     "words": "the Foundation Chamber",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ193",
+     "place": "the Foundation Chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "around Keen",
+     "occ": [
+      "w267",
+      "w6613"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w267",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "around them",
+     "occ": [
+      "w267occ4",
+      "w147occ2"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w267occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 82,
+     "kind": "surroundings",
+     "words": "around them",
+     "occ": [
+      "w267occ8",
+      "w147occ10"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w267occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 110,
+     "kind": "surroundings",
+     "words": "the more familiar environment of the Foundation Chamber",
+     "occ": [
+      "w20occ126",
+      "w359occ7",
+      "w2932",
+      "w5874",
+      "w38occ83",
+      "w20occ127",
+      "w2805occ4",
+      "w4897occ4"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ126",
+     "in_pass2": true
+    },
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "as Keen prepared to leave",
+     "occ": [
+      "w52occ37",
+      "w6613occ35",
+      "w1773occ3",
+      "w71occ102",
+      "w2958"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w52occ37",
+     "in_pass2": false
+    },
+    {
+     "line": 138,
+     "kind": "surroundings",
+     "words": "from the depths of the Foundation Chamber",
+     "occ": [
+      "w63occ12",
+      "w20occ171",
+      "w1088occ3",
+      "w38occ105",
+      "w20occ172",
+      "w2805occ6",
+      "w4897occ6"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w63occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "from the Foundation Chamber",
+     "occ": [
+      "w63occ13",
+      "w20occ193",
+      "w2805occ7",
+      "w4897occ7"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w63occ13",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.1,
+    "truncated": false,
+    "prompt_tokens": 1554,
+    "generated_tokens": 211,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | yes\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | yes\nf18 | yes\n6 | surroundings | around Keen\n30 | surroundings | around them\n82 | surroundings | around them\n110 | surroundings | the more familiar environment of the Foundation Chamber\n134 | surroundings | as Keen prepared to leave\n138 | surroundings | from the depths of the Foundation Chamber\n152 | surroundings | from the Foundation Chamber"
+  },
+  {
+   "key": "living stone walls",
+   "variants": [
+    {
+     "surface": "living stone walls",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w470"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w470",
+     "occs": [
+      "w470",
+      "w340",
+      "w1114"
+     ],
+     "line": 6,
+     "text": "living stone walls",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w470occ3",
+     "occs": [
+      "w470occ3",
+      "w340occ2",
+      "w1114occ4"
+     ],
+     "line": 30,
+     "text": "living stone walls",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w470occ9",
+     "occs": [
+      "w470occ9",
+      "w340occ3",
+      "w1114occ5"
+     ],
+     "line": 134,
+     "text": "living stone walls",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "underground rivers",
+   "variants": [
+    {
+     "surface": "underground rivers",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w2146"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2146",
+     "occs": [
+      "w2146",
+      "w442"
+     ],
+     "line": 6,
+     "text": "underground rivers",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground rivers",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "living stone walls",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w470",
+     "place": "underground rivers",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "underground rivers",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2146",
+     "place": "underground rivers",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 6,
+     "kind": "figurative",
+     "words": "streams of information flowing through her awareness like underground rivers carrying the dreams and concerns of every growing thing on Earth",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 706,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | yes\n6 | figurative | streams of information flowing through her awareness like underground rivers carrying the dreams and concerns of every growing thing on Earth"
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w116occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 6,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 6,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 8,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 8,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 20,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ5",
+     "occs": [
+      "w116occ5"
+     ],
+     "line": 24,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ6",
+     "occs": [
+      "w116occ6"
+     ],
+     "line": 28,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 32,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ7",
+     "occs": [
+      "w116occ7"
+     ],
+     "line": 32,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 34,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ8",
+     "occs": [
+      "w116occ8"
+     ],
+     "line": 36,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ9",
+     "occs": [
+      "w116occ9"
+     ],
+     "line": 40,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1717occ4",
+     "occs": [
+      "w1717occ4"
+     ],
+     "line": 46,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ10",
+     "occs": [
+      "w116occ10"
+     ],
+     "line": 48,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ11",
+     "occs": [
+      "w116occ11"
+     ],
+     "line": 66,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ12",
+     "occs": [
+      "w116occ12"
+     ],
+     "line": 72,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ13",
+     "occs": [
+      "w116occ13"
+     ],
+     "line": 88,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ14",
+     "occs": [
+      "w116occ14"
+     ],
+     "line": 94,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ15",
+     "occs": [
+      "w116occ15"
+     ],
+     "line": 104,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1717occ5",
+     "occs": [
+      "w1717occ5"
+     ],
+     "line": 104,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ16",
+     "occs": [
+      "w116occ16"
+     ],
+     "line": 106,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ17",
+     "occs": [
+      "w116occ17"
+     ],
+     "line": 112,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ18",
+     "occs": [
+      "w116occ18"
+     ],
+     "line": 114,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ19",
+     "occs": [
+      "w116occ19"
+     ],
+     "line": 118,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ20",
+     "occs": [
+      "w116occ20"
+     ],
+     "line": 118,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1717occ6",
+     "occs": [
+      "w1717occ6"
+     ],
+     "line": 120,
+     "text": "earth",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ21",
+     "occs": [
+      "w116occ21"
+     ],
+     "line": 124,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ22",
+     "occs": [
+      "w116occ22"
+     ],
+     "line": 128,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ23",
+     "occs": [
+      "w116occ23"
+     ],
+     "line": 130,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1717occ7",
+     "occs": [
+      "w1717occ7"
+     ],
+     "line": 134,
+     "text": "earth",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ24",
+     "occs": [
+      "w116occ24"
+     ],
+     "line": 138,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ25",
+     "occs": [
+      "w116occ25"
+     ],
+     "line": 144,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ26",
+     "occs": [
+      "w116occ26"
+     ],
+     "line": 150,
+     "text": "Earth",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ27",
+     "occs": [
+      "w116occ27"
+     ],
+     "line": 150,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ28",
+     "occs": [
+      "w116occ28"
+     ],
+     "line": 156,
+     "text": "Earth",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     94,
+     94
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     112,
+     112
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     134,
+     134
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     142,
+     146
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     156,
+     156
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    8,
+    20,
+    24,
+    28,
+    32,
+    34,
+    36,
+    40,
+    46,
+    48,
+    66,
+    72,
+    88,
+    94,
+    104,
+    106,
+    112,
+    114,
+    130
+   ],
+   "unread_lines": [
+    118,
+    120,
+    124,
+    128,
+    134,
+    138,
+    142,
+    144,
+    146,
+    150,
+    156
+   ],
+   "unlisted_occurrences": 11,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.6,
+    "truncated": false,
+    "prompt_tokens": 3058,
+    "generated_tokens": 228,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | every growing thing on Earth\no2 | place | Earth\no3 | place | Earth's gravitational embrace\no4 | place | Earth's ancient companion\no5 | place | Earth's foundation\no6 | place | Earth's satellite\no7 | place | Earth\no8 | place | earth magic\no9 | place | Earth's satellite\no10 | place | earth magic\no11 | place | Earth and Moon\no12 | place | Earth\no13 | place | earth magic\no14 | place | Earth magic\no15 | place | Earth\no16 | place | Earth and Moon\no17 | place | Earth and Moon\no18 | place | Earth's planetary consciousness\no19 | place | Earth's planetary consciousness\no20 | place | earth magic\no21 | place | Earth-Moon Bridge\no22 | place | Earth's planetary consciousness\no23 | place | Earth's planetary consciousness\no24 | place | Earth-Moon Bridge"
+  },
+  {
+   "key": "moon",
+   "variants": [
+    {
+     "surface": "the Moon",
+     "types": [
+      "region",
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ5"
+    },
+    {
+     "surface": "The Moon",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w10occ20"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116",
+     "occs": [
+      "w16116"
+     ],
+     "line": 8,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ2",
+     "occs": [
+      "w16116occ2"
+     ],
+     "line": 20,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ3",
+     "occs": [
+      "w16116occ3"
+     ],
+     "line": 22,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ4",
+     "occs": [
+      "w16116occ4"
+     ],
+     "line": 24,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ5",
+     "occs": [
+      "w16116occ5"
+     ],
+     "line": 26,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ6",
+     "occs": [
+      "w16116occ6"
+     ],
+     "line": 28,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ7",
+     "occs": [
+      "w16116occ7"
+     ],
+     "line": 28,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ8",
+     "occs": [
+      "w16116occ8"
+     ],
+     "line": 32,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ9",
+     "occs": [
+      "w16116occ9"
+     ],
+     "line": 34,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ10",
+     "occs": [
+      "w16116occ10"
+     ],
+     "line": 36,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ11",
+     "occs": [
+      "w16116occ11"
+     ],
+     "line": 38,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ12",
+     "occs": [
+      "w16116occ12"
+     ],
+     "line": 40,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ13",
+     "occs": [
+      "w16116occ13"
+     ],
+     "line": 42,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ14",
+     "occs": [
+      "w16116occ14"
+     ],
+     "line": 60,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ15",
+     "occs": [
+      "w16116occ15"
+     ],
+     "line": 66,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ16",
+     "occs": [
+      "w16116occ16"
+     ],
+     "line": 72,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ17",
+     "occs": [
+      "w16116occ17"
+     ],
+     "line": 74,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ18",
+     "occs": [
+      "w16116occ18"
+     ],
+     "line": 82,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ19",
+     "occs": [
+      "w16116occ19"
+     ],
+     "line": 86,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ20",
+     "occs": [
+      "w16116occ20"
+     ],
+     "line": 86,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ21",
+     "occs": [
+      "w16116occ21"
+     ],
+     "line": 86,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ22",
+     "occs": [
+      "w16116occ22"
+     ],
+     "line": 88,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ23",
+     "occs": [
+      "w16116occ23"
+     ],
+     "line": 90,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ24",
+     "occs": [
+      "w16116occ24"
+     ],
+     "line": 98,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ25",
+     "occs": [
+      "w16116occ25"
+     ],
+     "line": 104,
+     "text": "Moon",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ26",
+     "occs": [
+      "w16116occ26"
+     ],
+     "line": 106,
+     "text": "Moon",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ27",
+     "occs": [
+      "w16116occ27"
+     ],
+     "line": 112,
+     "text": "Moon",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ28",
+     "occs": [
+      "w16116occ28"
+     ],
+     "line": 114,
+     "text": "Moon",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ29",
+     "occs": [
+      "w16116occ29"
+     ],
+     "line": 114,
+     "text": "Moon",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ30",
+     "occs": [
+      "w16116occ30"
+     ],
+     "line": 116,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ31",
+     "occs": [
+      "w16116occ31"
+     ],
+     "line": 118,
+     "text": "Moon",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ32",
+     "occs": [
+      "w16116occ32"
+     ],
+     "line": 118,
+     "text": "Moon",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ33",
+     "occs": [
+      "w16116occ33"
+     ],
+     "line": 124,
+     "text": "Moon",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ34",
+     "occs": [
+      "w16116occ34"
+     ],
+     "line": 128,
+     "text": "Moon",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ35",
+     "occs": [
+      "w16116occ35"
+     ],
+     "line": 130,
+     "text": "Moon",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ36",
+     "occs": [
+      "w16116occ36"
+     ],
+     "line": 138,
+     "text": "Moon",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ37",
+     "occs": [
+      "w16116occ37"
+     ],
+     "line": 144,
+     "text": "Moon",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ38",
+     "occs": [
+      "w16116occ38"
+     ],
+     "line": 150,
+     "text": "Moon",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ39",
+     "occs": [
+      "w16116occ39"
+     ],
+     "line": 150,
+     "text": "Moon",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ40",
+     "occs": [
+      "w16116occ40"
+     ],
+     "line": 156,
+     "text": "Moon",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     112,
+     112
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     116,
+     116
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     142,
+     146
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     156,
+     156
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Moon",
+     "status": "described",
+     "facts": 10
+    },
+    {
+     "surface": "The Moon",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    20,
+    22,
+    24,
+    26,
+    28,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    60,
+    66,
+    72,
+    74,
+    82,
+    86,
+    88,
+    90,
+    98,
+    116
+   ],
+   "unread_lines": [
+    104,
+    106,
+    112,
+    114,
+    118,
+    124,
+    128,
+    130,
+    138,
+    142,
+    144,
+    146,
+    150,
+    156
+   ],
+   "unlisted_occurrences": 15,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "silver beacon",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w7438",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "beyond terrestrial boundaries",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w378occ4",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "toward the Moon",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w174occ2",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 86,
+     "words": "Moon Kingdom",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ20",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "between Earth and Moon",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w22occ18",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "moonlight",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w12721occ5",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 150,
+     "words": "In the depths of space",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w379",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 150,
+     "words": "On Earth's surface",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w712",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 150,
+     "words": "Between them",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w6001",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 150,
+     "words": "the Earth-Moon Bridge",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ190",
+     "place": "the Moon",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "a silver beacon",
+     "occ": [
+      "w27",
+      "w7438",
+      "w10707"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w27",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "beyond terrestrial boundaries",
+     "occ": [
+      "w378occ4",
+      "w14587occ2",
+      "w432"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w378occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 20,
+     "kind": "figurative",
+     "words": "ancient wisdom",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 22,
+     "kind": "figurative",
+     "words": "heir to the Moon Kingdom",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 24,
+     "kind": "place",
+     "words": "hanging in space above them",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 26,
+     "kind": "figurative",
+     "words": "living system",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 28,
+     "kind": "figurative",
+     "words": "another civilization",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 28,
+     "kind": "figurative",
+     "words": "unique position in space",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 32,
+     "kind": "figurative",
+     "words": "focal point for energies",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 34,
+     "kind": "place",
+     "words": "toward the Moon",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 36,
+     "kind": "figurative",
+     "words": "gravitational forces that kept Earth and Moon locked in their ancient partnership",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 38,
+     "kind": "figurative",
+     "words": "tidal forces",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "figurative",
+     "words": "Moon Kingdom fell",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 42,
+     "kind": "figurative",
+     "words": "lunar resonance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 60,
+     "kind": "figurative",
+     "words": "translation service for the galaxy",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 66,
+     "kind": "figurative",
+     "words": "bridge wisdom",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "figurative",
+     "words": "translation point",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 74,
+     "kind": "figurative",
+     "words": "Moon Kingdom fell",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 82,
+     "kind": "figurative",
+     "words": "Moon Kingdom fell",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 86,
+     "kind": "figurative",
+     "words": "Moon's surviving consciousness",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 86,
+     "kind": "figurative",
+     "words": "Moon Kingdom",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 88,
+     "kind": "place",
+     "words": "between Earth and Moon",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 88,
+     "kind": "figurative",
+     "words": "moonlight",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 90,
+     "kind": "figurative",
+     "words": "Moon's awareness",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 98,
+     "kind": "figurative",
+     "words": "lunar wisdom",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 116,
+     "kind": "figurative",
+     "words": "Moon Kingdom fell",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 11.7,
+    "truncated": false,
+    "prompt_tokens": 3228,
+    "generated_tokens": 477,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | place\no5 | figurative\no6 | figurative\no7 | figurative\no8 | figurative\no9 | place\no10 | figurative\no11 | figurative\no12 | figurative\no13 | figurative\no14 | figurative\no15 | figurative\no16 | figurative\no17 | figurative\no18 | figurative\no19 | figurative\no20 | figurative\no21 | figurative\no22 | place\no23 | figurative\no24 | figurative\no25 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\n8 | appearance | a silver beacon\n20 | figurative | ancient wisdom\n22 | figurative | heir to the Moon Kingdom\n24 | place | hanging in space above them\n26 | figurative | living system\n28 | figurative | another civilization\n28 | figurative | unique position in space\n32 | figurative | focal point for energies\n34 | surroundings | beyond terrestrial boundaries\n34 | place | toward the Moon\n36 | figurative | gravitational forces that kept Earth and Moon locked in their ancient partnership\n38 | figurative | tidal forces\n40 | figurative | Moon Kingdom fell\n42 | figurative | lunar resonance\n60 | figurative | translation service for the galaxy\n66 | figurative | bridge wisdom\n72 | figurative | translation point\n74 | figurative | Moon Kingdom fell\n82 | figurative | Moon Kingdom fell\n86 | figurative | Moon's surviving consciousness\n86 | figurative | Moon Kingdom\n88 | place | between Earth and Moon\n88 | figurative | moonlight\n90 | figurative | Moon's awareness\n98 | figurative | lunar wisdom\n116 | figurative | Moon Kingdom fell"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w4897",
+     "occs": [
+      "w4897"
+     ],
+     "line": 6,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 10,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 16,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w4897occ2",
+     "occs": [
+      "w4897occ2"
+     ],
+     "line": 30,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w4897occ3",
+     "occs": [
+      "w4897occ3"
+     ],
+     "line": 82,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w4897occ4",
+     "occs": [
+      "w4897occ4"
+     ],
+     "line": 110,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w4897occ5",
+     "occs": [
+      "w4897occ5"
+     ],
+     "line": 134,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w4897occ6",
+     "occs": [
+      "w4897occ6"
+     ],
+     "line": 138,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 142,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w4897occ7",
+     "occs": [
+      "w4897occ7"
+     ],
+     "line": 152,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     110,
+     110
+    ],
+    [
+     134,
+     134
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    10,
+    16,
+    30,
+    82,
+    110,
+    134,
+    138,
+    142,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "the chamber",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ10",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "glowing walls",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1837",
+     "place": "the chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "living stone walls pulsing with the slow, satisfied rhythm of geological contentment",
+     "occ": [
+      "w470",
+      "w340",
+      "w1114",
+      "w2803",
+      "w88",
+      "w20",
+      "w473",
+      "p26occ2",
+      "w1002",
+      "w2060",
+      "w38",
+      "w475",
+      "w17155"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w470",
+     "in_pass2": false
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "glowing walls",
+     "occ": [
+      "w1837",
+      "w1114occ2"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1837",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "crystalline walls",
+     "occ": [
+      "w36",
+      "w1114occ3"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w36",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "underground spaces",
+     "occ": [
+      "w2146occ2",
+      "w21"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2146occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 82,
+     "kind": "function",
+     "words": "cosmic observatory where the ruins of the quantum beacon network could be examined and understood",
+     "occ": [
+      "w58occ22",
+      "w7297",
+      "w29occ4",
+      "w20occ90",
+      "w1110",
+      "w38occ60",
+      "w20occ91",
+      "w150occ4",
+      "w10707occ4",
+      "w2800occ11",
+      "w78occ15",
+      "w368occ2",
+      "w7754",
+      "w24occ36",
+      "w1102occ5"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w58occ22",
+     "in_pass2": false
+    },
+    {
+     "line": 110,
+     "kind": "surroundings",
+     "words": "more familiar environment",
+     "occ": [
+      "w359occ7",
+      "w2932",
+      "w5874"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w359occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "crystalline depths",
+     "occ": [
+      "w36occ2",
+      "w1088occ2"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w36occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 138,
+     "kind": "surroundings",
+     "words": "depths",
+     "occ": [
+      "w1088occ3"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1088occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "crystalline roof",
+     "occ": [
+      "w36occ3",
+      "w10232"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w36occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "transformed",
+     "occ": [
+      "w483"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w483",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.4,
+    "truncated": false,
+    "prompt_tokens": 1634,
+    "generated_tokens": 174,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\nf1 | yes\nf2 | yes\n6 | surroundings | living stone walls pulsing with the slow, satisfied rhythm of geological contentment\n10 | surroundings | glowing walls\n16 | surroundings | crystalline walls\n30 | surroundings | underground spaces\n82 | function | cosmic observatory where the ruins of the quantum beacon network could be examined and understood\n110 | surroundings | more familiar environment\n134 | surroundings | crystalline depths\n138 | surroundings | depths\n142 | surroundings | crystalline roof\n152 | surroundings | transformed"
+  },
+  {
+   "key": "lunar surface",
+   "variants": [
+    {
+     "surface": "the lunar surface",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ104"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16105occ5",
+     "occs": [
+      "w16105occ5",
+      "w398"
+     ],
+     "line": 24,
+     "text": "lunar surface",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16105occ6",
+     "occs": [
+      "w16105occ6",
+      "w398occ2"
+     ],
+     "line": 26,
+     "text": "lunar surface",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16105occ18",
+     "occs": [
+      "w16105occ18",
+      "w398occ3"
+     ],
+     "line": 88,
+     "text": "lunar surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lunar surface",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    26,
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "across the void between Earth and Moon",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w84occ7",
+     "place": "the lunar surface",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "moonlight",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w12721occ5",
+     "place": "the lunar surface",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "lunar surface",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16105occ18",
+     "place": "the lunar surface",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "hanging in space above them",
+     "occ": [
+      "w5569occ2",
+      "w19occ7",
+      "w190occ2",
+      "w1213",
+      "w147"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5569occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "function",
+     "words": "spanned the lunar surface and connected to the cosmic web",
+     "occ": [
+      "w2816",
+      "w20occ29",
+      "w16105occ6",
+      "w398occ2",
+      "w24occ10",
+      "w1007occ2",
+      "w71occ21",
+      "w20occ30",
+      "w58occ4",
+      "w2815"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2816",
+     "in_pass2": false
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "across the void between Earth and Moon",
+     "occ": [
+      "w84occ7",
+      "w20occ102",
+      "w1123",
+      "w22occ18",
+      "w116occ13",
+      "w24occ38",
+      "w16116occ22"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w84occ7",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 928,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | yes\n24 | surroundings | hanging in space above them\n26 | function | spanned the lunar surface and connected to the cosmic web\n88 | surroundings | across the void between Earth and Moon"
+  },
+  {
+   "key": "underground spaces",
+   "variants": [
+    {
+     "surface": "the underground spaces",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ35"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2146occ2",
+     "occs": [
+      "w2146occ2",
+      "w21"
+     ],
+     "line": 30,
+     "text": "underground spaces",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the underground spaces",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 30,
+     "kind": "place",
+     "words": "the underground spaces",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 666,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n30 | place | the underground spaces"
+  },
+  {
+   "key": "vast cosmos",
+   "variants": [
+    {
+     "surface": "the vast cosmos",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ36"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2181occ2",
+     "occs": [
+      "w2181occ2",
+      "w6808"
+     ],
+     "line": 30,
+     "text": "vast cosmos",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the vast cosmos",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 30,
+     "words": "the vast cosmos",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ36",
+     "place": "the vast cosmos",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "Stars wheeled overhead",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5928",
+     "place": "the vast cosmos",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "threads of light connected world to world",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5093",
+     "place": "the vast cosmos",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "the underground spaces that Keen had grown accustomed to, but the vast cosmos beyond. Stars wheeled overhead in patterns that spoke of distances too great for human comprehension, and among them, threads of light connected world to world in a network of impossible beauty.",
+     "occ": [
+      "w20occ35",
+      "w2146occ2",
+      "w21",
+      "w60occ23",
+      "w6613occ6",
+      "w98occ13",
+      "w2871occ2",
+      "w7644",
+      "w71occ25",
+      "p26occ31",
+      "w55occ9",
+      "w20occ36",
+      "w2181occ2",
+      "w6808",
+      "w378occ3",
+      "p7occ27",
+      "w5928",
+      "w11437",
+      "w6038",
+      "w19occ9",
+      "w97",
+      "w60occ24",
+      "w2216occ2",
+      "w38occ22",
+      "w1965",
+      "w2041occ2",
+      "w261",
+      "w324occ2",
+      "w5447occ4",
+      "w2935",
+      "p26occ32",
+      "w24occ11",
+      "w666",
+      "w147occ3",
+      "p26occ33",
+      "w5093",
+      "w38occ23",
+      "w1136occ2",
+      "w1007occ3",
+      "w510occ3",
+      "w71occ26",
+      "w510occ4",
+      "w19occ10",
+      "w27occ11",
+      "w2800occ4",
+      "w38occ24",
+      "w802occ2",
+      "w2571occ2",
+      "p7occ28"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ35",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 699,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n30 | surroundings | the underground spaces that Keen had grown accustomed to, but the vast cosmos beyond. Stars wheeled overhead in patterns that spoke of distances too great for human comprehension, and among them, threads of light connected world to world in a network of impossible beauty."
+  },
+  {
+   "key": "stars",
+   "variants": [
+    {
+     "surface": "Stars",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w5928"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1133",
+     "occs": [
+      "w1133"
+     ],
+     "line": 16,
+     "text": "stars",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5928",
+     "occs": [
+      "w5928"
+     ],
+     "line": 30,
+     "text": "Stars",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1133occ2",
+     "occs": [
+      "w1133occ2"
+     ],
+     "line": 98,
+     "text": "stars",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1133occ3",
+     "occs": [
+      "w1133occ3"
+     ],
+     "line": 102,
+     "text": "stars",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1133occ4",
+     "occs": [
+      "w1133occ4"
+     ],
+     "line": 124,
+     "text": "stars",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     98,
+     98
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     124,
+     124
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Stars",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16,
+    30,
+    98,
+    102,
+    124
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 30,
+     "words": "vast cosmos beyond",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2181occ2",
+     "place": "Stars",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "Stars wheeled overhead",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5928",
+     "place": "Stars",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "threads of light connected world to world",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5093",
+     "place": "Stars",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "appearance",
+     "words": "Silver hair that seemed to contain the light of distant stars",
+     "occ": [
+      "w13011occ2",
+      "w10811",
+      "w60occ7",
+      "w780",
+      "w71occ10",
+      "w1656",
+      "w20occ14",
+      "w1136",
+      "w38occ10",
+      "w1707",
+      "w1133"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w13011occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "the vast cosmos beyond",
+     "occ": [
+      "w20occ36",
+      "w2181occ2",
+      "w6808",
+      "w378occ3"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ36",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "Stars wheeled overhead",
+     "occ": [
+      "w5928",
+      "w11437",
+      "w6038"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5928",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "surroundings",
+     "words": "threads of light connected world to world",
+     "occ": [
+      "w5093",
+      "w38occ23",
+      "w1136occ2",
+      "w1007occ3",
+      "w510occ3",
+      "w71occ26",
+      "w510occ4"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5093",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 98,
+     "kind": "figurative",
+     "words": "the silence between stars",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 102,
+     "kind": "figurative",
+     "words": "gravity wells forming around stars",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 124,
+     "kind": "figurative",
+     "words": "the light of distant stars",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 1103,
+    "generated_tokens": 131,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | figurative\no4 | figurative\no5 | figurative\nf1 | yes\nf2 | yes\nf3 | yes\n16 | appearance | Silver hair that seemed to contain the light of distant stars\n30 | surroundings | the vast cosmos beyond\n30 | appearance | Stars wheeled overhead\n30 | surroundings | threads of light connected world to world\n98 | figurative | the silence between stars\n102 | figurative | gravity wells forming around stars\n124 | figurative | the light of distant stars"
+  },
+  {
+   "key": "galaxy",
+   "variants": [
+    {
+     "surface": "the galaxy",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ199"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5508",
+     "occs": [
+      "w5508"
+     ],
+     "line": 60,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5508occ2",
+     "occs": [
+      "w5508occ2"
+     ],
+     "line": 80,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5508occ3",
+     "occs": [
+      "w5508occ3"
+     ],
+     "line": 106,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5508occ4",
+     "occs": [
+      "w5508occ4"
+     ],
+     "line": 118,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5508occ5",
+     "occs": [
+      "w5508occ5"
+     ],
+     "line": 128,
+     "text": "galaxy",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5508occ6",
+     "occs": [
+      "w5508occ6"
+     ],
+     "line": 140,
+     "text": "galaxy",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5508occ7",
+     "occs": [
+      "w5508occ7"
+     ],
+     "line": 152,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5508occ8",
+     "occs": [
+      "w5508occ8"
+     ],
+     "line": 156,
+     "text": "galaxy",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     60,
+     60
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     156,
+     156
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the galaxy",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    60,
+    80,
+    106,
+    118,
+    128,
+    140,
+    152,
+    156
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 156,
+     "words": "cosmic winds of change beginning to blow across the galaxy",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w58occ55",
+     "place": "the galaxy",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 1465,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative\no7 | figurative\no8 | place\nf1 | yes"
+  },
+  {
+   "key": "stellar distances",
+   "variants": [
+    {
+     "surface": "stellar distances",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w3071occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w3071occ2",
+     "occs": [
+      "w3071occ2",
+      "w1965occ7"
+     ],
+     "line": 66,
+     "text": "stellar distances",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "stellar distances",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 66,
+     "words": "threads of light",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w5093occ2",
+     "place": "stellar distances",
+     "verdict": "no"
+    },
+    {
+     "line": 66,
+     "words": "bridged by threads of light",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1197",
+     "place": "stellar distances",
+     "verdict": "no"
+    },
+    {
+     "line": 66,
+     "words": "across impossible spans",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w84occ5",
+     "place": "stellar distances",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 66,
+     "kind": "surroundings",
+     "words": "holographic displays of stellar distances bridged by threads of light that somehow carried meaning across impossible spans",
+     "occ": [
+      "w7302",
+      "w12948",
+      "w38occ46",
+      "w3071occ2",
+      "w1965occ7",
+      "w1197",
+      "w618occ4",
+      "w5093occ2",
+      "w38occ47",
+      "w1136occ6",
+      "w60occ59",
+      "w1595occ3",
+      "w331",
+      "w1131occ2",
+      "w84occ5",
+      "w802occ4",
+      "w13416"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w7302",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n66 | surroundings | holographic displays of stellar distances bridged by threads of light that somehow carried meaning across impossible spans"
+  },
+  {
+   "key": "other worlds",
+   "variants": [
+    {
+     "surface": "other worlds",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w199occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w199occ3",
+     "occs": [
+      "w199occ3",
+      "w3155occ10"
+     ],
+     "line": 68,
+     "text": "other worlds",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w199occ4",
+     "occs": [
+      "w199occ4",
+      "w3155occ19"
+     ],
+     "line": 114,
+     "text": "other worlds",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w199occ5",
+     "occs": [
+      "w199occ5",
+      "w3155occ21"
+     ],
+     "line": 118,
+     "text": "other worlds",
+     "pass1": "text match",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     68,
+     68
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     118,
+     118
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "other worlds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    68,
+    114,
+    118
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 68,
+     "kind": "other",
+     "words": "other worlds",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 114,
+     "kind": "other",
+     "words": "other worlds",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 118,
+     "kind": "other",
+     "words": "other worlds",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 873,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | other\no3 | other\n68 | other | other worlds\n114 | other | other worlds\n118 | other | other worlds"
+  },
+  {
+   "key": "pyroclast",
+   "variants": [
+    {
+     "surface": "Pyroclast",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w15266"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w15266",
+     "occs": [
+      "w15266"
+     ],
+     "line": 70,
+     "text": "Pyroclast",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Pyroclast",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "function",
+     "words": "forge wisdom—the knowledge of transformation through controlled destruction",
+     "occ": [
+      "w4376",
+      "w3432occ5",
+      "p740occ8",
+      "w20occ74",
+      "w270occ2",
+      "w38occ50",
+      "w335occ2",
+      "w35occ7",
+      "w3197",
+      "w553occ3"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w4376",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 664,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n70 | function | forge wisdom—the knowledge of transformation through controlled destruction"
+  },
+  {
+   "key": "umbrageous",
+   "variants": [
+    {
+     "surface": "Umbrageous",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w15267"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w15267",
+     "occs": [
+      "w15267"
+     ],
+     "line": 70,
+     "text": "Umbrageous",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Umbrageous",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "function",
+     "words": "shadow wisdom",
+     "occ": [
+      "w799",
+      "w3432occ6"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w799",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 664,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n70 | function | shadow wisdom"
+  },
+  {
+   "key": "xytheria",
+   "variants": [
+    {
+     "surface": "Xytheria",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w15268"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w15268",
+     "occs": [
+      "w15268"
+     ],
+     "line": 70,
+     "text": "Xytheria",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Xytheria",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "function",
+     "words": "gravitational wisdom—mastery of the forces that hold cosmic structures together",
+     "occ": [
+      "w4124occ4",
+      "w3432occ7",
+      "p740occ10",
+      "w3696occ2",
+      "w38occ52",
+      "w20occ77",
+      "w476occ11",
+      "w60occ61",
+      "w4685",
+      "w58occ16",
+      "w779",
+      "w1230"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w4124occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 669,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n70 | function | gravitational wisdom—mastery of the forces that hold cosmic structures together"
+  },
+  {
+   "key": "moon kingdom",
+   "variants": [
+    {
+     "surface": "the Moon Kingdom",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ79"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ3",
+     "occs": [
+      "w16116occ3",
+      "w16224"
+     ],
+     "line": 22,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ5",
+     "occs": [
+      "w16116occ5",
+      "w16224occ2"
+     ],
+     "line": 26,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ6",
+     "occs": [
+      "w16116occ6",
+      "w16224occ3"
+     ],
+     "line": 28,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ11",
+     "occs": [
+      "w16116occ11",
+      "w16224occ4"
+     ],
+     "line": 38,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ12",
+     "occs": [
+      "w16116occ12",
+      "w16224occ5"
+     ],
+     "line": 40,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ14",
+     "occs": [
+      "w16116occ14",
+      "w16224occ6"
+     ],
+     "line": 60,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ17",
+     "occs": [
+      "w16116occ17",
+      "w16224occ7"
+     ],
+     "line": 74,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ18",
+     "occs": [
+      "w16116occ18",
+      "w16224occ8"
+     ],
+     "line": 82,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ20",
+     "occs": [
+      "w16116occ20",
+      "w16224occ9"
+     ],
+     "line": 86,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ28",
+     "occs": [
+      "w16116occ28",
+      "w16224occ10"
+     ],
+     "line": 114,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w16116occ30",
+     "occs": [
+      "w16116occ30",
+      "w16224occ11"
+     ],
+     "line": 116,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     114,
+     114
+    ],
+    [
+     116,
+     116
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Moon Kingdom",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22,
+    26,
+    28,
+    38,
+    40,
+    60,
+    74,
+    82,
+    86,
+    114,
+    116
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 59.8,
+    "truncated": true,
+    "prompt_tokens": 1783,
+    "generated_tokens": 3000,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\nf19 | no\nf20 | no\nf21 | no\nf22 | no\nf23 | no\nf24 | no\nf25 | no\nf26 | no\nf27 | no\nf28 | no\nf29 | no\nf30 | no\nf31 | no\nf32 | no\nf33 | no\nf34 | no\nf35 | no\nf36 | no\nf37 | no\nf38 | no\nf39 | no\nf40 | no\nf41 | no\nf42 | no\nf43 | no\nf44 | no\nf45 | no\nf46 | no\nf47 | no\nf48 | no\nf49 | no\nf50 | no\nf51 | no\nf52 | no\nf53 | no\nf54 | no\nf55 | no\nf56 | no\nf57 | no\nf58 | no\nf59 | no\nf60 | no\nf61 | no\nf62 | no\nf63 | no\nf64 | no\nf65 | no\nf66 | no\nf67 | no\nf68 | no\nf69 | no\nf70 | no\nf71 | no\nf72 | no\nf73 | no\nf74 | no\nf75 | no\nf76 | no\nf77 | no\nf78 | no\nf79 | no\nf80 | no\nf81 | no\nf82 | no\nf83 | no\nf84 | no\nf85 | no\nf86 | no\nf87 | no\nf88 | no\nf89 | no\nf90 | no\nf91 | no\nf92 | no\nf93 | no\nf94 | no\nf95 | no\nf96 | no\nf97 | no\nf98 | no\nf99 | no\nf100 | no\nf101 | no\nf102 | no\nf103 | no\nf104 | no\nf105 | no\nf106 | no\nf107 | no\nf108 | no\nf109 | no\nf110 | no\nf111 | no\nf112 | no\nf113 | no\nf114 | no\nf115 | no\nf116 | no\nf117 | no\nf118 | no\nf119 | no\nf120 | no\nf121 | no\nf122 | no\nf123 | no\nf124 | no\nf125 | no\nf126 | no\nf127 | no\nf128 | no\nf129 | no\nf130 | no\nf131 | no\nf132 | no\nf133 | no\nf134 | no\nf135 | no\nf136 | no\nf137 | no\nf138 | no\nf139 | no\nf140 | no\nf141 | no\nf142 | no\nf143 | no\nf144 | no\nf145 | no\nf146 | no\nf147 | no\nf148 | no\nf149 | no\nf150 | no\nf151 | no\nf152 | no\nf153 | no\nf154 | no\nf155 | no\nf156 | no\nf157 | no\nf158 | no\nf159 | no\nf160 | no\nf161 | no\nf162 | no\nf163 | no\nf164 | no\nf165 | no\nf166 | no\nf167 | no\nf168 | no\nf169 | no\nf170 | no\nf171 | no\nf172 | no\nf173 | no\nf174 | no\nf175 | no\nf176 | no\nf177 | no\nf178 | no\nf179 | no\nf180 | no\nf181 | no\nf182 | no\nf183 | no\nf184 | no\nf185 | no\nf186 | no\nf187 | no\nf188 | no\nf189 | no\nf190 | no\nf191 | no\nf192 | no\nf193 | no\nf194 | no\nf195 | no\nf196 | no\nf197 | no\nf198 | no\nf199 | no\nf200 | no\nf201 | no\nf202 | no\nf203 | no\nf204 | no\nf205 | no\nf206 | no\nf207 | no\nf208 | no\nf209 | no\nf210 | no\nf211 | no\nf212 | no\nf213 | no\nf214 | no\nf215 | no\nf216 | no\nf217 | no\nf218 | no\nf219 | no\nf220 | no\nf221 | no\nf222 | no\nf223 | no\nf224 | no\nf225 | no\nf226 | no\nf227 | no\nf228 | no\nf229 | no\nf230 | no\nf231 | no\nf232 | no\nf233 | no\nf234 | no\nf235 | no\nf236 | no\nf237 | no\nf238 | no\nf239 | no\nf240 | no\nf241 | no\nf242 | no\nf243 | no\nf244 | no\nf245 | no\nf246 | no\nf247 | no\nf248 | no\nf249 | no\nf250 | no\nf251 | no\nf252 | no\nf253 | no\nf254 | no\nf255 | no\nf256 | no\nf257 | no\nf258 | no\nf259 | no\nf260 | no\nf261 | no\nf262 | no\nf263 | no\nf264 | no\nf265 | no\nf266 | no\nf267 | no\nf268 | no\nf269 | no\nf270 | no\nf271 | no\nf272 | no\nf273 | no\nf274 | no\nf275 | no\nf276 | no\nf277 | no\nf278 | no\nf279 | no\nf280 | no\nf281 | no\nf282 | no\nf283 | no\nf284 | no\nf285 | no\nf286 | no\nf287 | no\nf288 | no\nf289 | no\nf290 | no\nf291 | no\nf292 | no\nf293 | no\nf294 | no\nf295 | no\nf296 | no\nf297 | no\nf298 | no\nf299 | no\nf300 | no\nf301 | no\nf302 | no\nf303 | no\nf304 | no\nf305 | no\nf306 | no\nf307 | no\nf308 | no\nf309 | no\nf310 | no\nf311 | no\nf312 | no\nf313 | no\nf314 | no\nf315 | no\nf316 | no\nf317 | no\nf318 | no\nf319 | no\nf320 | no\nf321 | no\nf322 | no\nf323 | no\nf324 | no\nf325 | no\nf326 | no\nf327 | no\nf328 | no\nf329 | no\nf330 | no\nf331 | no\nf332 | no\nf333 | no\nf334 | no\nf335 | no\nf336 | no\nf337 | no\nf338 | no\nf339 | no\nf340 | no\nf341 | no\nf342 | no\nf343 | no\nf344 | no\nf345 | no\nf346 | no\nf347 | no\nf348 | no\nf349 | no\nf350 | no\nf351 | no\nf352 | no\nf353 | no\nf354 | no\nf355 | no\nf356 | no\nf357 | no\nf358 | no\nf359 | no\nf360 | no\nf361 | no\nf362 | no\nf363 | no\nf364 | no\nf365 | no\nf366 | no\nf367 | no\nf368 | no\nf369 | no\nf370 | no\nf371 | no\nf372 | no\nf373 | no\nf374 | no\nf375 | no\nf376 | no\nf377 | no\nf378 | no\nf379 | no\nf380 | no\nf381 | no\nf382 | no\nf383 | no\nf384 | no\nf385 | no\nf386 | no\nf387 | no\nf388 | no\nf389 | no\nf390 | no\nf391 | no\nf392 | no\nf393 | no\nf394 | no\nf395 | no\nf396 | no\nf397 | no\nf398 | no\nf399 | no\nf400 | no\nf401 | no\nf402 | no\nf403 | no\nf404 | no\nf405 | no\nf406 | no\nf407 | no\nf408 | no\nf409 | no\nf410 | no\nf411 | no\nf412 | no\nf413 | no\nf414 | no\nf415 | no\nf416 | no\nf417 | no\nf418 | no\nf419 | no\nf420 | no\nf421 | no\nf422 | no\nf423 | no\nf424 | no\nf425 | no\nf426 | no\nf427 | no\nf428 | no\nf429 | no\nf430 | no\nf431 | no\nf432 | no\nf433 | no\nf434 | no\nf435 | no\nf436 | no"
+  },
+  {
+   "key": "intact network",
+   "variants": [
+    {
+     "surface": "the intact network",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ95"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w9422",
+     "occs": [
+      "w9422",
+      "w2800occ12"
+     ],
+     "line": 84,
+     "text": "intact network",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     84,
+     84
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the intact network",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    84
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 84,
+     "words": "magnificent simulation of the intact network",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1379",
+     "place": "the intact network",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 84,
+     "kind": "surroundings",
+     "words": "magnificent simulation",
+     "occ": [
+      "w1379",
+      "w16243"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1379",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 663,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n84 | surroundings | magnificent simulation"
+  },
+  {
+   "key": "earth-moon bridge",
+   "variants": [
+    {
+     "surface": "The Earth-Moon Bridge",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w10occ32"
+    },
+    {
+     "surface": "the Earth-Moon Bridge",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ190"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ16",
+     "occs": [
+      "w116occ16",
+      "p176occ2",
+      "w16116occ26",
+      "w1448"
+     ],
+     "line": 106,
+     "text": "Earth-Moon Bridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ20",
+     "occs": [
+      "w116occ20",
+      "p189occ4",
+      "w16116occ32",
+      "w1448occ2"
+     ],
+     "line": 118,
+     "text": "Earth-Moon Bridge",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ21",
+     "occs": [
+      "w116occ21",
+      "p176occ3",
+      "w16116occ33",
+      "w1448occ3"
+     ],
+     "line": 124,
+     "text": "Earth-Moon Bridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ23",
+     "occs": [
+      "w116occ23",
+      "p189occ7",
+      "w16116occ35",
+      "w1448occ4"
+     ],
+     "line": 130,
+     "text": "Earth-Moon Bridge",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ25",
+     "occs": [
+      "w116occ25",
+      "p189occ8",
+      "w16116occ37",
+      "w1448occ5"
+     ],
+     "line": 144,
+     "text": "Earth-Moon Bridge",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ27",
+     "occs": [
+      "w116occ27",
+      "p189occ9",
+      "w16116occ39",
+      "w1448occ6"
+     ],
+     "line": 150,
+     "text": "Earth-Moon Bridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ28",
+     "occs": [
+      "w116occ28",
+      "p189occ10",
+      "w16116occ40",
+      "w1448occ7"
+     ],
+     "line": 156,
+     "text": "Earth-Moon Bridge",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     106,
+     106
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     142,
+     146
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     156,
+     156
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Earth-Moon Bridge",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "the Earth-Moon Bridge",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    106,
+    118,
+    124,
+    130,
+    142,
+    144,
+    146,
+    150,
+    156
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 150,
+     "words": "the Earth-Moon Bridge",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ190",
+     "place": "the Earth-Moon Bridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 150,
+     "words": "Between them",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w6001",
+     "place": "the Earth-Moon Bridge",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 106,
+     "kind": "alias",
+     "words": "The Earth-Moon Bridge",
+     "occ": [
+      "w10occ32",
+      "w116occ16",
+      "p176occ2",
+      "w16116occ26",
+      "w1448"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w10occ32",
+     "in_pass2": false
+    },
+    {
+     "line": 118,
+     "kind": "function",
+     "words": "As the Earth-Moon Bridge, Keen would serve as the foundation for restoring the quantum beacon network",
+     "occ": [
+      "w764occ4",
+      "w20occ144",
+      "w116occ20",
+      "p189occ4",
+      "w16116occ32",
+      "w1448occ2",
+      "p26occ102",
+      "w6613occ31",
+      "w704occ9",
+      "w282occ5",
+      "w52occ31",
+      "w20occ145",
+      "w1992occ4",
+      "w324occ13",
+      "w8216occ2",
+      "w20occ146",
+      "w150occ5",
+      "w10707occ5",
+      "w2800occ13"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w764occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 124,
+     "kind": "alias",
+     "words": "an Earth-Moon Bridge",
+     "occ": [
+      "w1138occ3",
+      "w116occ21",
+      "p176occ3",
+      "w16116occ33",
+      "w1448occ3"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1138occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 130,
+     "kind": "alias",
+     "words": "She was the Earth-Moon Bridge",
+     "occ": [
+      "w771occ5",
+      "w69occ32",
+      "w20occ162",
+      "w116occ23",
+      "p189occ7",
+      "w16116occ35",
+      "w1448occ4"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w771occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 144,
+     "kind": "former_state",
+     "words": "The Earth-Moon Bridge was complete",
+     "occ": [
+      "w10occ49",
+      "w116occ25",
+      "p189occ8",
+      "w16116occ37",
+      "w1448occ5",
+      "w69occ36",
+      "w2639occ2"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w10occ49",
+     "in_pass2": false
+    },
+    {
+     "line": 150,
+     "kind": "function",
+     "words": "Between them, the Earth-Moon Bridge maintained connections",
+     "occ": [
+      "w6001",
+      "w147occ14",
+      "p26occ134",
+      "w20occ190",
+      "w116occ27",
+      "p189occ9",
+      "w16116occ39",
+      "w1448occ6",
+      "w47",
+      "w7968occ12"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w6001",
+     "in_pass2": true
+    },
+    {
+     "line": 156,
+     "kind": "function",
+     "words": "The Earth-Moon Bridge stood ready to facilitate that understanding",
+     "occ": [
+      "w10occ56",
+      "w116occ28",
+      "p189occ10",
+      "w16116occ40",
+      "w1448occ7",
+      "w464",
+      "w1419occ5",
+      "w71occ113",
+      "w14020occ3",
+      "w60occ116",
+      "w638occ12"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w10occ56",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.0,
+    "truncated": false,
+    "prompt_tokens": 1479,
+    "generated_tokens": 162,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | yes\nf2 | yes\n106 | alias | \"The Earth-Moon Bridge\"\n118 | function | As the Earth-Moon Bridge, Keen would serve as the foundation for restoring the quantum beacon network\n124 | alias | an Earth-Moon Bridge\n130 | alias | She was the Earth-Moon Bridge\n144 | former_state | The Earth-Moon Bridge was complete\n150 | function | Between them, the Earth-Moon Bridge maintained connections\n156 | function | The Earth-Moon Bridge stood ready to facilitate that understanding"
+  },
+  {
+   "key": "space between trials",
+   "variants": [
+    {
+     "surface": "the space between trials",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ124"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w190occ5",
+     "occs": [
+      "w190occ5",
+      "w22occ22",
+      "w9006"
+     ],
+     "line": 110,
+     "text": "space between trials",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     110,
+     110
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the space between trials",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    110
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 110,
+     "words": "between trials",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w22occ22",
+     "place": "the space between trials",
+     "verdict": "yes"
+    },
+    {
+     "line": 110,
+     "words": "cosmic observatory",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w58occ31",
+     "place": "the space between trials",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [
+    "space between trials | the cosmic observatory"
+   ],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nspace between trials | the cosmic observatory"
+  },
+  {
+   "key": "cosmic observatory",
+   "variants": [
+    {
+     "surface": "the cosmic observatory",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ125"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w58occ22",
+     "occs": [
+      "w58occ22",
+      "w7297"
+     ],
+     "line": 82,
+     "text": "cosmic observatory",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w58occ31",
+     "occs": [
+      "w58occ31",
+      "w7297occ2"
+     ],
+     "line": 110,
+     "text": "cosmic observatory",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     82
+    ],
+    [
+     110,
+     110
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cosmic observatory",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    82,
+    110
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 82,
+     "kind": "function",
+     "words": "where the ruins of the quantum beacon network could be examined and understood",
+     "occ": [
+      "w29occ4",
+      "w20occ90",
+      "w1110",
+      "w38occ60",
+      "w20occ91",
+      "w150occ4",
+      "w10707occ4",
+      "w2800occ11",
+      "w78occ15",
+      "w368occ2",
+      "w7754",
+      "w24occ36",
+      "w1102occ5"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w29occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 110,
+     "kind": "surroundings",
+     "words": "beginning to fade back into the more familiar environment of the Foundation Chamber",
+     "occ": [
+      "w859",
+      "w71occ87",
+      "w7993",
+      "w276",
+      "w65occ9",
+      "w20occ126",
+      "w359occ7",
+      "w2932",
+      "w5874",
+      "w38occ83",
+      "w20occ127",
+      "w2805occ4",
+      "w4897occ4"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w859",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 733,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | no\n82 | function | where the ruins of the quantum beacon network could be examined and understood\n110 | surroundings | beginning to fade back into the more familiar environment of the Foundation Chamber"
+  },
+  {
+   "key": "crystalline depths",
+   "variants": [
+    {
+     "surface": "crystalline depths",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w36occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w36occ2",
+     "occs": [
+      "w36occ2",
+      "w1088occ2"
+     ],
+     "line": 134,
+     "text": "crystalline depths",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chamber's crystalline roof",
+   "variants": [
+    {
+     "surface": "the chamber's crystalline roof",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ176"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2662occ3",
+     "occs": [
+      "w2662occ3",
+      "p117occ30",
+      "w36occ3",
+      "w10232"
+     ],
+     "line": 142,
+     "text": "chamber's crystalline roof",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber's crystalline roof",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 142,
+     "words": "starlight that streamed through the chamber's crystalline roof",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2749",
+     "place": "the chamber's crystalline roof",
+     "verdict": "yes"
+    },
+    {
+     "line": 142,
+     "words": "the chamber's crystalline roof",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ176",
+     "place": "the chamber's crystalline roof",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 142,
+     "kind": "surroundings",
+     "words": "starlight that streamed through",
+     "occ": [
+      "w2749",
+      "w60occ107",
+      "w7303",
+      "w35occ10"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w2749",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 701,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n142 | surroundings | starlight that streamed through"
+  },
+  {
+   "key": "depths of space",
+   "variants": [
+    {
+     "surface": "the depths of space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w20occ186"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1088occ4",
+     "occs": [
+      "w1088occ4",
+      "w38occ119",
+      "w190occ7"
+     ],
+     "line": 150,
+     "text": "depths of space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     150,
+     150
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the depths of space",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    150
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 150,
+     "words": "depths of space",
+     "ref": "lessons_of_inheritance/lunar_inheritance#w1088occ4",
+     "place": "the depths of space",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 150,
+     "kind": "surroundings",
+     "words": "the Moon's consciousness pulsed with satisfaction as it felt its first true connection to another world in centuries",
+     "occ": [
+      "w20occ187",
+      "w16116occ38",
+      "p117occ31",
+      "w30occ50",
+      "w2167occ3",
+      "w88occ58",
+      "w165occ3",
+      "w52occ40",
+      "w281occ10",
+      "w1077occ5",
+      "w265occ17",
+      "w70occ2",
+      "w923occ9",
+      "w302occ13",
+      "w71occ109",
+      "w1484occ3",
+      "w510occ7",
+      "w19occ44",
+      "w2340occ3"
+     ],
+     "ref": "lessons_of_inheritance/lunar_inheritance#w20occ187",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 679,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n150 | surroundings | the Moon's consciousness pulsed with satisfaction as it felt its first true connection to another world in centuries"
+  },
+  {
+   "key": "earth's surface",
+   "variants": [
+    {
+     "surface": "Earth's surface",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/lunar_inheritance#w116occ26"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/lunar_inheritance#w116occ26",
+     "occs": [
+      "w116occ26",
+      "p117occ32",
+      "w398occ5"
+     ],
+     "line": 150,
+     "text": "Earth's surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     150,
+     150
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth's surface",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    150
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 680,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | On Earth's surface"
+  }
+ ],
+ "counts": {
+  "subjects": 25,
+  "read": 23,
+  "occurrences": 147,
+  "pass1_model": 40,
+  "pass1_text match": 57,
+  "pass1_missing": 50,
+  "usage": {
+   "place": 80,
+   "figurative": 34,
+   "adjective": 0,
+   "other": 3,
+   "unclear": 0,
+   "null": 30
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 26,
+   "no": 27,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 3,
+   "surroundings": 27,
+   "spatial": 0,
+   "former_state": 1,
+   "function": 9,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 3
+  },
+  "missed_descriptions": 17,
+  "unverified": 32,
+  "unparsed": 1,
+  "truncated": 1,
+  "failures": 0,
+  "model_seconds": 110.5
+ },
+ "seconds_this_run": 110.7
+}

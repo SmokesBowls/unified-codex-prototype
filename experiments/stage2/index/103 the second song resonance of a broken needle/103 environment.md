@@ -1,0 +1,464 @@
+---
+chapter_number: '103'
+chapter: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle
+index_kind: environment inventory
+source: book_20_the_discordant_pulse_south/103_the_second_song_resonance_of_a_broken_needle.md
+source_sha256: 298c9eb336df4bdc8d3a67769267e905e7bb16006fa4f0a00039ee6d5abaca33
+index_basis: stated in the text, chapter level
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Environment inventory · the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle
+
+What the chapter states about its environments, for whoever constructs them. Each detail appears once, with its occurrence id; no place owns it and nothing says where it stands. Scene grouping waits for scene boundaries. Places themselves: see the locations index.
+
+327 details (159 shorter phrases kept inside longer ones), from 668 description-pass copies.
+
+## Terrain
+
+- L16 “localized collapses” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1306)
+- L42 “crater of shattered rock” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1256) · also appearance
+- L44 “black cliffs” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2923) · within “between black cliffs”
+- L44 “landscape was jagged, volcanic” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w782) · contains “jagged, volcanic” (terrain, appearance)
+- L56 “ground around the needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w196occ2) · contains “around the needle” (spatial)
+- L56 “cracked and overgrown” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2010occ2) · contains “overgrown” (vegetation); “cracked” (terrain)
+- L56 “worked stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w765occ2) · also material
+- L58 “fracture ran diagonally through its core” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4355) · within “The fracture ran diagonally through its core”
+- L68 “fallen stones” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1374) · within “among the fallen stones”
+- L78 “volcanic highlands” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ3) · within “the wind swept down from the volcanic highlands”
+- L78 “a crater” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ29) · within “clawed her way out of a crater”
+- L78 “crater” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1256occ2) · within “clawed her way out of a crater”
+- L80 “the ancient paving” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ85) · contains “ancient paving” (structure)
+- L80 “twisted swamp” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4034) · also vegetation
+- L80 “worked stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w765occ4)
+- L100 “fallen stones that dotted the plaza” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1374occ3) · contains “fallen stones” (shape_size); “plaza” (terrain)
+- L108 “ancient paving” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ7) · also structure
+- L128 “The floor was smooth” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ40) · contains “The floor” (material)
+- L132 “the ground” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ146) · contains “ground” (terrain)
+- L160 “broken paving” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ9) · within “stacked between the broken paving and the needle’s base”
+- L174 “scattering of fallen stones” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1863occ2) · also appearance
+- L178 “lowlands” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12086)
+- L198 “muck” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19895) · within “beneath the muck and twisted roots”
+- L198 “concentric rings” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1257) · within “a complex that extended outward in concentric rings”
+- L198 “The ground surrounding the needle was not natural” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ57) · contains “ground surrounding the needle” (terrain); “surrounding the needle” (spatial); “not natural” (terrain); “needle” (spatial)
+- L198 “Millennia of swamp growth had buried much of it” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2250) · contains “swamp growth” (terrain); “swamp” (material)
+- L202 “stone roofs collapsed” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ11) · within “their stone roofs collapsed”
+- L202 “sediment” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2091) · also material
+- L218 “maze of tidal channels” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10484)
+- L242 “the tight confines of the delta” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ238) · also surroundings · contains “tight confines of the delta” (surroundings)
+- L258 “unstable current” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4425occ2)
+- L274 “a labyrinth of volcanic vents and obsidian cliffs” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ87) · contains “labyrinth of volcanic vents” (terrain); “obsidian cliffs” (material, terrain); “volcanic vents” (terrain)
+- L278 “scorched earth” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11344) · within “the scorched earth”
+- L290 “the terrain between here and the needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ275) · contains “needle” (spatial)
+- L290 “hostile stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2182)
+- L292 “volcanic vents” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ7)
+- L300 “obsidian slope” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4603occ2)
+- L302 “lowlands” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12086occ3)
+- L302 “craters” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1360occ3)
+- L302 “ground” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w196occ10)
+- L302 “cracks” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w629occ2)
+- L304 “hostile” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2182occ2)
+- L304 “terrain” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3128occ2)
+- L328 “firmer ground” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12196)
+- L360 “rocky foothills” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10361)
+- L360 “swamp” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831occ12)
+- L360 “landscape of black basalt” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w782occ2) · contains “black basalt” (terrain, material)
+- L362 “volcanic rock” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ9) · within “deep into the volcanic rock”
+- L370 “volcanic soil” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ10) · also material
+- L384 “volcanic tunnels” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ12)
+- L384 “led down toward the lowlands” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w529occ5)
+- L384 “cracks in the rock” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w629occ3) · contains “the rock” (material)
+- L394 “the continent dropped away into sheer cliffs” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ409) · contains “sheer cliffs” (terrain)
+- L418 “terrain they didn’t know” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3128occ4) · within “through terrain they didn’t know”
+- L422 “crossed beaches” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2051) · contains “beaches” (terrain)
+- L422 “climbed cliffs” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7720occ4) · contains “cliffs” (terrain)
+
+## Vegetation
+
+- L56 “overgrown” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w14631) · within “cracked and overgrown”
+- L80 “trees with roots that walked” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1714)
+- L96 “Not the slow sway of vegetation” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1028occ5)
+- L178 “moss-covered stones” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2150)
+- L198 “dense vegetation” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3098) · within “its outer edges lost in the dense vegetation”
+- L198 “beneath the muck and twisted roots” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w341occ2) · contains “twisted roots” (vegetation); “muck” (terrain)
+- L202 “the roots of swamp trees” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ211) · contains “roots of swamp trees” (vegetation); “swamp trees” (vegetation, material)
+- L218 “mangrove forests” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19899) · also material
+- L226 “roots of a massive mangrove” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7780occ5) · within “the roots of a massive mangrove”
+- L254 “The mangrove shrieked” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ75) · contains “The mangrove” (material)
+- L258 “Branches shifted, roots writhed” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19902)
+- L326 “mangrove wood” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19899occ5) · also material
+- L370 “grove of stone trees” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w18738occ2) · within “a grove of stone trees”
+
+## Water
+
+- L40 “smell of sulfur” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10882)
+- L44 “Rivers of cooling basalt” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w17213)
+- L78 “sulfur air” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w14277occ2) · within “breathing the sulfur air”
+- L80 “knee-deep water” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11621) · also terrain
+- L80 “tinted the color of rust” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w14214)
+- L138 “A drip” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w233occ10) · contains “drip” (water)
+- L138 “water finding its way through stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w571occ3) · contains “stone” (material)
+- L178 “along the river” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w430occ5)
+- L200 “black water” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2923occ3) · also material
+- L220 “currents” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w93occ4)
+- L226 “channels” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w138occ2)
+- L240 “the water closed over her” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ235) · contains “the water” (material)
+- L252 “the vrill current that flowed through the delta” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ243) · contains “the vrill current” (material)
+- L292 “vrill” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ19)
+- L302 “pockets” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w551)
+- L302 “vrill currents” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ20)
+- L326 “the channels” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ324)
+- L360 “sulfurous steam vents” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w18804)
+- L360 “vrill currents” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ22)
+- L384 “pulses of vrill” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12840occ3)
+- L394 “churning gray sea” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11799) · also light_atmosphere
+- L416 “The waves will reach this cave within a season.” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ108)
+
+## Structures
+
+- L10 “The southern void needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ6)
+- L44 “black cliffs” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2923) · within “between black cliffs”
+- L44 “a spire of metal and crystal” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ16) · contains “spire of metal and crystal” (structure)
+- L54 “the broken needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ46)
+- L54 “the structure itself” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ49)
+- L56 “A plaza” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w233occ6) · contains “plaza” (structure)
+- L56 “this structure” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w530occ3)
+- L56 “built around the spire’s base” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w772) · contains “around the spire’s base” (spatial); “the spire’s base” (structure); “spire’s base” (structure)
+- L56 “ancient paving” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ3) · also terrain
+- L58 “fracture ran diagonally through its core” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4355) · within “The fracture ran diagonally through its core”
+- L58 “The fracture” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ22) · within “The fracture ran diagonally through its core”
+- L58 “needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ14) · within “needle’s scale”
+- L58 “the needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ56)
+- L60 “monument” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4239) · within “None spoke. The memory‑seeds they carried included language, but this moment required no words. They stood together, survivors of a violent birth, staring up at a monument from a time before memory.”
+- L68 “fallen stones” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1374) · within “among the fallen stones”
+- L76 “the ancient plaza” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ75) · within “the edge of the ancient plaza”
+- L76 “ancient plaza” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ5) · within “the edge of the ancient plaza”
+- L76 “a fallen block of worked stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ28) · contains “fallen block of worked stone” (structure, material)
+- L80 “the broken needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ89)
+- L82 “the fracture” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ92) · within “closest to the fracture”
+- L108 “broken spire” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ8) · within “broken spire loomed”
+- L122 “a fissure where the ancient structure met the ground” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ37) · contains “where the ancient structure met the ground” (spatial); “ancient structure” (structure); “fissure” (structure)
+- L122 “needle’s base” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ23)
+- L132 “fissure” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11114occ2)
+- L132 “the needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ145) · contains “needle” (spatial)
+- L160 “Fallen stones were dragged into rough walls” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19888) · contains “Fallen stones” (material); “rough walls” (structure, appearance)
+- L160 “Low, barely chest-high, but enough to slow an approach.” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19889) · contains “Low, barely chest-high” (shape_size)
+- L160 “stacked between the broken paving and the needle’s base” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2487) · contains “between the broken paving and the needle’s base” (spatial); “broken paving and the needle’s base” (structure); “the needle’s base” (structure); “the broken paving” (material); “broken paving” (terrain, structure)
+- L164 “low wall had grown into a proper barrier” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1365occ4)
+- L174 “wall grew from chest-high to a proper rampart” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1709occ4) · contains “chest-high to a proper rampart” (shape_size); “proper rampart” (structure, shape_size); “chest-high” (shape_size)
+- L174 “Shelters multiplied against the spire’s base—not the crude windbreaks of the first week, but proper structures with sloping roofs and interior spaces divided by woven reeds.” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19892) · contains “proper structures with sloping roofs and interior spaces divided by woven reeds” (structure); “Shelters multiplied against the spire’s base” (structure); “interior spaces divided by woven reeds” (structure); “proper structures with sloping roofs” (structure); “against the spire’s base” (spatial, surroundings); “interior spaces” (structure); “sloping roofs” (structure); “spire’s base” (surroundings); “woven reeds” (structure, material); “Shelters” (structure)
+- L174 “fused stone reinforced with vrill-charged crystal salvaged from the needle’s outer fractures” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4842occ2) · also material · contains “fused stone reinforced with vrill-charged crystal” (structure, material); “vrill-charged crystal” (material); “fused stone” (material)
+- L198 “a complex that extended outward in concentric rings” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ62) · contains “complex that extended outward in concentric rings” (shape_size); “concentric rings” (spatial, terrain, structure); “a complex” (structure); “complex” (structure)
+- L200 “courtyard” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11996) · within “edge of what might have been a courtyard”
+- L200 “Fallen columns” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19888occ2) · contains “columns” (structure)
+- L200 “city” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2632)
+- L200 “tower” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3501)
+- L202 “stone roofs collapsed” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ11) · within “their stone roofs collapsed”
+- L202 “workshops or dwellings” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w18311) · contains “workshops” (structure); “dwellings” (structure)
+- L202 “a ring of low buildings” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ66) · contains “ring of low buildings” (structure)
+- L202 “their walls still standing” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w48occ21) · contains “walls still standing” (structure); “their walls” (material); “walls” (material, structure)
+- L226 “stone foundation” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ12) · within “around what might once have been a stone foundation”
+- L240 “the branch she was standing on” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ234)
+- L244 “root” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2648)
+- L244 “a branch” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ82) · contains “branch” (structure)
+- L282 “a cave system” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ93)
+- L292 “the caves” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ278)
+- L306 “base” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2480occ6)
+- L326 “trunks” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w16980)
+- L326 “rafts” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19908)
+- L326 “vrill” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ21)
+- L332 “the broken spire rose against the sky” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ333)
+- L342 “settlement taking shape around them” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10750occ2) · contains “around them” (spatial)
+- L342 “The Keepers sent us here to build” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ94)
+- L346 “small town” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1634occ2) · within “a small town”
+- L346 “town” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w14679) · within “a small town”
+- L346 “The wall” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ96) · contains “wall” (structure)
+- L346 “fortress” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12526)
+- L346 “the shelters” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ353) · contains “shelters” (structure)
+- L354 “caves” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w548occ5)
+- L358 “crystal shards from the needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1113occ12)
+- L362 “a cave system” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ122) · contains “cave system” (structure)
+- L372 “stone axe” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ20)
+- L408 “a fire burned” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ142) · contains “a fire” (material)
+- L424 “broken spire” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ14) · within “broken spire catching the sunset”
+- L424 “needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ58) · within “saw the needle rising from the swamp”
+- L426 “needle’s pulse seemed to beat in answer” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ59)
+- L426 “lights flickered” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3781occ3)
+- L434 “the wall” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ447)
+- L440 “line of ancient stones” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1372occ3)
+- L442 “war of territories” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4695)
+- L462 “ancient structure” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ13)
+
+## Atmosphere and light
+
+- L10 “jagged and unpredictable” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11110)
+- L10 “a wound in the dimensional fabric” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ2) · also appearance
+- L10 “shockwaves” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3700)
+- L16 “behaves like a storm” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2519)
+- L26 “chaotic pressures” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1911)
+- L40 “darkness” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1694)
+- L42 “air shimmered with residual vrill” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1245)
+- L44 “bruised sky” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10885occ2)
+- L48 “faint pulses of light” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1839)
+- L48 “deep, rhythmic hum” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w494)
+- L58 “pulse that emanated from it” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1838occ5) · contains “pulse” (light_atmosphere)
+- L76 “slow bleeding of darkness into the color of bruised fruit” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w473occ2) · within “a slow bleeding of darkness into the color of bruised fruit”
+- L78 “the wind swept down from the volcanic highlands” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ80) · contains “wind swept down from the volcanic highlands” (light_atmosphere); “volcanic highlands” (terrain)
+- L78 “breathing the sulfur air” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w587) · contains “the sulfur air” (light_atmosphere); “sulfur air” (water, light_atmosphere)
+- L80 “air so thick with moisture it felt like breathing through wet cloth” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1245occ3) · contains “air so thick with moisture” (light_atmosphere)
+- L124 “darkness” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1694occ3)
+- L128 “others flickering with pale light” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w114occ7)
+- L128 “some dark and dead” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w544occ2)
+- L128 “And the air—the air hummed” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w658occ4)
+- L130 “Teryn counted heads in the dimness” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19867occ15)
+- L132 “frustration” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w627)
+- L140 “darkness” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1694occ4)
+- L158 “fading light” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1650occ2)
+- L164 “twilight” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7891)
+- L202 “traces of vrill” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1263) · contains “vrill” (material)
+- L202 “faint as old scars” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1839occ3)
+- L220 “murk” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12850)
+- L226 “silence” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w665occ4)
+- L232 “The pulse is stronger there” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ66)
+- L252 “faint, unstable, but present” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1839occ4)
+- L278 “the sky above was the color of iron” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ262) · contains “sky above was the color of iron” (light_atmosphere)
+- L292 “smoke” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7928)
+- L306 “its upper reaches lost in the haze” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w265occ19) · contains “the haze” (material); “haze” (light_atmosphere)
+- L306 “lights” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3781)
+- L346 “pulse” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1838occ34)
+- L360 “ghost” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10957)
+- L360 “barely perceptible” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1249occ4)
+- L360 “hissed like angry serpents” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4803)
+- L372 “morning light” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1671occ5)
+- L386 “needle’s pulse” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ54) · contains “needle” (spatial)
+- L408 “sweet, smoky scent” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11346)
+- L410 “bioluminescence dim but steady” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1655)
+- L416 “The winter storms are coming.” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ107)
+- L422 “emerged from the mist” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1236occ4) · contains “mist” (light_atmosphere)
+- L422 “patrolled by giants that moved like shadows” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w13172)
+- L422 “hid in caves when the storms came” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w8959occ2) · contains “storms” (light_atmosphere); “caves” (surroundings, structure)
+- L424 “sunset” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1654) · within “broken spire catching the sunset”
+- L462 “darkness” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1694occ5)
+
+## Surroundings
+
+- L44 “a mountain” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ13)
+- L60 “Behind her, other Nephoretti were gathering at the plaza’s edge” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1578) · contains “at the plaza’s edge” (spatial); “Behind her” (spatial)
+- L60 “None spoke. The memory‑seeds they carried included language, but this moment required no words. They stood together, survivors of a violent birth, staring up at a monument from a time before memory.” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1770) · contains “staring up at a monument” (spatial); “monument” (structure)
+- L68 “the ancient plaza” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ65)
+- L100 “Earth’s crucible” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w116)
+- L108 “center of the plaza” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2070)
+- L110 “edge of the plaza” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w561occ7)
+- L158 “the plaza was empty” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ165)
+- L172 “the plaza transformed” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ182)
+- L174 “against the spire’s base” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w197occ9) · within “Shelters multiplied against the spire’s base—not the crude windbreaks of the first week, but proper structures with sloping roofs and interior spaces divided by woven reeds.”
+- L174 “spire’s base” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4655occ5) · within “Shelters multiplied against the spire’s base—not the crude windbreaks of the first week, but proper structures with sloping roofs and interior spaces divided by woven reeds.”
+- L198 “its outer edges lost in the dense vegetation” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w265occ17) · contains “dense vegetation” (vegetation, surroundings); “outer edges” (spatial); “vegetation” (material)
+- L226 “roots of a massive mangrove” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7780occ5) · within “the roots of a massive mangrove”
+- L242 “tight confines of the delta” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5966) · within “the tight confines of the delta”
+- L334 “plaza’s edge” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11686occ17)
+- L364 “the valley below” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ375)
+- L370 “a giant” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ128)
+- L384 “the grove” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ397)
+- L422 “caves” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w548occ8) · within “hid in caves when the storms came”
+- L424 “swamp” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831occ15) · within “saw the needle rising from the swamp”
+- L426 “Voices rose in the evening work‑song” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9440occ2)
+- L442 “each giant clan defending its land, its way of life” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w198occ8)
+
+## Materials
+
+- L26 “thicker vrill strands” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11284)
+- L48 “crystalline core” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w36)
+- L58 “layers of crystal and metal” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1029) · contains “crystal and metal” (material); “layers of crystal” (material); “crystal” (material); “metal” (material)
+- L76 “fallen block of worked stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1374occ2) · within “a fallen block of worked stone”
+- L98 “The mist” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ31)
+- L100 “living stone and crystallized minerals” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w470)
+- L104 “a swamp tree” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ34)
+- L118 “the stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ125)
+- L124 “rough crystal” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1334occ3)
+- L128 “The floor” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ40) · within “The floor was smooth”
+- L128 “Veins of crystal lined the walls” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19064) · contains “the walls” (material)
+- L132 “opening” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2418)
+- L148 “the crystal wall” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ156)
+- L160 “Fallen stones” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19888) · within “Fallen stones were dragged into rough walls”
+- L160 “the broken paving” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ168) · within “stacked between the broken paving and the needle’s base”
+- L160 “blocks fused” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2470)
+- L162 “the roots of the walking trees” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ172) · within “close, hidden in the roots of the walking trees”
+- L162 “the needle’s pulse” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ174)
+- L164 “the needle’s exterior” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ178)
+- L174 “woven reeds” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1812occ4) · within “Shelters multiplied against the spire’s base—not the crude windbreaks of the first week, but proper structures with sloping roofs and interior spaces divided by woven reeds.”
+- L174 “fused stone reinforced with vrill-charged crystal” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4842occ2) · within “fused stone reinforced with vrill-charged crystal salvaged from the needle’s outer fractures”
+- L174 “vrill-charged crystal” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ9) · within “fused stone reinforced with vrill-charged crystal salvaged from the needle’s outer fractures”
+- L174 “fused stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4842occ2) · within “fused stone reinforced with vrill-charged crystal salvaged from the needle’s outer fractures”
+- L176 “the wall’s surface” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ188) · contains “wall’s surface” (appearance)
+- L176 “the needle’s pulse” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ190)
+- L176 “stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ9)
+- L198 “swamp” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831occ6) · within “Millennia of swamp growth had buried much of it”
+- L198 “vegetation” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w433occ2) · within “its outer edges lost in the dense vegetation”
+- L202 “swamp trees” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831occ7) · within “the roots of swamp trees”
+- L202 “their walls” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w48occ21) · within “their walls still standing”
+- L202 “walls” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1114occ4) · within “their walls still standing”
+- L202 “vrill” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ10) · within “traces of vrill”
+- L202 “their stone roofs collapsed” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w48occ20) · contains “stone roofs collapsed” (structure, terrain); “stone roofs” (material)
+- L226 “the roots of a massive mangrove” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ225) · contains “roots of a massive mangrove” (vegetation, surroundings)
+- L226 “the water” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ227)
+- L246 “the vrill” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ241)
+- L248 “stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ13)
+- L252 “the vrill current” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ243) · within “the vrill current that flowed through the delta”
+- L254 “The mangrove” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ75) · within “The mangrove shrieked”
+- L266 “vrill-ash” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ16)
+- L274 “obsidian cliffs” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4603) · within “a labyrinth of volcanic vents and obsidian cliffs”
+- L278 “shattered crystal” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w307occ2) · within “filled with ash and shattered crystal”
+- L278 “ash” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w447occ6) · within “filled with ash and shattered crystal”
+- L278 “the scorched earth” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ261) · contains “scorched earth” (terrain)
+- L282 “volcanic rock” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ6)
+- L284 “the steam” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ269)
+- L286 “shattered crystals” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w307occ3)
+- L286 “clawed stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7172occ2)
+- L286 “vrill-ash” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ18)
+- L292 “the rock” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ282) · contains “rock” (material)
+- L296 “the wind” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ284)
+- L300 “the volcanic glare” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ293)
+- L306 “the haze” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ308) · within “its upper reaches lost in the haze”
+- L326 “vines” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11574)
+- L332 “the stone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ336)
+- L360 “black basalt” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2923occ4) · within “landscape of black basalt”
+- L370 “stone trees” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ19) · within “a grove of stone trees”
+- L370 “crystal” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1113occ13)
+- L372 “volcanic glass” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ11)
+- L372 “obsidian” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4603occ3)
+- L372 “cooled lava” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7051)
+- L396 “the rock” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ411) · contains “rock” (material)
+- L400 “iron-rich cliffs” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3390occ2)
+- L408 “a fire” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ142) · within “a fire burned”
+- L408 “driftwood” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19916)
+
+## Appearance
+
+- L34 “bruised sky” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10885) · also light_atmosphere
+- L34 “falling stars” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1134)
+- L44 “jagged, volcanic” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11110occ2) · within “landscape was jagged, volcanic”
+- L44 “mountain vented steam” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w717)
+- L76 “a slow bleeding of darkness into the color of bruised fruit” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ27) · contains “slow bleeding of darkness into the color of bruised fruit” (appearance, light_atmosphere)
+- L78 “clawed her way out of a crater” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7172) · contains “a crater” (terrain); “crater” (terrain)
+- L96 “Movement in the swamp” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1370)
+- L108 “broken spire loomed” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ8) · contains “broken spire” (structure)
+- L128 “chamber that pulsed with the same erratic rhythm as the spire itself” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2662)
+- L136 “crystal veins” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1113occ5) · contains “crystal” (material)
+- L160 “rough walls” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1334occ4) · within “Fallen stones were dragged into rough walls”
+- L176 “wall’s surface” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1709occ5) · within “the wall’s surface”
+- L200 “surfaces carved with patterns” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1380)
+- L204 “a carving that seemed to shift under his fingers” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ67)
+- L264 “splashing back into the channel” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w13826)
+- L266 “floating in the channel” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5223)
+- L278 “filled with ash and shattered crystal” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2924) · contains “shattered crystal” (material); “ash” (material)
+- L306 “It rose from the swamp like a broken bone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w291occ20) · contains “swamp” (terrain)
+- L358 “moving like shadows” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w789occ4)
+- L370 “formations that mimicked the shape of ancient oaks” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1389) · contains “ancient oaks” (shape_size)
+- L370 “a grove of stone trees” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ127) · also vegetation · contains “grove of stone trees” (vegetation); “stone trees” (material)
+- L408 “entrance worn smooth by ages of use” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3573occ2)
+- L408 “wide enough to admit a giant” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5862occ3)
+- L424 “needle rising from the swamp” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ58) · within “saw the needle rising from the swamp”
+- L424 “broken spire catching the sunset” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ14) · contains “broken spire” (structure); “sunset” (light_atmosphere)
+- L434 “Ragged, thin, their bioluminescence barely visible—but alive.” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19919)
+- L440 “darkening landscape” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5733)
+- L442 “not a garden waiting to be cultivated” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w51occ29)
+- L462 “light flickering in its damaged core” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1136occ11)
+
+## Shape and size
+
+- L10 “ancient and immense” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821)
+- L16 “sudden density spikes” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2308)
+- L58 “The fracture ran diagonally through its core” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ22) · contains “fracture ran diagonally through its core” (structure, terrain); “The fracture” (structure)
+- L58 “scale was overwhelming” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2729)
+- L58 “needle’s scale” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ14) · contains “needle” (structure, shape_size)
+- L100 “fallen stones” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1374occ3) · within “fallen stones that dotted the plaza”
+- L100 “Thirty feet at least” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6138)
+- L122 “wide enough for a Nephoretti to squeeze through” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5862)
+- L132 “too narrow” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2041occ5)
+- L132 “massive fingers” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w420occ3)
+- L160 “Low, barely chest-high” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19889) · within “Low, barely chest-high, but enough to slow an approach.”
+- L174 “chest-high to a proper rampart” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1927occ3) · within “wall grew from chest-high to a proper rampart”
+- L174 “proper rampart” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w273occ2) · within “wall grew from chest-high to a proper rampart”
+- L174 “chest-high” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1927occ3) · within “wall grew from chest-high to a proper rampart”
+- L198 “complex that extended outward in concentric rings” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1313) · within “a complex that extended outward in concentric rings”
+- L242 “perhaps twenty feet” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w839occ4)
+- L258 “A branch the size of a man’s torso” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w233occ13) · contains “the size of a man’s torso” (shape_size)
+- L346 “a small town” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ116) · contains “small town” (structure); “town” (structure)
+- L370 “ancient oaks” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ11) · within “formations that mimicked the shape of ancient oaks”
+- L372 “twenty feet” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w465occ3)
+- L396 “a narrow ledge” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ135) · also appearance
+- L432 “settlement at the needle had grown to several hundred survivors” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10750occ3)
+
+## Stated spatial phrases
+
+- L8 “the space between spaces” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ4)
+- L10 “the southern hemisphere” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ5) · contains “southern hemisphere” (spatial)
+- L44 “half‑buried in a collapsed hillside” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1208occ2)
+- L44 “towering higher than any structure from the memory‑seeds the Aeon Keepers had implanted” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2174) · contains “towering higher than any structure” (spatial)
+- L44 “between black cliffs” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w22occ4) · contains “black cliffs” (terrain, structure)
+- L52 “beyond the ridge” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w378)
+- L56 “around the needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w267) · within “ground around the needle”
+- L56 “around the spire’s base” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w267occ2) · within “built around the spire’s base”
+- L60 “at the plaza’s edge” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w220) · within “Behind her, other Nephoretti were gathering at the plaza’s edge”
+- L60 “Behind her” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1578) · within “Behind her, other Nephoretti were gathering at the plaza’s edge”
+- L60 “staring up at a monument” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1346) · within “None spoke. The memory‑seeds they carried included language, but this moment required no words. They stood together, survivors of a violent birth, staring up at a monument from a time before memory.”
+- L68 “around it” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w267occ3)
+- L68 “among the fallen stones” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w666) · contains “fallen stones” (terrain, structure)
+- L76 “the edge of the ancient plaza” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ74) · contains “edge of the ancient plaza” (spatial); “the ancient plaza” (structure); “ancient plaza” (structure)
+- L80 “standing in its shadow” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1529) · contains “in its shadow” (spatial)
+- L82 “closest to the fracture” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1559) · contains “the fracture” (structure)
+- L106 “Back to the needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2360occ2)
+- L112 “needle’s base” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ21)
+- L122 “where the ancient structure met the ground” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w29occ3) · within “a fissure where the ancient structure met the ground”
+- L122 “gap in the needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w834)
+- L132 “Outside” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3475) · also surroundings
+- L140 “deeper into the needle’s heart” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w847occ2)
+- L158 “The giants had withdrawn into the swamp” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ48)
+- L160 “between the broken paving and the needle’s base” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w22occ5) · within “stacked between the broken paving and the needle’s base”
+- L162 “close, hidden in the roots of the walking trees” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1937occ2) · contains “the roots of the walking trees” (material)
+- L174 “against the spire’s base” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w197occ9) · within “Shelters multiplied against the spire’s base—not the crude windbreaks of the first week, but proper structures with sloping roofs and interior spaces divided by woven reeds.”
+- L178 “eastern boundary of the plaza’s original extent” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w8015occ3) · contains “eastern boundary” (spatial)
+- L180 “to the north” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w71occ38)
+- L198 “surrounding the needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2685) · within “The ground surrounding the needle was not natural”
+- L198 “concentric rings” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1257) · within “a complex that extended outward in concentric rings”
+- L198 “outer edges” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12468occ2) · within “its outer edges lost in the dense vegetation”
+- L200 “edge of what might have been a courtyard” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w561occ8) · contains “courtyard” (structure)
+- L208 “heart of something” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1922occ4)
+- L208 “not alone” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w51occ17)
+- L224 “needle’s pulse” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ39) · contains “needle” (spatial)
+- L224 “west” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9386occ2)
+- L226 “around what might once have been a stone foundation” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w267occ4) · contains “stone foundation” (structure)
+- L228 “in the high branches” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19occ43)
+- L232 “needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ41)
+- L232 “East” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9003)
+- L280 “north” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6226occ2)
+- L288 “North. Near the needle.” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5647) · contains “needle” (spatial)
+- L292 “deepest crevices” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w301)
+- L304 “horizon” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1613)
+- L304 “needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ46)
+- L310 “needle’s base” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ47)
+- L312 “more figures emerged from the swamp” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w359occ11)
+- L314 “West. Scattered” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19906)
+- L324 “needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ48)
+- L328 “at the edge of the lowlands” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w220occ18) · contains “edge of the lowlands” (spatial)
+- L328 “where the delta gave way to” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w29occ11)
+- L328 “west” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9386occ3)
+- L342 “around them” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w267occ8) · within “settlement taking shape around them”
+- L344 “western reaches” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w13877)
+- L346 “needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ51)
+- L362 “deep into the volcanic rock” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w494occ7) · contains “volcanic rock” (terrain, material)
+- L370 “overlooked the valley” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w8049)
+- L394 “far to the east” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2165occ2)
+- L396 “high above the water” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2758occ6)
+- L418 “needle” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ57)
+- L418 “through terrain they didn’t know” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w35occ34) · contains “terrain they didn’t know” (terrain); “terrain” (terrain)
+- L420 “follow the coast” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3388occ3)
+- L424 “saw the needle rising from the swamp” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w412occ10) · contains “needle rising from the swamp” (appearance); “needle” (spatial, structure); “swamp” (terrain, surroundings)
+- L426 “Below, in the plaza” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2843occ4)
+- L434 “up from the eastern trail” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1006occ7)
+- L436 “to the west” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w71occ91)
+- L440 “Beyond that line” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6790)
+- L442 “southern continent” (the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3499occ10)

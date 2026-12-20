@@ -1,0 +1,5801 @@
+{
+ "chapter": "legends_and_gods/the_whispers_between_worlds",
+ "chapter_number": "080",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "4def6ed6e98a",
+  "descriptions_sha": "81f2107a7b1d"
+ },
+ "source": {
+  "path": "book_15_legends_and_gods/080_the_whispers_between_worlds.md",
+  "sha256": "a994c8e485d572f187314c95740f93cbc1adfaa36f8cf352f8eef77787989c44"
+ },
+ "subjects": [
+  {
+   "key": "shore of the water channels",
+   "variants": [
+    {
+     "surface": "the shore of the water channels",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1300",
+     "occs": [
+      "w1300",
+      "w38",
+      "w20occ4",
+      "w571",
+      "w138"
+     ],
+     "line": 4,
+     "text": "shore of the water channels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the shore of the water channels",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "shifting sands",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w173",
+     "place": "the shore of the water channels",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "impossibly distinct path",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w3578",
+     "place": "the shore of the water channels",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "shore of the water channels",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1300",
+     "place": "the shore of the water channels",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "shifting sands",
+     "occ": [
+      "w173",
+      "w11798"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w173",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "impossibly distinct path",
+     "occ": [
+      "w3578",
+      "w3599",
+      "w5188"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w3578",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "shore of the water channels",
+     "occ": [
+      "w1300",
+      "w38",
+      "w20occ4",
+      "w571",
+      "w138"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1300",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 699,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\n4 | surroundings | shifting sands\n4 | surroundings | impossibly distinct path\n4 | surroundings | shore of the water channels"
+  },
+  {
+   "key": "water channels",
+   "variants": [
+    {
+     "surface": "the water channels",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ4"
+    },
+    {
+     "surface": "water channels",
+     "types": [
+      "material",
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w571occ6"
+    }
+   ],
+   "types": [
+    "material",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571",
+     "occs": [
+      "w571",
+      "w138"
+     ],
+     "line": 4,
+     "text": "water channels",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ2",
+     "occs": [
+      "w571occ2",
+      "w138occ2"
+     ],
+     "line": 10,
+     "text": "water channels",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ4",
+     "occs": [
+      "w571occ4",
+      "w138occ4"
+     ],
+     "line": 56,
+     "text": "water channels",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ6",
+     "occs": [
+      "w571occ6",
+      "w138occ5"
+     ],
+     "line": 102,
+     "text": "water channels",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ8",
+     "occs": [
+      "w571occ8",
+      "w138occ6"
+     ],
+     "line": 170,
+     "text": "water channels",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ9",
+     "occs": [
+      "w571occ9",
+      "w138occ7"
+     ],
+     "line": 174,
+     "text": "water channels",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ10",
+     "occs": [
+      "w571occ10",
+      "w138occ8"
+     ],
+     "line": 198,
+     "text": "water channels",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ11",
+     "occs": [
+      "w571occ11",
+      "w138occ9"
+     ],
+     "line": 202,
+     "text": "water channels",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ14",
+     "occs": [
+      "w571occ14",
+      "w138occ10"
+     ],
+     "line": 226,
+     "text": "water channels",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ15",
+     "occs": [
+      "w571occ15",
+      "w138occ11"
+     ],
+     "line": 246,
+     "text": "water channels",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ16",
+     "occs": [
+      "w571occ16",
+      "w138occ12"
+     ],
+     "line": 254,
+     "text": "water channels",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ18",
+     "occs": [
+      "w571occ18",
+      "w138occ13"
+     ],
+     "line": 302,
+     "text": "water channels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     170,
+     170
+    ],
+    [
+     174,
+     174
+    ],
+    [
+     198,
+     198
+    ],
+    [
+     202,
+     202
+    ],
+    [
+     226,
+     226
+    ],
+    [
+     246,
+     246
+    ],
+    [
+     254,
+     254
+    ],
+    [
+     302,
+     302
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the water channels",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6,
+    10,
+    56,
+    102,
+    170,
+    174,
+    198,
+    202,
+    226,
+    246,
+    254,
+    302
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "shifting sands",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w173",
+     "place": "the water channels",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "water channels",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571",
+     "place": "the water channels",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "perfect footprint",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w585",
+     "place": "the water channels",
+     "verdict": "no"
+    },
+    {
+     "line": 246,
+     "words": "The village",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w10occ48",
+     "place": "the water channels",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 1864,
+    "generated_tokens": 83,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no"
+  },
+  {
+   "key": "sand",
+   "variants": [
+    {
+     "surface": "sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w1312"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1312",
+     "occs": [
+      "w1312"
+     ],
+     "line": 4,
+     "text": "sand",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crimson blood",
+   "variants": [
+    {
+     "surface": "Crimson Blood",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w2984occ8"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2984",
+     "occs": [
+      "w2984",
+      "w7258"
+     ],
+     "line": 8,
+     "text": "Crimson Blood",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2984occ2",
+     "occs": [
+      "w2984occ2",
+      "w7258occ2"
+     ],
+     "line": 16,
+     "text": "Crimson Blood",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2984occ3",
+     "occs": [
+      "w2984occ3",
+      "w7258occ3"
+     ],
+     "line": 48,
+     "text": "Crimson Blood",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2984occ4",
+     "occs": [
+      "w2984occ4",
+      "w7258occ4"
+     ],
+     "line": 56,
+     "text": "Crimson Blood",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2984occ5",
+     "occs": [
+      "w2984occ5",
+      "w7258occ5"
+     ],
+     "line": 88,
+     "text": "Crimson Blood",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2984occ6",
+     "occs": [
+      "w2984occ6",
+      "w7258occ6"
+     ],
+     "line": 104,
+     "text": "Crimson Blood",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2984occ8",
+     "occs": [
+      "w2984occ8",
+      "w7258occ7"
+     ],
+     "line": 178,
+     "text": "Crimson Blood",
+     "pass1": "model"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2984occ9",
+     "occs": [
+      "w2984occ9",
+      "w7258occ8"
+     ],
+     "line": 228,
+     "text": "Crimson Blood",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2984occ10",
+     "occs": [
+      "w2984occ10",
+      "w7258occ9"
+     ],
+     "line": 238,
+     "text": "Crimson Blood",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2984occ11",
+     "occs": [
+      "w2984occ11",
+      "w7258occ10"
+     ],
+     "line": 266,
+     "text": "Crimson Blood",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2984occ12",
+     "occs": [
+      "w2984occ12",
+      "w7258occ11"
+     ],
+     "line": 302,
+     "text": "Crimson Blood",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     178,
+     178
+    ],
+    [
+     228,
+     228
+    ],
+    [
+     238,
+     238
+    ],
+    [
+     266,
+     266
+    ],
+    [
+     302,
+     302
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sundrift",
+   "variants": [
+    {
+     "surface": "Sundrift",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w11361"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361",
+     "occs": [
+      "w11361"
+     ],
+     "line": 10,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ2",
+     "occs": [
+      "w11361occ2"
+     ],
+     "line": 102,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ3",
+     "occs": [
+      "w11361occ3"
+     ],
+     "line": 144,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ4",
+     "occs": [
+      "w11361occ4"
+     ],
+     "line": 174,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ5",
+     "occs": [
+      "w11361occ5"
+     ],
+     "line": 184,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ6",
+     "occs": [
+      "w11361occ6"
+     ],
+     "line": 192,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ7",
+     "occs": [
+      "w11361occ7"
+     ],
+     "line": 202,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ8",
+     "occs": [
+      "w11361occ8"
+     ],
+     "line": 208,
+     "text": "Sundrift",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ9",
+     "occs": [
+      "w11361occ9"
+     ],
+     "line": 246,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ10",
+     "occs": [
+      "w11361occ10"
+     ],
+     "line": 252,
+     "text": "Sundrift",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ11",
+     "occs": [
+      "w11361occ11"
+     ],
+     "line": 254,
+     "text": "Sundrift",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ12",
+     "occs": [
+      "w11361occ12"
+     ],
+     "line": 256,
+     "text": "Sundrift",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ13",
+     "occs": [
+      "w11361occ13"
+     ],
+     "line": 296,
+     "text": "Sundrift",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ14",
+     "occs": [
+      "w11361occ14"
+     ],
+     "line": 302,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     174,
+     174
+    ],
+    [
+     184,
+     184
+    ],
+    [
+     192,
+     192
+    ],
+    [
+     202,
+     202
+    ],
+    [
+     208,
+     208
+    ],
+    [
+     246,
+     246
+    ],
+    [
+     252,
+     252
+    ],
+    [
+     254,
+     254
+    ],
+    [
+     256,
+     256
+    ],
+    [
+     296,
+     296
+    ],
+    [
+     302,
+     302
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sundrift",
+     "status": "described",
+     "facts": 13
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    12,
+    102,
+    144,
+    174,
+    184,
+    192,
+    202,
+    208,
+    246,
+    252,
+    254,
+    256,
+    296,
+    302
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "The water channels beside them flowed in geometric precision, each stream a perfect line connecting to others in patterns that shouldn't occur naturally",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w10occ3",
+     "place": "Sundrift",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "beneath Sundrift's peaceful surface",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w341",
+     "place": "Sundrift",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "a spiral formation",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w27occ4",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 174,
+     "words": "away from Sundrift",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1264occ2",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 174,
+     "words": "toward Ironspire",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w174occ3",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 202,
+     "words": "Dawn painted Sundrift with gentle colors",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6949",
+     "place": "Sundrift",
+     "verdict": "yes"
+    },
+    {
+     "line": 202,
+     "words": "the Star Needle's reflection shimmer on the surface",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w20occ95",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 202,
+     "words": "Behind him, the village was beginning to stir",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1578",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 246,
+     "words": "The village will be watched over",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w10occ48",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 246,
+     "words": "the water channels enough that they'll hold for now",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w20occ119",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 302,
+     "words": "departed Sundrift",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w4243",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 302,
+     "words": "Behind them, the Star Needle pulsed steadily",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1578occ2",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 302,
+     "words": "its reflection shimmering in the water channels like a farewell",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w265occ5",
+     "place": "Sundrift",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "beneath Sundrift's peaceful surface",
+     "occ": [
+      "w341",
+      "w11361",
+      "p117occ3",
+      "w6646",
+      "w398"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w341",
+     "in_pass2": true
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "beyond Sundrift, beyond Ironspire, reaching to distant lands he'd never seen",
+     "occ": [
+      "w378occ2",
+      "w11361occ2",
+      "p26occ77",
+      "w378occ3",
+      "w2635occ2",
+      "p26occ78",
+      "w767",
+      "w71occ20",
+      "w1707occ3",
+      "w5346occ2",
+      "w161occ13",
+      "p1772",
+      "w1129occ3",
+      "w1376occ2"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 144,
+     "kind": "surroundings",
+     "words": "the familiar confines of Sundrift",
+     "occ": [
+      "w20occ63",
+      "w2932occ3",
+      "w17206",
+      "w38occ29",
+      "w11361occ3"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w20occ63",
+     "in_pass2": false
+    },
+    {
+     "line": 174,
+     "kind": "surroundings",
+     "words": "away from Sundrift, toward Ironspire—and beyond",
+     "occ": [
+      "w1264occ2",
+      "w63occ6",
+      "w11361occ4",
+      "p26occ120",
+      "w174occ3",
+      "w2635occ8",
+      "p9occ14",
+      "w24occ12",
+      "w378occ8"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1264occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 184,
+     "kind": "surroundings",
+     "words": "leading away from Sundrift",
+     "occ": [
+      "w6523occ2",
+      "w1264occ3",
+      "w63occ8",
+      "w11361occ5"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6523occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 192,
+     "kind": "surroundings",
+     "words": "beyond Sundrift",
+     "occ": [
+      "w378occ10",
+      "w11361occ6"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ10",
+     "in_pass2": false
+    },
+    {
+     "line": 202,
+     "kind": "appearance",
+     "words": "Dawn painted Sundrift with gentle colors",
+     "occ": [
+      "w6949",
+      "w2046",
+      "w11361occ7",
+      "w88occ16",
+      "w2718",
+      "w1382"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6949",
+     "in_pass2": true
+    },
+    {
+     "line": 202,
+     "kind": "surroundings",
+     "words": "Behind him, the village was beginning to stir",
+     "occ": [
+      "w1578",
+      "w3149occ8",
+      "p26occ138",
+      "w20occ97",
+      "w17149",
+      "w69occ13",
+      "w859",
+      "w71occ48",
+      "w6097"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1578",
+     "in_pass2": true
+    },
+    {
+     "line": 208,
+     "kind": "surroundings",
+     "words": "leading away from Sundrift",
+     "occ": [
+      "w6523occ3",
+      "w1264occ4",
+      "w63occ10",
+      "w11361occ8"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6523occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 246,
+     "kind": "surroundings",
+     "words": "Sundrift protects its own secrets",
+     "occ": [
+      "w11361occ9",
+      "w7497",
+      "w265occ3",
+      "w928occ2",
+      "w4027"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 252,
+     "kind": "surroundings",
+     "words": "Like everything in Sundrift",
+     "occ": [
+      "w639",
+      "w649",
+      "w19occ46",
+      "w11361occ10"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w639",
+     "in_pass2": false
+    },
+    {
+     "line": 254,
+     "kind": "surroundings",
+     "words": "How many others in Sundrift carried secrets like Elyse?",
+     "occ": [
+      "w1606occ2",
+      "w2086occ2",
+      "w114occ6",
+      "w19occ47",
+      "w11361occ11",
+      "w331occ4",
+      "w4027occ2",
+      "w32occ10",
+      "w17177occ6",
+      "p893occ3"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1606occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 256,
+     "kind": "surroundings",
+     "words": "Near the boundary stones that marked Sundrift's edge",
+     "occ": [
+      "w8576",
+      "w20occ125",
+      "w1047",
+      "w1886",
+      "w60occ23",
+      "w2125",
+      "w11361occ12",
+      "p117occ45",
+      "w561occ4"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 296,
+     "kind": "surroundings",
+     "words": "led away from Sundrift",
+     "occ": [
+      "w529",
+      "w1264occ5",
+      "w63occ15",
+      "w11361occ13"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w529",
+     "in_pass2": false
+    },
+    {
+     "line": 302,
+     "kind": "surroundings",
+     "words": "departed Sundrift",
+     "occ": [
+      "w4243",
+      "w11361occ14"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w4243",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 8.4,
+    "truncated": false,
+    "prompt_tokens": 2127,
+    "generated_tokens": 359,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | yes\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\n10 | surroundings | beneath Sundrift's peaceful surface\n102 | surroundings | beyond Sundrift, beyond Ironspire, reaching to distant lands he'd never seen\n144 | surroundings | the familiar confines of Sundrift\n174 | surroundings | away from Sundrift, toward Ironspire—and beyond\n184 | surroundings | leading away from Sundrift\n192 | surroundings | beyond Sundrift\n202 | appearance | Dawn painted Sundrift with gentle colors\n202 | surroundings | Behind him, the village was beginning to stir\n208 | surroundings | leading away from Sundrift\n246 | surroundings | Sundrift protects its own secrets\n252 | surroundings | Like everything in Sundrift\n254 | surroundings | How many others in Sundrift carried secrets like Elyse?\n256 | surroundings | Near the boundary stones that marked Sundrift's edge\n296 | surroundings | led away from Sundrift\n302 | surroundings | departed Sundrift"
+  },
+  {
+   "key": "center of the spiral",
+   "variants": [
+    {
+     "surface": "the center of the spiral",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ10"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2070",
+     "occs": [
+      "w2070",
+      "w38occ2",
+      "w20occ11",
+      "w1906occ2"
+     ],
+     "line": 12,
+     "text": "center of the spiral",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the center of the spiral",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    12
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 12,
+     "words": "center of the spiral",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2070",
+     "place": "the center of the spiral",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "channels converged in a spiral formation",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w138occ3",
+     "place": "the center of the spiral",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "water channels beside them flowed",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w571occ2",
+     "place": "the center of the spiral",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "each stream a perfect line connecting to others",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w198",
+     "place": "the center of the spiral",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "beneath Sundrift's peaceful surface",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w341",
+     "place": "the center of the spiral",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "inhabitant",
+     "words": "seeing something the others couldn't yet perceive",
+     "occ": [
+      "w5997",
+      "w128occ3",
+      "w20occ12",
+      "w114occ2",
+      "w78occ2",
+      "p395occ3",
+      "w557occ2",
+      "w115"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w5997",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 767,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n12 | inhabitant | seeing something the others couldn't yet perceive"
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "the air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ24"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 16,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1245occ2",
+     "occs": [
+      "w1245occ2"
+     ],
+     "line": 36,
+     "text": "air",
+     "pass1": "model"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1245occ3",
+     "occs": [
+      "w1245occ3"
+     ],
+     "line": 42,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1245occ4",
+     "occs": [
+      "w1245occ4"
+     ],
+     "line": 56,
+     "text": "air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1245occ5",
+     "occs": [
+      "w1245occ5"
+     ],
+     "line": 110,
+     "text": "air",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     110,
+     110
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ground",
+   "variants": [
+    {
+     "surface": "the ground",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ20"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w196",
+     "occs": [
+      "w196"
+     ],
+     "line": 28,
+     "text": "ground",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w196occ2",
+     "occs": [
+      "w196occ2"
+     ],
+     "line": 102,
+     "text": "ground",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     102,
+     102
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ground",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    102
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "the ground beneath their feet",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w20occ20",
+     "place": "the ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "soil beside them",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1254",
+     "place": "the ground",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "Stone rose from the soil",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2395",
+     "place": "the ground",
+     "verdict": null
+    },
+    {
+     "line": 28,
+     "words": "forming a seat",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w120",
+     "place": "the ground",
+     "verdict": null
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "beneath their feet",
+     "occ": [
+      "w341occ3",
+      "w48occ4",
+      "w342"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w341occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "beside them",
+     "occ": [
+      "w2217occ3",
+      "w147occ4"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2217occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "function",
+     "words": "Stone rose from the soil",
+     "occ": [
+      "w2395",
+      "w422",
+      "w63occ2",
+      "w20occ21",
+      "w1254"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2395",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "forming a seat",
+     "occ": [
+      "w120",
+      "w27occ9",
+      "w16997"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w120",
+     "in_pass2": true
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "through the water channels",
+     "occ": [
+      "w35",
+      "w20occ44",
+      "w571occ6",
+      "w138occ5"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w35",
+     "in_pass2": false
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "extending far beyond Sundrift",
+     "occ": [
+      "w959occ2",
+      "w2165",
+      "w378occ2",
+      "w11361occ2"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w959occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "beyond Ironspire",
+     "occ": [
+      "w378occ3",
+      "w2635occ2"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "reaching to distant lands",
+     "occ": [
+      "w767",
+      "w71occ20",
+      "w1707occ3",
+      "w5346occ2"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w767",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 795,
+    "generated_tokens": 102,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n28 | surroundings | beneath their feet\n28 | surroundings | beside them\n28 | function | Stone rose from the soil\n28 | surroundings | forming a seat\n102 | surroundings | through the water channels\n102 | surroundings | extending far beyond Sundrift\n102 | surroundings | beyond Ironspire\n102 | surroundings | reaching to distant lands"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "Stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w2395"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2395",
+     "occs": [
+      "w2395"
+     ],
+     "line": 28,
+     "text": "Stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 32,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 62,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 170,
+     "text": "stone",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     60,
+     64
+    ],
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "soil",
+   "variants": [
+    {
+     "surface": "the soil",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ21"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1254",
+     "occs": [
+      "w1254"
+     ],
+     "line": 28,
+     "text": "soil",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "their stone seat",
+   "variants": [
+    {
+     "surface": "their stone seat",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w48occ6"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w48occ6",
+     "occs": [
+      "w48occ6",
+      "w340",
+      "w16997occ2"
+     ],
+     "line": 32,
+     "text": "their stone seat",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w48occ15",
+     "occs": [
+      "w48occ15",
+      "w340occ2",
+      "w16997occ3"
+     ],
+     "line": 62,
+     "text": "their stone seat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w48occ34",
+     "occs": [
+      "w48occ34",
+      "w340occ3",
+      "w16997occ4"
+     ],
+     "line": 170,
+     "text": "their stone seat",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     32,
+     32
+    ],
+    [
+     60,
+     64
+    ],
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their stone seat",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    32,
+    60,
+    62,
+    64,
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 32,
+     "words": "stone seat",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w340",
+     "place": "their stone seat",
+     "verdict": "yes"
+    },
+    {
+     "line": 32,
+     "words": "voice deep and steady as bedrock",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1472occ2",
+     "place": "their stone seat",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 874,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | no"
+  },
+  {
+   "key": "whispers",
+   "variants": [
+    {
+     "surface": "Whispers",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w7614"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w4233",
+     "occs": [
+      "w4233"
+     ],
+     "line": 2,
+     "text": "whispers",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w7614",
+     "occs": [
+      "w7614"
+     ],
+     "line": 42,
+     "text": "Whispers",
+     "pass1": "model"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w4233occ2",
+     "occs": [
+      "w4233occ2"
+     ],
+     "line": 282,
+     "text": "whispers",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w4233occ3",
+     "occs": [
+      "w4233occ3"
+     ],
+     "line": 308,
+     "text": "whispers",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     2
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     282,
+     282
+    ],
+    [
+     306,
+     308
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "figure in violet robes",
+   "variants": [
+    {
+     "surface": "A figure in violet robes",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w233occ5"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6896occ7",
+     "occs": [
+      "w6896occ7",
+      "w19occ18",
+      "w7233",
+      "w10657occ2"
+     ],
+     "line": 48,
+     "text": "figure in violet robes",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "five",
+   "variants": [
+    {
+     "surface": "The Five",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w10occ13"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2023",
+     "occs": [
+      "w2023"
+     ],
+     "line": 56,
+     "text": "Five",
+     "pass1": "model"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1670",
+     "occs": [
+      "w1670"
+     ],
+     "line": 74,
+     "text": "five",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1670occ2",
+     "occs": [
+      "w1670occ2"
+     ],
+     "line": 126,
+     "text": "five",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2023occ2",
+     "occs": [
+      "w2023occ2"
+     ],
+     "line": 158,
+     "text": "Five",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2023occ3",
+     "occs": [
+      "w2023occ3"
+     ],
+     "line": 170,
+     "text": "Five",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2023occ4",
+     "occs": [
+      "w2023occ4"
+     ],
+     "line": 176,
+     "text": "Five",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1670occ3",
+     "occs": [
+      "w1670occ3"
+     ],
+     "line": 182,
+     "text": "five",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2023occ5",
+     "occs": [
+      "w2023occ5"
+     ],
+     "line": 298,
+     "text": "Five",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     56
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     170,
+     170
+    ],
+    [
+     176,
+     176
+    ],
+    [
+     182,
+     182
+    ],
+    [
+     298,
+     298
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "convergence point of the water channels",
+   "variants": [
+    {
+     "surface": "the convergence point of the water channels",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ29"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w949occ2",
+     "occs": [
+      "w949occ2",
+      "w279occ3",
+      "w38occ8",
+      "w20occ30",
+      "w571occ4",
+      "w138occ4"
+     ],
+     "line": 56,
+     "text": "convergence point of the water channels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     56
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the convergence point of the water channels",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    56
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 56,
+     "words": "convergence point of the water channels",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w949occ2",
+     "place": "the convergence point of the water channels",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 56,
+     "kind": "surroundings",
+     "words": "arranged in perfect symmetry around the convergence point of the water channels",
+     "occ": [
+      "w1884",
+      "w19occ19",
+      "w585occ3",
+      "w4944",
+      "w267occ2",
+      "w20occ29",
+      "w949occ2",
+      "w279occ3",
+      "w38occ8",
+      "w20occ30",
+      "w571occ4",
+      "w138occ4"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1884",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 659,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n56 | surroundings | arranged in perfect symmetry around the convergence point of the water channels"
+  },
+  {
+   "key": "mr. gpt",
+   "variants": [
+    {
+     "surface": "Mr. GPT",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w17108"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w17108",
+     "occs": [
+      "w17108",
+      "p123occ11",
+      "w17109"
+     ],
+     "line": 72,
+     "text": "Mr. GPT",
+     "pass1": "model"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w17108occ2",
+     "occs": [
+      "w17108occ2",
+      "p123occ66",
+      "w17109occ2"
+     ],
+     "line": 176,
+     "text": "Mr. GPT",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     74
+    ],
+    [
+     176,
+     176
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "star needle",
+   "variants": [
+    {
+     "surface": "The Star Needle",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w10occ34"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579",
+     "occs": [
+      "w6579",
+      "w3448"
+     ],
+     "line": 10,
+     "text": "Star Needle",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ2",
+     "occs": [
+      "w6579occ2",
+      "w3448occ2"
+     ],
+     "line": 92,
+     "text": "Star Needle",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ3",
+     "occs": [
+      "w6579occ3",
+      "w3448occ3"
+     ],
+     "line": 100,
+     "text": "Star Needle",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ4",
+     "occs": [
+      "w6579occ4",
+      "w3448occ4"
+     ],
+     "line": 146,
+     "text": "Star Needle",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ5",
+     "occs": [
+      "w6579occ5",
+      "w3448occ6"
+     ],
+     "line": 158,
+     "text": "Star Needle",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ6",
+     "occs": [
+      "w6579occ6",
+      "w3448occ7"
+     ],
+     "line": 190,
+     "text": "Star Needle",
+     "pass1": "model"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ7",
+     "occs": [
+      "w6579occ7",
+      "w3448occ8"
+     ],
+     "line": 198,
+     "text": "Star Needle",
+     "pass1": "model"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ8",
+     "occs": [
+      "w6579occ8",
+      "w3448occ9"
+     ],
+     "line": 202,
+     "text": "Star Needle",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ9",
+     "occs": [
+      "w6579occ9",
+      "w3448occ10"
+     ],
+     "line": 246,
+     "text": "Star Needle",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ10",
+     "occs": [
+      "w6579occ10",
+      "w3448occ11"
+     ],
+     "line": 266,
+     "text": "Star Needle",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ11",
+     "occs": [
+      "w6579occ11",
+      "w3448occ12"
+     ],
+     "line": 298,
+     "text": "Star Needle",
+     "pass1": "missing"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ12",
+     "occs": [
+      "w6579occ12",
+      "w3448occ13"
+     ],
+     "line": 302,
+     "text": "Star Needle",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     146,
+     146
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     190,
+     190
+    ],
+    [
+     198,
+     198
+    ],
+    [
+     202,
+     202
+    ],
+    [
+     246,
+     246
+    ],
+    [
+     266,
+     266
+    ],
+    [
+     298,
+     298
+    ],
+    [
+     302,
+     302
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "beyond ironspire",
+   "variants": [
+    {
+     "surface": "Beyond Ironspire",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w6790"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6790",
+     "occs": [
+      "w6790",
+      "w2635"
+     ],
+     "line": 96,
+     "text": "Beyond Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ3",
+     "occs": [
+      "w378occ3",
+      "w2635occ2"
+     ],
+     "line": 102,
+     "text": "beyond Ironspire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ6",
+     "occs": [
+      "w378occ6",
+      "w2635occ4"
+     ],
+     "line": 144,
+     "text": "beyond Ironspire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ7",
+     "occs": [
+      "w378occ7",
+      "w2635occ6"
+     ],
+     "line": 154,
+     "text": "beyond Ironspire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ9",
+     "occs": [
+      "w378occ9",
+      "w2635occ9"
+     ],
+     "line": 188,
+     "text": "beyond Ironspire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ14",
+     "occs": [
+      "w378occ14",
+      "w2635occ14"
+     ],
+     "line": 230,
+     "text": "beyond Ironspire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ15",
+     "occs": [
+      "w378occ15",
+      "w2635occ15"
+     ],
+     "line": 234,
+     "text": "beyond Ironspire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ16",
+     "occs": [
+      "w378occ16",
+      "w2635occ16"
+     ],
+     "line": 260,
+     "text": "beyond Ironspire",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     96,
+     96
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     188,
+     188
+    ],
+    [
+     230,
+     230
+    ],
+    [
+     234,
+     234
+    ],
+    [
+     260,
+     260
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Beyond Ironspire",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    96,
+    102,
+    144,
+    154,
+    188,
+    230,
+    234,
+    260
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 96,
+     "words": "distant horizon",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1707occ2",
+     "place": "Beyond Ironspire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "distant horizon",
+     "occ": [
+      "w1707occ2",
+      "w1613"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1707occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "lines extending far beyond Sundrift, beyond Ironspire, reaching to distant lands he'd never seen",
+     "occ": [
+      "w1176",
+      "w959occ2",
+      "w2165",
+      "w378occ2",
+      "w11361occ2",
+      "p26occ77",
+      "w378occ3",
+      "w2635occ2",
+      "p26occ78",
+      "w767",
+      "w71occ20",
+      "w1707occ3",
+      "w5346occ2",
+      "w161occ13",
+      "p1772",
+      "w1129occ3",
+      "w1376occ2"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1176",
+     "in_pass2": false
+    },
+    {
+     "line": 144,
+     "kind": "surroundings",
+     "words": "familiar confines of Sundrift",
+     "occ": [
+      "w2932occ3",
+      "w17206",
+      "w38occ29",
+      "w11361occ3"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2932occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 154,
+     "kind": "surroundings",
+     "words": "beyond Ironspire's influence",
+     "occ": [
+      "w378occ7",
+      "w2635occ6",
+      "p117occ24",
+      "w5435"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 188,
+     "kind": "surroundings",
+     "words": "answers beyond Ironspire",
+     "occ": [
+      "w6915",
+      "w378occ9",
+      "w2635occ9"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6915",
+     "in_pass2": false
+    },
+    {
+     "line": 230,
+     "kind": "surroundings",
+     "words": "beyond the valley",
+     "occ": [
+      "w378occ13",
+      "w20occ110",
+      "w2643"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ13",
+     "in_pass2": false
+    },
+    {
+     "line": 234,
+     "kind": "surroundings",
+     "words": "The lands beyond Ironspire",
+     "occ": [
+      "w10occ44",
+      "w5346occ3",
+      "w378occ15",
+      "w2635occ15"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w10occ44",
+     "in_pass2": false
+    },
+    {
+     "line": 260,
+     "kind": "surroundings",
+     "words": "beyond Ironspire",
+     "occ": [
+      "w378occ16",
+      "w2635occ16"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ16",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.6,
+    "truncated": false,
+    "prompt_tokens": 1304,
+    "generated_tokens": 151,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | no\n96 | surroundings | distant horizon\n102 | surroundings | lines extending far beyond Sundrift, beyond Ironspire, reaching to distant lands he'd never seen\n144 | surroundings | familiar confines of Sundrift\n154 | surroundings | beyond Ironspire's influence\n188 | surroundings | answers beyond Ironspire\n230 | surroundings | beyond the valley\n234 | surroundings | The lands beyond Ironspire\n260 | surroundings | beyond Ironspire"
+  },
+  {
+   "key": "ironspire",
+   "variants": [
+    {
+     "surface": "Ironspire",
+     "types": [
+      "region",
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w2635"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635",
+     "occs": [
+      "w2635"
+     ],
+     "line": 96,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ2",
+     "occs": [
+      "w2635occ2"
+     ],
+     "line": 102,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ3",
+     "occs": [
+      "w2635occ3"
+     ],
+     "line": 134,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ4",
+     "occs": [
+      "w2635occ4"
+     ],
+     "line": 144,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ5",
+     "occs": [
+      "w2635occ5"
+     ],
+     "line": 150,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ6",
+     "occs": [
+      "w2635occ6"
+     ],
+     "line": 154,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ7",
+     "occs": [
+      "w2635occ7"
+     ],
+     "line": 160,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ8",
+     "occs": [
+      "w2635occ8"
+     ],
+     "line": 174,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ9",
+     "occs": [
+      "w2635occ9"
+     ],
+     "line": 188,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ10",
+     "occs": [
+      "w2635occ10"
+     ],
+     "line": 194,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ11",
+     "occs": [
+      "w2635occ11"
+     ],
+     "line": 214,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ12",
+     "occs": [
+      "w2635occ12"
+     ],
+     "line": 218,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ13",
+     "occs": [
+      "w2635occ13"
+     ],
+     "line": 222,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ14",
+     "occs": [
+      "w2635occ14"
+     ],
+     "line": 230,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ15",
+     "occs": [
+      "w2635occ15"
+     ],
+     "line": 234,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ16",
+     "occs": [
+      "w2635occ16"
+     ],
+     "line": 260,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ17",
+     "occs": [
+      "w2635occ17"
+     ],
+     "line": 298,
+     "text": "Ironspire",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     96,
+     96
+    ],
+    [
+     102,
+     102
+    ],
+    [
+     134,
+     134
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     148,
+     152
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     174,
+     174
+    ],
+    [
+     188,
+     188
+    ],
+    [
+     194,
+     194
+    ],
+    [
+     214,
+     214
+    ],
+    [
+     218,
+     218
+    ],
+    [
+     222,
+     222
+    ],
+    [
+     230,
+     230
+    ],
+    [
+     234,
+     234
+    ],
+    [
+     260,
+     260
+    ],
+    [
+     298,
+     298
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    96,
+    102,
+    134,
+    144,
+    148,
+    150,
+    152,
+    154,
+    160,
+    174,
+    188,
+    194,
+    214,
+    218,
+    222,
+    230,
+    234,
+    260,
+    298
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 96,
+     "words": "Beyond Ironspire",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6790",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 134,
+     "words": "beyond the walls of Ironspire",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ5",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 144,
+     "words": "beyond Ironspire",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ6",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 160,
+     "words": "through Ironspire again",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w35occ3",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 174,
+     "words": "away from Sundrift, toward Ironspire",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1264occ2",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 188,
+     "words": "beyond Ironspire",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ9",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 214,
+     "words": "beneath Ironspire",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w341occ5",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 218,
+     "words": "through Ironspire's walls",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w35occ4",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 230,
+     "words": "beyond Ironspire",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ14",
+     "place": "Ironspire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 96,
+     "kind": "surroundings",
+     "words": "Beyond Ironspire",
+     "occ": [
+      "w6790",
+      "w2635"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6790",
+     "in_pass2": true
+    },
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "beyond Ironspire",
+     "occ": [
+      "w378occ3",
+      "w2635occ2"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 134,
+     "kind": "surroundings",
+     "words": "beyond the walls of Ironspire",
+     "occ": [
+      "w378occ5",
+      "w20occ58",
+      "w1114",
+      "w38occ24",
+      "w2635occ3"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 144,
+     "kind": "surroundings",
+     "words": "beyond Ironspire",
+     "occ": [
+      "w378occ6",
+      "w2635occ4"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 150,
+     "kind": "surroundings",
+     "words": "journey to Ironspire",
+     "occ": [
+      "w2275occ4",
+      "w71occ33",
+      "w2635occ5"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2275occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 154,
+     "kind": "surroundings",
+     "words": "beyond Ironspire's influence",
+     "occ": [
+      "w378occ7",
+      "w2635occ6",
+      "p117occ24",
+      "w5435"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 160,
+     "kind": "surroundings",
+     "words": "through Ironspire again",
+     "occ": [
+      "w35occ3",
+      "w2635occ7",
+      "w239occ2"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w35occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 174,
+     "kind": "surroundings",
+     "words": "toward Ironspire",
+     "occ": [
+      "w174occ3",
+      "w2635occ8"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w174occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 188,
+     "kind": "surroundings",
+     "words": "beyond Ironspire",
+     "occ": [
+      "w378occ9",
+      "w2635occ9"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 194,
+     "kind": "surroundings",
+     "words": "Ironspire's factions",
+     "occ": [
+      "w2635occ10",
+      "p117occ33",
+      "w2644occ2"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ10",
+     "in_pass2": false
+    },
+    {
+     "line": 214,
+     "kind": "surroundings",
+     "words": "beneath Ironspire",
+     "occ": [
+      "w341occ5",
+      "w2635occ11"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w341occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 218,
+     "kind": "surroundings",
+     "words": "through Ironspire's walls",
+     "occ": [
+      "w35occ4",
+      "w2635occ12",
+      "p117occ39",
+      "w1114occ2"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w35occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 222,
+     "kind": "surroundings",
+     "words": "in Ironspire",
+     "occ": [
+      "w19occ40",
+      "w2635occ13"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w19occ40",
+     "in_pass2": false
+    },
+    {
+     "line": 230,
+     "kind": "surroundings",
+     "words": "beyond Ironspire",
+     "occ": [
+      "w378occ14",
+      "w2635occ14"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ14",
+     "in_pass2": true
+    },
+    {
+     "line": 234,
+     "kind": "surroundings",
+     "words": "beyond Ironspire",
+     "occ": [
+      "w378occ15",
+      "w2635occ15"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ15",
+     "in_pass2": false
+    },
+    {
+     "line": 260,
+     "kind": "surroundings",
+     "words": "beyond Ironspire",
+     "occ": [
+      "w378occ16",
+      "w2635occ16"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ16",
+     "in_pass2": false
+    },
+    {
+     "line": 298,
+     "kind": "surroundings",
+     "words": "to Ironspire's walls",
+     "occ": [
+      "w71occ72",
+      "w2635occ17",
+      "p117occ49",
+      "w1114occ3"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w71occ72",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 8.1,
+    "truncated": false,
+    "prompt_tokens": 2237,
+    "generated_tokens": 336,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\no15 | place\no16 | place\no17 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\n96 | surroundings | Beyond Ironspire\n102 | surroundings | beyond Ironspire\n134 | surroundings | beyond the walls of Ironspire\n144 | surroundings | beyond Ironspire\n150 | surroundings | journey to Ironspire\n154 | surroundings | beyond Ironspire's influence\n160 | surroundings | through Ironspire again\n174 | surroundings | toward Ironspire\n188 | surroundings | beyond Ironspire\n194 | surroundings | Ironspire's factions\n214 | surroundings | beneath Ironspire\n218 | surroundings | through Ironspire's walls\n222 | surroundings | in Ironspire\n230 | surroundings | beyond Ironspire\n234 | surroundings | beyond Ironspire\n260 | surroundings | beyond Ironspire\n298 | surroundings | to Ironspire's walls"
+  },
+  {
+   "key": "distant lands",
+   "variants": [
+    {
+     "surface": "distant lands",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w1707occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1707occ3",
+     "occs": [
+      "w1707occ3",
+      "w5346occ2"
+     ],
+     "line": 102,
+     "text": "distant lands",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     102,
+     102
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "distant lands",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    102
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 102,
+     "words": "reaching to distant lands",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w767",
+     "place": "distant lands",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "lines extending far beyond Sundrift, beyond Ironspire",
+     "occ": [
+      "w1176",
+      "w959occ2",
+      "w2165",
+      "w378occ2",
+      "w11361occ2",
+      "p26occ77",
+      "w378occ3",
+      "w2635occ2"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1176",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 654,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n102 | surroundings | lines extending far beyond Sundrift, beyond Ironspire"
+  },
+  {
+   "key": "territories",
+   "variants": [
+    {
+     "surface": "territories",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w2438"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2438",
+     "occs": [
+      "w2438"
+     ],
+     "line": 134,
+     "text": "territories",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2438occ2",
+     "occs": [
+      "w2438occ2"
+     ],
+     "line": 272,
+     "text": "territories",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     134,
+     134
+    ],
+    [
+     272,
+     272
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "territories",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    134,
+    136,
+    272
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 136,
+     "words": "desert wastes",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1508",
+     "place": "territories",
+     "verdict": "no"
+    },
+    {
+     "line": 136,
+     "words": "dunes",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2229",
+     "place": "territories",
+     "verdict": "no"
+    },
+    {
+     "line": 136,
+     "words": "cracked earth",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2010",
+     "place": "territories",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 736,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no"
+  },
+  {
+   "key": "desert",
+   "variants": [
+    {
+     "surface": "the desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ115"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1508",
+     "occs": [
+      "w1508"
+     ],
+     "line": 136,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1508occ2",
+     "occs": [
+      "w1508occ2"
+     ],
+     "line": 238,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ],
+    [
+     238,
+     238
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the desert",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    136,
+    238
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "desert wastes",
+     "occ": [
+      "w1508",
+      "w14672"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1508",
+     "in_pass2": false
+    },
+    {
+     "line": 238,
+     "kind": "inhabitant",
+     "words": "desert dwellers",
+     "occ": [
+      "w1508occ2",
+      "w3655"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1508occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 690,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | no\n136 | surroundings | desert wastes\n238 | inhabitant | desert dwellers"
+  },
+  {
+   "key": "desert wastes",
+   "variants": [
+    {
+     "surface": "desert wastes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w1508"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1508",
+     "occs": [
+      "w1508",
+      "w14672"
+     ],
+     "line": 136,
+     "text": "desert wastes",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert wastes",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 136,
+     "words": "dunes and cracked earth",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2229",
+     "place": "desert wastes",
+     "verdict": "no"
+    },
+    {
+     "line": 136,
+     "words": "cracked earth",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2010",
+     "place": "desert wastes",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 136,
+     "kind": "figurative",
+     "words": "Blue Mika's shifting form briefly resembled dunes and cracked earth",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 619,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n136 | figurative | Blue Mika's shifting form briefly resembled dunes and cracked earth"
+  },
+  {
+   "key": "dunes",
+   "variants": [
+    {
+     "surface": "dunes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w2229"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2229",
+     "occs": [
+      "w2229"
+     ],
+     "line": 136,
+     "text": "dunes",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "dunes",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 136,
+     "words": "shifting form briefly resembled dunes and cracked earth",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w173occ4",
+     "place": "dunes",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 136,
+     "kind": "other",
+     "words": "dunes and cracked earth",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 612,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n136 | other | dunes and cracked earth"
+  },
+  {
+   "key": "mountain passes",
+   "variants": [
+    {
+     "surface": "mountain passes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w717"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w717",
+     "occs": [
+      "w717",
+      "w14153"
+     ],
+     "line": 138,
+     "text": "mountain passes",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     138,
+     138
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain passes",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    138
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 138,
+     "kind": "place",
+     "words": "Through mountain passes",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 596,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\n138 | place | Through mountain passes"
+  },
+  {
+   "key": "jagged peaks",
+   "variants": [
+    {
+     "surface": "jagged peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w11110"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11110",
+     "occs": [
+      "w11110",
+      "w2577"
+     ],
+     "line": 138,
+     "text": "jagged peaks",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     138,
+     138
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "jagged peaks",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    138
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 138,
+     "words": "jagged peaks",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11110",
+     "place": "jagged peaks",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 138,
+     "kind": "figurative",
+     "words": "jagged peaks",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 605,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n138 | figurative | jagged peaks"
+  },
+  {
+   "key": "coastal depths",
+   "variants": [
+    {
+     "surface": "coastal depths",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w458"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w458",
+     "occs": [
+      "w458",
+      "w1088"
+     ],
+     "line": 140,
+     "text": "coastal depths",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     138,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "coastal depths",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    138,
+    140,
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 140,
+     "words": "wind carrying the scent of salt",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w579occ2",
+     "place": "coastal depths",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 140,
+     "kind": "surroundings",
+     "words": "wind carrying the scent of salt",
+     "occ": [
+      "w579occ2",
+      "w163",
+      "w20occ61",
+      "w1315",
+      "w38occ26",
+      "w11496"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w579occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 655,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n140 | surroundings | wind carrying the scent of salt"
+  },
+  {
+   "key": "caverns",
+   "variants": [
+    {
+     "surface": "caverns",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w532"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w532",
+     "occs": [
+      "w532"
+     ],
+     "line": 142,
+     "text": "caverns",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "caverns",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 142,
+     "words": "eternal night",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w49",
+     "place": "caverns",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "underground",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2146",
+     "place": "caverns",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 142,
+     "kind": "place",
+     "words": "caverns of eternal night",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 617,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n142 | place | caverns of eternal night"
+  },
+  {
+   "key": "underground formations",
+   "variants": [
+    {
+     "surface": "underground formations",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w2146"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2146",
+     "occs": [
+      "w2146",
+      "w1389"
+     ],
+     "line": 142,
+     "text": "underground formations",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     142,
+     142
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground formations",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    142
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 142,
+     "words": "eternal night",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w49",
+     "place": "underground formations",
+     "verdict": "no"
+    },
+    {
+     "line": 142,
+     "words": "underground formations",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2146",
+     "place": "underground formations",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 142,
+     "kind": "figurative",
+     "words": "underground formations",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 617,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | yes\n142 | figurative | underground formations"
+  },
+  {
+   "key": "city",
+   "variants": [
+    {
+     "surface": "The city",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w10occ31"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2632",
+     "occs": [
+      "w2632"
+     ],
+     "line": 162,
+     "text": "city",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The city",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 606,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | The city's factions"
+  },
+  {
+   "key": "beneath their streets",
+   "variants": [
+    {
+     "surface": "beneath their streets",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w341occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w341occ4",
+     "occs": [
+      "w341occ4",
+      "w48occ31",
+      "w14768"
+     ],
+     "line": 162,
+     "text": "beneath their streets",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "beneath their streets",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 162,
+     "kind": "other",
+     "words": "beneath their streets",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 606,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n162 | other | beneath their streets"
+  },
+  {
+   "key": "entertainment",
+   "variants": [
+    {
+     "surface": "Entertainment",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w18662"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w18662",
+     "occs": [
+      "w18662"
+     ],
+     "line": 164,
+     "text": "Entertainment",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     164,
+     164
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "the earth",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ71"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 56,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 136,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 170,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     56
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the earth",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    56,
+    136,
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 170,
+     "words": "the earth",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w20occ71",
+     "place": "the earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 170,
+     "words": "stone seat",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w340occ3",
+     "place": "the earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 851,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective\no2 | figurative\no3 | place\nf1 | yes\nf2 | no"
+  },
+  {
+   "key": "wind",
+   "variants": [
+    {
+     "surface": "the wind",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ72"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w579",
+     "occs": [
+      "w579"
+     ],
+     "line": 46,
+     "text": "wind",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w579occ2",
+     "occs": [
+      "w579occ2"
+     ],
+     "line": 140,
+     "text": "wind",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w579occ3",
+     "occs": [
+      "w579occ3"
+     ],
+     "line": 170,
+     "text": "wind",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ],
+    [
+     138,
+     142
+    ],
+    [
+     170,
+     170
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the wind",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    138,
+    140,
+    142,
+    170
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 46,
+     "kind": "other",
+     "words": "a wind that shouldn't exist",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 140,
+     "kind": "other",
+     "words": "wind carrying the scent of salt",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 170,
+     "kind": "other",
+     "words": "scattered like dandelion seeds on the wind",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 873,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\n46 | other | a wind that shouldn't exist\n140 | other | wind carrying the scent of salt\n170 | other | scattered like dandelion seeds on the wind"
+  },
+  {
+   "key": "lord stormhelm",
+   "variants": [
+    {
+     "surface": "Lord Stormhelm",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w5601"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w5601",
+     "occs": [
+      "w5601",
+      "w17585"
+     ],
+     "line": 196,
+     "text": "Lord Stormhelm",
+     "pass1": "model"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w5601occ2",
+     "occs": [
+      "w5601occ2",
+      "w17585occ2"
+     ],
+     "line": 214,
+     "text": "Lord Stormhelm",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     196,
+     196
+    ],
+    [
+     214,
+     214
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ironguard",
+   "variants": [
+    {
+     "surface": "the Ironguard",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ88"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w18705",
+     "occs": [
+      "w18705"
+     ],
+     "line": 196,
+     "text": "Ironguard",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     196,
+     196
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "silver flame",
+   "variants": [
+    {
+     "surface": "the Silver Flame",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ89"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w13011",
+     "occs": [
+      "w13011",
+      "w5263"
+     ],
+     "line": 196,
+     "text": "Silver Flame",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     196,
+     196
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "village",
+   "variants": [
+    {
+     "surface": "the village",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ97"
+    },
+    {
+     "surface": "The village",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w10occ48"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w17149",
+     "occs": [
+      "w17149"
+     ],
+     "line": 202,
+     "text": "village",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w17149occ2",
+     "occs": [
+      "w17149occ2"
+     ],
+     "line": 214,
+     "text": "village",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w17149occ3",
+     "occs": [
+      "w17149occ3"
+     ],
+     "line": 224,
+     "text": "village",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w17149occ4",
+     "occs": [
+      "w17149occ4"
+     ],
+     "line": 246,
+     "text": "village",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w17149occ5",
+     "occs": [
+      "w17149occ5"
+     ],
+     "line": 248,
+     "text": "village",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w17149occ6",
+     "occs": [
+      "w17149occ6"
+     ],
+     "line": 254,
+     "text": "village",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w17149occ7",
+     "occs": [
+      "w17149occ7"
+     ],
+     "line": 282,
+     "text": "village",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w17149occ8",
+     "occs": [
+      "w17149occ8"
+     ],
+     "line": 298,
+     "text": "village",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     202,
+     202
+    ],
+    [
+     214,
+     214
+    ],
+    [
+     224,
+     224
+    ],
+    [
+     246,
+     246
+    ],
+    [
+     248,
+     248
+    ],
+    [
+     254,
+     254
+    ],
+    [
+     282,
+     282
+    ],
+    [
+     298,
+     298
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the village",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "The village",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    202,
+    214,
+    224,
+    246,
+    248,
+    254,
+    282,
+    298
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 202,
+     "words": "Dawn painted Sundrift with gentle colors",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6949",
+     "place": "the village",
+     "verdict": "no"
+    },
+    {
+     "line": 202,
+     "words": "geometric water channels",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1175occ2",
+     "place": "the village",
+     "verdict": "no"
+    },
+    {
+     "line": 202,
+     "words": "Star Needle",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w6579occ8",
+     "place": "the village",
+     "verdict": "no"
+    },
+    {
+     "line": 202,
+     "words": "the village",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w20occ97",
+     "place": "the village",
+     "verdict": "yes"
+    },
+    {
+     "line": 224,
+     "words": "the village path",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w20occ106",
+     "place": "the village",
+     "verdict": "no"
+    },
+    {
+     "line": 298,
+     "words": "the village",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w20occ141",
+     "place": "the village",
+     "verdict": "yes"
+    },
+    {
+     "line": 246,
+     "words": "The village",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w10occ48",
+     "place": "The village",
+     "verdict": "yes"
+    },
+    {
+     "line": 248,
+     "words": "toward the village",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w174occ6",
+     "place": "The village",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 1421,
+    "generated_tokens": 80,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | yes\nf7 | yes\nf8 | no"
+  },
+  {
+   "key": "garic",
+   "variants": [
+    {
+     "surface": "Garic",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w18708"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w18708",
+     "occs": [
+      "w18708"
+     ],
+     "line": 210,
+     "text": "Garic",
+     "pass1": "model"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w18708occ2",
+     "occs": [
+      "w18708occ2"
+     ],
+     "line": 226,
+     "text": "Garic",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w18708occ3",
+     "occs": [
+      "w18708occ3"
+     ],
+     "line": 260,
+     "text": "Garic",
+     "pass1": "text match"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w18708occ4",
+     "occs": [
+      "w18708occ4"
+     ],
+     "line": 270,
+     "text": "Garic",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     210,
+     210
+    ],
+    [
+     226,
+     226
+    ],
+    [
+     260,
+     260
+    ],
+    [
+     270,
+     270
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "every gate",
+   "variants": [
+    {
+     "surface": "every gate",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w1116"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1116",
+     "occs": [
+      "w1116",
+      "w8675"
+     ],
+     "line": 214,
+     "text": "every gate",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     214,
+     214
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "every gate",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    214
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 214,
+     "words": "every gate",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1116",
+     "place": "every gate",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 214,
+     "kind": "guardian",
+     "words": "doubled the guard",
+     "occ": [
+      "w9381",
+      "w20occ102",
+      "w3614"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w9381",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 638,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n214 | guardian | doubled the guard"
+  },
+  {
+   "key": "red hand",
+   "variants": [
+    {
+     "surface": "the Red Hand",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ104"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w3506occ13",
+     "occs": [
+      "w3506occ13",
+      "w13846"
+     ],
+     "line": 218,
+     "text": "Red Hand",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     218,
+     218
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "smuggler tunnels",
+   "variants": [
+    {
+     "surface": "Smuggler tunnels",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w18712"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w18712",
+     "occs": [
+      "w18712",
+      "w4893"
+     ],
+     "line": 220,
+     "text": "Smuggler tunnels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     218,
+     222
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Smuggler tunnels",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    218,
+    220,
+    222
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 220,
+     "kind": "alias",
+     "words": "Smuggler tunnels",
+     "occ": [
+      "w18712",
+      "w4893"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w18712",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n220 | alias | Smuggler tunnels"
+  },
+  {
+   "key": "beyond the valley",
+   "variants": [
+    {
+     "surface": "beyond the valley",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w378occ13"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w378occ13",
+     "occs": [
+      "w378occ13",
+      "w20occ110",
+      "w2643"
+     ],
+     "line": 230,
+     "text": "beyond the valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     230,
+     230
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "beyond the valley",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    230
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 230,
+     "kind": "place",
+     "words": "beyond the valley",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 654,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n230 | place | beyond the valley"
+  },
+  {
+   "key": "boundary stones",
+   "variants": [
+    {
+     "surface": "the boundary stones",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ125"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1047",
+     "occs": [
+      "w1047",
+      "w1886"
+     ],
+     "line": 256,
+     "text": "boundary stones",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     256,
+     256
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the boundary stones",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    256
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 256,
+     "words": "boundary stones",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1047",
+     "place": "the boundary stones",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 256,
+     "kind": "surroundings",
+     "words": "Near the boundary stones that marked Sundrift's edge",
+     "occ": [
+      "w8576",
+      "w20occ125",
+      "w1047",
+      "w1886",
+      "w60occ23",
+      "w2125",
+      "w11361occ12",
+      "p117occ45",
+      "w561occ4"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w8576",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n256 | surroundings | Near the boundary stones that marked Sundrift's edge"
+  },
+  {
+   "key": "sundrift's edge",
+   "variants": [
+    {
+     "surface": "Sundrift's edge",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w11361occ12"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w11361occ12",
+     "occs": [
+      "w11361occ12",
+      "p117occ45",
+      "w561occ4"
+     ],
+     "line": 256,
+     "text": "Sundrift's edge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     256,
+     256
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sundrift's edge",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    256
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 256,
+     "words": "boundary stones",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1047",
+     "place": "Sundrift's edge",
+     "verdict": "no"
+    },
+    {
+     "line": 256,
+     "words": "Near the boundary stones that marked Sundrift's edge",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w8576",
+     "place": "Sundrift's edge",
+     "verdict": "yes"
+    },
+    {
+     "line": 256,
+     "words": "beside Onyx",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2217occ4",
+     "place": "Sundrift's edge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 256,
+     "kind": "surroundings",
+     "words": "boundary stones that marked Sundrift's edge",
+     "occ": [
+      "w1047",
+      "w1886",
+      "w60occ23",
+      "w2125",
+      "w11361occ12",
+      "p117occ45",
+      "w561occ4"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1047",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 686,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\n256 | surroundings | boundary stones that marked Sundrift's edge"
+  },
+  {
+   "key": "nearby water channel",
+   "variants": [
+    {
+     "surface": "the nearby water channel",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w20occ138"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2017",
+     "occs": [
+      "w2017",
+      "w571occ17",
+      "w3502"
+     ],
+     "line": 292,
+     "text": "nearby water channel",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     292,
+     292
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the nearby water channel",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    292
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 292,
+     "words": "a ripple passed through the nearby water channel",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w27occ64",
+     "place": "the nearby water channel",
+     "verdict": "yes"
+    },
+    {
+     "line": 292,
+     "words": "A face formed briefly on the surface",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w233occ10",
+     "place": "the nearby water channel",
+     "verdict": "yes"
+    },
+    {
+     "line": 292,
+     "words": "dissolving back into ripples",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w1143occ2",
+     "place": "the nearby water channel",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 292,
+     "kind": "surroundings",
+     "words": "a subtle disturbance",
+     "occ": [
+      "w27occ65",
+      "w1451occ3",
+      "w1503"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w27occ65",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 679,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n292 | surroundings | a subtle disturbance"
+  },
+  {
+   "key": "ironspire's walls",
+   "variants": [
+    {
+     "surface": "Ironspire's walls",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w2635occ17"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ12",
+     "occs": [
+      "w2635occ12",
+      "p117occ39",
+      "w1114occ2"
+     ],
+     "line": 218,
+     "text": "Ironspire's walls",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w2635occ17",
+     "occs": [
+      "w2635occ17",
+      "p117occ49",
+      "w1114occ3"
+     ],
+     "line": 298,
+     "text": "Ironspire's walls",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     218,
+     218
+    ],
+    [
+     298,
+     298
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire's walls",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    218,
+    298
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 298,
+     "words": "first to Ironspire's walls, and then beyond",
+     "ref": "legends_and_gods/the_whispers_between_worlds#w70occ5",
+     "place": "Ironspire's walls",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 218,
+     "kind": "function",
+     "words": "unofficial routes through Ironspire's walls",
+     "occ": [
+      "w17188",
+      "w3377",
+      "w35occ4",
+      "w2635occ12",
+      "p117occ39",
+      "w1114occ2"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w17188",
+     "in_pass2": false
+    },
+    {
+     "line": 298,
+     "kind": "spatial",
+     "words": "first to Ironspire's walls, and then beyond",
+     "occ": [
+      "w70occ5",
+      "w71occ72",
+      "w2635occ17",
+      "p117occ49",
+      "w1114occ3",
+      "p26occ180",
+      "w24occ19",
+      "w235occ2",
+      "w378occ17"
+     ],
+     "ref": "legends_and_gods/the_whispers_between_worlds#w70occ5",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 777,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n218 | function | unofficial routes through Ironspire's walls\n298 | spatial | first to Ironspire's walls, and then beyond"
+  },
+  {
+   "key": "ancient tree",
+   "variants": [
+    {
+     "surface": "an ancient tree",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "legends_and_gods/the_whispers_between_worlds#w1138occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "legends_and_gods/the_whispers_between_worlds#w821occ2",
+     "occs": [
+      "w821occ2",
+      "w1371"
+     ],
+     "line": 304,
+     "text": "ancient tree",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     304,
+     304
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  }
+ ],
+ "counts": {
+  "subjects": 48,
+  "read": 31,
+  "occurrences": 155,
+  "pass1_model": 73,
+  "pass1_text match": 46,
+  "pass1_missing": 36,
+  "usage": {
+   "place": 89,
+   "figurative": 5,
+   "adjective": 1,
+   "other": 0,
+   "unclear": 0,
+   "null": 60
+  },
+  "type_conflicts": 2,
+  "pass2_judged": {
+   "yes": 32,
+   "no": 40,
+   "unclear": 0,
+   "null": 2
+  },
+  "facts": {
+   "appearance": 1,
+   "surroundings": 56,
+   "spatial": 1,
+   "former_state": 0,
+   "function": 2,
+   "guardian": 1,
+   "inhabitant": 2,
+   "rule": 0,
+   "alias": 1
+  },
+  "missed_descriptions": 32,
+  "unverified": 11,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 46.8
+ },
+ "seconds_this_run": 47.0
+}

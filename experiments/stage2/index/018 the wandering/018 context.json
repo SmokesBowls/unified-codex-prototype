@@ -1,0 +1,6918 @@
+{
+ "chapter": "sage_saga/the_wandering",
+ "chapter_number": "018",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "537781029f85",
+  "descriptions_sha": "1f9283a3281d"
+ },
+ "source": {
+  "path": "book_04_sage_saga/018_the_wandering.md",
+  "sha256": "30957280bb76799a6b781e33dfda7bbb9429efe746df3ed9598986f50bbaad23"
+ },
+ "subjects": [
+  {
+   "key": "impossible refuge",
+   "variants": [
+    {
+     "surface": "impossible refuge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w802occ9"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w802occ9",
+     "occs": [
+      "w802occ9",
+      "w5321occ2"
+     ],
+     "line": 186,
+     "text": "impossible refuge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     186,
+     186
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "impossible refuge",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    186
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 186,
+     "words": "impossible refuge",
+     "ref": "sage_saga/the_wandering#w802occ9",
+     "place": "impossible refuge",
+     "verdict": "yes"
+    },
+    {
+     "line": 186,
+     "words": "inside their impossible refuge",
+     "ref": "sage_saga/the_wandering#w2660occ2",
+     "place": "impossible refuge",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 186,
+     "kind": "surroundings",
+     "words": "Outside, Nibiru's shadow continued its relentless punishment of the frozen world. But inside their impossible refuge, two beings who had chosen survival over honor were discovering something more precious than either: the mathematics of transformation itself.",
+     "occ": [
+      "w3475occ2",
+      "p26occ107",
+      "w4120occ3",
+      "p117occ25",
+      "w799occ2",
+      "w659",
+      "w265occ9",
+      "w4654",
+      "w5651",
+      "w38occ46",
+      "w20occ112",
+      "w1921occ2",
+      "w510occ6",
+      "p7occ127",
+      "w285occ15",
+      "w2660occ2",
+      "w48occ7",
+      "w802occ9",
+      "w5321occ2",
+      "p26occ108",
+      "w212occ2",
+      "w325occ2",
+      "w81occ6",
+      "w98occ20",
+      "w918",
+      "w814occ6",
+      "w490",
+      "w5397occ2",
+      "w365occ8",
+      "w5713",
+      "w128occ10",
+      "w359occ9",
+      "w5689",
+      "w253occ12",
+      "w1893",
+      "p4occ8",
+      "w20occ113",
+      "w2474occ9",
+      "w38occ47",
+      "w335occ3",
+      "w271occ7",
+      "p7occ128"
+     ],
+     "ref": "sage_saga/the_wandering#w3475occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 653,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n186 | surroundings | Outside, Nibiru's shadow continued its relentless punishment of the frozen world. But inside their impossible refuge, two beings who had chosen survival over honor were discovering something more precious than either: the mathematics of transformation itself."
+  },
+  {
+   "key": "refuge",
+   "variants": [
+    {
+     "surface": "refuge",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w5321occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w5321",
+     "occs": [
+      "w5321"
+     ],
+     "line": 28,
+     "text": "refuge",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5321occ2",
+     "occs": [
+      "w5321occ2"
+     ],
+     "line": 186,
+     "text": "refuge",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5321occ3",
+     "occs": [
+      "w5321occ3"
+     ],
+     "line": 235,
+     "text": "refuge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5321occ4",
+     "occs": [
+      "w5321occ4"
+     ],
+     "line": 268,
+     "text": "refuge",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5321occ5",
+     "occs": [
+      "w5321occ5"
+     ],
+     "line": 284,
+     "text": "refuge",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     235,
+     235
+    ],
+    [
+     268,
+     268
+    ],
+    [
+     284,
+     284
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "refuge",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    186,
+    235,
+    268,
+    284
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 235,
+     "words": "Outside, Nibiru's shadow continued its grinding punishment",
+     "ref": "sage_saga/the_wandering#w3475occ3",
+     "place": "refuge",
+     "verdict": "no"
+    },
+    {
+     "line": 235,
+     "words": "inside their refuge",
+     "ref": "sage_saga/the_wandering#w2660occ3",
+     "place": "refuge",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 28,
+     "kind": "place",
+     "words": "such a refuge in the middle of Nibiru's endless winter",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 186,
+     "kind": "place",
+     "words": "inside their impossible refuge",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 235,
+     "kind": "place",
+     "words": "inside their refuge",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 268,
+     "kind": "place",
+     "words": "maintain the refuge",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 284,
+     "kind": "place",
+     "words": "The cave had been their refuge",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 978,
+    "generated_tokens": 98,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | yes\n28 | place | such a refuge in the middle of Nibiru's endless winter\n186 | place | inside their impossible refuge\n235 | place | inside their refuge\n268 | place | maintain the refuge\n284 | place | The cave had been their refuge"
+  },
+  {
+   "key": "sol-3 surface",
+   "variants": [
+    {
+     "surface": "Sol-3 Surface",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Sol-3 Surface",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "torrhen's ice cave",
+   "variants": [
+    {
+     "surface": "Torrhen's Ice Cave",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w5046",
+     "occs": [
+      "w5046",
+      "p117",
+      "w1030",
+      "w4922"
+     ],
+     "line": 16,
+     "text": "Torrhen's ice cave",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Torrhen's Ice Cave",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 788,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Torrhen's ice cave"
+  },
+  {
+   "key": "ice",
+   "variants": [
+    {
+     "surface": "Ice",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/the_wandering#w5820"
+    },
+    {
+     "surface": "ice",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w1030occ2"
+    },
+    {
+     "surface": "the ice",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w20occ60"
+    },
+    {
+     "surface": "The ice",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w10occ18"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w1030",
+     "occs": [
+      "w1030"
+     ],
+     "line": 16,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ2",
+     "occs": [
+      "w1030occ2"
+     ],
+     "line": 20,
+     "text": "ice",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ3",
+     "occs": [
+      "w1030occ3"
+     ],
+     "line": 30,
+     "text": "ice",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ4",
+     "occs": [
+      "w1030occ4"
+     ],
+     "line": 30,
+     "text": "ice",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ5",
+     "occs": [
+      "w1030occ5"
+     ],
+     "line": 30,
+     "text": "ice",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ6",
+     "occs": [
+      "w1030occ6"
+     ],
+     "line": 34,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ7",
+     "occs": [
+      "w1030occ7"
+     ],
+     "line": 36,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5820",
+     "occs": [
+      "w5820"
+     ],
+     "line": 56,
+     "text": "Ice",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ8",
+     "occs": [
+      "w1030occ8"
+     ],
+     "line": 60,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ9",
+     "occs": [
+      "w1030occ9"
+     ],
+     "line": 62,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ10",
+     "occs": [
+      "w1030occ10"
+     ],
+     "line": 66,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ11",
+     "occs": [
+      "w1030occ11"
+     ],
+     "line": 89,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5820occ2",
+     "occs": [
+      "w5820occ2"
+     ],
+     "line": 97,
+     "text": "Ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ12",
+     "occs": [
+      "w1030occ12"
+     ],
+     "line": 109,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ13",
+     "occs": [
+      "w1030occ13"
+     ],
+     "line": 111,
+     "text": "ice",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ14",
+     "occs": [
+      "w1030occ14"
+     ],
+     "line": 119,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5820occ3",
+     "occs": [
+      "w5820occ3"
+     ],
+     "line": 119,
+     "text": "Ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ15",
+     "occs": [
+      "w1030occ15"
+     ],
+     "line": 123,
+     "text": "ice",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ16",
+     "occs": [
+      "w1030occ16"
+     ],
+     "line": 125,
+     "text": "ice",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ17",
+     "occs": [
+      "w1030occ17"
+     ],
+     "line": 129,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ18",
+     "occs": [
+      "w1030occ18"
+     ],
+     "line": 133,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ19",
+     "occs": [
+      "w1030occ19"
+     ],
+     "line": 135,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5820occ4",
+     "occs": [
+      "w5820occ4"
+     ],
+     "line": 139,
+     "text": "Ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ20",
+     "occs": [
+      "w1030occ20"
+     ],
+     "line": 145,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ21",
+     "occs": [
+      "w1030occ21"
+     ],
+     "line": 168,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ22",
+     "occs": [
+      "w1030occ22"
+     ],
+     "line": 172,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ23",
+     "occs": [
+      "w1030occ23"
+     ],
+     "line": 180,
+     "text": "ice",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ24",
+     "occs": [
+      "w1030occ24"
+     ],
+     "line": 211,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ25",
+     "occs": [
+      "w1030occ25"
+     ],
+     "line": 219,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ26",
+     "occs": [
+      "w1030occ26"
+     ],
+     "line": 227,
+     "text": "ice",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ27",
+     "occs": [
+      "w1030occ27"
+     ],
+     "line": 256,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ28",
+     "occs": [
+      "w1030occ28"
+     ],
+     "line": 305,
+     "text": "ice",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ29",
+     "occs": [
+      "w1030occ29"
+     ],
+     "line": 309,
+     "text": "ice",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ30",
+     "occs": [
+      "w1030occ30"
+     ],
+     "line": 313,
+     "text": "ice",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     16
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     34,
+     38
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     82,
+     89
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     119,
+     119
+    ],
+    [
+     123,
+     123
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     131,
+     135
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     145,
+     145
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     172,
+     172
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     211,
+     211
+    ],
+    [
+     219,
+     219
+    ],
+    [
+     227,
+     227
+    ],
+    [
+     256,
+     256
+    ],
+    [
+     305,
+     305
+    ],
+    [
+     309,
+     309
+    ],
+    [
+     313,
+     313
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "blizzard",
+   "variants": [
+    {
+     "surface": "blizzard",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w5737"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w5737",
+     "occs": [
+      "w5737"
+     ],
+     "line": 20,
+     "text": "blizzard",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5737occ2",
+     "occs": [
+      "w5737occ2"
+     ],
+     "line": 48,
+     "text": "blizzard",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     48,
+     48
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "blizzard",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "wind and ice",
+     "ref": "sage_saga/the_wandering#w579",
+     "place": "blizzard",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "storm",
+     "ref": "sage_saga/the_wandering#w4716",
+     "place": "blizzard",
+     "verdict": "yes"
+    },
+    {
+     "line": 48,
+     "words": "relative calm",
+     "ref": "sage_saga/the_wandering#w323",
+     "place": "blizzard",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "frozen wasteland",
+     "ref": "sage_saga/the_wandering#w1921",
+     "place": "blizzard",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "wind and ice",
+     "occ": [
+      "w579",
+      "w24occ2",
+      "w1030occ2"
+     ],
+     "ref": "sage_saga/the_wandering#w579",
+     "in_pass2": true
+    },
+    {
+     "line": 20,
+     "kind": "alias",
+     "words": "storm",
+     "occ": [
+      "w4716"
+     ],
+     "ref": "sage_saga/the_wandering#w4716",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "relative calm",
+     "occ": [
+      "w323",
+      "w3914"
+     ],
+     "ref": "sage_saga/the_wandering#w323",
+     "in_pass2": true
+    },
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "frozen wasteland",
+     "occ": [
+      "w1921",
+      "w5721"
+     ],
+     "ref": "sage_saga/the_wandering#w1921",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 768,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\n20 | surroundings | wind and ice\n20 | alias | storm\n48 | surroundings | relative calm\n48 | surroundings | frozen wasteland"
+  },
+  {
+   "key": "cave",
+   "variants": [
+    {
+     "surface": "cave",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w4922occ14"
+    },
+    {
+     "surface": "the cave",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w20occ85"
+    },
+    {
+     "surface": "The cave",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w10occ15"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w4922",
+     "occs": [
+      "w4922"
+     ],
+     "line": 16,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ2",
+     "occs": [
+      "w4922occ2"
+     ],
+     "line": 26,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ3",
+     "occs": [
+      "w4922occ3"
+     ],
+     "line": 34,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ4",
+     "occs": [
+      "w4922occ4"
+     ],
+     "line": 42,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ5",
+     "occs": [
+      "w4922occ5"
+     ],
+     "line": 60,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ6",
+     "occs": [
+      "w4922occ6"
+     ],
+     "line": 66,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ7",
+     "occs": [
+      "w4922occ7"
+     ],
+     "line": 70,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ8",
+     "occs": [
+      "w4922occ8"
+     ],
+     "line": 105,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ9",
+     "occs": [
+      "w4922occ9"
+     ],
+     "line": 109,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ10",
+     "occs": [
+      "w4922occ10"
+     ],
+     "line": 111,
+     "text": "cave",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ11",
+     "occs": [
+      "w4922occ11"
+     ],
+     "line": 137,
+     "text": "cave",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ12",
+     "occs": [
+      "w4922occ12"
+     ],
+     "line": 145,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ13",
+     "occs": [
+      "w4922occ13"
+     ],
+     "line": 168,
+     "text": "cave",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ14",
+     "occs": [
+      "w4922occ14"
+     ],
+     "line": 180,
+     "text": "cave",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ15",
+     "occs": [
+      "w4922occ15"
+     ],
+     "line": 184,
+     "text": "cave",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ16",
+     "occs": [
+      "w4922occ16"
+     ],
+     "line": 227,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ17",
+     "occs": [
+      "w4922occ17"
+     ],
+     "line": 254,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ18",
+     "occs": [
+      "w4922occ18"
+     ],
+     "line": 266,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ19",
+     "occs": [
+      "w4922occ19"
+     ],
+     "line": 284,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ20",
+     "occs": [
+      "w4922occ20"
+     ],
+     "line": 317,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ21",
+     "occs": [
+      "w4922occ21"
+     ],
+     "line": 325,
+     "text": "cave",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     16
+    ],
+    [
+     24,
+     28
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     105,
+     105
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     137,
+     137
+    ],
+    [
+     145,
+     145
+    ],
+    [
+     168,
+     168
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     184,
+     184
+    ],
+    [
+     227,
+     227
+    ],
+    [
+     254,
+     254
+    ],
+    [
+     266,
+     266
+    ],
+    [
+     284,
+     284
+    ],
+    [
+     317,
+     317
+    ],
+    [
+     325,
+     325
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cave",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "the cave",
+     "status": "described",
+     "facts": 8
+    },
+    {
+     "surface": "The cave",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    24,
+    26,
+    28,
+    34,
+    42,
+    60,
+    66,
+    70,
+    105,
+    109,
+    111,
+    137,
+    145,
+    168,
+    180,
+    184,
+    186,
+    227,
+    254,
+    266,
+    284,
+    317,
+    325
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 180,
+     "words": "ice formations danced",
+     "ref": "sage_saga/the_wandering#w1030occ23",
+     "place": "cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 180,
+     "words": "cave wall",
+     "ref": "sage_saga/the_wandering#w4922occ14",
+     "place": "cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 184,
+     "words": "cave",
+     "ref": "sage_saga/the_wandering#w4922occ15",
+     "place": "cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 186,
+     "words": "frozen world",
+     "ref": "sage_saga/the_wandering#w1921occ2",
+     "place": "cave",
+     "verdict": "no"
+    },
+    {
+     "line": 137,
+     "words": "New formations bloomed across the cave walls",
+     "ref": "sage_saga/the_wandering#w5887",
+     "place": "the cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 137,
+     "words": "Fractal geometries",
+     "ref": "sage_saga/the_wandering#w5888",
+     "place": "the cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 137,
+     "words": "Structures",
+     "ref": "sage_saga/the_wandering#w5889",
+     "place": "the cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 168,
+     "words": "crystalline identity",
+     "ref": "sage_saga/the_wandering#w36occ6",
+     "place": "the cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 168,
+     "words": "existed between architecture and organism",
+     "ref": "sage_saga/the_wandering#w18occ8",
+     "place": "the cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 168,
+     "words": "architecture",
+     "ref": "sage_saga/the_wandering#w1186occ2",
+     "place": "the cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 168,
+     "words": "provide illumination",
+     "ref": "sage_saga/the_wandering#w727occ2",
+     "place": "the cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 168,
+     "words": "harmonic resonance",
+     "ref": "sage_saga/the_wandering#w112occ2",
+     "place": "the cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "cave walls",
+     "ref": "sage_saga/the_wandering#w4922occ9",
+     "place": "The cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "ice",
+     "ref": "sage_saga/the_wandering#w1030occ12",
+     "place": "The cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "air",
+     "ref": "sage_saga/the_wandering#w1245occ2",
+     "place": "The cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 111,
+     "words": "stone",
+     "ref": "sage_saga/the_wandering#w340occ2",
+     "place": "The cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 111,
+     "words": "mountain",
+     "ref": "sage_saga/the_wandering#w717",
+     "place": "The cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 111,
+     "words": "air",
+     "ref": "sage_saga/the_wandering#w1245occ3",
+     "place": "The cave",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "function",
+     "words": "Arrival at Torrhen's ice cave, demonstration of water-listening, and Zephyr's decision on the fourth day to ask to be taught.",
+     "occ": [
+      "w5793",
+      "w220",
+      "w5046",
+      "p117",
+      "w1030",
+      "w4922",
+      "p26",
+      "w1627",
+      "w38occ2",
+      "w571",
+      "p189occ3",
+      "w4210",
+      "p26occ2",
+      "w24",
+      "w5480",
+      "p117occ2",
+      "w844",
+      "w605",
+      "w20occ2",
+      "w5794",
+      "w792",
+      "w71",
+      "w2555",
+      "w71occ2",
+      "w368",
+      "w146",
+      "p7"
+     ],
+     "ref": "sage_saga/the_wandering#w5793",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "appearance",
+     "words": "The cave Torrhen led him to was impossible.",
+     "occ": [
+      "w10occ3",
+      "w4922occ2",
+      "w5046occ3",
+      "w529",
+      "w3149occ2",
+      "w71occ6",
+      "w69occ5",
+      "w802",
+      "p7occ10"
+     ],
+     "ref": "sage_saga/the_wandering#w10occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "Another long silence. Outside the cave, wind howled through the peaks with the voice of a world in dying. Inside, two beings who should have been enemies by every law of history and biology contemplated the mathematics of impossible friendship.",
+     "occ": [
+      "w2689",
+      "w2024occ2",
+      "w665",
+      "p7occ51",
+      "w3475",
+      "w20occ48",
+      "w4922occ7",
+      "p26occ31",
+      "w579occ2",
+      "w5832",
+      "w35occ7",
+      "w20occ49",
+      "w2577",
+      "w88occ10",
+      "w20occ50",
+      "w1472occ2",
+      "w38occ12",
+      "w27occ9",
+      "w510occ2",
+      "w19occ21",
+      "w1620occ2",
+      "p7occ52",
+      "w5833",
+      "p26occ32",
+      "w212",
+      "w325",
+      "w81occ4",
+      "w818occ2",
+      "w243occ2",
+      "w244occ4",
+      "w3804",
+      "w618occ2",
+      "w1116occ3",
+      "w3020",
+      "w38occ13",
+      "w1603",
+      "w24occ9",
+      "w1194",
+      "w5834",
+      "w20occ51",
+      "w2474occ3",
+      "w38occ14",
+      "w802occ7",
+      "w4377",
+      "p7occ53"
+     ],
+     "ref": "sage_saga/the_wandering#w2689",
+     "in_pass2": false
+    },
+    {
+     "line": 109,
+     "kind": "appearance",
+     "words": "The ice in the cave walls had its own voice—not words, but patterns of crystalline resonance that spoke of formation pressures, molecular tensions, the quantum dance of water molecules locked in temporary solid state. The air had currents that moved according to temperature differentials and pressure gradients, but also according to subtler forces that his mathematical mind had never thought to measure.",
+     "occ": [
+      "w10occ13",
+      "w1030occ12",
+      "w19occ27",
+      "w20occ56",
+      "w4922occ9",
+      "w1114occ3",
+      "w98occ10",
+      "w265occ4",
+      "w928occ3",
+      "w1472occ3",
+      "p9occ4",
+      "w51occ15",
+      "w1130occ3",
+      "p26occ48",
+      "w55occ8",
+      "w97occ8",
+      "w38occ18",
+      "w36occ2",
+      "w496occ2",
+      "w60occ25",
+      "w2216occ2",
+      "w38occ19",
+      "w152",
+      "w5858",
+      "p26occ49",
+      "w5154",
+      "w3954",
+      "p26occ50",
+      "w20occ57",
+      "w150occ2",
+      "w4836",
+      "w38occ20",
+      "w571occ11",
+      "w5859",
+      "w4568",
+      "w19occ28",
+      "w2437",
+      "w4777occ2",
+      "w4632occ2",
+      "p7occ71",
+      "w10occ14",
+      "w1245occ2",
+      "w98occ11",
+      "w93",
+      "w60occ26",
+      "w457occ2",
+      "w927occ3",
+      "w71occ42",
+      "w2912",
+      "w5860",
+      "w24occ14",
+      "w527",
+      "w1295",
+      "p26occ51",
+      "w55occ9",
+      "w826occ2",
+      "w927occ4",
+      "w71occ43",
+      "w5861",
+      "w476occ2",
+      "w60occ27",
+      "w136occ18",
+      "w590occ8",
+      "w1750occ9",
+      "w98occ12",
+      "w1129occ2",
+      "w23occ2",
+      "w71occ44",
+      "w2042occ2",
+      "p7occ72"
+     ],
+     "ref": "sage_saga/the_wandering#w10occ13",
+     "in_pass2": true
+    },
+    {
+     "line": 137,
+     "kind": "appearance",
+     "words": "New formations bloomed across the cave walls. Fractal geometries that followed mathematical principles yet curved in ways that seemed organic rather than calculated. Structures that served functional purposes—improved thermal retention, enhanced acoustic resonance, greater structural stability—but achieved those purposes through beauty rather than mere efficiency.",
+     "occ": [
+      "w5887",
+      "w1389occ3",
+      "w2967",
+      "w84occ3",
+      "w20occ85",
+      "w4922occ11",
+      "w1114occ7",
+      "p7occ100",
+      "w5888",
+      "w989",
+      "w60occ43",
+      "w801occ3",
+      "w590occ11",
+      "w3863occ3",
+      "w557occ2",
+      "w990occ2",
+      "w19occ35",
+      "w1196",
+      "w60occ44",
+      "w780occ3",
+      "w1036",
+      "w252occ4",
+      "w253occ8",
+      "w748occ2",
+      "p7occ101",
+      "w5889",
+      "w60occ45",
+      "w881",
+      "w3179",
+      "w1193occ3",
+      "p9occ9",
+      "w4022",
+      "w229occ5",
+      "w5805occ2",
+      "p26occ76",
+      "w3189",
+      "w2657occ3",
+      "w496occ3",
+      "p26occ77",
+      "w2201",
+      "w2653occ2",
+      "w2646",
+      "p9occ10",
+      "w55occ16",
+      "w2754",
+      "w407occ3",
+      "w1193occ4",
+      "w35occ9",
+      "w2571",
+      "w252occ5",
+      "w253occ9",
+      "w813",
+      "w3121",
+      "p7occ102"
+     ],
+     "ref": "sage_saga/the_wandering#w5887",
+     "in_pass2": true
+    },
+    {
+     "line": 145,
+     "kind": "surroundings",
+     "words": "Torrhen's laughter filled the cave with harmonics that made the new ice formations ring like bells. \"Freedom is not feeling, young mathematician. Freedom is becoming. And you, my strange friend, are becoming something the world has never seen.",
+     "occ": [
+      "w5046occ20",
+      "p117occ22",
+      "w5897",
+      "w2924",
+      "w20occ90",
+      "w4922occ12",
+      "w88occ17",
+      "w998occ2",
+      "w60occ47",
+      "w393occ5",
+      "w20occ91",
+      "w523occ3",
+      "w1030occ20",
+      "w1389occ5",
+      "w5898",
+      "w32occ10",
+      "w5899",
+      "p7occ106",
+      "p102occ33",
+      "w5476occ3",
+      "w237occ6",
+      "w51occ19",
+      "w1790",
+      "p106occ22",
+      "w321",
+      "w5900",
+      "p123occ76",
+      "w5476occ4",
+      "w237occ7",
+      "w1204",
+      "p123occ77",
+      "w658occ6",
+      "w1279occ6",
+      "p106occ23",
+      "w1074",
+      "w1546",
+      "w5901",
+      "p106occ24",
+      "w119",
+      "w1204occ2",
+      "w128occ7",
+      "w20occ92",
+      "w510occ5",
+      "w126occ3",
+      "w1129occ4",
+      "w1376",
+      "p123occ78"
+     ],
+     "ref": "sage_saga/the_wandering#w5046occ20",
+     "in_pass2": false
+    },
+    {
+     "line": 168,
+     "kind": "appearance",
+     "words": "Together, they reshaped the cave into something that existed between architecture and organism, a living space that responded to their needs while maintaining its own crystalline identity. The ice learned to regulate temperature without melting, to provide illumination without external energy sources, to create acoustic properties that allowed them to communicate across vast distances through harmonic resonance.",
+     "occ": [
+      "w2730",
+      "p26occ90",
+      "w139occ4",
+      "w3653",
+      "w20occ96",
+      "w4922occ13",
+      "w65occ4",
+      "w128occ8",
+      "w60occ51",
+      "w18occ8",
+      "w22occ3",
+      "w1186occ2",
+      "w24occ28",
+      "w5908",
+      "p26occ91",
+      "w27occ15",
+      "w470",
+      "w190occ4",
+      "w60occ52",
+      "w347occ2",
+      "w71occ60",
+      "w48occ4",
+      "w3962",
+      "w312occ4",
+      "w264occ2",
+      "w265occ8",
+      "w928occ6",
+      "w36occ6",
+      "w986occ2",
+      "p7occ114",
+      "w10occ22",
+      "w1030occ21",
+      "w2134occ3",
+      "w71occ61",
+      "w5332",
+      "w2912occ3",
+      "w356occ2",
+      "w5885occ2",
+      "p26occ92",
+      "w71occ62",
+      "w727occ2",
+      "w5909",
+      "w356occ3",
+      "w2117occ2",
+      "w375occ3",
+      "w2077",
+      "p26occ93",
+      "w71occ63",
+      "w708occ3",
+      "w2657occ4",
+      "w2658",
+      "w60occ53",
+      "w280occ2",
+      "w147occ5",
+      "w71occ64",
+      "w2817",
+      "w84occ4",
+      "w2181occ3",
+      "w1965",
+      "w35occ11",
+      "w112occ2",
+      "w496occ4",
+      "p7occ115"
+     ],
+     "ref": "sage_saga/the_wandering#w2730",
+     "in_pass2": true
+    },
+    {
+     "line": 227,
+     "kind": "appearance",
+     "words": "That night, as they sat in their impossible cave surrounded by ice formations that sparkled with inner light, Zephyr felt the full weight of what they had discovered settling around him like revelation.",
+     "occ": [
+      "w721occ2",
+      "w1683",
+      "p26occ130",
+      "w52occ10",
+      "w139occ7",
+      "w1741",
+      "w19occ52",
+      "w48occ9",
+      "w802occ10",
+      "w4922occ16",
+      "w1242",
+      "w618occ6",
+      "w1030occ26",
+      "w1389occ10",
+      "w60occ80",
+      "w2424",
+      "w88occ25",
+      "w5954",
+      "w1136",
+      "p26occ131",
+      "w5480occ42",
+      "w1077occ6",
+      "w20occ141",
+      "w1819",
+      "w343",
+      "w38occ56",
+      "w205occ10",
+      "w139occ8",
+      "w98occ22",
+      "w648occ2",
+      "w158",
+      "w267occ2",
+      "w3149occ5",
+      "w32occ15",
+      "w1250",
+      "p7occ147"
+     ],
+     "ref": "sage_saga/the_wandering#w721occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 266,
+     "kind": "surroundings",
+     "words": "They stood together in the cave entrance, watching the storm-light play across the frozen wasteland that had been their world for so long. Two beings who had learned to find beauty in impossibility, to create warmth in endless winter, to build friendship across species-barriers that had existed since the dawn of consciousness.",
+     "occ": [
+      "w257occ8",
+      "w464",
+      "w1230occ4",
+      "w19occ56",
+      "w20occ155",
+      "w4922occ18",
+      "w3573occ2",
+      "p26occ147",
+      "w1453occ2",
+      "w20occ156",
+      "w4716occ5",
+      "p189occ39",
+      "w1136occ3",
+      "w5973",
+      "w84occ7",
+      "w20occ157",
+      "w1921occ3",
+      "w5721occ2",
+      "w60occ86",
+      "w98occ24",
+      "w244occ11",
+      "w48occ12",
+      "w510occ7",
+      "w324occ13",
+      "w559",
+      "w2024occ7",
+      "p7occ165",
+      "w215",
+      "w325occ3",
+      "w81occ7",
+      "w98occ25",
+      "w2134occ7",
+      "w71occ82",
+      "w981occ3",
+      "w2571occ5",
+      "w19occ57",
+      "w2963",
+      "p26occ148",
+      "w71occ83",
+      "w708occ5",
+      "w1744",
+      "w19occ58",
+      "w5681occ5",
+      "w5333occ7",
+      "p26occ149",
+      "w71occ84",
+      "w706",
+      "w4377occ3",
+      "w84occ8",
+      "w1944",
+      "p189occ40",
+      "w3608",
+      "w60occ87",
+      "w98occ26",
+      "w18occ13",
+      "w140",
+      "w20occ158",
+      "w1674",
+      "w38occ63",
+      "w30occ30",
+      "p7occ166"
+     ],
+     "ref": "sage_saga/the_wandering#w257occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 284,
+     "kind": "function",
+     "words": "The cave had been their refuge. The friendship had been their transformation. The magic had been their discovery.",
+     "occ": [
+      "w10occ36",
+      "w4922occ19",
+      "w98occ31",
+      "w244occ12",
+      "w48occ14",
+      "w5321occ5",
+      "p7occ177",
+      "w10occ37",
+      "w4377occ4",
+      "w98occ32",
+      "w244occ13",
+      "w48occ15",
+      "w335occ4",
+      "p7occ178",
+      "w10occ38",
+      "w288occ13",
+      "w98occ33",
+      "w244occ14",
+      "w48occ16",
+      "w1600",
+      "p7occ179"
+     ],
+     "ref": "sage_saga/the_wandering#w10occ36",
+     "in_pass2": false
+    },
+    {
+     "line": 325,
+     "kind": "surroundings",
+     "words": "Outside the cave, wind howled across the frozen wasteland with the voice of a world in transition. Inside, two beings who had chosen freedom over honor, survival over glory, synthesis over separation, were laying the groundwork for a revolution in consciousness that would someday reshape the very nature of existence itself.",
+     "occ": [
+      "w3475occ4",
+      "w20occ189",
+      "w4922occ21",
+      "p26occ166",
+      "w579occ3",
+      "w5832occ2",
+      "w84occ9",
+      "w20occ190",
+      "w1921occ5",
+      "w5721occ3",
+      "w88occ39",
+      "w20occ191",
+      "w1472occ8",
+      "w38occ78",
+      "w27occ21",
+      "w510occ9",
+      "w19occ63",
+      "w1063occ2",
+      "p7occ193",
+      "w5833occ2",
+      "p26occ167",
+      "w212occ5",
+      "w325occ4",
+      "w81occ10",
+      "w98occ34",
+      "w918occ2",
+      "w3413occ3",
+      "w490occ2",
+      "w5397occ3",
+      "p26occ168",
+      "w814occ8",
+      "w490occ3",
+      "w6007",
+      "p26occ169",
+      "w5749occ8",
+      "w490occ4",
+      "w6008",
+      "p26occ170",
+      "w365occ19",
+      "w6009",
+      "w20occ192",
+      "w6010",
+      "w324occ20",
+      "w27occ22",
+      "w6011",
+      "w19occ64",
+      "w30occ39",
+      "w60occ100",
+      "w704occ9",
+      "w1679occ2",
+      "w2954occ3",
+      "w20occ193",
+      "w1593occ2",
+      "w922",
+      "w38occ79",
+      "w377occ8",
+      "w271occ13",
+      "p7occ194"
+     ],
+     "ref": "sage_saga/the_wandering#w3475occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 34,
+     "kind": "place",
+     "words": "... but as demonstration. The Giant placed his massive hands against the cave wall and... listened. Not with his ears, but with something deeper. His consciousness expanded outward, touching the ice, the stone beneath, the water that existed in quantum potential within the crystalline matrix.",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 42,
+     "kind": "place",
+     "words": "For three days, Zephyr survived in that impossible cave while his consciousness struggled to process what he had witnessed. His mathematical mind kept trying to reduce Torrhen's abilities to comprehensible algorithms, to find the hidden equations that must govern such reality-manipulation. But every attempt failed. The Giant's power operated on principles that existed outside logical framework entirely.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 60,
+     "kind": "surroundings",
+     "words": "...s quiet for a long time, his massive form settled cross-legged on the cave floor in a meditation posture that somehow made the space feel larger rather than more crowded. When he finally spoke, his voice carried harmonics of sadness that seemed to resonate with the ice itself.",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 66,
+     "kind": "surroundings",
+     "words": "...isdom with those who think in fire-patterns.\" Torrhen gestured to the cave walls, where patterns of ice formed and reformed in response to his emotional state. \"Made this place for myself. For surviving. Not for teaching.",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 105,
+     "kind": "place",
+     "words": "Days passed in this practice. Zephyr sitting cross-legged on the cave floor, his consciousness gradually learning to loosen its grip on absolute logical control. It was terrifying. Without constant calculation, how could he maintain optimal energy expenditure? How could he monitor thermal regulation? How could he predict and prepare for survival contingencies?",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 111,
+     "kind": "appearance",
+     "words": "...iant minds were intelligent, but aware in some fundamental sense. The cave, the mountain, the ice and stone and air—all of it somehow alive, somehow listening, somehow waiting for someone to acknowledge its presence.",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 180,
+     "kind": "surroundings",
+     "words": "...ening conversations, his massive form settled comfortably against the cave wall while ice formations danced in response to his emotional state. \"The water remembers everything,\" Torrhen explained during one of their evening conversations, his massive form settled comfortably against the cave wall while ice formations danced in response to his emotional state. \"Every droplet that ever fell as rain, every molecule that ever flowed in river or ocean, every crystal that ever formed in winter storm. All of it connected through quantum memory, through the deep patterns that link all existence.",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 184,
+     "kind": "appearance",
+     "words": "... they said together, the word carrying harmonics that made the entire cave resonate with sympathetic vibration.",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 186,
+     "kind": "surroundings",
+     "words": "... they said together, the word carrying harmonics that made the entire cave resonate with sympathetic vibration. \"Magic,\" they said together, the word carrying harmonics that made the entire cave resonate with sympathetic vibration.",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 254,
+     "kind": "surroundings",
+     "words": "...cross Nibiru's dark bulk, Zephyr woke to find Torrhen standing at the cave entrance, his massive form silhouetted against the storm-light like a statue carved from living stone.",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 317,
+     "kind": "surroundings",
+     "words": "... we faced,\" Zephyr realized as dawn light began filtering through the cave entrance. \"Between rigid categorization and flexible synthesis. Between the safety of known limitations and the risk of unprecedented growth.",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 31.3,
+    "truncated": false,
+    "prompt_tokens": 3029,
+    "generated_tokens": 1464,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\no15 | place\no16 | place\no17 | place\no18 | place\no19 | place\no20 | place\no21 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | yes\nf11 | yes\nf12 | yes\nf13 | yes\nf14 | yes\nf15 | yes\nf16 | yes\nf17 | yes\nf18 | yes\n16 | function | Arrival at Torrhen's ice cave, demonstration of water-listening, and Zephyr's decision on the fourth day to ask to be taught.\n26 | appearance | The cave Torrhen led him to was impossible.\n34 | place | ... but as demonstration. The Giant placed his massive hands against the cave wall and... listened. Not with his ears, but with something deeper. His consciousness expanded outward, touching the ice, the stone beneath, the water that existed in quantum potential within the crystalline matrix.\n42 | place | For three days, Zephyr survived in that impossible cave while his consciousness struggled to process what he had witnessed. His mathematical mind kept trying to reduce Torrhen's abilities to comprehensible algorithms, to find the hidden equations that must govern such reality-manipulation. But every attempt failed. The Giant's power operated on principles that existed outside logical framework entirely.\n60 | surroundings | ...s quiet for a long time, his massive form settled cross-legged on the cave floor in a meditation posture that somehow made the space feel larger rather than more crowded. When he finally spoke, his voice carried harmonics of sadness that seemed to resonate with the ice itself.\n66 | surroundings | ...isdom with those who think in fire-patterns.\" Torrhen gestured to the cave walls, where patterns of ice formed and reformed in response to his emotional state. \"Made this place for myself. For surviving. Not for teaching.\"\n70 | surroundings | Another long silence. Outside the cave, wind howled through the peaks with the voice of a world in dying. Inside, two beings who should have been enemies by every law of history and biology contemplated the mathematics of impossible friendship.\n105 | place | Days passed in this practice. Zephyr sitting cross-legged on the cave floor, his consciousness gradually learning to loosen its grip on absolute logical control. It was terrifying. Without constant calculation, how could he maintain optimal energy expenditure? How could he monitor thermal regulation? How could he predict and prepare for survival contingencies?\n109 | appearance | The ice in the cave walls had its own voice—not words, but patterns of crystalline resonance that spoke of formation pressures, molecular tensions, the quantum dance of water molecules locked in temporary solid state. The air had currents that moved according to temperature differentials and pressure gradients, but also according to subtler forces that his mathematical mind had never thought to measure.\n111 | appearance | ...iant minds were intelligent, but aware in some fundamental sense. The cave, the mountain, the ice and stone and air—all of it somehow alive, somehow listening, somehow waiting for someone to acknowledge its presence.\n137 | appearance | New formations bloomed across the cave walls. Fractal geometries that followed mathematical principles yet curved in ways that seemed organic rather than calculated. Structures that served functional purposes—improved thermal retention, enhanced acoustic resonance, greater structural stability—but achieved those purposes through beauty rather than mere efficiency.\n145 | surroundings | Torrhen's laughter filled the cave with harmonics that made the new ice formations ring like bells. \"Freedom is not feeling, young mathematician. Freedom is becoming. And you, my strange friend, are becoming something the world has never seen.\"\n168 | appearance | Together, they reshaped the cave into something that existed between architecture and organism, a living space that responded to their needs while maintaining its own crystalline identity. The ice learned to regulate temperature without melting, to provide illumination without external energy sources, to create acoustic properties that allowed them to communicate across vast distances through harmonic resonance.\n180 | surroundings | ...ening conversations, his massive form settled comfortably against the cave wall while ice formations danced in response to his emotional state. \"The water remembers everything,\" Torrhen explained during one of their evening conversations, his massive form settled comfortably against the cave wall while ice formations danced in response to his emotional state. \"Every droplet that ever fell as rain, every molecule that ever flowed in river or ocean, every crystal that ever formed in winter storm. All of it connected through quantum memory, through the deep patterns that link all existence.\"\n184 | appearance | ... they said together, the word carrying harmonics that made the entire cave resonate with sympathetic vibration.\n186 | surroundings | ... they said together, the word carrying harmonics that made the entire cave resonate with sympathetic vibration. \"Magic,\" they said together, the word carrying harmonics that made the entire cave resonate with sympathetic vibration.\n227 | appearance | That night, as they sat in their impossible cave surrounded by ice formations that sparkled with inner light, Zephyr felt the full weight of what they had discovered settling around him like revelation.\n254 | surroundings | ...cross Nibiru's dark bulk, Zephyr woke to find Torrhen standing at the cave entrance, his massive form silhouetted against the storm-light like a statue carved from living stone.\n266 | surroundings | They stood together in the cave entrance, watching the storm-light play across the frozen wasteland that had been their world for so long. Two beings who had learned to find beauty in impossibility, to create warmth in endless winter, to build friendship across species-barriers that had existed since the dawn of consciousness.\n284 | function | The cave had been their refuge. The friendship had been their transformation. The magic had been their discovery.\n317 | surroundings | ... we faced,\" Zephyr realized as dawn light began filtering through the cave entrance. \"Between rigid categorization and flexible synthesis. Between the safety of known limitations and the risk of unprecedented growth.\"\n325 | surroundings | Outside the cave, wind howled across the frozen wasteland with the voice of a world in transition. Inside, two beings who had chosen freedom over honor, survival over glory, synthesis over separation, were laying the groundwork for a revolution in consciousness that would someday reshape the very nature of existence itself."
+  },
+  {
+   "key": "water",
+   "variants": [
+    {
+     "surface": "water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w571occ2"
+    },
+    {
+     "surface": "the water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w20occ70"
+    },
+    {
+     "surface": "Water",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w208"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w571",
+     "occs": [
+      "w571"
+     ],
+     "line": 16,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ2",
+     "occs": [
+      "w571occ2"
+     ],
+     "line": 34,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ3",
+     "occs": [
+      "w571occ3"
+     ],
+     "line": 40,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w208",
+     "occs": [
+      "w208"
+     ],
+     "line": 56,
+     "text": "Water",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ4",
+     "occs": [
+      "w571occ4"
+     ],
+     "line": 56,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ5",
+     "occs": [
+      "w571occ5"
+     ],
+     "line": 56,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ6",
+     "occs": [
+      "w571occ6"
+     ],
+     "line": 62,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ7",
+     "occs": [
+      "w571occ7"
+     ],
+     "line": 66,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ8",
+     "occs": [
+      "w571occ8"
+     ],
+     "line": 72,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ9",
+     "occs": [
+      "w571occ9"
+     ],
+     "line": 97,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ10",
+     "occs": [
+      "w571occ10"
+     ],
+     "line": 103,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ11",
+     "occs": [
+      "w571occ11"
+     ],
+     "line": 109,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ12",
+     "occs": [
+      "w571occ12"
+     ],
+     "line": 119,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ13",
+     "occs": [
+      "w571occ13"
+     ],
+     "line": 125,
+     "text": "water",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ14",
+     "occs": [
+      "w571occ14"
+     ],
+     "line": 139,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ15",
+     "occs": [
+      "w571occ15"
+     ],
+     "line": 172,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ16",
+     "occs": [
+      "w571occ16"
+     ],
+     "line": 180,
+     "text": "water",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w571occ17",
+     "occs": [
+      "w571occ17"
+     ],
+     "line": 313,
+     "text": "water",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     16
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     103,
+     103
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     119,
+     119
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     172,
+     172
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     313,
+     313
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "wind",
+   "variants": [
+    {
+     "surface": "wind",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w579"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w579",
+     "occs": [
+      "w579"
+     ],
+     "line": 20,
+     "text": "wind",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w579occ2",
+     "occs": [
+      "w579occ2"
+     ],
+     "line": 70,
+     "text": "wind",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w579occ3",
+     "occs": [
+      "w579occ3"
+     ],
+     "line": 325,
+     "text": "wind",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     325,
+     325
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "snow",
+   "variants": [
+    {
+     "surface": "the snow",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w20occ71"
+    },
+    {
+     "surface": "snow",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w2130"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w2130",
+     "occs": [
+      "w2130"
+     ],
+     "line": 24,
+     "text": "snow",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w2130occ2",
+     "occs": [
+      "w2130occ2"
+     ],
+     "line": 125,
+     "text": "snow",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     125,
+     125
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w1245occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 28,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1245occ2",
+     "occs": [
+      "w1245occ2"
+     ],
+     "line": 109,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1245occ3",
+     "occs": [
+      "w1245occ3"
+     ],
+     "line": 111,
+     "text": "air",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1245occ4",
+     "occs": [
+      "w1245occ4"
+     ],
+     "line": 162,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1245occ5",
+     "occs": [
+      "w1245occ5"
+     ],
+     "line": 219,
+     "text": "air",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     162,
+     162
+    ],
+    [
+     219,
+     219
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nibiru",
+   "variants": [
+    {
+     "surface": "Nibiru",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/the_wandering#w4120"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w4120",
+     "occs": [
+      "w4120"
+     ],
+     "line": 28,
+     "text": "Nibiru",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4120occ2",
+     "occs": [
+      "w4120occ2"
+     ],
+     "line": 125,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4120occ3",
+     "occs": [
+      "w4120occ3"
+     ],
+     "line": 186,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4120occ4",
+     "occs": [
+      "w4120occ4"
+     ],
+     "line": 235,
+     "text": "Nibiru",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4120occ5",
+     "occs": [
+      "w4120occ5"
+     ],
+     "line": 248,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4120occ6",
+     "occs": [
+      "w4120occ6"
+     ],
+     "line": 254,
+     "text": "Nibiru",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4120occ7",
+     "occs": [
+      "w4120occ7"
+     ],
+     "line": 260,
+     "text": "Nibiru",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     235,
+     235
+    ],
+    [
+     241,
+     248
+    ],
+    [
+     254,
+     254
+    ],
+    [
+     260,
+     260
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Nibiru",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    30,
+    125,
+    186,
+    235,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    254,
+    260
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "endless winter",
+     "ref": "sage_saga/the_wandering#w5681",
+     "place": "Nibiru",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "walls were ice",
+     "ref": "sage_saga/the_wandering#w1114",
+     "place": "Nibiru",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "surfaces curved",
+     "ref": "sage_saga/the_wandering#w1380",
+     "place": "Nibiru",
+     "verdict": "no"
+    },
+    {
+     "line": 30,
+     "words": "architecture",
+     "ref": "sage_saga/the_wandering#w1186",
+     "place": "Nibiru",
+     "verdict": "no"
+    },
+    {
+     "line": 254,
+     "words": "aurora painted impossible colors",
+     "ref": "sage_saga/the_wandering#w5961",
+     "place": "Nibiru",
+     "verdict": "no"
+    },
+    {
+     "line": 254,
+     "words": "dark bulk",
+     "ref": "sage_saga/the_wandering#w1698occ2",
+     "place": "Nibiru",
+     "verdict": "no"
+    },
+    {
+     "line": 254,
+     "words": "storm-light",
+     "ref": "sage_saga/the_wandering#w4716occ4",
+     "place": "Nibiru",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "endless winter",
+     "occ": [
+      "w5681",
+      "w5333"
+     ],
+     "ref": "sage_saga/the_wandering#w5681",
+     "in_pass2": true
+    },
+    {
+     "line": 254,
+     "kind": "appearance",
+     "words": "impossible colors across Nibiru's dark bulk",
+     "occ": [
+      "w802occ12",
+      "w1382",
+      "w84occ5",
+      "w4120occ6",
+      "p117occ31",
+      "w1698occ2",
+      "w795"
+     ],
+     "ref": "sage_saga/the_wandering#w802occ12",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 125,
+     "kind": "figurative",
+     "words": "Nibiru's shadow changed everything",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 186,
+     "kind": "figurative",
+     "words": "Nibiru's shadow continued its relentless punishment",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 235,
+     "kind": "figurative",
+     "words": "Nibiru's shadow continued its grinding punishment",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 248,
+     "kind": "other",
+     "words": "Recognition of Nibiru's orbital instability",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 260,
+     "kind": "figurative",
+     "words": "Nibiru's position is... temporary",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.5,
+    "truncated": false,
+    "prompt_tokens": 1522,
+    "generated_tokens": 178,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\no5 | other\no6 | place\no7 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n28 | surroundings | endless winter\n125 | figurative | Nibiru's shadow changed everything\n186 | figurative | Nibiru's shadow continued its relentless punishment\n235 | figurative | Nibiru's shadow continued its grinding punishment\n248 | other | Recognition of Nibiru's orbital instability\n254 | appearance | impossible colors across Nibiru's dark bulk\n260 | figurative | Nibiru's position is... temporary"
+  },
+  {
+   "key": "winter",
+   "variants": [
+    {
+     "surface": "winter",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w5333"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w5333",
+     "occs": [
+      "w5333"
+     ],
+     "line": 28,
+     "text": "winter",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5333occ2",
+     "occs": [
+      "w5333occ2"
+     ],
+     "line": 62,
+     "text": "winter",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5333occ3",
+     "occs": [
+      "w5333occ3"
+     ],
+     "line": 62,
+     "text": "winter",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5333occ4",
+     "occs": [
+      "w5333occ4"
+     ],
+     "line": 66,
+     "text": "winter",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5333occ5",
+     "occs": [
+      "w5333occ5"
+     ],
+     "line": 129,
+     "text": "winter",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5333occ6",
+     "occs": [
+      "w5333occ6"
+     ],
+     "line": 180,
+     "text": "winter",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5333occ7",
+     "occs": [
+      "w5333occ7"
+     ],
+     "line": 266,
+     "text": "winter",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     266,
+     266
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "walls",
+   "variants": [
+    {
+     "surface": "walls",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w1114"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w1114",
+     "occs": [
+      "w1114"
+     ],
+     "line": 30,
+     "text": "walls",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1114occ2",
+     "occs": [
+      "w1114occ2"
+     ],
+     "line": 66,
+     "text": "walls",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1114occ3",
+     "occs": [
+      "w1114occ3"
+     ],
+     "line": 109,
+     "text": "walls",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1114occ4",
+     "occs": [
+      "w1114occ4"
+     ],
+     "line": 119,
+     "text": "walls",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1114occ5",
+     "occs": [
+      "w1114occ5"
+     ],
+     "line": 119,
+     "text": "walls",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1114occ6",
+     "occs": [
+      "w1114occ6"
+     ],
+     "line": 119,
+     "text": "walls",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1114occ7",
+     "occs": [
+      "w1114occ7"
+     ],
+     "line": 137,
+     "text": "walls",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     119,
+     119
+    ],
+    [
+     137,
+     137
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "walls",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    30,
+    66,
+    109,
+    119,
+    137
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 30,
+     "words": "The walls were ice",
+     "ref": "sage_saga/the_wandering#w10occ4",
+     "place": "walls",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "The surfaces curved",
+     "ref": "sage_saga/the_wandering#w10occ5",
+     "place": "walls",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "architecture rather than forced into it",
+     "ref": "sage_saga/the_wandering#w1186",
+     "place": "walls",
+     "verdict": "yes"
+    },
+    {
+     "line": 30,
+     "words": "perfect acoustic resonance, thermal retention, structural integrity",
+     "ref": "sage_saga/the_wandering#w585",
+     "place": "walls",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 1214,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | figurative\no5 | figurative\no6 | figurative\no7 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes"
+  },
+  {
+   "key": "cave wall",
+   "variants": [
+    {
+     "surface": "cave wall",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w4922occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w4922occ3",
+     "occs": [
+      "w4922occ3",
+      "w1709"
+     ],
+     "line": 34,
+     "text": "cave wall",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ14",
+     "occs": [
+      "w4922occ14",
+      "w1709occ2"
+     ],
+     "line": 180,
+     "text": "cave wall",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ],
+    [
+     180,
+     180
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cave wall",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34,
+    180
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 34,
+     "words": "cave wall",
+     "ref": "sage_saga/the_wandering#w4922occ3",
+     "place": "cave wall",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "stone",
+     "ref": "sage_saga/the_wandering#w340",
+     "place": "cave wall",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "water that existed in quantum potential within the crystalline matrix",
+     "ref": "sage_saga/the_wandering#w571occ2",
+     "place": "cave wall",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "ice",
+     "ref": "sage_saga/the_wandering#w1030occ6",
+     "place": "cave wall",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "ice, the stone beneath, the water that existed in quantum potential within the crystalline matrix",
+     "occ": [
+      "w1030occ6",
+      "p26occ17",
+      "w20occ22",
+      "w340",
+      "w341",
+      "p26occ18",
+      "w20occ23",
+      "w571occ2",
+      "w60occ9",
+      "w18",
+      "w19occ9",
+      "w150",
+      "w40",
+      "w258",
+      "w20occ24",
+      "w36",
+      "w5100"
+     ],
+     "ref": "sage_saga/the_wandering#w1030occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 180,
+     "kind": "surroundings",
+     "words": "ice formations",
+     "occ": [
+      "w1030occ23",
+      "w1389occ8"
+     ],
+     "ref": "sage_saga/the_wandering#w1030occ23",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 819,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n34 | surroundings | ice, the stone beneath, the water that existed in quantum potential within the crystalline matrix\n180 | surroundings | ice formations"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w340"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 34,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 111,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 162,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 219,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 254,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 313,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     162,
+     162
+    ],
+    [
+     219,
+     219
+    ],
+    [
+     254,
+     254
+    ],
+    [
+     313,
+     313
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystalline matrix",
+   "variants": [
+    {
+     "surface": "crystalline matrix",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w36occ8"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w36",
+     "occs": [
+      "w36",
+      "w5100"
+     ],
+     "line": 34,
+     "text": "crystalline matrix",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w36occ4",
+     "occs": [
+      "w36occ4",
+      "w5100occ3"
+     ],
+     "line": 125,
+     "text": "crystalline matrix",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w36occ8",
+     "occs": [
+      "w36occ8",
+      "w5100occ4"
+     ],
+     "line": 182,
+     "text": "crystalline matrix",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     182,
+     182
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "impossible cave",
+   "variants": [
+    {
+     "surface": "impossible cave",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w802occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w802occ4",
+     "occs": [
+      "w802occ4",
+      "w4922occ4"
+     ],
+     "line": 42,
+     "text": "impossible cave",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w802occ10",
+     "occs": [
+      "w802occ10",
+      "w4922occ16"
+     ],
+     "line": 227,
+     "text": "impossible cave",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     227,
+     227
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "impossible cave",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42,
+    227
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 227,
+     "words": "impossible cave surrounded by ice formations that sparkled with inner light",
+     "ref": "sage_saga/the_wandering#w802occ10",
+     "place": "impossible cave",
+     "verdict": "yes"
+    },
+    {
+     "line": 227,
+     "words": "ice formations",
+     "ref": "sage_saga/the_wandering#w1030occ26",
+     "place": "impossible cave",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "consciousness struggled to process what he had witnessed",
+     "occ": [
+      "w30occ6",
+      "w1405",
+      "w71occ11",
+      "w698occ2",
+      "w205occ3",
+      "w161occ4",
+      "w98occ6",
+      "w1964"
+     ],
+     "ref": "sage_saga/the_wandering#w30occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 227,
+     "kind": "surroundings",
+     "words": "surrounded by ice formations that sparkled with inner light",
+     "occ": [
+      "w1242",
+      "w618occ6",
+      "w1030occ26",
+      "w1389occ10",
+      "w60occ80",
+      "w2424",
+      "w88occ25",
+      "w5954",
+      "w1136"
+     ],
+     "ref": "sage_saga/the_wandering#w1242",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 763,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\n42 | surroundings | consciousness struggled to process what he had witnessed\n227 | surroundings | surrounded by ice formations that sparkled with inner light"
+  },
+  {
+   "key": "mountainside",
+   "variants": [
+    {
+     "surface": "mountainside",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w5814"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w5814",
+     "occs": [
+      "w5814"
+     ],
+     "line": 48,
+     "text": "mountainside",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountainside",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 48,
+     "words": "blizzard",
+     "ref": "sage_saga/the_wandering#w5737occ2",
+     "place": "mountainside",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "frozen wasteland",
+     "ref": "sage_saga/the_wandering#w1921",
+     "place": "mountainside",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "mountainside",
+     "ref": "sage_saga/the_wandering#w5814",
+     "place": "mountainside",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "blizzard finally exhausted itself against the mountainside and relative calm returned to the frozen wasteland outside",
+     "occ": [
+      "w5737occ2",
+      "w669",
+      "w5187",
+      "w271occ2",
+      "w197occ2",
+      "w20occ31",
+      "w5814",
+      "w24occ5",
+      "w323",
+      "w3914",
+      "w272",
+      "w71occ15",
+      "w20occ32",
+      "w1921",
+      "w5721",
+      "w3299occ2"
+     ],
+     "ref": "sage_saga/the_wandering#w5737occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\n48 | surroundings | blizzard finally exhausted itself against the mountainside and relative calm returned to the frozen wasteland outside"
+  },
+  {
+   "key": "frozen wasteland",
+   "variants": [
+    {
+     "surface": "the frozen wasteland",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w20occ190"
+    },
+    {
+     "surface": "frozen wasteland",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w1921"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w1921",
+     "occs": [
+      "w1921",
+      "w5721"
+     ],
+     "line": 48,
+     "text": "frozen wasteland",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1921occ3",
+     "occs": [
+      "w1921occ3",
+      "w5721occ2"
+     ],
+     "line": 266,
+     "text": "frozen wasteland",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1921occ5",
+     "occs": [
+      "w1921occ5",
+      "w5721occ3"
+     ],
+     "line": 325,
+     "text": "frozen wasteland",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ],
+    [
+     266,
+     266
+    ],
+    [
+     325,
+     325
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the frozen wasteland",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "frozen wasteland",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    48,
+    266,
+    325
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 325,
+     "words": "wind howled",
+     "ref": "sage_saga/the_wandering#w579occ3",
+     "place": "the frozen wasteland",
+     "verdict": "no"
+    },
+    {
+     "line": 325,
+     "words": "frozen wasteland",
+     "ref": "sage_saga/the_wandering#w1921occ5",
+     "place": "the frozen wasteland",
+     "verdict": "yes"
+    },
+    {
+     "line": 325,
+     "words": "voice of a world in transition",
+     "ref": "sage_saga/the_wandering#w1472occ8",
+     "place": "the frozen wasteland",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "blizzard",
+     "ref": "sage_saga/the_wandering#w5737occ2",
+     "place": "frozen wasteland",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "relative calm",
+     "ref": "sage_saga/the_wandering#w323",
+     "place": "frozen wasteland",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "frozen wasteland",
+     "ref": "sage_saga/the_wandering#w1921",
+     "place": "frozen wasteland",
+     "verdict": "yes"
+    },
+    {
+     "line": 266,
+     "words": "storm-light",
+     "ref": "sage_saga/the_wandering#w4716occ5",
+     "place": "frozen wasteland",
+     "verdict": "no"
+    },
+    {
+     "line": 266,
+     "words": "frozen wasteland",
+     "ref": "sage_saga/the_wandering#w1921occ3",
+     "place": "frozen wasteland",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "relative calm returned to the frozen wasteland outside",
+     "occ": [
+      "w323",
+      "w3914",
+      "w272",
+      "w71occ15",
+      "w20occ32",
+      "w1921",
+      "w5721",
+      "w3299occ2"
+     ],
+     "ref": "sage_saga/the_wandering#w323",
+     "in_pass2": true
+    },
+    {
+     "line": 266,
+     "kind": "surroundings",
+     "words": "storm-light play across the frozen wasteland that had been their world for so long",
+     "occ": [
+      "w4716occ5",
+      "p189occ39",
+      "w1136occ3",
+      "w5973",
+      "w84occ7",
+      "w20occ157",
+      "w1921occ3",
+      "w5721occ2",
+      "w60occ86",
+      "w98occ24",
+      "w244occ11",
+      "w48occ12",
+      "w510occ7",
+      "w324occ13",
+      "w559",
+      "w2024occ7"
+     ],
+     "ref": "sage_saga/the_wandering#w4716occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 325,
+     "kind": "surroundings",
+     "words": "wind howled across the frozen wasteland with the voice of a world in transition",
+     "occ": [
+      "w579occ3",
+      "w5832occ2",
+      "w84occ9",
+      "w20occ190",
+      "w1921occ5",
+      "w5721occ3",
+      "w88occ39",
+      "w20occ191",
+      "w1472occ8",
+      "w38occ78",
+      "w27occ21",
+      "w510occ9",
+      "w19occ63",
+      "w1063occ2"
+     ],
+     "ref": "sage_saga/the_wandering#w579occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 924,
+    "generated_tokens": 116,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | yes\nf7 | no\nf8 | yes\n48 | surroundings | relative calm returned to the frozen wasteland outside\n266 | surroundings | storm-light play across the frozen wasteland that had been their world for so long\n325 | surroundings | wind howled across the frozen wasteland with the voice of a world in transition"
+  },
+  {
+   "key": "beard",
+   "variants": [
+    {
+     "surface": "beard",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w5815"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w5815",
+     "occs": [
+      "w5815"
+     ],
+     "line": 52,
+     "text": "beard",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5815occ2",
+     "occs": [
+      "w5815occ2"
+     ],
+     "line": 313,
+     "text": "beard",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     52,
+     52
+    ],
+    [
+     313,
+     313
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "storm",
+   "variants": [
+    {
+     "surface": "Storm",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w5821"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w4716",
+     "occs": [
+      "w4716"
+     ],
+     "line": 20,
+     "text": "storm",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5821",
+     "occs": [
+      "w5821"
+     ],
+     "line": 56,
+     "text": "Storm",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4716occ2",
+     "occs": [
+      "w4716occ2"
+     ],
+     "line": 76,
+     "text": "storm",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5821occ2",
+     "occs": [
+      "w5821occ2"
+     ],
+     "line": 97,
+     "text": "Storm",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4716occ3",
+     "occs": [
+      "w4716occ3"
+     ],
+     "line": 180,
+     "text": "storm",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4716occ4",
+     "occs": [
+      "w4716occ4"
+     ],
+     "line": 254,
+     "text": "storm",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4716occ5",
+     "occs": [
+      "w4716occ5"
+     ],
+     "line": 266,
+     "text": "storm",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4716occ6",
+     "occs": [
+      "w4716occ6"
+     ],
+     "line": 323,
+     "text": "storm",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     254,
+     254
+    ],
+    [
+     266,
+     266
+    ],
+    [
+     323,
+     323
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Storm",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    56,
+    76,
+    97,
+    180,
+    254,
+    266,
+    323
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 1359,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative\no7 | figurative\no8 | figurative"
+  },
+  {
+   "key": "cave floor",
+   "variants": [
+    {
+     "surface": "cave floor",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w4922occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w4922occ5",
+     "occs": [
+      "w4922occ5",
+      "w3710"
+     ],
+     "line": 60,
+     "text": "cave floor",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ8",
+     "occs": [
+      "w4922occ8",
+      "w3710occ2"
+     ],
+     "line": 105,
+     "text": "cave floor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     60,
+     60
+    ],
+    [
+     105,
+     105
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cave floor",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    60,
+    62,
+    105
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 60,
+     "words": "larger rather than more crowded",
+     "ref": "sage_saga/the_wandering#w1452",
+     "place": "cave floor",
+     "verdict": "no"
+    },
+    {
+     "line": 60,
+     "words": "cave floor",
+     "ref": "sage_saga/the_wandering#w4922occ5",
+     "place": "cave floor",
+     "verdict": "yes"
+    },
+    {
+     "line": 62,
+     "words": "caves carved from ice",
+     "ref": "sage_saga/the_wandering#w548",
+     "place": "cave floor",
+     "verdict": "no"
+    },
+    {
+     "line": 105,
+     "words": "cave floor",
+     "ref": "sage_saga/the_wandering#w4922occ8",
+     "place": "cave floor",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 60,
+     "kind": "surroundings",
+     "words": "the space feel larger rather than more crowded",
+     "occ": [
+      "w20occ37",
+      "w190occ2",
+      "w642",
+      "w1452",
+      "w252occ3",
+      "w253occ4",
+      "w359occ2",
+      "w5827"
+     ],
+     "ref": "sage_saga/the_wandering#w20occ37",
+     "in_pass2": true
+    },
+    {
+     "line": 62,
+     "kind": "former_state",
+     "words": "caves carved from ice",
+     "occ": [
+      "w548",
+      "w443occ2",
+      "w63occ3",
+      "w1030occ9"
+     ],
+     "ref": "sage_saga/the_wandering#w548",
+     "in_pass2": true
+    },
+    {
+     "line": 105,
+     "kind": "surroundings",
+     "words": "his consciousness gradually learning to loosen its grip on absolute logical control",
+     "occ": [
+      "w136occ17",
+      "w30occ11",
+      "w1238",
+      "w1581occ3",
+      "w71occ40",
+      "w5854",
+      "w265occ3",
+      "w5855",
+      "w605occ6",
+      "w972",
+      "w3685occ5",
+      "w687"
+     ],
+     "ref": "sage_saga/the_wandering#w136occ17",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 888,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | yes\n60 | surroundings | the space feel larger rather than more crowded\n62 | former_state | caves carved from ice\n105 | surroundings | his consciousness gradually learning to loosen its grip on absolute logical control"
+  },
+  {
+   "key": "great cities",
+   "variants": [
+    {
+     "surface": "great cities",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w261"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w261",
+     "occs": [
+      "w261",
+      "w718"
+     ],
+     "line": 62,
+     "text": "great cities",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "great cities",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 677,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | great cities by the water-places"
+  },
+  {
+   "key": "water-places",
+   "variants": [
+    {
+     "surface": "water-places",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w571occ6"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w571occ6",
+     "occs": [
+      "w571occ6",
+      "p176occ3",
+      "w951"
+     ],
+     "line": 62,
+     "text": "water-places",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "water-places",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "great cities by the water-places",
+     "occ": [
+      "w261",
+      "w718",
+      "w618",
+      "w20occ40",
+      "w571occ6",
+      "p176occ3",
+      "w951"
+     ],
+     "ref": "sage_saga/the_wandering#w261",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 680,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n62 | surroundings | great cities by the water-places"
+  },
+  {
+   "key": "caves carved from ice",
+   "variants": [
+    {
+     "surface": "caves carved from ice",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w548"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w548",
+     "occs": [
+      "w548",
+      "w443occ2",
+      "w63occ3",
+      "w1030occ9"
+     ],
+     "line": 62,
+     "text": "caves carved from ice",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "caves carved from ice",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 62,
+     "words": "caves carved from ice",
+     "ref": "sage_saga/the_wandering#w548",
+     "place": "caves carved from ice",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 62,
+     "kind": "place",
+     "words": "caves carved from ice",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 694,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n62 | place | caves carved from ice"
+  },
+  {
+   "key": "cave walls",
+   "variants": [
+    {
+     "surface": "cave walls",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w4922occ6"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w4922occ6",
+     "occs": [
+      "w4922occ6",
+      "w1114occ2"
+     ],
+     "line": 66,
+     "text": "cave walls",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ9",
+     "occs": [
+      "w4922occ9",
+      "w1114occ3"
+     ],
+     "line": 109,
+     "text": "cave walls",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ11",
+     "occs": [
+      "w4922occ11",
+      "w1114occ7"
+     ],
+     "line": 137,
+     "text": "cave walls",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     137,
+     137
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cave walls",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66,
+    109,
+    111,
+    137
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 66,
+     "words": "patterns of ice formed and reformed",
+     "ref": "sage_saga/the_wandering#w97occ6",
+     "place": "cave walls",
+     "verdict": "yes"
+    },
+    {
+     "line": 66,
+     "words": "where patterns of ice formed and reformed",
+     "ref": "sage_saga/the_wandering#w29",
+     "place": "cave walls",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "The ice in the cave walls",
+     "ref": "sage_saga/the_wandering#w10occ13",
+     "place": "cave walls",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "crystalline resonance",
+     "ref": "sage_saga/the_wandering#w36occ2",
+     "place": "cave walls",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "in the cave walls",
+     "ref": "sage_saga/the_wandering#w19occ27",
+     "place": "cave walls",
+     "verdict": "yes"
+    },
+    {
+     "line": 111,
+     "words": "ice and stone",
+     "ref": "sage_saga/the_wandering#w1030occ13",
+     "place": "cave walls",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 66,
+     "kind": "surroundings",
+     "words": "where patterns of ice formed and reformed",
+     "occ": [
+      "w29",
+      "w97occ6",
+      "w38occ11",
+      "w1030occ10",
+      "w419",
+      "w24occ8",
+      "w313"
+     ],
+     "ref": "sage_saga/the_wandering#w29",
+     "in_pass2": true
+    },
+    {
+     "line": 137,
+     "kind": "appearance",
+     "words": "New formations bloomed across the cave walls",
+     "occ": [
+      "w5887",
+      "w1389occ3",
+      "w2967",
+      "w84occ3",
+      "w20occ85",
+      "w4922occ11",
+      "w1114occ7"
+     ],
+     "ref": "sage_saga/the_wandering#w5887",
+     "in_pass2": false
+    },
+    {
+     "line": 137,
+     "kind": "function",
+     "words": "improved thermal retention, enhanced acoustic resonance, greater structural stability",
+     "occ": [
+      "w4022",
+      "w229occ5",
+      "w5805occ2",
+      "p26occ76",
+      "w3189",
+      "w2657occ3",
+      "w496occ3",
+      "p26occ77",
+      "w2201",
+      "w2653occ2",
+      "w2646"
+     ],
+     "ref": "sage_saga/the_wandering#w4022",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 109,
+     "kind": "figurative",
+     "words": "had its own voice",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 1032,
+    "generated_tokens": 105,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | yes\nf6 | yes\n66 | surroundings | where patterns of ice formed and reformed\n109 | figurative | had its own voice\n137 | appearance | New formations bloomed across the cave walls\n137 | function | improved thermal retention, enhanced acoustic resonance, greater structural stability"
+  },
+  {
+   "key": "patterns of ice",
+   "variants": [
+    {
+     "surface": "patterns of ice",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w97occ6"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w97occ6",
+     "occs": [
+      "w97occ6",
+      "w38occ11",
+      "w1030occ10"
+     ],
+     "line": 66,
+     "text": "patterns of ice",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "outside the cave",
+   "variants": [
+    {
+     "surface": "Outside the cave",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w3475"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w3475",
+     "occs": [
+      "w3475",
+      "w20occ48",
+      "w4922occ7"
+     ],
+     "line": 70,
+     "text": "Outside the cave",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w3475occ4",
+     "occs": [
+      "w3475occ4",
+      "w20occ189",
+      "w4922occ21"
+     ],
+     "line": 325,
+     "text": "Outside the cave",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ],
+    [
+     325,
+     325
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Outside the cave",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70,
+    325
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "wind howled through the peaks",
+     "ref": "sage_saga/the_wandering#w579occ2",
+     "place": "Outside the cave",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "voice of a world in dying",
+     "ref": "sage_saga/the_wandering#w1472occ2",
+     "place": "Outside the cave",
+     "verdict": "no"
+    },
+    {
+     "line": 325,
+     "words": "wind howled across the frozen wasteland",
+     "ref": "sage_saga/the_wandering#w579occ3",
+     "place": "Outside the cave",
+     "verdict": "no"
+    },
+    {
+     "line": 325,
+     "words": "voice of a world in transition",
+     "ref": "sage_saga/the_wandering#w1472occ8",
+     "place": "Outside the cave",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "wind howled through the peaks",
+     "occ": [
+      "w579occ2",
+      "w5832",
+      "w35occ7",
+      "w20occ49",
+      "w2577"
+     ],
+     "ref": "sage_saga/the_wandering#w579occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "voice of a world in dying",
+     "occ": [
+      "w1472occ2",
+      "w38occ12",
+      "w27occ9",
+      "w510occ2",
+      "w19occ21",
+      "w1620occ2"
+     ],
+     "ref": "sage_saga/the_wandering#w1472occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 325,
+     "kind": "surroundings",
+     "words": "wind howled across the frozen wasteland",
+     "occ": [
+      "w579occ3",
+      "w5832occ2",
+      "w84occ9",
+      "w20occ190",
+      "w1921occ5",
+      "w5721occ3"
+     ],
+     "ref": "sage_saga/the_wandering#w579occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 325,
+     "kind": "surroundings",
+     "words": "voice of a world in transition",
+     "occ": [
+      "w1472occ8",
+      "w38occ78",
+      "w27occ21",
+      "w510occ9",
+      "w19occ63",
+      "w1063occ2"
+     ],
+     "ref": "sage_saga/the_wandering#w1472occ8",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 781,
+    "generated_tokens": 82,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n70 | surroundings | wind howled through the peaks\n70 | surroundings | voice of a world in dying\n325 | surroundings | wind howled across the frozen wasteland\n325 | surroundings | voice of a world in transition"
+  },
+  {
+   "key": "peaks",
+   "variants": [
+    {
+     "surface": "peaks",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w2577"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w2577",
+     "occs": [
+      "w2577"
+     ],
+     "line": 70,
+     "text": "peaks",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "peaks",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "wind howled through the peaks",
+     "ref": "sage_saga/the_wandering#w579occ2",
+     "place": "peaks",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "wind howled through the peaks",
+     "occ": [
+      "w579occ2",
+      "w5832",
+      "w35occ7",
+      "w20occ49",
+      "w2577"
+     ],
+     "ref": "sage_saga/the_wandering#w579occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 644,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n70 | surroundings | wind howled through the peaks"
+  },
+  {
+   "key": "inside",
+   "variants": [
+    {
+     "surface": "Inside",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w5833"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w5833",
+     "occs": [
+      "w5833"
+     ],
+     "line": 70,
+     "text": "Inside",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w2660",
+     "occs": [
+      "w2660"
+     ],
+     "line": 97,
+     "text": "inside",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w2660occ2",
+     "occs": [
+      "w2660occ2"
+     ],
+     "line": 186,
+     "text": "inside",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w2660occ3",
+     "occs": [
+      "w2660occ3"
+     ],
+     "line": 235,
+     "text": "inside",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5833occ2",
+     "occs": [
+      "w5833occ2"
+     ],
+     "line": 325,
+     "text": "Inside",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     235,
+     235
+    ],
+    [
+     325,
+     325
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Inside",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70,
+    97,
+    186,
+    235,
+    325
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "wind howled through the peaks",
+     "ref": "sage_saga/the_wandering#w579occ2",
+     "place": "Inside",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "voice of a world in dying",
+     "ref": "sage_saga/the_wandering#w1472occ2",
+     "place": "Inside",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "cave",
+     "ref": "sage_saga/the_wandering#w4922occ7",
+     "place": "Inside",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1049,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | yes"
+  },
+  {
+   "key": "mountain",
+   "variants": [
+    {
+     "surface": "the mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w20occ59"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w717",
+     "occs": [
+      "w717"
+     ],
+     "line": 111,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     111,
+     111
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountain",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    111
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 111,
+     "kind": "surroundings",
+     "words": "The cave, the mountain, the ice and stone and air",
+     "occ": [
+      "w10occ15",
+      "w4922occ10",
+      "p26occ55",
+      "w20occ59",
+      "w717",
+      "p26occ56",
+      "w20occ60",
+      "w1030occ13",
+      "w24occ15",
+      "w340occ2",
+      "w24occ16",
+      "w1245occ3"
+     ],
+     "ref": "sage_saga/the_wandering#w10occ15",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 659,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the mountain\nf1 | yes\n111 | surroundings | the cave, the mountain, the ice and stone and air"
+  },
+  {
+   "key": "ice surface",
+   "variants": [
+    {
+     "surface": "ice surface",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w1030occ14"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w1030occ14",
+     "occs": [
+      "w1030occ14",
+      "w398"
+     ],
+     "line": 119,
+     "text": "ice surface",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     119,
+     119
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "vapor",
+   "variants": [
+    {
+     "surface": "the vapor",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w20occ72"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w5879",
+     "occs": [
+      "w5879"
+     ],
+     "line": 125,
+     "text": "vapor",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     125,
+     125
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "world",
+   "variants": [
+    {
+     "surface": "the world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w20occ77"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w510",
+     "occs": [
+      "w510"
+     ],
+     "line": 62,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w510occ2",
+     "occs": [
+      "w510occ2"
+     ],
+     "line": 70,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w510occ3",
+     "occs": [
+      "w510occ3"
+     ],
+     "line": 125,
+     "text": "world",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w510occ4",
+     "occs": [
+      "w510occ4"
+     ],
+     "line": 141,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w510occ5",
+     "occs": [
+      "w510occ5"
+     ],
+     "line": 145,
+     "text": "world",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w510occ6",
+     "occs": [
+      "w510occ6"
+     ],
+     "line": 186,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w510occ7",
+     "occs": [
+      "w510occ7"
+     ],
+     "line": 266,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w510occ8",
+     "occs": [
+      "w510occ8"
+     ],
+     "line": 305,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w510occ9",
+     "occs": [
+      "w510occ9"
+     ],
+     "line": 325,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     141,
+     141
+    ],
+    [
+     145,
+     145
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     266,
+     266
+    ],
+    [
+     305,
+     305
+    ],
+    [
+     325,
+     325
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the world",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62,
+    70,
+    125,
+    141,
+    145,
+    186,
+    266,
+    305,
+    325
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 125,
+     "words": "vast",
+     "ref": "sage_saga/the_wandering#w2181occ2",
+     "place": "the world",
+     "verdict": "no"
+    },
+    {
+     "line": 125,
+     "words": "crystalline matrix",
+     "ref": "sage_saga/the_wandering#w36occ4",
+     "place": "the world",
+     "verdict": "no"
+    },
+    {
+     "line": 125,
+     "words": "water it had once been",
+     "ref": "sage_saga/the_wandering#w571occ13",
+     "place": "the world",
+     "verdict": "no"
+    },
+    {
+     "line": 125,
+     "words": "snow it had been before that",
+     "ref": "sage_saga/the_wandering#w2130occ2",
+     "place": "the world",
+     "verdict": "no"
+    },
+    {
+     "line": 125,
+     "words": "vapor rising from oceans",
+     "ref": "sage_saga/the_wandering#w5879",
+     "place": "the world",
+     "verdict": "no"
+    },
+    {
+     "line": 125,
+     "words": "frequencies that operated across geological time",
+     "ref": "sage_saga/the_wandering#w113",
+     "place": "the world",
+     "verdict": "no"
+    },
+    {
+     "line": 125,
+     "words": "quantum memories of molecular interactions",
+     "ref": "sage_saga/the_wandering#w150occ3",
+     "place": "the world",
+     "verdict": "no"
+    },
+    {
+     "line": 125,
+     "words": "birth of the world itself",
+     "ref": "sage_saga/the_wandering#w1165",
+     "place": "the world",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "before the dark-world brought endless winter",
+     "occ": [
+      "w326occ2",
+      "w20occ39",
+      "w1698",
+      "p176occ2",
+      "w510",
+      "w1695occ2",
+      "w5681occ2",
+      "w5333occ2"
+     ],
+     "ref": "sage_saga/the_wandering#w326occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "with the voice of a world in dying",
+     "occ": [
+      "w88occ10",
+      "w20occ50",
+      "w1472occ2",
+      "w38occ12",
+      "w27occ9",
+      "w510occ2",
+      "w19occ21",
+      "w1620occ2"
+     ],
+     "ref": "sage_saga/the_wandering#w88occ10",
+     "in_pass2": false
+    },
+    {
+     "line": 186,
+     "kind": "surroundings",
+     "words": "punishment of the frozen world",
+     "occ": [
+      "w5651",
+      "w38occ46",
+      "w20occ112",
+      "w1921occ2",
+      "w510occ6"
+     ],
+     "ref": "sage_saga/the_wandering#w5651",
+     "in_pass2": false
+    },
+    {
+     "line": 266,
+     "kind": "surroundings",
+     "words": "frozen wasteland that had been their world",
+     "occ": [
+      "w1921occ3",
+      "w5721occ2",
+      "w60occ86",
+      "w98occ24",
+      "w244occ11",
+      "w48occ12",
+      "w510occ7"
+     ],
+     "ref": "sage_saga/the_wandering#w1921occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 305,
+     "kind": "surroundings",
+     "words": "changes coming to their frozen world",
+     "occ": [
+      "w1978occ3",
+      "w2073",
+      "w71occ94",
+      "w48occ19",
+      "w1921occ4",
+      "w510occ8"
+     ],
+     "ref": "sage_saga/the_wandering#w1978occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 325,
+     "kind": "surroundings",
+     "words": "voice of a world in transition",
+     "occ": [
+      "w1472occ8",
+      "w38occ78",
+      "w27occ21",
+      "w510occ9",
+      "w19occ63",
+      "w1063occ2"
+     ],
+     "ref": "sage_saga/the_wandering#w1472occ8",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 125,
+     "kind": "figurative",
+     "words": "birth of the world itself",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 141,
+     "kind": "figurative",
+     "words": "boundary between his mathematical mind and the external world",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 145,
+     "kind": "figurative",
+     "words": "something the world has never seen",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.1,
+    "truncated": false,
+    "prompt_tokens": 1538,
+    "generated_tokens": 214,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | place\no7 | place\no8 | place\no9 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n62 | surroundings | before the dark-world brought endless winter\n70 | surroundings | with the voice of a world in dying\n125 | figurative | birth of the world itself\n141 | figurative | boundary between his mathematical mind and the external world\n145 | figurative | something the world has never seen\n186 | surroundings | punishment of the frozen world\n266 | surroundings | frozen wasteland that had been their world\n305 | surroundings | changes coming to their frozen world\n325 | surroundings | voice of a world in transition"
+  },
+  {
+   "key": "endless winter",
+   "variants": [
+    {
+     "surface": "the endless winter",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w20occ81"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w5681",
+     "occs": [
+      "w5681",
+      "w5333"
+     ],
+     "line": 28,
+     "text": "endless winter",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5681occ2",
+     "occs": [
+      "w5681occ2",
+      "w5333occ2"
+     ],
+     "line": 62,
+     "text": "endless winter",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5681occ3",
+     "occs": [
+      "w5681occ3",
+      "w5333occ4"
+     ],
+     "line": 66,
+     "text": "endless winter",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5681occ4",
+     "occs": [
+      "w5681occ4",
+      "w5333occ5"
+     ],
+     "line": 129,
+     "text": "endless winter",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w5681occ5",
+     "occs": [
+      "w5681occ5",
+      "w5333occ7"
+     ],
+     "line": 266,
+     "text": "endless winter",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     266,
+     266
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "quantum foam",
+   "variants": [
+    {
+     "surface": "the quantum foam",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w20occ94"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w150occ4",
+     "occs": [
+      "w150occ4",
+      "w1013"
+     ],
+     "line": 162,
+     "text": "quantum foam",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w150occ9",
+     "occs": [
+      "w150occ9",
+      "w1013occ2"
+     ],
+     "line": 256,
+     "text": "quantum foam",
+     "pass1": "text match"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w150occ10",
+     "occs": [
+      "w150occ10",
+      "w1013occ3"
+     ],
+     "line": 278,
+     "text": "quantum foam",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ],
+    [
+     256,
+     256
+    ],
+    [
+     278,
+     278
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ice formations",
+   "variants": [
+    {
+     "surface": "ice formations",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w1030occ23"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w1030occ20",
+     "occs": [
+      "w1030occ20",
+      "w1389occ5"
+     ],
+     "line": 145,
+     "text": "ice formations",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ23",
+     "occs": [
+      "w1030occ23",
+      "w1389occ8"
+     ],
+     "line": 180,
+     "text": "ice formations",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ24",
+     "occs": [
+      "w1030occ24",
+      "w1389occ9"
+     ],
+     "line": 211,
+     "text": "ice formations",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ26",
+     "occs": [
+      "w1030occ26",
+      "w1389occ10"
+     ],
+     "line": 227,
+     "text": "ice formations",
+     "pass1": "model"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1030occ28",
+     "occs": [
+      "w1030occ28",
+      "w1389occ11"
+     ],
+     "line": 305,
+     "text": "ice formations",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     145,
+     145
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     211,
+     211
+    ],
+    [
+     227,
+     227
+    ],
+    [
+     305,
+     305
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "river",
+   "variants": [
+    {
+     "surface": "river",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w1361"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w1361",
+     "occs": [
+      "w1361"
+     ],
+     "line": 180,
+     "text": "river",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     180,
+     180
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "river",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    180
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 180,
+     "words": "Every droplet that ever fell as rain",
+     "ref": "sage_saga/the_wandering#w1797occ3",
+     "place": "river",
+     "verdict": "no"
+    },
+    {
+     "line": 180,
+     "words": "every molecule that ever flowed in river or ocean",
+     "ref": "sage_saga/the_wandering#w1116occ7",
+     "place": "river",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 180,
+     "kind": "place",
+     "words": "river or ocean",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 706,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n180 | place | river or ocean"
+  },
+  {
+   "key": "ocean",
+   "variants": [
+    {
+     "surface": "ocean",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w1255"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w1255",
+     "occs": [
+      "w1255"
+     ],
+     "line": 180,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     180,
+     180
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ocean",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    180
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 180,
+     "words": "ocean",
+     "ref": "sage_saga/the_wandering#w1255",
+     "place": "ocean",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 180,
+     "kind": "place",
+     "words": "ocean",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 679,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n180 | place | ocean"
+  },
+  {
+   "key": "winter storm",
+   "variants": [
+    {
+     "surface": "winter storm",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w5333occ6"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w5333occ6",
+     "occs": [
+      "w5333occ6",
+      "w4716occ3"
+     ],
+     "line": 180,
+     "text": "winter storm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     180,
+     180
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "winter storm",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    180
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 180,
+     "words": "Every droplet that ever fell as rain",
+     "ref": "sage_saga/the_wandering#w1797occ3",
+     "place": "winter storm",
+     "verdict": "no"
+    },
+    {
+     "line": 180,
+     "words": "every molecule that ever flowed in river or ocean",
+     "ref": "sage_saga/the_wandering#w1116occ7",
+     "place": "winter storm",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 180,
+     "kind": "other",
+     "words": "every crystal that ever formed in winter storm",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n180 | other | every crystal that ever formed in winter storm"
+  },
+  {
+   "key": "frozen world",
+   "variants": [
+    {
+     "surface": "frozen world",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w1921occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w1921occ2",
+     "occs": [
+      "w1921occ2",
+      "w510occ6"
+     ],
+     "line": 186,
+     "text": "frozen world",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w1921occ4",
+     "occs": [
+      "w1921occ4",
+      "w510occ8"
+     ],
+     "line": 305,
+     "text": "frozen world",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     186,
+     186
+    ],
+    [
+     305,
+     305
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "frozen world",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    186,
+    305
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 186,
+     "words": "Outside",
+     "ref": "sage_saga/the_wandering#w3475occ2",
+     "place": "frozen world",
+     "verdict": "no"
+    },
+    {
+     "line": 186,
+     "words": "frozen world",
+     "ref": "sage_saga/the_wandering#w1921occ2",
+     "place": "frozen world",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 186,
+     "kind": "surroundings",
+     "words": "Outside, Nibiru's shadow continued its relentless punishment of the frozen world",
+     "occ": [
+      "w3475occ2",
+      "p26occ107",
+      "w4120occ3",
+      "p117occ25",
+      "w799occ2",
+      "w659",
+      "w265occ9",
+      "w4654",
+      "w5651",
+      "w38occ46",
+      "w20occ112",
+      "w1921occ2",
+      "w510occ6"
+     ],
+     "ref": "sage_saga/the_wandering#w3475occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 305,
+     "kind": "surroundings",
+     "words": "changes coming to their frozen world",
+     "occ": [
+      "w1978occ3",
+      "w2073",
+      "w71occ94",
+      "w48occ19",
+      "w1921occ4",
+      "w510occ8"
+     ],
+     "ref": "sage_saga/the_wandering#w1978occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 715,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\n186 | surroundings | Outside, Nibiru's shadow continued its relentless punishment of the frozen world\n305 | surroundings | changes coming to their frozen world"
+  },
+  {
+   "key": "nibiru's shadow",
+   "variants": [
+    {
+     "surface": "Nibiru's shadow",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "sage_saga/the_wandering#w4120occ4"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w4120occ2",
+     "occs": [
+      "w4120occ2",
+      "p117occ19",
+      "w799"
+     ],
+     "line": 125,
+     "text": "Nibiru's shadow",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4120occ3",
+     "occs": [
+      "w4120occ3",
+      "p117occ25",
+      "w799occ2"
+     ],
+     "line": 186,
+     "text": "Nibiru's shadow",
+     "pass1": "missing"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4120occ4",
+     "occs": [
+      "w4120occ4",
+      "p117occ29",
+      "w799occ3"
+     ],
+     "line": 235,
+     "text": "Nibiru's shadow",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     125,
+     125
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     235,
+     235
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "cave entrance",
+   "variants": [
+    {
+     "surface": "cave entrance",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": null
+    },
+    {
+     "surface": "the cave entrance",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w20occ149"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w4922occ17",
+     "occs": [
+      "w4922occ17",
+      "w3573"
+     ],
+     "line": 254,
+     "text": "cave entrance",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ18",
+     "occs": [
+      "w4922occ18",
+      "w3573occ2"
+     ],
+     "line": 266,
+     "text": "cave entrance",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "sage_saga/the_wandering#w4922occ20",
+     "occs": [
+      "w4922occ20",
+      "w3573occ3"
+     ],
+     "line": 317,
+     "text": "cave entrance",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     254,
+     254
+    ],
+    [
+     266,
+     266
+    ],
+    [
+     317,
+     317
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cave entrance",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "the cave entrance",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    254,
+    266,
+    317
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 254,
+     "words": "storm-light",
+     "ref": "sage_saga/the_wandering#w4716occ4",
+     "place": "the cave entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 254,
+     "words": "aurora painted impossible colors",
+     "ref": "sage_saga/the_wandering#w5961",
+     "place": "the cave entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 254,
+     "words": "dark bulk",
+     "ref": "sage_saga/the_wandering#w1698occ2",
+     "place": "the cave entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 266,
+     "words": "storm-light",
+     "ref": "sage_saga/the_wandering#w4716occ5",
+     "place": "the cave entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 266,
+     "words": "frozen wasteland",
+     "ref": "sage_saga/the_wandering#w1921occ3",
+     "place": "the cave entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 317,
+     "words": "dawn light",
+     "ref": "sage_saga/the_wandering#w1674occ2",
+     "place": "the cave entrance",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 254,
+     "kind": "surroundings",
+     "words": "storm-light",
+     "occ": [
+      "w4716occ4",
+      "p189occ38",
+      "w1136occ2"
+     ],
+     "ref": "sage_saga/the_wandering#w4716occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 254,
+     "kind": "surroundings",
+     "words": "aurora painted impossible colors",
+     "occ": [
+      "w5961",
+      "w2046",
+      "w802occ12",
+      "w1382"
+     ],
+     "ref": "sage_saga/the_wandering#w5961",
+     "in_pass2": true
+    },
+    {
+     "line": 254,
+     "kind": "surroundings",
+     "words": "dark bulk",
+     "occ": [
+      "w1698occ2",
+      "w795"
+     ],
+     "ref": "sage_saga/the_wandering#w1698occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 266,
+     "kind": "surroundings",
+     "words": "frozen wasteland",
+     "occ": [
+      "w1921occ3",
+      "w5721occ2"
+     ],
+     "ref": "sage_saga/the_wandering#w1921occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 317,
+     "kind": "surroundings",
+     "words": "dawn light",
+     "occ": [
+      "w1674occ2",
+      "w1136occ4"
+     ],
+     "ref": "sage_saga/the_wandering#w1674occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 908,
+    "generated_tokens": 94,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n254 | surroundings | storm-light\n254 | surroundings | aurora painted impossible colors\n254 | surroundings | dark bulk\n266 | surroundings | frozen wasteland\n317 | surroundings | dawn light"
+  },
+  {
+   "key": "their frozen world",
+   "variants": [
+    {
+     "surface": "their frozen world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w48occ19"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w48occ19",
+     "occs": [
+      "w48occ19",
+      "w1921occ4",
+      "w510occ8"
+     ],
+     "line": 305,
+     "text": "their frozen world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     305,
+     305
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their frozen world",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    305
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 305,
+     "kind": "surroundings",
+     "words": "their frozen world",
+     "occ": [
+      "w48occ19",
+      "w1921occ4",
+      "w510occ8"
+     ],
+     "ref": "sage_saga/the_wandering#w48occ19",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 611,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n305 | surroundings | their frozen world"
+  },
+  {
+   "key": "crystalline matrices",
+   "variants": [
+    {
+     "surface": "crystalline matrices",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w36occ9"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w36occ9",
+     "occs": [
+      "w36occ9",
+      "w86occ4"
+     ],
+     "line": 307,
+     "text": "crystalline matrices",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     307,
+     307
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ice flows",
+   "variants": [
+    {
+     "surface": "ice flows",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "sage_saga/the_wandering#w1030occ29"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "sage_saga/the_wandering#w1030occ29",
+     "occs": [
+      "w1030occ29",
+      "w358"
+     ],
+     "line": 309,
+     "text": "ice flows",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     309,
+     309
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  }
+ ],
+ "counts": {
+  "subjects": 47,
+  "read": 28,
+  "occurrences": 196,
+  "pass1_model": 72,
+  "pass1_text match": 91,
+  "pass1_missing": 33,
+  "usage": {
+   "place": 73,
+   "figurative": 21,
+   "adjective": 0,
+   "other": 1,
+   "unclear": 0,
+   "null": 101
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 45,
+   "no": 49,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 7,
+   "surroundings": 41,
+   "spatial": 0,
+   "former_state": 1,
+   "function": 3,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 1
+  },
+  "missed_descriptions": 20,
+  "unverified": 29,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 1,
+  "model_seconds": 73.9
+ },
+ "seconds_this_run": 74.2
+}

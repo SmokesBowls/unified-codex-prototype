@@ -1,0 +1,6235 @@
+{
+ "chapter": "bureaucratic_debt/tue_lunar_spire",
+ "chapter_number": "054",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "0cb837eadd8b",
+  "descriptions_sha": "2283d163e2fc"
+ },
+ "source": {
+  "path": "book_09_bureaucratic_debt/054_tue_lunar_spire.md",
+  "sha256": "cd5ec688d3e5efabfeb399270a7cb236fb821a4150401423e890beb88315b0e6"
+ },
+ "subjects": [
+  {
+   "key": "dim hold",
+   "variants": [
+    {
+     "surface": "the dim hold",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2901",
+     "occs": [
+      "w2901",
+      "w4685"
+     ],
+     "line": 12,
+     "text": "dim hold",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the dim hold",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 12,
+     "words": "dim hold",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2901",
+     "place": "the dim hold",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "repurposed Anunnaki skiff",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4532",
+     "place": "the dim hold",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "Luminaire's light pulsed weakly",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11797",
+     "place": "the dim hold",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The silence after Zar'Vokh was not peaceful. It was the quiet of a wound clotting, thick and fragile. In the dim hold of their repurposed Anunnaki skiff, Luminaire's light pulsed weakly as he delivered the verdict.",
+     "occ": [
+      "w10",
+      "w665",
+      "w2590",
+      "w15257",
+      "p15527",
+      "w69",
+      "w51",
+      "w6646",
+      "p7occ4",
+      "w291",
+      "w69occ2",
+      "w20",
+      "w1783",
+      "w38",
+      "w27",
+      "w3571",
+      "w16112",
+      "p26",
+      "w6862",
+      "w24",
+      "w4906",
+      "p7occ5",
+      "w379",
+      "w20occ2",
+      "w2901",
+      "w4685",
+      "w38occ2",
+      "w48",
+      "w4532",
+      "w2976",
+      "w15122",
+      "p26occ2",
+      "w11797",
+      "p117",
+      "w1136",
+      "w2167",
+      "w8068",
+      "w52occ4",
+      "w161",
+      "w3912",
+      "w20occ3",
+      "w15786",
+      "p7occ6"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 694,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\n12 | surroundings | the silence after Zar'Vokh was not peaceful. It was the quiet of a wound clotting, thick and fragile. In the dim hold of their repurposed Anunnaki skiff, Luminaire's light pulsed weakly as he delivered the verdict."
+  },
+  {
+   "key": "their repurposed anunnaki skiff",
+   "variants": [
+    {
+     "surface": "their repurposed Anunnaki skiff",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w48"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w48",
+     "occs": [
+      "w48",
+      "w4532",
+      "w2976",
+      "w15122"
+     ],
+     "line": 12,
+     "text": "their repurposed Anunnaki skiff",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their repurposed Anunnaki skiff",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 12,
+     "words": "their repurposed Anunnaki skiff",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w48",
+     "place": "their repurposed Anunnaki skiff",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "dim hold",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2901",
+     "place": "their repurposed Anunnaki skiff",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "Luminaire's light pulsed weakly",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11797",
+     "place": "their repurposed Anunnaki skiff",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "the dim hold",
+     "occ": [
+      "w20occ2",
+      "w2901",
+      "w4685"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w20occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 701,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\n12 | surroundings | the dim hold"
+  },
+  {
+   "key": "asteroid field",
+   "variants": [
+    {
+     "surface": "The asteroid field",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w10occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16113",
+     "occs": [
+      "w16113",
+      "w125"
+     ],
+     "line": 14,
+     "text": "asteroid field",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16113occ2",
+     "occs": [
+      "w16113occ2",
+      "w125occ4"
+     ],
+     "line": 198,
+     "text": "asteroid field",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     198,
+     198
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The asteroid field",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    198
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "surrounding the Shattered Mind",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2685",
+     "place": "The asteroid field",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "warped local time-space",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w8705",
+     "place": "The asteroid field",
+     "verdict": "yes"
+    },
+    {
+     "line": 14,
+     "words": "knot of recursive probabilities",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11488",
+     "place": "The asteroid field",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "solid rock",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4777",
+     "place": "The asteroid field",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "surrounding the Shattered Mind",
+     "occ": [
+      "w2685",
+      "w20occ4",
+      "w10922",
+      "w15270"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2685",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "function",
+     "words": "not merely a physical hazard",
+     "occ": [
+      "w51occ2",
+      "w742",
+      "w27occ2",
+      "w192",
+      "w16114"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w51occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 14,
+     "kind": "rule",
+     "words": "To attempt a Void Jump there would be to gamble our cohesion on chaos",
+     "occ": [
+      "w684",
+      "w938",
+      "w27occ5",
+      "w5570",
+      "w12256",
+      "w207",
+      "w704",
+      "w368",
+      "w71",
+      "w4930",
+      "w315",
+      "w2493",
+      "w605",
+      "w67"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w684",
+     "in_pass2": false
+    },
+    {
+     "line": 14,
+     "kind": "former_state",
+     "words": "warped local time-space into a knot of recursive probabilities",
+     "occ": [
+      "w8705",
+      "w5624",
+      "w328",
+      "p176",
+      "w190",
+      "w65",
+      "w27occ4",
+      "w11488",
+      "w38occ3",
+      "w4506",
+      "w3326"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w8705",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "appearance",
+     "words": "a solid rock that both does and does not exist",
+     "occ": [
+      "w27occ6",
+      "w4777",
+      "w632",
+      "w60",
+      "w689",
+      "w2520",
+      "w24occ2",
+      "w2520occ2",
+      "w51occ3",
+      "w660"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 198,
+     "kind": "former_state",
+     "words": "the physical remains of that God-Mind's catastrophic, conscious suicide",
+     "occ": [
+      "w20occ132",
+      "w192occ3",
+      "w678occ2",
+      "w38occ89",
+      "w60occ23",
+      "w14650occ2",
+      "p189occ32",
+      "w15270occ5",
+      "p117occ23",
+      "w2478",
+      "p26occ159",
+      "w2317",
+      "w4677"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w20occ132",
+     "in_pass2": false
+    },
+    {
+     "line": 198,
+     "kind": "surroundings",
+     "words": "built directly into the largest fragment: the Amygdala Analogue",
+     "occ": [
+      "w772",
+      "w2272occ3",
+      "w65occ14",
+      "w20occ133",
+      "w1422",
+      "w975occ2",
+      "p4occ20",
+      "w20occ134",
+      "w16207",
+      "w16208"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w772",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 831,
+    "generated_tokens": 146,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | yes\n14 | surroundings | surrounding the Shattered Mind\n14 | function | not merely a physical hazard\n14 | rule | To attempt a Void Jump there would be to gamble our cohesion on chaos\n14 | former_state | warped local time-space into a knot of recursive probabilities\n14 | appearance | a solid rock that both does and does not exist\n198 | former_state | the physical remains of that God-Mind's catastrophic, conscious suicide\n198 | surroundings | built directly into the largest fragment: the Amygdala Analogue"
+  },
+  {
+   "key": "shattered mind",
+   "variants": [
+    {
+     "surface": "the Shattered Mind",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10922",
+     "occs": [
+      "w10922",
+      "w15270"
+     ],
+     "line": 14,
+     "text": "Shattered Mind",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10922occ2",
+     "occs": [
+      "w10922occ2",
+      "w15270occ2"
+     ],
+     "line": 183,
+     "text": "Shattered Mind",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10922occ3",
+     "occs": [
+      "w10922occ3",
+      "w15270occ3"
+     ],
+     "line": 186,
+     "text": "Shattered Mind",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16205",
+     "occs": [
+      "w16205",
+      "w16206"
+     ],
+     "line": 196,
+     "text": "SHATTERED MIND",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10922occ4",
+     "occs": [
+      "w10922occ4",
+      "w15270occ6"
+     ],
+     "line": 202,
+     "text": "Shattered Mind",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     183,
+     183
+    ],
+    [
+     185,
+     186
+    ],
+    [
+     194,
+     198
+    ],
+    [
+     202,
+     202
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Shattered Mind",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    14,
+    183,
+    185,
+    186,
+    194,
+    196,
+    198,
+    202
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 14,
+     "words": "warped local time-space into a knot of recursive probabilities",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w8705",
+     "place": "the Shattered Mind",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1251,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | place\no5 | figurative\nf1 | no"
+  },
+  {
+   "key": "cold bulkhead",
+   "variants": [
+    {
+     "surface": "the cold bulkhead",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2268",
+     "occs": [
+      "w2268",
+      "w10693"
+     ],
+     "line": 16,
+     "text": "cold bulkhead",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cold bulkhead",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "cold",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2268",
+     "place": "the cold bulkhead",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "appearance",
+     "words": "cold bulkhead",
+     "occ": [
+      "w2268",
+      "w10693"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2268",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 619,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n16 | appearance | cold bulkhead"
+  },
+  {
+   "key": "debris",
+   "variants": [
+    {
+     "surface": "The debris",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w10occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w124",
+     "occs": [
+      "w124"
+     ],
+     "line": 18,
+     "text": "debris",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     18,
+     18
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The debris",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    18
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 18,
+     "words": "gloom",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6989",
+     "place": "The debris",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "The debris",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10occ4",
+     "place": "The debris",
+     "verdict": "yes"
+    },
+    {
+     "line": 18,
+     "words": "sentient malice",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w508",
+     "place": "The debris",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "graveyard",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11368",
+     "place": "The debris",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 18,
+     "kind": "appearance",
+     "words": "a graveyard that remembers being alive",
+     "occ": [
+      "w27occ8",
+      "w11368",
+      "w60occ3",
+      "w1588",
+      "w80",
+      "w1304"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "gloom",
+     "occ": [
+      "w6989"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6989",
+     "in_pass2": true
+    },
+    {
+     "line": 18,
+     "kind": "function",
+     "words": "moves with sentient malice",
+     "occ": [
+      "w401",
+      "w88",
+      "w508",
+      "w11390"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w401",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 673,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | yes\n18 | appearance | a graveyard that remembers being alive\n18 | surroundings | gloom\n18 | function | moves with sentient malice"
+  },
+  {
+   "key": "spire",
+   "variants": [
+    {
+     "surface": "the Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ9"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4655",
+     "occs": [
+      "w4655"
+     ],
+     "line": 2,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w15131",
+     "occs": [
+      "w15131"
+     ],
+     "line": 4,
+     "text": "SPIRE",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11128",
+     "occs": [
+      "w11128"
+     ],
+     "line": 20,
+     "text": "Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11128occ2",
+     "occs": [
+      "w11128occ2"
+     ],
+     "line": 183,
+     "text": "Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11128occ3",
+     "occs": [
+      "w11128occ3"
+     ],
+     "line": 186,
+     "text": "Spire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w15131occ2",
+     "occs": [
+      "w15131occ2"
+     ],
+     "line": 192,
+     "text": "SPIRE",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11128occ4",
+     "occs": [
+      "w11128occ4"
+     ],
+     "line": 202,
+     "text": "Spire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11128occ5",
+     "occs": [
+      "w11128occ5"
+     ],
+     "line": 220,
+     "text": "Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4655occ2",
+     "occs": [
+      "w4655occ2"
+     ],
+     "line": 300,
+     "text": "spire",
+     "pass1": "missing",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     6
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     183,
+     183
+    ],
+    [
+     185,
+     186
+    ],
+    [
+     190,
+     194
+    ],
+    [
+     202,
+     202
+    ],
+    [
+     220,
+     220
+    ],
+    [
+     298,
+     300
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Spire",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    4,
+    6,
+    20,
+    183,
+    185,
+    186,
+    190,
+    192,
+    194,
+    202,
+    220,
+    298,
+    300
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "the Spire",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w20occ9",
+     "place": "the Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 183,
+     "words": "the Spire",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w20occ119",
+     "place": "the Spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 220,
+     "words": "the Spire",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w20occ152",
+     "place": "the Spire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "function",
+     "words": "sever her power",
+     "occ": [
+      "w14411",
+      "w109occ2",
+      "w2566occ2"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w14411",
+     "in_pass2": false
+    },
+    {
+     "line": 183,
+     "kind": "function",
+     "words": "understand the Spire",
+     "occ": [
+      "w737occ2",
+      "w20occ119",
+      "w11128occ2"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w737occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 202,
+     "kind": "function",
+     "words": "amplify her power",
+     "occ": [
+      "w2472",
+      "w109occ12",
+      "w2566occ10"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2472",
+     "in_pass2": false
+    },
+    {
+     "line": 220,
+     "kind": "function",
+     "words": "turn off the Spire",
+     "occ": [
+      "w4289occ3",
+      "w4222occ2",
+      "w20occ152",
+      "w11128occ5"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4289occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 186,
+     "kind": "place",
+     "words": "the Spire on the Shattered Mind",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 1414,
+    "generated_tokens": 117,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | other\no3 | place\no4 | place\no5 | place\no6 | other\no7 | place\no8 | place\no9 | other\nf1 | yes\nf2 | yes\nf3 | yes\n20 | function | sever her power\n183 | function | understand the Spire\n186 | place | the Spire on the Shattered Mind\n202 | function | amplify her power\n220 | function | turn off the Spire"
+  },
+  {
+   "key": "moon",
+   "variants": [
+    {
+     "surface": "The Moon",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w10occ6"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16116",
+     "occs": [
+      "w16116"
+     ],
+     "line": 24,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16116occ2",
+     "occs": [
+      "w16116occ2"
+     ],
+     "line": 30,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16116occ3",
+     "occs": [
+      "w16116occ3"
+     ],
+     "line": 60,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16116occ4",
+     "occs": [
+      "w16116occ4"
+     ],
+     "line": 163,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16116occ5",
+     "occs": [
+      "w16116occ5"
+     ],
+     "line": 234,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16116occ6",
+     "occs": [
+      "w16116occ6"
+     ],
+     "line": 252,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16116occ7",
+     "occs": [
+      "w16116occ7"
+     ],
+     "line": 270,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16116occ8",
+     "occs": [
+      "w16116occ8"
+     ],
+     "line": 282,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     163,
+     163
+    ],
+    [
+     234,
+     234
+    ],
+    [
+     252,
+     252
+    ],
+    [
+     270,
+     270
+    ],
+    [
+     282,
+     282
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Moon",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    26,
+    30,
+    60,
+    163,
+    234,
+    252,
+    270,
+    282
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 24,
+     "words": "Not the dead rock of human legend, but the living heart of the Sirian-Arcturian Accord",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1028",
+     "place": "The Moon",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "filled the viewport",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2924",
+     "place": "The Moon",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "The dust settled not with a roar, but a sigh",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10occ7",
+     "place": "The Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "promises etched into the stone itself",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4404",
+     "place": "The Moon",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 1267,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | place\no5 | figurative\no6 | place\no7 | place\no8 | figurative\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no"
+  },
+  {
+   "key": "sea of serenity",
+   "variants": [
+    {
+     "surface": "the Sea of Serenity",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ14"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10597",
+     "occs": [
+      "w10597",
+      "w38occ8",
+      "w16119"
+     ],
+     "line": 26,
+     "text": "Sea of Serenity",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Sea of Serenity",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    26,
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 26,
+     "words": "The dust settled not with a roar, but a sigh. The silence here was different—not empty, but full. Full of memory, of lost songs",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10occ7",
+     "place": "the Sea of Serenity",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "promises etched into the stone itself",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4404",
+     "place": "the Sea of Serenity",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "grey regolith",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1388",
+     "place": "the Sea of Serenity",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "standing stone",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1529",
+     "place": "the Sea of Serenity",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "glyphs that seemed to shift under direct light",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w9137",
+     "place": "the Sea of Serenity",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "The dust settled not with a roar, but a sigh. The silence here was different—not empty, but full. Full of memory, of lost songs, of promises etched into the stone itself.",
+     "occ": [
+      "w10occ7",
+      "w2508",
+      "w668occ2",
+      "w51occ5",
+      "w88occ2",
+      "w27occ12",
+      "w4626",
+      "p26occ10",
+      "w55occ2",
+      "w27occ13",
+      "w9485",
+      "p7occ16",
+      "w10occ8",
+      "w665occ2",
+      "w675",
+      "w69occ5",
+      "w390",
+      "p9occ2",
+      "w51occ6",
+      "w6677",
+      "p26occ11",
+      "w55occ3",
+      "w1819",
+      "p7occ17",
+      "w5645",
+      "w38occ9",
+      "w768occ2",
+      "p26occ12",
+      "w38occ10",
+      "w314",
+      "w6189",
+      "p26occ13",
+      "w38occ11",
+      "w4404",
+      "w4605",
+      "w65occ3",
+      "w20occ15",
+      "w340occ2",
+      "w271",
+      "p7occ18"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10occ7",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 782,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n26 | surroundings | The dust settled not with a roar, but a sigh. The silence here was different—not empty, but full. Full of memory, of lost songs, of promises etched into the stone itself."
+  },
+  {
+   "key": "nearby standing stone",
+   "variants": [
+    {
+     "surface": "a nearby standing stone",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ14"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2017",
+     "occs": [
+      "w2017",
+      "w1529",
+      "w340occ3"
+     ],
+     "line": 28,
+     "text": "nearby standing stone",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a nearby standing stone",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "surface carved with glyphs that seemed to shift under direct light",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w398",
+     "place": "a nearby standing stone",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "standing stone",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1529",
+     "place": "a nearby standing stone",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "nearby",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2017",
+     "place": "a nearby standing stone",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "grey regolith",
+     "occ": [
+      "w1388",
+      "w13027"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1388",
+     "in_pass2": false
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "surface carved with glyphs that seemed to shift under direct light",
+     "occ": [
+      "w398",
+      "w443",
+      "w88occ3",
+      "w9137",
+      "w60occ5",
+      "w780",
+      "w71occ5",
+      "w73",
+      "w976",
+      "w647",
+      "w1136occ2"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w398",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "spatial",
+     "words": "nearby",
+     "occ": [
+      "w2017"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2017",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 679,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n28 | surroundings | grey regolith\n28 | appearance | surface carved with glyphs that seemed to shift under direct light\n28 | spatial | nearby"
+  },
+  {
+   "key": "vast, geometric stone circle",
+   "variants": [
+    {
+     "surface": "the vast, geometric stone circle",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ22"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2181",
+     "occs": [
+      "w2181",
+      "p26occ19",
+      "w1175",
+      "w340occ4",
+      "w5052"
+     ],
+     "line": 36,
+     "text": "vast, geometric stone circle",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the vast, geometric stone circle",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34,
+    36,
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 36,
+     "words": "vast, geometric stone circle",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2181",
+     "place": "the vast, geometric stone circle",
+     "verdict": "yes"
+    },
+    {
+     "line": 36,
+     "words": "At the center of",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2094",
+     "place": "the vast, geometric stone circle",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 36,
+     "kind": "surroundings",
+     "words": "At the center of the vast, geometric stone circle",
+     "occ": [
+      "w2094",
+      "w20occ21",
+      "w2070",
+      "w38occ12",
+      "w20occ22",
+      "w2181",
+      "p26occ19",
+      "w1175",
+      "w340occ4",
+      "w5052"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2094",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 642,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n36 | surroundings | At the center of the vast, geometric stone circle"
+  },
+  {
+   "key": "empty crater floor",
+   "variants": [
+    {
+     "surface": "empty crater floor",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w6677occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6677occ2",
+     "occs": [
+      "w6677occ2",
+      "w1256",
+      "w3710"
+     ],
+     "line": 40,
+     "text": "empty crater floor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "empty crater floor",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 40,
+     "words": "empty crater floor",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6677occ2",
+     "place": "empty crater floor",
+     "verdict": "yes"
+    },
+    {
+     "line": 40,
+     "words": "spiraling tower of woven light and solidified shadow",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1945",
+     "place": "empty crater floor",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "star-flecked blackness",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w3013",
+     "place": "empty crater floor",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 40,
+     "kind": "appearance",
+     "words": "empty crater floor",
+     "occ": [
+      "w6677occ2",
+      "w1256",
+      "w3710"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6677occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 40,
+     "kind": "appearance",
+     "words": "spiraling tower of woven light and solidified shadow",
+     "occ": [
+      "w1945",
+      "w3501",
+      "w38occ14",
+      "w1812",
+      "w1136occ3",
+      "w24occ7",
+      "w1210",
+      "w799"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1945",
+     "in_pass2": true
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "star-flecked blackness",
+     "occ": [
+      "w3013",
+      "p189occ10",
+      "w12365",
+      "w16127"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w3013",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 716,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n40 | appearance | empty crater floor\n40 | appearance | spiraling tower of woven light and solidified shadow\n40 | surroundings | star-flecked blackness"
+  },
+  {
+   "key": "spiraling tower",
+   "variants": [
+    {
+     "surface": "a spiraling tower",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ19"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1945",
+     "occs": [
+      "w1945",
+      "w3501"
+     ],
+     "line": 40,
+     "text": "spiraling tower",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a spiraling tower",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 40,
+     "words": "spiraling tower of woven light and solidified shadow",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1945",
+     "place": "a spiraling tower",
+     "verdict": "yes"
+    },
+    {
+     "line": 40,
+     "words": "piercing the star-flecked blackness",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10954",
+     "place": "a spiraling tower",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 40,
+     "kind": "appearance",
+     "words": "a spiraling tower of woven light and solidified shadow",
+     "occ": [
+      "w27occ19",
+      "w1945",
+      "w3501",
+      "w38occ14",
+      "w1812",
+      "w1136occ3",
+      "w24occ7",
+      "w1210",
+      "w799"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ19",
+     "in_pass2": true
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "piercing the star-flecked blackness",
+     "occ": [
+      "w10954",
+      "w20occ25",
+      "w3013",
+      "p189occ10",
+      "w12365",
+      "w16127"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10954",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 710,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n40 | appearance | a spiraling tower of woven light and solidified shadow\n40 | surroundings | piercing the star-flecked blackness"
+  },
+  {
+   "key": "reality",
+   "variants": [
+    {
+     "surface": "reality",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w62occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w62",
+     "occs": [
+      "w62"
+     ],
+     "line": 44,
+     "text": "reality",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w62occ2",
+     "occs": [
+      "w62occ2"
+     ],
+     "line": 136,
+     "text": "reality",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w62occ3",
+     "occs": [
+      "w62occ3"
+     ],
+     "line": 202,
+     "text": "reality",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w62occ4",
+     "occs": [
+      "w62occ4"
+     ],
+     "line": 222,
+     "text": "reality",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     44,
+     44
+    ],
+    [
+     136,
+     136
+    ],
+    [
+     202,
+     202
+    ],
+    [
+     222,
+     222
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "reality",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    44,
+    136,
+    202,
+    222
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 905,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | figurative"
+  },
+  {
+   "key": "ancient rock",
+   "variants": [
+    {
+     "surface": "ancient rock",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w821occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w821occ2",
+     "occs": [
+      "w821occ2",
+      "w632occ3"
+     ],
+     "line": 46,
+     "text": "ancient rock",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ancient rock",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 46,
+     "words": "ancient rock",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w821occ2",
+     "place": "ancient rock",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "the tower's entrance",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w20occ29",
+     "place": "ancient rock",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 46,
+     "kind": "place",
+     "words": "ancient rock",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n46 | place | ancient rock"
+  },
+  {
+   "key": "door",
+   "variants": [
+    {
+     "surface": "a door",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ99"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6984",
+     "occs": [
+      "w6984"
+     ],
+     "line": 50,
+     "text": "door",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6984occ2",
+     "occs": [
+      "w6984occ2"
+     ],
+     "line": 74,
+     "text": "door",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6984occ3",
+     "occs": [
+      "w6984occ3"
+     ],
+     "line": 163,
+     "text": "door",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     163,
+     163
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a door",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    50,
+    74,
+    163
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 163,
+     "words": "a door he could not see",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ99",
+     "place": "a door",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 50,
+     "kind": "figurative",
+     "words": "a door I cannot see",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 74,
+     "kind": "place",
+     "words": "the chamber without a door",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 163,
+     "kind": "place",
+     "words": "a door he could not see",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 781,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | place\nf1 | yes\n50 | figurative | a door I cannot see\n74 | place | the chamber without a door\n163 | place | a door he could not see"
+  },
+  {
+   "key": "orion territory",
+   "variants": [
+    {
+     "surface": "Orion territory",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w16132"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16132",
+     "occs": [
+      "w16132",
+      "w2710"
+     ],
+     "line": 54,
+     "text": "Orion territory",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Orion territory",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 683,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Orion territory"
+  },
+  {
+   "key": "atrium",
+   "variants": [
+    {
+     "surface": "an atrium",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w1138occ4"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16137",
+     "occs": [
+      "w16137"
+     ],
+     "line": 62,
+     "text": "atrium",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "an atrium",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 62,
+     "words": "impossible geometry",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w802",
+     "place": "an atrium",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "condensed starlight",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w7372",
+     "place": "an atrium",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "obsidian",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4603",
+     "place": "an atrium",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "central spiral staircase",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2636",
+     "place": "an atrium",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "ceiling",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4928",
+     "place": "an atrium",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "swirling nebula",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6856",
+     "place": "an atrium",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "Luminescent orbs",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w3751",
+     "place": "an atrium",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "silent",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2944",
+     "place": "an atrium",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "pressure",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w527",
+     "place": "an atrium",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "concentrated thought",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1362",
+     "place": "an atrium",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 62,
+     "kind": "appearance",
+     "words": "an atrium of impossible geometry",
+     "occ": [
+      "w1138occ4",
+      "w16137",
+      "w38occ21",
+      "w802",
+      "w34"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1138occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "A central spiral staircase, seemingly carved from condensed starlight and the memory of obsidian",
+     "occ": [
+      "w233occ5",
+      "w2636",
+      "w1906",
+      "w15489",
+      "p26occ40",
+      "w6186",
+      "w443occ2",
+      "w63occ4",
+      "w7372",
+      "w2749",
+      "w24occ14",
+      "w20occ38",
+      "w768occ3",
+      "w38occ22",
+      "w4603"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w233occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "a ceiling that displayed not rock, but a swirling nebula",
+     "occ": [
+      "w27occ31",
+      "w4928",
+      "w60occ6",
+      "w1393",
+      "w51occ13",
+      "w632occ4",
+      "p26occ42",
+      "w55occ6",
+      "w27occ32",
+      "w6856",
+      "w4477"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ31",
+     "in_pass2": true
+    },
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "Luminescent orbs drifted like slow thoughts",
+     "occ": [
+      "w3751",
+      "w13989",
+      "w2899",
+      "w32",
+      "w473",
+      "w110"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w3751",
+     "in_pass2": true
+    },
+    {
+     "line": 62,
+     "kind": "rule",
+     "words": "It was silent, yet full of a pressure that spoke of concentrated thought spanning millennia",
+     "occ": [
+      "w291occ6",
+      "w69occ8",
+      "w2944",
+      "p26occ43",
+      "w557occ2",
+      "w1819occ2",
+      "w38occ24",
+      "w27occ34",
+      "w527",
+      "w60occ7",
+      "w2216",
+      "w38occ25",
+      "w1362",
+      "w23",
+      "w5881",
+      "w491"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w291occ6",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 762,
+    "generated_tokens": 145,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\n62 | appearance | an atrium of impossible geometry\n62 | surroundings | A central spiral staircase, seemingly carved from condensed starlight and the memory of obsidian\n62 | surroundings | a ceiling that displayed not rock, but a swirling nebula\n62 | surroundings | Luminescent orbs drifted like slow thoughts\n62 | rule | It was silent, yet full of a pressure that spoke of concentrated thought spanning millennia"
+  },
+  {
+   "key": "central spiral staircase",
+   "variants": [
+    {
+     "surface": "A central spiral staircase",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w233occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2636",
+     "occs": [
+      "w2636",
+      "w1906",
+      "w15489"
+     ],
+     "line": 62,
+     "text": "central spiral staircase",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "A central spiral staircase",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 62,
+     "words": "seemingly carved from condensed starlight and the memory of obsidian",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6186",
+     "place": "A central spiral staircase",
+     "verdict": "yes"
+    },
+    {
+     "line": 62,
+     "words": "central spiral staircase",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2636",
+     "place": "A central spiral staircase",
+     "verdict": "yes"
+    },
+    {
+     "line": 62,
+     "words": "ceiling that displayed not rock, but a swirling nebula",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4928",
+     "place": "A central spiral staircase",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "Luminescent orbs drifted like slow thoughts",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w3751",
+     "place": "A central spiral staircase",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "It was silent, yet full of a pressure that spoke of concentrated thought spanning millennia",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w291occ6",
+     "place": "A central spiral staircase",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 62,
+     "kind": "appearance",
+     "words": "seemingly carved from condensed starlight and the memory of obsidian",
+     "occ": [
+      "w6186",
+      "w443occ2",
+      "w63occ4",
+      "w7372",
+      "w2749",
+      "w24occ14",
+      "w20occ38",
+      "w768occ3",
+      "w38occ22",
+      "w4603"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6186",
+     "in_pass2": true
+    },
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "ceiling that displayed not rock, but a swirling nebula",
+     "occ": [
+      "w4928",
+      "w60occ6",
+      "w1393",
+      "w51occ13",
+      "w632occ4",
+      "p26occ42",
+      "w55occ6",
+      "w27occ32",
+      "w6856",
+      "w4477"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4928",
+     "in_pass2": true
+    },
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "Luminescent orbs drifted like slow thoughts",
+     "occ": [
+      "w3751",
+      "w13989",
+      "w2899",
+      "w32",
+      "w473",
+      "w110"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w3751",
+     "in_pass2": true
+    },
+    {
+     "line": 62,
+     "kind": "rule",
+     "words": "It was silent, yet full of a pressure that spoke of concentrated thought spanning millennia",
+     "occ": [
+      "w291occ6",
+      "w69occ8",
+      "w2944",
+      "p26occ43",
+      "w557occ2",
+      "w1819occ2",
+      "w38occ24",
+      "w27occ34",
+      "w527",
+      "w60occ7",
+      "w2216",
+      "w38occ25",
+      "w1362",
+      "w23",
+      "w5881",
+      "w491"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w291occ6",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 760,
+    "generated_tokens": 101,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n62 | appearance | seemingly carved from condensed starlight and the memory of obsidian\n62 | surroundings | ceiling that displayed not rock, but a swirling nebula\n62 | surroundings | Luminescent orbs drifted like slow thoughts\n62 | rule | It was silent, yet full of a pressure that spoke of concentrated thought spanning millennia"
+  },
+  {
+   "key": "ceiling",
+   "variants": [
+    {
+     "surface": "a ceiling",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ31"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4928",
+     "occs": [
+      "w4928"
+     ],
+     "line": 62,
+     "text": "ceiling",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a ceiling",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 62,
+     "words": "a ceiling that displayed not rock, but a swirling nebula",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ31",
+     "place": "a ceiling",
+     "verdict": "yes"
+    },
+    {
+     "line": 62,
+     "words": "seemingly carved from condensed starlight and the memory of obsidian",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6186",
+     "place": "a ceiling",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "Luminescent orbs drifted like slow thoughts",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w3751",
+     "place": "a ceiling",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "It was silent, yet full of a pressure that spoke of concentrated thought spanning millennia",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w291occ6",
+     "place": "a ceiling",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 62,
+     "kind": "appearance",
+     "words": "a ceiling that displayed not rock, but a swirling nebula",
+     "occ": [
+      "w27occ31",
+      "w4928",
+      "w60occ6",
+      "w1393",
+      "w51occ13",
+      "w632occ4",
+      "p26occ42",
+      "w55occ6",
+      "w27occ32",
+      "w6856",
+      "w4477"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ31",
+     "in_pass2": true
+    },
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "The air thrummed with a low-frequency pulse—the sound of time pooling. Luminescent orbs drifted like slow thoughts. It was silent, yet full of a pressure that spoke of concentrated thought spanning millennia.",
+     "occ": [
+      "w10occ11",
+      "w1245occ2",
+      "w12179",
+      "w88occ5",
+      "w27occ33",
+      "w1365occ2",
+      "p189occ12",
+      "w1015",
+      "w1838",
+      "p9occ6",
+      "w20occ39",
+      "w567",
+      "w38occ23",
+      "w328occ3",
+      "w1171",
+      "p7occ49",
+      "w3751",
+      "w13989",
+      "w2899",
+      "w32",
+      "w473",
+      "w110",
+      "p7occ50",
+      "w291occ6",
+      "w69occ8",
+      "w2944",
+      "p26occ43",
+      "w557occ2",
+      "w1819occ2",
+      "w38occ24",
+      "w27occ34",
+      "w527",
+      "w60occ7",
+      "w2216",
+      "w38occ25",
+      "w1362",
+      "w23",
+      "w5881",
+      "w491",
+      "p7occ51"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10occ11",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 755,
+    "generated_tokens": 91,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n62 | appearance | a ceiling that displayed not rock, but a swirling nebula\n62 | surroundings | The air thrummed with a low-frequency pulse—the sound of time pooling. Luminescent orbs drifted like slow thoughts. It was silent, yet full of a pressure that spoke of concentrated thought spanning millennia."
+  },
+  {
+   "key": "forgotten valley",
+   "variants": [
+    {
+     "surface": "a forgotten valley",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ35"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2318",
+     "occs": [
+      "w2318",
+      "w2643"
+     ],
+     "line": 64,
+     "text": "forgotten valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a forgotten valley",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 64,
+     "kind": "place",
+     "words": "a forgotten valley on Earth",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 627,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n64 | place | a forgotten valley on Earth"
+  },
+  {
+   "key": "archway",
+   "variants": [
+    {
+     "surface": "an archway",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w1138occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11597",
+     "occs": [
+      "w11597"
+     ],
+     "line": 66,
+     "text": "archway",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "an archway",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 66,
+     "words": "pulsing with deep blues and blacks",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2803",
+     "place": "an archway",
+     "verdict": "yes"
+    },
+    {
+     "line": 66,
+     "words": "an archway",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1138occ5",
+     "place": "an archway",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 66,
+     "kind": "appearance",
+     "words": "pulsing with deep blues and blacks",
+     "occ": [
+      "w2803",
+      "w88occ6",
+      "w494occ2",
+      "w1724",
+      "w24occ15",
+      "w13785"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2803",
+     "in_pass2": true
+    },
+    {
+     "line": 66,
+     "kind": "alias",
+     "words": "the Archive of Unlight",
+     "occ": [
+      "w20occ41",
+      "w16138",
+      "w38occ28",
+      "w16139"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w20occ41",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 678,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n66 | appearance | pulsing with deep blues and blacks\n66 | alias | the Archive of Unlight"
+  },
+  {
+   "key": "archive of unlight",
+   "variants": [
+    {
+     "surface": "the Archive of Unlight",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ41"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16138",
+     "occs": [
+      "w16138",
+      "w38occ28",
+      "w16139"
+     ],
+     "line": 66,
+     "text": "Archive of Unlight",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Archive of Unlight",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 66,
+     "words": "pulsing with deep blues and blacks",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2803",
+     "place": "the Archive of Unlight",
+     "verdict": "yes"
+    },
+    {
+     "line": 66,
+     "words": "an archway",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1138occ5",
+     "place": "the Archive of Unlight",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 66,
+     "kind": "surroundings",
+     "words": "pulsing with deep blues and blacks",
+     "occ": [
+      "w2803",
+      "w88occ6",
+      "w494occ2",
+      "w1724",
+      "w24occ15",
+      "w13785"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2803",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 669,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n66 | surroundings | pulsing with deep blues and blacks"
+  },
+  {
+   "key": "corridors",
+   "variants": [
+    {
+     "surface": "corridors",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w2206"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2206",
+     "occs": [
+      "w2206"
+     ],
+     "line": 74,
+     "text": "corridors",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     74,
+     74
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "corridors",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    74
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 74,
+     "words": "seemed to lengthen and contract based on his breath",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w780occ2",
+     "place": "corridors",
+     "verdict": "yes"
+    },
+    {
+     "line": 74,
+     "words": "corridors",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2206",
+     "place": "corridors",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 74,
+     "kind": "appearance",
+     "words": "corridors that seemed to lengthen and contract based on his breath",
+     "occ": [
+      "w2206",
+      "w60occ9",
+      "w780occ2",
+      "w71occ9",
+      "w16143",
+      "w24occ16",
+      "w14102",
+      "w1540",
+      "w605occ4",
+      "w136occ11",
+      "w2163"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2206",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 648,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n74 | appearance | corridors that seemed to lengthen and contract based on his breath"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ45"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 74,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 161,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     74,
+     74
+    ],
+    [
+     161,
+     161
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    74,
+    161
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 74,
+     "words": "a space that simply accepted him",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ38",
+     "place": "the chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 161,
+     "kind": "appearance",
+     "words": "a simple chamber of stone",
+     "occ": [
+      "w27occ96",
+      "w985",
+      "w2662occ2",
+      "w38occ65",
+      "w340occ5"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ96",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 750,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n161 | appearance | a simple chamber of stone"
+  },
+  {
+   "key": "fracture nexus",
+   "variants": [
+    {
+     "surface": "The Fracture Nexus",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w10occ14"
+    },
+    {
+     "surface": "the Fracture Nexus",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ99"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w3946",
+     "occs": [
+      "w3946",
+      "w2766"
+     ],
+     "line": 76,
+     "text": "Fracture Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w3946occ2",
+     "occs": [
+      "w3946occ2",
+      "w2766occ6"
+     ],
+     "line": 169,
+     "text": "Fracture Nexus",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     74,
+     78
+    ],
+    [
+     169,
+     169
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Fracture Nexus",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "the Fracture Nexus",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    74,
+    76,
+    78,
+    169,
+    171
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 78,
+     "words": "sphere of muted gold",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w8647",
+     "place": "The Fracture Nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 78,
+     "words": "translucent layers of vellum",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1225",
+     "place": "The Fracture Nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 78,
+     "words": "shimmering threads of causality",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4844",
+     "place": "The Fracture Nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "searing, weightless clarity",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w7174",
+     "place": "the Fracture Nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "shelves that spiraled up into mist-shrouded heights",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4995",
+     "place": "the Fracture Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "crystals that pulsed with soft light",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6263",
+     "place": "the Fracture Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "orbs of liquid memory",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w13989occ2",
+     "place": "the Fracture Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "tablets of smokey quartz",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w9500",
+     "place": "the Fracture Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "light that moved",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1136occ5",
+     "place": "the Fracture Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 171,
+     "words": "towering shelf of shadow-stuff",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2174",
+     "place": "the Fracture Nexus",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 76,
+     "kind": "place",
+     "words": "The Fracture Nexus.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 78,
+     "kind": "place",
+     "words": "It was not a room, but a visualization. A sphere of muted gold, within which the past, present, and potential futures overlapped like translucent layers of vellum. Here, a battle raged in silence. There, a peace treaty was signed. In another layer, a child was born, a star died, a love was confessed. All happening at once, connected by shimmering threads of causality.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 169,
+     "kind": "place",
+     "words": "After the searing, weightless clarity of the Fracture Nexus, the silence of the Guild's main library was a physical relief. It was a cavernous space that defied simple geometry, with shelves that spiraled up into mist-shrouded heights, holding not books, but contained echoes: crystals that pulsed with soft light, swirling orbs of liquid memory, tablets of smokey quartz etched with light that moved.",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 171,
+     "kind": "no",
+     "words": "Kyh was there, standing perfectly still before a towering shelf of shadow-stuff, her form almost merging with it. She didn't turn as Geralt approached.",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.2,
+    "truncated": false,
+    "prompt_tokens": 1019,
+    "generated_tokens": 297,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\n76 | place | The Fracture Nexus.\n78 | place | It was not a room, but a visualization. A sphere of muted gold, within which the past, present, and potential futures overlapped like translucent layers of vellum. Here, a battle raged in silence. There, a peace treaty was signed. In another layer, a child was born, a star died, a love was confessed. All happening at once, connected by shimmering threads of causality.\n169 | place | After the searing, weightless clarity of the Fracture Nexus, the silence of the Guild's main library was a physical relief. It was a cavernous space that defied simple geometry, with shelves that spiraled up into mist-shrouded heights, holding not books, but contained echoes: crystals that pulsed with soft light, swirling orbs of liquid memory, tablets of smokey quartz etched with light that moved.\n171 | no | Kyh was there, standing perfectly still before a towering shelf of shadow-stuff, her form almost merging with it. She didn't turn as Geralt approached."
+  },
+  {
+   "key": "lotus position",
+   "variants": [
+    {
+     "surface": "a lotus position",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ46"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16147",
+     "occs": [
+      "w16147",
+      "w274"
+     ],
+     "line": 80,
+     "text": "lotus position",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     80,
+     80
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nexus",
+   "variants": [
+    {
+     "surface": "the Nexus",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ55"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2766",
+     "occs": [
+      "w2766"
+     ],
+     "line": 76,
+     "text": "Nexus",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2766occ2",
+     "occs": [
+      "w2766occ2"
+     ],
+     "line": 100,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2766occ3",
+     "occs": [
+      "w2766occ3"
+     ],
+     "line": 122,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w3496",
+     "occs": [
+      "w3496"
+     ],
+     "line": 126,
+     "text": "nexus",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2766occ4",
+     "occs": [
+      "w2766occ4"
+     ],
+     "line": 144,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2766occ5",
+     "occs": [
+      "w2766occ5"
+     ],
+     "line": 161,
+     "text": "Nexus",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2766occ6",
+     "occs": [
+      "w2766occ6"
+     ],
+     "line": 169,
+     "text": "Nexus",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     74,
+     78
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     161,
+     161
+    ],
+    [
+     169,
+     169
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Nexus",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    74,
+    76,
+    78,
+    100,
+    122,
+    126,
+    144,
+    161,
+    169
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 1275,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | other\no5 | place\no6 | place\no7 | figurative"
+  },
+  {
+   "key": "forgotten forest",
+   "variants": [
+    {
+     "surface": "a forgotten forest",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ60"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2318occ2",
+     "occs": [
+      "w2318occ2",
+      "w1413"
+     ],
+     "line": 100,
+     "text": "forgotten forest",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a forgotten forest",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    100
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 100,
+     "words": "a single leaf detaching from a tree",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ58",
+     "place": "a forgotten forest",
+     "verdict": "no"
+    },
+    {
+     "line": 100,
+     "words": "a forest floor",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ61",
+     "place": "a forgotten forest",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 100,
+     "kind": "place",
+     "words": "a forgotten forest",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n100 | place | a forgotten forest"
+  },
+  {
+   "key": "forest floor",
+   "variants": [
+    {
+     "surface": "a forest floor",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ61"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1413occ2",
+     "occs": [
+      "w1413occ2",
+      "w3710occ2"
+     ],
+     "line": 100,
+     "text": "forest floor",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     100,
+     100
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a forest floor",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    100
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 100,
+     "words": "a single leaf detaching from a tree",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ58",
+     "place": "a forest floor",
+     "verdict": "no"
+    },
+    {
+     "line": 100,
+     "words": "forest floor",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1413occ2",
+     "place": "a forest floor",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 100,
+     "kind": "place",
+     "words": "a forest floor",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 637,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n100 | place | a forest floor"
+  },
+  {
+   "key": "nexus point",
+   "variants": [
+    {
+     "surface": "a nexus point",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ77"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w3496",
+     "occs": [
+      "w3496",
+      "w279"
+     ],
+     "line": 126,
+     "text": "nexus point",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a nexus point",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 126,
+     "words": "at a nexus point",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w220occ6",
+     "place": "a nexus point",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 126,
+     "kind": "place",
+     "words": "a nexus point",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n126 | place | a nexus point"
+  },
+  {
+   "key": "enheduanna's core",
+   "variants": [
+    {
+     "surface": "Enheduanna's core",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w15973"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w15973",
+     "occs": [
+      "w15973",
+      "p117occ17",
+      "w104"
+     ],
+     "line": 147,
+     "text": "Enheduanna's core",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     146,
+     149
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Enheduanna's core",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    146,
+    147,
+    148,
+    149
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 147,
+     "words": "core",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w104",
+     "place": "Enheduanna's core",
+     "verdict": "yes"
+    },
+    {
+     "line": 147,
+     "words": "temporal energy",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w133",
+     "place": "Enheduanna's core",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 147,
+     "kind": "place",
+     "words": "Enheduanna's core",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 733,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n147 | place | Enheduanna's core"
+  },
+  {
+   "key": "wilderness",
+   "variants": [
+    {
+     "surface": "the wilderness",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ83"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10749",
+     "occs": [
+      "w10749"
+     ],
+     "line": 148,
+     "text": "wilderness",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     146,
+     149
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the wilderness",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    146,
+    147,
+    148,
+    149
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 714,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the wilderness"
+  },
+  {
+   "key": "simple chamber of stone",
+   "variants": [
+    {
+     "surface": "a simple chamber of stone",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ96"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w985",
+     "occs": [
+      "w985",
+      "w2662occ2",
+      "w38occ65",
+      "w340occ5"
+     ],
+     "line": 161,
+     "text": "simple chamber of stone",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     161,
+     161
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a simple chamber of stone",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    161
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 161,
+     "words": "a simple chamber of stone",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ96",
+     "place": "a simple chamber of stone",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 161,
+     "kind": "place",
+     "words": "a simple chamber of stone",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n161 | place | a simple chamber of stone"
+  },
+  {
+   "key": "silent moon",
+   "variants": [
+    {
+     "surface": "the silent Moon",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ96"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2944occ3",
+     "occs": [
+      "w2944occ3",
+      "w16116occ4"
+     ],
+     "line": 163,
+     "text": "silent Moon",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     163,
+     163
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the silent Moon",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    163
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 163,
+     "words": "silent",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2944occ3",
+     "place": "the silent Moon",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 163,
+     "kind": "appearance",
+     "words": "silent Moon",
+     "occ": [
+      "w2944occ3",
+      "w16116occ4"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2944occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 625,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n163 | appearance | silent Moon"
+  },
+  {
+   "key": "guild's main library",
+   "variants": [
+    {
+     "surface": "the Guild's main library",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ101"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16135occ3",
+     "occs": [
+      "w16135occ3",
+      "p117occ19",
+      "w7435",
+      "w262occ3"
+     ],
+     "line": 169,
+     "text": "Guild's main library",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     169,
+     169
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Guild's main library",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    169,
+    171
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 169,
+     "words": "silence of the Guild's main library was a physical relief",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w665occ4",
+     "place": "the Guild's main library",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "cavernous space",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11625",
+     "place": "the Guild's main library",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "defied simple geometry",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w5763",
+     "place": "the Guild's main library",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "shelves that spiraled up into mist-shrouded heights",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4995",
+     "place": "the Guild's main library",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "crystals",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6263",
+     "place": "the Guild's main library",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "pulsed with soft light",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2167occ2",
+     "place": "the Guild's main library",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "orbs of liquid memory",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w13989occ2",
+     "place": "the Guild's main library",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "tablets of smokey quartz",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w9500",
+     "place": "the Guild's main library",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "etched with light that moved",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4605occ2",
+     "place": "the Guild's main library",
+     "verdict": "yes"
+    },
+    {
+     "line": 171,
+     "words": "towering shelf of shadow-stuff",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2174",
+     "place": "the Guild's main library",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 169,
+     "kind": "appearance",
+     "words": "a cavernous space that defied simple geometry, with shelves that spiraled up into mist-shrouded heights, holding not books, but contained echoes: crystals that pulsed with soft light, swirling orbs of liquid memory, tablets of smokey quartz etched with light that moved",
+     "occ": [
+      "w27occ102",
+      "w11625",
+      "w190occ4",
+      "w60occ17",
+      "w5763",
+      "w985occ2",
+      "w34occ2",
+      "p26occ129",
+      "w88occ16",
+      "w4995",
+      "w60occ18",
+      "w12160",
+      "w1006occ2",
+      "w65occ9",
+      "w1363",
+      "p189occ28",
+      "w12143",
+      "w8114",
+      "p26occ130",
+      "w2162",
+      "w51occ27",
+      "w8899",
+      "p26occ131",
+      "w55occ12",
+      "w2655",
+      "w2400",
+      "p4occ16",
+      "w6263",
+      "w60occ19",
+      "w2167occ2",
+      "w88occ17",
+      "w1723occ3",
+      "w1136occ4",
+      "p26occ132",
+      "w6856occ2",
+      "w13989occ2",
+      "w38occ70",
+      "w33",
+      "w768occ5",
+      "p26occ133",
+      "w9500",
+      "w38occ71",
+      "w16190",
+      "w15612",
+      "w4605occ2",
+      "w88occ18",
+      "w1136occ5",
+      "w60occ20",
+      "w457occ3"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ102",
+     "in_pass2": true
+    },
+    {
+     "line": 169,
+     "kind": "surroundings",
+     "words": "silence",
+     "occ": [
+      "w665occ4"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w665occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 169,
+     "kind": "former_state",
+     "words": "holding not books, but contained echoes",
+     "occ": [
+      "w2162",
+      "w51occ27",
+      "w8899",
+      "p26occ131",
+      "w55occ12",
+      "w2655",
+      "w2400"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2162",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 871,
+    "generated_tokens": 142,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | no\n169 | appearance | a cavernous space that defied simple geometry, with shelves that spiraled up into mist-shrouded heights, holding not books, but contained echoes: crystals that pulsed with soft light, swirling orbs of liquid memory, tablets of smokey quartz etched with light that moved\n169 | surroundings | silence\n169 | former_state | holding not books, but contained echoes"
+  },
+  {
+   "key": "cavernous space",
+   "variants": [
+    {
+     "surface": "a cavernous space",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ102"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11625",
+     "occs": [
+      "w11625",
+      "w190occ4"
+     ],
+     "line": 169,
+     "text": "cavernous space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     169,
+     169
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a cavernous space",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    169,
+    171
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 169,
+     "words": "cavernous space",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11625",
+     "place": "a cavernous space",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "defied simple geometry",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w5763",
+     "place": "a cavernous space",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "shelves that spiraled up into mist-shrouded heights",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4995",
+     "place": "a cavernous space",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "crystals",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6263",
+     "place": "a cavernous space",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "soft light",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1723occ3",
+     "place": "a cavernous space",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "orbs of liquid memory",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w13989occ2",
+     "place": "a cavernous space",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "tablets of smokey quartz",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w9500",
+     "place": "a cavernous space",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "light that moved",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1136occ5",
+     "place": "a cavernous space",
+     "verdict": "no"
+    },
+    {
+     "line": 171,
+     "words": "towering shelf of shadow-stuff",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2174",
+     "place": "a cavernous space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 169,
+     "kind": "appearance",
+     "words": "a cavernous space that defied simple geometry",
+     "occ": [
+      "w27occ102",
+      "w11625",
+      "w190occ4",
+      "w60occ17",
+      "w5763",
+      "w985occ2",
+      "w34occ2"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ102",
+     "in_pass2": true
+    },
+    {
+     "line": 169,
+     "kind": "surroundings",
+     "words": "shelves that spiraled up into mist-shrouded heights",
+     "occ": [
+      "w4995",
+      "w60occ18",
+      "w12160",
+      "w1006occ2",
+      "w65occ9",
+      "w1363",
+      "p189occ28",
+      "w12143",
+      "w8114"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4995",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 169,
+     "kind": "inhabitant",
+     "words": "Kyh was there",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 840,
+    "generated_tokens": 96,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n169 | appearance | a cavernous space that defied simple geometry\n169 | surroundings | shelves that spiraled up into mist-shrouded heights\n169 | inhabitant | Kyh was there"
+  },
+  {
+   "key": "shelves",
+   "variants": [
+    {
+     "surface": "shelves",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w4995"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4995",
+     "occs": [
+      "w4995"
+     ],
+     "line": 169,
+     "text": "shelves",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4995occ2",
+     "occs": [
+      "w4995occ2"
+     ],
+     "line": 190,
+     "text": "shelves",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     169,
+     169
+    ],
+    [
+     190,
+     190
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "shelves",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    169,
+    171,
+    190
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 169,
+     "words": "cavernous space",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w11625",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "spiraled up into mist-shrouded heights",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w12160",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "shelves",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4995",
+     "place": "shelves",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "crystals",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w6263",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "soft light",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1723occ3",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "orbs of liquid memory",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w13989occ2",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "tablets of smokey quartz",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w9500",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 169,
+     "words": "light that moved",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1136occ5",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 171,
+     "words": "shadow-stuff",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w799occ3",
+     "place": "shelves",
+     "verdict": "no"
+    },
+    {
+     "line": 171,
+     "words": "towering shelf",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2174",
+     "place": "shelves",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 169,
+     "kind": "appearance",
+     "words": "shelves that spiraled up into mist-shrouded heights",
+     "occ": [
+      "w4995",
+      "w60occ18",
+      "w12160",
+      "w1006occ2",
+      "w65occ9",
+      "w1363",
+      "p189occ28",
+      "w12143",
+      "w8114"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4995",
+     "in_pass2": true
+    },
+    {
+     "line": 169,
+     "kind": "surroundings",
+     "words": "holding not books, but contained echoes: crystals that pulsed with soft light, swirling orbs of liquid memory, tablets of smokey quartz etched with light that moved",
+     "occ": [
+      "w2162",
+      "w51occ27",
+      "w8899",
+      "p26occ131",
+      "w55occ12",
+      "w2655",
+      "w2400",
+      "p4occ16",
+      "w6263",
+      "w60occ19",
+      "w2167occ2",
+      "w88occ17",
+      "w1723occ3",
+      "w1136occ4",
+      "p26occ132",
+      "w6856occ2",
+      "w13989occ2",
+      "w38occ70",
+      "w33",
+      "w768occ5",
+      "p26occ133",
+      "w9500",
+      "w38occ71",
+      "w16190",
+      "w15612",
+      "w4605occ2",
+      "w88occ18",
+      "w1136occ5",
+      "w60occ20",
+      "w457occ3"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2162",
+     "in_pass2": true
+    },
+    {
+     "line": 171,
+     "kind": "surroundings",
+     "words": "a towering shelf of shadow-stuff",
+     "occ": [
+      "w27occ103",
+      "w2174",
+      "w6127",
+      "w38occ72",
+      "w799occ3",
+      "p189occ29",
+      "w16191"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ103",
+     "in_pass2": true
+    },
+    {
+     "line": 190,
+     "kind": "former_state",
+     "words": "melted away into a sea of silvery, non-light",
+     "occ": [
+      "w4843",
+      "w1264occ4",
+      "w65occ12",
+      "w27occ117",
+      "w462",
+      "w38occ84",
+      "w16201",
+      "p26occ155",
+      "w1850",
+      "p189occ31",
+      "w1136occ8"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4843",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 926,
+    "generated_tokens": 152,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | yes\n169 | appearance | shelves that spiraled up into mist-shrouded heights\n169 | surroundings | holding not books, but contained echoes: crystals that pulsed with soft light, swirling orbs of liquid memory, tablets of smokey quartz etched with light that moved\n171 | surroundings | a towering shelf of shadow-stuff\n190 | former_state | melted away into a sea of silvery, non-light"
+  },
+  {
+   "key": "mist-shrouded heights",
+   "variants": [
+    {
+     "surface": "mist-shrouded heights",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w1363"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1363",
+     "occs": [
+      "w1363",
+      "p189occ28",
+      "w12143",
+      "w8114"
+     ],
+     "line": 169,
+     "text": "mist-shrouded heights",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     169,
+     169
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mist-shrouded heights",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    169
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 169,
+     "words": "shelves that spiraled up into mist-shrouded heights",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4995",
+     "place": "mist-shrouded heights",
+     "verdict": "yes"
+    },
+    {
+     "line": 169,
+     "words": "mist-shrouded heights",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1363",
+     "place": "mist-shrouded heights",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 169,
+     "kind": "surroundings",
+     "words": "shelves that spiraled up into mist-shrouded heights",
+     "occ": [
+      "w4995",
+      "w60occ18",
+      "w12160",
+      "w1006occ2",
+      "w65occ9",
+      "w1363",
+      "p189occ28",
+      "w12143",
+      "w8114"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4995",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 716,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n169 | surroundings | shelves that spiraled up into mist-shrouded heights"
+  },
+  {
+   "key": "towering shelf of shadow-stuff",
+   "variants": [
+    {
+     "surface": "a towering shelf of shadow-stuff",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ103"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2174",
+     "occs": [
+      "w2174",
+      "w6127",
+      "w38occ72",
+      "w799occ3",
+      "p189occ29",
+      "w16191"
+     ],
+     "line": 171,
+     "text": "towering shelf of shadow-stuff",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     171,
+     171
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a towering shelf of shadow-stuff",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    171
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 171,
+     "words": "towering shelf of shadow-stuff",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2174",
+     "place": "a towering shelf of shadow-stuff",
+     "verdict": "yes"
+    },
+    {
+     "line": 171,
+     "words": "towering",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w2174",
+     "place": "a towering shelf of shadow-stuff",
+     "verdict": "yes"
+    },
+    {
+     "line": 171,
+     "words": "her form almost merging with it",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w109occ11",
+     "place": "a towering shelf of shadow-stuff",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 171,
+     "kind": "appearance",
+     "words": "a towering shelf of shadow-stuff",
+     "occ": [
+      "w27occ103",
+      "w2174",
+      "w6127",
+      "w38occ72",
+      "w799occ3",
+      "p189occ29",
+      "w16191"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w27occ103",
+     "in_pass2": true
+    },
+    {
+     "line": 171,
+     "kind": "surroundings",
+     "words": "Kyh was there, standing perfectly still before a towering shelf of shadow-stuff, her form almost merging with it. She didn't turn as Geralt approached.",
+     "occ": [
+      "w15603occ8",
+      "w69occ37",
+      "w207occ2",
+      "p26occ134",
+      "w1529occ3",
+      "w1905",
+      "w428",
+      "w326occ4",
+      "w27occ103",
+      "w2174",
+      "w6127",
+      "w38occ72",
+      "w799occ3",
+      "p189occ29",
+      "w16191",
+      "p26occ135",
+      "w109occ11",
+      "w25occ5",
+      "w1080",
+      "w6077",
+      "w88occ19",
+      "w281occ17",
+      "p7occ146",
+      "w771occ6",
+      "w695occ2",
+      "p395occ5",
+      "w4289",
+      "w52occ14",
+      "w6822occ15",
+      "w1579",
+      "p7occ147"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w15603occ8",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 668,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n171 | appearance | a towering shelf of shadow-stuff\n171 | surroundings | Kyh was there, standing perfectly still before a towering shelf of shadow-stuff, her form almost merging with it. She didn't turn as Geralt approached."
+  },
+  {
+   "key": "library",
+   "variants": [
+    {
+     "surface": "the library",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ148"
+    },
+    {
+     "surface": "The library",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w10occ32"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w262",
+     "occs": [
+      "w262"
+     ],
+     "line": 66,
+     "text": "library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w262occ2",
+     "occs": [
+      "w262occ2"
+     ],
+     "line": 66,
+     "text": "library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16188",
+     "occs": [
+      "w16188"
+     ],
+     "line": 167,
+     "text": "LIBRARY",
+     "pass1": "missing",
+     "usage": null
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w262occ3",
+     "occs": [
+      "w262occ3"
+     ],
+     "line": 169,
+     "text": "library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w262occ4",
+     "occs": [
+      "w262occ4"
+     ],
+     "line": 173,
+     "text": "library",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w262occ5",
+     "occs": [
+      "w262occ5"
+     ],
+     "line": 188,
+     "text": "library",
+     "pass1": "model",
+     "usage": null
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w262occ6",
+     "occs": [
+      "w262occ6"
+     ],
+     "line": 214,
+     "text": "library",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w262occ7",
+     "occs": [
+      "w262occ7"
+     ],
+     "line": 276,
+     "text": "library",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     66,
+     66
+    ],
+    [
+     165,
+     169
+    ],
+    [
+     173,
+     173
+    ],
+    [
+     185,
+     190
+    ],
+    [
+     214,
+     214
+    ],
+    [
+     274,
+     278
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the library",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "The library",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    66,
+    165,
+    167,
+    169,
+    173,
+    185,
+    186,
+    188,
+    190,
+    214,
+    274,
+    276,
+    278
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 214,
+     "words": "silver sea",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w7438occ2",
+     "place": "the library",
+     "verdict": "no"
+    },
+    {
+     "line": 214,
+     "words": "on his knees in the library",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w605occ10",
+     "place": "the library",
+     "verdict": "yes"
+    },
+    {
+     "line": 190,
+     "words": "melted away into a sea of silvery, non-light",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4843",
+     "place": "The library",
+     "verdict": "no"
+    },
+    {
+     "line": 190,
+     "words": "adrift in a medium",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4985",
+     "place": "The library",
+     "verdict": "no"
+    },
+    {
+     "line": 190,
+     "words": "The shelves",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10occ33",
+     "place": "The library",
+     "verdict": "yes"
+    },
+    {
+     "line": 190,
+     "words": "the crystals",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w20occ127",
+     "place": "The library",
+     "verdict": "yes"
+    },
+    {
+     "line": 190,
+     "words": "the floor beneath his feet",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w20occ129",
+     "place": "The library",
+     "verdict": "yes"
+    },
+    {
+     "line": 190,
+     "words": "silvery, non-light",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16201",
+     "place": "The library",
+     "verdict": "no"
+    },
+    {
+     "line": 190,
+     "words": "There was no sound",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4648occ7",
+     "place": "The library",
+     "verdict": "no"
+    },
+    {
+     "line": 190,
+     "words": "information happened to him",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1799",
+     "place": "The library",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {
+     "3": "alias",
+     "6": "former_state"
+    },
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 1458,
+    "generated_tokens": 123,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | a library\no2 | place | a library\no3 | alias | THE LIBRARY OF LIVING MEMORY\no4 | place | the Guild's main library\no5 | place | the library\no6 | former_state | dissolved\no7 | place | the library\no8 | place | the library\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | no\nf9 | no\nf10 | no"
+  },
+  {
+   "key": "aisles",
+   "variants": [
+    {
+     "surface": "the aisles",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ108"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16193",
+     "occs": [
+      "w16193"
+     ],
+     "line": 175,
+     "text": "aisles",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     175,
+     175
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the aisles",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    175,
+    177
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 175,
+     "words": "aisles",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16193",
+     "place": "the aisles",
+     "verdict": "yes"
+    },
+    {
+     "line": 175,
+     "words": "Dragon Mail humming a low, curious tone",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4535occ2",
+     "place": "the aisles",
+     "verdict": "no"
+    },
+    {
+     "line": 175,
+     "words": "resonating with the space between them",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1442",
+     "place": "the aisles",
+     "verdict": "no"
+    },
+    {
+     "line": 175,
+     "words": "one harmonic",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w556occ4",
+     "place": "the aisles",
+     "verdict": "no"
+    },
+    {
+     "line": 175,
+     "words": "lower, dissonant key",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w194",
+     "place": "the aisles",
+     "verdict": "no"
+    },
+    {
+     "line": 177,
+     "words": "constellation of motes of light",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w7801",
+     "place": "the aisles",
+     "verdict": "no"
+    },
+    {
+     "line": 177,
+     "words": "rough shape of a robed figure",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1334",
+     "place": "the aisles",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 175,
+     "kind": "surroundings",
+     "words": "the Dragon Mail humming a low, curious tone",
+     "occ": [
+      "w20occ109",
+      "w4535occ2",
+      "w8918occ2",
+      "w6827occ2",
+      "w27occ105",
+      "w1365occ3",
+      "p26occ137",
+      "w517",
+      "w2377"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w20occ109",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 845,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n175 | surroundings | the Dragon Mail humming a low, curious tone"
+  },
+  {
+   "key": "akashic records",
+   "variants": [
+    {
+     "surface": "The Akashic Records",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w10occ31"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w259",
+     "occs": [
+      "w259",
+      "w260"
+     ],
+     "line": 179,
+     "text": "Akashic Records",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     177,
+     181
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Akashic Records",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    177,
+    179,
+    181
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 177,
+     "words": "rough shape of a robed figure",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w1334",
+     "place": "The Akashic Records",
+     "verdict": "no"
+    },
+    {
+     "line": 177,
+     "words": "constellation of motes of light",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w7801",
+     "place": "The Akashic Records",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 179,
+     "kind": "alias",
+     "words": "The Akashic Records",
+     "occ": [
+      "w10occ31",
+      "w259",
+      "w260"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10occ31",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 749,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n179 | alias | The Akashic Records"
+  },
+  {
+   "key": "sea of silvery, non-light",
+   "variants": [
+    {
+     "surface": "a sea of silvery, non-light",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w27occ117"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w462",
+     "occs": [
+      "w462",
+      "w38occ84",
+      "w16201",
+      "p26occ155",
+      "w1850",
+      "p189occ31",
+      "w1136occ8"
+     ],
+     "line": 190,
+     "text": "sea of silvery, non-light",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     190,
+     190
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "spire network",
+   "variants": [
+    {
+     "surface": "THE SPIRE NETWORK",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w5472occ6"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w15131occ2",
+     "occs": [
+      "w15131occ2",
+      "w6293"
+     ],
+     "line": 192,
+     "text": "SPIRE NETWORK",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     190,
+     194
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "THE SPIRE NETWORK",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    190,
+    192,
+    194
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 190,
+     "words": "sea of silvery, non-light",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w462",
+     "place": "THE SPIRE NETWORK",
+     "verdict": "no"
+    },
+    {
+     "line": 190,
+     "words": "no sound",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w828occ4",
+     "place": "THE SPIRE NETWORK",
+     "verdict": "no"
+    },
+    {
+     "line": 194,
+     "words": "fossilized echoes",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w4482",
+     "place": "THE SPIRE NETWORK",
+     "verdict": "no"
+    },
+    {
+     "line": 194,
+     "words": "corpse of godhood",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w8659",
+     "place": "THE SPIRE NETWORK",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 192,
+     "kind": "alias",
+     "words": "CONCEPT: THE SPIRE NETWORK",
+     "occ": [
+      "w16202",
+      "p4occ18",
+      "w5472occ6",
+      "w15131occ2",
+      "w6293"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16202",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 769,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n192 | alias | CONCEPT: THE SPIRE NETWORK"
+  },
+  {
+   "key": "amygdala analogue",
+   "variants": [
+    {
+     "surface": "the Amygdala Analogue",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ134"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16207",
+     "occs": [
+      "w16207",
+      "w16208"
+     ],
+     "line": 198,
+     "text": "Amygdala Analogue",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     198,
+     198
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Amygdala Analogue",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    198
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 198,
+     "words": "The \"Queen's processing facility\" was built directly into the largest fragment",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10occ37",
+     "place": "the Amygdala Analogue",
+     "verdict": "yes"
+    },
+    {
+     "line": 198,
+     "words": "built directly into the largest fragment",
+     "ref": "bureaucratic_debt/tue_lunar_spire#w772",
+     "place": "the Amygdala Analogue",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 198,
+     "kind": "appearance",
+     "words": "the center of primal fear and memory",
+     "occ": [
+      "w20occ135",
+      "w2070occ3",
+      "w38occ91",
+      "w6939",
+      "w1397occ2",
+      "w24occ31",
+      "w768occ7"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w20occ135",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n198 | appearance | the center of primal fear and memory"
+  },
+  {
+   "key": "moon kingdom",
+   "variants": [
+    {
+     "surface": "the Moon Kingdom",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w20occ159"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16116occ6",
+     "occs": [
+      "w16116occ6",
+      "w16224"
+     ],
+     "line": 252,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16116occ7",
+     "occs": [
+      "w16116occ7",
+      "w16224occ2"
+     ],
+     "line": 270,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     252,
+     252
+    ],
+    [
+     270,
+     270
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Moon Kingdom",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    252,
+    270
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 252,
+     "kind": "surroundings",
+     "words": "Moon Kingdom ruins",
+     "occ": [
+      "w16116occ6",
+      "w16224",
+      "w1110"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16116occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 270,
+     "kind": "former_state",
+     "words": "The Moon Kingdom fell",
+     "occ": [
+      "w10occ48",
+      "w16116occ7",
+      "w16224occ2",
+      "w584"
+     ],
+     "ref": "bureaucratic_debt/tue_lunar_spire#w10occ48",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 725,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\n252 | surroundings | Moon Kingdom ruins\n270 | former_state | The Moon Kingdom fell"
+  },
+  {
+   "key": "lunar spire",
+   "variants": [
+    {
+     "surface": "lunar spire",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "bureaucratic_debt/tue_lunar_spire#w16105occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16105",
+     "occs": [
+      "w16105",
+      "w4655"
+     ],
+     "line": 2,
+     "text": "lunar spire",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16106",
+     "occs": [
+      "w16106",
+      "w15131"
+     ],
+     "line": 4,
+     "text": "LUNAR SPIRE",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "bureaucratic_debt/tue_lunar_spire#w16105occ2",
+     "occs": [
+      "w16105occ2",
+      "w4655occ2"
+     ],
+     "line": 300,
+     "text": "lunar spire",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     6
+    ],
+    [
+     298,
+     300
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "lunar spire",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    4,
+    6,
+    298,
+    300
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 682,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | place\no3 | other"
+  }
+ ],
+ "counts": {
+  "subjects": 48,
+  "read": 46,
+  "occurrences": 92,
+  "pass1_model": 55,
+  "pass1_text match": 16,
+  "pass1_missing": 21,
+  "usage": {
+   "place": 69,
+   "figurative": 11,
+   "adjective": 0,
+   "other": 8,
+   "unclear": 0,
+   "null": 4
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 71,
+   "no": 74,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 19,
+   "surroundings": 25,
+   "spatial": 1,
+   "former_state": 5,
+   "function": 6,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 3,
+   "alias": 3
+  },
+  "missed_descriptions": 5,
+  "unverified": 16,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 65.8
+ },
+ "seconds_this_run": 66.0
+}

@@ -1,0 +1,7308 @@
+{
+ "chapter": "blood_and_legacy/falcon_ridge_showdown",
+ "chapter_number": "062",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "06a358be9d2b",
+  "descriptions_sha": "f7a66370baf3"
+ },
+ "source": {
+  "path": "book_11_blood_and_legacy/062_falcon_ridge_showdown.md",
+  "sha256": "00b03282837d1e3732e20c1529b7651876a5de4c48a98a152d954d4603da3211"
+ },
+ "subjects": [
+  {
+   "key": "falcon ridge",
+   "variants": [
+    {
+     "surface": "Falcon Ridge",
+     "types": [
+      "region",
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w14716"
+    },
+    {
+     "surface": "falcon ridge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w10949occ2"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10949",
+     "occs": [
+      "w10949",
+      "w3342"
+     ],
+     "line": 2,
+     "text": "falcon ridge",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w14716",
+     "occs": [
+      "w14716",
+      "w11265"
+     ],
+     "line": 4,
+     "text": "Falcon Ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w14716occ2",
+     "occs": [
+      "w14716occ2",
+      "w11265occ2"
+     ],
+     "line": 26,
+     "text": "Falcon Ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w14716occ3",
+     "occs": [
+      "w14716occ3",
+      "w11265occ3"
+     ],
+     "line": 40,
+     "text": "Falcon Ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w14716occ4",
+     "occs": [
+      "w14716occ4",
+      "w11265occ4"
+     ],
+     "line": 218,
+     "text": "Falcon Ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w14716occ5",
+     "occs": [
+      "w14716occ5",
+      "w11265occ5"
+     ],
+     "line": 282,
+     "text": "Falcon Ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10949occ2",
+     "occs": [
+      "w10949occ2",
+      "w3342occ6"
+     ],
+     "line": 292,
+     "text": "falcon ridge",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     218,
+     218
+    ],
+    [
+     282,
+     282
+    ],
+    [
+     290,
+     292
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Falcon Ridge",
+     "status": "described",
+     "facts": 12
+    },
+    {
+     "surface": "falcon ridge",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    4,
+    6,
+    26,
+    40,
+    218,
+    282,
+    290,
+    292
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "rocky outcropping",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10361",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "fortress under siege",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w12526",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "Ancient stone formations",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "Caves",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17424",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "beneath Falcon Ridge",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w341",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "rocky outcropping",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10361occ2",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "built upon foundations",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w772",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 40,
+     "words": "air around Falcon Ridge began to thicken",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1245",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 40,
+     "words": "churning maelstrom",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11799",
+     "place": "Falcon Ridge",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "around Falcon Ridge",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w267",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 218,
+     "words": "defenders of Falcon Ridge",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5108occ9",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 282,
+     "words": "battle of Falcon Ridge",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5483occ8",
+     "place": "Falcon Ridge",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "unnatural twilight",
+     "occ": [
+      "w6027",
+      "w7891"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w6027",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "advancing shadow of Nibiru",
+     "occ": [
+      "w4669",
+      "w799",
+      "w38",
+      "w4120"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4669",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "cosmic veil",
+     "occ": [
+      "w58",
+      "w10260"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w58",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "Sundrift Valley",
+     "occ": [
+      "w11361",
+      "w4151"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11361",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "rocky outcropping",
+     "occ": [
+      "w10361",
+      "w17266"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10361",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "fortress under siege",
+     "occ": [
+      "w12526",
+      "w976",
+      "w4783"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w12526",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "ceremonial ground",
+     "occ": [
+      "w7458",
+      "w196"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w7458",
+     "in_pass2": false
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "defensible position",
+     "occ": [
+      "w5337",
+      "w274"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5337",
+     "in_pass2": false
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "Ancient stone formations",
+     "occ": [
+      "w3709",
+      "w340",
+      "w1389"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "natural amphitheaters",
+     "occ": [
+      "w1888",
+      "w17422"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1888",
+     "in_pass2": false
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "barriers and fighting positions",
+     "occ": [
+      "w3608",
+      "w24occ3",
+      "w1217",
+      "w2082"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3608",
+     "in_pass2": false
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "Caves",
+     "occ": [
+      "w17424"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17424",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "refuges",
+     "occ": [
+      "w5976"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5976",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "depths beneath Falcon Ridge",
+     "occ": [
+      "w1088",
+      "w341",
+      "w14716occ2",
+      "w11265occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1088",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "rocky outcropping",
+     "occ": [
+      "w10361occ2",
+      "w17266occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10361occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "foundations",
+     "occ": [
+      "w2611"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2611",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "systems and networks",
+     "occ": [
+      "w2649",
+      "w24occ23",
+      "w37"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2649",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "cosmic forces",
+     "occ": [
+      "w58occ2",
+      "w476"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w58occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "air around Falcon Ridge",
+     "occ": [
+      "w1245",
+      "w267",
+      "w14716occ3",
+      "w11265occ3"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1245",
+     "in_pass2": true
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "energies",
+     "occ": [
+      "w6055"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w6055",
+     "in_pass2": false
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "churning maelstrom",
+     "occ": [
+      "w11799",
+      "w5765"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11799",
+     "in_pass2": true
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "shapes",
+     "occ": [
+      "w2934"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2934",
+     "in_pass2": false
+    },
+    {
+     "line": 218,
+     "kind": "surroundings",
+     "words": "defenders of Falcon Ridge",
+     "occ": [
+      "w5108occ9",
+      "w38occ153",
+      "w14716occ4",
+      "w11265occ4"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5108occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 218,
+     "kind": "surroundings",
+     "words": "tools of memory",
+     "occ": [
+      "w2862occ4",
+      "w38occ151",
+      "w768occ11"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2862occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 218,
+     "kind": "surroundings",
+     "words": "instruments of suppression",
+     "occ": [
+      "w4513occ3",
+      "w38occ152",
+      "w3766"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4513occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 282,
+     "kind": "surroundings",
+     "words": "battle of Falcon Ridge",
+     "occ": [
+      "w5483occ8",
+      "w38occ213",
+      "w14716occ5",
+      "w11265occ5"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5483occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 282,
+     "kind": "surroundings",
+     "words": "war for the future of consciousness",
+     "occ": [
+      "w4695occ4",
+      "w324occ34",
+      "w20occ323",
+      "w2638occ4",
+      "w38occ214",
+      "w30occ22"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4695occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 282,
+     "kind": "surroundings",
+     "words": "forces",
+     "occ": [
+      "w476occ11"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w476occ11",
+     "in_pass2": false
+    },
+    {
+     "line": 282,
+     "kind": "surroundings",
+     "words": "Earth's magical development",
+     "occ": [
+      "w116occ5",
+      "p117occ60",
+      "w374",
+      "w2794"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w116occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 290,
+     "kind": "surroundings",
+     "words": "cosmic game",
+     "occ": [
+      "w58occ24",
+      "w11287"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w58occ24",
+     "in_pass2": false
+    },
+    {
+     "line": 290,
+     "kind": "surroundings",
+     "words": "Earth's players",
+     "occ": [
+      "w116occ7",
+      "p117occ62",
+      "w17520"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w116occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 290,
+     "kind": "surroundings",
+     "words": "fate of galaxies",
+     "occ": [
+      "w5541occ4",
+      "w38occ223",
+      "w10920"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5541occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 8.5,
+    "truncated": false,
+    "prompt_tokens": 1460,
+    "generated_tokens": 385,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | other\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | no\nf10 | yes\nf11 | yes\nf12 | yes\n4 | surroundings | unnatural twilight\n4 | surroundings | advancing shadow of Nibiru\n4 | surroundings | cosmic veil\n4 | surroundings | Sundrift Valley\n4 | surroundings | rocky outcropping\n4 | surroundings | fortress under siege\n6 | surroundings | ceremonial ground\n6 | surroundings | defensible position\n6 | surroundings | Ancient stone formations\n6 | surroundings | natural amphitheaters\n6 | surroundings | barriers and fighting positions\n6 | surroundings | Caves\n6 | surroundings | refuges\n26 | surroundings | depths beneath Falcon Ridge\n26 | surroundings | rocky outcropping\n26 | surroundings | foundations\n26 | surroundings | systems and networks\n26 | surroundings | cosmic forces\n40 | surroundings | air around Falcon Ridge\n40 | surroundings | energies\n40 | surroundings | churning maelstrom\n40 | surroundings | shapes\n218 | surroundings | defenders of Falcon Ridge\n218 | surroundings | tools of memory\n218 | surroundings | instruments of suppression\n282 | surroundings | battle of Falcon Ridge\n282 | surroundings | war for the future of consciousness\n282 | surroundings | forces\n282 | surroundings | Earth's magical development\n290 | surroundings | cosmic game\n290 | surroundings | Earth's players\n290 | surroundings | fate of galaxies"
+  },
+  {
+   "key": "sundrift valley",
+   "variants": [
+    {
+     "surface": "Sundrift Valley",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w11361"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11361",
+     "occs": [
+      "w11361",
+      "w4151"
+     ],
+     "line": 4,
+     "text": "Sundrift Valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sundrift Valley",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "unnatural twilight",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w6027",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "advancing shadow",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4669",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "desperate attempts of Earth's sun to pierce the cosmic veil",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2402",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "rocky outcropping",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10361",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "fortress",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w12526",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "Ancient stone formations",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "natural amphitheaters",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1888",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "barriers",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3608",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "fighting positions",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1217",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "Caves",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17424",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "refuges",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5976",
+     "place": "Sundrift Valley",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 4,
+     "kind": "place",
+     "words": "Sundrift Valley",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 6,
+     "kind": "place",
+     "words": "Sundrift",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 886,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n4 | place | Sundrift Valley\n6 | place | Sundrift"
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w116occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 4,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 34,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 86,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 248,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 250,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 252,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w116occ5",
+     "occs": [
+      "w116occ5"
+     ],
+     "line": 282,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w116occ6",
+     "occs": [
+      "w116occ6"
+     ],
+     "line": 286,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w116occ7",
+     "occs": [
+      "w116occ7"
+     ],
+     "line": 290,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     248,
+     248
+    ],
+    [
+     250,
+     250
+    ],
+    [
+     252,
+     252
+    ],
+    [
+     282,
+     282
+    ],
+    [
+     286,
+     286
+    ],
+    [
+     290,
+     290
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    34,
+    86,
+    248,
+    250,
+    252,
+    282,
+    286,
+    290
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.4,
+    "truncated": false,
+    "prompt_tokens": 1580,
+    "generated_tokens": 124,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective\no2 | figurative\no3 | adjective\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | figurative\no1 | adjective | Earth's sun\no2 | figurative | displaced stone and earth\no3 | adjective | earth magic\no4 | place | Earth\no5 | place | Earth\no6 | place | Earth itself\no7 | place | Earth's magical development\no8 | place | Earth\no9 | figurative | Earth's players"
+  },
+  {
+   "key": "rocky outcropping",
+   "variants": [
+    {
+     "surface": "the rocky outcropping",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w20occ6"
+    },
+    {
+     "surface": "The rocky outcropping",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w10occ7"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10361",
+     "occs": [
+      "w10361",
+      "w17266"
+     ],
+     "line": 4,
+     "text": "rocky outcropping",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10361occ2",
+     "occs": [
+      "w10361occ2",
+      "w17266occ2"
+     ],
+     "line": 26,
+     "text": "rocky outcropping",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     26,
+     26
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the rocky outcropping",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "The rocky outcropping",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6,
+    26,
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "rocky outcropping",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10361",
+     "place": "the rocky outcropping",
+     "verdict": "yes"
+    },
+    {
+     "line": 4,
+     "words": "transformed into something that resembled a fortress under siege",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w483",
+     "place": "the rocky outcropping",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "Ancient stone formations",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709",
+     "place": "the rocky outcropping",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "Caves",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17424",
+     "place": "the rocky outcropping",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "foundations that reached back to ages before human memory",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2611",
+     "place": "The rocky outcropping",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "rocky outcropping",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10361occ2",
+     "place": "The rocky outcropping",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "trembling in the ground",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1957",
+     "place": "The rocky outcropping",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "a gathering place for festivals and ceremonies",
+     "occ": [
+      "w27",
+      "w1084",
+      "w2711",
+      "w324occ2",
+      "w14800",
+      "w24occ2",
+      "w17267"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w27",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "function",
+     "words": "served as a gathering place for festivals and ceremonies",
+     "occ": [
+      "w881",
+      "w52",
+      "w27",
+      "w1084",
+      "w2711",
+      "w324occ2",
+      "w14800",
+      "w24occ2",
+      "w17267"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w881",
+     "in_pass2": false
+    },
+    {
+     "line": 4,
+     "kind": "former_state",
+     "words": "had been transformed into something that resembled a fortress under siege",
+     "occ": [
+      "w98occ4",
+      "w244occ2",
+      "w483",
+      "w65",
+      "w128",
+      "w60occ7",
+      "w1394",
+      "w27occ2",
+      "w12526",
+      "w976",
+      "w4783"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w98occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "appearance",
+     "words": "resembled a fortress under siege",
+     "occ": [
+      "w1394",
+      "w27occ2",
+      "w12526",
+      "w976",
+      "w4783"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1394",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "built upon foundations that reached back to ages before human memory",
+     "occ": [
+      "w772",
+      "w2814",
+      "w2611",
+      "w60occ28",
+      "w2612",
+      "w276",
+      "w71occ23",
+      "w5109",
+      "w326",
+      "w5447occ2",
+      "w768occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w772",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "former_state",
+     "words": "not simply a natural formation",
+     "occ": [
+      "w51",
+      "w837",
+      "w27occ11",
+      "w1888occ2",
+      "w152"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w51",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "function",
+     "words": "connected to systems and networks",
+     "occ": [
+      "w1007",
+      "w71occ24",
+      "w2649",
+      "w24occ23",
+      "w37"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1007",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 1064,
+    "generated_tokens": 138,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | yes\nf7 | no\n4 | surroundings | a gathering place for festivals and ceremonies\n4 | function | served as a gathering place for festivals and ceremonies\n4 | former_state | had been transformed into something that resembled a fortress under siege\n4 | appearance | resembled a fortress under siege\n26 | surroundings | built upon foundations that reached back to ages before human memory\n26 | former_state | not simply a natural formation\n26 | function | connected to systems and networks"
+  },
+  {
+   "key": "sundrift",
+   "variants": [
+    {
+     "surface": "Sundrift",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w11361occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11361",
+     "occs": [
+      "w11361"
+     ],
+     "line": 4,
+     "text": "Sundrift",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11361occ2",
+     "occs": [
+      "w11361occ2"
+     ],
+     "line": 6,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11361occ3",
+     "occs": [
+      "w11361occ3"
+     ],
+     "line": 12,
+     "text": "Sundrift",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11361occ4",
+     "occs": [
+      "w11361occ4"
+     ],
+     "line": 64,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11361occ5",
+     "occs": [
+      "w11361occ5"
+     ],
+     "line": 228,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11361occ6",
+     "occs": [
+      "w11361occ6"
+     ],
+     "line": 254,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     64,
+     64
+    ],
+    [
+     228,
+     228
+    ],
+    [
+     254,
+     254
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sundrift",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6,
+    12,
+    64,
+    228,
+    254
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "ceremonial ground",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w7458",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "barriers",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3608",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "fighting positions",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1217",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "refuges",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5976",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 64,
+     "words": "barley",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17464",
+     "place": "Sundrift",
+     "verdict": "no"
+    },
+    {
+     "line": 64,
+     "words": "fences",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w14481",
+     "place": "Sundrift",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 1335,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no"
+  },
+  {
+   "key": "ancient stone formations",
+   "variants": [
+    {
+     "surface": "Ancient stone formations",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w3709"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709",
+     "occs": [
+      "w3709",
+      "w340",
+      "w1389"
+     ],
+     "line": 6,
+     "text": "Ancient stone formations",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "caves",
+   "variants": [
+    {
+     "surface": "Caves",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w17424"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17424",
+     "occs": [
+      "w17424"
+     ],
+     "line": 6,
+     "text": "Caves",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Caves",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "Caves",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17424",
+     "place": "Caves",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "Caves that had sheltered picnic supplies and festival decorations were hastily converted into refuges for the wounded and the most vulnerable members of their community.",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17424",
+     "place": "Caves",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "former_state",
+     "words": "Caves that had sheltered picnic supplies and festival decorations were hastily converted into refuges for the wounded and the most vulnerable members of their community.",
+     "occ": [
+      "w17424",
+      "w60occ10",
+      "w98occ7",
+      "w10772",
+      "w17425",
+      "w10752",
+      "w24occ4",
+      "w17426",
+      "w17427",
+      "w365",
+      "w8283",
+      "w8745",
+      "w65occ3",
+      "w5976",
+      "w324occ4",
+      "w20occ9",
+      "w1538",
+      "w24occ5",
+      "w20occ10",
+      "w183",
+      "w1730",
+      "w501",
+      "w38occ5",
+      "w48occ2",
+      "w1967occ2",
+      "p7occ6"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17424",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 706,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n6 | former_state | Caves that had sheltered picnic supplies and festival decorations were hastily converted into refuges for the wounded and the most vulnerable members of their community."
+  },
+  {
+   "key": "ridge",
+   "variants": [
+    {
+     "surface": "the ridge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w20occ12"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3342",
+     "occs": [
+      "w3342"
+     ],
+     "line": 2,
+     "text": "ridge",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11265",
+     "occs": [
+      "w11265"
+     ],
+     "line": 4,
+     "text": "Ridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3342occ2",
+     "occs": [
+      "w3342occ2"
+     ],
+     "line": 8,
+     "text": "ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11265occ2",
+     "occs": [
+      "w11265occ2"
+     ],
+     "line": 26,
+     "text": "Ridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3342occ3",
+     "occs": [
+      "w3342occ3"
+     ],
+     "line": 32,
+     "text": "ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3342occ4",
+     "occs": [
+      "w3342occ4"
+     ],
+     "line": 34,
+     "text": "ridge",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11265occ3",
+     "occs": [
+      "w11265occ3"
+     ],
+     "line": 40,
+     "text": "Ridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3342occ5",
+     "occs": [
+      "w3342occ5"
+     ],
+     "line": 122,
+     "text": "ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11265occ4",
+     "occs": [
+      "w11265occ4"
+     ],
+     "line": 218,
+     "text": "Ridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11265occ5",
+     "occs": [
+      "w11265occ5"
+     ],
+     "line": 282,
+     "text": "Ridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3342occ6",
+     "occs": [
+      "w3342occ6"
+     ],
+     "line": 292,
+     "text": "ridge",
+     "pass1": "missing",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     218,
+     218
+    ],
+    [
+     282,
+     282
+    ],
+    [
+     290,
+     292
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ridge",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    4,
+    8,
+    26,
+    32,
+    34,
+    40,
+    122,
+    218,
+    282,
+    290,
+    292
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "At the highest point of the ridge",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2094",
+     "place": "the ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 32,
+     "words": "solid stone of the ridge",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4777",
+     "place": "the ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 32,
+     "words": "cracks began to appear",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w629",
+     "place": "the ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "Ancient structures that had been buried for millennia revealed themselves",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709occ2",
+     "place": "the ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "inscriptions that seemed to writhe and shift",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17191",
+     "place": "the ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 122,
+     "words": "solid stone of the ridge",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4777occ3",
+     "place": "the ridge",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "At the highest point of the ridge, Garric Stoneheart stood like a general surveying a battlefield that he had never wanted to command. His weathered face bore the lines of exhaustion and strain, but his voice remained steady as he coordinated the defensive preparations that might mean the difference between survival and annihilation for everyone who looked to him for leadership.",
+     "occ": [
+      "w2094",
+      "w20occ11",
+      "w2778",
+      "w279",
+      "w38occ6",
+      "w20occ12",
+      "w3342occ2",
+      "p26occ3",
+      "w17151",
+      "w17193",
+      "w464",
+      "w32",
+      "w27occ5",
+      "w10831",
+      "w11176",
+      "w27occ6",
+      "w5457",
+      "w60occ11",
+      "w161",
+      "w98occ8",
+      "w1129",
+      "w1635",
+      "w71occ3",
+      "w892",
+      "p7occ7",
+      "w3129",
+      "w1396",
+      "w625",
+      "w1509occ2",
+      "w20occ13",
+      "w1176",
+      "w38occ7",
+      "w1736",
+      "w24occ6",
+      "w7276",
+      "p26occ4",
+      "w55",
+      "w136",
+      "w1472",
+      "w286occ2",
+      "w348",
+      "w52occ3",
+      "w161occ2",
+      "w2099",
+      "w20occ14",
+      "w2081",
+      "w8549",
+      "w60occ12",
+      "w242",
+      "w1894",
+      "w20occ15",
+      "w6498",
+      "w22occ2",
+      "w814",
+      "w24occ7",
+      "w4838",
+      "w324occ5",
+      "w6522",
+      "w81occ2",
+      "w1132",
+      "w71occ4",
+      "w3149",
+      "w324occ6",
+      "w8020",
+      "p7occ8"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "But even as they worked to prepare for whatever assault might come with the full darkness, all three of them could feel something stirring in the depths beneath Falcon Ridge. The rocky outcropping was not simply a natural formation—it was built upon foundations that reached back to ages before human memory, connected to systems and networks that had been dormant for millennia but were now beginning to respond to the cosmic forces that had been set in motion.",
+     "occ": [
+      "w285occ3",
+      "w413",
+      "w52occ7",
+      "w139occ3",
+      "w765occ4",
+      "w71occ22",
+      "w1659",
+      "w324occ9",
+      "w1836occ2",
+      "w1268",
+      "w242occ2",
+      "w1061",
+      "w88occ12",
+      "w20occ41",
+      "w1819",
+      "w1694",
+      "p26occ25",
+      "w148occ2",
+      "w696occ3",
+      "w38occ17",
+      "w147",
+      "w78occ6",
+      "w642",
+      "w128occ3",
+      "w6632",
+      "w19occ8",
+      "w20occ42",
+      "w1088",
+      "w341",
+      "w14716occ2",
+      "w11265occ2",
+      "p7occ27",
+      "w10occ7",
+      "w10361occ2",
+      "w17266occ2",
+      "w69occ4",
+      "w51",
+      "w837",
+      "w27occ11",
+      "w1888occ2",
+      "w152",
+      "p9occ3",
+      "w281occ4",
+      "w69occ5",
+      "w772",
+      "w2814",
+      "w2611",
+      "w60occ28",
+      "w2612",
+      "w276",
+      "w71occ23",
+      "w5109",
+      "w326",
+      "w5447occ2",
+      "w768occ2",
+      "p26occ26",
+      "w1007",
+      "w71occ24",
+      "w2649",
+      "w24occ23",
+      "w37",
+      "w60occ29",
+      "w98occ16",
+      "w244occ4",
+      "w7394",
+      "w324occ10",
+      "w491",
+      "w55occ4",
+      "w365occ3",
+      "w362occ2",
+      "w859",
+      "w71occ25",
+      "w1569",
+      "w71occ26",
+      "w20occ43",
+      "w58occ2",
+      "w476",
+      "w60occ30",
+      "w98occ17",
+      "w244occ5",
+      "w1696",
+      "w19occ9",
+      "w1861",
+      "p7occ28"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w285occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "appearance",
+     "words": "The trembling intensified, and cracks began to appear in the solid stone of the ridge itself. But these were not random fractures caused by geological stress. They formed patterns, geometric designs that seemed to follow rules that existed beyond the normal laws of physics. As the defenders watched in growing alarm, the cracks began to glow with light that pulsed in rhythms that suggested intelligence, purpose, and power that dwarfed anything in their previous experience.",
+     "occ": [
+      "w10occ10",
+      "w1957occ2",
+      "w2020",
+      "p26occ31",
+      "w24occ26",
+      "w629",
+      "w577",
+      "w71occ28",
+      "w3542",
+      "w19occ12",
+      "w20occ50",
+      "w4777",
+      "w340occ2",
+      "w38occ23",
+      "w20occ51",
+      "w3342occ3",
+      "w271occ2",
+      "p7occ33",
+      "w285occ4",
+      "w511",
+      "w365occ6",
+      "w51occ5",
+      "w2320",
+      "w4814",
+      "w3981",
+      "w618",
+      "w475occ2",
+      "w1023",
+      "p7occ34",
+      "w257",
+      "w419",
+      "w97occ2",
+      "p26occ32",
+      "w1175",
+      "w2214",
+      "w60occ38",
+      "w780occ5",
+      "w71occ29",
+      "w3388",
+      "w5773",
+      "w60occ39",
+      "w18occ2",
+      "w378occ3",
+      "w20occ52",
+      "w5638occ4",
+      "w4125",
+      "w38occ24",
+      "w2997",
+      "p7occ35",
+      "w764",
+      "w20occ53",
+      "w5108occ3",
+      "w555",
+      "w19occ13",
+      "w1032occ2",
+      "w2911",
+      "p26occ33",
+      "w20occ54",
+      "w629occ2",
+      "w577occ2",
+      "w71occ30",
+      "w1791",
+      "w88occ14",
+      "w1136occ2",
+      "w60occ40",
+      "w2167",
+      "w19occ14",
+      "w2096",
+      "w60occ41",
+      "w1562",
+      "w2173",
+      "p26occ34",
+      "w292occ2",
+      "p26occ35",
+      "w24occ27",
+      "w2566occ5",
+      "w60occ42",
+      "w6192",
+      "w3654",
+      "w19occ15",
+      "w48occ7",
+      "w6268occ2",
+      "w769",
+      "p7occ36"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "appearance",
+     "words": "Then, with a sound like the world itself breaking apart, sections of the ridge began to rise from their foundations. But what emerged was not simply displaced stone and earth. Ancient structures that had been buried for millennia revealed themselves, their surfaces covered with inscriptions that seemed to writhe and shift in the strange light. These were runestones, artifacts of a civilization that had possessed knowledge and capabilities that made current human technology seem primitive by comparison.",
+     "occ": [
+      "w576",
+      "p26occ36",
+      "w88occ15",
+      "w27occ14",
+      "w567",
+      "w32occ3",
+      "w20occ55",
+      "w510occ2",
+      "w271occ3",
+      "w3330",
+      "w1022",
+      "p26occ37",
+      "w7583",
+      "w38occ25",
+      "w20occ56",
+      "w3342occ4",
+      "w577occ3",
+      "w71occ31",
+      "w2183",
+      "w63occ5",
+      "w48occ8",
+      "w2611occ2",
+      "p7occ37",
+      "w285occ5",
+      "w205",
+      "w1236",
+      "w69occ8",
+      "w51occ6",
+      "w837occ2",
+      "w2128",
+      "w340occ3",
+      "w24occ28",
+      "w1717",
+      "p7occ38",
+      "w3709occ2",
+      "w779",
+      "w60occ43",
+      "w98occ20",
+      "w244occ6",
+      "w493",
+      "w324occ11",
+      "w491occ2",
+      "w6032",
+      "w705",
+      "p26occ38",
+      "w48occ9",
+      "w1380",
+      "w3180",
+      "w88occ16",
+      "w17191",
+      "w60occ44",
+      "w780occ6",
+      "w71occ32",
+      "w6026",
+      "w24occ29",
+      "w73",
+      "w19occ16",
+      "w20occ57",
+      "w1546occ3",
+      "w1136occ3",
+      "p7occ39",
+      "w522",
+      "w365occ7",
+      "w17434",
+      "p26occ39",
+      "w9177",
+      "w38occ26",
+      "w27occ15",
+      "w709",
+      "w60occ45",
+      "w98occ21",
+      "w2414occ2",
+      "w270occ2",
+      "w24occ30",
+      "w1740occ3",
+      "w60occ46",
+      "w393occ2",
+      "w580",
+      "w5447occ3",
+      "w4126",
+      "w1705",
+      "w1973",
+      "w618occ2",
+      "w3697",
+      "p7occ40"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w576",
+     "in_pass2": true
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "As the runestones completed their emergence, the air around Falcon Ridge began to thicken with energies that made it difficult to breathe and even harder to think clearly. Reality itself seemed to become fluid, subject to influences that could reshape the fundamental laws that governed existence. And from that churning maelstrom of possibility and threat, shapes began to emerge that belonged to nightmares and ancient legends.",
+     "occ": [
+      "w764occ2",
+      "w20occ64",
+      "w17434occ3",
+      "w1062",
+      "w48occ11",
+      "w1163",
+      "p26occ43",
+      "w20occ65",
+      "w1245",
+      "w267",
+      "w14716occ3",
+      "w11265occ3",
+      "w577occ4",
+      "w71occ35",
+      "w15116",
+      "w88occ18",
+      "w6055",
+      "w60occ51",
+      "w393occ3",
+      "w281occ6",
+      "w3403",
+      "w71occ36",
+      "w6755",
+      "w24occ33",
+      "w413occ3",
+      "w5077",
+      "w71occ37",
+      "w558",
+      "w612",
+      "p7occ45",
+      "w1157",
+      "w271occ4",
+      "w780occ7",
+      "w71occ38",
+      "w363occ2",
+      "w1548",
+      "p26occ44",
+      "w5654",
+      "w71occ39",
+      "w17354",
+      "w60occ52",
+      "w78occ10",
+      "w2954",
+      "w20occ66",
+      "w755",
+      "w4125occ2",
+      "w60occ53",
+      "w3023",
+      "w377",
+      "p7occ46",
+      "w658occ2",
+      "w63occ6",
+      "w60occ54",
+      "w11799",
+      "w5765",
+      "w38occ31",
+      "w2419",
+      "w24occ34",
+      "w788",
+      "p26occ45",
+      "w2934",
+      "w577occ5",
+      "w71occ40",
+      "w1903",
+      "w60occ55",
+      "w5502occ2",
+      "w71occ41",
+      "w7997",
+      "w24occ35",
+      "w821",
+      "w14881",
+      "p7occ47"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w764occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 122,
+     "kind": "surroundings",
+     "words": "He landed in the center of the Herald's charge with enough force to send shockwaves through the solid stone of the ridge, but his impact was controlled, precise, calculated to disrupt the enemy's assault while protecting the innocent. As his form was revealed in the glory of his awakened power, those who witnessed his arrival saw bronze skin marked with pulsing patterns that seemed to map the flow of solar energy through his body, golden eyes that burned with inner fire, and an aura of authority that made the very air shimmer with potential.",
+     "occ": [
+      "w3138occ9",
+      "w1353",
+      "w19occ43",
+      "w20occ160",
+      "w2070occ2",
+      "w38occ89",
+      "w20occ161",
+      "w15460occ4",
+      "p117occ11",
+      "w11089",
+      "w88occ40",
+      "w370occ2",
+      "w620occ7",
+      "w71occ91",
+      "w854",
+      "w3700",
+      "w35occ15",
+      "w20occ162",
+      "w4777occ3",
+      "w340occ5",
+      "w38occ90",
+      "w20occ163",
+      "w3342occ5",
+      "p26occ126",
+      "w55occ25",
+      "w136occ43",
+      "w534",
+      "w69occ31",
+      "w3197occ2",
+      "p26occ127",
+      "w699",
+      "p26occ128",
+      "w748",
+      "w71occ92",
+      "w3658",
+      "w20occ164",
+      "w4113",
+      "p117occ12",
+      "w1268occ7",
+      "w312occ2",
+      "w3344occ2",
+      "w20occ165",
+      "w3687",
+      "p7occ130",
+      "w764occ4",
+      "w136occ44",
+      "w25occ5",
+      "w69occ32",
+      "w6032occ2",
+      "w19occ44",
+      "w20occ166",
+      "w6007",
+      "w38occ91",
+      "w136occ45",
+      "w3114occ2",
+      "w2566occ14",
+      "p26occ129",
+      "w407occ3",
+      "w81occ13",
+      "w1964",
+      "w136occ46",
+      "w1369",
+      "w412occ4",
+      "w9135",
+      "w1045",
+      "w2125",
+      "w88occ41",
+      "w2803",
+      "w97occ5",
+      "w60occ118",
+      "w780occ16",
+      "w71occ93",
+      "w4589",
+      "w20occ167",
+      "w287",
+      "w38occ92",
+      "w3083occ2",
+      "w375",
+      "w35occ16",
+      "w136occ47",
+      "w565occ3",
+      "p26occ130",
+      "w3008",
+      "w1180",
+      "w60occ119",
+      "w4571occ3",
+      "w88occ42",
+      "w5954",
+      "w3135occ6",
+      "p26occ131",
+      "w24occ77",
+      "w1138occ9",
+      "w15402occ2",
+      "w38occ93",
+      "w1523occ4",
+      "w60occ120",
+      "w393occ12",
+      "w20occ168",
+      "w1593occ5",
+      "w1245occ5",
+      "w1237",
+      "w88occ43",
+      "w40occ2",
+      "p7occ131"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3138occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 218,
+     "kind": "surroundings",
+     "words": "As the immediate crisis passed and the runestones settled into their new configuration as tools of memory rather than instruments of suppression, the defenders of Falcon Ridge found themselves facing a moment of profound transition. The battle had been won, but the victory had revealed truths that would change everything they thought they knew about themselves and their world.",
+     "occ": [
+      "w764occ7",
+      "w20occ249",
+      "w888occ3",
+      "w5423occ4",
+      "w664",
+      "w24occ108",
+      "w20occ250",
+      "w17434occ10",
+      "w668occ3",
+      "w65occ25",
+      "w48occ43",
+      "w523occ3",
+      "w3076",
+      "w52occ56",
+      "w2862occ4",
+      "w38occ151",
+      "w768occ11",
+      "w252occ4",
+      "w253occ20",
+      "w4513occ3",
+      "w38occ152",
+      "w3766",
+      "p26occ239",
+      "w20occ251",
+      "w5108occ9",
+      "w38occ153",
+      "w14716occ4",
+      "w11265occ4",
+      "w206occ10",
+      "w705occ12",
+      "w3897occ2",
+      "w27occ77",
+      "w573occ11",
+      "w38occ154",
+      "w3705occ2",
+      "w1063",
+      "p7occ242",
+      "w10occ67",
+      "w5483occ4",
+      "w98occ62",
+      "w244occ26",
+      "w2411",
+      "p26occ240",
+      "w55occ48",
+      "w20occ252",
+      "w4309",
+      "w98occ63",
+      "w6032occ4",
+      "w3684occ2",
+      "w60occ170",
+      "w704occ14",
+      "w2352occ3",
+      "w649occ4",
+      "w139occ20",
+      "w23occ4",
+      "w139occ21",
+      "w2776occ4",
+      "w937occ4",
+      "w705occ13",
+      "w24occ109",
+      "w48occ44",
+      "w510occ5",
+      "p7occ243"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w764occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 282,
+     "kind": "surroundings",
+     "words": "The battle of Falcon Ridge was over, but the war for the future of consciousness itself was just beginning. And somewhere in the depths of space, forces that had been monitoring Earth's magical development began to adjust their strategies in response to the awakening that had just occurred.",
+     "occ": [
+      "w10occ76",
+      "w5483occ8",
+      "w38occ213",
+      "w14716occ5",
+      "w11265occ5",
+      "w69occ67",
+      "w490occ10",
+      "p26occ286",
+      "w55occ61",
+      "w20occ322",
+      "w4695occ4",
+      "w324occ34",
+      "w20occ323",
+      "w2638occ4",
+      "w38occ214",
+      "w30occ22",
+      "w271occ18",
+      "w69occ68",
+      "w1079occ26",
+      "w859occ4",
+      "p7occ298",
+      "w658occ9",
+      "w2106",
+      "w19occ93",
+      "w20occ324",
+      "w1088occ4",
+      "w38occ215",
+      "w190occ4",
+      "p26occ287",
+      "w476occ11",
+      "w60occ231",
+      "w98occ86",
+      "w244occ33",
+      "w383",
+      "w116occ5",
+      "p117occ60",
+      "w374",
+      "w2794",
+      "w577occ18",
+      "w71occ180",
+      "w2526",
+      "w48occ55",
+      "w6310occ2",
+      "w19occ94",
+      "w581occ4",
+      "w71occ181",
+      "w20occ325",
+      "w6039occ7",
+      "w60occ232",
+      "w98occ87",
+      "w1079occ27",
+      "w249",
+      "p7occ299"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w10occ76",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 2,
+     "kind": "surroundings",
+     "words": "The dawn that broke over Falcon Ridge bore no resemblance to the peaceful mornings that had graced Sundrift Valley for generations beyond memory. The sky remained locked in that unnatural twilight, caught between the advancing shadow of Nibiru and the desperate attempts of Earth's sun to pierce the cosmic veil that had been drawn across the world. In that strange half-light, the rocky outcropping that had served as a gathering place for festivals and ceremonies had been transformed into something that resembled a fortress under siege.",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 18.5,
+    "truncated": false,
+    "prompt_tokens": 1832,
+    "generated_tokens": 874,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | other\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\n2 | surroundings | The dawn that broke over Falcon Ridge bore no resemblance to the peaceful mornings that had graced Sundrift Valley for generations beyond memory. The sky remained locked in that unnatural twilight, caught between the advancing shadow of Nibiru and the desperate attempts of Earth's sun to pierce the cosmic veil that had been drawn across the world. In that strange half-light, the rocky outcropping that had served as a gathering place for festivals and ceremonies had been transformed into something that resembled a fortress under siege.\n8 | surroundings | At the highest point of the ridge, Garric Stoneheart stood like a general surveying a battlefield that he had never wanted to command. His weathered face bore the lines of exhaustion and strain, but his voice remained steady as he coordinated the defensive preparations that might mean the difference between survival and annihilation for everyone who looked to him for leadership.\n26 | surroundings | But even as they worked to prepare for whatever assault might come with the full darkness, all three of them could feel something stirring in the depths beneath Falcon Ridge. The rocky outcropping was not simply a natural formation—it was built upon foundations that reached back to ages before human memory, connected to systems and networks that had been dormant for millennia but were now beginning to respond to the cosmic forces that had been set in motion.\n32 | appearance | The trembling intensified, and cracks began to appear in the solid stone of the ridge itself. But these were not random fractures caused by geological stress. They formed patterns, geometric designs that seemed to follow rules that existed beyond the normal laws of physics. As the defenders watched in growing alarm, the cracks began to glow with light that pulsed in rhythms that suggested intelligence, purpose, and power that dwarfed anything in their previous experience.\n34 | appearance | Then, with a sound like the world itself breaking apart, sections of the ridge began to rise from their foundations. But what emerged was not simply displaced stone and earth. Ancient structures that had been buried for millennia revealed themselves, their surfaces covered with inscriptions that seemed to writhe and shift in the strange light. These were runestones, artifacts of a civilization that had possessed knowledge and capabilities that made current human technology seem primitive by comparison.\n40 | surroundings | As the runestones completed their emergence, the air around Falcon Ridge began to thicken with energies that made it difficult to breathe and even harder to think clearly. Reality itself seemed to become fluid, subject to influences that could reshape the fundamental laws that governed existence. And from that churning maelstrom of possibility and threat, shapes began to emerge that belonged to nightmares and ancient legends.\n122 | surroundings | He landed in the center of the Herald's charge with enough force to send shockwaves through the solid stone of the ridge, but his impact was controlled, precise, calculated to disrupt the enemy's assault while protecting the innocent. As his form was revealed in the glory of his awakened power, those who witnessed his arrival saw bronze skin marked with pulsing patterns that seemed to map the flow of solar energy through his body, golden eyes that burned with inner fire, and an aura of authority that made the very air shimmer with potential.\n218 | surroundings | As the immediate crisis passed and the runestones settled into their new configuration as tools of memory rather than instruments of suppression, the defenders of Falcon Ridge found themselves facing a moment of profound transition. The battle had been won, but the victory had revealed truths that would change everything they thought they knew about themselves and their world.\n282 | surroundings | The battle of Falcon Ridge was over, but the war for the future of consciousness itself was just beginning. And somewhere in the depths of space, forces that had been monitoring Earth's magical development began to adjust their strategies in response to the awakening that had just occurred."
+  },
+  {
+   "key": "war",
+   "variants": [
+    {
+     "surface": "war",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w4695occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4695",
+     "occs": [
+      "w4695"
+     ],
+     "line": 12,
+     "text": "war",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4695occ2",
+     "occs": [
+      "w4695occ2"
+     ],
+     "line": 66,
+     "text": "war",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4695occ3",
+     "occs": [
+      "w4695occ3"
+     ],
+     "line": 224,
+     "text": "war",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4695occ4",
+     "occs": [
+      "w4695occ4"
+     ],
+     "line": 282,
+     "text": "war",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     224,
+     224
+    ],
+    [
+     282,
+     282
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "defensive perimeter",
+   "variants": [
+    {
+     "surface": "the defensive perimeter",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w20occ30"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2081occ2",
+     "occs": [
+      "w2081occ2",
+      "w3536"
+     ],
+     "line": 16,
+     "text": "defensive perimeter",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the defensive perimeter",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "defensive perimeter",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2081occ2",
+     "place": "the defensive perimeter",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "the defensive perimeter",
+     "occ": [
+      "w20occ30",
+      "w2081occ2",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w20occ30",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 689,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n16 | surroundings | the defensive perimeter"
+  },
+  {
+   "key": "strange twilight realm",
+   "variants": [
+    {
+     "surface": "The strange twilight realm",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w10occ5"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1546occ2",
+     "occs": [
+      "w1546occ2",
+      "w7891occ2",
+      "w5106"
+     ],
+     "line": 20,
+     "text": "strange twilight realm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1546occ4",
+     "occs": [
+      "w1546occ4",
+      "w7891occ3",
+      "w5106occ2"
+     ],
+     "line": 86,
+     "text": "strange twilight realm",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     86,
+     86
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The strange twilight realm",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    86
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "strange twilight realm",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1546occ2",
+     "place": "The strange twilight realm",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "between physical and spiritual reality",
+     "occ": [
+      "w22occ3",
+      "w192",
+      "w24occ17",
+      "w10617",
+      "w62"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w22occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "calling to her with increased intensity",
+     "occ": [
+      "w3447",
+      "w71occ68",
+      "w109occ9",
+      "w88occ31",
+      "w4018",
+      "w1657"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3447",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 811,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n20 | surroundings | between physical and spiritual reality\n86 | surroundings | calling to her with increased intensity"
+  },
+  {
+   "key": "twilight realm",
+   "variants": [
+    {
+     "surface": "twilight realm",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w7891occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w7891occ2",
+     "occs": [
+      "w7891occ2",
+      "w5106"
+     ],
+     "line": 20,
+     "text": "twilight realm",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w7891occ3",
+     "occs": [
+      "w7891occ3",
+      "w5106occ2"
+     ],
+     "line": 86,
+     "text": "twilight realm",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     86,
+     86
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "twilight realm",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    86
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "between physical and spiritual reality",
+     "occ": [
+      "w22occ3",
+      "w192",
+      "w24occ17",
+      "w10617",
+      "w62"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w22occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 86,
+     "kind": "surroundings",
+     "words": "calling to her with increased intensity",
+     "occ": [
+      "w3447",
+      "w71occ68",
+      "w109occ9",
+      "w88occ31",
+      "w4018",
+      "w1657"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3447",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 798,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | unclear\nf2 | unclear\n20 | surroundings | between physical and spiritual reality\n86 | surroundings | calling to her with increased intensity"
+  },
+  {
+   "key": "ground",
+   "variants": [
+    {
+     "surface": "the ground",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w20occ44"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w196",
+     "occs": [
+      "w196"
+     ],
+     "line": 6,
+     "text": "ground",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w196occ2",
+     "occs": [
+      "w196occ2"
+     ],
+     "line": 28,
+     "text": "ground",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w196occ3",
+     "occs": [
+      "w196occ3"
+     ],
+     "line": 134,
+     "text": "ground",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     134,
+     134
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "solid stone of the ridge",
+   "variants": [
+    {
+     "surface": "the solid stone of the ridge",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w20occ50"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4777",
+     "occs": [
+      "w4777",
+      "w340occ2",
+      "w38occ23",
+      "w20occ51",
+      "w3342occ3"
+     ],
+     "line": 32,
+     "text": "solid stone of the ridge",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4777occ3",
+     "occs": [
+      "w4777occ3",
+      "w340occ5",
+      "w38occ90",
+      "w20occ163",
+      "w3342occ5"
+     ],
+     "line": 122,
+     "text": "solid stone of the ridge",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     32,
+     32
+    ],
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sections of the ridge",
+   "variants": [
+    {
+     "surface": "sections of the ridge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w7583"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w7583",
+     "occs": [
+      "w7583",
+      "w38occ25",
+      "w20occ56",
+      "w3342occ4"
+     ],
+     "line": 34,
+     "text": "sections of the ridge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "sections of the ridge",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 34,
+     "words": "sections of the ridge",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w7583",
+     "place": "sections of the ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "Ancient structures",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709occ2",
+     "place": "sections of the ridge",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "stone and earth",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w340occ3",
+     "place": "sections of the ridge",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "inscriptions",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17191",
+     "place": "sections of the ridge",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "strange light",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1546occ3",
+     "place": "sections of the ridge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "a sound like the world itself breaking apart",
+     "occ": [
+      "w27occ14",
+      "w567",
+      "w32occ3",
+      "w20occ55",
+      "w510occ2",
+      "w271occ3",
+      "w3330",
+      "w1022"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w27occ14",
+     "in_pass2": false
+    },
+    {
+     "line": 34,
+     "kind": "function",
+     "words": "began to rise from their foundations",
+     "occ": [
+      "w577occ3",
+      "w71occ31",
+      "w2183",
+      "w63occ5",
+      "w48occ8",
+      "w2611occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w577occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 34,
+     "kind": "former_state",
+     "words": "buried for millennia",
+     "occ": [
+      "w493",
+      "w324occ11",
+      "w491occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w493",
+     "in_pass2": false
+    },
+    {
+     "line": 34,
+     "kind": "appearance",
+     "words": "surfaces covered with inscriptions that seemed to writhe and shift in the strange light",
+     "occ": [
+      "w1380",
+      "w3180",
+      "w88occ16",
+      "w17191",
+      "w60occ44",
+      "w780occ6",
+      "w71occ32",
+      "w6026",
+      "w24occ29",
+      "w73",
+      "w19occ16",
+      "w20occ57",
+      "w1546occ3",
+      "w1136occ3"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1380",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "rule",
+     "words": "not simply displaced stone and earth",
+     "occ": [
+      "w51occ6",
+      "w837occ2",
+      "w2128",
+      "w340occ3",
+      "w24occ28",
+      "w1717"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w51occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "appearance",
+     "words": "runestones, artifacts of a civilization that had possessed knowledge and capabilities that made current human technology seem primitive by comparison",
+     "occ": [
+      "w17434",
+      "p26occ39",
+      "w9177",
+      "w38occ26",
+      "w27occ15",
+      "w709",
+      "w60occ45",
+      "w98occ21",
+      "w2414occ2",
+      "w270occ2",
+      "w24occ30",
+      "w1740occ3",
+      "w60occ46",
+      "w393occ2",
+      "w580",
+      "w5447occ3",
+      "w4126",
+      "w1705",
+      "w1973",
+      "w618occ2",
+      "w3697"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 728,
+    "generated_tokens": 129,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n34 | surroundings | a sound like the world itself breaking apart\n34 | function | began to rise from their foundations\n34 | former_state | buried for millennia\n34 | appearance | surfaces covered with inscriptions that seemed to writhe and shift in the strange light\n34 | rule | not simply displaced stone and earth\n34 | appearance | runestones, artifacts of a civilization that had possessed knowledge and capabilities that made current human technology seem primitive by comparison"
+  },
+  {
+   "key": "ancient structures",
+   "variants": [
+    {
+     "surface": "Ancient structures",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w3709occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709occ2",
+     "occs": [
+      "w3709occ2",
+      "w779"
+     ],
+     "line": 34,
+     "text": "Ancient structures",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ancient structures",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 34,
+     "words": "surfaces covered with inscriptions that seemed to writhe and shift in the strange light",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1380",
+     "place": "Ancient structures",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "sections",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w7583",
+     "place": "Ancient structures",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "stone and earth",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w340occ3",
+     "place": "Ancient structures",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "Ancient structures",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709occ2",
+     "place": "Ancient structures",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 34,
+     "kind": "appearance",
+     "words": "surfaces covered with inscriptions that seemed to writhe and shift in the strange light",
+     "occ": [
+      "w1380",
+      "w3180",
+      "w88occ16",
+      "w17191",
+      "w60occ44",
+      "w780occ6",
+      "w71occ32",
+      "w6026",
+      "w24occ29",
+      "w73",
+      "w19occ16",
+      "w20occ57",
+      "w1546occ3",
+      "w1136occ3"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1380",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "former_state",
+     "words": "had been buried for millennia",
+     "occ": [
+      "w98occ20",
+      "w244occ6",
+      "w493",
+      "w324occ11",
+      "w491occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w98occ20",
+     "in_pass2": false
+    },
+    {
+     "line": 34,
+     "kind": "function",
+     "words": "artifacts of a civilization that had possessed knowledge and capabilities that made current human technology seem primitive by comparison",
+     "occ": [
+      "w9177",
+      "w38occ26",
+      "w27occ15",
+      "w709",
+      "w60occ45",
+      "w98occ21",
+      "w2414occ2",
+      "w270occ2",
+      "w24occ30",
+      "w1740occ3",
+      "w60occ46",
+      "w393occ2",
+      "w580",
+      "w5447occ3",
+      "w4126",
+      "w1705",
+      "w1973",
+      "w618occ2",
+      "w3697"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w9177",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 726,
+    "generated_tokens": 95,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Ancient structures that had been buried for millennia revealed themselves\nf1 | yes\nf2 | no\nf3 | no\nf4 | yes\n34 | appearance | surfaces covered with inscriptions that seemed to writhe and shift in the strange light\n34 | former_state | had been buried for millennia\n34 | function | artifacts of a civilization that had possessed knowledge and capabilities that made current human technology seem primitive by comparison"
+  },
+  {
+   "key": "runestones",
+   "variants": [
+    {
+     "surface": "runestones",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w17434"
+    },
+    {
+     "surface": "the runestones",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w20occ61"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434",
+     "occs": [
+      "w17434"
+     ],
+     "line": 34,
+     "text": "runestones",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434occ2",
+     "occs": [
+      "w17434occ2"
+     ],
+     "line": 38,
+     "text": "runestones",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434occ3",
+     "occs": [
+      "w17434occ3"
+     ],
+     "line": 40,
+     "text": "runestones",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434occ4",
+     "occs": [
+      "w17434occ4"
+     ],
+     "line": 42,
+     "text": "runestones",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434occ5",
+     "occs": [
+      "w17434occ5"
+     ],
+     "line": 86,
+     "text": "runestones",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434occ6",
+     "occs": [
+      "w17434occ6"
+     ],
+     "line": 130,
+     "text": "runestones",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434occ7",
+     "occs": [
+      "w17434occ7"
+     ],
+     "line": 140,
+     "text": "runestones",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434occ8",
+     "occs": [
+      "w17434occ8"
+     ],
+     "line": 174,
+     "text": "runestones",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434occ9",
+     "occs": [
+      "w17434occ9"
+     ],
+     "line": 180,
+     "text": "runestones",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434occ10",
+     "occs": [
+      "w17434occ10"
+     ],
+     "line": 218,
+     "text": "runestones",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     34,
+     34
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     174,
+     174
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     218,
+     218
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "runestones",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "the runestones",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    86,
+    130,
+    140,
+    174,
+    180,
+    218
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 34,
+     "words": "surfaces covered with inscriptions that seemed to writhe and shift in the strange light",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1380",
+     "place": "runestones",
+     "verdict": "yes"
+    },
+    {
+     "line": 34,
+     "words": "sections of the ridge began to rise from their foundations",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w7583",
+     "place": "runestones",
+     "verdict": "no"
+    },
+    {
+     "line": 34,
+     "words": "Ancient structures",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709occ2",
+     "place": "runestones",
+     "verdict": "no"
+    },
+    {
+     "line": 36,
+     "words": "largest of the emerging structures",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1422",
+     "place": "runestones",
+     "verdict": "no"
+    },
+    {
+     "line": 180,
+     "words": "runestones that pulsed with recognition",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434occ9",
+     "place": "runestones",
+     "verdict": "yes"
+    },
+    {
+     "line": 180,
+     "words": "standing before runestones",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1529occ3",
+     "place": "runestones",
+     "verdict": "no"
+    },
+    {
+     "line": 36,
+     "words": "the largest of the emerging structures",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w20occ58",
+     "place": "the runestones",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "carved stone",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w443",
+     "place": "the runestones",
+     "verdict": "yes"
+    },
+    {
+     "line": 40,
+     "words": "air around Falcon Ridge began to thicken with energies",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1245",
+     "place": "the runestones",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "around the runestones",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w267occ2",
+     "place": "the runestones",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "geometric configurations of light and shadow",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1175occ2",
+     "place": "the runestones",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "radiated menace",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w6965",
+     "place": "the runestones",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "at the center of the runestone array",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w220occ5",
+     "place": "the runestones",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "twelve feet tall",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3037",
+     "place": "the runestones",
+     "verdict": "no"
+    },
+    {
+     "line": 44,
+     "words": "form seeming to shift between organic and mechanical",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w25",
+     "place": "the runestones",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 34,
+     "kind": "appearance",
+     "words": "surfaces covered with inscriptions that seemed to writhe and shift in the strange light",
+     "occ": [
+      "w1380",
+      "w3180",
+      "w88occ16",
+      "w17191",
+      "w60occ44",
+      "w780occ6",
+      "w71occ32",
+      "w6026",
+      "w24occ29",
+      "w73",
+      "w19occ16",
+      "w20occ57",
+      "w1546occ3",
+      "w1136occ3"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1380",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "sections of the ridge began to rise from their foundations",
+     "occ": [
+      "w7583",
+      "w38occ25",
+      "w20occ56",
+      "w3342occ4",
+      "w577occ3",
+      "w71occ31",
+      "w2183",
+      "w63occ5",
+      "w48occ8",
+      "w2611occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w7583",
+     "in_pass2": true
+    },
+    {
+     "line": 34,
+     "kind": "former_state",
+     "words": "Ancient structures",
+     "occ": [
+      "w3709occ2",
+      "w779"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 36,
+     "kind": "surroundings",
+     "words": "largest of the emerging structures",
+     "occ": [
+      "w1422",
+      "w38occ27",
+      "w20occ59",
+      "w219",
+      "w779occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1422",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "function",
+     "words": "carved stone",
+     "occ": [
+      "w443",
+      "w340occ4"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w443",
+     "in_pass2": true
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "air around Falcon Ridge began to thicken with energies",
+     "occ": [
+      "w1245",
+      "w267",
+      "w14716occ3",
+      "w11265occ3",
+      "w577occ4",
+      "w71occ35",
+      "w15116",
+      "w88occ18",
+      "w6055"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1245",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "around the runestones",
+     "occ": [
+      "w267occ2",
+      "w20occ67",
+      "w17434occ4"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w267occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "appearance",
+     "words": "geometric configurations of light and shadow",
+     "occ": [
+      "w1175occ2",
+      "w160",
+      "w38occ33",
+      "w1136occ4",
+      "w24occ38",
+      "w799occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1175occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "rule",
+     "words": "radiated menace",
+     "occ": [
+      "w6965",
+      "w17440"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w6965",
+     "in_pass2": true
+    },
+    {
+     "line": 174,
+     "kind": "function",
+     "words": "tools of memory",
+     "occ": [
+      "w2862occ3",
+      "w38occ121",
+      "w768occ7"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2862occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 180,
+     "kind": "appearance",
+     "words": "runestones that pulsed with recognition",
+     "occ": [
+      "w17434occ9",
+      "w60occ157",
+      "w2167occ3",
+      "w88occ62",
+      "w89occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17434occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 218,
+     "kind": "former_state",
+     "words": "settled into their new configuration as tools of memory",
+     "occ": [
+      "w668occ3",
+      "w65occ25",
+      "w48occ43",
+      "w523occ3",
+      "w3076",
+      "w52occ56",
+      "w2862occ4",
+      "w38occ151",
+      "w768occ11"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w668occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 130,
+     "kind": "surroundings",
+     "words": "at the center of the runestone array",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 130,
+     "kind": "appearance",
+     "words": "twelve feet tall",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 130,
+     "kind": "appearance",
+     "words": "form seeming to shift between organic and mechanical",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.9,
+    "truncated": false,
+    "prompt_tokens": 2079,
+    "generated_tokens": 330,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | figurative\no6 | figurative\no7 | place\no8 | place\no9 | place\no10 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\nf6 | no\nf7 | no\nf8 | yes\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\n34 | appearance | surfaces covered with inscriptions that seemed to writhe and shift in the strange light\n34 | surroundings | sections of the ridge began to rise from their foundations\n34 | former_state | Ancient structures\n36 | surroundings | largest of the emerging structures\n38 | function | carved stone\n40 | surroundings | air around Falcon Ridge began to thicken with energies\n42 | surroundings | around the runestones\n42 | appearance | geometric configurations of light and shadow\n42 | rule | radiated menace\n130 | surroundings | at the center of the runestone array\n130 | appearance | twelve feet tall\n130 | appearance | form seeming to shift between organic and mechanical\n174 | function | tools of memory\n180 | appearance | runestones that pulsed with recognition\n218 | former_state | settled into their new configuration as tools of memory"
+  },
+  {
+   "key": "largest of the emerging structures",
+   "variants": [
+    {
+     "surface": "the largest of the emerging structures",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w20occ58"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1422",
+     "occs": [
+      "w1422",
+      "w38occ27",
+      "w20occ59",
+      "w219",
+      "w779occ2"
+     ],
+     "line": 36,
+     "text": "largest of the emerging structures",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     36,
+     36
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the largest of the emerging structures",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    36
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 36,
+     "words": "the largest of the emerging structures",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w20occ58",
+     "place": "the largest of the emerging structures",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 36,
+     "kind": "place",
+     "words": "the largest of the emerging structures",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 622,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n36 | place | the largest of the emerging structures"
+  },
+  {
+   "key": "space",
+   "variants": [
+    {
+     "surface": "space",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w190occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w190",
+     "occs": [
+      "w190"
+     ],
+     "line": 38,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w190occ2",
+     "occs": [
+      "w190occ2"
+     ],
+     "line": 46,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w190occ3",
+     "occs": [
+      "w190occ3"
+     ],
+     "line": 204,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w190occ4",
+     "occs": [
+      "w190occ4"
+     ],
+     "line": 282,
+     "text": "space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     204,
+     204
+    ],
+    [
+     282,
+     282
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "space",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38,
+    46,
+    204,
+    282
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 282,
+     "words": "somewhere in the depths of space",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2106",
+     "place": "space",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "dimensions that existed beyond normal space-time",
+     "occ": [
+      "w250",
+      "w60occ49",
+      "w18occ3",
+      "w378occ4",
+      "w5638occ5",
+      "w190",
+      "p189occ5",
+      "w328"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w250",
+     "in_pass2": false
+    },
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "compress the space around it",
+     "occ": [
+      "w1689",
+      "w20occ76",
+      "w190occ2",
+      "w267occ3",
+      "w281occ10"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1689",
+     "in_pass2": false
+    },
+    {
+     "line": 204,
+     "kind": "surroundings",
+     "words": "outside normal space-time",
+     "occ": [
+      "w3299",
+      "w5638occ9",
+      "w190occ3",
+      "p189occ26",
+      "w328occ5"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3299",
+     "in_pass2": false
+    },
+    {
+     "line": 282,
+     "kind": "surroundings",
+     "words": "somewhere in the depths of space",
+     "occ": [
+      "w2106",
+      "w19occ93",
+      "w20occ324",
+      "w1088occ4",
+      "w38occ215",
+      "w190occ4"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2106",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 964,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\no4 | place\nf1 | yes\n38 | surroundings | dimensions that existed beyond normal space-time\n46 | surroundings | compress the space around it\n204 | surroundings | outside normal space-time\n282 | surroundings | somewhere in the depths of space"
+  },
+  {
+   "key": "air",
+   "variants": [
+    {
+     "surface": "the air",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w20occ65"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1245",
+     "occs": [
+      "w1245"
+     ],
+     "line": 40,
+     "text": "air",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1245occ2",
+     "occs": [
+      "w1245occ2"
+     ],
+     "line": 44,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1245occ3",
+     "occs": [
+      "w1245occ3"
+     ],
+     "line": 54,
+     "text": "air",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1245occ4",
+     "occs": [
+      "w1245occ4"
+     ],
+     "line": 62,
+     "text": "air",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1245occ5",
+     "occs": [
+      "w1245occ5"
+     ],
+     "line": 122,
+     "text": "air",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     122,
+     122
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "churning maelstrom",
+   "variants": [
+    {
+     "surface": "that churning maelstrom",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w60occ54"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11799",
+     "occs": [
+      "w11799",
+      "w5765"
+     ],
+     "line": 40,
+     "text": "churning maelstrom",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11799occ2",
+     "occs": [
+      "w11799occ2",
+      "w5765occ2"
+     ],
+     "line": 194,
+     "text": "churning maelstrom",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ],
+    [
+     194,
+     194
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "center of the runestone array",
+   "variants": [
+    {
+     "surface": "the center of the runestone array",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w20occ72"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2070",
+     "occs": [
+      "w2070",
+      "w38occ34",
+      "w20occ73",
+      "w17435occ2",
+      "w14316"
+     ],
+     "line": 44,
+     "text": "center of the runestone array",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     44,
+     44
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the center of the runestone array",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    44
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 44,
+     "words": "center of the runestone array",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2070",
+     "place": "the center of the runestone array",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 44,
+     "kind": "surroundings",
+     "words": "the runestone array",
+     "occ": [
+      "w20occ73",
+      "w17435occ2",
+      "w14316"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w20occ73",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 682,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n44 | surroundings | the runestone array"
+  },
+  {
+   "key": "battles",
+   "variants": [
+    {
+     "surface": "battles",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w9733occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w9733",
+     "occs": [
+      "w9733"
+     ],
+     "line": 58,
+     "text": "battles",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w9733occ2",
+     "occs": [
+      "w9733occ2"
+     ],
+     "line": 68,
+     "text": "battles",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w9733occ3",
+     "occs": [
+      "w9733occ3"
+     ],
+     "line": 138,
+     "text": "battles",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w9733occ4",
+     "occs": [
+      "w9733occ4"
+     ],
+     "line": 244,
+     "text": "battles",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w9733occ5",
+     "occs": [
+      "w9733occ5"
+     ],
+     "line": 276,
+     "text": "battles",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     138,
+     138
+    ],
+    [
+     244,
+     244
+    ],
+    [
+     276,
+     276
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ramparts of crystalline metal",
+   "variants": [
+    {
+     "surface": "ramparts of crystalline metal",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w16742"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w16742",
+     "occs": [
+      "w16742",
+      "w38occ45",
+      "w36",
+      "w6899occ3"
+     ],
+     "line": 58,
+     "text": "ramparts of crystalline metal",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ramparts of crystalline metal",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "ramparts of crystalline metal",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w16742",
+     "place": "ramparts of crystalline metal",
+     "verdict": "no"
+    },
+    {
+     "line": 58,
+     "words": "standing on ramparts of crystalline metal",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1529",
+     "place": "ramparts of crystalline metal",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "addressing crowds that stretched to the horizon",
+     "occ": [
+      "w9666",
+      "w17459",
+      "w60occ71",
+      "w1020occ2",
+      "w71occ56",
+      "w20occ95",
+      "w1613"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w9666",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 713,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\n58 | surroundings | addressing crowds that stretched to the horizon"
+  },
+  {
+   "key": "high altitude cities",
+   "variants": [
+    {
+     "surface": "high altitude cities",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w2758"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2758",
+     "occs": [
+      "w2758",
+      "w4444",
+      "w718"
+     ],
+     "line": 62,
+     "text": "high altitude cities",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "high altitude cities",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 62,
+     "words": "ozone-sharp air",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w9894",
+     "place": "high altitude cities",
+     "verdict": "no"
+    },
+    {
+     "line": 62,
+     "words": "high altitude",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2758",
+     "place": "high altitude cities",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "ozone-sharp air",
+     "occ": [
+      "w9894",
+      "p189occ8",
+      "w4707",
+      "w1245occ4"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w9894",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 685,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n62 | surroundings | ozone-sharp air"
+  },
+  {
+   "key": "star-metal armor",
+   "variants": [
+    {
+     "surface": "star-metal armor",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w3013occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3013occ2",
+     "occs": [
+      "w3013occ2",
+      "p189occ9",
+      "w6899occ4",
+      "w7457occ2"
+     ],
+     "line": 62,
+     "text": "star-metal armor",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3013occ3",
+     "occs": [
+      "w3013occ3",
+      "p189occ14",
+      "w6899occ6",
+      "w7457occ3"
+     ],
+     "line": 80,
+     "text": "star-metal armor",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3013occ7",
+     "occs": [
+      "w3013occ7",
+      "p189occ22",
+      "w6899occ9",
+      "w7457occ4"
+     ],
+     "line": 164,
+     "text": "star-metal armor",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     164,
+     164
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "barley",
+   "variants": [
+    {
+     "surface": "barley",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w17464"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17464",
+     "occs": [
+      "w17464"
+     ],
+     "line": 64,
+     "text": "barley",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "fences",
+   "variants": [
+    {
+     "surface": "fences",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w14481"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w14481",
+     "occs": [
+      "w14481"
+     ],
+     "line": 64,
+     "text": "fences",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     64,
+     64
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "fences",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    64
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 64,
+     "words": "fences",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w14481",
+     "place": "fences",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 64,
+     "kind": "function",
+     "words": "mended fences",
+     "occ": [
+      "w17078",
+      "w14481"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17078",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 666,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n64 | function | mended fences"
+  },
+  {
+   "key": "cosmic fires",
+   "variants": [
+    {
+     "surface": "cosmic fires",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w58occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w58occ4",
+     "occs": [
+      "w58occ4",
+      "w10319"
+     ],
+     "line": 68,
+     "text": "cosmic fires",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w58occ19",
+     "occs": [
+      "w58occ19",
+      "w10319occ2"
+     ],
+     "line": 266,
+     "text": "cosmic fires",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     68,
+     68
+    ],
+    [
+     266,
+     266
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "species",
+   "variants": [
+    {
+     "surface": "species",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w1944"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1944",
+     "occs": [
+      "w1944"
+     ],
+     "line": 68,
+     "text": "species",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1944occ2",
+     "occs": [
+      "w1944occ2"
+     ],
+     "line": 90,
+     "text": "species",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1944occ3",
+     "occs": [
+      "w1944occ3"
+     ],
+     "line": 280,
+     "text": "species",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     68,
+     68
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     280,
+     280
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sky-ships",
+   "variants": [
+    {
+     "surface": "sky-ships",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w445occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w445occ2",
+     "occs": [
+      "w445occ2",
+      "p189occ11",
+      "w7730"
+     ],
+     "line": 70,
+     "text": "sky-ships",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "sky-ships",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "metal clouds",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w6899occ5",
+     "place": "sky-ships",
+     "verdict": "no"
+    },
+    {
+     "line": 70,
+     "words": "above a burning city",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1213",
+     "place": "sky-ships",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "appearance",
+     "words": "sky-ships that hung like metal clouds",
+     "occ": [
+      "w445occ2",
+      "p189occ11",
+      "w7730",
+      "w60occ75",
+      "w1364",
+      "w32occ7",
+      "w6899occ5",
+      "w1144"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w445occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "above a burning city",
+     "occ": [
+      "w1213",
+      "w27occ26",
+      "w4858",
+      "w2632"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1213",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 655,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n70 | appearance | sky-ships that hung like metal clouds\n70 | surroundings | above a burning city"
+  },
+  {
+   "key": "burning city",
+   "variants": [
+    {
+     "surface": "burning city",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w4858"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4858",
+     "occs": [
+      "w4858",
+      "w2632"
+     ],
+     "line": 70,
+     "text": "burning city",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     70,
+     70
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "burning city",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    70
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 70,
+     "words": "burning city",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w4858",
+     "place": "burning city",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "sky-ships that hung like metal clouds above a burning city",
+     "occ": [
+      "w445occ2",
+      "p189occ11",
+      "w7730",
+      "w60occ75",
+      "w1364",
+      "w32occ7",
+      "w6899occ5",
+      "w1144",
+      "w1213",
+      "w27occ26",
+      "w4858",
+      "w2632"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w445occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 647,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n70 | surroundings | sky-ships that hung like metal clouds above a burning city"
+  },
+  {
+   "key": "phantom ichor",
+   "variants": [
+    {
+     "surface": "phantom ichor",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w11750occ6"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11750occ6",
+     "occs": [
+      "w11750occ6",
+      "w12863"
+     ],
+     "line": 72,
+     "text": "phantom ichor",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "multiple incarnations",
+   "variants": [
+    {
+     "surface": "multiple incarnations",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w1860occ3"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1860occ3",
+     "occs": [
+      "w1860occ3",
+      "w17467"
+     ],
+     "line": 76,
+     "text": "multiple incarnations",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     76,
+     76
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "scythe-bearer's memories",
+   "variants": [
+    {
+     "surface": "Scythe-Bearer's memories",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w17461occ3"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17461occ3",
+     "occs": [
+      "w17461occ3",
+      "p189occ15",
+      "w15464occ3",
+      "p117occ8",
+      "w542occ5"
+     ],
+     "line": 82,
+     "text": "Scythe-Bearer's memories",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     82,
+     82
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "family",
+   "variants": [
+    {
+     "surface": "family",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w6694"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w6694",
+     "occs": [
+      "w6694"
+     ],
+     "line": 84,
+     "text": "family",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     84,
+     84
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth magic",
+   "variants": [
+    {
+     "surface": "earth magic",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w1717occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1717occ2",
+     "occs": [
+      "w1717occ2",
+      "w288"
+     ],
+     "line": 86,
+     "text": "earth magic",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     86,
+     86
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "chain",
+   "variants": [
+    {
+     "surface": "chain",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w5029"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5029",
+     "occs": [
+      "w5029"
+     ],
+     "line": 88,
+     "text": "chain",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "chain",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 88,
+     "kind": "appearance",
+     "words": "a chain forming around her consciousness, invisible but undeniably real",
+     "occ": [
+      "w27occ37",
+      "w5029",
+      "w120",
+      "w267occ4",
+      "w109occ11",
+      "w30occ5",
+      "p26occ93",
+      "w2263",
+      "w55occ18",
+      "w9608",
+      "w2053occ3"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w27occ37",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 636,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n88 | appearance | a chain forming around her consciousness, invisible but undeniably real"
+  },
+  {
+   "key": "crown of crystallized starlight",
+   "variants": [
+    {
+     "surface": "crown of crystallized starlight",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w8888"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w8888",
+     "occs": [
+      "w8888",
+      "w38occ66",
+      "w471",
+      "w2749"
+     ],
+     "line": 88,
+     "text": "crown of crystallized starlight",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "multiple dimensions of existence",
+   "variants": [
+    {
+     "surface": "multiple dimensions of existence",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w1860occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1860occ4",
+     "occs": [
+      "w1860occ4",
+      "w250occ4",
+      "w38occ70",
+      "w377occ2"
+     ],
+     "line": 90,
+     "text": "multiple dimensions of existence",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     90,
+     90
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "multiple dimensions of existence",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    90
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 90,
+     "kind": "former_state",
+     "words": "multiple dimensions of existence",
+     "occ": [
+      "w1860occ4",
+      "w250occ4",
+      "w38occ70",
+      "w377occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1860occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 634,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n90 | former_state | multiple dimensions of existence"
+  },
+  {
+   "key": "last sovereign",
+   "variants": [
+    {
+     "surface": "Last Sovereign",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w6162"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w6162",
+     "occs": [
+      "w6162",
+      "w3870"
+     ],
+     "line": 94,
+     "text": "Last Sovereign",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w6162occ2",
+     "occs": [
+      "w6162occ2",
+      "w3870occ2"
+     ],
+     "line": 96,
+     "text": "Last Sovereign",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w6162occ3",
+     "occs": [
+      "w6162occ3",
+      "w3870occ3"
+     ],
+     "line": 112,
+     "text": "Last Sovereign",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     94,
+     94
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     112,
+     112
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "her shoulders",
+   "variants": [
+    {
+     "surface": "her shoulders",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w109occ42"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ23",
+     "occs": [
+      "w109occ23",
+      "w1391occ3"
+     ],
+     "line": 100,
+     "text": "her shoulders",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ42",
+     "occs": [
+      "w109occ42",
+      "w1391occ6"
+     ],
+     "line": 188,
+     "text": "her shoulders",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ71",
+     "occs": [
+      "w109occ71",
+      "w1391occ8"
+     ],
+     "line": 270,
+     "text": "her shoulders",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     100,
+     100
+    ],
+    [
+     188,
+     188
+    ],
+    [
+     270,
+     270
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "her tome",
+   "variants": [
+    {
+     "surface": "her tome",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w109occ53"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ27",
+     "occs": [
+      "w109occ27",
+      "w14761"
+     ],
+     "line": 102,
+     "text": "her tome",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ53",
+     "occs": [
+      "w109occ53",
+      "w14761occ5"
+     ],
+     "line": 212,
+     "text": "her tome",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     102,
+     102
+    ],
+    [
+     212,
+     212
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "her tome",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    102,
+    212
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 212,
+     "words": "her tome",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ53",
+     "place": "her tome",
+     "verdict": "yes"
+    },
+    {
+     "line": 212,
+     "words": "blazing with scripts",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5582occ4",
+     "place": "her tome",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 102,
+     "kind": "surroundings",
+     "words": "Near the wounded",
+     "occ": [
+      "w8576",
+      "w20occ140",
+      "w1538occ4"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 102,
+     "kind": "function",
+     "words": "reveal passages",
+     "occ": [
+      "w2886",
+      "w2737"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w2886",
+     "in_pass2": false
+    },
+    {
+     "line": 102,
+     "kind": "appearance",
+     "words": "ancient text",
+     "occ": [
+      "w821occ2",
+      "w2093"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w821occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 212,
+     "kind": "appearance",
+     "words": "blazing with scripts",
+     "occ": [
+      "w5582occ4",
+      "w88occ70",
+      "w17505"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w5582occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 212,
+     "kind": "function",
+     "words": "rewrite the fundamental laws of reality",
+     "occ": [
+      "w11792occ2",
+      "w20occ245",
+      "w755occ5",
+      "w4125occ4",
+      "w38occ146",
+      "w62occ10"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w11792occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 743,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n102 | surroundings | Near the wounded\n102 | function | reveal passages\n102 | appearance | ancient text\n212 | appearance | blazing with scripts\n212 | function | rewrite the fundamental laws of reality"
+  },
+  {
+   "key": "her lips",
+   "variants": [
+    {
+     "surface": "her lips",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w109occ48"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ32",
+     "occs": [
+      "w109occ32",
+      "w6957"
+     ],
+     "line": 108,
+     "text": "her lips",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ48",
+     "occs": [
+      "w109occ48",
+      "w6957occ2"
+     ],
+     "line": 192,
+     "text": "her lips",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     108,
+     108
+    ],
+    [
+     192,
+     192
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "her hands",
+   "variants": [
+    {
+     "surface": "her hands",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w109occ45"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ34",
+     "occs": [
+      "w109occ34",
+      "w570occ3"
+     ],
+     "line": 112,
+     "text": "her hands",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ45",
+     "occs": [
+      "w109occ45",
+      "w570occ7"
+     ],
+     "line": 192,
+     "text": "her hands",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     112,
+     112
+    ],
+    [
+     192,
+     192
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "his chest",
+   "variants": [
+    {
+     "surface": "his chest",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w136occ65"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w136occ52",
+     "occs": [
+      "w136occ52",
+      "w1927"
+     ],
+     "line": 144,
+     "text": "his chest",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w136occ65",
+     "occs": [
+      "w136occ65",
+      "w1927occ2"
+     ],
+     "line": 184,
+     "text": "his chest",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     144,
+     144
+    ],
+    [
+     184,
+     184
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "region of the cosmos",
+   "variants": [
+    {
+     "surface": "this region of the cosmos",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w530occ10"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3072occ2",
+     "occs": [
+      "w3072occ2",
+      "w38occ129",
+      "w20occ222",
+      "w6808"
+     ],
+     "line": 176,
+     "text": "region of the cosmos",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     176,
+     176
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "this region of the cosmos",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    176
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 176,
+     "kind": "surroundings",
+     "words": "this region of the cosmos",
+     "occ": [
+      "w530occ10",
+      "w3072occ2",
+      "w38occ129",
+      "w20occ222",
+      "w6808"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w530occ10",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 669,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n176 | surroundings | this region of the cosmos"
+  },
+  {
+   "key": "his heart",
+   "variants": [
+    {
+     "surface": "his heart",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w136occ66"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w136occ66",
+     "occs": [
+      "w136occ66",
+      "w1922occ2"
+     ],
+     "line": 184,
+     "text": "his heart",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w136occ77",
+     "occs": [
+      "w136occ77",
+      "w1922occ5"
+     ],
+     "line": 216,
+     "text": "his heart",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     184,
+     184
+    ],
+    [
+     216,
+     216
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "his sternum",
+   "variants": [
+    {
+     "surface": "his sternum",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w136occ68"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w136occ68",
+     "occs": [
+      "w136occ68",
+      "w15087"
+     ],
+     "line": 184,
+     "text": "his sternum",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     184,
+     184
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "her forehead",
+   "variants": [
+    {
+     "surface": "her forehead",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w109occ41"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ41",
+     "occs": [
+      "w109occ41",
+      "w8880"
+     ],
+     "line": 188,
+     "text": "her forehead",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "his bloodstream",
+   "variants": [
+    {
+     "surface": "his bloodstream",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w136occ70"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w136occ70",
+     "occs": [
+      "w136occ70",
+      "w13506"
+     ],
+     "line": 190,
+     "text": "his bloodstream",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     190,
+     190
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "his veins",
+   "variants": [
+    {
+     "surface": "his veins",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w136occ71"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w136occ71",
+     "occs": [
+      "w136occ71",
+      "w1423"
+     ],
+     "line": 190,
+     "text": "his veins",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w136occ97",
+     "occs": [
+      "w136occ97",
+      "w1423occ2"
+     ],
+     "line": 266,
+     "text": "his veins",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     190,
+     190
+    ],
+    [
+     266,
+     266
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "her optic nerves",
+   "variants": [
+    {
+     "surface": "her optic nerves",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w109occ46"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ46",
+     "occs": [
+      "w109occ46",
+      "w7986",
+      "w13037"
+     ],
+     "line": 192,
+     "text": "her optic nerves",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     192,
+     192
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "her brain",
+   "variants": [
+    {
+     "surface": "her brain",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w109occ47"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ47",
+     "occs": [
+      "w109occ47",
+      "w7988"
+     ],
+     "line": 192,
+     "text": "her brain",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     192,
+     192
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "her vocal cords",
+   "variants": [
+    {
+     "surface": "her vocal cords",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w109occ49"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ49",
+     "occs": [
+      "w109occ49",
+      "w4771",
+      "w6954"
+     ],
+     "line": 192,
+     "text": "her vocal cords",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     192,
+     192
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "their minds",
+   "variants": [
+    {
+     "surface": "their minds",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w48occ36"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w48occ36",
+     "occs": [
+      "w48occ36",
+      "w3228"
+     ],
+     "line": 194,
+     "text": "their minds",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     194,
+     194
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nexus point",
+   "variants": [
+    {
+     "surface": "a nexus point",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w27occ73"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3496",
+     "occs": [
+      "w3496",
+      "w279occ2"
+     ],
+     "line": 204,
+     "text": "nexus point",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     204,
+     204
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a nexus point",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    204
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 204,
+     "words": "outside normal space-time",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3299",
+     "place": "a nexus point",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 204,
+     "kind": "surroundings",
+     "words": "outside normal space-time",
+     "occ": [
+      "w3299",
+      "w5638occ9",
+      "w190occ3",
+      "p189occ26",
+      "w328occ5"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3299",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n204 | surroundings | outside normal space-time"
+  },
+  {
+   "key": "her silver mark",
+   "variants": [
+    {
+     "surface": "her silver mark",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w109occ52"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w109occ52",
+     "occs": [
+      "w109occ52",
+      "w7438occ2",
+      "w1075occ4"
+     ],
+     "line": 206,
+     "text": "her silver mark",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     206,
+     206
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "his crimson sigil",
+   "variants": [
+    {
+     "surface": "his crimson sigil",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w136occ75"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w136occ75",
+     "occs": [
+      "w136occ75",
+      "w7797occ6",
+      "w9241occ2"
+     ],
+     "line": 208,
+     "text": "his crimson sigil",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     208,
+     208
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "his ruby-bright blood",
+   "variants": [
+    {
+     "surface": "his ruby-bright blood",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w136occ76"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w136occ76",
+     "occs": [
+      "w136occ76",
+      "w17498occ2",
+      "p189occ27",
+      "w3868",
+      "w3611occ12"
+     ],
+     "line": 210,
+     "text": "his ruby-bright blood",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     210,
+     210
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "world",
+   "variants": [
+    {
+     "surface": "this world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w530occ17"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w510",
+     "occs": [
+      "w510"
+     ],
+     "line": 4,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w510occ2",
+     "occs": [
+      "w510occ2"
+     ],
+     "line": 34,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w510occ3",
+     "occs": [
+      "w510occ3"
+     ],
+     "line": 42,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w510occ4",
+     "occs": [
+      "w510occ4"
+     ],
+     "line": 128,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w510occ5",
+     "occs": [
+      "w510occ5"
+     ],
+     "line": 218,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w510occ6",
+     "occs": [
+      "w510occ6"
+     ],
+     "line": 248,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w510occ7",
+     "occs": [
+      "w510occ7"
+     ],
+     "line": 256,
+     "text": "world",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w510occ8",
+     "occs": [
+      "w510occ8"
+     ],
+     "line": 276,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w510occ9",
+     "occs": [
+      "w510occ9"
+     ],
+     "line": 288,
+     "text": "world",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     128,
+     128
+    ],
+    [
+     218,
+     218
+    ],
+    [
+     248,
+     248
+    ],
+    [
+     256,
+     256
+    ],
+    [
+     276,
+     276
+    ],
+    [
+     288,
+     288
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "this world",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    34,
+    42,
+    128,
+    218,
+    248,
+    256,
+    276,
+    288
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 1640,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | other\no4 | other\no5 | other\no6 | other\no7 | place\no8 | other\no9 | place"
+  },
+  {
+   "key": "ancient sites",
+   "variants": [
+    {
+     "surface": "Ancient sites",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w3709occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709occ4",
+     "occs": [
+      "w3709occ4",
+      "w1359"
+     ],
+     "line": 256,
+     "text": "Ancient sites",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w821occ8",
+     "occs": [
+      "w821occ8",
+      "w1359occ2"
+     ],
+     "line": 260,
+     "text": "ancient sites",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     256,
+     256
+    ],
+    [
+     260,
+     260
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ancient sites",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    256,
+    260
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 256,
+     "kind": "function",
+     "words": "Ancient sites where the old magics still run strong. Places where training can be completed and strength can be gathered.",
+     "occ": [
+      "w3709occ4",
+      "w1359",
+      "w29occ5",
+      "w20occ296",
+      "w2286occ4",
+      "w5772occ2",
+      "w428occ4",
+      "w1490occ2",
+      "w3896",
+      "p123occ64",
+      "w11845",
+      "w29occ6",
+      "w3387occ2",
+      "w641occ8",
+      "w368occ14",
+      "w1062occ2",
+      "w24occ125",
+      "w167occ4",
+      "w641occ9",
+      "w368occ15",
+      "w866occ2",
+      "p123occ65"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w3709occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 260,
+     "kind": "surroundings",
+     "words": "ancient sites and forgotten powers",
+     "occ": [
+      "w821occ8",
+      "w1359occ2",
+      "w24occ126",
+      "w2318occ2",
+      "w6164occ5"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w821occ8",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 755,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\n256 | function | Ancient sites where the old magics still run strong. Places where training can be completed and strength can be gathered.\n260 | surroundings | ancient sites and forgotten powers"
+  },
+  {
+   "key": "multiple worlds",
+   "variants": [
+    {
+     "surface": "multiple worlds",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w1860occ7"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1860occ7",
+     "occs": [
+      "w1860occ7",
+      "w3155occ4"
+     ],
+     "line": 264,
+     "text": "multiple worlds",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     264,
+     264
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "multiple worlds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    264
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 264,
+     "kind": "figurative",
+     "words": "multiple worlds",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 659,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | unclear\n264 | figurative | multiple worlds"
+  },
+  {
+   "key": "darkness",
+   "variants": [
+    {
+     "surface": "the darkness",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/falcon_ridge_showdown#w20occ318"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1694",
+     "occs": [
+      "w1694"
+     ],
+     "line": 26,
+     "text": "darkness",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1694occ2",
+     "occs": [
+      "w1694occ2"
+     ],
+     "line": 132,
+     "text": "darkness",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1694occ3",
+     "occs": [
+      "w1694occ3"
+     ],
+     "line": 132,
+     "text": "darkness",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1694occ4",
+     "occs": [
+      "w1694occ4"
+     ],
+     "line": 276,
+     "text": "darkness",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     276,
+     276
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the darkness",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    26,
+    132,
+    276
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 276,
+     "words": "darkness that was gathering around the world",
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1694occ4",
+     "place": "the darkness",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "whatever assault might come with the full darkness",
+     "occ": [
+      "w1836occ2",
+      "w1268",
+      "w242occ2",
+      "w1061",
+      "w88occ12",
+      "w20occ41",
+      "w1819",
+      "w1694"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1836occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 132,
+     "kind": "appearance",
+     "words": "darkness that seemed deeper and more substantial than ordinary shadow",
+     "occ": [
+      "w1694occ2",
+      "w60occ133",
+      "w780occ17",
+      "w847occ2",
+      "w24occ81",
+      "w359occ11",
+      "w1147",
+      "w253occ14",
+      "w5760",
+      "w799occ3"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w1694occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 132,
+     "kind": "inhabitant",
+     "words": "Rongtai materialized from darkness",
+     "occ": [
+      "w17130",
+      "w5583occ5",
+      "w63occ19",
+      "w1694occ2"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w17130",
+     "in_pass2": false
+    },
+    {
+     "line": 132,
+     "kind": "inhabitant",
+     "words": "living darkness",
+     "occ": [
+      "w470occ4",
+      "w1694occ3"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w470occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 276,
+     "kind": "surroundings",
+     "words": "a beacon of hope in the darkness that was gathering around the world",
+     "occ": [
+      "w27occ91",
+      "w10707",
+      "w38occ210",
+      "w3297occ5",
+      "w19occ89",
+      "w20occ318",
+      "w1694occ4",
+      "w60occ223",
+      "w69occ66",
+      "w1084occ3",
+      "w267occ5",
+      "w20occ319",
+      "w510occ8"
+     ],
+     "ref": "blood_and_legacy/falcon_ridge_showdown#w27occ91",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 929,
+    "generated_tokens": 102,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | place\nf1 | yes\n26 | surroundings | whatever assault might come with the full darkness\n132 | appearance | darkness that seemed deeper and more substantial than ordinary shadow\n132 | inhabitant | Rongtai materialized from darkness\n132 | inhabitant | living darkness\n276 | surroundings | a beacon of hope in the darkness that was gathering around the world"
+  }
+ ],
+ "counts": {
+  "subjects": 64,
+  "read": 30,
+  "occurrences": 150,
+  "pass1_model": 81,
+  "pass1_text match": 43,
+  "pass1_missing": 26,
+  "usage": {
+   "place": 62,
+   "figurative": 14,
+   "adjective": 2,
+   "other": 9,
+   "unclear": 0,
+   "null": 63
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 40,
+   "no": 45,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 14,
+   "surroundings": 65,
+   "spatial": 0,
+   "former_state": 8,
+   "function": 10,
+   "guardian": 0,
+   "inhabitant": 2,
+   "rule": 2,
+   "alias": 0
+  },
+  "missed_descriptions": 43,
+  "unverified": 8,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 72.0
+ },
+ "seconds_this_run": 72.5
+}

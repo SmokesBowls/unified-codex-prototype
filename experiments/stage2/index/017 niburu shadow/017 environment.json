@@ -1,0 +1,1559 @@
+{
+ "basis": "environmental details stated in the text, chapter level; no ownership, placement or hierarchy",
+ "groups": {
+  "terrain": [
+   {
+    "line": 71,
+    "words": "predominantly water",
+    "occ": [
+     "w5658",
+     "w571"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5658",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "vegetation": [
+   {
+    "line": 71,
+    "words": "developing carbon-based biosphere",
+    "occ": [
+     "w3369occ2",
+     "w5659",
+     "p176occ5",
+     "w1540",
+     "w5660"
+    ],
+    "ref": "sage_saga/niburu_shadow#w3369occ2",
+    "categories": [
+     "vegetation"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 128,
+    "words": "crops froze in fields",
+    "occ": [
+     "w5718",
+     "w1864",
+     "w19occ11",
+     "w3303"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5718",
+    "categories": [
+     "vegetation",
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "water": [
+   {
+    "line": 77,
+    "words": "cascading ecosystem failures",
+    "occ": [
+     "w5676",
+     "w5668occ2",
+     "w2622"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5676",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "ecosystem",
+      "categories": [
+       "material"
+      ],
+      "ref": "sage_saga/niburu_shadow#w5668occ2"
+     }
+    ]
+   },
+   {
+    "line": 136,
+    "words": "ice that cut like blades of glass",
+    "occ": [
+     "w1030occ3",
+     "w60occ19",
+     "w4694",
+     "w32occ2",
+     "w5734",
+     "w38occ33",
+     "w1227"
+    ],
+    "ref": "sage_saga/niburu_shadow#w1030occ3",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "ice",
+      "categories": [
+       "material"
+      ],
+      "ref": "sage_saga/niburu_shadow#w1030occ3"
+     }
+    ]
+   },
+   {
+    "line": 157,
+    "words": "mighty rivers turned to ribbons of ice that never thawed",
+    "occ": [
+     "w5742",
+     "w442",
+     "w793occ3",
+     "w71occ21",
+     "w5743",
+     "w38occ37",
+     "w1030occ4",
+     "w60occ21",
+     "w1129occ2",
+     "w5744"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5742",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "ribbons of ice",
+      "categories": [
+       "appearance",
+       "water",
+       "material"
+      ],
+      "ref": "sage_saga/niburu_shadow#w5743"
+     },
+     {
+      "words": "never thawed",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "sage_saga/niburu_shadow#w1129occ2"
+     },
+     {
+      "words": "ice",
+      "categories": [
+       "water"
+      ],
+      "ref": "sage_saga/niburu_shadow#w1030occ4"
+     }
+    ]
+   }
+  ],
+  "structure": [
+   {
+    "line": 15,
+    "words": "Nibiru",
+    "occ": [],
+    "ref": null,
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 33,
+    "words": "pillar of pure energy",
+    "occ": [
+     "w2559",
+     "w38occ5",
+     "w39",
+     "w375"
+    ],
+    "ref": "sage_saga/niburu_shadow#w2559",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 37,
+    "words": "The tactical display materialized in the chamber's center",
+    "occ": [
+     "w10occ6",
+     "w2992occ2",
+     "w5595occ2",
+     "w5583",
+     "w19",
+     "w20occ8",
+     "w2662occ2",
+     "p117occ3",
+     "w2070"
+    ],
+    "ref": "sage_saga/niburu_shadow#w10occ6",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 95,
+    "words": "The chamber",
+    "occ": [
+     "w10occ18",
+     "w2662occ5"
+    ],
+    "ref": "sage_saga/niburu_shadow#w10occ18",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 128,
+    "words": "Their settlements",
+    "occ": [
+     "w293occ3",
+     "w4662"
+    ],
+    "ref": "sage_saga/niburu_shadow#w293occ3",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 157,
+    "words": "primitive human settlements that had once dotted the landscape vanished beneath snow drifts",
+    "occ": [
+     "w1973occ6",
+     "w5447",
+     "w4662occ2",
+     "w60occ22",
+     "w98occ14",
+     "w351occ2",
+     "w2845",
+     "w20occ80",
+     "w782occ2",
+     "w5599occ2",
+     "w341",
+     "w2130",
+     "w5745"
+    ],
+    "ref": "sage_saga/niburu_shadow#w1973occ6",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "primitive human settlements",
+      "categories": [
+       "structure"
+      ],
+      "ref": "sage_saga/niburu_shadow#w1973occ6"
+     },
+     {
+      "words": "dotted the landscape",
+      "categories": [
+       "surroundings"
+      ],
+      "ref": "sage_saga/niburu_shadow#w2845"
+     },
+     {
+      "words": "vanished beneath",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "sage_saga/niburu_shadow#w5599occ2"
+     },
+     {
+      "words": "snow drifts",
+      "categories": [
+       "terrain",
+       "material"
+      ],
+      "ref": "sage_saga/niburu_shadow#w2130"
+     }
+    ]
+   }
+  ],
+  "light_atmosphere": [
+   {
+    "line": 25,
+    "words": "neural interfaces crackling with the harvested consciousness of a thousand extinct species",
+    "occ": [
+     "w1037",
+     "w410",
+     "w5605",
+     "w88",
+     "w20occ5",
+     "w3325",
+     "w30",
+     "w38occ3",
+     "w27occ2",
+     "w143",
+     "w5554",
+     "w1944"
+    ],
+    "ref": "sage_saga/niburu_shadow#w1037",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 37,
+    "words": "showing the scattered Igigi refugees as tiny points of light",
+    "occ": [
+     "w1633",
+     "w20occ9",
+     "w783",
+     "w3093occ2",
+     "w5349",
+     "w52",
+     "w1294",
+     "w950",
+     "w38occ9",
+     "w1136"
+    ],
+    "ref": "sage_saga/niburu_shadow#w1633",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "scattered Igigi refugees as tiny points of light",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "sage_saga/niburu_shadow#w783"
+     }
+    ]
+   },
+   {
+    "line": 60,
+    "words": "Block the sun",
+    "occ": [
+     "w5646",
+     "w20occ24",
+     "w797"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5646",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 64,
+    "words": "winter",
+    "occ": [
+     "w5333"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5333",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 77,
+    "words": "climate systems operate on delicate equilibrium models",
+    "occ": [
+     "w5672",
+     "w2649occ3",
+     "w4294",
+     "w605occ2",
+     "w384",
+     "w5673",
+     "w5674"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5672",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 87,
+    "words": "plunge entire continents into perpetual cold",
+    "occ": [
+     "w1086",
+     "w381occ3",
+     "w568occ2",
+     "w65occ4",
+     "w4539",
+     "w2268"
+    ],
+    "ref": "sage_saga/niburu_shadow#w1086",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "perpetual cold",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "sage_saga/niburu_shadow#w4539"
+     }
+    ]
+   },
+   {
+    "line": 87,
+    "words": "creating a shadow-zone",
+    "occ": [
+     "w588",
+     "w27occ8",
+     "w799occ4",
+     "p189occ24",
+     "w1081"
+    ],
+    "ref": "sage_saga/niburu_shadow#w588",
+    "categories": [
+     "light_atmosphere",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 87,
+    "words": "grinding, inexorable death by attrition",
+    "occ": [
+     "w966",
+     "p26occ27",
+     "w4563",
+     "w2988",
+     "w618",
+     "w5684"
+    ],
+    "ref": "sage_saga/niburu_shadow#w966",
+    "categories": [
+     "light_atmosphere",
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 120,
+    "words": "his enhanced Igigi vision perceiving electromagnetic spectra far beyond the range of the primitive indigenous species",
+    "occ": [
+     "w136occ8",
+     "w3189",
+     "w3093occ5",
+     "w2717",
+     "w3935",
+     "w5706",
+     "w5707",
+     "w2165",
+     "w378occ3",
+     "w20occ54",
+     "w2779",
+     "w38occ25",
+     "w20occ55",
+     "w1973occ4",
+     "w3065occ3",
+     "w1944occ3"
+    ],
+    "ref": "sage_saga/niburu_shadow#w136occ8",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 122,
+    "words": "The shadow it cast wasn't merely the absence of light—it was the presence of cold, engineered and deliberate, designed to persist.",
+    "occ": [
+     "w10occ20",
+     "w799occ7",
+     "w281occ4",
+     "w5711",
+     "w69occ7",
+     "p395occ3",
+     "w742occ2",
+     "w20occ59",
+     "w1703",
+     "w38occ26",
+     "w1136occ3",
+     "p9occ8",
+     "w281occ5",
+     "w69occ8",
+     "w20occ60",
+     "w863occ2",
+     "w38occ27",
+     "w2268occ3",
+     "p26occ38",
+     "w4421",
+     "w24occ12",
+     "w1852",
+     "p26occ39",
+     "w754occ5",
+     "w71occ16",
+     "w5085",
+     "p7occ60"
+    ],
+    "ref": "sage_saga/niburu_shadow#w10occ20",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "The shadow it cast wasn't merely the absence of light—it was the presence of cold, engineered and deliberate, designed to persist",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "sage_saga/niburu_shadow#w10occ20"
+     },
+     {
+      "words": "The shadow it cast wasn't merely the absence of light—it was the presence of cold",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "sage_saga/niburu_shadow#w10occ20"
+     },
+     {
+      "words": "absence of light",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "sage_saga/niburu_shadow#w1703"
+     }
+    ]
+   },
+   {
+    "line": 122,
+    "words": "A dark world",
+    "occ": [
+     "w233",
+     "w1698occ3",
+     "w510occ6"
+    ],
+    "ref": "sage_saga/niburu_shadow#w233",
+    "categories": [
+     "light_atmosphere",
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 128,
+    "words": "grinding cold",
+    "occ": [
+     "w966occ2",
+     "w2268occ4"
+    ],
+    "ref": "sage_saga/niburu_shadow#w966occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 136,
+    "words": "storm winds began to howl",
+    "occ": [
+     "w4716",
+     "w5557",
+     "w577occ3",
+     "w71occ19",
+     "w5732"
+    ],
+    "ref": "sage_saga/niburu_shadow#w4716",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 136,
+    "words": "darkening landscape",
+    "occ": [
+     "w5733",
+     "w782"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5733",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 193,
+    "words": "through the storm",
+    "occ": [
+     "w35occ7",
+     "w20occ105",
+     "w4716occ3"
+    ],
+    "ref": "sage_saga/niburu_shadow#w35occ7",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "surroundings": [
+   {
+    "line": 99,
+    "words": "scattered Igigi refugees huddled in primitive shelters",
+    "occ": [
+     "w783occ2",
+     "w3093occ4",
+     "w5349occ3",
+     "w1719",
+     "w19occ8",
+     "w1973occ3",
+     "w5666occ2"
+    ],
+    "ref": "sage_saga/niburu_shadow#w783occ2",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "primitive shelters",
+      "categories": [
+       "structure"
+      ],
+      "ref": "sage_saga/niburu_shadow#w1973occ3"
+     }
+    ]
+   },
+   {
+    "line": 128,
+    "words": "fields that had never known winter",
+    "occ": [
+     "w3303",
+     "w60occ16",
+     "w98occ10",
+     "w1129",
+     "w2772",
+     "w5333occ4"
+    ],
+    "ref": "sage_saga/niburu_shadow#w3303",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "material": [
+   {
+    "line": 15,
+    "words": "quantum foam",
+    "occ": [],
+    "ref": null,
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 81,
+    "words": "Anunnaki technological supremacy",
+    "occ": [
+     "w2976occ4",
+     "w3007occ3",
+     "w3147"
+    ],
+    "ref": "sage_saga/niburu_shadow#w2976occ4",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 83,
+    "words": "Nibiru's navigation consciousness",
+    "occ": [
+     "w4120occ4",
+     "p117occ8",
+     "w5680",
+     "w30occ5"
+    ],
+    "ref": "sage_saga/niburu_shadow#w4120occ4",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 85,
+    "words": "darkness",
+    "occ": [
+     "w1694"
+    ],
+    "ref": "sage_saga/niburu_shadow#w1694",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 85,
+    "words": "endless winter",
+    "occ": [
+     "w5681",
+     "w5333occ2"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5681",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 89,
+    "words": "consciousness-crafting abilities",
+    "occ": [
+     "w30occ6",
+     "p176occ7",
+     "w700occ2",
+     "w593"
+    ],
+    "ref": "sage_saga/niburu_shadow#w30occ6",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 95,
+    "words": "Anunnaki artistry",
+    "occ": [
+     "w2976occ5",
+     "w5696"
+    ],
+    "ref": "sage_saga/niburu_shadow#w2976occ5",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 118,
+    "words": "indigenous materials",
+    "occ": [
+     "w3065occ2",
+     "w3174"
+    ],
+    "ref": "sage_saga/niburu_shadow#w3065occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 118,
+    "words": "local space-time",
+    "occ": [
+     "w5624occ3",
+     "w190occ2",
+     "p189occ33",
+     "w328occ2"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5624occ3",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 128,
+    "words": "Their agricultural systems",
+    "occ": [
+     "w293occ2",
+     "w5716",
+     "w2649occ4"
+    ],
+    "ref": "sage_saga/niburu_shadow#w293occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 132,
+    "words": "The indigenous biosphere",
+    "occ": [
+     "w10occ24",
+     "w3065occ5",
+     "w5660occ2"
+    ],
+    "ref": "sage_saga/niburu_shadow#w10occ24",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 132,
+    "words": "basic thermal maintenance",
+    "occ": [
+     "w1185",
+     "w229",
+     "w673"
+    ],
+    "ref": "sage_saga/niburu_shadow#w1185",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 132,
+    "words": "consciousness-reserves",
+    "occ": [
+     "w30occ10",
+     "p189occ36",
+     "w5727"
+    ],
+    "ref": "sage_saga/niburu_shadow#w30occ10",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 132,
+    "words": "local cycles",
+    "occ": [
+     "w5624occ5",
+     "w2583occ2"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5624occ5",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 132,
+    "words": "Food production",
+    "occ": [
+     "w5723",
+     "w3486"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5723",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 132,
+    "words": "Energy requirements",
+    "occ": [
+     "w5725",
+     "w3164"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5725",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 167,
+    "words": "the quantum foam",
+    "occ": [
+     "w20occ86",
+     "w150occ3",
+     "w1013occ2"
+    ],
+    "ref": "sage_saga/niburu_shadow#w20occ86",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 173,
+    "words": "ice",
+    "occ": [
+     "w1030occ5"
+    ],
+    "ref": "sage_saga/niburu_shadow#w1030occ5",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 173,
+    "words": "Wind",
+    "occ": [
+     "w1298"
+    ],
+    "ref": "sage_saga/niburu_shadow#w1298",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 199,
+    "words": "the driving snow",
+    "occ": [
+     "w20occ109",
+     "w2337occ2",
+     "w2130occ3"
+    ],
+    "ref": "sage_saga/niburu_shadow#w20occ109",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 201,
+    "words": "the howling wind",
+    "occ": [
+     "w20occ112",
+     "w5771occ2",
+     "w579occ2"
+    ],
+    "ref": "sage_saga/niburu_shadow#w20occ112",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   }
+  ],
+  "appearance": [
+   {
+    "line": 25,
+    "words": "his form a writhing mass of bio-mechanical perfection",
+    "occ": [
+     "w136",
+     "w25",
+     "w27",
+     "w5603",
+     "w2496",
+     "w38occ2",
+     "w3034",
+     "p189occ4",
+     "w5604",
+     "w3009"
+    ],
+    "ref": "sage_saga/niburu_shadow#w136",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 25,
+    "words": "Lord Commander Enlil's presence dominated the chamber",
+    "occ": [
+     "w5601",
+     "w5602",
+     "w3150",
+     "p117",
+     "w863",
+     "w2585",
+     "w20occ4",
+     "w2662"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5601",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the chamber",
+      "categories": [
+       "structure"
+      ],
+      "ref": "sage_saga/niburu_shadow#w20occ4"
+     }
+    ]
+   },
+   {
+    "line": 58,
+    "words": "blue-green world hang suspended in the void below",
+    "occ": [
+     "w449",
+     "p189occ17",
+     "w1119occ2",
+     "w510",
+     "w2490",
+     "w2491",
+     "w19occ4",
+     "w20occ22",
+     "w1123",
+     "w416"
+    ],
+    "ref": "sage_saga/niburu_shadow#w449",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "suspended in the void below",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "sage_saga/niburu_shadow#w2491"
+     },
+     {
+      "words": "blue-green world",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "sage_saga/niburu_shadow#w449"
+     }
+    ]
+   },
+   {
+    "line": 95,
+    "words": "crystalline walls",
+    "occ": [
+     "w36occ2",
+     "w1114"
+    ],
+    "ref": "sage_saga/niburu_shadow#w36occ2",
+    "categories": [
+     "appearance",
+     "material"
+    ],
+    "sources": [
+     "description pass",
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 130,
+    "words": "a frozen wasteland",
+    "occ": [
+     "w27occ13",
+     "w1921",
+     "w5721"
+    ],
+    "ref": "sage_saga/niburu_shadow#w27occ13",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "frozen wasteland",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "sage_saga/niburu_shadow#w1921"
+     }
+    ]
+   },
+   {
+    "line": 157,
+    "words": "graveyards of frozen wood",
+    "occ": [
+     "w5741",
+     "w38occ36",
+     "w1921occ2",
+     "w2127"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5741",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "frozen wood",
+      "categories": [
+       "material"
+      ],
+      "ref": "sage_saga/niburu_shadow#w1921occ2"
+     },
+     {
+      "words": "frozen",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "sage_saga/niburu_shadow#w1921occ2"
+     }
+    ]
+   }
+  ],
+  "shape_size": [
+   {
+    "line": 37,
+    "words": "a three-dimensional map",
+    "occ": [
+     "w27occ4",
+     "w696occ2",
+     "p189occ12",
+     "w95",
+     "w4589"
+    ],
+    "ref": "sage_saga/niburu_shadow#w27occ4",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 87,
+    "words": "a massive dark world",
+    "occ": [
+     "w27occ7",
+     "w420",
+     "w1698",
+     "w510occ4"
+    ],
+    "ref": "sage_saga/niburu_shadow#w27occ7",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "massive dark world",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "sage_saga/niburu_shadow#w420"
+     }
+    ]
+   },
+   {
+    "line": 122,
+    "words": "vast beyond comprehension",
+    "occ": [
+     "w2181",
+     "w378occ4",
+     "w2935"
+    ],
+    "ref": "sage_saga/niburu_shadow#w2181",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "spatial": [
+   {
+    "line": 12,
+    "words": "Orbit above Sol-3",
+    "occ": [],
+    "ref": null,
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 15,
+    "words": "above Sol-3",
+    "occ": [],
+    "ref": null,
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 37,
+    "words": "galactic periphery",
+    "occ": [
+     "w3018occ2",
+     "w5527"
+    ],
+    "ref": "sage_saga/niburu_shadow#w3018occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 71,
+    "words": "Third planet",
+    "occ": [
+     "w5172",
+     "w268occ3"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5172",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 87,
+    "words": "sliding between Sol-3 and its star",
+    "occ": [
+     "w5683",
+     "w22",
+     "w5656occ2",
+     "p189occ23",
+     "w3232occ2",
+     "w24occ5",
+     "w265",
+     "w3013occ3"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5683",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "between Sol-3 and its star",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "sage_saga/niburu_shadow#w22"
+     }
+    ]
+   },
+   {
+    "line": 99,
+    "words": "toward the small blue world",
+    "occ": [
+     "w174occ2",
+     "w20occ46",
+     "w1634",
+     "w449occ2",
+     "w510occ5"
+    ],
+    "ref": "sage_saga/niburu_shadow#w174occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "small blue world",
+      "categories": [
+       "appearance"
+      ],
+      "ref": "sage_saga/niburu_shadow#w1634"
+     }
+    ]
+   },
+   {
+    "line": 99,
+    "words": "where scattered Igigi refugees huddled",
+    "occ": [
+     "w29occ3",
+     "w783occ2",
+     "w3093occ4",
+     "w5349occ3",
+     "w1719"
+    ],
+    "ref": "sage_saga/niburu_shadow#w29occ3",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 99,
+    "words": "Across the void",
+    "occ": [
+     "w3113",
+     "w20occ44",
+     "w1123occ2"
+    ],
+    "ref": "sage_saga/niburu_shadow#w3113",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 122,
+    "words": "sliding between the local star and the planet surface",
+    "occ": [
+     "w5683occ2",
+     "w22occ2",
+     "w20occ57",
+     "w5624occ4",
+     "w3013occ4",
+     "w24occ11",
+     "w20occ58",
+     "w268occ7",
+     "w398"
+    ],
+    "ref": "sage_saga/niburu_shadow#w5683occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "between the local star and the planet surface",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "sage_saga/niburu_shadow#w22occ2"
+     }
+    ]
+   },
+   {
+    "line": 126,
+    "words": "Across the continents",
+    "occ": [
+     "w3113occ2",
+     "w20occ63",
+     "w568occ3"
+    ],
+    "ref": "sage_saga/niburu_shadow#w3113occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 126,
+    "words": "across the void",
+    "occ": [
+     "w84occ6",
+     "w20occ66",
+     "w1123occ3"
+    ],
+    "ref": "sage_saga/niburu_shadow#w84occ6",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 128,
+    "words": "designed for temperate climates",
+    "occ": [
+     "w754occ6",
+     "w324occ6",
+     "w5719",
+     "w5720"
+    ],
+    "ref": "sage_saga/niburu_shadow#w754occ6",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "temperate climates",
+      "categories": [
+       "material"
+      ],
+      "ref": "sage_saga/niburu_shadow#w5719"
+     }
+    ]
+   },
+   {
+    "line": 130,
+    "words": "the world they'd chosen for sanctuary",
+    "occ": [
+     "w20occ69",
+     "w510occ7",
+     "w139occ7",
+     "p1772occ3",
+     "w918occ2",
+     "w324occ7",
+     "w4884"
+    ],
+    "ref": "sage_saga/niburu_shadow#w20occ69",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 130,
+    "words": "scattered and alone",
+    "occ": [
+     "w783occ4",
+     "w24occ14",
+     "w353"
+    ],
+    "ref": "sage_saga/niburu_shadow#w783occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ]
+ },
+ "counts": {
+  "description_copies": 95,
+  "unique_spans": 99,
+  "entries": 73,
+  "nested": 26,
+  "by_category": {
+   "terrain": 1,
+   "vegetation": 2,
+   "water": 3,
+   "structure": 6,
+   "light_atmosphere": 15,
+   "surroundings": 2,
+   "material": 21,
+   "appearance": 6,
+   "shape_size": 3,
+   "spatial": 14
+  }
+ },
+ "chapter": "sage_saga/niburu_shadow",
+ "chapter_number": "017",
+ "source": {
+  "path": "book_04_sage_saga/017_niburu_shadow.md",
+  "sha256": "55435d9f6b4b5b111f969cf4418935aae20b801aba111d91dc953f6c83e095c7"
+ },
+ "inputs": {
+  "descriptions_sha256": "cb9bd466dd1480d6c020fbf886de2e08418c2d54996022f1ff655c169843b372",
+  "locations_sha256": "4a765731b1abf5d9b48684ac615abe2534ed66c93c9f7526e1f3386ad745298f"
+ }
+}

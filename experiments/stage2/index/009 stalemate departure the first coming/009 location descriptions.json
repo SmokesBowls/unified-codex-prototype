@@ -1,0 +1,3548 @@
+{
+ "chapter": "the_reckoning/stalemate_departure_the_first_coming",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": null,
+   "surface": "Southern Nexus Site (Desert Pyramid Complex)",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9
+   ],
+   "context_lines": [
+    8,
+    9,
+    10
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 405,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Desert Pyramid Complex",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9
+   ],
+   "context_lines": [
+    8,
+    9,
+    10
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 399,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w2977occ4",
+   "surface": "orbital",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    193
+   ],
+   "context_lines": [
+    191,
+    193,
+    195
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 193,
+     "aspect": "shape_size",
+     "words": "small blue world",
+     "occ": [
+      "w1634occ3",
+      "w449occ2",
+      "w510occ7"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1634occ3"
+    },
+    {
+     "line": 193,
+     "aspect": "surroundings",
+     "words": "black",
+     "occ": [
+      "w2923"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2923"
+    },
+    {
+     "line": 193,
+     "aspect": "spatial",
+     "words": "below them",
+     "occ": [
+      "w416",
+      "w147occ10"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w416"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 193,
+     "aspect": "spatial",
+     "words": "above them"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 490,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w3448occ3",
+   "surface": "Needle",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    31,
+    33,
+    35,
+    37,
+    39,
+    41,
+    43
+   ],
+   "context_lines": [
+    29,
+    31,
+    33,
+    35,
+    37,
+    39,
+    41,
+    43,
+    45
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 31,
+     "aspect": "new place",
+     "words": "Northern Site (Tidecaller Mountain)",
+     "occ": [
+      "w4131",
+      "w4132",
+      "p2276",
+      "w2699",
+      "w2439",
+      "p2277"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4131"
+    },
+    {
+     "line": 31,
+     "aspect": "new place",
+     "words": "Indigenous interference",
+     "occ": [
+      "w3005",
+      "w1948occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3005"
+    },
+    {
+     "line": 31,
+     "aspect": "new place",
+     "words": "Igigi workforce",
+     "occ": [
+      "w3093",
+      "w3079"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3093"
+    },
+    {
+     "line": 33,
+     "aspect": "new place",
+     "words": "Eastern Site (Highland Peak)",
+     "occ": [
+      "w4137",
+      "w4132occ2",
+      "p2276occ2",
+      "w4023",
+      "w4138",
+      "p2277occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4137"
+    },
+    {
+     "line": 33,
+     "aspect": "new place",
+     "words": "Mountain Giants",
+     "occ": [
+      "w2439occ2",
+      "w1378"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2439occ2"
+    },
+    {
+     "line": 33,
+     "aspect": "new place",
+     "words": "Reptilian casualties",
+     "occ": [
+      "w3095",
+      "w3633"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3095"
+    },
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "Southern Site (Desert Convergence)",
+     "occ": [
+      "w4144",
+      "w4132occ3",
+      "p2276occ3",
+      "w2441",
+      "w3449",
+      "p2277occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4144"
+    },
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "Desert Giants",
+     "occ": [
+      "w2441occ2",
+      "w1378occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2441occ2"
+    },
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "Reptilian forces",
+     "occ": [
+      "w3095occ2",
+      "w476"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3095occ2"
+    },
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "Igigi workers",
+     "occ": [
+      "w3093occ2",
+      "w3305"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3093occ2"
+    },
+    {
+     "line": 37,
+     "aspect": "new place",
+     "words": "Western Site (Forest Valley)",
+     "occ": [
+      "w4150",
+      "w4132occ4",
+      "p2276occ4",
+      "w2444",
+      "w4151",
+      "p2277occ4"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4150"
+    },
+    {
+     "line": 37,
+     "aspect": "new place",
+     "words": "Forest Giants",
+     "occ": [
+      "w2444occ2",
+      "w1378occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2444occ2"
+    },
+    {
+     "line": 37,
+     "aspect": "new place",
+     "words": "Living vegetation",
+     "occ": [
+      "w2849",
+      "w433"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2849"
+    },
+    {
+     "line": 39,
+     "aspect": "new place",
+     "words": "Subterranean Site (Deep Caverns)",
+     "occ": [
+      "w4155",
+      "w4132occ5",
+      "p2276occ5",
+      "w4156",
+      "w4157",
+      "p2277occ5"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4155"
+    },
+    {
+     "line": 39,
+     "aspect": "new place",
+     "words": "Underground Giants",
+     "occ": [
+      "w531",
+      "w1378occ4"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w531"
+    },
+    {
+     "line": 41,
+     "aspect": "new place",
+     "words": "Coastal Site (Tidal Causeway)",
+     "occ": [
+      "w4163",
+      "w4132occ6",
+      "p2276occ6",
+      "w4164",
+      "w4165",
+      "p2277occ6"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4163"
+    },
+    {
+     "line": 41,
+     "aspect": "new place",
+     "words": "Moderate indigenous resistance",
+     "occ": [
+      "w4167",
+      "w3065occ3",
+      "w1246occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4167"
+    },
+    {
+     "line": 41,
+     "aspect": "new place",
+     "words": "Structural instability",
+     "occ": [
+      "w4168",
+      "w2489"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4168"
+    },
+    {
+     "line": 41,
+     "aspect": "new place",
+     "words": "tidal forces",
+     "occ": [
+      "w231",
+      "w476occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w231"
+    },
+    {
+     "line": 43,
+     "aspect": "new place",
+     "words": "Central Site (Primary Convergence)",
+     "occ": [
+      "w4170",
+      "w4132occ7",
+      "p2276occ7",
+      "w2998",
+      "w3449occ2",
+      "p2277occ7"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4170"
+    },
+    {
+     "line": 43,
+     "aspect": "new place",
+     "words": "Multiple tribal factions",
+     "occ": [
+      "w2076",
+      "w4085occ2",
+      "w2644"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2076"
+    },
+    {
+     "line": 45,
+     "aspect": "new place",
+     "words": "Second Coming resources",
+     "occ": [
+      "w3033",
+      "w2887",
+      "w3222"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3033"
+    },
+    {
+     "line": 45,
+     "aspect": "new place",
+     "words": "The network",
+     "occ": [
+      "w10occ4",
+      "w2800occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w10occ4"
+    },
+    {
+     "line": 45,
+     "aspect": "new place",
+     "words": "vrill-channeling capacity",
+     "occ": [
+      "w92occ2",
+      "p189occ5",
+      "w3837",
+      "w995occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w92occ2"
+    },
+    {
+     "line": 45,
+     "aspect": "new place",
+     "words": "communication protocols",
+     "occ": [
+      "w996",
+      "w3057occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w996"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 5.9,
+    "truncated": false,
+    "prompt_tokens": 763,
+    "generated_tokens": 277,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ2",
+   "surface": "the partially completed Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    17
+   ],
+   "context_lines": [
+    15,
+    17,
+    19
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 17,
+     "aspect": "structure",
+     "words": "the partially completed Needle",
+     "occ": [
+      "w20occ2",
+      "w2548",
+      "w1062",
+      "w3448occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ2"
+    },
+    {
+     "line": 19,
+     "aspect": "shape_size",
+     "words": "rose nearly three hundred feet",
+     "occ": [
+      "w422",
+      "w2109",
+      "w696",
+      "w297",
+      "w342"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w422"
+    },
+    {
+     "line": 19,
+     "aspect": "material",
+     "words": "crystalline lattice",
+     "occ": [
+      "w36",
+      "w406"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w36"
+    },
+    {
+     "line": 19,
+     "aspect": "structure",
+     "words": "geometric patterns",
+     "occ": [
+      "w1175",
+      "w97"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1175"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 465,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ3",
+   "surface": "the structure",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    19
+   ],
+   "context_lines": [
+    17,
+    19,
+    21
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 17,
+     "aspect": "structure",
+     "words": "the partially completed Needle",
+     "occ": [
+      "w20occ2",
+      "w2548",
+      "w1062",
+      "w3448occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ2"
+    },
+    {
+     "line": 19,
+     "aspect": "structure",
+     "words": "the structure",
+     "occ": [
+      "w20occ3",
+      "w1594"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ3"
+    },
+    {
+     "line": 19,
+     "aspect": "shape_size",
+     "words": "rose nearly three hundred feet",
+     "occ": [
+      "w422",
+      "w2109",
+      "w696",
+      "w297",
+      "w342"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w422"
+    },
+    {
+     "line": 19,
+     "aspect": "material",
+     "words": "crystalline lattice",
+     "occ": [
+      "w36",
+      "w406"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w36"
+    },
+    {
+     "line": 19,
+     "aspect": "structure",
+     "words": "geometric patterns",
+     "occ": [
+      "w1175",
+      "w97"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1175"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 452,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w4131",
+   "surface": "Northern Site (Tidecaller Mountain)",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    31
+   ],
+   "context_lines": [
+    29,
+    31,
+    33
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 31,
+     "aspect": "structure",
+     "words": "Needle at 73% completion",
+     "occ": [
+      "w3448occ3",
+      "w220occ2",
+      "w4133",
+      "p4134",
+      "w3757"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 31,
+     "aspect": "new place",
+     "words": "Eastern Site (Highland Peak)"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 481,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w2699",
+   "surface": "Tidecaller Mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    31,
+    70,
+    208
+   ],
+   "context_lines": [
+    29,
+    31,
+    33,
+    69,
+    70,
+    71,
+    207,
+    208,
+    209
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 575,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w4137",
+   "surface": "Eastern Site (Highland Peak)",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    33
+   ],
+   "context_lines": [
+    31,
+    33,
+    35
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 33,
+     "aspect": "shape_size",
+     "words": "Mountain Giants",
+     "occ": [
+      "w2439occ2",
+      "w1378"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2439occ2"
+    },
+    {
+     "line": 33,
+     "aspect": "structure",
+     "words": "foundation work",
+     "occ": [
+      "w1992",
+      "w371"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1992"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 512,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w4023",
+   "surface": "Highland Peak",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    33
+   ],
+   "context_lines": [
+    31,
+    33,
+    35
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 33,
+     "aspect": "new place",
+     "words": "Eastern Site (Highland Peak)",
+     "occ": [
+      "w4137",
+      "w4132occ2",
+      "p2276occ2",
+      "w4023",
+      "w4138",
+      "p2277occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4137"
+    },
+    {
+     "line": 33,
+     "aspect": "new place",
+     "words": "Mountain Giants",
+     "occ": [
+      "w2439occ2",
+      "w1378"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2439occ2"
+    },
+    {
+     "line": 33,
+     "aspect": "new place",
+     "words": "Reptilian",
+     "occ": [
+      "w3095"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3095"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 507,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w4144",
+   "surface": "Southern Site (Desert Convergence)",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    35
+   ],
+   "context_lines": [
+    33,
+    35,
+    37
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 35,
+     "aspect": "shape_size",
+     "words": "Needle at 61% completion",
+     "occ": [
+      "w3448occ5",
+      "w220occ4",
+      "w4145",
+      "p4134occ4",
+      "w3757occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3448occ5"
+    },
+    {
+     "line": 35,
+     "aspect": "surroundings",
+     "words": "Desert Convergence",
+     "occ": [
+      "w2441",
+      "w3449"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2441"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 504,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w2441",
+   "surface": "Desert Convergence",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    35
+   ],
+   "context_lines": [
+    33,
+    35,
+    37
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "Eastern Site (Highland Peak)"
+    },
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "Western Site (Forest Valley)"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "Southern Site (Desert Convergence)",
+     "occ": [
+      "w4144",
+      "w4132occ3",
+      "p2276occ3",
+      "w2441",
+      "w3449",
+      "p2277occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4144"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 499,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w4150",
+   "surface": "Western Site (Forest Valley)",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    37
+   ],
+   "context_lines": [
+    35,
+    37,
+    39
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 37,
+     "aspect": "terrain",
+     "words": "Living vegetation used as defensive barriers",
+     "occ": [
+      "w2849",
+      "w433",
+      "w1026",
+      "w52occ2",
+      "w2081",
+      "w3608"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2849"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 493,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w2444",
+   "surface": "Forest Valley",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    37
+   ],
+   "context_lines": [
+    35,
+    37,
+    39
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 37,
+     "aspect": "vegetation",
+     "words": "Living vegetation used as defensive barriers",
+     "occ": [
+      "w2849",
+      "w433",
+      "w1026",
+      "w52occ2",
+      "w2081",
+      "w3608"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2849"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 37,
+     "aspect": "new place",
+     "words": "Western Site",
+     "occ": [
+      "w4150",
+      "w4132occ4"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4150"
+    },
+    {
+     "line": 37,
+     "aspect": "new place",
+     "words": "Forest Valley",
+     "occ": [
+      "w2444",
+      "w4151"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2444"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w4155",
+   "surface": "Subterranean Site (Deep Caverns)",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    39
+   ],
+   "context_lines": [
+    37,
+    39,
+    41
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 39,
+     "aspect": "shape_size",
+     "words": "Underground",
+     "occ": [
+      "w531"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w531"
+    },
+    {
+     "line": 39,
+     "aspect": "spatial",
+     "words": "Subterranean Site (Deep Caverns)",
+     "occ": [
+      "w4155",
+      "w4132occ5",
+      "p2276occ5",
+      "w4156",
+      "w4157",
+      "p2277occ5"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4155"
+    },
+    {
+     "line": 39,
+     "aspect": "light_atmosphere",
+     "words": "isolation from surface",
+     "occ": [
+      "w4161",
+      "w63",
+      "w398"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4161"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w4156",
+   "surface": "Deep Caverns",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    39
+   ],
+   "context_lines": [
+    37,
+    39,
+    41
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 39,
+     "aspect": "structure",
+     "words": "Underground Giants",
+     "occ": [
+      "w531",
+      "w1378occ4"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w531"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 39,
+     "aspect": "new place",
+     "words": "Western Site (Forest Valley)"
+    },
+    {
+     "line": 39,
+     "aspect": "new place",
+     "words": "Coastal Site (Tidal Causeway)"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w4163",
+   "surface": "Coastal Site (Tidal Causeway)",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    41
+   ],
+   "context_lines": [
+    39,
+    41,
+    43
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 41,
+     "aspect": "structure",
+     "words": "Structural instability",
+     "occ": [
+      "w4168",
+      "w2489"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4168"
+    },
+    {
+     "line": 41,
+     "aspect": "surroundings",
+     "words": "tidal forces",
+     "occ": [
+      "w231",
+      "w476occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w231"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w4164",
+   "surface": "Tidal Causeway",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    41
+   ],
+   "context_lines": [
+    39,
+    41,
+    43
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 41,
+     "aspect": "new place",
+     "words": "Coastal Site",
+     "occ": [
+      "w4163",
+      "w4132occ6"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4163"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 480,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w4170",
+   "surface": "Central Site (Primary Convergence)",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    43
+   ],
+   "context_lines": [
+    41,
+    43,
+    45
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 43,
+     "aspect": "shape_size",
+     "words": "Needle at 71% completion",
+     "occ": [
+      "w3448occ9",
+      "w220occ8",
+      "w4171",
+      "p4134occ8",
+      "w3757occ7"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3448occ9"
+    },
+    {
+     "line": 43,
+     "aspect": "surroundings",
+     "words": "Multiple tribal factions coordinate interference",
+     "occ": [
+      "w2076",
+      "w4085occ2",
+      "w2644",
+      "w2818",
+      "w1948occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2076"
+    },
+    {
+     "line": 43,
+     "aspect": "light_atmosphere",
+     "words": "Heaviest contested zone",
+     "occ": [
+      "w4172",
+      "w3997",
+      "w1081"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4172"
+    },
+    {
+     "line": 43,
+     "aspect": "structure",
+     "words": "Reptilian replacement rate insufficient to maintain security perimeter",
+     "occ": [
+      "w3095occ3",
+      "w3740",
+      "w4173",
+      "w3909",
+      "w71occ8",
+      "w676occ2",
+      "w1821",
+      "w3536"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3095occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 493,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w2998",
+   "surface": "Primary Convergence",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    43
+   ],
+   "context_lines": [
+    41,
+    43,
+    45
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 43,
+     "aspect": "shape_size",
+     "words": "Needle at 71% completion",
+     "occ": [
+      "w3448occ9",
+      "w220occ8",
+      "w4171",
+      "p4134occ8",
+      "w3757occ7"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3448occ9"
+    },
+    {
+     "line": 43,
+     "aspect": "spatial",
+     "words": "Central Site (Primary Convergence)",
+     "occ": [
+      "w4170",
+      "w4132occ7",
+      "p2276occ7",
+      "w2998",
+      "w3449occ2",
+      "p2277occ7"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4170"
+    },
+    {
+     "line": 43,
+     "aspect": "surroundings",
+     "words": "Multiple tribal factions coordinate interference",
+     "occ": [
+      "w2076",
+      "w4085occ2",
+      "w2644",
+      "w2818",
+      "w1948occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2076"
+    },
+    {
+     "line": 43,
+     "aspect": "light_atmosphere",
+     "words": "Heaviest contested zone",
+     "occ": [
+      "w4172",
+      "w3997",
+      "w1081"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4172"
+    },
+    {
+     "line": 43,
+     "aspect": "structure",
+     "words": "Reptilian replacement rate insufficient to maintain security perimeter",
+     "occ": [
+      "w3095occ3",
+      "w3740",
+      "w4173",
+      "w3909",
+      "w71occ8",
+      "w676occ2",
+      "w1821",
+      "w3536"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3095occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 67,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "tidecaller mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    67
+   ],
+   "context_lines": [
+    65,
+    67,
+    69
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 401,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Northern Nexus Site (Tidecaller Mountain)",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    69,
+    70,
+    71
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 406,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "upper Needle geometry",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    73
+   ],
+   "context_lines": [
+    72,
+    73,
+    74
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 446,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ15",
+   "surface": "the Needle's upper structure",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    80
+   ],
+   "context_lines": [
+    78,
+    80,
+    82
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 80,
+     "aspect": "structure",
+     "words": "the Needle's upper structure",
+     "occ": [
+      "w20occ15",
+      "w3448occ10",
+      "p117occ4",
+      "w2535",
+      "w1594occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ15"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 501,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ16",
+   "surface": "the surrounding area",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    80
+   ],
+   "context_lines": [
+    78,
+    80,
+    82
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 80,
+     "aspect": "new place",
+     "words": "the surrounding area",
+     "occ": [
+      "w20occ16",
+      "w2685",
+      "w4198"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ16"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 499,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ42",
+   "surface": "the Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    120
+   ],
+   "context_lines": [
+    118,
+    120,
+    122
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 120,
+     "aspect": "structure",
+     "words": "the Needle",
+     "occ": [
+      "w20occ42",
+      "w3448occ12"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ42"
+    },
+    {
+     "line": 120,
+     "aspect": "appearance",
+     "words": "monument to Anunnaki conquest and the suffering required to build it",
+     "occ": [
+      "w4239",
+      "w71occ26",
+      "w2976occ9",
+      "w3270occ2",
+      "w24occ20",
+      "w20occ43",
+      "w3645",
+      "w376occ2",
+      "w71occ27",
+      "w706occ3",
+      "w281occ12"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4239"
+    },
+    {
+     "line": 120,
+     "aspect": "spatial",
+     "words": "Around them",
+     "occ": [
+      "w1207",
+      "w147occ5"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1207"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ21",
+   "surface": "the sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    88
+   ],
+   "context_lines": [
+    86,
+    88,
+    90
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 88,
+     "aspect": "light_atmosphere",
+     "words": "the sky went dark",
+     "occ": [
+      "w20occ21",
+      "w445",
+      "w540occ2",
+      "w1698"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ21"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 88,
+     "aspect": "new place",
+     "words": "the golden ones",
+     "occ": [
+      "w20occ22",
+      "w3008",
+      "w1377"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ22"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 522,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ31",
+   "surface": "the world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    102
+   ],
+   "context_lines": [
+    100,
+    102,
+    104
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 102,
+     "aspect": "new place",
+     "words": "the world they've fractured",
+     "occ": [
+      "w20occ31",
+      "w510",
+      "w139occ10",
+      "p600occ2",
+      "w2541"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ31"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 472,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ33",
+   "surface": "the Garden",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    110
+   ],
+   "context_lines": [
+    108,
+    110,
+    112
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 505,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ44",
+   "surface": "the shadows",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    120
+   ],
+   "context_lines": [
+    118,
+    120,
+    122
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 120,
+     "aspect": "structure",
+     "words": "the Needle",
+     "occ": [
+      "w20occ42",
+      "w3448occ12"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ42"
+    },
+    {
+     "line": 120,
+     "aspect": "surroundings",
+     "words": "monument to Anunnaki conquest and the suffering required to build it",
+     "occ": [
+      "w4239",
+      "w71occ26",
+      "w2976occ9",
+      "w3270occ2",
+      "w24occ20",
+      "w20occ43",
+      "w3645",
+      "w376occ2",
+      "w71occ27",
+      "w706occ3",
+      "w281occ12"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w4239"
+    },
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "the shadows of that monument",
+     "occ": [
+      "w20occ44",
+      "w2068",
+      "w38occ7",
+      "w60occ22",
+      "w4239occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ44"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w27occ2",
+   "surface": "a fractured world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    130
+   ],
+   "context_lines": [
+    128,
+    130,
+    132
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 130,
+     "aspect": "new place",
+     "words": "the Anunnaki",
+     "occ": [
+      "w20occ48",
+      "w2976occ10"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ48"
+    },
+    {
+     "line": 130,
+     "aspect": "new place",
+     "words": "their slaves",
+     "occ": [
+      "w48occ7",
+      "w3584occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w48occ7"
+    },
+    {
+     "line": 130,
+     "aspect": "new place",
+     "words": "a fractured world",
+     "occ": [
+      "w27occ2",
+      "w2541occ3",
+      "w510occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w27occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 426,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w2984",
+   "surface": "Crimson Citadel",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    139,
+    181
+   ],
+   "context_lines": [
+    138,
+    139,
+    140,
+    179,
+    181,
+    183
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 181,
+     "aspect": "shape_size",
+     "words": "massive vessel",
+     "occ": [
+      "w420occ4",
+      "w2960occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w420occ4"
+    },
+    {
+     "line": 181,
+     "aspect": "light_atmosphere",
+     "words": "slow ascent",
+     "occ": [
+      "w473occ2",
+      "w4301"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w473occ2"
+    },
+    {
+     "line": 181,
+     "aspect": "structure",
+     "words": "structures they'd built",
+     "occ": [
+      "w779occ2",
+      "w139occ29",
+      "p1772occ3",
+      "w772occ4"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w779occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 139,
+     "aspect": "new place",
+     "words": "High Orbital Position",
+     "occ": [],
+     "ref": null
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 570,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "High Orbital Position",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    139
+   ],
+   "context_lines": [
+    138,
+    139,
+    140
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 404,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w137",
+   "surface": "observation aperture",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    165
+   ],
+   "context_lines": [
+    163,
+    165,
+    167
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 165,
+     "aspect": "appearance",
+     "words": "small blue world",
+     "occ": [
+      "w1634occ2",
+      "w449",
+      "w510occ4"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1634occ2"
+    },
+    {
+     "line": 165,
+     "aspect": "spatial",
+     "words": "down at",
+     "occ": [
+      "w402",
+      "w220occ13"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w402"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 468,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ53",
+   "surface": "the small blue world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    165,
+    193
+   ],
+   "context_lines": [
+    163,
+    165,
+    167,
+    191,
+    193,
+    195
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 165,
+     "aspect": "appearance",
+     "words": "small blue world",
+     "occ": [
+      "w1634occ2",
+      "w449",
+      "w510occ4"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1634occ2"
+    },
+    {
+     "line": 193,
+     "aspect": "spatial",
+     "words": "below them",
+     "occ": [
+      "w416",
+      "w147occ10"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w416"
+    },
+    {
+     "line": 193,
+     "aspect": "light_atmosphere",
+     "words": "black",
+     "occ": [
+      "w2923"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2923"
+    },
+    {
+     "line": 193,
+     "aspect": "shape_size",
+     "words": "point of light",
+     "occ": [
+      "w279occ3",
+      "w38occ16",
+      "w1136"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w279occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 609,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ63",
+   "surface": "the planet's surface",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    181
+   ],
+   "context_lines": [
+    179,
+    181,
+    183
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 181,
+     "aspect": "new place",
+     "words": "the planet's surface",
+     "occ": [
+      "w20occ63",
+      "w268",
+      "p117occ15",
+      "w398occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ63"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 522,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w3094",
+   "surface": "transport vessels",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    181
+   ],
+   "context_lines": [
+    179,
+    181,
+    183
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 181,
+     "aspect": "appearance",
+     "words": "massive vessel",
+     "occ": [
+      "w420occ4",
+      "w2960occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w420occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 181,
+     "aspect": "movement",
+     "words": "moving with the certainty of celestial mechanics",
+     "occ": [
+      "w789",
+      "w88occ17",
+      "w20occ62",
+      "w2147occ2",
+      "w38occ14",
+      "w4302",
+      "w134occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w789"
+    }
+   ],
+   "discovery_candidates": [
+    {
+     "line": 181,
+     "aspect": "new place",
+     "words": "The Crimson Citadel",
+     "occ": [
+      "w10occ20",
+      "w2984",
+      "w2985"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w10occ20"
+    },
+    {
+     "line": 181,
+     "aspect": "new place",
+     "words": "Anunnaki overseers",
+     "occ": [
+      "w2976occ14",
+      "w3131"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2976occ14"
+    },
+    {
+     "line": 181,
+     "aspect": "new place",
+     "words": "transport vessels",
+     "occ": [
+      "w3094",
+      "w2948"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w3094"
+    },
+    {
+     "line": 181,
+     "aspect": "new place",
+     "words": "the structures they'd built",
+     "occ": [
+      "w20occ64",
+      "w779occ2",
+      "w139occ29",
+      "p1772occ3",
+      "w772occ4"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ64"
+    },
+    {
+     "line": 181,
+     "aspect": "new place",
+     "words": "the populations they'd enslaved",
+     "occ": [
+      "w20occ65",
+      "w3066occ6",
+      "w139occ30",
+      "p1772occ4",
+      "w3886"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ65"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 520,
+    "generated_tokens": 83,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w10occ22",
+   "surface": "The Citadel",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    193
+   ],
+   "context_lines": [
+    191,
+    193,
+    195
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 193,
+     "aspect": "shape_size",
+     "words": "small blue world",
+     "occ": [
+      "w1634occ3",
+      "w449occ2",
+      "w510occ7"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1634occ3"
+    },
+    {
+     "line": 193,
+     "aspect": "light_atmosphere",
+     "words": "black",
+     "occ": [
+      "w2923"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2923"
+    },
+    {
+     "line": 193,
+     "aspect": "spatial",
+     "words": "below them",
+     "occ": [
+      "w416",
+      "w147occ10"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w416"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 193,
+     "aspect": "spatial",
+     "words": "above them"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 491,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Northern Nexus Site",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    208
+   ],
+   "context_lines": [
+    207,
+    208,
+    209
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 405,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w717",
+   "surface": "mountain caves",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    216
+   ],
+   "context_lines": [
+    214,
+    216,
+    218
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 216,
+     "aspect": "appearance",
+     "words": "stone-flesh",
+     "occ": [
+      "w340occ5",
+      "p189occ31",
+      "w790occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w340occ5"
+    },
+    {
+     "line": 216,
+     "aspect": "spatial",
+     "words": "emerged from the mountain caves",
+     "occ": [
+      "w1236",
+      "w63occ11",
+      "w20occ79",
+      "w717",
+      "w548"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1236"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 427,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w548occ2",
+   "surface": "caves",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    244
+   ],
+   "context_lines": [
+    242,
+    244,
+    246
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 244,
+     "aspect": "light_atmosphere",
+     "words": "morning sun painted the Needle's crystalline surface in colors",
+     "occ": [
+      "w1671occ2",
+      "w797",
+      "w2046",
+      "w20occ90",
+      "w3448occ17",
+      "p117occ19",
+      "w36occ4",
+      "w398occ4",
+      "w19occ21",
+      "w1382"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1671occ2"
+    },
+    {
+     "line": 244,
+     "aspect": "structure",
+     "words": "the Needle",
+     "occ": [
+      "w20occ90",
+      "w3448occ17"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ90"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 244,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ90",
+      "w3448occ17"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ90"
+    },
+    {
+     "line": 244,
+     "aspect": "new place",
+     "words": "caves and forests",
+     "occ": [
+      "w548occ2",
+      "w24occ40",
+      "w2401"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w548occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w10occ29",
+   "surface": "The Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    222
+   ],
+   "context_lines": [
+    220,
+    222,
+    224
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 222,
+     "aspect": "shape_size",
+     "words": "three hundred feet",
+     "occ": [
+      "w696occ6",
+      "w297occ4",
+      "w342occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w696occ6"
+    },
+    {
+     "line": 222,
+     "aspect": "material",
+     "words": "crystalline",
+     "occ": [
+      "w36occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w36occ3"
+    },
+    {
+     "line": 222,
+     "aspect": "spatial",
+     "words": "rising from sacred ground",
+     "occ": [
+      "w1124",
+      "w63occ13",
+      "w2875",
+      "w196"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1124"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 525,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w2875",
+   "surface": "sacred ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    222
+   ],
+   "context_lines": [
+    220,
+    222,
+    224
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 222,
+     "aspect": "shape_size",
+     "words": "three hundred feet",
+     "occ": [
+      "w696occ6",
+      "w297occ4",
+      "w342occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w696occ6"
+    },
+    {
+     "line": 222,
+     "aspect": "material",
+     "words": "crystalline",
+     "occ": [
+      "w36occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w36occ3"
+    },
+    {
+     "line": 222,
+     "aspect": "appearance",
+     "words": "wrongness",
+     "occ": [
+      "w2903"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2903"
+    },
+    {
+     "line": 222,
+     "aspect": "spatial",
+     "words": "rising from sacred ground",
+     "occ": [
+      "w1124",
+      "w63occ13",
+      "w2875",
+      "w196"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w1124"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 222,
+     "aspect": "new place",
+     "words": "The Needle",
+     "occ": [
+      "w10occ29",
+      "w3448occ16"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w10occ29"
+    },
+    {
+     "line": 222,
+     "aspect": "new place",
+     "words": "The Igigi workers",
+     "occ": [
+      "w10occ30",
+      "w3093occ11",
+      "w3305occ3"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w10occ30"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 525,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w2401",
+   "surface": "forests",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    244
+   ],
+   "context_lines": [
+    242,
+    244,
+    246
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 244,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ90",
+      "w3448occ17"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ90"
+    },
+    {
+     "line": 244,
+     "aspect": "new place",
+     "words": "caves",
+     "occ": [
+      "w548occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w548occ2"
+    },
+    {
+     "line": 244,
+     "aspect": "new place",
+     "words": "forests",
+     "occ": [
+      "w2401"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2401"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "the deep archives of ironspire",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    276
+   ],
+   "context_lines": [
+    274,
+    276,
+    278
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 405,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Deep places beneath Ironspire",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    279
+   ],
+   "context_lines": [
+    278,
+    279,
+    280
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 400,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ116",
+   "surface": "the deep places beneath Ironspire",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    287
+   ],
+   "context_lines": [
+    285,
+    287,
+    289
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 287,
+     "aspect": "spatial",
+     "words": "beneath Ironspire",
+     "occ": [
+      "w341",
+      "w2635occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w341"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 287,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ2"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2635occ2"
+    },
+    {
+     "line": 287,
+     "aspect": "new place",
+     "words": "the deep places",
+     "occ": [
+      "w20occ116",
+      "w494occ2",
+      "w951"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ116"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 479,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w2976occ19",
+   "surface": "Anunnaki infrastructure",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    289
+   ],
+   "context_lines": [
+    287,
+    289,
+    291
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 289,
+     "aspect": "new place",
+     "words": "Anunnaki infrastructure",
+     "occ": [
+      "w2976occ19",
+      "w59occ5"
+     ],
+     "ref": "the_reckoning/stalemate_departure_the_first_coming#w2976occ19"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 483,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w3093occ15",
+   "surface": "Igigi chronicles",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w1399occ9",
+   "surface": "Giant oral histories",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w688occ7",
+   "surface": "Nephoretti observations",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_reckoning/stalemate_departure_the_first_coming#w20occ121",
+   "surface": "the Fifth Coming",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Northern Site (Tidecaller Mountain)",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4131"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Indigenous interference",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3005"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Igigi workforce",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3093"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Eastern Site (Highland Peak)",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3",
+    "the_reckoning/stalemate_departure_the_first_coming#w4023"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4137",
+    "the_reckoning/stalemate_departure_the_first_coming#w4137"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Mountain Giants",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3",
+    "the_reckoning/stalemate_departure_the_first_coming#w4023"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2439occ2",
+    "the_reckoning/stalemate_departure_the_first_coming#w2439occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Reptilian casualties",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3095"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Southern Site (Desert Convergence)",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3",
+    "the_reckoning/stalemate_departure_the_first_coming#w2441"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4144",
+    "the_reckoning/stalemate_departure_the_first_coming#w4144"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Desert Giants",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2441occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Reptilian forces",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3095occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Igigi workers",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3093occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Western Site (Forest Valley)",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4150"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Forest Giants",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2444occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Living vegetation",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2849"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Subterranean Site (Deep Caverns)",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4155"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Underground Giants",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w531"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Coastal Site (Tidal Causeway)",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4163"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Moderate indigenous resistance",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4167"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Structural instability",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4168"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "tidal forces",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w231"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Central Site (Primary Convergence)",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4170"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Multiple tribal factions",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2076"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Second Coming resources",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3033"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The network",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w10occ4"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "vrill-channeling capacity",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w92occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "communication protocols",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3448occ3"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w996"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Reptilian",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4023"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3095"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Western Site",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2444"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4150"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Forest Valley",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2444"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2444"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Coastal Site",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4164"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w4163"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the surrounding area",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ16"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ16"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the golden ones",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ21"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ22"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the world they've fractured",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ31"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ31"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Anunnaki",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w27occ2"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ48"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "their slaves",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w27occ2"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w48occ7"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a fractured world",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w27occ2"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w27occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "High Orbital Position",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2984"
+   ],
+   "refs": [
+    null
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the planet's surface",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ63"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ63"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Crimson Citadel",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3094"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w10occ20"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Anunnaki overseers",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3094"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2976occ14"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "transport vessels",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3094"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3094"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the structures they'd built",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3094"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ64"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the populations they'd enslaved",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w3094"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ65"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Needle",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w548occ2",
+    "the_reckoning/stalemate_departure_the_first_coming#w2401"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ90",
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ90"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "caves and forests",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w548occ2"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w548occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Needle",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2875"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w10occ29"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Igigi workers",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2875"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w10occ30"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "caves",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2401"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w548occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "forests",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2401"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2401"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Ironspire",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ116"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2635occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the deep places",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ116"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w20occ116"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Anunnaki infrastructure",
+   "seen_in": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2976occ19"
+   ],
+   "refs": [
+    "the_reckoning/stalemate_departure_the_first_coming#w2976occ19"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 48,
+  "skipped": 4,
+  "described": 27,
+  "no description": 20,
+  "unresolved": 1,
+  "incomplete": 0,
+  "facts": 67,
+  "unverified": 7,
+  "unauthorized": 1,
+  "unparsed_lines": 0,
+  "new_candidates": 33,
+  "model_seconds": 40.9
+ },
+ "seconds_total": 41.1,
+ "chapter_number": "009",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "505092a94904"
+ },
+ "source": {
+  "path": "book_03_the_reckoning/009_stalemate_departure_the_first_coming.md",
+  "sha256": "8b8150c99ce84d64a586802768b152443d0e612d25e68b679db2223825b4db26"
+ },
+ "discovery": {
+  "file": "009 locations.json",
+  "sha256": "505092a949040a971d1c9b277417dbef063cde7b3bdea531dd102719264179e9",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

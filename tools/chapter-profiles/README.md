@@ -33,3 +33,14 @@ python3 -m codex scenes codex_vault --temporary-asset-pack temp=/mnt/data-drive/
   --cast OUT/cast.json --cast-ground-from 'proposed.loc.heartpeak#environment'
 ```
 **Headless check:** `semantic_copy/acceptance_game/kit/tests/drive_cast.gd -- <shots> scene.codex_cast_036 8`. It PASSED on 2026-12-16.
+
+**Discovery packets for Dragon and Foundry (experiment, 2026-12-19):** the owner gives a scene's line span; the packet holds those manuscript lines verbatim plus the Stage 2 inventory and readings on them (unreviewed). The scene builder embeds it as `codex.discovery`, and Dragon's scene context passes it on. Foundry reads a copy under `res://acceptance_game/discovery/`.
+```
+python3 tools/experiments/scene_discovery.py --ledger codex_vault/Index/_lexicon_ledger --index experiments/stage2/index \
+  --chapter the_ragnarok/highland_giants --scene scene.codex_heartpeak=74-86 \
+  --scene scene.codex_obsidian_stairwell=86-106 --out experiments/stage2/scenes
+python3 -m codex scenes codex_vault --temporary-asset-pack temp=/mnt/data-drive/Ob-Scene-EngAIn/temporary-assets \
+  --player proposed.char.jorik --kit res://acceptance_game/kit --out-dir out/engain_ch036 --discovery-dir experiments/stage2/scenes
+cp experiments/stage2/scenes/*.discovery.json /mnt/data-drive/engain_acceptance/semantic_copy/acceptance_game/discovery/
+```
+Reads only the source, the ledger and Stage 2 output. It writes the packets, the scene docs and the Foundry copy. It refuses to build a packet if the chapter has changed since the ledger was built, or if the packet exceeds 48 KB (Dragon's prompt is one argv string, capped at 128 KiB).

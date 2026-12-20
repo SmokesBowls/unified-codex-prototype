@@ -1,0 +1,6034 @@
+{
+ "chapter": "age_of_servitude/the_needle_construction",
+ "chapter_number": "007",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "dac6ef48577d",
+  "descriptions_sha": "8ccb2d754ade"
+ },
+ "source": {
+  "path": "book_02_age_of_servitude/007_the_needle_construction.md",
+  "sha256": "ae4ce485d62479c62fefc202d75047e44e208267b4414ef0ac3b67fccbab374a"
+ },
+ "subjects": [
+  {
+   "key": "crimson citadel command",
+   "variants": [
+    {
+     "surface": "Crimson Citadel Command",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Crimson Citadel Command",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "needle",
+   "variants": [
+    {
+     "surface": "Needle",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/the_needle_construction#w3448occ7"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3481",
+     "occs": [
+      "w3481"
+     ],
+     "line": 2,
+     "text": "needle",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448",
+     "occs": [
+      "w3448"
+     ],
+     "line": 15,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ2",
+     "occs": [
+      "w3448occ2"
+     ],
+     "line": 27,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ3",
+     "occs": [
+      "w3448occ3"
+     ],
+     "line": 31,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ4",
+     "occs": [
+      "w3448occ4"
+     ],
+     "line": 37,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ5",
+     "occs": [
+      "w3448occ5"
+     ],
+     "line": 47,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ6",
+     "occs": [
+      "w3448occ6"
+     ],
+     "line": 75,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ7",
+     "occs": [
+      "w3448occ7"
+     ],
+     "line": 193,
+     "text": "Needle",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ8",
+     "occs": [
+      "w3448occ8"
+     ],
+     "line": 203,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ9",
+     "occs": [
+      "w3448occ9"
+     ],
+     "line": 226,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ10",
+     "occs": [
+      "w3448occ10"
+     ],
+     "line": 230,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ11",
+     "occs": [
+      "w3448occ11"
+     ],
+     "line": 242,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ12",
+     "occs": [
+      "w3448occ12"
+     ],
+     "line": 248,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ13",
+     "occs": [
+      "w3448occ13"
+     ],
+     "line": 271,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ14",
+     "occs": [
+      "w3448occ14"
+     ],
+     "line": 279,
+     "text": "Needle",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3481occ2",
+     "occs": [
+      "w3481occ2"
+     ],
+     "line": 293,
+     "text": "needle",
+     "pass1": "missing",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     2
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     27,
+     27
+    ],
+    [
+     31,
+     31
+    ],
+    [
+     37,
+     37
+    ],
+    [
+     47,
+     47
+    ],
+    [
+     75,
+     75
+    ],
+    [
+     193,
+     193
+    ],
+    [
+     203,
+     203
+    ],
+    [
+     219,
+     226
+    ],
+    [
+     230,
+     230
+    ],
+    [
+     242,
+     242
+    ],
+    [
+     248,
+     248
+    ],
+    [
+     271,
+     271
+    ],
+    [
+     279,
+     279
+    ],
+    [
+     291,
+     293
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Needle",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    27,
+    31,
+    37,
+    47,
+    75,
+    193,
+    203,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    230,
+    242,
+    248,
+    271,
+    279,
+    291,
+    293
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 193,
+     "words": "partially-constructed foundation",
+     "ref": "age_of_servitude/the_needle_construction#w2548",
+     "place": "Needle",
+     "verdict": "yes"
+    },
+    {
+     "line": 193,
+     "words": "crystalline infrastructure",
+     "ref": "age_of_servitude/the_needle_construction#w36occ4",
+     "place": "Needle",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 27,
+     "kind": "appearance",
+     "words": "a crystalline tower",
+     "occ": [
+      "w27occ3",
+      "w36",
+      "w3501"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w27occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 31,
+     "kind": "surroundings",
+     "words": "within or adjacent to indigenous population centers",
+     "occ": [
+      "w258",
+      "w386",
+      "w3254",
+      "w71occ4",
+      "w3065",
+      "w2713occ2",
+      "w2756"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w258",
+     "in_pass2": false
+    },
+    {
+     "line": 193,
+     "kind": "former_state",
+     "words": "partially-constructed foundation",
+     "occ": [
+      "w2548",
+      "p189occ52",
+      "w3699",
+      "w1992occ5"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w2548",
+     "in_pass2": true
+    },
+    {
+     "line": 203,
+     "kind": "former_state",
+     "words": "partially buried the Needle foundation",
+     "occ": [
+      "w2548occ2",
+      "w493",
+      "w20occ96",
+      "w3448occ8",
+      "w1992occ6"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w2548occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 248,
+     "kind": "function",
+     "words": "Complete Needle construction",
+     "occ": [
+      "w3512occ3",
+      "w3448occ12",
+      "w2668occ18"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3512occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 271,
+     "kind": "appearance",
+     "words": "The massive crystalline tower",
+     "occ": [
+      "w10occ45",
+      "w420occ9",
+      "w36occ5",
+      "w3501occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w10occ45",
+     "in_pass2": false
+    },
+    {
+     "line": 279,
+     "kind": "surroundings",
+     "words": "at the Needle's base",
+     "occ": [
+      "w220occ5",
+      "w20occ125",
+      "w3448occ14",
+      "p117occ15",
+      "w2480occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w220occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 37,
+     "kind": "place",
+     "words": "areas lacking indigenous presence",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 47,
+     "kind": "place",
+     "words": "each site",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 75,
+     "kind": "function",
+     "words": "channel vrill-energy, create communication networks",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 230,
+     "kind": "place",
+     "words": "Seven Needle sites",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 242,
+     "kind": "place",
+     "words": "Needle completion",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [
+    "226 | other"
+   ],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.0,
+    "truncated": false,
+    "prompt_tokens": 2044,
+    "generated_tokens": 236,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | other\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | other\no11 | place\no12 | place\no13 | place\no14 | place\no15 | place\no16 | other\nf1 | yes\nf2 | yes\n27 | appearance | a crystalline tower\n31 | surroundings | within or adjacent to indigenous population centers\n37 | place | areas lacking indigenous presence\n47 | place | each site\n75 | function | channel vrill-energy, create communication networks\n193 | former_state | partially-constructed foundation\n203 | former_state | partially buried the Needle foundation\n226 | other\n230 | place | Seven Needle sites\n242 | place | Needle completion\n248 | function | Complete Needle construction\n271 | appearance | The massive crystalline tower\n279 | surroundings | at the Needle's base"
+  },
+  {
+   "key": "igigi",
+   "variants": [
+    {
+     "surface": "Igigi",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/the_needle_construction#w3093occ13"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093",
+     "occs": [
+      "w3093"
+     ],
+     "line": 19,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ2",
+     "occs": [
+      "w3093occ2"
+     ],
+     "line": 47,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ3",
+     "occs": [
+      "w3093occ3"
+     ],
+     "line": 49,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ4",
+     "occs": [
+      "w3093occ4"
+     ],
+     "line": 73,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ5",
+     "occs": [
+      "w3093occ5"
+     ],
+     "line": 89,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ6",
+     "occs": [
+      "w3093occ6"
+     ],
+     "line": 97,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ7",
+     "occs": [
+      "w3093occ7"
+     ],
+     "line": 99,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ8",
+     "occs": [
+      "w3093occ8"
+     ],
+     "line": 107,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ9",
+     "occs": [
+      "w3093occ9"
+     ],
+     "line": 119,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ10",
+     "occs": [
+      "w3093occ10"
+     ],
+     "line": 121,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ11",
+     "occs": [
+      "w3093occ11"
+     ],
+     "line": 167,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ12",
+     "occs": [
+      "w3093occ12"
+     ],
+     "line": 193,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ13",
+     "occs": [
+      "w3093occ13"
+     ],
+     "line": 199,
+     "text": "Igigi",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ14",
+     "occs": [
+      "w3093occ14"
+     ],
+     "line": 234,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ15",
+     "occs": [
+      "w3093occ15"
+     ],
+     "line": 236,
+     "text": "Igigi",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3093occ16",
+     "occs": [
+      "w3093occ16"
+     ],
+     "line": 267,
+     "text": "Igigi",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     47,
+     47
+    ],
+    [
+     49,
+     49
+    ],
+    [
+     73,
+     73
+    ],
+    [
+     89,
+     89
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     107,
+     107
+    ],
+    [
+     117,
+     121
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     193,
+     193
+    ],
+    [
+     199,
+     199
+    ],
+    [
+     234,
+     234
+    ],
+    [
+     236,
+     236
+    ],
+    [
+     260,
+     267
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "planetary surface",
+   "variants": [
+    {
+     "surface": "planetary surface",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w103occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w103occ2",
+     "occs": [
+      "w103occ2",
+      "w398"
+     ],
+     "line": 25,
+     "text": "planetary surface",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     25,
+     25
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "planetary surface",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    25,
+    27
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 25,
+     "words": "seven locations illuminating across the planetary surface like stars against the blue-green backdrop",
+     "ref": "age_of_servitude/the_needle_construction#w2006occ2",
+     "place": "planetary surface",
+     "verdict": "yes"
+    },
+    {
+     "line": 25,
+     "words": "blue-green backdrop",
+     "ref": "age_of_servitude/the_needle_construction#w449",
+     "place": "planetary surface",
+     "verdict": "no"
+    },
+    {
+     "line": 27,
+     "words": "northern continent",
+     "ref": "age_of_servitude/the_needle_construction#w958",
+     "place": "planetary surface",
+     "verdict": "no"
+    },
+    {
+     "line": 27,
+     "words": "southern landmass",
+     "ref": "age_of_servitude/the_needle_construction#w3499",
+     "place": "planetary surface",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 25,
+     "kind": "appearance",
+     "words": "seven locations illuminating across the planetary surface like stars against the blue-green backdrop",
+     "occ": [
+      "w2006occ2",
+      "w2770",
+      "w3494",
+      "w84",
+      "w20occ6",
+      "w103occ2",
+      "w398",
+      "w32",
+      "w1133",
+      "w197",
+      "w20occ7",
+      "w449",
+      "p189occ2",
+      "w1119",
+      "w3495"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w2006occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 25,
+     "kind": "surroundings",
+     "words": "blue-green backdrop",
+     "occ": [
+      "w449",
+      "p189occ2",
+      "w1119",
+      "w3495"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w449",
+     "in_pass2": true
+    },
+    {
+     "line": 25,
+     "kind": "spatial",
+     "words": "across the planetary surface",
+     "occ": [
+      "w84",
+      "w20occ6",
+      "w103occ2",
+      "w398"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w84",
+     "in_pass2": true
+    },
+    {
+     "line": 25,
+     "kind": "function",
+     "words": "where energy flowed with unusual intensity",
+     "occ": [
+      "w29occ2",
+      "w375",
+      "w31",
+      "w88occ2",
+      "w1847",
+      "w1657"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w29occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 25,
+     "kind": "inhabitant",
+     "words": "the planet's consciousness-currents",
+     "occ": [
+      "w20occ8",
+      "w268",
+      "p117occ2",
+      "w30",
+      "p189occ4",
+      "w93"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w20occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 27,
+     "kind": "spatial",
+     "words": "on the northern continent",
+     "occ": [
+      "w605",
+      "w20occ9",
+      "w958",
+      "w3498"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w605",
+     "in_pass2": true
+    },
+    {
+     "line": 27,
+     "kind": "spatial",
+     "words": "across the southern landmass",
+     "occ": [
+      "w84occ2",
+      "w20occ10",
+      "w3499",
+      "w3500"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w84occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 27,
+     "kind": "function",
+     "words": "designed to channel vrill-energy, create communication networks",
+     "occ": [
+      "w754",
+      "w71occ3",
+      "w3502",
+      "w92occ2",
+      "p189occ5",
+      "w375occ2",
+      "p26occ7",
+      "w708",
+      "w996",
+      "w37"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w754",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 754,
+    "generated_tokens": 127,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n25 | appearance | seven locations illuminating across the planetary surface like stars against the blue-green backdrop\n25 | surroundings | blue-green backdrop\n25 | spatial | across the planetary surface\n25 | function | where energy flowed with unusual intensity\n25 | inhabitant | the planet's consciousness-currents\n27 | spatial | on the northern continent\n27 | spatial | across the southern landmass\n27 | function | designed to channel vrill-energy, create communication networks"
+  },
+  {
+   "key": "blue-green backdrop",
+   "variants": [
+    {
+     "surface": "blue-green backdrop",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w449"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w449",
+     "occs": [
+      "w449",
+      "p189occ2",
+      "w1119",
+      "w3495"
+     ],
+     "line": 25,
+     "text": "blue-green backdrop",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     25,
+     25
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "northern continent",
+   "variants": [
+    {
+     "surface": "northern continent",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w958"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w958",
+     "occs": [
+      "w958",
+      "w3498"
+     ],
+     "line": 27,
+     "text": "northern continent",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     27,
+     27
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "northern continent",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    27
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 27,
+     "kind": "surroundings",
+     "words": "Three sites clustered on the northern continent. Four spread across the southern landmass. Each would require a Needle—a crystalline tower designed to channel vrill-energy, create communication networks, and eventually serve purposes that Marduk himself wasn't fully briefed on. His role was construction, not strategy.",
+     "occ": [
+      "w142",
+      "w1359occ2",
+      "w2578",
+      "w605",
+      "w20occ9",
+      "w958",
+      "w3498",
+      "p7occ12",
+      "w1434",
+      "w440",
+      "w84occ2",
+      "w20occ10",
+      "w3499",
+      "w3500",
+      "p7occ13",
+      "w1051occ2",
+      "w704",
+      "w1810",
+      "w27occ2",
+      "w3448occ2",
+      "p9occ2",
+      "w27occ3",
+      "w36",
+      "w3501",
+      "w754",
+      "w71occ3",
+      "w3502",
+      "w92occ2",
+      "p189occ5",
+      "w375occ2",
+      "p26occ7",
+      "w708",
+      "w996",
+      "w37",
+      "p26occ8",
+      "w24occ2",
+      "w1351",
+      "w282",
+      "w1193",
+      "w60",
+      "w305occ2",
+      "w3219",
+      "w69occ2",
+      "p395",
+      "w2867",
+      "w3503",
+      "w605occ2",
+      "p7occ14",
+      "w3129",
+      "w1444",
+      "w69occ3",
+      "w2668occ3",
+      "p26occ9",
+      "w51",
+      "w3504",
+      "p7occ15"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w142",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 640,
+    "generated_tokens": 75,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n27 | surroundings | Three sites clustered on the northern continent. Four spread across the southern landmass. Each would require a Needle—a crystalline tower designed to channel vrill-energy, create communication networks, and eventually serve purposes that Marduk himself wasn't fully briefed on. His role was construction, not strategy."
+  },
+  {
+   "key": "southern landmass",
+   "variants": [
+    {
+     "surface": "southern landmass",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w3499"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3499",
+     "occs": [
+      "w3499",
+      "w3500"
+     ],
+     "line": 27,
+     "text": "southern landmass",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     27,
+     27
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "southern landmass",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    27
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 27,
+     "words": "Four spread across the southern landmass",
+     "ref": "age_of_servitude/the_needle_construction#w1434",
+     "place": "southern landmass",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 27,
+     "kind": "surroundings",
+     "words": "Four spread across the southern landmass",
+     "occ": [
+      "w1434",
+      "w440",
+      "w84occ2",
+      "w20occ10",
+      "w3499",
+      "w3500"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1434",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 659,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n27 | surroundings | Four spread across the southern landmass"
+  },
+  {
+   "key": "red zones",
+   "variants": [
+    {
+     "surface": "Red zones",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w3506"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3506",
+     "occs": [
+      "w3506",
+      "w3507"
+     ],
+     "line": 31,
+     "text": "Red zones",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     31,
+     31
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Red zones",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    31
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 31,
+     "words": "Red zones",
+     "ref": "age_of_servitude/the_needle_construction#w3506",
+     "place": "Red zones",
+     "verdict": "yes"
+    },
+    {
+     "line": 31,
+     "words": "around each convergence point",
+     "ref": "age_of_servitude/the_needle_construction#w267",
+     "place": "Red zones",
+     "verdict": "no"
+    },
+    {
+     "line": 31,
+     "words": "within or adjacent to indigenous population centers",
+     "ref": "age_of_servitude/the_needle_construction#w258",
+     "place": "Red zones",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 31,
+     "kind": "surroundings",
+     "words": "around each convergence point",
+     "occ": [
+      "w267",
+      "w198",
+      "w949occ3",
+      "w279"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w267",
+     "in_pass2": true
+    },
+    {
+     "line": 31,
+     "kind": "surroundings",
+     "words": "within or adjacent to indigenous population centers",
+     "occ": [
+      "w258",
+      "w386",
+      "w3254",
+      "w71occ4",
+      "w3065",
+      "w2713occ2",
+      "w2756"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w258",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 645,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n31 | surroundings | around each convergence point\n31 | surroundings | within or adjacent to indigenous population centers"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w340occ3"
+    },
+    {
+     "surface": "Stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w2395"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 31,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 69,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 71,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w2395",
+     "occs": [
+      "w2395"
+     ],
+     "line": 79,
+     "text": "Stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 83,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 93,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 95,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ7",
+     "occs": [
+      "w340occ7"
+     ],
+     "line": 97,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ8",
+     "occs": [
+      "w340occ8"
+     ],
+     "line": 109,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ9",
+     "occs": [
+      "w340occ9"
+     ],
+     "line": 117,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ10",
+     "occs": [
+      "w340occ10"
+     ],
+     "line": 121,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ11",
+     "occs": [
+      "w340occ11"
+     ],
+     "line": 129,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ12",
+     "occs": [
+      "w340occ12"
+     ],
+     "line": 137,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w2395occ2",
+     "occs": [
+      "w2395occ2"
+     ],
+     "line": 171,
+     "text": "Stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ13",
+     "occs": [
+      "w340occ13"
+     ],
+     "line": 179,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ14",
+     "occs": [
+      "w340occ14"
+     ],
+     "line": 189,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ15",
+     "occs": [
+      "w340occ15"
+     ],
+     "line": 191,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ16",
+     "occs": [
+      "w340occ16"
+     ],
+     "line": 195,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w340occ17",
+     "occs": [
+      "w340occ17"
+     ],
+     "line": 234,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w2395occ3",
+     "occs": [
+      "w2395occ3"
+     ],
+     "line": 240,
+     "text": "Stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     31,
+     31
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     83,
+     83
+    ],
+    [
+     93,
+     93
+    ],
+    [
+     95,
+     95
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     117,
+     117
+    ],
+    [
+     121,
+     121
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     137,
+     137
+    ],
+    [
+     171,
+     171
+    ],
+    [
+     179,
+     179
+    ],
+    [
+     189,
+     189
+    ],
+    [
+     191,
+     191
+    ],
+    [
+     195,
+     195
+    ],
+    [
+     234,
+     234
+    ],
+    [
+     240,
+     240
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "indigenous population centers",
+   "variants": [
+    {
+     "surface": "indigenous population centers",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w3065"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3065",
+     "occs": [
+      "w3065",
+      "w2713occ2",
+      "w2756"
+     ],
+     "line": 31,
+     "text": "indigenous population centers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     31,
+     31
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "indigenous population centers",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    31
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 31,
+     "words": "around each convergence point",
+     "ref": "age_of_servitude/the_needle_construction#w267",
+     "place": "indigenous population centers",
+     "verdict": "no"
+    },
+    {
+     "line": 31,
+     "words": "within or adjacent to indigenous population centers",
+     "ref": "age_of_servitude/the_needle_construction#w258",
+     "place": "indigenous population centers",
+     "verdict": "yes"
+    },
+    {
+     "line": 31,
+     "words": "massive stone-entities",
+     "ref": "age_of_servitude/the_needle_construction#w420",
+     "place": "indigenous population centers",
+     "verdict": "no"
+    },
+    {
+     "line": 31,
+     "words": "luminescent companions",
+     "ref": "age_of_servitude/the_needle_construction#w3050",
+     "place": "indigenous population centers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 31,
+     "kind": "surroundings",
+     "words": "Red zones appeared around each convergence point",
+     "occ": [
+      "w3506",
+      "w3507",
+      "w1877",
+      "w267",
+      "w198",
+      "w949occ3",
+      "w279"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3506",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 662,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\n31 | surroundings | Red zones appeared around each convergence point"
+  },
+  {
+   "key": "manufacturing complex",
+   "variants": [
+    {
+     "surface": "the manufacturing complex",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ49"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3090",
+     "occs": [
+      "w3090",
+      "w1313"
+     ],
+     "line": 19,
+     "text": "manufacturing complex",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3090occ2",
+     "occs": [
+      "w3090occ2",
+      "w1313occ2"
+     ],
+     "line": 49,
+     "text": "manufacturing complex",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3090occ3",
+     "occs": [
+      "w3090occ3",
+      "w1313occ3"
+     ],
+     "line": 113,
+     "text": "manufacturing complex",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ],
+    [
+     49,
+     49
+    ],
+    [
+     113,
+     113
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the manufacturing complex",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    19,
+    49,
+    113
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 113,
+     "words": "manufacturing complex",
+     "ref": "age_of_servitude/the_needle_construction#w3090occ3",
+     "place": "the manufacturing complex",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 19,
+     "kind": "function",
+     "words": "exceeded production quotas",
+     "occ": [
+      "w2687",
+      "w3486",
+      "w3487"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w2687",
+     "in_pass2": false
+    },
+    {
+     "line": 49,
+     "kind": "surroundings",
+     "words": "across the manufacturing complex",
+     "occ": [
+      "w84occ3",
+      "w20occ13",
+      "w3090occ2",
+      "w1313occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w84occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 113,
+     "kind": "spatial",
+     "words": "from the manufacturing complex",
+     "occ": [
+      "w63occ5",
+      "w20occ49",
+      "w3090occ3",
+      "w1313occ3"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w63occ5",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 785,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\n19 | function | exceeded production quotas\n49 | surroundings | across the manufacturing complex\n113 | spatial | from the manufacturing complex"
+  },
+  {
+   "key": "tidecaller mountain",
+   "variants": [
+    {
+     "surface": "tidecaller mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": null
+    },
+    {
+     "surface": "Tidecaller Mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "tidecaller mountain",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "Tidecaller Mountain",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "mountain",
+   "variants": [
+    {
+     "surface": "mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w717occ2"
+    },
+    {
+     "surface": "the mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ30"
+    },
+    {
+     "surface": "The mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w10occ12"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717",
+     "occs": [
+      "w717"
+     ],
+     "line": 69,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ2",
+     "occs": [
+      "w717occ2"
+     ],
+     "line": 71,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ3",
+     "occs": [
+      "w717occ3"
+     ],
+     "line": 71,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ4",
+     "occs": [
+      "w717occ4"
+     ],
+     "line": 81,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ5",
+     "occs": [
+      "w717occ5"
+     ],
+     "line": 83,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ6",
+     "occs": [
+      "w717occ6"
+     ],
+     "line": 89,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ7",
+     "occs": [
+      "w717occ7"
+     ],
+     "line": 91,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ8",
+     "occs": [
+      "w717occ8"
+     ],
+     "line": 99,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ9",
+     "occs": [
+      "w717occ9"
+     ],
+     "line": 117,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ10",
+     "occs": [
+      "w717occ10"
+     ],
+     "line": 179,
+     "text": "mountain",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ11",
+     "occs": [
+      "w717occ11"
+     ],
+     "line": 271,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ12",
+     "occs": [
+      "w717occ12"
+     ],
+     "line": 289,
+     "text": "mountain",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     69,
+     69
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     79,
+     83
+    ],
+    [
+     89,
+     93
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     117,
+     117
+    ],
+    [
+     179,
+     179
+    ],
+    [
+     271,
+     271
+    ],
+    [
+     289,
+     289
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain",
+     "status": "described",
+     "facts": 7
+    },
+    {
+     "surface": "the mountain",
+     "status": "described",
+     "facts": 9
+    },
+    {
+     "surface": "The mountain",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    69,
+    71,
+    73,
+    79,
+    81,
+    83,
+    89,
+    91,
+    93,
+    99,
+    117,
+    179,
+    271,
+    289
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 69,
+     "words": "base of the mountain",
+     "ref": "age_of_servitude/the_needle_construction#w2480",
+     "place": "mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 69,
+     "words": "stone",
+     "ref": "age_of_servitude/the_needle_construction#w340occ2",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 71,
+     "words": "sacred",
+     "ref": "age_of_servitude/the_needle_construction#w2875",
+     "place": "mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "within its depths",
+     "ref": "age_of_servitude/the_needle_construction#w258occ3",
+     "place": "mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "structure like living architecture",
+     "ref": "age_of_servitude/the_needle_construction#w1594",
+     "place": "mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "massive forms",
+     "ref": "age_of_servitude/the_needle_construction#w420occ2",
+     "place": "mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 73,
+     "words": "here",
+     "ref": "age_of_servitude/the_needle_construction#w675",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 89,
+     "words": "bedrock",
+     "ref": "age_of_servitude/the_needle_construction#w350occ2",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 89,
+     "words": "wound in the earth",
+     "ref": "age_of_servitude/the_needle_construction#w3571",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 89,
+     "words": "bled vrill-energy",
+     "ref": "age_of_servitude/the_needle_construction#w3572",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 117,
+     "words": "from the mountain",
+     "ref": "age_of_servitude/the_needle_construction#w63occ6",
+     "place": "the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 271,
+     "words": "massive crystalline tower",
+     "ref": "age_of_servitude/the_needle_construction#w420occ9",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 271,
+     "words": "nearly a hundred feet",
+     "ref": "age_of_servitude/the_needle_construction#w2109",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 271,
+     "words": "crystalline",
+     "ref": "age_of_servitude/the_needle_construction#w36occ5",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 271,
+     "words": "disrupted the mountain's vrill-flows",
+     "ref": "age_of_servitude/the_needle_construction#w3784",
+     "place": "the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 271,
+     "words": "geometric patterns",
+     "ref": "age_of_servitude/the_needle_construction#w1175",
+     "place": "the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 81,
+     "words": "The mountain trembled.",
+     "ref": "age_of_servitude/the_needle_construction#w10occ12",
+     "place": "The mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 83,
+     "words": "in the mountain's depths",
+     "ref": "age_of_servitude/the_needle_construction#w19occ3",
+     "place": "The mountain",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 69,
+     "kind": "surroundings",
+     "words": "base of the mountain",
+     "occ": [
+      "w2480",
+      "w38occ2",
+      "w20occ18",
+      "w717"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w2480",
+     "in_pass2": true
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "sacred",
+     "occ": [
+      "w2875"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w2875",
+     "in_pass2": true
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "within its depths",
+     "occ": [
+      "w258occ3",
+      "w265occ2",
+      "w1088"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w258occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "structure like living architecture",
+     "occ": [
+      "w1594",
+      "w32occ3",
+      "w470",
+      "w1186"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1594",
+     "in_pass2": true
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "massive forms",
+     "occ": [
+      "w420occ2",
+      "w456"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w420occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 89,
+     "kind": "surroundings",
+     "words": "bedrock",
+     "occ": [
+      "w350occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w350occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 89,
+     "kind": "surroundings",
+     "words": "wound in the earth",
+     "occ": [
+      "w3571",
+      "w19occ4",
+      "w20occ32",
+      "w1717occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3571",
+     "in_pass2": true
+    },
+    {
+     "line": 89,
+     "kind": "surroundings",
+     "words": "bled vrill-energy",
+     "occ": [
+      "w3572",
+      "w92occ5",
+      "p189occ19",
+      "w375occ3"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3572",
+     "in_pass2": true
+    },
+    {
+     "line": 117,
+     "kind": "surroundings",
+     "words": "from the mountain",
+     "occ": [
+      "w63occ6",
+      "w20occ51",
+      "w717occ9"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w63occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 271,
+     "kind": "surroundings",
+     "words": "massive crystalline tower",
+     "occ": [
+      "w420occ9",
+      "w36occ5",
+      "w3501occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w420occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 271,
+     "kind": "surroundings",
+     "words": "nearly a hundred feet",
+     "occ": [
+      "w2109",
+      "w27occ9",
+      "w297occ9",
+      "w342occ3"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w2109",
+     "in_pass2": true
+    },
+    {
+     "line": 271,
+     "kind": "surroundings",
+     "words": "crystalline",
+     "occ": [
+      "w36occ5"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w36occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 271,
+     "kind": "surroundings",
+     "words": "disrupted the mountain's vrill-flows",
+     "occ": [
+      "w3784",
+      "w20occ117",
+      "w717occ11",
+      "p117occ14",
+      "w92occ8",
+      "p189occ68",
+      "w358occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3784",
+     "in_pass2": true
+    },
+    {
+     "line": 271,
+     "kind": "surroundings",
+     "words": "geometric patterns",
+     "occ": [
+      "w1175",
+      "w97occ8"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1175",
+     "in_pass2": true
+    },
+    {
+     "line": 81,
+     "kind": "surroundings",
+     "words": "The mountain trembled.",
+     "occ": [
+      "w10occ12",
+      "w717occ4",
+      "w2115",
+      "p7occ48"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w10occ12",
+     "in_pass2": true
+    },
+    {
+     "line": 83,
+     "kind": "surroundings",
+     "words": "in the mountain's depths",
+     "occ": [
+      "w19occ3",
+      "w20occ27",
+      "w717occ5",
+      "p117occ4",
+      "w1088occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w19occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 73,
+     "kind": "place",
+     "words": "here",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.7,
+    "truncated": false,
+    "prompt_tokens": 1946,
+    "generated_tokens": 329,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | yes\nf12 | no\nf13 | no\nf14 | no\nf15 | yes\nf16 | no\nf17 | yes\nf18 | yes\n69 | surroundings | base of the mountain\n71 | surroundings | sacred\n71 | surroundings | within its depths\n71 | surroundings | structure like living architecture\n71 | surroundings | massive forms\n73 | place | here\n89 | surroundings | bedrock\n89 | surroundings | wound in the earth\n89 | surroundings | bled vrill-energy\n117 | surroundings | from the mountain\n271 | surroundings | massive crystalline tower\n271 | surroundings | nearly a hundred feet\n271 | surroundings | crystalline\n271 | surroundings | disrupted the mountain's vrill-flows\n271 | surroundings | geometric patterns\n81 | surroundings | The mountain trembled.\n83 | surroundings | in the mountain's depths"
+  },
+  {
+   "key": "northern nexus site",
+   "variants": [
+    {
+     "surface": "Northern Nexus Site",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Northern Nexus Site",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "pazuzu",
+   "variants": [
+    {
+     "surface": "Pazuzu",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/the_needle_construction#w3236occ12"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236",
+     "occs": [
+      "w3236"
+     ],
+     "line": 69,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ2",
+     "occs": [
+      "w3236occ2"
+     ],
+     "line": 75,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ3",
+     "occs": [
+      "w3236occ3"
+     ],
+     "line": 89,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ4",
+     "occs": [
+      "w3236occ4"
+     ],
+     "line": 93,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ5",
+     "occs": [
+      "w3236occ5"
+     ],
+     "line": 95,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ6",
+     "occs": [
+      "w3236occ6"
+     ],
+     "line": 99,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ7",
+     "occs": [
+      "w3236occ7"
+     ],
+     "line": 101,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ8",
+     "occs": [
+      "w3236occ8"
+     ],
+     "line": 107,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ9",
+     "occs": [
+      "w3236occ9"
+     ],
+     "line": 109,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ10",
+     "occs": [
+      "w3236occ10"
+     ],
+     "line": 117,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ11",
+     "occs": [
+      "w3236occ11"
+     ],
+     "line": 141,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ12",
+     "occs": [
+      "w3236occ12"
+     ],
+     "line": 179,
+     "text": "Pazuzu",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ13",
+     "occs": [
+      "w3236occ13"
+     ],
+     "line": 183,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ14",
+     "occs": [
+      "w3236occ14"
+     ],
+     "line": 187,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ15",
+     "occs": [
+      "w3236occ15"
+     ],
+     "line": 191,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ16",
+     "occs": [
+      "w3236occ16"
+     ],
+     "line": 199,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ17",
+     "occs": [
+      "w3236occ17"
+     ],
+     "line": 205,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3236occ18",
+     "occs": [
+      "w3236occ18"
+     ],
+     "line": 209,
+     "text": "Pazuzu",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     69,
+     69
+    ],
+    [
+     75,
+     75
+    ],
+    [
+     89,
+     89
+    ],
+    [
+     93,
+     93
+    ],
+    [
+     95,
+     95
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     101,
+     101
+    ],
+    [
+     107,
+     107
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     117,
+     117
+    ],
+    [
+     141,
+     141
+    ],
+    [
+     179,
+     179
+    ],
+    [
+     183,
+     183
+    ],
+    [
+     187,
+     187
+    ],
+    [
+     191,
+     191
+    ],
+    [
+     199,
+     199
+    ],
+    [
+     205,
+     205
+    ],
+    [
+     209,
+     209
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ishara",
+   "variants": [
+    {
+     "surface": "Ishara",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/the_needle_construction#w3253occ3"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3253",
+     "occs": [
+      "w3253"
+     ],
+     "line": 73,
+     "text": "Ishara",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3253occ2",
+     "occs": [
+      "w3253occ2"
+     ],
+     "line": 85,
+     "text": "Ishara",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3253occ3",
+     "occs": [
+      "w3253occ3"
+     ],
+     "line": 181,
+     "text": "Ishara",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     73,
+     73
+    ],
+    [
+     83,
+     87
+    ],
+    [
+     181,
+     181
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "reptilian guards",
+   "variants": [
+    {
+     "surface": "Reptilian guards",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/the_needle_construction#w3095occ4"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3095occ4",
+     "occs": [
+      "w3095occ4",
+      "w3476"
+     ],
+     "line": 73,
+     "text": "Reptilian guards",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3095occ5",
+     "occs": [
+      "w3095occ5",
+      "w3476occ2"
+     ],
+     "line": 105,
+     "text": "Reptilian guards",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     73,
+     73
+    ],
+    [
+     105,
+     105
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "base of the mountain",
+   "variants": [
+    {
+     "surface": "base of the mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w2480"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w2480",
+     "occs": [
+      "w2480",
+      "w38occ2",
+      "w20occ18",
+      "w717"
+     ],
+     "line": 69,
+     "text": "base of the mountain",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     69,
+     69
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "base of the mountain",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    69,
+    71
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 69,
+     "words": "base of the mountain",
+     "ref": "age_of_servitude/the_needle_construction#w2480",
+     "place": "base of the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 69,
+     "words": "stone",
+     "ref": "age_of_servitude/the_needle_construction#w340occ2",
+     "place": "base of the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 69,
+     "words": "vrill-signature pulsing through stone",
+     "ref": "age_of_servitude/the_needle_construction#w92occ4",
+     "place": "base of the mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 71,
+     "words": "sacred",
+     "ref": "age_of_servitude/the_needle_construction#w2875",
+     "place": "base of the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "geological consciousness ancient and vast",
+     "ref": "age_of_servitude/the_needle_construction#w475",
+     "place": "base of the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "stone-entities",
+     "ref": "age_of_servitude/the_needle_construction#w340occ3",
+     "place": "base of the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "massive forms",
+     "ref": "age_of_servitude/the_needle_construction#w420occ2",
+     "place": "base of the mountain",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "integrated into the mountain's structure like living architecture",
+     "ref": "age_of_servitude/the_needle_construction#w3547",
+     "place": "base of the mountain",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 69,
+     "kind": "surroundings",
+     "words": "at the base of the mountain",
+     "occ": [
+      "w220occ2",
+      "w20occ17",
+      "w2480",
+      "w38occ2",
+      "w20occ18",
+      "w717"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w220occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 776,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\n69 | surroundings | at the base of the mountain"
+  },
+  {
+   "key": "bedrock",
+   "variants": [
+    {
+     "surface": "bedrock",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w350occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w350",
+     "occs": [
+      "w350"
+     ],
+     "line": 75,
+     "text": "bedrock",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w350occ2",
+     "occs": [
+      "w350occ2"
+     ],
+     "line": 89,
+     "text": "bedrock",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w350occ3",
+     "occs": [
+      "w350occ3"
+     ],
+     "line": 121,
+     "text": "bedrock",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     75,
+     75
+    ],
+    [
+     89,
+     89
+    ],
+    [
+     121,
+     121
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "the earth",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ23"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 77,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 89,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 97,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1717occ4",
+     "occs": [
+      "w1717occ4"
+     ],
+     "line": 117,
+     "text": "earth",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     77,
+     77
+    ],
+    [
+     89,
+     89
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     117,
+     117
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the earth",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    77,
+    79,
+    89,
+    97,
+    117
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 79,
+     "words": "Stone",
+     "ref": "age_of_servitude/the_needle_construction#w2395",
+     "place": "the earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 992,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | figurative\nf1 | no"
+  },
+  {
+   "key": "other worlds",
+   "variants": [
+    {
+     "surface": "other worlds",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w199"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w199",
+     "occs": [
+      "w199",
+      "w3155"
+     ],
+     "line": 77,
+     "text": "other worlds",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     77,
+     77
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "other worlds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    77
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 77,
+     "kind": "place",
+     "words": "other worlds",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 638,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n77 | place | other worlds"
+  },
+  {
+   "key": "mountain's depths",
+   "variants": [
+    {
+     "surface": "the mountain's depths",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ27"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ5",
+     "occs": [
+      "w717occ5",
+      "p117occ4",
+      "w1088occ2"
+     ],
+     "line": 83,
+     "text": "mountain's depths",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     83,
+     83
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountain's depths",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    83
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 83,
+     "kind": "surroundings",
+     "words": "somewhere in the mountain's depths",
+     "occ": [
+      "w2106occ2",
+      "w19occ3",
+      "w20occ27",
+      "w717occ5",
+      "p117occ4",
+      "w1088occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w2106occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 635,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n83 | surroundings | somewhere in the mountain's depths"
+  },
+  {
+   "key": "mountain's entrance",
+   "variants": [
+    {
+     "surface": "the mountain's entrance",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ33"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w717occ7",
+     "occs": [
+      "w717occ7",
+      "p117occ5",
+      "w3573"
+     ],
+     "line": 91,
+     "text": "mountain's entrance",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     89,
+     93
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the mountain's entrance",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    89,
+    91,
+    93
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 91,
+     "words": "from the mountain's entrance",
+     "ref": "age_of_servitude/the_needle_construction#w63occ3",
+     "place": "the mountain's entrance",
+     "verdict": "yes"
+    },
+    {
+     "line": 93,
+     "words": "Forty feet of jade-green stone-flesh",
+     "ref": "age_of_servitude/the_needle_construction#w2133",
+     "place": "the mountain's entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 93,
+     "words": "jade-green stone-flesh",
+     "ref": "age_of_servitude/the_needle_construction#w1384",
+     "place": "the mountain's entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 93,
+     "words": "eyes like ocean depths",
+     "ref": "age_of_servitude/the_needle_construction#w1180",
+     "place": "the mountain's entrance",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 91,
+     "kind": "surroundings",
+     "words": "from the mountain's entrance",
+     "occ": [
+      "w63occ3",
+      "w20occ33",
+      "w717occ7",
+      "p117occ5",
+      "w3573"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w63occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 759,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n91 | surroundings | from the mountain's entrance"
+  },
+  {
+   "key": "ocean",
+   "variants": [
+    {
+     "surface": "ocean",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w1255occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1255",
+     "occs": [
+      "w1255"
+     ],
+     "line": 93,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1255occ2",
+     "occs": [
+      "w1255occ2"
+     ],
+     "line": 163,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1255occ3",
+     "occs": [
+      "w1255occ3"
+     ],
+     "line": 169,
+     "text": "ocean",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1255occ4",
+     "occs": [
+      "w1255occ4"
+     ],
+     "line": 205,
+     "text": "ocean",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     93,
+     93
+    ],
+    [
+     163,
+     163
+    ],
+    [
+     169,
+     169
+    ],
+    [
+     205,
+     205
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "ocean",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    93,
+    163,
+    169,
+    205
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 163,
+     "words": "ocean-colored",
+     "ref": "age_of_servitude/the_needle_construction#w1255occ2",
+     "place": "ocean",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 93,
+     "kind": "appearance",
+     "words": "eyes like ocean depths",
+     "occ": [
+      "w1180",
+      "w32occ4",
+      "w1255",
+      "w1088occ3"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1180",
+     "in_pass2": false
+    },
+    {
+     "line": 163,
+     "kind": "appearance",
+     "words": "ocean-colored",
+     "occ": [
+      "w1255occ2",
+      "p189occ44",
+      "w1885"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1255occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 169,
+     "kind": "alias",
+     "words": "ocean Giants",
+     "occ": [
+      "w1255occ3",
+      "w1378occ11"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1255occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 205,
+     "kind": "former_state",
+     "words": "ocean floor",
+     "occ": [
+      "w1255occ4",
+      "w3710"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1255occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 862,
+    "generated_tokens": 64,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | adjective\no3 | adjective\no4 | place\nf1 | yes\n93 | appearance | eyes like ocean depths\n163 | appearance | ocean-colored\n169 | alias | ocean Giants\n205 | former_state | ocean floor"
+  },
+  {
+   "key": "excavation site",
+   "variants": [
+    {
+     "surface": "the excavation site",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ34"
+    },
+    {
+     "surface": "excavation site",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w3551occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3551occ3",
+     "occs": [
+      "w3551occ3",
+      "w1260occ3"
+     ],
+     "line": 93,
+     "text": "excavation site",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3551occ5",
+     "occs": [
+      "w3551occ5",
+      "w1260occ4"
+     ],
+     "line": 109,
+     "text": "excavation site",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3551occ8",
+     "occs": [
+      "w3551occ8",
+      "w1260occ6"
+     ],
+     "line": 131,
+     "text": "excavation site",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     93,
+     93
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     131,
+     131
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the excavation site",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "excavation site",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    93,
+    109,
+    131
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 93,
+     "words": "Forty feet of jade-green stone-flesh, eyes like ocean depths",
+     "ref": "age_of_servitude/the_needle_construction#w2133",
+     "place": "the excavation site",
+     "verdict": "no"
+    },
+    {
+     "line": 93,
+     "words": "massive form",
+     "ref": "age_of_servitude/the_needle_construction#w420occ3",
+     "place": "the excavation site",
+     "verdict": "no"
+    },
+    {
+     "line": 93,
+     "words": "excavation site",
+     "ref": "age_of_servitude/the_needle_construction#w3551occ3",
+     "place": "the excavation site",
+     "verdict": "yes"
+    },
+    {
+     "line": 93,
+     "words": "tremors",
+     "ref": "age_of_servitude/the_needle_construction#w2386",
+     "place": "the excavation site",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "rumbling harmonics",
+     "ref": "age_of_servitude/the_needle_construction#w2344",
+     "place": "the excavation site",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "across the excavation site",
+     "ref": "age_of_servitude/the_needle_construction#w84occ4",
+     "place": "the excavation site",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "Forty feet of jade-green stone-flesh, eyes like ocean depths",
+     "occ": [
+      "w2133",
+      "w342",
+      "w38occ8",
+      "w1384",
+      "p189occ20",
+      "w1119occ2",
+      "w340occ5",
+      "p189occ21",
+      "w790",
+      "p26occ36",
+      "w1180",
+      "w32occ4",
+      "w1255",
+      "w1088occ3"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w2133",
+     "in_pass2": true
+    },
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "its massive form creating tremors",
+     "occ": [
+      "w265occ5",
+      "w420occ3",
+      "w25",
+      "w588occ2",
+      "w2386"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w265occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "toward the excavation site",
+     "occ": [
+      "w174",
+      "w20occ34",
+      "w3551occ3",
+      "w1260occ3"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w174",
+     "in_pass2": true
+    },
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "with each step",
+     "occ": [
+      "w88occ9",
+      "w198occ3",
+      "w1059"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w88occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 109,
+     "kind": "surroundings",
+     "words": "Their rumbling harmonics carried across the excavation site",
+     "occ": [
+      "w293occ3",
+      "w2344",
+      "w998",
+      "w331",
+      "w84occ4",
+      "w20occ46",
+      "w3551occ5",
+      "w1260occ4"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w293occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 109,
+     "kind": "surroundings",
+     "words": "clearly communicating something to the massive stone-entities",
+     "occ": [
+      "w612occ2",
+      "w2208",
+      "w128",
+      "w71occ30",
+      "w20occ45",
+      "w420occ4",
+      "w340occ8",
+      "p189occ30",
+      "w3031occ5"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w612occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 109,
+     "kind": "surroundings",
+     "words": "not words Pazuzu could understand, but meaning was clear enough",
+     "occ": [
+      "w51occ11",
+      "w1130",
+      "w3236occ9",
+      "w78occ4",
+      "w737occ2",
+      "p26occ53",
+      "w55occ8",
+      "w1131",
+      "w69occ14",
+      "w1867occ2",
+      "w370"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w51occ11",
+     "in_pass2": false
+    },
+    {
+     "line": 109,
+     "kind": "surroundings",
+     "words": "Confusion. Alarm. The beginning of defensive mobilization.",
+     "occ": [
+      "w1432",
+      "p7occ91",
+      "w3592",
+      "p7occ92",
+      "w10occ19",
+      "w859occ2",
+      "w38occ16",
+      "w2081occ2",
+      "w3593",
+      "p7occ93"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1432",
+     "in_pass2": false
+    },
+    {
+     "line": 131,
+     "kind": "surroundings",
+     "words": "they surrounded the excavation site",
+     "occ": [
+      "w139occ5",
+      "w1242",
+      "w20occ56",
+      "w3551occ8",
+      "w1260occ6"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w139occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 131,
+     "kind": "surroundings",
+     "words": "their mere presence making continued work impossible",
+     "occ": [
+      "w48occ13",
+      "w813",
+      "w863occ6",
+      "w1666",
+      "w659occ3",
+      "w371occ4",
+      "w802"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w48occ13",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.2,
+    "truncated": false,
+    "prompt_tokens": 897,
+    "generated_tokens": 192,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\n93 | surroundings | Forty feet of jade-green stone-flesh, eyes like ocean depths\n93 | surroundings | its massive form creating tremors\n93 | surroundings | toward the excavation site\n93 | surroundings | with each step\n109 | surroundings | Their rumbling harmonics carried across the excavation site\n109 | surroundings | clearly communicating something to the massive stone-entities\n109 | surroundings | not words Pazuzu could understand, but meaning was clear enough\n109 | surroundings | Confusion. Alarm. The beginning of defensive mobilization.\n131 | surroundings | they surrounded the excavation site\n131 | surroundings | their mere presence making continued work impossible"
+  },
+  {
+   "key": "excavation perimeter",
+   "variants": [
+    {
+     "surface": "the excavation perimeter",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ36"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3551occ4",
+     "occs": [
+      "w3551occ4",
+      "w3536occ3"
+     ],
+     "line": 97,
+     "text": "excavation perimeter",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3551occ7",
+     "occs": [
+      "w3551occ7",
+      "w3536occ5"
+     ],
+     "line": 127,
+     "text": "excavation perimeter",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     97,
+     97
+    ],
+    [
+     127,
+     127
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the excavation perimeter",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    97,
+    127
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 97,
+     "words": "thirty yards from where the Igigi worked",
+     "ref": "age_of_servitude/the_needle_construction#w466",
+     "place": "the excavation perimeter",
+     "verdict": "yes"
+    },
+    {
+     "line": 127,
+     "words": "jade-green",
+     "ref": "age_of_servitude/the_needle_construction#w1384occ2",
+     "place": "the excavation perimeter",
+     "verdict": "no"
+    },
+    {
+     "line": 127,
+     "words": "perhaps thirty feet tall",
+     "ref": "age_of_servitude/the_needle_construction#w839occ2",
+     "place": "the excavation perimeter",
+     "verdict": "no"
+    },
+    {
+     "line": 127,
+     "words": "approached too close to the excavation perimeter",
+     "ref": "age_of_servitude/the_needle_construction#w1579",
+     "place": "the excavation perimeter",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 97,
+     "kind": "surroundings",
+     "words": "thirty yards from where the Igigi worked",
+     "occ": [
+      "w466",
+      "w1561",
+      "w63occ4",
+      "w29occ5",
+      "w20occ37",
+      "w3093occ6",
+      "w765"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w466",
+     "in_pass2": true
+    },
+    {
+     "line": 127,
+     "kind": "surroundings",
+     "words": "approached too close to the excavation perimeter",
+     "occ": [
+      "w1579",
+      "w2041",
+      "w1937",
+      "w71occ36",
+      "w20occ54",
+      "w3551occ7",
+      "w3536occ5"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1579",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 778,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n97 | surroundings | thirty yards from where the Igigi worked\n127 | surroundings | approached too close to the excavation perimeter"
+  },
+  {
+   "key": "their sacred mountain",
+   "variants": [
+    {
+     "surface": "their sacred mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w48occ7"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w48occ7",
+     "occs": [
+      "w48occ7",
+      "w2875occ2",
+      "w717occ8"
+     ],
+     "line": 99,
+     "text": "their sacred mountain",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     99,
+     99
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "their sacred mountain",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    99
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 99,
+     "kind": "surroundings",
+     "words": "their sacred mountain",
+     "occ": [
+      "w48occ7",
+      "w2875occ2",
+      "w717occ8"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w48occ7",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 636,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n99 | surroundings | their sacred mountain"
+  },
+  {
+   "key": "genesis chambers",
+   "variants": [
+    {
+     "surface": "genesis chambers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w3096"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3096",
+     "occs": [
+      "w3096",
+      "w2656"
+     ],
+     "line": 105,
+     "text": "genesis chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     105,
+     105
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "genesis chambers",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    105
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 105,
+     "words": "genesis chambers",
+     "ref": "age_of_servitude/the_needle_construction#w3096",
+     "place": "genesis chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 105,
+     "words": "crystalline spears grown in the genesis chambers",
+     "ref": "age_of_servitude/the_needle_construction#w36occ2",
+     "place": "genesis chambers",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 105,
+     "kind": "surroundings",
+     "words": "crude but effective crystalline spears grown in the genesis chambers",
+     "occ": [
+      "w614occ2",
+      "w55occ6",
+      "w2796",
+      "w36occ2",
+      "w3590",
+      "w2871",
+      "w19occ6",
+      "w20occ43",
+      "w3096",
+      "w2656"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w614occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 663,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n105 | surroundings | crude but effective crystalline spears grown in the genesis chambers"
+  },
+  {
+   "key": "reptilians",
+   "variants": [
+    {
+     "surface": "Reptilians",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/the_needle_construction#w3366occ6"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3366",
+     "occs": [
+      "w3366"
+     ],
+     "line": 107,
+     "text": "Reptilians",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3366occ2",
+     "occs": [
+      "w3366occ2"
+     ],
+     "line": 123,
+     "text": "Reptilians",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3366occ3",
+     "occs": [
+      "w3366occ3"
+     ],
+     "line": 137,
+     "text": "Reptilians",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3366occ4",
+     "occs": [
+      "w3366occ4"
+     ],
+     "line": 169,
+     "text": "Reptilians",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3366occ5",
+     "occs": [
+      "w3366occ5"
+     ],
+     "line": 173,
+     "text": "Reptilians",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3366occ6",
+     "occs": [
+      "w3366occ6"
+     ],
+     "line": 179,
+     "text": "Reptilians",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3366occ7",
+     "occs": [
+      "w3366occ7"
+     ],
+     "line": 203,
+     "text": "Reptilians",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     107,
+     107
+    ],
+    [
+     121,
+     125
+    ],
+    [
+     137,
+     137
+    ],
+    [
+     169,
+     169
+    ],
+    [
+     171,
+     175
+    ],
+    [
+     179,
+     179
+    ],
+    [
+     203,
+     203
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "construction zone",
+   "variants": [
+    {
+     "surface": "construction zone",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w2668occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w2668occ10",
+     "occs": [
+      "w2668occ10",
+      "w1081"
+     ],
+     "line": 111,
+     "text": "construction zone",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     111,
+     111
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "construction zone",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    111,
+    113
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 111,
+     "words": "construction zone",
+     "ref": "age_of_servitude/the_needle_construction#w2668occ10",
+     "place": "construction zone",
+     "verdict": "yes"
+    },
+    {
+     "line": 113,
+     "words": "manufacturing complex",
+     "ref": "age_of_servitude/the_needle_construction#w3090occ3",
+     "place": "construction zone",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 111,
+     "kind": "surroundings",
+     "words": "Indigenous biologicals approaching construction zone",
+     "occ": [
+      "w3005occ4",
+      "w3099occ4",
+      "w168",
+      "w2668occ10",
+      "w1081"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3005occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 673,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n111 | surroundings | Indigenous biologicals approaching construction zone"
+  },
+  {
+   "key": "sand",
+   "variants": [
+    {
+     "surface": "sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w1312"
+    },
+    {
+     "surface": "Sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w2218"
+    },
+    {
+     "surface": "the sand",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ95"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1312",
+     "occs": [
+      "w1312"
+     ],
+     "line": 117,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1312occ2",
+     "occs": [
+      "w1312occ2"
+     ],
+     "line": 167,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w2218",
+     "occs": [
+      "w2218"
+     ],
+     "line": 171,
+     "text": "Sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1312occ3",
+     "occs": [
+      "w1312occ3"
+     ],
+     "line": 179,
+     "text": "sand",
+     "pass1": "text match"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1312occ4",
+     "occs": [
+      "w1312occ4"
+     ],
+     "line": 191,
+     "text": "sand",
+     "pass1": "model"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1312occ5",
+     "occs": [
+      "w1312occ5"
+     ],
+     "line": 203,
+     "text": "sand",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     117,
+     117
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     171,
+     171
+    ],
+    [
+     179,
+     179
+    ],
+    [
+     191,
+     191
+    ],
+    [
+     203,
+     203
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "construction project",
+   "variants": [
+    {
+     "surface": "the construction project",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ53"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w2668occ13",
+     "occs": [
+      "w2668occ13",
+      "w2547"
+     ],
+     "line": 125,
+     "text": "construction project",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     123,
+     127
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the construction project",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    123,
+    125,
+    127
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 125,
+     "kind": "former_state",
+     "words": "the construction project",
+     "occ": [
+      "w20occ53",
+      "w2668occ13",
+      "w2547"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w20occ53",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 656,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n125 | former_state | the construction project"
+  },
+  {
+   "key": "sacred site",
+   "variants": [
+    {
+     "surface": "sacred site",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w2875occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w2875occ3",
+     "occs": [
+      "w2875occ3",
+      "w1260occ7"
+     ],
+     "line": 141,
+     "text": "sacred site",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     141,
+     141
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "sacred site",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    141
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 141,
+     "kind": "function",
+     "words": "convenient for infrastructure",
+     "occ": [
+      "w3637",
+      "w324occ4",
+      "w59occ4"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3637",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 639,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n141 | function | convenient for infrastructure"
+  },
+  {
+   "key": "desert",
+   "variants": [
+    {
+     "surface": "desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w1508"
+    },
+    {
+     "surface": "this desert",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w530occ7"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1508",
+     "occs": [
+      "w1508"
+     ],
+     "line": 163,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1508occ2",
+     "occs": [
+      "w1508occ2"
+     ],
+     "line": 167,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1508occ3",
+     "occs": [
+      "w1508occ3"
+     ],
+     "line": 169,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1508occ4",
+     "occs": [
+      "w1508occ4"
+     ],
+     "line": 173,
+     "text": "desert",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1508occ5",
+     "occs": [
+      "w1508occ5"
+     ],
+     "line": 191,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1508occ6",
+     "occs": [
+      "w1508occ6"
+     ],
+     "line": 205,
+     "text": "desert",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     163,
+     163
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     169,
+     169
+    ],
+    [
+     171,
+     175
+    ],
+    [
+     191,
+     191
+    ],
+    [
+     205,
+     205
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "desert",
+     "status": "described",
+     "facts": 10
+    },
+    {
+     "surface": "this desert",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    163,
+    167,
+    169,
+    171,
+    173,
+    175,
+    191,
+    193,
+    203,
+    205
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 163,
+     "words": "burnt-red",
+     "ref": "age_of_servitude/the_needle_construction#w1385",
+     "place": "desert",
+     "verdict": "no"
+    },
+    {
+     "line": 163,
+     "words": "desert",
+     "ref": "age_of_servitude/the_needle_construction#w1508",
+     "place": "desert",
+     "verdict": "yes"
+    },
+    {
+     "line": 167,
+     "words": "sand",
+     "ref": "age_of_servitude/the_needle_construction#w1312occ2",
+     "place": "desert",
+     "verdict": "no"
+    },
+    {
+     "line": 191,
+     "words": "burnt-red",
+     "ref": "age_of_servitude/the_needle_construction#w1385occ2",
+     "place": "desert",
+     "verdict": "no"
+    },
+    {
+     "line": 191,
+     "words": "desert",
+     "ref": "age_of_servitude/the_needle_construction#w1508occ5",
+     "place": "desert",
+     "verdict": "no"
+    },
+    {
+     "line": 191,
+     "words": "underground tunnel",
+     "ref": "age_of_servitude/the_needle_construction#w2146",
+     "place": "desert",
+     "verdict": "no"
+    },
+    {
+     "line": 191,
+     "words": "stone-flesh",
+     "ref": "age_of_servitude/the_needle_construction#w340occ15",
+     "place": "desert",
+     "verdict": "no"
+    },
+    {
+     "line": 191,
+     "words": "ancient desert monuments",
+     "ref": "age_of_servitude/the_needle_construction#w821occ3",
+     "place": "desert",
+     "verdict": "no"
+    },
+    {
+     "line": 193,
+     "words": "Needle's partially-constructed foundation",
+     "ref": "age_of_servitude/the_needle_construction#w3448occ7",
+     "place": "desert",
+     "verdict": "no"
+    },
+    {
+     "line": 193,
+     "words": "crystalline infrastructure",
+     "ref": "age_of_servitude/the_needle_construction#w36occ4",
+     "place": "desert",
+     "verdict": "no"
+    },
+    {
+     "line": 203,
+     "words": "sand",
+     "ref": "age_of_servitude/the_needle_construction#w1312occ5",
+     "place": "this desert",
+     "verdict": "no"
+    },
+    {
+     "line": 203,
+     "words": "Needle foundation",
+     "ref": "age_of_servitude/the_needle_construction#w3448occ8",
+     "place": "this desert",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 163,
+     "kind": "appearance",
+     "words": "burnt-red Giants",
+     "occ": [
+      "w1385",
+      "p189occ43",
+      "w794",
+      "w1378occ8"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1385",
+     "in_pass2": true
+    },
+    {
+     "line": 167,
+     "kind": "function",
+     "words": "reshaped sand into barriers",
+     "occ": [
+      "w3653",
+      "w1312occ2",
+      "w65occ4",
+      "w3608occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3653",
+     "in_pass2": true
+    },
+    {
+     "line": 173,
+     "kind": "inhabitant",
+     "words": "desert Giants",
+     "occ": [
+      "w1508occ4",
+      "w1378occ13"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1508occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 191,
+     "kind": "appearance",
+     "words": "stone-flesh carried the layered striations of ancient desert monuments",
+     "occ": [
+      "w340occ15",
+      "p189occ50",
+      "w790occ5",
+      "w331occ3",
+      "w20occ87",
+      "w2140",
+      "w2141",
+      "w38occ28",
+      "w821occ3",
+      "w1508occ5",
+      "w2299occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w340occ15",
+     "in_pass2": true
+    },
+    {
+     "line": 193,
+     "kind": "surroundings",
+     "words": "Needle's partially-constructed foundation",
+     "occ": [
+      "w3448occ7",
+      "p117occ11",
+      "w2548",
+      "p189occ52",
+      "w3699",
+      "w1992occ5"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3448occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 203,
+     "kind": "surroundings",
+     "words": "sand",
+     "occ": [
+      "w1312occ5"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1312occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 205,
+     "kind": "former_state",
+     "words": "ocean floor",
+     "occ": [
+      "w1255occ4",
+      "w3710"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1255occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 169,
+     "kind": "place",
+     "words": "desert-dwellers",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.4,
+    "truncated": false,
+    "prompt_tokens": 1348,
+    "generated_tokens": 186,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\n163 | appearance | burnt-red Giants\n167 | function | reshaped sand into barriers\n169 | place | desert-dwellers\n173 | inhabitant | desert Giants\n191 | appearance | stone-flesh carried the layered striations of ancient desert monuments\n193 | surroundings | Needle's partially-constructed foundation\n203 | surroundings | sand\n205 | former_state | ocean floor"
+  },
+  {
+   "key": "southern nexus site",
+   "variants": [
+    {
+     "surface": "Southern Nexus Site",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Southern Nexus Site",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "desert pyramid complex",
+   "variants": [
+    {
+     "surface": "Desert Pyramid Complex",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Desert Pyramid Complex",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "desert giants",
+   "variants": [
+    {
+     "surface": "Desert Giants",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": null
+    },
+    {
+     "surface": "desert Giants",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1508occ2",
+     "occs": [
+      "w1508occ2",
+      "w1378occ9"
+     ],
+     "line": 167,
+     "text": "desert Giants",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1508occ4",
+     "occs": [
+      "w1508occ4",
+      "w1378occ13"
+     ],
+     "line": 173,
+     "text": "desert Giants",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     167,
+     167
+    ],
+    [
+     171,
+     175
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Desert Giants",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "desert Giants",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    159,
+    167,
+    171,
+    173,
+    175
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 159,
+     "words": "Burnt-red desert Giants",
+     "ref": null,
+     "place": "desert Giants",
+     "verdict": "yes"
+    },
+    {
+     "line": 159,
+     "words": "ancient sandstone Giant",
+     "ref": null,
+     "place": "desert Giants",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 167,
+     "kind": "surroundings",
+     "words": "simple, stubborn refusal to yield territory they had occupied for centuries",
+     "occ": [
+      "w985occ3",
+      "p26occ69",
+      "w2592",
+      "w3652",
+      "w71occ42",
+      "w3569occ2",
+      "w2710",
+      "w139occ9",
+      "w98occ17",
+      "w2681occ2",
+      "w324occ5",
+      "w2340"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w985occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 167,
+     "kind": "function",
+     "words": "reshaped sand into barriers",
+     "occ": [
+      "w3653",
+      "w1312occ2",
+      "w65occ4",
+      "w3608occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3653",
+     "in_pass2": false
+    },
+    {
+     "line": 173,
+     "kind": "function",
+     "words": "killed forty Reptilians",
+     "occ": [
+      "w3661",
+      "w467occ3",
+      "w3366occ5"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3661",
+     "in_pass2": false
+    },
+    {
+     "line": 159,
+     "kind": "appearance",
+     "words": "Burnt-red desert Giants",
+     "occ": [],
+     "ref": null,
+     "in_pass2": false
+    },
+    {
+     "line": 159,
+     "kind": "former_state",
+     "words": "ancient sandstone Giant",
+     "occ": [],
+     "ref": null,
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 864,
+    "generated_tokens": 87,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\n167 | surroundings | simple, stubborn refusal to yield territory they had occupied for centuries\n167 | function | reshaped sand into barriers\n173 | function | killed forty Reptilians\n159 | appearance | Burnt-red desert Giants\n159 | former_state | ancient sandstone Giant"
+  },
+  {
+   "key": "overseer enlil",
+   "variants": [
+    {
+     "surface": "Overseer Enlil",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3087occ3",
+     "occs": [
+      "w3087occ3",
+      "w3150"
+     ],
+     "line": 175,
+     "text": "Overseer Enlil",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     173,
+     177
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ancient sandstone giant",
+   "variants": [
+    {
+     "surface": "ancient sandstone Giant",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "underground tunnel",
+   "variants": [
+    {
+     "surface": "underground tunnel",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w2146"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w2146",
+     "occs": [
+      "w2146",
+      "w2838"
+     ],
+     "line": 191,
+     "text": "underground tunnel",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     191,
+     191
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "underground tunnel",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    191
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 191,
+     "kind": "place",
+     "words": "underground tunnel",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 657,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n191 | place | underground tunnel"
+  },
+  {
+   "key": "is our home",
+   "variants": [
+    {
+     "surface": "This is our home",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w1999occ3"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w237occ4",
+     "occs": [
+      "w237occ4",
+      "w315occ2",
+      "w2709occ2"
+     ],
+     "line": 201,
+     "text": "is our home",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     199,
+     203
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "needle foundation",
+   "variants": [
+    {
+     "surface": "the Needle foundation",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ96"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ5",
+     "occs": [
+      "w3448occ5",
+      "w1992"
+     ],
+     "line": 47,
+     "text": "Needle foundation",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ8",
+     "occs": [
+      "w3448occ8",
+      "w1992occ6"
+     ],
+     "line": 203,
+     "text": "Needle foundation",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     47,
+     47
+    ],
+    [
+     203,
+     203
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Needle foundation",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    47,
+    203
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 203,
+     "words": "sand",
+     "ref": "age_of_servitude/the_needle_construction#w1312occ5",
+     "place": "the Needle foundation",
+     "verdict": "no"
+    },
+    {
+     "line": 203,
+     "words": "the Needle foundation",
+     "ref": "age_of_servitude/the_needle_construction#w20occ96",
+     "place": "the Needle foundation",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 47,
+     "kind": "function",
+     "words": "Commence Needle foundation work immediately.",
+     "occ": [
+      "w3168",
+      "w3448occ5",
+      "w1992",
+      "w371",
+      "w875",
+      "p123occ17"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w3168",
+     "in_pass2": false
+    },
+    {
+     "line": 203,
+     "kind": "surroundings",
+     "words": "crater that partially buried the Needle foundation.",
+     "occ": [
+      "w1256",
+      "w60occ32",
+      "w2548occ2",
+      "w493",
+      "w20occ96",
+      "w3448occ8",
+      "w1992occ6",
+      "p7occ170"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1256",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 711,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\n47 | function | Commence Needle foundation work immediately.\n203 | surroundings | crater that partially buried the Needle foundation."
+  },
+  {
+   "key": "all needle sites",
+   "variants": [
+    {
+     "surface": "All Needle Sites",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": null
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "All Needle Sites",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "jade-green giant",
+   "variants": [
+    {
+     "surface": "the jade-green Giant",
+     "types": [
+      "not_place"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ112"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1384occ3",
+     "occs": [
+      "w1384occ3",
+      "p189occ66",
+      "w1119occ5",
+      "w1399occ11"
+     ],
+     "line": 269,
+     "text": "jade-green Giant",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     269,
+     269
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "massive crystalline tower",
+   "variants": [
+    {
+     "surface": "The massive crystalline tower",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w10occ45"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w420occ9",
+     "occs": [
+      "w420occ9",
+      "w36occ5",
+      "w3501occ2"
+     ],
+     "line": 271,
+     "text": "massive crystalline tower",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     271,
+     271
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The massive crystalline tower",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    271
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 271,
+     "words": "nearly a hundred feet",
+     "ref": "age_of_servitude/the_needle_construction#w2109",
+     "place": "The massive crystalline tower",
+     "verdict": "no"
+    },
+    {
+     "line": 271,
+     "words": "crystalline",
+     "ref": "age_of_servitude/the_needle_construction#w36occ5",
+     "place": "The massive crystalline tower",
+     "verdict": "no"
+    },
+    {
+     "line": 271,
+     "words": "The massive crystalline tower",
+     "ref": "age_of_servitude/the_needle_construction#w10occ45",
+     "place": "The massive crystalline tower",
+     "verdict": "yes"
+    },
+    {
+     "line": 271,
+     "words": "the mountain's vrill-flows",
+     "ref": "age_of_servitude/the_needle_construction#w20occ117",
+     "place": "The massive crystalline tower",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 271,
+     "kind": "appearance",
+     "words": "The massive crystalline tower",
+     "occ": [
+      "w10occ45",
+      "w420occ9",
+      "w36occ5",
+      "w3501occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w10occ45",
+     "in_pass2": true
+    },
+    {
+     "line": 271,
+     "kind": "appearance",
+     "words": "nearly a hundred feet",
+     "occ": [
+      "w2109",
+      "w27occ9",
+      "w297occ9",
+      "w342occ3"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w2109",
+     "in_pass2": true
+    },
+    {
+     "line": 271,
+     "kind": "appearance",
+     "words": "geometric patterns",
+     "occ": [
+      "w1175",
+      "w97occ8"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w1175",
+     "in_pass2": false
+    },
+    {
+     "line": 271,
+     "kind": "surroundings",
+     "words": "the mountain's vrill-flows",
+     "occ": [
+      "w20occ117",
+      "w717occ11",
+      "p117occ14",
+      "w92occ8",
+      "p189occ68",
+      "w358occ2"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w20occ117",
+     "in_pass2": true
+    },
+    {
+     "line": 271,
+     "kind": "alias",
+     "words": "the \"Needle",
+     "occ": [
+      "w20occ114",
+      "p102occ35",
+      "w3448occ13"
+     ],
+     "ref": "age_of_servitude/the_needle_construction#w20occ114",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 698,
+    "generated_tokens": 83,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\n271 | appearance | The massive crystalline tower\n271 | appearance | nearly a hundred feet\n271 | appearance | geometric patterns\n271 | surroundings | the mountain's vrill-flows\n271 | alias | the \"Needle\""
+  },
+  {
+   "key": "geometric patterns",
+   "variants": [
+    {
+     "surface": "geometric patterns",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w1175"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w1175",
+     "occs": [
+      "w1175",
+      "w97occ8"
+     ],
+     "line": 271,
+     "text": "geometric patterns",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     271,
+     271
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "needle's base",
+   "variants": [
+    {
+     "surface": "the Needle's base",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ125"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w3448occ14",
+     "occs": [
+      "w3448occ14",
+      "p117occ15",
+      "w2480occ2"
+     ],
+     "line": 279,
+     "text": "Needle's base",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     279,
+     279
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Needle's base",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    279
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 279,
+     "kind": "place",
+     "words": "the Needle's base",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 643,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n279 | place | the Needle's base"
+  },
+  {
+   "key": "shadows",
+   "variants": [
+    {
+     "surface": "the shadows",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "age_of_servitude/the_needle_construction#w20occ126"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "age_of_servitude/the_needle_construction#w2068",
+     "occs": [
+      "w2068"
+     ],
+     "line": 279,
+     "text": "shadows",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     279,
+     279
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  }
+ ],
+ "counts": {
+  "subjects": 48,
+  "read": 27,
+  "occurrences": 152,
+  "pass1_model": 59,
+  "pass1_text match": 85,
+  "pass1_missing": 8,
+  "usage": {
+   "place": 62,
+   "figurative": 3,
+   "adjective": 2,
+   "other": 4,
+   "unclear": 0,
+   "null": 81
+  },
+  "type_conflicts": 0,
+  "pass2_judged": {
+   "yes": 33,
+   "no": 48,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 11,
+   "surroundings": 48,
+   "spatial": 4,
+   "former_state": 6,
+   "function": 9,
+   "guardian": 0,
+   "inhabitant": 2,
+   "rule": 0,
+   "alias": 2
+  },
+  "missed_descriptions": 18,
+  "unverified": 10,
+  "unparsed": 1,
+  "truncated": 0,
+  "failures": 7,
+  "model_seconds": 48.3
+ },
+ "seconds_this_run": 48.5
+}

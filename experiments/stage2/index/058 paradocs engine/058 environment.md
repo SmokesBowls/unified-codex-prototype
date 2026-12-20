@@ -1,0 +1,488 @@
+---
+chapter_number: '058'
+chapter: infernal_vigil/paradocs_engine
+index_kind: environment inventory
+source: book_10_infernal_vigil/058_paradocs_engine.md
+source_sha256: a9e81bd0933a43ede3fddabb799dcaf58b3af44d235ba5e0146846b5ab2f87c2
+index_basis: stated in the text, chapter level
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Environment inventory · infernal_vigil/paradocs_engine
+
+What the chapter states about its environments, for whoever constructs them. Each detail appears once, with its occurrence id; no place owns it and nothing says where it stands. Scene grouping waits for scene boundaries. Places themselves: see the locations index.
+
+356 details (141 shorter phrases kept inside longer ones), from 607 description-pass copies.
+
+## Terrain
+
+- L8 “scree” (infernal_vigil/paradocs_engine#w4483)
+- L10 “ravines” (infernal_vigil/paradocs_engine#w12470) · within “glacial cap bleeding indigo shadows down the ravines”
+- L12 “shoreline” (infernal_vigil/paradocs_engine#w2112)
+- L20 “The ground flexed underfoot” (infernal_vigil/paradocs_engine#w10occ6)
+- L22 “The terrain stilled” (infernal_vigil/paradocs_engine#w10occ9)
+- L54 “the cracks along his forearm” (infernal_vigil/paradocs_engine#w20occ89)
+- L70 “loose pebbles” (infernal_vigil/paradocs_engine#w1416) · also material
+- L82 “Where his feet met stone” (infernal_vigil/paradocs_engine#w2273)
+- L148 “an abyss” (infernal_vigil/paradocs_engine#w1138occ4) · within “an abyss where time coiled upon itself in spirals”
+- L167 “the floor” (infernal_vigil/paradocs_engine#w20occ170)
+- L183 “obsidian floor” (infernal_vigil/paradocs_engine#w4603occ4) · within “Below him — far below, on the obsidian floor of the actual chamber”
+- L257 “void” (infernal_vigil/paradocs_engine#w1123occ4) · within “depths of the void”
+- L265 “solid floor” (infernal_vigil/paradocs_engine#w4777occ3) · within “solid floor of the world”
+- L353 “cracked plain” (infernal_vigil/paradocs_engine#w2010occ6)
+- L413 “pale ground” (infernal_vigil/paradocs_engine#w4951)
+- L437 “The dunes shifted underfoot” (infernal_vigil/paradocs_engine#w10occ111) · contains “dunes” (terrain)
+- L457 “the ground simply ended” (infernal_vigil/paradocs_engine#w20occ369)
+- L457 “one dune crest, then another” (infernal_vigil/paradocs_engine#w556occ14)
+- L467 “water's edge” (infernal_vigil/paradocs_engine#w571occ7)
+- L477 “Nothing landed on them” (infernal_vigil/paradocs_engine#w1499occ2)
+- L483 “terrain that had strong opinions about passage” (infernal_vigil/paradocs_engine#w3128occ2)
+- L503 “loam” (infernal_vigil/paradocs_engine#w16649)
+- L513 “the trees” (infernal_vigil/paradocs_engine#w20occ419) · also vegetation · contains “trees” (vegetation)
+- L545 “flattening everything it touched” (infernal_vigil/paradocs_engine#w16571)
+- L585 “petrified forest” (infernal_vigil/paradocs_engine#w11746occ4)
+- L591 “hostile to shadow” (infernal_vigil/paradocs_engine#w2182occ2)
+- L599 “frozen roots” (infernal_vigil/paradocs_engine#w1921occ6) · within “saplings pushing up through the frozen roots of their predecessors”
+- L609 “path” (infernal_vigil/paradocs_engine#w5188occ5)
+- L609 “bare black rock that ran along a ridge” (infernal_vigil/paradocs_engine#w8058occ2) · contains “bare black rock” (appearance, terrain); “along a ridge” (spatial); “ridge” (terrain)
+- L613 “The terrain here was different again” (infernal_vigil/paradocs_engine#w10occ140)
+- L631 “where the ground rose slightly” (infernal_vigil/paradocs_engine#w29occ28) · contains “the ground rose slightly” (terrain); “ground rose slightly” (terrain)
+- L717 “black rock underfoot” (infernal_vigil/paradocs_engine#w2923occ3)
+- L739 “dunes” (infernal_vigil/paradocs_engine#w2229occ5)
+
+## Vegetation
+
+- L32 “Bioluminescent fungi clung to the rock” (infernal_vigil/paradocs_engine#w7375) · also appearance · contains “Bioluminescent fungi” (vegetation); “the rock” (material); “rock” (material)
+- L68 “phosphorescent anemones” (infernal_vigil/paradocs_engine#w11925) · within “phosphorescent anemones that pulsed”
+- L477 “Nothing grew on them” (infernal_vigil/paradocs_engine#w1499)
+- L483 “the forest” (infernal_vigil/paradocs_engine#w20occ390)
+- L513 “trees” (infernal_vigil/paradocs_engine#w1714occ5) · within “the trees”
+- L513 “the brush” (infernal_vigil/paradocs_engine#w20occ417) · contains “brush” (light_atmosphere)
+- L513 “branches” (infernal_vigil/paradocs_engine#w5484occ2)
+- L599 “saplings” (infernal_vigil/paradocs_engine#w17011) · within “saplings pushing up through the frozen roots of their predecessors”
+- L599 “leaves” (infernal_vigil/paradocs_engine#w5373) · within “leaves half-unfurled and going nowhere”
+- L609 “brambles” (infernal_vigil/paradocs_engine#w17014) · within “the brambles”
+- L609 “grown over with the particular vegetation that only thrives in places long abandoned by everything else” (infernal_vigil/paradocs_engine#w2871occ2) · within “massive, lightless, grown over with the particular vegetation that only thrives in places long abandoned by everything else”
+- L609 “the particular vegetation that only thrives in places long abandoned by everything else” (infernal_vigil/paradocs_engine#w20occ488) · within “massive, lightless, grown over with the particular vegetation that only thrives in places long abandoned by everything else”
+- L609 “particular vegetation that only thrives in places long abandoned by everything else” (infernal_vigil/paradocs_engine#w3813occ4) · within “massive, lightless, grown over with the particular vegetation that only thrives in places long abandoned by everything else”
+- L631 “greener” (infernal_vigil/paradocs_engine#w17024)
+- L631 “the grass grew differently” (infernal_vigil/paradocs_engine#w20occ516) · contains “grass grew differently” (vegetation); “the grass” (material)
+
+## Water
+
+- L6 “waves” (infernal_vigil/paradocs_engine#w1350) · within “Beneath the waves”
+- L6 “seawater” (infernal_vigil/paradocs_engine#w1586) · also surroundings, appearance
+- L6 “surf” (infernal_vigil/paradocs_engine#w16793) · also appearance, surroundings
+- L12 “The river wasn't water” (infernal_vigil/paradocs_engine#w10occ3)
+- L12 “liquid recoiled from contact like mercury repelling itself” (infernal_vigil/paradocs_engine#w33) · also appearance · contains “liquid” (material)
+- L20 “Streams coiled overhead” (infernal_vigil/paradocs_engine#w16817)
+- L20 “droplets pausing mid-fall” (infernal_vigil/paradocs_engine#w6410)
+- L60 “the scent of wet slate” (infernal_vigil/paradocs_engine#w20occ94) · contains “wet slate” (water, material)
+- L74 “Currents of saltwater” (infernal_vigil/paradocs_engine#w16870) · also material
+- L76 “water-current” (infernal_vigil/paradocs_engine#w571occ3)
+- L439 “breath crystallize” (infernal_vigil/paradocs_engine#w2163occ11) · within “his breath crystallize”
+- L459 “the water” (infernal_vigil/paradocs_engine#w20occ373) · contains “water” (surroundings)
+- L459 “the foam” (infernal_vigil/paradocs_engine#w20occ374) · contains “foam” (surroundings)
+- L467 “foam touching Geralt's boots” (infernal_vigil/paradocs_engine#w1013occ3)
+- L467 “tide came in” (infernal_vigil/paradocs_engine#w2739occ2)
+- L467 “recoiling” (infernal_vigil/paradocs_engine#w6031occ3)
+- L613 “air tasted of wet charcoal” (infernal_vigil/paradocs_engine#w1245occ17) · within “the air tasted of wet charcoal”
+
+## Structures
+
+- L8 “cairns of stacked obsidian shards” (infernal_vigil/paradocs_engine#w16801) · also surroundings · contains “obsidian shards” (material); “stacked” (spatial)
+- L10 “Queen's work—a sonic sieve filtering reality for impurities” (infernal_vigil/paradocs_engine#w2978)
+- L16 “The crossing point” (infernal_vigil/paradocs_engine#w10occ4) · contains “crossing point” (spatial)
+- L16 “fracture in the air—a vertical slit” (infernal_vigil/paradocs_engine#w4355) · contains “a vertical slit” (appearance); “the air” (material)
+- L26 “faux threshold” (infernal_vigil/paradocs_engine#w16828) · within “mineral deposits clotting the faux threshold”
+- L28 “quartz veins” (infernal_vigil/paradocs_engine#w15612) · within “the mountain's quartz veins”
+- L28 “rock” (infernal_vigil/paradocs_engine#w632) · within “the rock”
+- L28 “stone” (infernal_vigil/paradocs_engine#w340occ3)
+- L30 “yawning throat of black basalt” (infernal_vigil/paradocs_engine#w16833) · also appearance · contains “black basalt” (material)
+- L30 “blank stone” (infernal_vigil/paradocs_engine#w4622) · also appearance
+- L32 “Its walls” (infernal_vigil/paradocs_engine#w1403) · within “Its walls flexed like ribcages inhaling”
+- L32 “walls” (infernal_vigil/paradocs_engine#w1114) · within “Its walls flexed like ribcages inhaling”
+- L32 “ceiling” (infernal_vigil/paradocs_engine#w4928) · within “ceiling descending in viscous drips”
+- L38 “mountain’s veins” (infernal_vigil/paradocs_engine#w717occ5)
+- L52 “Foundation” (infernal_vigil/paradocs_engine#w2805)
+- L54 “cavern's quartz veins” (infernal_vigil/paradocs_engine#w7142) · contains “quartz veins” (structure); “cavern” (surroundings)
+- L60 “chisel striking stone” (infernal_vigil/paradocs_engine#w16416) · contains “stone” (material)
+- L64 “the tunnel's mouth” (infernal_vigil/paradocs_engine#w20occ97) · contains “tunnel's mouth” (structure)
+- L68 “Torn's meditation chamber” (infernal_vigil/paradocs_engine#w10580) · contains “meditation chamber” (structure)
+- L68 “stolen pocket of ocean floor” (infernal_vigil/paradocs_engine#w8140) · contains “ocean floor” (surroundings)
+- L90 “the wall” (infernal_vigil/paradocs_engine#w20occ120)
+- L110 “the chamber” (infernal_vigil/paradocs_engine#w20occ131)
+- L110 “mountain's hidden architecture” (infernal_vigil/paradocs_engine#w717occ8) · also surroundings
+- L148 “the chamber's floor” (infernal_vigil/paradocs_engine#w20occ161)
+- L167 “An *absence” (infernal_vigil/paradocs_engine#w1702occ2)
+- L183 “actual chamber” (infernal_vigil/paradocs_engine#w1243) · within “Below him — far below, on the obsidian floor of the actual chamber”
+- L257 “veins” (infernal_vigil/paradocs_engine#w1423occ8)
+- L265 “chamber” (infernal_vigil/paradocs_engine#w2662occ17)
+- L285 “closing walls” (infernal_vigil/paradocs_engine#w7250)
+- L345 “a vent shaft” (infernal_vigil/paradocs_engine#w27occ123)
+- L355 “a white tomb” (infernal_vigil/paradocs_engine#w27occ131)
+- L367 “single slit-window” (infernal_vigil/paradocs_engine#w1201occ2)
+- L413 “mountain exhaled” (infernal_vigil/paradocs_engine#w717occ12) · contains “mountain” (surroundings)
+- L587 “layers of catastrophe pressed into each other like geological strata” (infernal_vigil/paradocs_engine#w1029occ2)
+- L595 “The geometry of the freezing” (infernal_vigil/paradocs_engine#w10occ136)
+- L619 “two chimneys” (infernal_vigil/paradocs_engine#w212occ2) · within “Smoke from two chimneys”
+- L619 “Laundry on a line that had been there long enough to fade” (infernal_vigil/paradocs_engine#w17020) · contains “Laundry on a line” (surroundings)
+- L619 “in various states of use and disuse” (infernal_vigil/paradocs_engine#w19occ134)
+- L619 “A cluster of structures” (infernal_vigil/paradocs_engine#w233occ15) · contains “cluster of structures” (structure)
+- L619 “A dog that assessed them from a doorway” (infernal_vigil/paradocs_engine#w233occ16) · contains “doorway” (structure)
+- L631 “The headstone” (infernal_vigil/paradocs_engine#w10occ143) · contains “headstone” (structure)
+- L739 “a cave inside a mountain inside a range” (infernal_vigil/paradocs_engine#w27occ228) · contains “inside a mountain” (spatial); “inside a range” (spatial)
+
+## Atmosphere and light
+
+- L6 “bioluminescent frills” (infernal_vigil/paradocs_engine#w1720)
+- L8 “ice that glittered with unnatural clarity” (infernal_vigil/paradocs_engine#w1030) · also appearance, water · contains “glittered with unnatural clarity” (light_atmosphere, appearance); “unnatural clarity” (light_atmosphere); “ice” (material)
+- L10 “indigo shadows” (infernal_vigil/paradocs_engine#w14190) · within “glacial cap bleeding indigo shadows down the ravines”
+- L10 “collective hum rising to a pitch” (infernal_vigil/paradocs_engine#w405)
+- L12 “brief, circular depressions” (infernal_vigil/paradocs_engine#w3790) · contains “circular depressions” (shape_size)
+- L12 “shadow stretch long” (infernal_vigil/paradocs_engine#w799occ3)
+- L22 “Moon's old resonance” (infernal_vigil/paradocs_engine#w16116)
+- L24 “frosting the air with needles of condensed time” (infernal_vigil/paradocs_engine#w16825) · also appearance · contains “needles of condensed time” (light_atmosphere); “frosting the air” (light_atmosphere)
+- L24 “glacial increments” (infernal_vigil/paradocs_engine#w2172occ2)
+- L28 “hurt to look at directly” (infernal_vigil/paradocs_engine#w1247)
+- L28 “voice arriving a half-beat before her lips moved” (infernal_vigil/paradocs_engine#w1472)
+- L28 “frost-rimmed fingerprints” (infernal_vigil/paradocs_engine#w2137)
+- L28 “peculiar gravity of the place” (infernal_vigil/paradocs_engine#w6881) · contains “peculiar gravity” (light_atmosphere)
+- L28 “Violet Mika flickered into being” (infernal_vigil/paradocs_engine#w7220)
+- L28 “impossible colors” (infernal_vigil/paradocs_engine#w802occ2)
+- L30 “air that smelled of lightning and wet ink” (infernal_vigil/paradocs_engine#w1245occ5)
+- L30 “resonance pulsed within” (infernal_vigil/paradocs_engine#w496occ3)
+- L32 “their glow waxing and waning” (infernal_vigil/paradocs_engine#w48occ8) · contains “glow waxing and waning” (light_atmosphere); “glow” (light_atmosphere)
+- L36 “absence where darkness conceded to something older” (infernal_vigil/paradocs_engine#w1703occ2)
+- L36 “the darkness” (infernal_vigil/paradocs_engine#w20occ63) · contains “darkness” (appearance)
+- L38 “quartz filaments humming” (infernal_vigil/paradocs_engine#w15612occ2) · contains “quartz filaments” (material)
+- L38 “dissonant chord” (infernal_vigil/paradocs_engine#w4596)
+- L44 “the gloom” (infernal_vigil/paradocs_engine#w20occ78)
+- L50 “held its breath” (infernal_vigil/paradocs_engine#w2243)
+- L52 “empty air beside Kulla's shoulder” (infernal_vigil/paradocs_engine#w6677)
+- L54 “The material pulsed faintly” (infernal_vigil/paradocs_engine#w10occ21)
+- L64 “sound that made the mountain's roots tremble” (infernal_vigil/paradocs_engine#w567occ3)
+- L68 “electric tang of deep pressure” (infernal_vigil/paradocs_engine#w8564) · within “humid air thick with brine and the electric tang of deep pressure”
+- L68 “humid air thick with brine” (infernal_vigil/paradocs_engine#w3964) · within “humid air thick with brine and the electric tang of deep pressure”
+- L68 “phosphorescent anemones that pulsed” (infernal_vigil/paradocs_engine#w11925) · contains “phosphorescent anemones” (vegetation, material)
+- L80 “sound of continental shelves settling” (infernal_vigil/paradocs_engine#w567occ4)
+- L86 “acoustically perfect sanctum” (infernal_vigil/paradocs_engine#w16880) · within “tidecaller's acoustically perfect sanctum”
+- L86 “in the dark” (infernal_vigil/paradocs_engine#w19occ44) · contains “dark” (light_atmosphere)
+- L100 “sound of icebergs calving” (infernal_vigil/paradocs_engine#w567occ6)
+- L148 “time coiled upon itself in spirals” (infernal_vigil/paradocs_engine#w328occ10) · within “an abyss where time coiled upon itself in spirals”
+- L148 “suspended above” (infernal_vigil/paradocs_engine#w2491)
+- L167 “air that smelled of decisions already made” (infernal_vigil/paradocs_engine#w1245occ14)
+- L183 “vast, silent darkness shot through with veins of silver light” (infernal_vigil/paradocs_engine#w2181occ2) · contains “shot through with veins of silver light” (light_atmosphere); “vast, silent darkness” (appearance)
+- L199 “pulse of the mountain” (infernal_vigil/paradocs_engine#w1838occ2)
+- L223 “chamber's dim light” (infernal_vigil/paradocs_engine#w2662occ16)
+- L257 “silver light” (infernal_vigil/paradocs_engine#w7438occ15)
+- L265 “dark room” (infernal_vigil/paradocs_engine#w1698occ5)
+- L355 “her sky drinks it” (infernal_vigil/paradocs_engine#w109occ43) · contains “sky drinks it” (light_atmosphere)
+- L355 “The sun starves” (infernal_vigil/paradocs_engine#w10occ95) · contains “sun starves” (light_atmosphere)
+- L355 “The world cools” (infernal_vigil/paradocs_engine#w10occ96) · contains “world cools” (light_atmosphere)
+- L413 “morning's cold light” (infernal_vigil/paradocs_engine#w1671)
+- L413 “white sky” (infernal_vigil/paradocs_engine#w2131occ10)
+- L429 “sky that ate color every forty-seven minutes” (infernal_vigil/paradocs_engine#w445occ8)
+- L433 “white-sky light” (infernal_vigil/paradocs_engine#w2131occ11)
+- L433 “pale sand” (infernal_vigil/paradocs_engine#w4951occ2) · also material
+- L437 “quality of silence” (infernal_vigil/paradocs_engine#w1584)
+- L437 “By midday” (infernal_vigil/paradocs_engine#w1668)
+- L439 “his breath crystallize” (infernal_vigil/paradocs_engine#w136occ98) · contains “breath crystallize” (water)
+- L439 “Toward evening” (infernal_vigil/paradocs_engine#w8233)
+- L477 “the kind that comes from the permanent absence of rustling” (infernal_vigil/paradocs_engine#w20occ385)
+- L477 “silence around them was a different quality of silence” (infernal_vigil/paradocs_engine#w665occ12)
+- L483 “the Queen's white sky” (infernal_vigil/paradocs_engine#w20occ391)
+- L513 “brush” (infernal_vigil/paradocs_engine#w10637) · within “the brush”
+- L545 “blast wave rolling across the canopy above them” (infernal_vigil/paradocs_engine#w12441occ2)
+- L545 “white sky” (infernal_vigil/paradocs_engine#w2131occ14)
+- L545 “lightning tearing horizon to horizon without sound” (infernal_vigil/paradocs_engine#w6078occ5)
+- L609 “lightless” (infernal_vigil/paradocs_engine#w15449) · within “massive, lightless, grown over with the particular vegetation that only thrives in places long abandoned by everything else”
+- L613 “something older” (infernal_vigil/paradocs_engine#w128occ37)
+- L613 “the air tasted of wet charcoal” (infernal_vigil/paradocs_engine#w20occ500) · contains “air tasted of wet charcoal” (water)
+- L613 “the specific melancholy of a place” (infernal_vigil/paradocs_engine#w20occ501)
+- L619 “Smoke from two chimneys” (infernal_vigil/paradocs_engine#w11687) · contains “two chimneys” (structure)
+- L693 “The air coming through smelled of things Geralt didn't have words for” (infernal_vigil/paradocs_engine#w10occ152)
+- L693 “The smell of a people's architecture” (infernal_vigil/paradocs_engine#w10occ153)
+- L693 “Old” (infernal_vigil/paradocs_engine#w15147)
+- L693 “of a civilization's specific way of heating stone” (infernal_vigil/paradocs_engine#w38occ164)
+- L693 “Structural” (infernal_vigil/paradocs_engine#w4168)
+- L717 “the color of something that had been washed too many times” (infernal_vigil/paradocs_engine#w20occ578) · contains “color of something that had been washed too many times” (light_atmosphere)
+- L717 “white sky above” (infernal_vigil/paradocs_engine#w2131occ16)
+- L739 “the white sky pressed flat and featureless” (infernal_vigil/paradocs_engine#w20occ596) · contains “pressed flat and featureless” (light_atmosphere); “the white sky” (light_atmosphere)
+- L739 “the dark” (infernal_vigil/paradocs_engine#w20occ597)
+
+## Surroundings
+
+- L4 “southern dregans” (infernal_vigil/paradocs_engine#w3499)
+- L6 “tideline” (infernal_vigil/paradocs_engine#w16800) · also spatial
+- L8 “whatever walked here before continents cooled” (infernal_vigil/paradocs_engine#w1836)
+- L16 “the iridescent river” (infernal_vigil/paradocs_engine#w20occ28)
+- L24 “mountain's shadow” (infernal_vigil/paradocs_engine#w717occ2) · within “mountain's shadow now stretched toward them”
+- L26 “against the cliff face” (infernal_vigil/paradocs_engine#w197occ4) · within “edges fraying like torn vellum against the cliff face”
+- L26 “mineral deposits clotting the faux threshold” (infernal_vigil/paradocs_engine#w436occ2) · contains “mineral deposits” (material); “faux threshold” (structure)
+- L28 “the mountain's quartz veins” (infernal_vigil/paradocs_engine#w20occ48) · contains “mountain's quartz veins” (material); “quartz veins” (material, structure)
+- L34 “silence” (infernal_vigil/paradocs_engine#w665)
+- L36 “the Deep Tongue” (infernal_vigil/paradocs_engine#w20occ67)
+- L54 “cavern” (infernal_vigil/paradocs_engine#w7142) · within “cavern's quartz veins”
+- L60 “a half-glimpsed quarry” (infernal_vigil/paradocs_engine#w27occ53) · also appearance
+- L64 “The chambers” (infernal_vigil/paradocs_engine#w10occ25) · also structure
+- L68 “ocean floor” (infernal_vigil/paradocs_engine#w1255occ2) · within “stolen pocket of ocean floor”
+- L68 “unseen currents” (infernal_vigil/paradocs_engine#w8870) · also light_atmosphere
+- L74 “barnacles” (infernal_vigil/paradocs_engine#w16796occ5) · also material
+- L86 “tidecaller's acoustically perfect sanctum” (infernal_vigil/paradocs_engine#w16859occ3) · contains “acoustically perfect sanctum” (light_atmosphere)
+- L88 “Torn's anemones” (infernal_vigil/paradocs_engine#w10580occ6) · also material
+- L88 “The Five Mikas” (infernal_vigil/paradocs_engine#w10occ34)
+- L88 “Kulla, mid-transformation, had frozen with his clay half-coral” (infernal_vigil/paradocs_engine#w16289occ18) · contains “his clay” (material); “Kulla” (surroundings)
+- L108 “something vast and humming beyond” (infernal_vigil/paradocs_engine#w128occ8)
+- L183 “Below him — far below, on the obsidian floor of the actual chamber” (infernal_vigil/paradocs_engine#w2843) · contains “Below him — far below” (spatial); “the obsidian floor” (material); “obsidian floor” (terrain); “actual chamber” (structure)
+- L345 “The bleached white of the sky” (infernal_vigil/paradocs_engine#w10occ91) · also light_atmosphere, appearance
+- L345 “The cracked plain beyond the mountain's roots” (infernal_vigil/paradocs_engine#w10occ92) · also terrain · contains “beyond the mountain's roots” (spatial); “The cracked plain” (appearance)
+- L367 “white sky” (infernal_vigil/paradocs_engine#w2131occ9) · within “the white sky”
+- L413 “mountain” (infernal_vigil/paradocs_engine#w717occ12) · within “mountain exhaled”
+- L429 “dune crests” (infernal_vigil/paradocs_engine#w4851) · also terrain
+- L437 “the landscape” (infernal_vigil/paradocs_engine#w20occ356)
+- L459 “foam” (infernal_vigil/paradocs_engine#w1013) · within “the foam”
+- L461 “water” (infernal_vigil/paradocs_engine#w571occ6)
+- L525 “undergrowth” (infernal_vigil/paradocs_engine#w13254occ4)
+- L567 “undergrowth” (infernal_vigil/paradocs_engine#w13254occ5)
+- L567 “trees” (infernal_vigil/paradocs_engine#w1714occ6)
+- L609 “middle distance” (infernal_vigil/paradocs_engine#w5189occ2) · within “in the middle distance”
+- L609 “the suspended forest” (infernal_vigil/paradocs_engine#w20occ485) · contains “suspended forest” (surroundings)
+- L609 “the brambles” (infernal_vigil/paradocs_engine#w20occ493) · contains “brambles” (vegetation, surroundings)
+- L609 “Ironspire's obsidian gates” (infernal_vigil/paradocs_engine#w2635) · also structure · contains “obsidian” (material)
+- L611 “The brambles” (infernal_vigil/paradocs_engine#w10occ139) · contains “brambles” (surroundings)
+- L619 “Laundry on a line” (infernal_vigil/paradocs_engine#w17020) · within “Laundry on a line that had been there long enough to fade”
+- L629 “past the dog and the faded laundry” (infernal_vigil/paradocs_engine#w2282occ2)
+- L629 “a man who looked up from something he was repairing” (infernal_vigil/paradocs_engine#w27occ203)
+- L631 “The grave” (infernal_vigil/paradocs_engine#w10occ142)
+- L631 “the soil here” (infernal_vigil/paradocs_engine#w20occ517)
+- L645 “the settlement” (infernal_vigil/paradocs_engine#w20occ534)
+- L695 “Kyh's shadow stretched toward the portal” (infernal_vigil/paradocs_engine#w15603occ46)
+
+## Materials
+
+- L6 “iridescent barnacles” (infernal_vigil/paradocs_engine#w11457) · within “mosaic of iridescent barnacles and spiral shells”
+- L6 “spiral shells” (infernal_vigil/paradocs_engine#w1906) · within “mosaic of iridescent barnacles and spiral shells”
+- L8 “obsidian shards” (infernal_vigil/paradocs_engine#w4603) · within “cairns of stacked obsidian shards”
+- L8 “ice” (infernal_vigil/paradocs_engine#w1030) · within “ice that glittered with unnatural clarity”
+- L10 “Each grain” (infernal_vigil/paradocs_engine#w1051) · within “Each grain vibrated with perfect harmonic alignment”
+- L12 “liquid” (infernal_vigil/paradocs_engine#w33) · within “liquid recoiled from contact like mercury repelling itself”
+- L22 “lunar regolith” (infernal_vigil/paradocs_engine#w16105)
+- L22 “granite face” (infernal_vigil/paradocs_engine#w2554)
+- L24 “mineral veins” (infernal_vigil/paradocs_engine#w436) · within “mineral veins rearranged themselves into spiraling sigils”
+- L26 “mineral deposits” (infernal_vigil/paradocs_engine#w436occ2) · within “mineral deposits clotting the faux threshold”
+- L26 “stone” (infernal_vigil/paradocs_engine#w340occ2)
+- L28 “mountain's quartz veins” (infernal_vigil/paradocs_engine#w717occ4) · within “the mountain's quartz veins”
+- L28 “quartz veins” (infernal_vigil/paradocs_engine#w15612) · within “the mountain's quartz veins”
+- L28 “the rock” (infernal_vigil/paradocs_engine#w20occ46) · contains “rock” (material, structure)
+- L30 “black basalt” (infernal_vigil/paradocs_engine#w2923) · within “yawning throat of black basalt”
+- L32 “rock” (infernal_vigil/paradocs_engine#w632occ2) · within “Bioluminescent fungi clung to the rock”
+- L34 “each consonant a shard of obsidian” (infernal_vigil/paradocs_engine#w198occ2) · contains “obsidian” (material)
+- L34 “the air” (infernal_vigil/paradocs_engine#w20occ57)
+- L34 “the Dragon Mail” (infernal_vigil/paradocs_engine#w20occ58)
+- L34 “Geralt’s armor” (infernal_vigil/paradocs_engine#w6822occ14)
+- L36 “iridescent threads” (infernal_vigil/paradocs_engine#w11457occ4)
+- L36 “His robe” (infernal_vigil/paradocs_engine#w3129)
+- L38 “quartz filaments” (infernal_vigil/paradocs_engine#w15612occ2) · within “quartz filaments humming”
+- L40 “One clay-cracked hand” (infernal_vigil/paradocs_engine#w621occ3)
+- L48 “the air” (infernal_vigil/paradocs_engine#w20occ81)
+- L52 “Mortar” (infernal_vigil/paradocs_engine#w16848)
+- L52 “clay-and-shell composition” (infernal_vigil/paradocs_engine#w4620occ3)
+- L54 “lunar regolith” (infernal_vigil/paradocs_engine#w16105occ2)
+- L56 “his robe” (infernal_vigil/paradocs_engine#w136occ19)
+- L60 “wet slate” (infernal_vigil/paradocs_engine#w1152occ3) · within “the scent of wet slate”
+- L66 “the stone” (infernal_vigil/paradocs_engine#w20occ99) · contains “stone” (material)
+- L68 “phosphorescent anemones” (infernal_vigil/paradocs_engine#w11925) · within “phosphorescent anemones that pulsed”
+- L68 “humid air” (infernal_vigil/paradocs_engine#w3964) · within “humid air thick with brine and the electric tang of deep pressure”
+- L68 “brine” (infernal_vigil/paradocs_engine#w16858) · within “humid air thick with brine and the electric tang of deep pressure”
+- L68 “jade-green coral body” (infernal_vigil/paradocs_engine#w1384) · contains “jade-green coral” (material)
+- L70 “coral-plated shin” (infernal_vigil/paradocs_engine#w1390occ2)
+- L70 “clay fingers” (infernal_vigil/paradocs_engine#w4620occ4)
+- L72 “his clay” (infernal_vigil/paradocs_engine#w136occ25)
+- L72 “coral” (infernal_vigil/paradocs_engine#w1390occ3)
+- L72 “a smear of liquid mathematics” (infernal_vigil/paradocs_engine#w27occ63)
+- L72 “crystallized thought” (infernal_vigil/paradocs_engine#w471)
+- L74 “reality” (infernal_vigil/paradocs_engine#w62occ2)
+- L76 “translucent coral filaments” (infernal_vigil/paradocs_engine#w1225)
+- L76 “his suddenly-pliant clay” (infernal_vigil/paradocs_engine#w136occ27)
+- L82 “lunar regolith” (infernal_vigil/paradocs_engine#w16105occ3)
+- L82 “His clay” (infernal_vigil/paradocs_engine#w3129occ8)
+- L82 “delicate silica tracery” (infernal_vigil/paradocs_engine#w384)
+- L88 “the softening stone” (infernal_vigil/paradocs_engine#w20occ118)
+- L102 “her wrappings” (infernal_vigil/paradocs_engine#w109occ24)
+- L110 “the stone” (infernal_vigil/paradocs_engine#w20occ129) · contains “stone” (appearance, material)
+- L118 “the stone” (infernal_vigil/paradocs_engine#w20occ136)
+- L167 “the stone” (infernal_vigil/paradocs_engine#w20occ169)
+- L183 “the Dragon Mail” (infernal_vigil/paradocs_engine#w20occ176)
+- L223 “the obsidian floor” (infernal_vigil/paradocs_engine#w20occ192) · contains “obsidian floor” (appearance)
+- L229 “the air” (infernal_vigil/paradocs_engine#w20occ196)
+- L295 “the obsidian floor” (infernal_vigil/paradocs_engine#w20occ245)
+- L295 “the stone” (infernal_vigil/paradocs_engine#w20occ246)
+- L301 “the cold obsidian” (infernal_vigil/paradocs_engine#w20occ249)
+- L345 “polished obsidian tube” (infernal_vigil/paradocs_engine#w2731) · within “a polished obsidian tube”
+- L353 “the blast wave” (infernal_vigil/paradocs_engine#w20occ284)
+- L363 “geological” (infernal_vigil/paradocs_engine#w475)
+- L367 “the white sky” (infernal_vigil/paradocs_engine#w20occ297) · contains “white sky” (surroundings)
+- L571 “the dark” (infernal_vigil/paradocs_engine#w20occ459)
+- L595 “fossilized bark” (infernal_vigil/paradocs_engine#w4482)
+- L599 “the petrified trees” (infernal_vigil/paradocs_engine#w20occ474) · contains “petrified trees” (appearance)
+- L609 “obsidian” (infernal_vigil/paradocs_engine#w4603occ9) · within “Ironspire's obsidian gates”
+- L631 “The edges” (infernal_vigil/paradocs_engine#w10occ144)
+- L635 “the soil” (infernal_vigil/paradocs_engine#w20occ519)
+- L635 “the grass” (infernal_vigil/paradocs_engine#w20occ520)
+- L637 “the stone” (infernal_vigil/paradocs_engine#w20occ524)
+- L641 “the soil” (infernal_vigil/paradocs_engine#w20occ528)
+- L717 “the black rock” (infernal_vigil/paradocs_engine#w20occ576)
+- L717 “the white sky” (infernal_vigil/paradocs_engine#w20occ577)
+
+## Appearance
+
+- L4 “horizon itself seem to ripple like disturbed mercury” (infernal_vigil/paradocs_engine#w1613)
+- L4 “dark smudges” (infernal_vigil/paradocs_engine#w1698)
+- L4 “white-hot sky” (infernal_vigil/paradocs_engine#w2131) · also light_atmosphere
+- L6 “ocean” (infernal_vigil/paradocs_engine#w1255)
+- L6 “mosaic of iridescent barnacles and spiral shells” (infernal_vigil/paradocs_engine#w16795) · contains “iridescent barnacles and spiral shells” (appearance); “iridescent barnacles” (material); “spiral shells” (material)
+- L8 “glittered with unnatural clarity” (infernal_vigil/paradocs_engine#w11623) · within “ice that glittered with unnatural clarity”
+- L8 “snapped bone jutting from the earth's flesh” (infernal_vigil/paradocs_engine#w1229) · within “loomed like a snapped bone jutting from the earth's flesh”
+- L8 “snapped bone” (infernal_vigil/paradocs_engine#w1229) · within “loomed like a snapped bone jutting from the earth's flesh”
+- L8 “distant smudge of violet-grey against the horizon” (infernal_vigil/paradocs_engine#w1707) · contains “distant smudge of violet-grey” (appearance); “smudge of violet-grey” (appearance)
+- L8 “upper slopes sheathed in ice” (infernal_vigil/paradocs_engine#w2535)
+- L10 “Each grain vibrated with perfect harmonic alignment” (infernal_vigil/paradocs_engine#w1051) · contains “Each grain” (material)
+- L10 “the sand began singing” (infernal_vigil/paradocs_engine#w20occ15) · contains “sand began singing” (appearance)
+- L10 “glacial cap bleeding indigo shadows down the ravines” (infernal_vigil/paradocs_engine#w2172) · contains “glacial cap bleeding indigo shadows” (appearance); “indigo shadows” (light_atmosphere); “ravines” (terrain)
+- L12 “shimmering surface” (infernal_vigil/paradocs_engine#w4844)
+- L14 “iridescent river” (infernal_vigil/paradocs_engine#w11457occ2)
+- L16 “a vertical slit” (infernal_vigil/paradocs_engine#w27occ18) · within “fracture in the air—a vertical slit”
+- L16 “iridescent river bent upward like a ribbon caught mid-flutter” (infernal_vigil/paradocs_engine#w11457occ3) · contains “iridescent river” (appearance)
+- L16 “a fracture in the air” (infernal_vigil/paradocs_engine#w27occ17)
+- L20 “jagged obsidian” (infernal_vigil/paradocs_engine#w11110) · also terrain
+- L20 “something porous” (infernal_vigil/paradocs_engine#w128occ2) · also terrain
+- L24 “sheer cliff face” (infernal_vigil/paradocs_engine#w1322) · also structure
+- L24 “stone breathed” (infernal_vigil/paradocs_engine#w340) · contains “stone” (material)
+- L24 “mineral veins rearranged themselves into spiraling sigils” (infernal_vigil/paradocs_engine#w436) · contains “mineral veins” (material)
+- L26 “edges fraying like torn vellum” (infernal_vigil/paradocs_engine#w203occ3) · within “edges fraying like torn vellum against the cliff face”
+- L26 “absence where the mountain had forgotten to be solid” (infernal_vigil/paradocs_engine#w1703)
+- L32 “never quite touched the floor” (infernal_vigil/paradocs_engine#w1129) · contains “the floor” (terrain)
+- L32 “Its walls flexed like ribcages inhaling” (infernal_vigil/paradocs_engine#w1403) · contains “walls flexed like ribcages inhaling” (appearance); “flexed like ribcages inhaling” (appearance); “Its walls” (structure); “walls” (structure)
+- L32 “ceiling descending in viscous drips” (infernal_vigil/paradocs_engine#w4928) · contains “descending in viscous drips” (shape_size); “viscous drips” (appearance); “ceiling” (structure)
+- L34 “the walls themselves” (infernal_vigil/paradocs_engine#w20occ61)
+- L36 “darkness” (infernal_vigil/paradocs_engine#w1694) · within “the darkness”
+- L36 “hem dissolving into the floor” (infernal_vigil/paradocs_engine#w16710)
+- L68 “humid air thick with brine and the electric tang of deep pressure” (infernal_vigil/paradocs_engine#w3964) · contains “electric tang of deep pressure” (light_atmosphere); “humid air thick with brine” (light_atmosphere); “humid air” (material); “brine” (material)
+- L74 “rippled” (infernal_vigil/paradocs_engine#w87)
+- L82 “the rock softened obediently” (infernal_vigil/paradocs_engine#w20occ112) · contains “the rock” (material)
+- L86 “chamber's porous wall” (infernal_vigil/paradocs_engine#w2662occ6) · also material · contains “porous wall” (appearance); “chamber” (structure)
+- L90 “little more than a stain at her heels” (infernal_vigil/paradocs_engine#w978occ2)
+- L108 “walls bloomed sudden fractures” (infernal_vigil/paradocs_engine#w1114occ4) · contains “bloomed sudden fractures” (appearance)
+- L110 “stone” (infernal_vigil/paradocs_engine#w340occ10) · within “the stone”
+- L126 “gravity shift” (infernal_vigil/paradocs_engine#w1274occ6)
+- L148 “an abyss where time coiled upon itself in spirals” (infernal_vigil/paradocs_engine#w1138occ4) · contains “time coiled upon itself in spirals” (light_atmosphere); “an abyss” (terrain)
+- L179 “The abyss wasn't empty — it was *full” (infernal_vigil/paradocs_engine#w10occ55)
+- L183 “vast, silent darkness” (infernal_vigil/paradocs_engine#w2181occ2) · within “vast, silent darkness shot through with veins of silver light”
+- L183 “Its ocular lenses were dark” (infernal_vigil/paradocs_engine#w1403occ2)
+- L183 “still, mechanical” (infernal_vigil/paradocs_engine#w428occ6)
+- L223 “obsidian floor” (infernal_vigil/paradocs_engine#w4603occ5) · within “the obsidian floor”
+- L233 “cold metal plates” (infernal_vigil/paradocs_engine#w2268)
+- L233 “taking on the Mail's distinctive scale pattern” (infernal_vigil/paradocs_engine#w947)
+- L279 “a silver chrysalis pulsing in the dark” (infernal_vigil/paradocs_engine#w27occ109) · contains “the dark” (light_atmosphere)
+- L307 “chamber wall” (infernal_vigil/paradocs_engine#w2662occ18) · within “pressed flat against the chamber wall”
+- L311 “naked, armorless, barely-living man” (infernal_vigil/paradocs_engine#w6840occ3)
+- L345 “The cracked plain” (infernal_vigil/paradocs_engine#w10occ92) · within “The cracked plain beyond the mountain's roots”
+- L345 “a polished obsidian tube” (infernal_vigil/paradocs_engine#w27occ124) · contains “polished obsidian tube” (material)
+- L363 “wet” (infernal_vigil/paradocs_engine#w1152occ6)
+- L437 “sand's color” (infernal_vigil/paradocs_engine#w1312occ4)
+- L437 “angle of the crests” (infernal_vigil/paradocs_engine#w7456)
+- L439 “the sand began singing” (infernal_vigil/paradocs_engine#w20occ363) · contains “sand began singing” (appearance)
+- L457 “vast and grey-green under the white sky” (infernal_vigil/paradocs_engine#w2181occ3)
+- L477 “bark growing pale” (infernal_vigil/paradocs_engine#w1395)
+- L477 “trunks mid-lean” (infernal_vigil/paradocs_engine#w16980)
+- L477 “wood had the color and density of old iron” (infernal_vigil/paradocs_engine#w2127)
+- L477 “branches reaching” (infernal_vigil/paradocs_engine#w5484)
+- L483 “absence of obstacles” (infernal_vigil/paradocs_engine#w1703occ7)
+- L501 “wet, gossamer sound of space folding” (infernal_vigil/paradocs_engine#w1152occ7)
+- L525 “bioluminescent markings dimmed to traveling levels” (infernal_vigil/paradocs_engine#w1720occ2)
+- L525 “large and unhurried” (infernal_vigil/paradocs_engine#w2123)
+- L587 “branches stretched skyward” (infernal_vigil/paradocs_engine#w5484occ3)
+- L595 “narrow gap” (infernal_vigil/paradocs_engine#w7153)
+- L599 “petrified trees” (infernal_vigil/paradocs_engine#w11746occ5) · within “the petrified trees”
+- L599 “saplings pushing up through the frozen roots of their predecessors” (infernal_vigil/paradocs_engine#w17011) · contains “frozen roots” (terrain); “saplings” (vegetation)
+- L599 “leaves half-unfurled and going nowhere” (infernal_vigil/paradocs_engine#w5373) · contains “leaves” (vegetation)
+- L609 “bare black rock” (infernal_vigil/paradocs_engine#w8058occ2) · within “bare black rock that ran along a ridge”
+- L609 “massive, lightless, grown over with the particular vegetation that only thrives in places long abandoned by everything else” (infernal_vigil/paradocs_engine#w420) · contains “grown over with the particular vegetation that only thrives in places long abandoned by everything else” (vegetation); “the particular vegetation that only thrives in places long abandoned by everything else” (vegetation); “particular vegetation that only thrives in places long abandoned by everything else” (vegetation); “lightless” (light_atmosphere); “massive” (shape_size)
+- L629 “quiet center” (infernal_vigil/paradocs_engine#w1783occ3)
+- L693 “edges braided with light that moved too fast” (infernal_vigil/paradocs_engine#w203occ14)
+- L693 “figures in the brightness moving with velocities that left trails” (infernal_vigil/paradocs_engine#w6892)
+
+## Shape and size
+
+- L8 “loomed like a snapped bone jutting from the earth's flesh” (infernal_vigil/paradocs_engine#w7974) · contains “snapped bone jutting from the earth's flesh” (appearance, shape_size); “loomed like a snapped bone” (shape_size); “snapped bone” (appearance)
+- L12 “circular depressions” (infernal_vigil/paradocs_engine#w8194) · within “brief, circular depressions”
+- L12 “elongated to impossible proportions” (infernal_vigil/paradocs_engine#w3237)
+- L16 “needle-thin line” (infernal_vigil/paradocs_engine#w3481)
+- L26 “edges fraying like torn vellum against the cliff face” (infernal_vigil/paradocs_engine#w203occ3) · contains “edges fraying like torn vellum” (appearance, shape_size); “against the cliff face” (spatial, surroundings)
+- L32 “descending in viscous drips” (infernal_vigil/paradocs_engine#w2966) · within “ceiling descending in viscous drips”
+- L32 “defied geometry” (infernal_vigil/paradocs_engine#w5763)
+- L68 “forty-foot tidecaller” (infernal_vigil/paradocs_engine#w467)
+- L148 “each loop a noose waiting for weight” (infernal_vigil/paradocs_engine#w198occ6)
+- L167 “the shape of something that had never been solid” (infernal_vigil/paradocs_engine#w20occ171)
+- L167 “invisible, specific” (infernal_vigil/paradocs_engine#w2263occ4)
+- L183 “Its hands hung open at its sides” (infernal_vigil/paradocs_engine#w1403occ3)
+- L233 “warping” (infernal_vigil/paradocs_engine#w10945)
+- L307 “pressed flat against the chamber wall” (infernal_vigil/paradocs_engine#w952occ2) · contains “chamber wall” (appearance)
+- L345 “dropping to a sliver” (infernal_vigil/paradocs_engine#w5703occ2) · within “dropping to a sliver of outside world far below”
+- L413 “stretched long” (infernal_vigil/paradocs_engine#w1020occ4)
+- L501 “six feet” (infernal_vigil/paradocs_engine#w44)
+- L609 “massive” (infernal_vigil/paradocs_engine#w420) · within “massive, lightless, grown over with the particular vegetation that only thrives in places long abandoned by everything else”
+- L609 “curved” (infernal_vigil/paradocs_engine#w990)
+- L619 “smaller than the name suggested” (infernal_vigil/paradocs_engine#w1430occ2)
+- L631 “edges were still sharp” (infernal_vigil/paradocs_engine#w203occ12)
+
+## Stated spatial phrases
+
+- L6 “Beneath the waves” (infernal_vigil/paradocs_engine#w8711) · contains “waves” (water)
+- L8 “stacked” (infernal_vigil/paradocs_engine#w2487) · within “cairns of stacked obsidian shards”
+- L10 “beyond those ridges” (infernal_vigil/paradocs_engine#w378)
+- L10 “Above them” (infernal_vigil/paradocs_engine#w8001)
+- L16 “crossing point” (infernal_vigil/paradocs_engine#w9033) · within “The crossing point”
+- L24 “within those depths” (infernal_vigil/paradocs_engine#w258)
+- L24 “mountain's shadow now stretched toward them” (infernal_vigil/paradocs_engine#w717occ2) · contains “mountain's shadow” (spatial, surroundings)
+- L26 “against the cliff face” (infernal_vigil/paradocs_engine#w197occ4) · within “edges fraying like torn vellum against the cliff face”
+- L58 “toward the deeper tunnels” (infernal_vigil/paradocs_engine#w174occ2)
+- L68 “at its center” (infernal_vigil/paradocs_engine#w220occ11)
+- L86 “apart from the others” (infernal_vigil/paradocs_engine#w1022)
+- L179 “Every spiral Geralt passed through” (infernal_vigil/paradocs_engine#w1797)
+- L183 “Below him — far below” (infernal_vigil/paradocs_engine#w2843) · within “Below him — far below, on the obsidian floor of the actual chamber”
+- L225 “between realities” (infernal_vigil/paradocs_engine#w22occ7)
+- L257 “depths of the void” (infernal_vigil/paradocs_engine#w1088occ3) · contains “void” (terrain)
+- L265 “above him” (infernal_vigil/paradocs_engine#w1213occ4)
+- L265 “solid floor of the world” (infernal_vigil/paradocs_engine#w4777occ3) · contains “solid floor” (terrain)
+- L279 “in the void” (infernal_vigil/paradocs_engine#w19occ77)
+- L311 “at the pit's edge” (infernal_vigil/paradocs_engine#w220occ25)
+- L345 “beyond the mountain's roots” (infernal_vigil/paradocs_engine#w378occ7) · within “The cracked plain beyond the mountain's roots”
+- L345 “dropping to a sliver of outside world far below” (infernal_vigil/paradocs_engine#w5703occ2) · contains “dropping to a sliver” (shape_size); “far below” (spatial)
+- L413 “Behind him” (infernal_vigil/paradocs_engine#w1578occ4)
+- L413 “Beside him” (infernal_vigil/paradocs_engine#w5049occ3)
+- L429 “mountain's shadow stopped reaching” (infernal_vigil/paradocs_engine#w717occ13)
+- L475 “where the coastal scrub gave out” (infernal_vigil/paradocs_engine#w29occ19)
+- L483 “Older than the Spires” (infernal_vigil/paradocs_engine#w9030occ2)
+- L585 “worse than the first” (infernal_vigil/paradocs_engine#w5058occ3)
+- L585 “on the other side of Oreck's territory” (infernal_vigil/paradocs_engine#w605occ26)
+- L587 “Some trunks leaned toward a wind that had blown from the east” (infernal_vigil/paradocs_engine#w1209occ2)
+- L587 “Others leaned away from it” (infernal_vigil/paradocs_engine#w1214)
+- L587 “the trees' final positions contradicting each other” (infernal_vigil/paradocs_engine#w20occ465)
+- L587 “Where the earlier forest had been frozen in a single moment” (infernal_vigil/paradocs_engine#w2273occ4)
+- L587 “A few had been reaching upward” (infernal_vigil/paradocs_engine#w233occ14)
+- L587 “this one had been frozen in several” (infernal_vigil/paradocs_engine#w530occ8)
+- L609 “along a ridge” (infernal_vigil/paradocs_engine#w430occ3) · within “bare black rock that ran along a ridge”
+- L609 “in the middle distance” (infernal_vigil/paradocs_engine#w19occ131) · contains “middle distance” (surroundings)
+- L631 “at the north edge” (infernal_vigil/paradocs_engine#w220occ58)
+- L651 “at the settlement's edge” (infernal_vigil/paradocs_engine#w220occ60)
+- L667 “in there” (infernal_vigil/paradocs_engine#w19occ139)
+- L717 “outside Falconridge's north edge” (infernal_vigil/paradocs_engine#w3299occ2) · contains “north edge” (spatial)
+- L719 “center of the clearing” (infernal_vigil/paradocs_engine#w2070occ4)
+- L739 “inside a mountain” (infernal_vigil/paradocs_engine#w2660occ5) · within “a cave inside a mountain inside a range”
+- L739 “inside a range” (infernal_vigil/paradocs_engine#w2660occ6) · within “a cave inside a mountain inside a range”
+- L739 “Behind him” (infernal_vigil/paradocs_engine#w1578occ6)
+- L739 “north” (infernal_vigil/paradocs_engine#w6226occ4)

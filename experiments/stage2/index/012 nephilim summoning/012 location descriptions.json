@@ -1,0 +1,3403 @@
+{
+ "chapter": "the_reckoning/nephilim_summoning",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": null,
+   "surface": "Ruins of Central Valley",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9
+   ],
+   "context_lines": [
+    8,
+    9,
+    10
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 399,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w2636occ3",
+   "surface": "central valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    128
+   ],
+   "context_lines": [
+    126,
+    128,
+    130
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 128,
+     "aspect": "shape_size",
+     "words": "encompassed the entire central valley",
+     "occ": [
+      "w5129occ2",
+      "w20occ109",
+      "w381occ2",
+      "w2636occ3",
+      "w2643occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w5129occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 128,
+     "aspect": "new place",
+     "words": "the entire central valley",
+     "occ": [
+      "w20occ109",
+      "w381occ2",
+      "w2636occ3",
+      "w2643occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ109"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 483,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w20occ11",
+   "surface": "the Garden",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    19
+   ],
+   "context_lines": [
+    17,
+    19,
+    21
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 17,
+     "aspect": "terrain",
+     "words": "scarred by millennia of occupation",
+     "occ": [
+      "w4618",
+      "w618",
+      "w491",
+      "w38occ3",
+      "w3203"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w4618"
+    },
+    {
+     "line": 17,
+     "aspect": "light_atmosphere",
+     "words": "faint resonance of the cooperation that had built paradise",
+     "occ": [
+      "w1839",
+      "w496",
+      "w38occ4",
+      "w20occ8",
+      "w931",
+      "w60",
+      "w98occ2",
+      "w772",
+      "w2950"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1839"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 17,
+     "aspect": "new place",
+     "words": "the Garden's central valley",
+     "occ": [
+      "w20occ7",
+      "w1677occ2",
+      "p117occ4",
+      "w2636occ2",
+      "w2643occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ7"
+    },
+    {
+     "line": 19,
+     "aspect": "new place",
+     "words": "the Garden itself",
+     "occ": [
+      "w20occ11",
+      "w1677occ3",
+      "w271"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ11"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 570,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w1677occ5",
+   "surface": "Garden",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    53
+   ],
+   "context_lines": [
+    51,
+    53,
+    55
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 540,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w103occ5",
+   "surface": "planetary consciousness",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    61,
+    90
+   ],
+   "context_lines": [
+    59,
+    61,
+    63,
+    88,
+    90,
+    92
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 90,
+     "aspect": "light_atmosphere",
+     "words": "dawn",
+     "occ": [
+      "w1674"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1674"
+    },
+    {
+     "line": 90,
+     "aspect": "light_atmosphere",
+     "words": "day",
+     "occ": [
+      "w792"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w792"
+    },
+    {
+     "line": 90,
+     "aspect": "terrain",
+     "words": "geological memory",
+     "occ": [
+      "w475occ5",
+      "w768occ5"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w475occ5"
+    },
+    {
+     "line": 90,
+     "aspect": "water",
+     "words": "Tiamat's shattered remnants",
+     "occ": [
+      "w308",
+      "p117occ13",
+      "w307",
+      "w5132"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w308"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 61,
+     "aspect": "light_atmosphere",
+     "words": "dawn"
+    },
+    {
+     "line": 61,
+     "aspect": "light_atmosphere",
+     "words": "day"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w20occ6",
+   "surface": "the ruins of what had once been the Garden's central valley",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    17
+   ],
+   "context_lines": [
+    15,
+    17,
+    19
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 17,
+     "aspect": "appearance",
+     "words": "scarred",
+     "occ": [
+      "w4618"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w4618"
+    },
+    {
+     "line": 17,
+     "aspect": "light_atmosphere",
+     "words": "faint resonance",
+     "occ": [
+      "w1839",
+      "w496"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1839"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 19,
+     "aspect": "new place",
+     "words": "the Forest"
+    },
+    {
+     "line": 19,
+     "aspect": "new place",
+     "words": "the Mountain"
+    },
+    {
+     "line": 19,
+     "aspect": "new place",
+     "words": "the Highland"
+    },
+    {
+     "line": 19,
+     "aspect": "new place",
+     "words": "the Subterranean"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 17,
+     "aspect": "new place",
+     "words": "the Garden",
+     "occ": [
+      "w20occ7",
+      "w1677occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ7"
+    },
+    {
+     "line": 17,
+     "aspect": "new place",
+     "words": "paradise",
+     "occ": [
+      "w2950"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2950"
+    },
+    {
+     "line": 19,
+     "aspect": "new place",
+     "words": "the First Coming",
+     "occ": [
+      "w20occ10",
+      "w1678",
+      "w2887"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ10"
+    },
+    {
+     "line": 19,
+     "aspect": "new place",
+     "words": "the Garden",
+     "occ": [
+      "w20occ11",
+      "w1677occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ11"
+    },
+    {
+     "line": 19,
+     "aspect": "new place",
+     "words": "the desert",
+     "occ": [
+      "w20occ14",
+      "w1508"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ14"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 596,
+    "generated_tokens": 102,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w1508occ3",
+   "surface": "desert",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    120
+   ],
+   "context_lines": [
+    118,
+    120,
+    122
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 120,
+     "aspect": "appearance",
+     "words": "Heat sufficient to melt stone",
+     "occ": [
+      "w5150",
+      "w2640occ2",
+      "w71occ28",
+      "w5151",
+      "w340occ7"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w5150"
+    },
+    {
+     "line": 120,
+     "aspect": "terrain",
+     "words": "desert",
+     "occ": [
+      "w1508occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1508occ3"
+    },
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "temperatures that liquefied their stone-flesh",
+     "occ": [
+      "w2833",
+      "w60occ41",
+      "w5152",
+      "w48occ9",
+      "w340occ8",
+      "p189occ25",
+      "w790occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2833"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w2444occ4",
+   "surface": "Forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    86
+   ],
+   "context_lines": [
+    84,
+    86,
+    88
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Torrhen"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "the Aeon Keepers"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "the Nephilim"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Pazuzu"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "the Igigi"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Giant",
+     "occ": [
+      "w1399occ7"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1399occ7"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "ocean",
+     "occ": [
+      "w1255occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1255occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Mountain",
+     "occ": [
+      "w2439occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2439occ3"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Desert",
+     "occ": [
+      "w2441"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2441"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Subterranean",
+     "occ": [
+      "w4155occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w4155occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "deep-earth minerals",
+     "occ": [
+      "w494occ3",
+      "p189occ22",
+      "w1717",
+      "w472"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w494occ3"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "living root systems",
+     "occ": [
+      "w470",
+      "w2648",
+      "w2649occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w470"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 114,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w2439occ3",
+   "surface": "Mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    86,
+    124
+   ],
+   "context_lines": [
+    84,
+    86,
+    88,
+    122,
+    124,
+    126
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Torrhen"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "the Aeon Keepers"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "the Nephilim"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Pazuzu"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "the Igigi"
+    },
+    {
+     "line": 124,
+     "aspect": "new place",
+     "words": "the planetary mass"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Giant",
+     "occ": [
+      "w1399occ7"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1399occ7"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Tidecallers",
+     "occ": [
+      "w2692occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2692occ3"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "ocean",
+     "occ": [
+      "w1255occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1255occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Desert",
+     "occ": [
+      "w2441"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2441"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Forest",
+     "occ": [
+      "w2444occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2444occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Subterranean",
+     "occ": [
+      "w4155occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w4155occ4"
+    },
+    {
+     "line": 124,
+     "aspect": "new place",
+     "words": "Highland",
+     "occ": [
+      "w4023occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w4023occ3"
+    },
+    {
+     "line": 124,
+     "aspect": "new place",
+     "words": "Mountain Giants",
+     "occ": [
+      "w2439occ4",
+      "w1378occ8"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2439occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 665,
+    "generated_tokens": 134,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w4023occ2",
+   "surface": "Highland",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    27,
+    124
+   ],
+   "context_lines": [
+    25,
+    27,
+    29,
+    122,
+    124,
+    126
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 27,
+     "aspect": "new place",
+     "words": "The Forest Giants",
+     "occ": [
+      "w10occ8",
+      "w2444occ2",
+      "w1378occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ8"
+    },
+    {
+     "line": 27,
+     "aspect": "new place",
+     "words": "The Highland tribes",
+     "occ": [
+      "w10occ9",
+      "w4023occ2",
+      "w4393occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ9"
+    },
+    {
+     "line": 27,
+     "aspect": "new place",
+     "words": "three settlements",
+     "occ": [
+      "w696occ3",
+      "w4662"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w696occ3"
+    },
+    {
+     "line": 27,
+     "aspect": "new place",
+     "words": "the Subterranean populations",
+     "occ": [
+      "w20occ19",
+      "w4155occ2",
+      "w3066occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ19"
+    },
+    {
+     "line": 27,
+     "aspect": "new place",
+     "words": "Anunnaki probes",
+     "occ": [
+      "w2976occ3",
+      "w5065"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2976occ3"
+    },
+    {
+     "line": 27,
+     "aspect": "new place",
+     "words": "their hidden strongholds",
+     "occ": [
+      "w48occ2",
+      "w2715",
+      "w5066"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w48occ2"
+    },
+    {
+     "line": 29,
+     "aspect": "new place",
+     "words": "the Brajor",
+     "occ": [
+      "w20occ21",
+      "w4467"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ21"
+    },
+    {
+     "line": 29,
+     "aspect": "new place",
+     "words": "aquatic allies",
+     "occ": [
+      "w515",
+      "w4073"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w515"
+    },
+    {
+     "line": 29,
+     "aspect": "new place",
+     "words": "additional enemies",
+     "occ": [
+      "w3663",
+      "w3804"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w3663"
+    },
+    {
+     "line": 124,
+     "aspect": "new place",
+     "words": "The Highland",
+     "occ": [
+      "w10occ39",
+      "w4023occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ39"
+    },
+    {
+     "line": 124,
+     "aspect": "new place",
+     "words": "Mountain Giants",
+     "occ": [
+      "w2439occ4",
+      "w1378occ8"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2439occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 657,
+    "generated_tokens": 112,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w4155occ2",
+   "surface": "Subterranean",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    27,
+    126
+   ],
+   "context_lines": [
+    25,
+    27,
+    29,
+    124,
+    126,
+    128
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 27,
+     "aspect": "new place",
+     "words": "The Forest Giants",
+     "occ": [
+      "w10occ8",
+      "w2444occ2",
+      "w1378occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ8"
+    },
+    {
+     "line": 27,
+     "aspect": "new place",
+     "words": "The Highland tribes",
+     "occ": [
+      "w10occ9",
+      "w4023occ2",
+      "w4393occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ9"
+    },
+    {
+     "line": 27,
+     "aspect": "new place",
+     "words": "three settlements",
+     "occ": [
+      "w696occ3",
+      "w4662"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w696occ3"
+    },
+    {
+     "line": 27,
+     "aspect": "new place",
+     "words": "Anunnaki probes",
+     "occ": [
+      "w2976occ3",
+      "w5065"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2976occ3"
+    },
+    {
+     "line": 27,
+     "aspect": "new place",
+     "words": "their hidden strongholds",
+     "occ": [
+      "w48occ2",
+      "w2715",
+      "w5066"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w48occ2"
+    },
+    {
+     "line": 29,
+     "aspect": "new place",
+     "words": "the Tidecallers",
+     "occ": [
+      "w20occ20",
+      "w2692occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ20"
+    },
+    {
+     "line": 29,
+     "aspect": "new place",
+     "words": "the Brajor",
+     "occ": [
+      "w20occ21",
+      "w4467"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ21"
+    },
+    {
+     "line": 29,
+     "aspect": "new place",
+     "words": "aquatic allies",
+     "occ": [
+      "w515",
+      "w4073"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w515"
+    },
+    {
+     "line": 29,
+     "aspect": "new place",
+     "words": "additional enemies",
+     "occ": [
+      "w3663",
+      "w3804"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w3663"
+    },
+    {
+     "line": 29,
+     "aspect": "new place",
+     "words": "the other tribes",
+     "occ": [
+      "w20occ22",
+      "w199",
+      "w4393occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ22"
+    },
+    {
+     "line": 124,
+     "aspect": "new place",
+     "words": "The Highland",
+     "occ": [
+      "w10occ39",
+      "w4023occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ39"
+    },
+    {
+     "line": 124,
+     "aspect": "new place",
+     "words": "Mountain Giants",
+     "occ": [
+      "w2439occ4",
+      "w1378occ8"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2439occ4"
+    },
+    {
+     "line": 126,
+     "aspect": "new place",
+     "words": "The Subterranean populations",
+     "occ": [
+      "w10occ40",
+      "w4155occ5",
+      "w3066occ5"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ40"
+    },
+    {
+     "line": 126,
+     "aspect": "new place",
+     "words": "the planetary mass",
+     "occ": [
+      "w20occ107",
+      "w103occ11",
+      "w2496"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ107"
+    },
+    {
+     "line": 126,
+     "aspect": "new place",
+     "words": "the deep-earth forces",
+     "occ": [
+      "w20occ108",
+      "w494occ4",
+      "p189occ27",
+      "w1717occ2",
+      "w476occ5"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ108"
+    },
+    {
+     "line": 128,
+     "aspect": "new place",
+     "words": "the entire central valley",
+     "occ": [
+      "w20occ109",
+      "w381occ2",
+      "w2636occ3",
+      "w2643occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ109"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.7,
+    "truncated": false,
+    "prompt_tokens": 668,
+    "generated_tokens": 169,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w10occ5",
+   "surface": "The desert",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    25
+   ],
+   "context_lines": [
+    23,
+    25,
+    27
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "The Ash Giant population"
+    },
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "The Gruulith"
+    },
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "The Forest Giants"
+    },
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "The Highland tribes"
+    },
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "The Subterranean populations"
+    },
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "Anunnaki probes"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "The Dregans",
+     "occ": [
+      "w10occ6",
+      "w4466"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ6"
+    },
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "stone-flesh",
+     "occ": [
+      "w340occ2",
+      "p189occ7",
+      "w790occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w340occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 557,
+    "generated_tokens": 86,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w10occ8",
+   "surface": "The Forest",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    27
+   ],
+   "context_lines": [
+    25,
+    27,
+    29
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 537,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w1255occ4",
+   "surface": "ocean",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    86
+   ],
+   "context_lines": [
+    84,
+    86,
+    88
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w530occ3",
+   "surface": "this valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    45
+   ],
+   "context_lines": [
+    43,
+    45,
+    47
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 45,
+     "aspect": "light_atmosphere",
+     "words": "encoded in this valley's consciousness",
+     "occ": [
+      "w1592",
+      "w19occ3",
+      "w530occ3",
+      "w2643occ3",
+      "p117occ9",
+      "w30occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1592"
+    },
+    {
+     "line": 45,
+     "aspect": "material",
+     "words": "stone beneath our feet",
+     "occ": [
+      "w340occ3",
+      "w341",
+      "w315occ4",
+      "w342"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w340occ3"
+    },
+    {
+     "line": 45,
+     "aspect": "water",
+     "words": "water that flows through ancient channels",
+     "occ": [
+      "w571",
+      "w60occ13",
+      "w358",
+      "w35occ3",
+      "w821occ3",
+      "w138"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w571"
+    },
+    {
+     "line": 45,
+     "aspect": "spatial",
+     "words": "in this valley",
+     "occ": [
+      "w19occ3",
+      "w530occ3",
+      "w2643occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w19occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 45,
+     "aspect": "new place",
+     "words": "The Garden",
+     "occ": [
+      "w10occ15",
+      "w1677occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ15"
+    },
+    {
+     "line": 45,
+     "aspect": "new place",
+     "words": "the Queen's mathematics",
+     "occ": [
+      "w20occ36",
+      "w2978occ2",
+      "p117occ7",
+      "w2474"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ36"
+    },
+    {
+     "line": 45,
+     "aspect": "new place",
+     "words": "The Nephoretti",
+     "occ": [
+      "w10occ16",
+      "w688"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ16"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 552,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w688occ4",
+   "surface": "Nephoretti",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    110
+   ],
+   "context_lines": [
+    108,
+    110,
+    112
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 110,
+     "aspect": "new place",
+     "words": "the Ethereal Realm"
+    },
+    {
+     "line": 110,
+     "aspect": "new place",
+     "words": "the Akashic Records"
+    },
+    {
+     "line": 110,
+     "aspect": "new place",
+     "words": "the golden ones"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 110,
+     "aspect": "new place",
+     "words": "the Nephilim",
+     "occ": [
+      "w20occ99",
+      "w3771occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ99"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 517,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w11",
+   "surface": "Ethereal Realm",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    49
+   ],
+   "context_lines": [
+    47,
+    49,
+    51
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 49,
+     "aspect": "new place",
+     "words": "the Nephoretti",
+     "occ": [
+      "w20occ47",
+      "w688occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ47"
+    },
+    {
+     "line": 49,
+     "aspect": "new place",
+     "words": "Anunnaki",
+     "occ": [
+      "w2976occ5"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2976occ5"
+    },
+    {
+     "line": 51,
+     "aspect": "new place",
+     "words": "the Veil",
+     "occ": [
+      "w20occ50",
+      "w187"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ50"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 535,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w187",
+   "surface": "Veil",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    51
+   ],
+   "context_lines": [
+    49,
+    51,
+    53
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 51,
+     "aspect": "new place",
+     "words": "the Ethereal Realm"
+    },
+    {
+     "line": 51,
+     "aspect": "new place",
+     "words": "the Aeon Keepers"
+    },
+    {
+     "line": 51,
+     "aspect": "new place",
+     "words": "the Nephoretti"
+    },
+    {
+     "line": 51,
+     "aspect": "new place",
+     "words": "Anunnaki"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 53,
+     "aspect": "new place",
+     "words": "the Garden era",
+     "occ": [
+      "w20occ52",
+      "w1677occ5",
+      "w2885"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ52"
+    },
+    {
+     "line": 53,
+     "aspect": "new place",
+     "words": "Torrhen",
+     "occ": [
+      "w5046occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w5046occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 64,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w103occ3",
+   "surface": "planetary matrix",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    53
+   ],
+   "context_lines": [
+    51,
+    53,
+    55
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 53,
+     "aspect": "new place",
+     "words": "the Garden",
+     "occ": [
+      "w20occ52",
+      "w1677occ5"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ52"
+    },
+    {
+     "line": 53,
+     "aspect": "new place",
+     "words": "The Nephoretti",
+     "occ": [
+      "w10occ20",
+      "w688occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w10occ20"
+    },
+    {
+     "line": 53,
+     "aspect": "new place",
+     "words": "Torrhen",
+     "occ": [
+      "w5046occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w5046occ2"
+    },
+    {
+     "line": 53,
+     "aspect": "new place",
+     "words": "the Keepers",
+     "occ": [
+      "w20occ55",
+      "w46occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ55"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w3448",
+   "surface": "Needle structures",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    57
+   ],
+   "context_lines": [
+    55,
+    57,
+    59
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 57,
+     "aspect": "new place",
+     "words": "Needle structures",
+     "occ": [
+      "w3448",
+      "w779occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w3448"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w192",
+   "surface": "physical realm",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    57,
+    104
+   ],
+   "context_lines": [
+    55,
+    57,
+    59,
+    102,
+    104,
+    106
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 104,
+     "aspect": "spatial",
+     "words": "Veil between physical realm and Ethereal",
+     "occ": [
+      "w187occ3",
+      "w22occ2",
+      "w192occ4",
+      "w5106occ2",
+      "w24occ18",
+      "w11occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w187occ3"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 57,
+     "aspect": "new place",
+     "words": "Aeon Keepers"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 57,
+     "aspect": "new place",
+     "words": "Anunnaki conquest",
+     "occ": [
+      "w2976occ6",
+      "w3270occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2976occ6"
+    },
+    {
+     "line": 57,
+     "aspect": "new place",
+     "words": "Nephilim protocols",
+     "occ": [
+      "w3771",
+      "w3057"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w3771"
+    },
+    {
+     "line": 57,
+     "aspect": "new place",
+     "words": "Guardians",
+     "occ": [
+      "w5104"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w5104"
+    },
+    {
+     "line": 57,
+     "aspect": "new place",
+     "words": "physical realm",
+     "occ": [
+      "w192",
+      "w5106"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w192"
+    },
+    {
+     "line": 104,
+     "aspect": "new place",
+     "words": "Ethereal",
+     "occ": [
+      "w11occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w11occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 646,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w510",
+   "surface": "world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    59
+   ],
+   "context_lines": [
+    57,
+    59,
+    61
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 59,
+     "aspect": "new place",
+     "words": "the world",
+     "occ": [
+      "w20occ62",
+      "w510"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ62"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 564,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Central Valley Ruins",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    78
+   ],
+   "context_lines": [
+    77,
+    78,
+    79
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 406,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Planetary Consciousness Network",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    78
+   ],
+   "context_lines": [
+    77,
+    78,
+    79
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 407,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w2441",
+   "surface": "Desert",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    86
+   ],
+   "context_lines": [
+    84,
+    86,
+    88
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Torrhen"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "the Aeon Keepers"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "the Nephilim"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Giant",
+     "occ": [
+      "w1399occ7"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1399occ7"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "tribes",
+     "occ": [
+      "w4393occ7"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w4393occ7"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Tidecallers",
+     "occ": [
+      "w2692occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2692occ3"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "ocean",
+     "occ": [
+      "w1255occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1255occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Mountain Giants",
+     "occ": [
+      "w2439occ3",
+      "w1378occ5"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2439occ3"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "high-altitude",
+     "occ": [
+      "w2758occ2",
+      "p189occ20",
+      "w4444"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2758occ2"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Desert",
+     "occ": [
+      "w2441"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2441"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Forest Giants",
+     "occ": [
+      "w2444occ4",
+      "w1378occ6"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2444occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "living root systems",
+     "occ": [
+      "w470",
+      "w2648",
+      "w2649occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w470"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Subterranean tribes",
+     "occ": [
+      "w4155occ4",
+      "w4393occ8"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w4155occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "deep-earth minerals",
+     "occ": [
+      "w494occ3",
+      "p189occ22",
+      "w1717",
+      "w472"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w494occ3"
+    },
+    {
+     "line": 88,
+     "aspect": "new place",
+     "words": "Pazuzu",
+     "occ": [
+      "w3236occ6"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w3236occ6"
+    },
+    {
+     "line": 88,
+     "aspect": "new place",
+     "words": "the Igigi",
+     "occ": [
+      "w20occ80",
+      "w3093occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ80"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 153,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w494occ3",
+   "surface": "deep-earth",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    86
+   ],
+   "context_lines": [
+    84,
+    86,
+    88
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Torrhen"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "the Aeon Keepers"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "the Nephilim"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Giant",
+     "occ": [
+      "w1399occ7"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1399occ7"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "tribes",
+     "occ": [
+      "w4393occ7"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w4393occ7"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Tidecallers",
+     "occ": [
+      "w2692occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2692occ3"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "ocean",
+     "occ": [
+      "w1255occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1255occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Mountain Giants",
+     "occ": [
+      "w2439occ3",
+      "w1378occ5"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2439occ3"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Desert",
+     "occ": [
+      "w2441"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2441"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Forest Giants",
+     "occ": [
+      "w2444occ4",
+      "w1378occ6"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w2444occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "living root systems",
+     "occ": [
+      "w470",
+      "w2648",
+      "w2649occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w470"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "Subterranean tribes",
+     "occ": [
+      "w4155occ4",
+      "w4393occ8"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w4155occ4"
+    },
+    {
+     "line": 86,
+     "aspect": "new place",
+     "words": "deep-earth minerals",
+     "occ": [
+      "w494occ3",
+      "p189occ22",
+      "w1717",
+      "w472"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w494occ3"
+    },
+    {
+     "line": 88,
+     "aspect": "new place",
+     "words": "Pazuzu",
+     "occ": [
+      "w3236occ6"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w3236occ6"
+    },
+    {
+     "line": 88,
+     "aspect": "new place",
+     "words": "the Igigi",
+     "occ": [
+      "w20occ80",
+      "w3093occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ80"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 143,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w4716",
+   "surface": "storm",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    94
+   ],
+   "context_lines": [
+    92,
+    94,
+    96
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 94,
+     "aspect": "new place",
+     "words": "the Deep Tongue",
+     "occ": [
+      "w20occ88",
+      "w4156occ2",
+      "w2047"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ88"
+    },
+    {
+     "line": 94,
+     "aspect": "new place",
+     "words": "quantum structures",
+     "occ": [
+      "w150",
+      "w779occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w150"
+    },
+    {
+     "line": 94,
+     "aspect": "new place",
+     "words": "geological epochs",
+     "occ": [
+      "w475occ6",
+      "w4426"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w475occ6"
+    },
+    {
+     "line": 94,
+     "aspect": "new place",
+     "words": "the Giant",
+     "occ": [
+      "w20occ86",
+      "w1399occ9"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ86"
+    },
+    {
+     "line": 94,
+     "aspect": "new place",
+     "words": "water's memory",
+     "occ": [
+      "w571occ2",
+      "p117occ14",
+      "w768occ7"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w571occ2"
+    },
+    {
+     "line": 94,
+     "aspect": "new place",
+     "words": "stone's patience",
+     "occ": [
+      "w340occ5",
+      "p117occ15",
+      "w474occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w340occ5"
+    },
+    {
+     "line": 94,
+     "aspect": "new place",
+     "words": "storm's wisdom",
+     "occ": [
+      "w4716",
+      "p117occ16",
+      "w3432"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w4716"
+    },
+    {
+     "line": 96,
+     "aspect": "new place",
+     "words": "the darkness",
+     "occ": [
+      "w20occ90",
+      "w1694occ2"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ90"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 495,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w150",
+   "surface": "quantum structures",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    94
+   ],
+   "context_lines": [
+    92,
+    94,
+    96
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 94,
+     "aspect": "structure",
+     "words": "quantum structures",
+     "occ": [
+      "w150",
+      "w779occ3"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w150"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 94,
+     "aspect": "new place",
+     "words": "the Deep Tongue",
+     "occ": [
+      "w20occ88",
+      "w4156occ2",
+      "w2047"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ88"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 496,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w2710",
+   "surface": "territory",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    112
+   ],
+   "context_lines": [
+    110,
+    112,
+    114
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 112,
+     "aspect": "new place",
+     "words": "the golden ones",
+     "occ": [
+      "w20occ101",
+      "w3008occ4",
+      "w1377occ5"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w20occ101"
+    },
+    {
+     "line": 112,
+     "aspect": "new place",
+     "words": "creatures designed to destroy us",
+     "occ": [
+      "w1436occ3",
+      "w754",
+      "w71occ25",
+      "w2835occ3",
+      "w361occ8"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1436occ3"
+    },
+    {
+     "line": 112,
+     "aspect": "new place",
+     "words": "every territory",
+     "occ": [
+      "w1116occ4",
+      "w2710"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1116occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w1413",
+   "surface": "forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    122
+   ],
+   "context_lines": [
+    120,
+    122,
+    124
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 122,
+     "aspect": "new place",
+     "words": "forest tribes",
+     "occ": [
+      "w1413",
+      "w4393occ9"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w1413"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w4089occ2",
+   "surface": "ritual space",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    128
+   ],
+   "context_lines": [
+    126,
+    128,
+    130
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 128,
+     "aspect": "shape_size",
+     "words": "encompassed the entire central valley",
+     "occ": [
+      "w5129occ2",
+      "w20occ109",
+      "w381occ2",
+      "w2636occ3",
+      "w2643occ4"
+     ],
+     "ref": "the_reckoning/nephilim_summoning#w5129occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 128,
+     "aspect": "new place",
+     "words": "the central valley"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 483,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w340occ5",
+   "surface": "stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w20occ38",
+   "surface": "the stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w20occ39",
+   "surface": "the water",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w571occ2",
+   "surface": "water",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w58",
+   "surface": "cosmic law",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_reckoning/nephilim_summoning#w1245",
+   "surface": "air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "the entire central valley",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2636occ3",
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ109",
+    "the_reckoning/nephilim_summoning#w20occ109"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Garden's central valley",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w20occ11"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ7"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Garden itself",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w20occ11"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ11"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Garden",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w20occ6",
+    "the_reckoning/nephilim_summoning#w20occ6",
+    "the_reckoning/nephilim_summoning#w103occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ7",
+    "the_reckoning/nephilim_summoning#w20occ11",
+    "the_reckoning/nephilim_summoning#w20occ52"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "paradise",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w20occ6"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w2950"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the First Coming",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w20occ6"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ10"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the desert",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w20occ6"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ14"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Giant",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2444occ4",
+    "the_reckoning/nephilim_summoning#w2439occ3",
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w1399occ7",
+    "the_reckoning/nephilim_summoning#w1399occ7",
+    "the_reckoning/nephilim_summoning#w1399occ7",
+    "the_reckoning/nephilim_summoning#w1399occ7"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "ocean",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2444occ4",
+    "the_reckoning/nephilim_summoning#w2439occ3",
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w1255occ4",
+    "the_reckoning/nephilim_summoning#w1255occ4",
+    "the_reckoning/nephilim_summoning#w1255occ4",
+    "the_reckoning/nephilim_summoning#w1255occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Mountain",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2444occ4"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w2439occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Desert",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2444occ4",
+    "the_reckoning/nephilim_summoning#w2439occ3",
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w2441"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Subterranean",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2444occ4",
+    "the_reckoning/nephilim_summoning#w2439occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w4155occ4",
+    "the_reckoning/nephilim_summoning#w4155occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "deep-earth minerals",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2444occ4",
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w494occ3",
+    "the_reckoning/nephilim_summoning#w494occ3",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "living root systems",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2444occ4",
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w470",
+    "the_reckoning/nephilim_summoning#w470",
+    "the_reckoning/nephilim_summoning#w470"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Tidecallers",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2439occ3",
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w2692occ3",
+    "the_reckoning/nephilim_summoning#w2692occ3",
+    "the_reckoning/nephilim_summoning#w2692occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Forest",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2439occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w2444occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Highland",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2439occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w4023occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Mountain Giants",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2439occ3",
+    "the_reckoning/nephilim_summoning#w4023occ2",
+    "the_reckoning/nephilim_summoning#w4155occ2",
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w2439occ4",
+    "the_reckoning/nephilim_summoning#w2439occ4",
+    "the_reckoning/nephilim_summoning#w2439occ4",
+    "the_reckoning/nephilim_summoning#w2439occ3",
+    "the_reckoning/nephilim_summoning#w2439occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Forest Giants",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4023occ2",
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w10occ8",
+    "the_reckoning/nephilim_summoning#w10occ8"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Highland tribes",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4023occ2",
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w10occ9",
+    "the_reckoning/nephilim_summoning#w10occ9"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "three settlements",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4023occ2",
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w696occ3",
+    "the_reckoning/nephilim_summoning#w696occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Subterranean populations",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4023occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ19"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Anunnaki probes",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4023occ2",
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w2976occ3",
+    "the_reckoning/nephilim_summoning#w2976occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "their hidden strongholds",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4023occ2",
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w48occ2",
+    "the_reckoning/nephilim_summoning#w48occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Brajor",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4023occ2",
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ21",
+    "the_reckoning/nephilim_summoning#w20occ21"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "aquatic allies",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4023occ2",
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w515",
+    "the_reckoning/nephilim_summoning#w515"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "additional enemies",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4023occ2",
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w3663",
+    "the_reckoning/nephilim_summoning#w3663"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Highland",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4023occ2",
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w10occ39",
+    "the_reckoning/nephilim_summoning#w10occ39"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Tidecallers",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ20"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the other tribes",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ22"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Subterranean populations",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w10occ40"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the planetary mass",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ107"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the deep-earth forces",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4155occ2"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ108"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Dregans",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w10occ5"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w10occ6"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "stone-flesh",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w10occ5"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w340occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Garden",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w530occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w10occ15"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Queen's mathematics",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w530occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ36"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Nephoretti",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w530occ3",
+    "the_reckoning/nephilim_summoning#w103occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w10occ16",
+    "the_reckoning/nephilim_summoning#w10occ20"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Nephilim",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w688occ4"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ99"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Nephoretti",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w11"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ47"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Anunnaki",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w11"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w2976occ5"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Veil",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w11"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ50"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Garden era",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w187"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ52"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Torrhen",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w187",
+    "the_reckoning/nephilim_summoning#w103occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w5046occ2",
+    "the_reckoning/nephilim_summoning#w5046occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Keepers",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w103occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ55"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Needle structures",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w3448"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w3448"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Anunnaki conquest",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w192"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w2976occ6"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Nephilim protocols",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w192"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w3771"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Guardians",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w192"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w5104"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "physical realm",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w192"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w192"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Ethereal",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w192"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w11occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the world",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w510"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ62"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "tribes",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w4393occ7",
+    "the_reckoning/nephilim_summoning#w4393occ7"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "high-altitude",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2441"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w2758occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Forest Giants",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w2444occ4",
+    "the_reckoning/nephilim_summoning#w2444occ4"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Subterranean tribes",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w4155occ4",
+    "the_reckoning/nephilim_summoning#w4155occ4"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Pazuzu",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w3236occ6",
+    "the_reckoning/nephilim_summoning#w3236occ6"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Igigi",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2441",
+    "the_reckoning/nephilim_summoning#w494occ3"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ80",
+    "the_reckoning/nephilim_summoning#w20occ80"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Deep Tongue",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4716",
+    "the_reckoning/nephilim_summoning#w150"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ88",
+    "the_reckoning/nephilim_summoning#w20occ88"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "quantum structures",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4716"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w150"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "geological epochs",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4716"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w475occ6"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Giant",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4716"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ86"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "water's memory",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4716"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w571occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "stone's patience",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4716"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w340occ5"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "storm's wisdom",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4716"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w4716"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the darkness",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w4716"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ90"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the golden ones",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2710"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w20occ101"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "creatures designed to destroy us",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2710"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w1436occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "every territory",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w2710"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w1116occ4"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "forest tribes",
+   "seen_in": [
+    "the_reckoning/nephilim_summoning#w1413"
+   ],
+   "refs": [
+    "the_reckoning/nephilim_summoning#w1413"
+   ],
+   "already_discovered": false
+  }
+ ],
+ "counts": {
+  "places": 31,
+  "skipped": 6,
+  "described": 9,
+  "no description": 15,
+  "unresolved": 7,
+  "incomplete": 0,
+  "facts": 19,
+  "unverified": 38,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 58,
+  "model_seconds": 42.5
+ },
+ "seconds_total": 42.8,
+ "chapter_number": "012",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "e78f452b9d2b"
+ },
+ "source": {
+  "path": "book_03_the_reckoning/012_nephilim_summoning.md",
+  "sha256": "04809a4149a6f80975ee31af9089f3de8b5d436cc94896fb2bb93a21b50c1d9f"
+ },
+ "discovery": {
+  "file": "012 locations.json",
+  "sha256": "e78f452b9d2b5e1cb1a3de5250343bdea0c8188eac80e0787ea39227beca1db0",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

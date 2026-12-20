@@ -1,0 +1,5655 @@
+{
+ "chapter": "inquisition_of_yourself/roots_of_change",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w1841",
+   "surface": "Day 40 of Enkialu, Year 6,999",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    4
+   ],
+   "context_lines": [
+    4,
+    5
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 411,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w19418occ2",
+   "surface": "Enkialu",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    207
+   ],
+   "context_lines": [
+    205,
+    207,
+    209
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 207,
+     "aspect": "new place",
+     "words": "Enkialu",
+     "occ": [
+      "w19418occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w19418occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 488,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#p10871",
+   "surface": "[14,000 A.R. - The Fifth Coming]",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    5
+   ],
+   "context_lines": [
+    4,
+    5,
+    7
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "appearance",
+     "words": "The Heartwood rose before them like a cathedral made of living wood",
+     "occ": [
+      "w10occ2",
+      "w19395",
+      "w422",
+      "w326",
+      "w147",
+      "w32",
+      "w27",
+      "w2733",
+      "w393",
+      "w38occ3",
+      "w470",
+      "w2127"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ2"
+    },
+    {
+     "line": 7,
+     "aspect": "shape_size",
+     "words": "its massive trunks spiraling upward",
+     "occ": [
+      "w265",
+      "w420",
+      "w16980",
+      "w1945",
+      "w1135"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w265"
+    },
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "canopy so dense it created its own twilight",
+     "occ": [
+      "w12120",
+      "w559",
+      "w3098",
+      "w281",
+      "w661",
+      "w265occ2",
+      "w928",
+      "w7891"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w12120"
+    },
+    {
+     "line": 7,
+     "aspect": "structure",
+     "words": "Ancient root systems formed natural archways",
+     "occ": [
+      "w3709",
+      "w2648",
+      "w2649",
+      "w419",
+      "w1888",
+      "w14330"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w3709"
+    },
+    {
+     "line": 7,
+     "aspect": "surroundings",
+     "words": "growth-patterns that predated human civilization by millennia",
+     "occ": [
+      "w1997",
+      "p189occ3",
+      "w97",
+      "w60",
+      "w2996",
+      "w5447",
+      "w709",
+      "w618",
+      "w491"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1997"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 5,
+     "aspect": "new place",
+     "words": "[14,000 A.R. - The Fifth Coming]",
+     "occ": [
+      "p10871",
+      "w4246",
+      "p26occ3",
+      "w4266",
+      "w233",
+      "p7",
+      "w12646",
+      "p7occ2",
+      "p189occ2",
+      "w10",
+      "w4405",
+      "w2887",
+      "p10873"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#p10871"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 472,
+    "generated_tokens": 95,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ2",
+   "surface": "The Heartwood",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    7
+   ],
+   "context_lines": [
+    5,
+    7,
+    9
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "appearance",
+     "words": "rose before them like a cathedral made of living wood",
+     "occ": [
+      "w422",
+      "w326",
+      "w147",
+      "w32",
+      "w27",
+      "w2733",
+      "w393",
+      "w38occ3",
+      "w470",
+      "w2127"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w422"
+    },
+    {
+     "line": 7,
+     "aspect": "shape_size",
+     "words": "massive trunks",
+     "occ": [
+      "w420",
+      "w16980"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w420"
+    },
+    {
+     "line": 7,
+     "aspect": "shape_size",
+     "words": "spiraling upward",
+     "occ": [
+      "w1945",
+      "w1135"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1945"
+    },
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "canopy so dense it created its own twilight",
+     "occ": [
+      "w12120",
+      "w559",
+      "w3098",
+      "w281",
+      "w661",
+      "w265occ2",
+      "w928",
+      "w7891"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w12120"
+    },
+    {
+     "line": 7,
+     "aspect": "structure",
+     "words": "Ancient root systems formed natural archways",
+     "occ": [
+      "w3709",
+      "w2648",
+      "w2649",
+      "w419",
+      "w1888",
+      "w14330"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w3709"
+    },
+    {
+     "line": 7,
+     "aspect": "surroundings",
+     "words": "growth-patterns that predated human civilization by millennia",
+     "occ": [
+      "w1997",
+      "p189occ3",
+      "w97",
+      "w60",
+      "w2996",
+      "w5447",
+      "w709",
+      "w618",
+      "w491"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1997"
+    },
+    {
+     "line": 9,
+     "aspect": "vegetation",
+     "words": "thin lines of green",
+     "occ": [
+      "w955",
+      "w1176",
+      "w38occ5",
+      "w1119"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w955"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 9,
+     "aspect": "new place",
+     "words": "the forest's edge",
+     "occ": [
+      "w20",
+      "w1413",
+      "p117",
+      "w561"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 533,
+    "generated_tokens": 95,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w27occ2",
+   "surface": "a canopy",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    7
+   ],
+   "context_lines": [
+    5,
+    7,
+    9
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "appearance",
+     "words": "The Heartwood rose before them like a cathedral made of living wood",
+     "occ": [
+      "w10occ2",
+      "w19395",
+      "w422",
+      "w326",
+      "w147",
+      "w32",
+      "w27",
+      "w2733",
+      "w393",
+      "w38occ3",
+      "w470",
+      "w2127"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ2"
+    },
+    {
+     "line": 7,
+     "aspect": "shape_size",
+     "words": "its massive trunks spiraling upward",
+     "occ": [
+      "w265",
+      "w420",
+      "w16980",
+      "w1945",
+      "w1135"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w265"
+    },
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "a canopy so dense it created its own twilight",
+     "occ": [
+      "w27occ2",
+      "w12120",
+      "w559",
+      "w3098",
+      "w281",
+      "w661",
+      "w265occ2",
+      "w928",
+      "w7891"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w27occ2"
+    },
+    {
+     "line": 7,
+     "aspect": "structure",
+     "words": "Ancient root systems formed natural archways",
+     "occ": [
+      "w3709",
+      "w2648",
+      "w2649",
+      "w419",
+      "w1888",
+      "w14330"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w3709"
+    },
+    {
+     "line": 7,
+     "aspect": "surroundings",
+     "words": "growth-patterns that predated human civilization by millennia",
+     "occ": [
+      "w1997",
+      "p189occ3",
+      "w97",
+      "w60",
+      "w2996",
+      "w5447",
+      "w709",
+      "w618",
+      "w491"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1997"
+    },
+    {
+     "line": 9,
+     "aspect": "vegetation",
+     "words": "thin lines of green",
+     "occ": [
+      "w955",
+      "w1176",
+      "w38occ5",
+      "w1119"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w955"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 9,
+     "aspect": "new place",
+     "words": "the forest's edge",
+     "occ": [
+      "w20",
+      "w1413",
+      "p117",
+      "w561"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 532,
+    "generated_tokens": 94,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w3709",
+   "surface": "Ancient root systems",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    7
+   ],
+   "context_lines": [
+    5,
+    7,
+    9
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "appearance",
+     "words": "The Heartwood rose before them like a cathedral made of living wood",
+     "occ": [
+      "w10occ2",
+      "w19395",
+      "w422",
+      "w326",
+      "w147",
+      "w32",
+      "w27",
+      "w2733",
+      "w393",
+      "w38occ3",
+      "w470",
+      "w2127"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ2"
+    },
+    {
+     "line": 7,
+     "aspect": "shape_size",
+     "words": "its massive trunks spiraling upward",
+     "occ": [
+      "w265",
+      "w420",
+      "w16980",
+      "w1945",
+      "w1135"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w265"
+    },
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "canopy so dense it created its own twilight",
+     "occ": [
+      "w12120",
+      "w559",
+      "w3098",
+      "w281",
+      "w661",
+      "w265occ2",
+      "w928",
+      "w7891"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w12120"
+    },
+    {
+     "line": 7,
+     "aspect": "structure",
+     "words": "Ancient root systems formed natural archways",
+     "occ": [
+      "w3709",
+      "w2648",
+      "w2649",
+      "w419",
+      "w1888",
+      "w14330"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w3709"
+    },
+    {
+     "line": 7,
+     "aspect": "appearance",
+     "words": "each one inscribed with growth-patterns",
+     "occ": [
+      "w198",
+      "w556",
+      "w4684",
+      "w88",
+      "w1997",
+      "p189occ3",
+      "w97"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w198"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 533,
+    "generated_tokens": 72,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w1888",
+   "surface": "natural archways",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    7
+   ],
+   "context_lines": [
+    5,
+    7,
+    9
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "appearance",
+     "words": "The Heartwood rose before them like a cathedral made of living wood",
+     "occ": [
+      "w10occ2",
+      "w19395",
+      "w422",
+      "w326",
+      "w147",
+      "w32",
+      "w27",
+      "w2733",
+      "w393",
+      "w38occ3",
+      "w470",
+      "w2127"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ2"
+    },
+    {
+     "line": 7,
+     "aspect": "shape_size",
+     "words": "its massive trunks spiraling upward",
+     "occ": [
+      "w265",
+      "w420",
+      "w16980",
+      "w1945",
+      "w1135"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w265"
+    },
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "canopy so dense it created its own twilight",
+     "occ": [
+      "w12120",
+      "w559",
+      "w3098",
+      "w281",
+      "w661",
+      "w265occ2",
+      "w928",
+      "w7891"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w12120"
+    },
+    {
+     "line": 7,
+     "aspect": "structure",
+     "words": "Ancient root systems formed natural archways",
+     "occ": [
+      "w3709",
+      "w2648",
+      "w2649",
+      "w419",
+      "w1888",
+      "w14330"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w3709"
+    },
+    {
+     "line": 7,
+     "aspect": "surroundings",
+     "words": "each one inscribed with growth-patterns that predated human civilization by millennia",
+     "occ": [
+      "w198",
+      "w556",
+      "w4684",
+      "w88",
+      "w1997",
+      "p189occ3",
+      "w97",
+      "w60",
+      "w2996",
+      "w5447",
+      "w709",
+      "w618",
+      "w491"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w198"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 533,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20",
+   "surface": "the forest's edge",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    9
+   ],
+   "context_lines": [
+    7,
+    9,
+    11
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 9,
+     "aspect": "light_atmosphere",
+     "words": "harmonics that suggested both greeting and warning",
+     "occ": [
+      "w998",
+      "w60occ2",
+      "w1562",
+      "w689",
+      "w8516",
+      "w24",
+      "w1410"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w998"
+    },
+    {
+     "line": 9,
+     "aspect": "vegetation",
+     "words": "thin lines of green",
+     "occ": [
+      "w955",
+      "w1176",
+      "w38occ5",
+      "w1119"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w955"
+    },
+    {
+     "line": 9,
+     "aspect": "surroundings",
+     "words": "the blight",
+     "occ": [
+      "w20occ3",
+      "w14101"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ3"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 9,
+     "aspect": "new place",
+     "words": "the Highland peaks"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 551,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ4",
+   "surface": "the forest",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    9,
+    33
+   ],
+   "context_lines": [
+    7,
+    9,
+    11,
+    31,
+    33,
+    35
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "appearance",
+     "words": "The Heartwood rose before them like a cathedral made of living wood",
+     "occ": [
+      "w10occ2",
+      "w19395",
+      "w422",
+      "w326",
+      "w147",
+      "w32",
+      "w27",
+      "w2733",
+      "w393",
+      "w38occ3",
+      "w470",
+      "w2127"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ2"
+    },
+    {
+     "line": 7,
+     "aspect": "shape_size",
+     "words": "its massive trunks spiraling upward",
+     "occ": [
+      "w265",
+      "w420",
+      "w16980",
+      "w1945",
+      "w1135"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w265"
+    },
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "canopy so dense it created its own twilight",
+     "occ": [
+      "w12120",
+      "w559",
+      "w3098",
+      "w281",
+      "w661",
+      "w265occ2",
+      "w928",
+      "w7891"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w12120"
+    },
+    {
+     "line": 7,
+     "aspect": "terrain",
+     "words": "Ancient root systems formed natural archways",
+     "occ": [
+      "w3709",
+      "w2648",
+      "w2649",
+      "w419",
+      "w1888",
+      "w14330"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w3709"
+    },
+    {
+     "line": 7,
+     "aspect": "vegetation",
+     "words": "growth-patterns",
+     "occ": [
+      "w1997",
+      "p189occ3",
+      "w97"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1997"
+    },
+    {
+     "line": 9,
+     "aspect": "appearance",
+     "words": "thin lines of green pushed back against the blight",
+     "occ": [
+      "w955",
+      "w1176",
+      "w38occ5",
+      "w1119",
+      "w1328",
+      "w276occ2",
+      "w197occ2",
+      "w20occ3",
+      "w14101"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w955"
+    },
+    {
+     "line": 9,
+     "aspect": "light_atmosphere",
+     "words": "not enough to heal the forest completely",
+     "occ": [
+      "w51",
+      "w370",
+      "w71",
+      "w3673",
+      "w20occ4",
+      "w1413occ2",
+      "w2454"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w51"
+    },
+    {
+     "line": 9,
+     "aspect": "surroundings",
+     "words": "Where corruption had once spread unchecked",
+     "occ": [
+      "w2273",
+      "w5265",
+      "w98occ3",
+      "w351",
+      "w440",
+      "w11514"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2273"
+    },
+    {
+     "line": 31,
+     "aspect": "spatial",
+     "words": "middle of the path",
+     "occ": [
+      "w5189",
+      "w38occ11",
+      "w20occ21",
+      "w5188occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5189"
+    },
+    {
+     "line": 33,
+     "aspect": "spatial",
+     "words": "between worlds",
+     "occ": [
+      "w22",
+      "w3155"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w22"
+    },
+    {
+     "line": 35,
+     "aspect": "appearance",
+     "words": "beings of wood and leaf and living stone",
+     "occ": [
+      "w325",
+      "w38occ12",
+      "w2127occ3",
+      "w24occ5",
+      "w9633",
+      "w24occ6",
+      "w470occ3",
+      "w340"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w325"
+    },
+    {
+     "line": 35,
+     "aspect": "shape_size",
+     "words": "centuries of growth rings",
+     "occ": [
+      "w2340",
+      "w38occ13",
+      "w1997occ4",
+      "w14380"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2340"
+    },
+    {
+     "line": 35,
+     "aspect": "light_atmosphere",
+     "words": "eyes deep pools of golden sap",
+     "occ": [
+      "w1180",
+      "w494",
+      "w232",
+      "w38occ14",
+      "w3008",
+      "w11804"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1180"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.6,
+    "truncated": false,
+    "prompt_tokens": 738,
+    "generated_tokens": 166,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ7",
+   "surface": "the Highland peaks",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    11
+   ],
+   "context_lines": [
+    9,
+    11,
+    13
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 11,
+     "aspect": "new place",
+     "words": "the Highland peaks",
+     "occ": [
+      "w20occ7",
+      "w4023",
+      "w2577"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ7"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 523,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ9",
+   "surface": "the ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    15
+   ],
+   "context_lines": [
+    13,
+    15,
+    17
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 15,
+     "aspect": "vegetation",
+     "words": "mushrooms sprouted",
+     "occ": [
+      "w19419",
+      "w13521"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w19419"
+    },
+    {
+     "line": 15,
+     "aspect": "terrain",
+     "words": "soil that had been drained of vril",
+     "occ": [
+      "w1254",
+      "w60occ3",
+      "w98occ4",
+      "w244",
+      "w7622",
+      "w38occ7",
+      "w18942"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1254"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 501,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ10",
+   "surface": "the root-network",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    17
+   ],
+   "context_lines": [
+    15,
+    17,
+    19
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 17,
+     "aspect": "light_atmosphere",
+     "words": "I can feel their attention through the root-network",
+     "occ": [
+      "w337",
+      "w641",
+      "w642",
+      "w48occ7",
+      "w454",
+      "w35",
+      "w20occ10",
+      "w2648occ2",
+      "p176",
+      "w2800"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w337"
+    },
+    {
+     "line": 17,
+     "aspect": "surroundings",
+     "words": "Cautious. Angry. But... curious about me.",
+     "occ": [
+      "w13648",
+      "p123occ7",
+      "w19420",
+      "p123occ8",
+      "w285",
+      "p123occ9",
+      "p123occ10",
+      "p123occ11",
+      "w517",
+      "w937",
+      "w2410",
+      "p123occ12"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w13648"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ11",
+   "surface": "the eastern marshlands",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    19
+   ],
+   "context_lines": [
+    17,
+    19,
+    21
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 19,
+     "aspect": "new place",
+     "words": "the eastern marshlands",
+     "occ": [
+      "w20occ11",
+      "w8015",
+      "w18960"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ11"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 495,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w27occ5",
+   "surface": "a path",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    21,
+    23,
+    25
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 23,
+     "aspect": "appearance",
+     "words": "seemed to form beneath their feet",
+     "occ": [
+      "w780",
+      "w71occ5",
+      "w25occ3",
+      "w341occ2",
+      "w48occ8",
+      "w342occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w780"
+    },
+    {
+     "line": 23,
+     "aspect": "shape_size",
+     "words": "a corridor",
+     "occ": [
+      "w27occ6",
+      "w7141"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w27occ6"
+    },
+    {
+     "line": 23,
+     "aspect": "vegetation",
+     "words": "dense undergrowth",
+     "occ": [
+      "w3098occ2",
+      "w13254"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w3098occ2"
+    },
+    {
+     "line": 23,
+     "aspect": "surroundings",
+     "words": "roots withdrawing, branches parting",
+     "occ": [
+      "w7780occ2",
+      "w18898",
+      "p26occ16",
+      "w5484",
+      "w6014"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w7780occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 471,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w27occ6",
+   "surface": "a corridor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    21,
+    23,
+    25
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 23,
+     "aspect": "appearance",
+     "words": "dense undergrowth",
+     "occ": [
+      "w3098occ2",
+      "w13254"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w3098occ2"
+    },
+    {
+     "line": 23,
+     "aspect": "shape_size",
+     "words": "corridor",
+     "occ": [
+      "w7141"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w7141"
+    },
+    {
+     "line": 23,
+     "aspect": "structure",
+     "words": "roots withdrawing, branches parting",
+     "occ": [
+      "w7780occ2",
+      "w18898",
+      "p26occ16",
+      "w5484",
+      "w6014"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w7780occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 471,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ12",
+   "surface": "the dense undergrowth",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    21,
+    23,
+    25
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 23,
+     "aspect": "terrain",
+     "words": "path that seemed to form beneath their feet",
+     "occ": [
+      "w5188",
+      "w60occ6",
+      "w780",
+      "w71occ5",
+      "w25occ3",
+      "w341occ2",
+      "w48occ8",
+      "w342occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5188"
+    },
+    {
+     "line": 23,
+     "aspect": "vegetation",
+     "words": "dense undergrowth",
+     "occ": [
+      "w3098occ2",
+      "w13254"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w3098occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ13",
+   "surface": "the Heartwood",
+   "types": [
+    "region",
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    23,
+    79,
+    235,
+    245,
+    259,
+    267
+   ],
+   "context_lines": [
+    21,
+    23,
+    25,
+    77,
+    79,
+    81,
+    233,
+    235,
+    237,
+    243,
+    245,
+    247,
+    257,
+    259,
+    261,
+    265,
+    267,
+    269
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 23,
+     "aspect": "light_atmosphere",
+     "words": "living acoustics",
+     "occ": [
+      "w470occ2",
+      "w5487"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w470occ2"
+    },
+    {
+     "line": 259,
+     "aspect": "terrain",
+     "words": "blackened earth",
+     "occ": [
+      "w6858occ3",
+      "w1717occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w6858occ3"
+    },
+    {
+     "line": 259,
+     "aspect": "vegetation",
+     "words": "tiny shoots of green",
+     "occ": [
+      "w1294",
+      "w13651",
+      "w38occ87",
+      "w1119occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1294"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 235,
+     "aspect": "new place",
+     "words": "the Heartwood Council"
+    },
+    {
+     "line": 245,
+     "aspect": "new place",
+     "words": "the outer world"
+    },
+    {
+     "line": 245,
+     "aspect": "new place",
+     "words": "the forest"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 79,
+     "aspect": "new place",
+     "words": "The Veins of Green",
+     "occ": [
+      "w10occ26",
+      "w19064",
+      "w38occ28",
+      "w2149"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ26"
+    },
+    {
+     "line": 267,
+     "aspect": "new place",
+     "words": "the sea",
+     "occ": [
+      "w20occ199",
+      "w462occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ199"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 1263,
+    "generated_tokens": 89,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w2875",
+   "surface": "sacred groves",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    29
+   ],
+   "context_lines": [
+    27,
+    29,
+    31
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 29,
+     "aspect": "new place",
+     "words": "sacred groves",
+     "occ": [
+      "w2875",
+      "w11324"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2875"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 459,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ21",
+   "surface": "the path",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    31
+   ],
+   "context_lines": [
+    29,
+    31,
+    33
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 31,
+     "aspect": "spatial",
+     "words": "middle of the path",
+     "occ": [
+      "w5189",
+      "w38occ11",
+      "w20occ21",
+      "w5188occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5189"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 497,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ25",
+   "surface": "the Forest",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    33
+   ],
+   "context_lines": [
+    31,
+    33,
+    35
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 33,
+     "aspect": "surroundings",
+     "words": "the forest",
+     "occ": [
+      "w20occ24",
+      "w1413occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ24"
+    },
+    {
+     "line": 35,
+     "aspect": "appearance",
+     "words": "massive forms",
+     "occ": [
+      "w420occ2",
+      "w456occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w420occ2"
+    },
+    {
+     "line": 35,
+     "aspect": "material",
+     "words": "wood and leaf and living stone",
+     "occ": [
+      "w2127occ3",
+      "w24occ5",
+      "w9633",
+      "w24occ6",
+      "w470occ3",
+      "w340"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2127occ3"
+    },
+    {
+     "line": 35,
+     "aspect": "shape_size",
+     "words": "centuries of growth rings",
+     "occ": [
+      "w2340",
+      "w38occ13",
+      "w1997occ4",
+      "w14380"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2340"
+    },
+    {
+     "line": 35,
+     "aspect": "water",
+     "words": "deep pools of golden sap",
+     "occ": [
+      "w494",
+      "w232",
+      "w38occ14",
+      "w3008",
+      "w11804"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w494"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ18",
+   "surface": "The forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    59
+   ],
+   "context_lines": [
+    57,
+    59,
+    61
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 59,
+     "aspect": "new place",
+     "words": "The forest",
+     "occ": [
+      "w10occ18",
+      "w1413occ6"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ18"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 525,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w5760",
+   "surface": "ordinary trees",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    35
+   ],
+   "context_lines": [
+    33,
+    35,
+    37
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 35,
+     "aspect": "appearance",
+     "words": "ordinary trees",
+     "occ": [
+      "w5760",
+      "w1714occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5760"
+    },
+    {
+     "line": 37,
+     "aspect": "appearance",
+     "words": "silver bark",
+     "occ": [
+      "w7438",
+      "w1395occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w7438"
+    },
+    {
+     "line": 37,
+     "aspect": "vegetation",
+     "words": "mushrooms",
+     "occ": [
+      "w19419occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w19419occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "The forest",
+     "occ": [
+      "w10occ9",
+      "w1413occ4"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ9"
+    },
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "The Forest Giants",
+     "occ": [
+      "w10occ10",
+      "w2444occ4",
+      "w1378occ4"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ10"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 538,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ28",
+   "surface": "the root network",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    37
+   ],
+   "context_lines": [
+    35,
+    37,
+    39
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 37,
+     "aspect": "new place",
+     "words": "the root network",
+     "occ": [
+      "w20occ28",
+      "w2648occ3",
+      "w2800occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ28"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 527,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w511",
+   "surface": "these groves",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    39
+   ],
+   "context_lines": [
+    37,
+    39,
+    41
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 37,
+     "aspect": "appearance",
+     "words": "silver bark",
+     "occ": [
+      "w7438",
+      "w1395occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w7438"
+    },
+    {
+     "line": 37,
+     "aspect": "vegetation",
+     "words": "mushrooms that formed a crown upon their head",
+     "occ": [
+      "w19419occ2",
+      "w60occ8",
+      "w419occ2",
+      "w27occ10",
+      "w8888",
+      "w2814",
+      "w48occ11",
+      "w1224"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w19419occ2"
+    },
+    {
+     "line": 37,
+     "aspect": "terrain",
+     "words": "root network",
+     "occ": [
+      "w2648occ3",
+      "w2800occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2648occ3"
+    },
+    {
+     "line": 39,
+     "aspect": "appearance",
+     "words": "ancient boughs",
+     "occ": [
+      "w821occ2",
+      "w19427"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w821occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 39,
+     "aspect": "new place",
+     "words": "The Grand Shepherd of these groves",
+     "occ": [
+      "w10occ12",
+      "w4896",
+      "w19428",
+      "w38occ15",
+      "w511",
+      "w11324occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ12"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w1707",
+   "surface": "distant trees",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    43
+   ],
+   "context_lines": [
+    41,
+    43,
+    45
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 43,
+     "aspect": "new place",
+     "words": "distant trees",
+     "occ": [
+      "w1707",
+      "w1714occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1707"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 502,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ37",
+   "surface": "the grove",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    49
+   ],
+   "context_lines": [
+    47,
+    49,
+    51
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 49,
+     "aspect": "light_atmosphere",
+     "words": "tension in the grove thickened palpably",
+     "occ": [
+      "w967",
+      "w19occ12",
+      "w20occ37",
+      "w18738",
+      "w11382",
+      "w19433"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w967"
+    },
+    {
+     "line": 49,
+     "aspect": "light_atmosphere",
+     "words": "emotionally charged atmosphere",
+     "occ": [
+      "w15861",
+      "w4496",
+      "w1244"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w15861"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 530,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ41",
+   "surface": "the trees",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    53
+   ],
+   "context_lines": [
+    51,
+    53,
+    55
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 53,
+     "aspect": "light_atmosphere",
+     "words": "harmonics that resonated with the trees themselves",
+     "occ": [
+      "w998occ4",
+      "w60occ12",
+      "w1070",
+      "w88occ9",
+      "w20occ41",
+      "w1714occ4",
+      "w705occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w998occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 512,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ43",
+   "surface": "the forest floor",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    55
+   ],
+   "context_lines": [
+    53,
+    55,
+    57
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 55,
+     "aspect": "terrain",
+     "words": "the forest floor",
+     "occ": [
+      "w20occ43",
+      "w1413occ5",
+      "w3710"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ43"
+    },
+    {
+     "line": 55,
+     "aspect": "vegetation",
+     "words": "flowers, ferns, mushrooms",
+     "occ": [
+      "w13305",
+      "p26occ40",
+      "w13144",
+      "p26occ41",
+      "w19419occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w13305"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 526,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ47",
+   "surface": "the underground networks",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    61
+   ],
+   "context_lines": [
+    59,
+    61,
+    63
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 61,
+     "aspect": "new place",
+     "words": "the forests"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 61,
+     "aspect": "new place",
+     "words": "the old root highways",
+     "occ": [
+      "w20occ46",
+      "w2286occ2",
+      "w2648occ5",
+      "w19435"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ46"
+    },
+    {
+     "line": 61,
+     "aspect": "new place",
+     "words": "the underground networks",
+     "occ": [
+      "w20occ47",
+      "w2146",
+      "w37"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ47"
+    },
+    {
+     "line": 61,
+     "aspect": "new place",
+     "words": "the Giant tribes",
+     "occ": [
+      "w20occ48",
+      "w1399occ4",
+      "w4393"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ48"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 505,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w2401",
+   "surface": "forests",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    61
+   ],
+   "context_lines": [
+    59,
+    61,
+    63
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 61,
+     "aspect": "new place",
+     "words": "the old root highways",
+     "occ": [
+      "w20occ46",
+      "w2286occ2",
+      "w2648occ5",
+      "w19435"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ46"
+    },
+    {
+     "line": 61,
+     "aspect": "new place",
+     "words": "the Giant tribes",
+     "occ": [
+      "w20occ48",
+      "w1399occ4",
+      "w4393"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ48"
+    },
+    {
+     "line": 61,
+     "aspect": "new place",
+     "words": "forests",
+     "occ": [
+      "w2401"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2401"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w19386",
+   "surface": "blighted areas",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    65
+   ],
+   "context_lines": [
+    63,
+    65,
+    67
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 65,
+     "aspect": "appearance",
+     "words": "geometric patterns of corruption",
+     "occ": [
+      "w1175",
+      "w97occ4",
+      "w38occ23",
+      "w5265occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1175"
+    },
+    {
+     "line": 65,
+     "aspect": "appearance",
+     "words": "systematic draining of life force",
+     "occ": [
+      "w4474",
+      "w11060",
+      "w38occ24",
+      "w452occ3",
+      "w620occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w4474"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 65,
+     "aspect": "new place",
+     "words": "Sathinee's wake",
+     "occ": [
+      "w19393occ10",
+      "p117occ10",
+      "w5800"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w19393occ10"
+    },
+    {
+     "line": 65,
+     "aspect": "new place",
+     "words": "blighted areas",
+     "occ": [
+      "w19386",
+      "w865"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w19386"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w341occ3",
+   "surface": "beneath the Heartwood",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    71,
+    93
+   ],
+   "context_lines": [
+    69,
+    71,
+    73,
+    91,
+    93,
+    95
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 71,
+     "aspect": "new place",
+     "words": "beneath the Heartwood",
+     "occ": [
+      "w341occ3",
+      "w20occ57",
+      "w19395occ4"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w341occ3"
+    },
+    {
+     "line": 71,
+     "aspect": "new place",
+     "words": "The Old Conduits",
+     "occ": [
+      "w10occ23",
+      "w15147",
+      "w19436"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ23"
+    },
+    {
+     "line": 71,
+     "aspect": "new place",
+     "words": "root highways from the time before the Sundering",
+     "occ": [
+      "w2648occ7",
+      "w19435occ2",
+      "w63occ6",
+      "w20occ58",
+      "w328occ2",
+      "w326occ3",
+      "w20occ59",
+      "w3810occ4"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2648occ7"
+    },
+    {
+     "line": 73,
+     "aspect": "new place",
+     "words": "forbidden territory",
+     "occ": [
+      "w8819",
+      "w2710"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w8819"
+    },
+    {
+     "line": 73,
+     "aspect": "new place",
+     "words": "None have entered since the Sundering",
+     "occ": [
+      "w1770",
+      "w243occ3",
+      "w310",
+      "w140occ2",
+      "w20occ60",
+      "w3810occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1770"
+    },
+    {
+     "line": 93,
+     "aspect": "new place",
+     "words": "beneath the Heartwood",
+     "occ": [
+      "w341occ4",
+      "w20occ69",
+      "w19395occ6"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w341occ4"
+    },
+    {
+     "line": 93,
+     "aspect": "new place",
+     "words": "has slept since the Sundering",
+     "occ": [
+      "w126occ2",
+      "w8244",
+      "w140occ3",
+      "w20occ70",
+      "w3810occ6"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w126occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 579,
+    "generated_tokens": 86,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ23",
+   "surface": "The Old Conduits",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    71,
+    87
+   ],
+   "context_lines": [
+    69,
+    71,
+    73,
+    85,
+    87,
+    89
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 592,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w8819",
+   "surface": "forbidden territory",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    73
+   ],
+   "context_lines": [
+    71,
+    73,
+    75
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 73,
+     "aspect": "new place",
+     "words": "the Old Conduits"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 73,
+     "aspect": "new place",
+     "words": "the Sundering",
+     "occ": [
+      "w20occ60",
+      "w3810occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ60"
+    },
+    {
+     "line": 73,
+     "aspect": "new place",
+     "words": "our ancestors",
+     "occ": [
+      "w315occ3",
+      "w2324"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w315occ3"
+    },
+    {
+     "line": 73,
+     "aspect": "new place",
+     "words": "The pain of severed connections",
+     "occ": [
+      "w10occ24",
+      "w1199",
+      "w38occ27",
+      "w3795occ2",
+      "w7968occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ24"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 481,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ26",
+   "surface": "The Veins of Green",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 501,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ65",
+   "surface": "the Highland Giants",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    85
+   ],
+   "context_lines": [
+    83,
+    85,
+    87
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 480,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w48occ18",
+   "surface": "their territory",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    85
+   ],
+   "context_lines": [
+    83,
+    85,
+    87
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 85,
+     "aspect": "terrain",
+     "words": "corruption spreading through their territory",
+     "occ": [
+      "w5265occ9",
+      "w2926occ2",
+      "w35occ10",
+      "w48occ18",
+      "w2710occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5265occ9"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 85,
+     "aspect": "new place",
+     "words": "the Highland Giants",
+     "occ": [
+      "w20occ65",
+      "w4023occ2",
+      "w1378occ10"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ65"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 479,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ33",
+   "surface": "The entrance to the Old Conduits",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    101
+   ],
+   "context_lines": [
+    99,
+    101,
+    103
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 101,
+     "aspect": "appearance",
+     "words": "ring of petrified trees",
+     "occ": [
+      "w5898",
+      "w38occ32",
+      "w11746",
+      "w1714occ6"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5898"
+    },
+    {
+     "line": 101,
+     "aspect": "appearance",
+     "words": "wooden forms were frozen in expressions of agony",
+     "occ": [
+      "w11316",
+      "w456occ4",
+      "w365",
+      "w1921",
+      "w19occ16",
+      "w1347",
+      "w38occ33",
+      "w4850"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w11316"
+    },
+    {
+     "line": 101,
+     "aspect": "material",
+     "words": "bark transformed to stone",
+     "occ": [
+      "w1395occ5",
+      "w483occ3",
+      "w71occ24",
+      "w340occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1395occ5"
+    },
+    {
+     "line": 101,
+     "aspect": "appearance",
+     "words": "growth rings visible like geological strata",
+     "occ": [
+      "w1997occ8",
+      "w14380occ3",
+      "w1552occ2",
+      "w32occ6",
+      "w475occ2",
+      "w96"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1997occ8"
+    },
+    {
+     "line": 103,
+     "aspect": "material",
+     "words": "wood to stone",
+     "occ": [
+      "w2127occ4",
+      "w71occ26",
+      "w340occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2127occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 493,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ88",
+   "surface": "the Old Conduits",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    127
+   ],
+   "context_lines": [
+    125,
+    127,
+    129
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 127,
+     "aspect": "shape_size",
+     "words": "a perfect sphere",
+     "occ": [
+      "w27occ23",
+      "w585occ2",
+      "w8647"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w27occ23"
+    },
+    {
+     "line": 127,
+     "aspect": "material",
+     "words": "grown from intertwined roots",
+     "occ": [
+      "w2871occ2",
+      "w63occ8",
+      "w12311",
+      "w7780occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2871occ2"
+    },
+    {
+     "line": 127,
+     "aspect": "appearance",
+     "words": "walls covered in growth patterns",
+     "occ": [
+      "w1114occ2",
+      "w3180",
+      "w19occ22",
+      "w1997occ9",
+      "w97occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1114occ2"
+    },
+    {
+     "line": 129,
+     "aspect": "shape_size",
+     "words": "rough shape of an enormous tree",
+     "occ": [
+      "w1334",
+      "w716",
+      "w38occ43",
+      "w1138occ4",
+      "w823",
+      "w1371"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1334"
+    },
+    {
+     "line": 129,
+     "aspect": "appearance",
+     "words": "branches were tentacles of pure darkness",
+     "occ": [
+      "w5484occ2",
+      "w365occ3",
+      "w13184",
+      "w38occ44",
+      "w39occ2",
+      "w1694occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5484occ2"
+    },
+    {
+     "line": 129,
+     "aspect": "appearance",
+     "words": "roots burrowing into the ancient conduits",
+     "occ": [
+      "w7780occ4",
+      "w7979",
+      "w65occ5",
+      "w20occ93",
+      "w821occ6",
+      "w364occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w7780occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 494,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w27occ15",
+   "surface": "a ring of petrified trees",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    101
+   ],
+   "context_lines": [
+    99,
+    101,
+    103
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 101,
+     "aspect": "appearance",
+     "words": "a ring of petrified trees",
+     "occ": [
+      "w27occ15",
+      "w5898",
+      "w38occ32",
+      "w11746",
+      "w1714occ6"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w27occ15"
+    },
+    {
+     "line": 101,
+     "aspect": "appearance",
+     "words": "Their wooden forms were frozen in expressions of agony",
+     "occ": [
+      "w293",
+      "w11316",
+      "w456occ4",
+      "w365",
+      "w1921",
+      "w19occ16",
+      "w1347",
+      "w38occ33",
+      "w4850"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w293"
+    },
+    {
+     "line": 101,
+     "aspect": "material",
+     "words": "bark transformed to stone",
+     "occ": [
+      "w1395occ5",
+      "w483occ3",
+      "w71occ24",
+      "w340occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1395occ5"
+    },
+    {
+     "line": 101,
+     "aspect": "spatial",
+     "words": "The entrance to the Old Conduits was marked by",
+     "occ": [
+      "w10occ33",
+      "w3573",
+      "w71occ22",
+      "w20occ72",
+      "w15147occ3",
+      "w19436occ3",
+      "w69occ11",
+      "w2125occ3",
+      "w618occ8"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ33"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 103,
+     "aspect": "new place",
+     "words": "the Old Conduits"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 491,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ83",
+   "surface": "the root-highways",
+   "types": [
+    "structure",
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    117,
+    145
+   ],
+   "context_lines": [
+    115,
+    117,
+    119,
+    143,
+    145,
+    147
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 117,
+     "aspect": "appearance",
+     "words": "dark veins spreading through the root-highways",
+     "occ": [
+      "w1698",
+      "w1423",
+      "w2926occ3",
+      "w35occ11",
+      "w20occ83",
+      "w2648occ12",
+      "p189occ15",
+      "w19435occ4"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1698"
+    },
+    {
+     "line": 117,
+     "aspect": "appearance",
+     "words": "wood blackened and twisted",
+     "occ": [
+      "w2127occ6",
+      "w6858",
+      "w24occ15",
+      "w4034"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2127occ6"
+    },
+    {
+     "line": 117,
+     "aspect": "material",
+     "words": "wood",
+     "occ": [
+      "w2127occ6"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2127occ6"
+    },
+    {
+     "line": 145,
+     "aspect": "appearance",
+     "words": "wood blackened",
+     "occ": [
+      "w2127occ7",
+      "w6858occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2127occ7"
+    },
+    {
+     "line": 145,
+     "aspect": "material",
+     "words": "wood",
+     "occ": [
+      "w2127occ7"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2127occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 623,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w27occ16",
+   "surface": "a descending passage",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    105
+   ],
+   "context_lines": [
+    103,
+    105,
+    107
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 105,
+     "aspect": "appearance",
+     "words": "descending passage",
+     "occ": [
+      "w2966",
+      "w1718occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2966"
+    },
+    {
+     "line": 105,
+     "aspect": "shape_size",
+     "words": "spiral staircase",
+     "occ": [
+      "w1906",
+      "w15489"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1906"
+    },
+    {
+     "line": 105,
+     "aspect": "material",
+     "words": "root systems",
+     "occ": [
+      "w2648occ10",
+      "w2649occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2648occ10"
+    },
+    {
+     "line": 105,
+     "aspect": "light_atmosphere",
+     "words": "darkness",
+     "occ": [
+      "w1694"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1694"
+    },
+    {
+     "line": 105,
+     "aspect": "surroundings",
+     "words": "centuries of overgrowth",
+     "occ": [
+      "w2340occ4",
+      "w38occ35",
+      "w19445"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2340occ4"
+    },
+    {
+     "line": 105,
+     "aspect": "light_atmosphere",
+     "words": "deep earth",
+     "occ": [
+      "w494occ2",
+      "w1717occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w494occ2"
+    },
+    {
+     "line": 105,
+     "aspect": "light_atmosphere",
+     "words": "metallic tang",
+     "occ": [
+      "w7271",
+      "w10979"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w7271"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 500,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w2648occ10",
+   "surface": "root systems forming a spiral staircase",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    105
+   ],
+   "context_lines": [
+    103,
+    105,
+    107
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 105,
+     "aspect": "appearance",
+     "words": "descending passage",
+     "occ": [
+      "w2966",
+      "w1718occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2966"
+    },
+    {
+     "line": 105,
+     "aspect": "shape_size",
+     "words": "spiral staircase",
+     "occ": [
+      "w1906",
+      "w15489"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1906"
+    },
+    {
+     "line": 105,
+     "aspect": "material",
+     "words": "root systems",
+     "occ": [
+      "w2648occ10",
+      "w2649occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2648occ10"
+    },
+    {
+     "line": 105,
+     "aspect": "terrain",
+     "words": "descending passage",
+     "occ": [
+      "w2966",
+      "w1718occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2966"
+    },
+    {
+     "line": 105,
+     "aspect": "light_atmosphere",
+     "words": "darkness",
+     "occ": [
+      "w1694"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1694"
+    },
+    {
+     "line": 105,
+     "aspect": "light_atmosphere",
+     "words": "smelled of deep earth",
+     "occ": [
+      "w11690",
+      "w38occ36",
+      "w494occ2",
+      "w1717occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w11690"
+    },
+    {
+     "line": 105,
+     "aspect": "light_atmosphere",
+     "words": "metallic tang",
+     "occ": [
+      "w7271",
+      "w10979"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w7271"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w494occ2",
+   "surface": "deep earth",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    105
+   ],
+   "context_lines": [
+    103,
+    105,
+    107
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 105,
+     "aspect": "appearance",
+     "words": "descending passage",
+     "occ": [
+      "w2966",
+      "w1718occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2966"
+    },
+    {
+     "line": 105,
+     "aspect": "shape_size",
+     "words": "spiral staircase",
+     "occ": [
+      "w1906",
+      "w15489"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1906"
+    },
+    {
+     "line": 105,
+     "aspect": "appearance",
+     "words": "darkness",
+     "occ": [
+      "w1694"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1694"
+    },
+    {
+     "line": 105,
+     "aspect": "water",
+     "words": "deep earth",
+     "occ": [
+      "w494occ2",
+      "w1717occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w494occ2"
+    },
+    {
+     "line": 105,
+     "aspect": "light_atmosphere",
+     "words": "metallic tang",
+     "occ": [
+      "w7271",
+      "w10979"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w7271"
+    },
+    {
+     "line": 105,
+     "aspect": "surroundings",
+     "words": "centuries of overgrowth",
+     "occ": [
+      "w2340occ4",
+      "w38occ35",
+      "w19445"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2340occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 499,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ37",
+   "surface": "The root-highway system",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    111
+   ],
+   "context_lines": [
+    109,
+    111,
+    113
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 111,
+     "aspect": "shape_size",
+     "words": "as wide as a building",
+     "occ": [
+      "w52occ8",
+      "w5862",
+      "w52occ9",
+      "w27occ19",
+      "w899"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w52occ8"
+    },
+    {
+     "line": 111,
+     "aspect": "appearance",
+     "words": "Massive conduits of living wood",
+     "occ": [
+      "w455",
+      "w364",
+      "w38occ38",
+      "w470occ4",
+      "w2127occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w455"
+    },
+    {
+     "line": 111,
+     "aspect": "structure",
+     "words": "network",
+     "occ": [
+      "w2800occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2800occ3"
+    },
+    {
+     "line": 111,
+     "aspect": "spatial",
+     "words": "stretched in all directions",
+     "occ": [
+      "w1020",
+      "w19occ20",
+      "w148occ4",
+      "w1308"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1020"
+    },
+    {
+     "line": 111,
+     "aspect": "surroundings",
+     "words": "connected every forest on the continent",
+     "occ": [
+      "w1007",
+      "w1116occ2",
+      "w1413occ7",
+      "w605occ3",
+      "w20occ79",
+      "w3498"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1007"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 514,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w455",
+   "surface": "Massive conduits of living wood",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    111
+   ],
+   "context_lines": [
+    109,
+    111,
+    113
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 111,
+     "aspect": "shape_size",
+     "words": "each one as wide as a building",
+     "occ": [
+      "w198occ4",
+      "w556occ5",
+      "w52occ8",
+      "w5862",
+      "w52occ9",
+      "w27occ19",
+      "w899"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w198occ4"
+    },
+    {
+     "line": 111,
+     "aspect": "appearance",
+     "words": "Massive conduits of living wood",
+     "occ": [
+      "w455",
+      "w364",
+      "w38occ38",
+      "w470occ4",
+      "w2127occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w455"
+    },
+    {
+     "line": 111,
+     "aspect": "terrain",
+     "words": "The root-highway system",
+     "occ": [
+      "w10occ37",
+      "w2648occ11",
+      "p189occ14",
+      "w19446",
+      "w382occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ37"
+    },
+    {
+     "line": 111,
+     "aspect": "structure",
+     "words": "intelligent design—a network",
+     "occ": [
+      "w516",
+      "w1897",
+      "p9occ13",
+      "w27occ20",
+      "w2800occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w516"
+    },
+    {
+     "line": 113,
+     "aspect": "appearance",
+     "words": "intricate engineering",
+     "occ": [
+      "w4742",
+      "w2716"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w4742"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 515,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w1116occ2",
+   "surface": "every forest on the continent",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    111
+   ],
+   "context_lines": [
+    109,
+    111,
+    113
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 111,
+     "aspect": "shape_size",
+     "words": "each one as wide as a building",
+     "occ": [
+      "w198occ4",
+      "w556occ5",
+      "w52occ8",
+      "w5862",
+      "w52occ9",
+      "w27occ19",
+      "w899"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w198occ4"
+    },
+    {
+     "line": 111,
+     "aspect": "surroundings",
+     "words": "every forest on the continent",
+     "occ": [
+      "w1116occ2",
+      "w1413occ7",
+      "w605occ3",
+      "w20occ79",
+      "w3498"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1116occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 514,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ42",
+   "surface": "The central chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    127
+   ],
+   "context_lines": [
+    125,
+    127,
+    129
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 127,
+     "aspect": "shape_size",
+     "words": "a perfect sphere",
+     "occ": [
+      "w27occ23",
+      "w585occ2",
+      "w8647"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w27occ23"
+    },
+    {
+     "line": 127,
+     "aspect": "material",
+     "words": "grown from intertwined roots",
+     "occ": [
+      "w2871occ2",
+      "w63occ8",
+      "w12311",
+      "w7780occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2871occ2"
+    },
+    {
+     "line": 127,
+     "aspect": "vegetation",
+     "words": "growth patterns",
+     "occ": [
+      "w1997occ9",
+      "w97occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1997occ9"
+    },
+    {
+     "line": 129,
+     "aspect": "shape_size",
+     "words": "rough shape of an enormous tree",
+     "occ": [
+      "w1334",
+      "w716",
+      "w38occ43",
+      "w1138occ4",
+      "w823",
+      "w1371"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1334"
+    },
+    {
+     "line": 129,
+     "aspect": "vegetation",
+     "words": "branches were tentacles of pure darkness",
+     "occ": [
+      "w5484occ2",
+      "w365occ3",
+      "w13184",
+      "w38occ44",
+      "w39occ2",
+      "w1694occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5484occ2"
+    },
+    {
+     "line": 129,
+     "aspect": "surroundings",
+     "words": "ancient conduits",
+     "occ": [
+      "w821occ6",
+      "w364occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w821occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 492,
+    "generated_tokens": 69,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ90",
+   "surface": "the Forest Giants",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    127
+   ],
+   "context_lines": [
+    125,
+    127,
+    129
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 127,
+     "aspect": "structure",
+     "words": "The central chamber of the Old Conduits",
+     "occ": [
+      "w10occ42",
+      "w2636",
+      "w2662",
+      "w38occ41",
+      "w20occ88",
+      "w15147occ5",
+      "w19436occ4"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ42"
+    },
+    {
+     "line": 127,
+     "aspect": "shape_size",
+     "words": "a perfect sphere",
+     "occ": [
+      "w27occ23",
+      "w585occ2",
+      "w8647"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w27occ23"
+    },
+    {
+     "line": 127,
+     "aspect": "material",
+     "words": "grown from intertwined roots",
+     "occ": [
+      "w2871occ2",
+      "w63occ8",
+      "w12311",
+      "w7780occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2871occ2"
+    },
+    {
+     "line": 127,
+     "aspect": "surroundings",
+     "words": "walls covered in growth patterns",
+     "occ": [
+      "w1114occ2",
+      "w3180",
+      "w19occ22",
+      "w1997occ9",
+      "w97occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1114occ2"
+    },
+    {
+     "line": 127,
+     "aspect": "surroundings",
+     "words": "the accumulated wisdom of the Forest Giants",
+     "occ": [
+      "w20occ89",
+      "w2043",
+      "w3432occ2",
+      "w38occ42",
+      "w20occ90",
+      "w2444occ9",
+      "w1378occ12"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ89"
+    },
+    {
+     "line": 129,
+     "aspect": "spatial",
+     "words": "At the chamber's heart",
+     "occ": [
+      "w2094",
+      "w20occ91",
+      "w2662occ2",
+      "p117occ23",
+      "w1922occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2094"
+    },
+    {
+     "line": 129,
+     "aspect": "shape_size",
+     "words": "rough shape of an enormous tree",
+     "occ": [
+      "w1334",
+      "w716",
+      "w38occ43",
+      "w1138occ4",
+      "w823",
+      "w1371"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1334"
+    },
+    {
+     "line": 129,
+     "aspect": "structure",
+     "words": "branches were tentacles of pure darkness",
+     "occ": [
+      "w5484occ2",
+      "w365occ3",
+      "w13184",
+      "w38occ44",
+      "w39occ2",
+      "w1694occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5484occ2"
+    },
+    {
+     "line": 129,
+     "aspect": "structure",
+     "words": "roots burrowing into the ancient conduits",
+     "occ": [
+      "w7780occ4",
+      "w7979",
+      "w65occ5",
+      "w20occ93",
+      "w821occ6",
+      "w364occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w7780occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 492,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ91",
+   "surface": "the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    129,
+    167,
+    171,
+    189,
+    193,
+    199
+   ],
+   "context_lines": [
+    127,
+    129,
+    131,
+    165,
+    167,
+    169,
+    171,
+    173,
+    187,
+    189,
+    191,
+    193,
+    195,
+    197,
+    199,
+    201
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 127,
+     "aspect": "appearance",
+     "words": "a perfect sphere grown from intertwined roots",
+     "occ": [
+      "w27occ23",
+      "w585occ2",
+      "w8647",
+      "w2871occ2",
+      "w63occ8",
+      "w12311",
+      "w7780occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w27occ23"
+    },
+    {
+     "line": 127,
+     "aspect": "appearance",
+     "words": "walls covered in growth patterns",
+     "occ": [
+      "w1114occ2",
+      "w3180",
+      "w19occ22",
+      "w1997occ9",
+      "w97occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1114occ2"
+    },
+    {
+     "line": 129,
+     "aspect": "shape_size",
+     "words": "an enormous tree",
+     "occ": [
+      "w1138occ4",
+      "w823",
+      "w1371"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1138occ4"
+    },
+    {
+     "line": 129,
+     "aspect": "appearance",
+     "words": "branches were tentacles of pure darkness",
+     "occ": [
+      "w5484occ2",
+      "w365occ3",
+      "w13184",
+      "w38occ44",
+      "w39occ2",
+      "w1694occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5484occ2"
+    },
+    {
+     "line": 129,
+     "aspect": "appearance",
+     "words": "roots burrowing into the ancient conduits",
+     "occ": [
+      "w7780occ4",
+      "w7979",
+      "w65occ5",
+      "w20occ93",
+      "w821occ6",
+      "w364occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w7780occ4"
+    },
+    {
+     "line": 167,
+     "aspect": "appearance",
+     "words": "remaining healthy roots in the chamber",
+     "occ": [
+      "w2683",
+      "w3416",
+      "w7780occ5",
+      "w19occ26",
+      "w20occ122",
+      "w2662occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2683"
+    },
+    {
+     "line": 167,
+     "aspect": "light_atmosphere",
+     "words": "void's silent screaming",
+     "occ": [
+      "w1123occ13",
+      "p117occ28",
+      "w2944occ2",
+      "w4663"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1123occ13"
+    },
+    {
+     "line": 189,
+     "aspect": "surroundings",
+     "words": "corruption they had spread",
+     "occ": [
+      "w5265occ25",
+      "w139occ17",
+      "w98occ14",
+      "w440occ4"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5265occ25"
+    },
+    {
+     "line": 189,
+     "aspect": "surroundings",
+     "words": "damage they had caused",
+     "occ": [
+      "w2510occ2",
+      "w139occ18",
+      "w98occ15",
+      "w3981"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2510occ2"
+    },
+    {
+     "line": 193,
+     "aspect": "appearance",
+     "words": "corruption throughout the chamber began to recede",
+     "occ": [
+      "w5265occ26",
+      "w946occ2",
+      "w20occ143",
+      "w2662occ6",
+      "w577occ7",
+      "w71occ54",
+      "w8259"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5265occ26"
+    },
+    {
+     "line": 193,
+     "aspect": "appearance",
+     "words": "ancient root-highways, while damaged",
+     "occ": [
+      "w821occ9",
+      "w2648occ16",
+      "p189occ28",
+      "w19435occ8",
+      "p26occ133",
+      "w312",
+      "w4366occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w821occ9"
+    },
+    {
+     "line": 193,
+     "aspect": "light_atmosphere",
+     "words": "signs of potential recovery",
+     "occ": [
+      "w5005occ2",
+      "w38occ58",
+      "w40occ2",
+      "w2669"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w5005occ2"
+    },
+    {
+     "line": 199,
+     "aspect": "spatial",
+     "words": "below",
+     "occ": [
+      "w416occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w416occ3"
+    },
+    {
+     "line": 199,
+     "aspect": "surroundings",
+     "words": "daylight",
+     "occ": [
+      "w2114"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2114"
+    },
+    {
+     "line": 199,
+     "aspect": "surroundings",
+     "words": "Heartwood Council assembled",
+     "occ": [
+      "w19395occ7",
+      "w3088occ2",
+      "w1549"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w19395occ7"
+    },
+    {
+     "line": 201,
+     "aspect": "light_atmosphere",
+     "words": "no longer spreading void energy",
+     "occ": [
+      "w828occ5",
+      "w1216occ3",
+      "w2926occ6",
+      "w1123occ17",
+      "w375occ15"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w828occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 4.6,
+    "truncated": false,
+    "prompt_tokens": 1092,
+    "generated_tokens": 200,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ93",
+   "surface": "the ancient conduits",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    129
+   ],
+   "context_lines": [
+    127,
+    129,
+    131
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 127,
+     "aspect": "appearance",
+     "words": "a perfect sphere grown from intertwined roots",
+     "occ": [
+      "w27occ23",
+      "w585occ2",
+      "w8647",
+      "w2871occ2",
+      "w63occ8",
+      "w12311",
+      "w7780occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w27occ23"
+    },
+    {
+     "line": 127,
+     "aspect": "appearance",
+     "words": "walls covered in growth patterns",
+     "occ": [
+      "w1114occ2",
+      "w3180",
+      "w19occ22",
+      "w1997occ9",
+      "w97occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1114occ2"
+    },
+    {
+     "line": 129,
+     "aspect": "shape_size",
+     "words": "rough shape of an enormous tree",
+     "occ": [
+      "w1334",
+      "w716",
+      "w38occ43",
+      "w1138occ4",
+      "w823",
+      "w1371"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1334"
+    },
+    {
+     "line": 129,
+     "aspect": "surroundings",
+     "words": "ancient conduits",
+     "occ": [
+      "w821occ6",
+      "w364occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w821occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ110",
+   "surface": "the entire network",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    153
+   ],
+   "context_lines": [
+    151,
+    153,
+    155
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 153,
+     "aspect": "spatial",
+     "words": "connected to the entire network",
+     "occ": [
+      "w1007occ2",
+      "w71occ39",
+      "w20occ110",
+      "w381",
+      "w2800occ7"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1007occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 497,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ137",
+   "surface": "the void between",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    185
+   ],
+   "context_lines": [
+    183,
+    185,
+    187
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 185,
+     "aspect": "new place",
+     "words": "the void between",
+     "occ": [
+      "w20occ137",
+      "w1123occ16",
+      "w22occ4"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ137"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 501,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w2114",
+   "surface": "daylight",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    199
+   ],
+   "context_lines": [
+    197,
+    199,
+    201
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 199,
+     "aspect": "light_atmosphere",
+     "words": "daylight",
+     "occ": [
+      "w2114"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2114"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ147",
+   "surface": "the Heartwood Council",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    199
+   ],
+   "context_lines": [
+    197,
+    199,
+    201
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 199,
+     "aspect": "structure",
+     "words": "the Heartwood Council",
+     "occ": [
+      "w20occ147",
+      "w19395occ7",
+      "w3088occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ147"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 479,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w48occ33",
+   "surface": "their crown of mushrooms",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    219
+   ],
+   "context_lines": [
+    217,
+    219,
+    221
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 219,
+     "aspect": "appearance",
+     "words": "pulsed with deep green light",
+     "occ": [
+      "w2167occ2",
+      "w88occ21",
+      "w494occ5",
+      "w1119occ2",
+      "w1136"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2167occ2"
+    },
+    {
+     "line": 219,
+     "aspect": "shape_size",
+     "words": "sphere",
+     "occ": [
+      "w8647occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w8647occ2"
+    },
+    {
+     "line": 219,
+     "aspect": "material",
+     "words": "living wood",
+     "occ": [
+      "w470occ6",
+      "w2127occ10"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w470occ6"
+    },
+    {
+     "line": 219,
+     "aspect": "surroundings",
+     "words": "wrapped in veins of pure life force",
+     "occ": [
+      "w1587",
+      "w19occ37",
+      "w1423occ3",
+      "w38occ68",
+      "w39occ4",
+      "w452occ6",
+      "w620occ4"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1587"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 523,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ72",
+   "surface": "The old root-highways",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    223
+   ],
+   "context_lines": [
+    221,
+    223,
+    225
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 507,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w3937",
+   "surface": "Ocean depths",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    239
+   ],
+   "context_lines": [
+    237,
+    239,
+    241
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 239,
+     "aspect": "new place",
+     "words": "Ocean depths",
+     "occ": [
+      "w3937",
+      "w1088"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w3937"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 472,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w462occ2",
+   "surface": "sea",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    263
+   ],
+   "context_lines": [
+    261,
+    263,
+    265
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 263,
+     "aspect": "surroundings",
+     "words": "between forest and sea",
+     "occ": [
+      "w22occ10",
+      "w1413occ11",
+      "w24occ32",
+      "w462occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w22occ10"
+    },
+    {
+     "line": 263,
+     "aspect": "spatial",
+     "words": "on a hill",
+     "occ": [
+      "w605occ13",
+      "w27occ39",
+      "w13659occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w605occ13"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w48occ35",
+   "surface": "their woods",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    247
+   ],
+   "context_lines": [
+    245,
+    247,
+    249
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "The Old Conduits",
+     "occ": [
+      "w10occ80",
+      "w15147occ8",
+      "w19436occ7"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ80"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 528,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w27occ36",
+   "surface": "a hill",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    253,
+    263
+   ],
+   "context_lines": [
+    251,
+    253,
+    255,
+    261,
+    263,
+    265
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 253,
+     "aspect": "terrain",
+     "words": "boundary between forest and coastal lands",
+     "occ": [
+      "w1047",
+      "w22occ8",
+      "w1413occ10",
+      "w24occ29",
+      "w458",
+      "w5346"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1047"
+    },
+    {
+     "line": 253,
+     "aspect": "light_atmosphere",
+     "words": "salt on the wind",
+     "occ": [
+      "w11496",
+      "w605occ10",
+      "w20occ185",
+      "w579occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w11496"
+    },
+    {
+     "line": 263,
+     "aspect": "spatial",
+     "words": "between forest and sea",
+     "occ": [
+      "w22occ10",
+      "w1413occ11",
+      "w24occ32",
+      "w462occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w22occ10"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 663,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w458",
+   "surface": "coastal lands",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    253
+   ],
+   "context_lines": [
+    251,
+    253,
+    255
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 253,
+     "aspect": "light_atmosphere",
+     "words": "salt on the wind",
+     "occ": [
+      "w11496",
+      "w605occ10",
+      "w20occ185",
+      "w579occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w11496"
+    },
+    {
+     "line": 253,
+     "aspect": "shape_size",
+     "words": "vast",
+     "occ": [
+      "w2181"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2181"
+    },
+    {
+     "line": 253,
+     "aspect": "surroundings",
+     "words": "The Tidecallers' domain",
+     "occ": [
+      "w10occ84",
+      "w2692occ3",
+      "p763occ2",
+      "w11884"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ84"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 253,
+     "aspect": "new place",
+     "words": "forest",
+     "occ": [
+      "w1413occ10"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1413occ10"
+    },
+    {
+     "line": 253,
+     "aspect": "new place",
+     "words": "coastal lands",
+     "occ": [
+      "w458",
+      "w5346"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w458"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ84",
+   "surface": "The Tidecallers' domain",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    253
+   ],
+   "context_lines": [
+    251,
+    253,
+    255
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 253,
+     "aspect": "appearance",
+     "words": "vast, unknowable",
+     "occ": [
+      "w2181",
+      "p26occ173",
+      "w19479"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w2181"
+    },
+    {
+     "line": 253,
+     "aspect": "spatial",
+     "words": "ahead",
+     "occ": [
+      "w1807occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1807occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ192",
+   "surface": "the hill's crest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    259
+   ],
+   "context_lines": [
+    257,
+    259,
+    261
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 259,
+     "aspect": "spatial",
+     "words": "at the hill's crest",
+     "occ": [
+      "w220occ8",
+      "w20occ192",
+      "w13659occ2",
+      "p117occ38",
+      "w11272"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w220occ8"
+    },
+    {
+     "line": 259,
+     "aspect": "terrain",
+     "words": "blackened earth",
+     "occ": [
+      "w6858occ3",
+      "w1717occ5"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w6858occ3"
+    },
+    {
+     "line": 259,
+     "aspect": "vegetation",
+     "words": "tiny shoots of green",
+     "occ": [
+      "w1294",
+      "w13651",
+      "w38occ87",
+      "w1119occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w1294"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 505,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w13002",
+   "surface": "Mars",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    263
+   ],
+   "context_lines": [
+    261,
+    263,
+    265
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 263,
+     "aspect": "new place",
+     "words": "Mars",
+     "occ": [
+      "w13002"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w13002"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w116",
+   "surface": "Earth",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    263
+   ],
+   "context_lines": [
+    261,
+    263,
+    265
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 263,
+     "aspect": "spatial",
+     "words": "on a hill between forest and sea",
+     "occ": [
+      "w605occ13",
+      "w27occ39",
+      "w13659occ3",
+      "w22occ10",
+      "w1413occ11",
+      "w24occ32",
+      "w462occ2"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w605occ13"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 263,
+     "aspect": "new place",
+     "words": "Mars",
+     "occ": [
+      "w13002"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w13002"
+    },
+    {
+     "line": 263,
+     "aspect": "new place",
+     "words": "the Veins of Green",
+     "occ": [
+      "w20occ194",
+      "w19064occ7",
+      "w38occ89",
+      "w2149occ6"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ194"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ87",
+   "surface": "The road",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    267
+   ],
+   "context_lines": [
+    265,
+    267,
+    269
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 267,
+     "aspect": "appearance",
+     "words": "The road to the sea stretched before them",
+     "occ": [
+      "w10occ87",
+      "w14154",
+      "w71occ74",
+      "w20occ199",
+      "w462occ3",
+      "w1020occ2",
+      "w326occ7",
+      "w147occ17"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ87"
+    },
+    {
+     "line": 267,
+     "aspect": "spatial",
+     "words": "to the sea",
+     "occ": [
+      "w71occ74",
+      "w20occ199",
+      "w462occ3"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w71occ74"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 495,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ199",
+   "surface": "the sea",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    267
+   ],
+   "context_lines": [
+    265,
+    267,
+    269
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 267,
+     "aspect": "spatial",
+     "words": "The road to the sea stretched before them",
+     "occ": [
+      "w10occ87",
+      "w14154",
+      "w71occ74",
+      "w20occ199",
+      "w462occ3",
+      "w1020occ2",
+      "w326occ7",
+      "w147occ17"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w10occ87"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 267,
+     "aspect": "new place",
+     "words": "the Heartwood",
+     "occ": [
+      "w20occ202",
+      "w19395occ11"
+     ],
+     "ref": "inquisition_of_yourself/roots_of_change#w20occ202"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 495,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w1413occ10",
+   "surface": "forest",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ170",
+   "surface": "the Voice of Air",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ10",
+   "surface": "The Forest Giants",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w3071",
+   "surface": "stellar energy",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w19419",
+   "surface": "mushrooms",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w1254",
+   "surface": "soil",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ15",
+   "surface": "the leaves",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w470occ3",
+   "surface": "living stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ15",
+   "surface": "The Nephilim ritual",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ45",
+   "surface": "the corrupted",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w20occ116",
+   "surface": "the void tentacles",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w10occ56",
+   "surface": "The Blight Warden's form",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "inquisition_of_yourself/roots_of_change#w6858occ3",
+   "surface": "blackened earth",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Enkialu",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w19418occ2"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w19418occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "[14,000 A.R. - The Fifth Coming]",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#p10871"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#p10871"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the forest's edge",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w10occ2",
+    "inquisition_of_yourself/roots_of_change#w27occ2"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20",
+    "inquisition_of_yourself/roots_of_change#w20"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Highland peaks",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w20occ7"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ7"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the eastern marshlands",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w20occ11"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ11"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Veins of Green",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w20occ13"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w10occ26"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the sea",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w20occ13"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ199"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "sacred groves",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w2875"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w2875"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The forest",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w10occ18",
+    "inquisition_of_yourself/roots_of_change#w5760"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w10occ18",
+    "inquisition_of_yourself/roots_of_change#w10occ9"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Forest Giants",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w5760"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w10occ10"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the root network",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w20occ28"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ28"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Grand Shepherd of these groves",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w511"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w10occ12"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "distant trees",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w1707"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w1707"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the old root highways",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w20occ47",
+    "inquisition_of_yourself/roots_of_change#w2401"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ46",
+    "inquisition_of_yourself/roots_of_change#w20occ46"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the underground networks",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w20occ47"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ47"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Giant tribes",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w20occ47",
+    "inquisition_of_yourself/roots_of_change#w2401"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ48",
+    "inquisition_of_yourself/roots_of_change#w20occ48"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "forests",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w2401"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w2401"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Sathinee's wake",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w19386"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w19393occ10"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "blighted areas",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w19386"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w19386"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "beneath the Heartwood",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w341occ3",
+    "inquisition_of_yourself/roots_of_change#w341occ3"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w341occ3",
+    "inquisition_of_yourself/roots_of_change#w341occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Old Conduits",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w341occ3",
+    "inquisition_of_yourself/roots_of_change#w48occ35"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w10occ23",
+    "inquisition_of_yourself/roots_of_change#w10occ80"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "root highways from the time before the Sundering",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w341occ3"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w2648occ7"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "forbidden territory",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w341occ3"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w8819"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "None have entered since the Sundering",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w341occ3"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w1770"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "has slept since the Sundering",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w341occ3"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w126occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Sundering",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w8819"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ60"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "our ancestors",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w8819"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w315occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The pain of severed connections",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w8819"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w10occ24"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Highland Giants",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w48occ18"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ65"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the void between",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w20occ137"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ137"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Ocean depths",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w3937"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w3937"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "forest",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w458"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w1413occ10"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "coastal lands",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w458"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w458"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Mars",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w13002",
+    "inquisition_of_yourself/roots_of_change#w116"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w13002",
+    "inquisition_of_yourself/roots_of_change#w13002"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Veins of Green",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w116"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ194"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Heartwood",
+   "seen_in": [
+    "inquisition_of_yourself/roots_of_change#w20occ199"
+   ],
+   "refs": [
+    "inquisition_of_yourself/roots_of_change#w20occ202"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 68,
+  "skipped": 13,
+  "described": 48,
+  "no description": 18,
+  "unresolved": 2,
+  "incomplete": 0,
+  "facts": 192,
+  "unverified": 7,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 10,
+  "model_seconds": 74.4
+ },
+ "seconds_total": 74.3,
+ "chapter_number": "095",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "74b161b044b1"
+ },
+ "source": {
+  "path": "book_18_inquisition_of_yourself/095_roots_of_change.md",
+  "sha256": "d47adf2e145d45dc8ebb11c910977737b7864e7b68de124f742d2b5353d04950"
+ },
+ "discovery": {
+  "file": "095 locations.json",
+  "sha256": "74b161b044b1712c114ac854fce111599f3383629c7cbc41ea727905e2b60c5b",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

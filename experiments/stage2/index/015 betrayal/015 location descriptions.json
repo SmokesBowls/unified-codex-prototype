@@ -1,0 +1,5332 @@
+{
+ "chapter": "the_reckoning/betrayal",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "the_reckoning/betrayal#w958",
+   "surface": "northern mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    168
+   ],
+   "context_lines": [
+    166,
+    168,
+    170
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 168,
+     "aspect": "new place",
+     "words": "the southern deserts"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 559,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Northern Mountain Range",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9,
+    44
+   ],
+   "context_lines": [
+    8,
+    9,
+    10,
+    43,
+    44,
+    45
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 450,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Ash Giant Territory",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9,
+    44
+   ],
+   "context_lines": [
+    8,
+    9,
+    10,
+    43,
+    44,
+    45
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 450,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w20occ132",
+   "surface": "the mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    247
+   ],
+   "context_lines": [
+    245,
+    247,
+    249
+   ],
+   "status": "incomplete",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ131",
+      "w1255occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ131"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 59.3,
+    "truncated": true,
+    "prompt_tokens": 515,
+    "generated_tokens": 3000,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w10occ17",
+   "surface": "The Ash Giants",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    68,
+    70,
+    72
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 70,
+     "aspect": "spatial",
+     "words": "geographically isolated",
+     "occ": [
+      "w5368",
+      "w2157"
+     ],
+     "ref": "the_reckoning/betrayal#w5368"
+    },
+    {
+     "line": 70,
+     "aspect": "surroundings",
+     "words": "culturally distinct",
+     "occ": [
+      "w5369",
+      "w3599"
+     ],
+     "ref": "the_reckoning/betrayal#w5369"
+    },
+    {
+     "line": 70,
+     "aspect": "spatial",
+     "words": "just suspicious enough of other tribes",
+     "occ": [
+      "w1079",
+      "w5069",
+      "w370occ3",
+      "w38occ10",
+      "w199occ7",
+      "w4393occ7"
+     ],
+     "ref": "the_reckoning/betrayal#w1079"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 507,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w717occ3",
+   "surface": "mountain refuge",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    56
+   ],
+   "context_lines": [
+    54,
+    56,
+    58
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 56,
+     "aspect": "new place",
+     "words": "mountain refuge",
+     "occ": [
+      "w717occ3",
+      "w5321occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w717occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w4450occ15",
+   "surface": "Ash Giant territories",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    148
+   ],
+   "context_lines": [
+    146,
+    148,
+    150
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "Ash Giant territories",
+     "occ": [
+      "w4450occ15",
+      "w1399occ9",
+      "w2438occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w4450occ15"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 477,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Crimson Citadel",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    185
+   ],
+   "context_lines": [
+    184,
+    185,
+    186
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 410,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w1251occ2",
+   "surface": "landing site",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    56
+   ],
+   "context_lines": [
+    54,
+    56,
+    58
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 56,
+     "aspect": "terrain",
+     "words": "mountain refuge",
+     "occ": [
+      "w717occ3",
+      "w5321occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w717occ3"
+    },
+    {
+     "line": 56,
+     "aspect": "structure",
+     "words": "landing site",
+     "occ": [
+      "w1251occ2",
+      "w1260"
+     ],
+     "ref": "the_reckoning/betrayal#w1251occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w20occ25",
+   "surface": "the First Coming",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    68,
+    70,
+    72
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 70,
+     "aspect": "spatial",
+     "words": "geographically isolated",
+     "occ": [
+      "w5368",
+      "w2157"
+     ],
+     "ref": "the_reckoning/betrayal#w5368"
+    },
+    {
+     "line": 70,
+     "aspect": "spatial",
+     "words": "culturally distinct",
+     "occ": [
+      "w5369",
+      "w3599"
+     ],
+     "ref": "the_reckoning/betrayal#w5369"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "The Ash Giants",
+     "occ": [
+      "w10occ17",
+      "w4450occ7",
+      "w1378occ6"
+     ],
+     "ref": "the_reckoning/betrayal#w10occ17"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 507,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w717occ4",
+   "surface": "mountain territories",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    62,
+    200
+   ],
+   "context_lines": [
+    60,
+    62,
+    64,
+    199,
+    200,
+    201
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 62,
+     "aspect": "spatial",
+     "words": "mountain territories",
+     "occ": [
+      "w717occ4",
+      "w2438occ3"
+     ],
+     "ref": "the_reckoning/betrayal#w717occ4"
+    },
+    {
+     "line": 200,
+     "aspect": "spatial",
+     "words": "mountain territories",
+     "occ": [
+      "w717occ5",
+      "w2438occ8"
+     ],
+     "ref": "the_reckoning/betrayal#w717occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 593,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w20occ32",
+   "surface": "the Aeon Keepers",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    76
+   ],
+   "context_lines": [
+    74,
+    76,
+    78
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w20occ34",
+   "surface": "the Garden",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    78,
+    152
+   ],
+   "context_lines": [
+    76,
+    78,
+    80,
+    150,
+    152,
+    154
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 78,
+     "aspect": "structure",
+     "words": "the Garden",
+     "occ": [
+      "w20occ34",
+      "w1677"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ34"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 152,
+     "aspect": "new place",
+     "words": "the mountains"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 688,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w4366occ5",
+   "surface": "damaged mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    94
+   ],
+   "context_lines": [
+    92,
+    94,
+    96
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 94,
+     "aspect": "terrain",
+     "words": "damaged mountains",
+     "occ": [
+      "w4366occ5",
+      "w2184occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w4366occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 94,
+     "aspect": "new place",
+     "words": "Korrhan",
+     "occ": [
+      "w4587occ7"
+     ],
+     "ref": "the_reckoning/betrayal#w4587occ7"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 429,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Ash Giant Main Mountain Chamber",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    102,
+    103,
+    104
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 407,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w48occ11",
+   "surface": "their largest chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    111
+   ],
+   "context_lines": [
+    109,
+    111,
+    113
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 111,
+     "aspect": "shape_size",
+     "words": "largest chamber",
+     "occ": [
+      "w1422",
+      "w2662"
+     ],
+     "ref": "the_reckoning/betrayal#w1422"
+    },
+    {
+     "line": 111,
+     "aspect": "material",
+     "words": "stone-flesh",
+     "occ": [
+      "w340occ4",
+      "p189occ23",
+      "w790occ4"
+     ],
+     "ref": "the_reckoning/betrayal#w340occ4"
+    },
+    {
+     "line": 111,
+     "aspect": "surroundings",
+     "words": "The Ash Giant tribe gathered in their largest chamber",
+     "occ": [
+      "w10occ24",
+      "w4450occ12",
+      "w1399occ6",
+      "w4926occ5",
+      "w866",
+      "w19occ6",
+      "w48occ11",
+      "w1422",
+      "w2662"
+     ],
+     "ref": "the_reckoning/betrayal#w10occ24"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 482,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w10occ25",
+   "surface": "The chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    115
+   ],
+   "context_lines": [
+    113,
+    115,
+    117
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 115,
+     "aspect": "appearance",
+     "words": "silent",
+     "occ": [
+      "w2944"
+     ],
+     "ref": "the_reckoning/betrayal#w2944"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 115,
+     "aspect": "sound",
+     "words": "soft grinding of stone-on-stone",
+     "occ": [
+      "w1723",
+      "w966",
+      "w38occ17",
+      "w340occ5",
+      "p189occ24",
+      "w605occ2",
+      "p189occ25",
+      "w340occ6"
+     ],
+     "ref": "the_reckoning/betrayal#w1723"
+    }
+   ],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Tidecaller Sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    140
+   ],
+   "context_lines": [
+    139,
+    140,
+    141
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 407,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Regional Giant Territories",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    140
+   ],
+   "context_lines": [
+    139,
+    140,
+    141
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 407,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w48occ15",
+   "surface": "their mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    154
+   ],
+   "context_lines": [
+    152,
+    154,
+    156
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 514,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w3499",
+   "surface": "southern deserts",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    170
+   ],
+   "context_lines": [
+    168,
+    170,
+    172
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 170,
+     "aspect": "new place",
+     "words": "the northern mountains"
+    },
+    {
+     "line": 170,
+     "aspect": "new place",
+     "words": "the forests"
+    },
+    {
+     "line": 170,
+     "aspect": "new place",
+     "words": "the highlands"
+    },
+    {
+     "line": 170,
+     "aspect": "new place",
+     "words": "the subterranean depths"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 490,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w301",
+   "surface": "deepest chambers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    170
+   ],
+   "context_lines": [
+    168,
+    170,
+    172
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 170,
+     "aspect": "new place",
+     "words": "the surface"
+    },
+    {
+     "line": 172,
+     "aspect": "new place",
+     "words": "the highlands"
+    },
+    {
+     "line": 172,
+     "aspect": "new place",
+     "words": "the subterranean depths"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 170,
+     "aspect": "new place",
+     "words": "the southern deserts",
+     "occ": [
+      "w20occ92",
+      "w3499",
+      "w5021"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ92"
+    },
+    {
+     "line": 172,
+     "aspect": "new place",
+     "words": "the forests",
+     "occ": [
+      "w20occ95",
+      "w2401"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ95"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w5429",
+   "surface": "highlands",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    172
+   ],
+   "context_lines": [
+    170,
+    172,
+    174
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 172,
+     "aspect": "terrain",
+     "words": "forests and highlands",
+     "occ": [
+      "w2401",
+      "w24occ17",
+      "w5429"
+     ],
+     "ref": "the_reckoning/betrayal#w2401"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 172,
+     "aspect": "new place",
+     "words": "the subterranean depths"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 172,
+     "aspect": "new place",
+     "words": "the forests",
+     "occ": [
+      "w20occ95",
+      "w2401"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ95"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 513,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w5430",
+   "surface": "subterranean depths",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    172
+   ],
+   "context_lines": [
+    170,
+    172,
+    174
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 170,
+     "aspect": "new place",
+     "words": "southern deserts",
+     "occ": [
+      "w3499",
+      "w5021"
+     ],
+     "ref": "the_reckoning/betrayal#w3499"
+    },
+    {
+     "line": 172,
+     "aspect": "new place",
+     "words": "forests",
+     "occ": [
+      "w2401"
+     ],
+     "ref": "the_reckoning/betrayal#w2401"
+    },
+    {
+     "line": 172,
+     "aspect": "new place",
+     "words": "highlands",
+     "occ": [
+      "w5429"
+     ],
+     "ref": "the_reckoning/betrayal#w5429"
+    },
+    {
+     "line": 172,
+     "aspect": "new place",
+     "words": "subterranean depths",
+     "occ": [
+      "w5430",
+      "w1088"
+     ],
+     "ref": "the_reckoning/betrayal#w5430"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 515,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Orbital Observation Aperture",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    185
+   ],
+   "context_lines": [
+    184,
+    185,
+    186
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 413,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w10occ42",
+   "surface": "The Crimson Citadel",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    210
+   ],
+   "context_lines": [
+    208,
+    210,
+    212
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 210,
+     "aspect": "shape_size",
+     "words": "slow ascent",
+     "occ": [
+      "w473",
+      "w4301"
+     ],
+     "ref": "the_reckoning/betrayal#w473"
+    },
+    {
+     "line": 210,
+     "aspect": "surroundings",
+     "words": "blue and green",
+     "occ": [
+      "w449",
+      "w24occ21",
+      "w1119"
+     ],
+     "ref": "the_reckoning/betrayal#w449"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 480,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w20occ106",
+   "surface": "the planet",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    210
+   ],
+   "context_lines": [
+    208,
+    210,
+    212
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 210,
+     "aspect": "appearance",
+     "words": "blue and green and beautiful",
+     "occ": [
+      "w449",
+      "w24occ21",
+      "w1119",
+      "w24occ22",
+      "w1056"
+     ],
+     "ref": "the_reckoning/betrayal#w449"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 210,
+     "aspect": "new place",
+     "words": "The Crimson Citadel",
+     "occ": [
+      "w10occ42",
+      "w2984occ3",
+      "w2985occ3"
+     ],
+     "ref": "the_reckoning/betrayal#w10occ42"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 479,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "Central Valley Ruins",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    225
+   ],
+   "context_lines": [
+    224,
+    225,
+    226
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 404,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w20occ110",
+   "surface": "the valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    233
+   ],
+   "context_lines": [
+    231,
+    233,
+    235
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 233,
+     "aspect": "appearance",
+     "words": "the valley still scarred by convergence forces",
+     "occ": [
+      "w20occ110",
+      "w2643occ2",
+      "w428",
+      "w4618occ3",
+      "w618occ7",
+      "w949occ7",
+      "w476occ4"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ110"
+    },
+    {
+     "line": 233,
+     "aspect": "terrain",
+     "words": "terrain at fundamental levels",
+     "occ": [
+      "w3128",
+      "w220occ6",
+      "w755",
+      "w4055"
+     ],
+     "ref": "the_reckoning/betrayal#w3128"
+    },
+    {
+     "line": 233,
+     "aspect": "structure",
+     "words": "stone fused into glass",
+     "occ": [
+      "w340occ7",
+      "w4842",
+      "w65occ5",
+      "w1227"
+     ],
+     "ref": "the_reckoning/betrayal#w340occ7"
+    },
+    {
+     "line": 233,
+     "aspect": "water",
+     "words": "water channels frozen then shattered",
+     "occ": [
+      "w571",
+      "w138occ3",
+      "w1921",
+      "w235occ2",
+      "w307occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w571"
+    },
+    {
+     "line": 233,
+     "aspect": "light_atmosphere",
+     "words": "atmospheric disturbances that made the air itself taste wrong",
+     "occ": [
+      "w3117",
+      "w5462",
+      "w60occ43",
+      "w393occ8",
+      "w20occ111",
+      "w1245",
+      "w271occ3",
+      "w4347",
+      "w1248"
+     ],
+     "ref": "the_reckoning/betrayal#w3117"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w571",
+   "surface": "water channels",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    233
+   ],
+   "context_lines": [
+    231,
+    233,
+    235
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 233,
+     "aspect": "terrain",
+     "words": "terrain at fundamental levels",
+     "occ": [
+      "w3128",
+      "w220occ6",
+      "w755",
+      "w4055"
+     ],
+     "ref": "the_reckoning/betrayal#w3128"
+    },
+    {
+     "line": 233,
+     "aspect": "structure",
+     "words": "stone fused into glass",
+     "occ": [
+      "w340occ7",
+      "w4842",
+      "w65occ5",
+      "w1227"
+     ],
+     "ref": "the_reckoning/betrayal#w340occ7"
+    },
+    {
+     "line": 233,
+     "aspect": "water",
+     "words": "water channels frozen then shattered",
+     "occ": [
+      "w571",
+      "w138occ3",
+      "w1921",
+      "w235occ2",
+      "w307occ2"
+     ],
+     "ref": "the_reckoning/betrayal#w571"
+    },
+    {
+     "line": 233,
+     "aspect": "light_atmosphere",
+     "words": "atmospheric disturbances that made the air itself taste wrong",
+     "occ": [
+      "w3117",
+      "w5462",
+      "w60occ43",
+      "w393occ8",
+      "w20occ111",
+      "w1245",
+      "w271occ3",
+      "w4347",
+      "w1248"
+     ],
+     "ref": "the_reckoning/betrayal#w3117"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 233,
+     "aspect": "new place",
+     "words": "the scarred valley"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 65,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w20occ131",
+   "surface": "the ocean",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    247
+   ],
+   "context_lines": [
+    245,
+    247,
+    249
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the mountains",
+     "occ": [
+      "w20occ132",
+      "w2184occ5"
+     ],
+     "ref": "the_reckoning/betrayal#w20occ132"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "The Tidecaller",
+     "occ": [
+      "w10occ46",
+      "w2699occ3"
+     ],
+     "ref": "the_reckoning/betrayal#w10occ46"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 515,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "the_reckoning/betrayal#w340occ7",
+   "surface": "stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_reckoning/betrayal#w20occ111",
+   "surface": "the air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "the ocean",
+   "seen_in": [
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131",
+    "the_reckoning/betrayal#w20occ131"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the mountains",
+   "seen_in": [
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ131"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132",
+    "the_reckoning/betrayal#w20occ132"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "mountain refuge",
+   "seen_in": [
+    "the_reckoning/betrayal#w717occ3"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w717occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Ash Giant territories",
+   "seen_in": [
+    "the_reckoning/betrayal#w4450occ15"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w4450occ15"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Ash Giants",
+   "seen_in": [
+    "the_reckoning/betrayal#w20occ25"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w10occ17"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Korrhan",
+   "seen_in": [
+    "the_reckoning/betrayal#w4366occ5"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w4587occ7"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the southern deserts",
+   "seen_in": [
+    "the_reckoning/betrayal#w301"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w20occ92"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the forests",
+   "seen_in": [
+    "the_reckoning/betrayal#w301",
+    "the_reckoning/betrayal#w5429"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w20occ95",
+    "the_reckoning/betrayal#w20occ95"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "southern deserts",
+   "seen_in": [
+    "the_reckoning/betrayal#w5430"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w3499"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "forests",
+   "seen_in": [
+    "the_reckoning/betrayal#w5430"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w2401"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "highlands",
+   "seen_in": [
+    "the_reckoning/betrayal#w5430"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w5429"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "subterranean depths",
+   "seen_in": [
+    "the_reckoning/betrayal#w5430"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w5430"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Crimson Citadel",
+   "seen_in": [
+    "the_reckoning/betrayal#w20occ106"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w10occ42"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Tidecaller",
+   "seen_in": [
+    "the_reckoning/betrayal#w20occ131"
+   ],
+   "refs": [
+    "the_reckoning/betrayal#w10occ46"
+   ],
+   "already_discovered": false
+  }
+ ],
+ "counts": {
+  "places": 31,
+  "skipped": 2,
+  "described": 13,
+  "no description": 14,
+  "unresolved": 3,
+  "incomplete": 1,
+  "facts": 28,
+  "unverified": 11,
+  "unauthorized": 1,
+  "unparsed_lines": 0,
+  "new_candidates": 5,
+  "model_seconds": 78.8
+ },
+ "seconds_total": 78.8,
+ "chapter_number": "015",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "3c42c336c678"
+ },
+ "source": {
+  "path": "book_03_the_reckoning/015_betrayal.md",
+  "sha256": "ef6dd47d4a5e1459d242446c9bf214760945c7d269c6abd6c9dba994de2e6ac7"
+ },
+ "discovery": {
+  "file": "015 locations.json",
+  "sha256": "3c42c336c678b8ec46944968f1366961776023d42d889b6c08d0137a3caddb1a",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

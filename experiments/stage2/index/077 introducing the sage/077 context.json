@@ -1,0 +1,5033 @@
+{
+ "chapter": "lessons_of_inheritance/introducing_the_sage",
+ "chapter_number": "077",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "d6a589f23a10",
+  "descriptions_sha": "324360bf8f53"
+ },
+ "source": {
+  "path": "book_14_lessons_of_inheritance/077_introducing_the_sage.md",
+  "sha256": "3c626b81bc403c134fd9aa1b3ed9f45e8e6f33acfb17e34df46f455575399bf1"
+ },
+ "subjects": [
+  {
+   "key": "chamber of unity",
+   "variants": [
+    {
+     "surface": "The Chamber of Unity",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w10occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w4897",
+     "occs": [
+      "w4897",
+      "w38",
+      "w3974"
+     ],
+     "line": 6,
+     "text": "Chamber of Unity",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Chamber of Unity",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "blazed with impossible light",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w7083",
+     "place": "The Chamber of Unity",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "center of a cosmic mandala",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2070",
+     "place": "The Chamber of Unity",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "the Five Mikas watched",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w20occ4",
+     "place": "The Chamber of Unity",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [
+    "The Chamber of Unity | place | The Chamber of Unity blazed with impossible light as Violet Mika's trial reached its crescendo."
+   ],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nThe Chamber of Unity | place | The Chamber of Unity blazed with impossible light as Violet Mika's trial reached its crescendo."
+  },
+  {
+   "key": "cosmic mandala",
+   "variants": [
+    {
+     "surface": "cosmic mandala",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w58"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w58",
+     "occs": [
+      "w58",
+      "w17804"
+     ],
+     "line": 6,
+     "text": "cosmic mandala",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cosmic mandala",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "blazed with impossible light",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w7083",
+     "place": "cosmic mandala",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "center of a cosmic mandala",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2070",
+     "place": "cosmic mandala",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "The Chamber of Unity blazed with impossible light",
+     "occ": [
+      "w10occ2",
+      "w4897",
+      "w38",
+      "w3974",
+      "w7083",
+      "w88",
+      "w802",
+      "w1136"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 695,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n6 | surroundings | The Chamber of Unity blazed with impossible light"
+  },
+  {
+   "key": "first tongue",
+   "variants": [
+    {
+     "surface": "the First Tongue",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ42"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678",
+     "occs": [
+      "w1678",
+      "w2047"
+     ],
+     "line": 6,
+     "text": "First Tongue",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ2",
+     "occs": [
+      "w1678occ2",
+      "w2047occ2"
+     ],
+     "line": 48,
+     "text": "First Tongue",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ3",
+     "occs": [
+      "w1678occ3",
+      "w2047occ3"
+     ],
+     "line": 50,
+     "text": "First Tongue",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ4",
+     "occs": [
+      "w1678occ4",
+      "w2047occ4"
+     ],
+     "line": 54,
+     "text": "First Tongue",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ5",
+     "occs": [
+      "w1678occ5",
+      "w2047occ5"
+     ],
+     "line": 61,
+     "text": "First Tongue",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ6",
+     "occs": [
+      "w1678occ6",
+      "w2047occ6"
+     ],
+     "line": 65,
+     "text": "First Tongue",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ7",
+     "occs": [
+      "w1678occ7",
+      "w2047occ7"
+     ],
+     "line": 69,
+     "text": "First Tongue",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ8",
+     "occs": [
+      "w1678occ8",
+      "w2047occ8"
+     ],
+     "line": 79,
+     "text": "First Tongue",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ10",
+     "occs": [
+      "w1678occ10",
+      "w2047occ9"
+     ],
+     "line": 105,
+     "text": "First Tongue",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ11",
+     "occs": [
+      "w1678occ11",
+      "w2047occ10"
+     ],
+     "line": 111,
+     "text": "First Tongue",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ12",
+     "occs": [
+      "w1678occ12",
+      "w2047occ11"
+     ],
+     "line": 113,
+     "text": "First Tongue",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ13",
+     "occs": [
+      "w1678occ13",
+      "w2047occ12"
+     ],
+     "line": 131,
+     "text": "First Tongue",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ14",
+     "occs": [
+      "w1678occ14",
+      "w2047occ13"
+     ],
+     "line": 139,
+     "text": "First Tongue",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1678occ15",
+     "occs": [
+      "w1678occ15",
+      "w2047occ14"
+     ],
+     "line": 167,
+     "text": "First Tongue",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     46,
+     48
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     61,
+     61
+    ],
+    [
+     65,
+     65
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     105,
+     105
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     113,
+     113
+    ],
+    [
+     131,
+     131
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     167,
+     167
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w1717occ5"
+    },
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w116"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 10,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 28,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 44,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 73,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 79,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1717occ4",
+     "occs": [
+      "w1717occ4"
+     ],
+     "line": 87,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 107,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 109,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w116occ5",
+     "occs": [
+      "w116occ5"
+     ],
+     "line": 119,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w116occ6",
+     "occs": [
+      "w116occ6"
+     ],
+     "line": 129,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1717occ5",
+     "occs": [
+      "w1717occ5"
+     ],
+     "line": 129,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "adjective"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w116occ7",
+     "occs": [
+      "w116occ7"
+     ],
+     "line": 149,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w116occ8",
+     "occs": [
+      "w116occ8"
+     ],
+     "line": 159,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1717occ6",
+     "occs": [
+      "w1717occ6"
+     ],
+     "line": 163,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "adjective"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w116occ9",
+     "occs": [
+      "w116occ9"
+     ],
+     "line": 169,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     73,
+     73
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     107,
+     107
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     119,
+     119
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     149,
+     149
+    ],
+    [
+     159,
+     159
+    ],
+    [
+     163,
+     163
+    ],
+    [
+     169,
+     169
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "earth",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    28,
+    44,
+    73,
+    79,
+    87,
+    107,
+    109,
+    119,
+    129,
+    149,
+    159,
+    163,
+    169
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "function",
+     "words": "awakened earth magic",
+     "occ": [
+      "w3114",
+      "w1717",
+      "w288"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3114",
+     "in_pass2": false
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "in the depths of the earth",
+     "occ": [
+      "w19occ7",
+      "w20occ17",
+      "w1088",
+      "w38occ10",
+      "w20occ18",
+      "w1717occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w19occ7",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 44,
+     "kind": "adjective",
+     "words": "daughter of earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 73,
+     "kind": "place",
+     "words": "realms beyond Earth's protective embrace",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 79,
+     "kind": "place",
+     "words": "ancient libraries of Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 87,
+     "kind": "adjective",
+     "words": "her earth magic",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 107,
+     "kind": "place",
+     "words": "visions of Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 109,
+     "kind": "place",
+     "words": "Earth in transformation",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 119,
+     "kind": "place",
+     "words": "back to Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 129,
+     "kind": "adjective",
+     "words": "grew on Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 149,
+     "kind": "place",
+     "words": "return to Earth",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 159,
+     "kind": "place",
+     "words": "Earth's libraries and learning centers",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 163,
+     "kind": "adjective",
+     "words": "earth and time",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 169,
+     "kind": "place",
+     "words": "back to Earth",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.7,
+    "truncated": false,
+    "prompt_tokens": 2074,
+    "generated_tokens": 225,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | adjective\no2 | place\no3 | adjective\no4 | place\no5 | place\no6 | adjective\no7 | place\no8 | place\no9 | place\no10 | adjective\no11 | adjective\no12 | place\no13 | place\no14 | adjective\no15 | place\n10 | function | awakened earth magic\n28 | surroundings | in the depths of the earth\n44 | adjective | daughter of earth\n73 | place | realms beyond Earth's protective embrace\n79 | place | ancient libraries of Earth\n87 | adjective | her earth magic\n107 | place | visions of Earth\n109 | place | Earth in transformation\n119 | place | back to Earth\n129 | adjective | grew on Earth\n149 | place | return to Earth\n159 | place | Earth's libraries and learning centers\n163 | adjective | earth and time\n169 | place | back to Earth"
+  },
+  {
+   "key": "moon",
+   "variants": [
+    {
+     "surface": "the Moon",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ71"
+    },
+    {
+     "surface": "The Moon",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w10occ43"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16116",
+     "occs": [
+      "w16116"
+     ],
+     "line": 10,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w269",
+     "occs": [
+      "w269"
+     ],
+     "line": 44,
+     "text": "moon",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16116occ2",
+     "occs": [
+      "w16116occ2"
+     ],
+     "line": 79,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16116occ3",
+     "occs": [
+      "w16116occ3"
+     ],
+     "line": 83,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16116occ4",
+     "occs": [
+      "w16116occ4"
+     ],
+     "line": 93,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16116occ5",
+     "occs": [
+      "w16116occ5"
+     ],
+     "line": 97,
+     "text": "Moon",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16116occ6",
+     "occs": [
+      "w16116occ6"
+     ],
+     "line": 107,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16116occ7",
+     "occs": [
+      "w16116occ7"
+     ],
+     "line": 159,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w269occ2",
+     "occs": [
+      "w269occ2"
+     ],
+     "line": 163,
+     "text": "moon",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     83,
+     83
+    ],
+    [
+     93,
+     93
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     107,
+     107
+    ],
+    [
+     159,
+     159
+    ],
+    [
+     163,
+     163
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Moon",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "The Moon",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    44,
+    79,
+    83,
+    93,
+    97,
+    107,
+    159,
+    163
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 79,
+     "words": "crystalline cities gleaming despite their ruins",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w36occ3",
+     "place": "the Moon",
+     "verdict": "yes"
+    },
+    {
+     "line": 79,
+     "words": "Around them",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1207occ2",
+     "place": "the Moon",
+     "verdict": "no"
+    },
+    {
+     "line": 159,
+     "words": "crystalline ruins",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w36occ4",
+     "place": "The Moon",
+     "verdict": "yes"
+    },
+    {
+     "line": 159,
+     "words": "morning mist",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1671",
+     "place": "The Moon",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 79,
+     "kind": "appearance",
+     "words": "crystalline cities gleaming despite their ruins",
+     "occ": [
+      "w36occ3",
+      "w718",
+      "w7564",
+      "w2100",
+      "w48occ15",
+      "w1110"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w36occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 83,
+     "kind": "former_state",
+     "words": "lies in ruins",
+     "occ": [
+      "w3889",
+      "w19occ25",
+      "w1110occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3889",
+     "in_pass2": false
+    },
+    {
+     "line": 83,
+     "kind": "guardian",
+     "words": "its defenders scattered",
+     "occ": [
+      "w265occ6",
+      "w5108",
+      "w783"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w265occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 83,
+     "kind": "function",
+     "words": "its artifacts drained of power",
+     "occ": [
+      "w265occ7",
+      "w9177",
+      "w7622",
+      "w38occ48",
+      "w2566occ3"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w265occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 159,
+     "kind": "appearance",
+     "words": "crystalline ruins",
+     "occ": [
+      "w36occ4",
+      "w1110occ3"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w36occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 159,
+     "kind": "surroundings",
+     "words": "morning mist",
+     "occ": [
+      "w1671",
+      "w1363"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1671",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 10,
+     "kind": "figurative",
+     "words": "greater than the sum of its parts",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 44,
+     "kind": "figurative",
+     "words": "daughter of earth and moon",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 93,
+     "kind": "figurative",
+     "words": "anchor against the chaos",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 97,
+     "kind": "place",
+     "words": "lunar realm",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 107,
+     "kind": "place",
+     "words": "Moon Kingdom",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.6,
+    "truncated": false,
+    "prompt_tokens": 1646,
+    "generated_tokens": 186,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | place\no4 | place\no5 | figurative\no6 | place\no7 | place\no8 | place\no9 | figurative\nf1 | yes\nf2 | no\nf3 | yes\nf4 | no\n10 | figurative | greater than the sum of its parts\n44 | figurative | daughter of earth and moon\n79 | appearance | crystalline cities gleaming despite their ruins\n83 | former_state | lies in ruins\n83 | guardian | its defenders scattered\n83 | function | its artifacts drained of power\n93 | figurative | anchor against the chaos\n97 | place | lunar realm\n107 | place | Moon Kingdom\n159 | appearance | crystalline ruins\n159 | surroundings | morning mist"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ12"
+    },
+    {
+     "surface": "The chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w10occ9"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w4897",
+     "occs": [
+      "w4897"
+     ],
+     "line": 6,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 12,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 16,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 24,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 28,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 50,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2662occ6",
+     "occs": [
+      "w2662occ6"
+     ],
+     "line": 59,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2662occ7",
+     "occs": [
+      "w2662occ7"
+     ],
+     "line": 69,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2662occ8",
+     "occs": [
+      "w2662occ8"
+     ],
+     "line": 77,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2662occ9",
+     "occs": [
+      "w2662occ9"
+     ],
+     "line": 189,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     59,
+     59
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     77,
+     77
+    ],
+    [
+     189,
+     189
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 8
+    },
+    {
+     "surface": "The chamber",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    12,
+    16,
+    24,
+    28,
+    50,
+    59,
+    69,
+    77,
+    189
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 12,
+     "words": "golden radiance",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3008",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "spirals",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w591",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "the chamber",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w20occ12",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "barriers between realms",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3608",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 50,
+     "words": "faint harmonic hum",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1839",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 69,
+     "words": "symbols blazed brighter",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w6460occ2",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 69,
+     "words": "weight of the First Tongue",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w343occ2",
+     "place": "the chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 69,
+     "words": "the chamber",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w20occ63",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "walls flowing like liquid starlight",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1114",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "walls",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1114",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "Ancient symbols blazed to life along every surface",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3709",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "vast amphitheater",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2181occ2",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "in Echo Temple",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w19occ6",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "in the depths of the earth",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w19occ7",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "in the space between stars",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w19occ8",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "ground that was both stone and cosmos",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w196",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "Crystalline formations rose from ground",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w6114",
+     "place": "The chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "galaxies wheeled in patterns",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10920",
+     "place": "The chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 59,
+     "words": "The chamber’s crystalline formations flared",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10occ21",
+     "place": "The chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "appearance",
+     "words": "The Chamber of Unity blazed with impossible light",
+     "occ": [
+      "w10occ2",
+      "w4897",
+      "w38",
+      "w3974",
+      "w7083",
+      "w88",
+      "w802",
+      "w1136"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "sending spirals of pure possibility upward through the chamber and beyond",
+     "occ": [
+      "w628",
+      "w591",
+      "w38occ6",
+      "w39",
+      "w2419",
+      "w1135",
+      "w35occ2",
+      "w20occ12",
+      "w2662",
+      "w24occ2",
+      "w378"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w628",
+     "in_pass2": true
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "The very air began to thrum with frequencies older than human civilization",
+     "occ": [
+      "w10occ6",
+      "w1593",
+      "w1245",
+      "w577",
+      "w71occ5",
+      "w10926",
+      "w88occ5",
+      "w113",
+      "w4204",
+      "w253occ2",
+      "w5447",
+      "w709"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "appearance",
+     "words": "walls flowing like liquid starlight",
+     "occ": [
+      "w1114",
+      "w94occ2",
+      "w32occ2",
+      "w33",
+      "w2749"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1114",
+     "in_pass2": true
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "Ancient symbols blazed to life along every surface",
+     "occ": [
+      "w3709",
+      "w6460",
+      "w7083occ2",
+      "w71occ10",
+      "w452",
+      "w430",
+      "w1116",
+      "w398"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3709",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "Crystalline formations rose from ground that was both stone and cosmos",
+     "occ": [
+      "w6114",
+      "w1389",
+      "w422",
+      "w63occ2",
+      "w196",
+      "w60occ8",
+      "w69occ3",
+      "w689",
+      "w340",
+      "w24occ7",
+      "w6808"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w6114",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "galaxies wheeled in patterns that spelled out wisdom in languages lost to time",
+     "occ": [
+      "w10920",
+      "w11437",
+      "w19occ9",
+      "w97",
+      "w60occ9",
+      "w18537",
+      "w725",
+      "w3432",
+      "w19occ10",
+      "w6056",
+      "w314",
+      "w71occ11",
+      "w328occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10920",
+     "in_pass2": true
+    },
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "a faint harmonic hum rippled through the chamber",
+     "occ": [
+      "w27occ11",
+      "w1839",
+      "w112",
+      "w4495",
+      "w87",
+      "w35occ6",
+      "w20occ46",
+      "w2662occ5"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w27occ11",
+     "in_pass2": true
+    },
+    {
+     "line": 59,
+     "kind": "appearance",
+     "words": "The chamber’s crystalline formations flared in response",
+     "occ": [
+      "w10occ21",
+      "w2662occ6",
+      "p4552occ4",
+      "w36occ2",
+      "w1389occ3",
+      "w5076",
+      "w19occ18",
+      "w581occ4"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10occ21",
+     "in_pass2": true
+    },
+    {
+     "line": 69,
+     "kind": "appearance",
+     "words": "the chamber’s symbols blazed brighter",
+     "occ": [
+      "w20occ63",
+      "w2662occ7",
+      "p4552occ7",
+      "w6460occ2",
+      "w7083occ3",
+      "w7084"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w20occ63",
+     "in_pass2": true
+    },
+    {
+     "line": 77,
+     "kind": "former_state",
+     "words": "Where before they had stood in an earthen chamber",
+     "occ": [
+      "w2273",
+      "w326",
+      "w139occ3",
+      "w98occ14",
+      "w464occ3",
+      "w19occ22",
+      "w1138occ2",
+      "w4857",
+      "w2662occ8"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2273",
+     "in_pass2": false
+    },
+    {
+     "line": 77,
+     "kind": "surroundings",
+     "words": "a cosmic observatory—a vast platform suspended between dimensions",
+     "occ": [
+      "w27occ19",
+      "w58occ6",
+      "w7297",
+      "p9occ12",
+      "w27occ20",
+      "w2181occ3",
+      "w2842",
+      "w2491",
+      "w22occ5",
+      "w250occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w27occ19",
+     "in_pass2": false
+    },
+    {
+     "line": 189,
+     "kind": "surroundings",
+     "words": "their voices echoed one final time through the chamber",
+     "occ": [
+      "w48occ26",
+      "w2284occ4",
+      "w2236occ2",
+      "w556occ12",
+      "w1046occ5",
+      "w328occ11",
+      "w35occ18",
+      "w20occ176",
+      "w2662occ9"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w48occ26",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 8.1,
+    "truncated": false,
+    "prompt_tokens": 1702,
+    "generated_tokens": 367,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | yes\nf7 | no\nf8 | yes\nf9 | yes\nf10 | yes\nf11 | yes\nf12 | yes\nf13 | no\nf14 | no\nf15 | no\nf16 | yes\nf17 | yes\nf18 | no\nf19 | yes\n6 | appearance | The Chamber of Unity blazed with impossible light\n12 | surroundings | sending spirals of pure possibility upward through the chamber and beyond\n16 | surroundings | The very air began to thrum with frequencies older than human civilization\n24 | appearance | walls flowing like liquid starlight\n24 | surroundings | Ancient symbols blazed to life along every surface\n28 | appearance | Crystalline formations rose from ground that was both stone and cosmos\n28 | surroundings | galaxies wheeled in patterns that spelled out wisdom in languages lost to time\n50 | surroundings | a faint harmonic hum rippled through the chamber\n59 | appearance | The chamber's crystalline formations flared in response\n69 | appearance | the chamber's symbols blazed brighter\n77 | former_state | Where before they had stood in an earthen chamber\n77 | surroundings | a cosmic observatory—a vast platform suspended between dimensions\n189 | surroundings | their voices echoed one final time through the chamber"
+  },
+  {
+   "key": "echo temple",
+   "variants": [
+    {
+     "surface": "Echo Temple",
+     "types": [
+      "region",
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w9131"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w9131",
+     "occs": [
+      "w9131",
+      "w9068"
+     ],
+     "line": 28,
+     "text": "Echo Temple",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w9131occ2",
+     "occs": [
+      "w9131occ2",
+      "w9068occ2"
+     ],
+     "line": 177,
+     "text": "Echo Temple",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w9131occ3",
+     "occs": [
+      "w9131occ3",
+      "w9068occ3"
+     ],
+     "line": 193,
+     "text": "Echo Temple",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     177,
+     177
+    ],
+    [
+     193,
+     193
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Echo Temple",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    177,
+    193
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "vast amphitheater",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2181occ2",
+     "place": "Echo Temple",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "ground that was both stone and cosmos",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w196",
+     "place": "Echo Temple",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "galaxies wheeled in patterns",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10920",
+     "place": "Echo Temple",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "Crystalline formations rose",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w6114",
+     "place": "Echo Temple",
+     "verdict": "yes"
+    },
+    {
+     "line": 177,
+     "words": "more mundane reality",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w359occ6",
+     "place": "Echo Temple",
+     "verdict": "no"
+    },
+    {
+     "line": 193,
+     "words": "sudden silence",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2308occ2",
+     "place": "Echo Temple",
+     "verdict": "no"
+    },
+    {
+     "line": 193,
+     "words": "ancient slumber",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w821occ9",
+     "place": "Echo Temple",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "in the depths of the earth, and in the space between stars",
+     "occ": [
+      "w19occ7",
+      "w20occ17",
+      "w1088",
+      "w38occ10",
+      "w20occ18",
+      "w1717occ2",
+      "p26occ19",
+      "w24occ6",
+      "w19occ8",
+      "w20occ19",
+      "w190occ2",
+      "w22occ3",
+      "w1133"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w19occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "Crystalline formations rose from ground that was both stone and cosmos",
+     "occ": [
+      "w6114",
+      "w1389",
+      "w422",
+      "w63occ2",
+      "w196",
+      "w60occ8",
+      "w69occ3",
+      "w689",
+      "w340",
+      "w24occ7",
+      "w6808"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w6114",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "galaxies wheeled in patterns that spelled out wisdom in languages lost to time",
+     "occ": [
+      "w10920",
+      "w11437",
+      "w19occ9",
+      "w97",
+      "w60occ9",
+      "w18537",
+      "w725",
+      "w3432",
+      "w19occ10",
+      "w6056",
+      "w314",
+      "w71occ11",
+      "w328occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10920",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "becoming a vast amphitheater",
+     "occ": [
+      "w1204occ2",
+      "w27occ3",
+      "w2181occ2",
+      "w16006"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1204occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 177,
+     "kind": "surroundings",
+     "words": "the more mundane reality of Echo Temple",
+     "occ": [
+      "w20occ166",
+      "w359occ6",
+      "w5750",
+      "w62occ9",
+      "w38occ103",
+      "w9131occ2",
+      "w9068occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w20occ166",
+     "in_pass2": true
+    },
+    {
+     "line": 193,
+     "kind": "former_state",
+     "words": "returned to its ancient slumber",
+     "occ": [
+      "w272",
+      "w71occ99",
+      "w265occ12",
+      "w821occ9",
+      "w17371"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w272",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 967,
+    "generated_tokens": 149,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | no\nf6 | no\nf7 | yes\n28 | surroundings | in the depths of the earth, and in the space between stars\n28 | surroundings | Crystalline formations rose from ground that was both stone and cosmos\n28 | surroundings | galaxies wheeled in patterns that spelled out wisdom in languages lost to time\n28 | surroundings | becoming a vast amphitheater\n177 | surroundings | the more mundane reality of Echo Temple\n193 | former_state | returned to its ancient slumber"
+  },
+  {
+   "key": "depths of the earth",
+   "variants": [
+    {
+     "surface": "the depths of the earth",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ17"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1088",
+     "occs": [
+      "w1088",
+      "w38occ10",
+      "w20occ18",
+      "w1717occ2"
+     ],
+     "line": 28,
+     "text": "depths of the earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the depths of the earth",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "vast amphitheater",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2181occ2",
+     "place": "the depths of the earth",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "in the depths of the earth",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w19occ7",
+     "place": "the depths of the earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "ground that was both stone and cosmos",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w196",
+     "place": "the depths of the earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "galaxies wheeled in patterns",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10920",
+     "place": "the depths of the earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "Crystalline formations rose from ground that was both stone and cosmos, while overhead, galaxies wheeled in patterns",
+     "occ": [
+      "w6114",
+      "w1389",
+      "w422",
+      "w63occ2",
+      "w196",
+      "w60occ8",
+      "w69occ3",
+      "w689",
+      "w340",
+      "w24occ7",
+      "w6808",
+      "p26occ20",
+      "w312occ3",
+      "w6038",
+      "p26occ21",
+      "w10920",
+      "w11437",
+      "w19occ9",
+      "w97"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w6114",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 733,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | no\n28 | surroundings | crystalline formations rose from ground that was both stone and cosmos, while overhead, galaxies wheeled in patterns"
+  },
+  {
+   "key": "space between stars",
+   "variants": [
+    {
+     "surface": "the space between stars",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ19"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w190occ2",
+     "occs": [
+      "w190occ2",
+      "w22occ3",
+      "w1133"
+     ],
+     "line": 28,
+     "text": "space between stars",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the space between stars",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "vast amphitheater",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2181occ2",
+     "place": "the space between stars",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "in the space between stars",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w19occ8",
+     "place": "the space between stars",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "ground that was both stone and cosmos",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w196",
+     "place": "the space between stars",
+     "verdict": "yes"
+    },
+    {
+     "line": 28,
+     "words": "galaxies wheeled in patterns",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10920",
+     "place": "the space between stars",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "galaxies wheeled in patterns that spelled out wisdom in languages lost to time",
+     "occ": [
+      "w10920",
+      "w11437",
+      "w19occ9",
+      "w97",
+      "w60occ9",
+      "w18537",
+      "w725",
+      "w3432",
+      "w19occ10",
+      "w6056",
+      "w314",
+      "w71occ11",
+      "w328occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10920",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "appearance",
+     "words": "Crystalline formations rose from ground that was both stone and cosmos",
+     "occ": [
+      "w6114",
+      "w1389",
+      "w422",
+      "w63occ2",
+      "w196",
+      "w60occ8",
+      "w69occ3",
+      "w689",
+      "w340",
+      "w24occ7",
+      "w6808"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w6114",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "spatial",
+     "words": "in the space between stars",
+     "occ": [
+      "w19occ8",
+      "w20occ19",
+      "w190occ2",
+      "w22occ3",
+      "w1133"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w19occ8",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 733,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | yes\n28 | surroundings | galaxies wheeled in patterns that spelled out wisdom in languages lost to time\n28 | appearance | Crystalline formations rose from ground that was both stone and cosmos\n28 | spatial | in the space between stars"
+  },
+  {
+   "key": "crystalline formations",
+   "variants": [
+    {
+     "surface": "Crystalline formations",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w6114"
+    },
+    {
+     "surface": "crystalline formations",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w36"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w6114",
+     "occs": [
+      "w6114",
+      "w1389"
+     ],
+     "line": 28,
+     "text": "Crystalline formations",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w36",
+     "occs": [
+      "w36",
+      "w1389occ2"
+     ],
+     "line": 40,
+     "text": "crystalline formations",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w36occ2",
+     "occs": [
+      "w36occ2",
+      "w1389occ3"
+     ],
+     "line": 59,
+     "text": "crystalline formations",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     59,
+     59
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ground",
+   "variants": [
+    {
+     "surface": "ground",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w196"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w196",
+     "occs": [
+      "w196"
+     ],
+     "line": 28,
+     "text": "ground",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "galaxies",
+   "variants": [
+    {
+     "surface": "galaxies",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w10920"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10920",
+     "occs": [
+      "w10920"
+     ],
+     "line": 28,
+     "text": "galaxies",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "galaxies",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 28,
+     "words": "vast amphitheater",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2181occ2",
+     "place": "galaxies",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "ground that was both stone and cosmos",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w196",
+     "place": "galaxies",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "space between stars",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w190occ2",
+     "place": "galaxies",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "Crystalline formations",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w6114",
+     "place": "galaxies",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "vast",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2181occ2",
+     "place": "galaxies",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "Echo Temple, in the depths of the earth",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w9131",
+     "place": "galaxies",
+     "verdict": "no"
+    },
+    {
+     "line": 28,
+     "words": "in the space between stars",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w19occ8",
+     "place": "galaxies",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 28,
+     "kind": "place",
+     "words": "galaxies wheeled in patterns that spelled out wisdom in languages lost to time",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 760,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n28 | place | galaxies wheeled in patterns that spelled out wisdom in languages lost to time"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "the stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ50"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 28,
+     "text": "stone",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 34,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 57,
+     "text": "stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     56,
+     57
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "five mikas",
+   "variants": [
+    {
+     "surface": "The Five Mikas",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w10occ38"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2023",
+     "occs": [
+      "w2023",
+      "w14874"
+     ],
+     "line": 6,
+     "text": "Five Mikas",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2023occ2",
+     "occs": [
+      "w2023occ2",
+      "w14874occ2"
+     ],
+     "line": 16,
+     "text": "Five Mikas",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2023occ3",
+     "occs": [
+      "w2023occ3",
+      "w14874occ3"
+     ],
+     "line": 36,
+     "text": "Five Mikas",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2023occ4",
+     "occs": [
+      "w2023occ4",
+      "w14874occ4"
+     ],
+     "line": 38,
+     "text": "Five Mikas",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2023occ5",
+     "occs": [
+      "w2023occ5",
+      "w14874occ5"
+     ],
+     "line": 59,
+     "text": "Five Mikas",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2023occ6",
+     "occs": [
+      "w2023occ6",
+      "w14874occ6"
+     ],
+     "line": 125,
+     "text": "Five Mikas",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2023occ7",
+     "occs": [
+      "w2023occ7",
+      "w14874occ7"
+     ],
+     "line": 177,
+     "text": "Five Mikas",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2023occ8",
+     "occs": [
+      "w2023occ8",
+      "w14874occ8"
+     ],
+     "line": 189,
+     "text": "Five Mikas",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     59,
+     59
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     177,
+     177
+    ],
+    [
+     189,
+     189
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Five Mikas",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    16,
+    36,
+    38,
+    59,
+    125,
+    127,
+    177,
+    189
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 127,
+     "words": "droplet of the primordial ocean",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w5880",
+     "place": "The Five Mikas",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 1381,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | no"
+  },
+  {
+   "key": "perfect pentagram",
+   "variants": [
+    {
+     "surface": "a perfect pentagram",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w27occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w585occ2",
+     "occs": [
+      "w585occ2",
+      "w18540"
+     ],
+     "line": 38,
+     "text": "perfect pentagram",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a perfect pentagram",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "perfect pentagram",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w585occ2",
+     "place": "a perfect pentagram",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "around their creator",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w267occ3",
+     "place": "a perfect pentagram",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "glow with their elemental signature",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1791",
+     "place": "a perfect pentagram",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "Blue with the depths of oceans",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w7953occ2",
+     "place": "a perfect pentagram",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "Green with the patience of forests",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2149occ2",
+     "place": "a perfect pentagram",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "Red with the creativity of stars being born",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3506",
+     "place": "a perfect pentagram",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "White with the clarity of mountain peaks",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w14851",
+     "place": "a perfect pentagram",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "Violet with the mystery of spaces between realities",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w7220occ3",
+     "place": "a perfect pentagram",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "around their creator",
+     "occ": [
+      "w267occ3",
+      "w48occ7",
+      "w18534occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w267occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 774,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\n38 | surroundings | around their creator"
+  },
+  {
+   "key": "bridge-builders",
+   "variants": [
+    {
+     "surface": "The bridge-builders",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w10occ54"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w283occ2",
+     "occs": [
+      "w283occ2",
+      "p176",
+      "w2536"
+     ],
+     "line": 40,
+     "text": "bridge-builders",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w283occ7",
+     "occs": [
+      "w283occ7",
+      "p189occ11",
+      "w2536occ2"
+     ],
+     "line": 173,
+     "text": "bridge-builders",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w283occ8",
+     "occs": [
+      "w283occ8",
+      "p189occ12",
+      "w2536occ3"
+     ],
+     "line": 195,
+     "text": "bridge-builders",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ],
+    [
+     173,
+     173
+    ],
+    [
+     193,
+     197
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "river",
+   "variants": [
+    {
+     "surface": "The river",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w10occ20"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1361",
+     "occs": [
+      "w1361"
+     ],
+     "line": 57,
+     "text": "river",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     57
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The river",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    56,
+    57
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 57,
+     "words": "bends",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w6754",
+     "place": "The river",
+     "verdict": "yes"
+    },
+    {
+     "line": 57,
+     "words": "stone",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w340occ3",
+     "place": "The river",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 57,
+     "kind": "rule",
+     "words": "The river bends where the stone yields.",
+     "occ": [
+      "w10occ20",
+      "w1361",
+      "w6754",
+      "w29",
+      "w20occ50",
+      "w340occ3",
+      "w3418",
+      "p123occ17"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10occ20",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 606,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n57 | rule | The river bends where the stone yields."
+  },
+  {
+   "key": "floor",
+   "variants": [
+    {
+     "surface": "the floor",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ59"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3710",
+     "occs": [
+      "w3710"
+     ],
+     "line": 67,
+     "text": "floor",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     67,
+     67
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "mages guild",
+   "variants": [
+    {
+     "surface": "The Mages Guild",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w10occ34"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w11274",
+     "occs": [
+      "w11274",
+      "w16135"
+     ],
+     "line": 67,
+     "text": "Mages Guild",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w11274occ2",
+     "occs": [
+      "w11274occ2",
+      "w16135occ2"
+     ],
+     "line": 111,
+     "text": "Mages Guild",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w11274occ3",
+     "occs": [
+      "w11274occ3",
+      "w16135occ3"
+     ],
+     "line": 149,
+     "text": "Mages Guild",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     67,
+     67
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     149,
+     149
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Mages Guild",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    67,
+    111,
+    149
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 67,
+     "kind": "function",
+     "words": "The Mages Guild will need not only historians, but translators—those who can bridge the primal language of creation with the tongues of mortal minds.",
+     "occ": [
+      "w10occ24",
+      "w11274",
+      "w16135",
+      "w872occ4",
+      "w537",
+      "w51occ9",
+      "w507occ2",
+      "w18554",
+      "p106occ20",
+      "w55occ8",
+      "w18555",
+      "p740occ2",
+      "w407occ2",
+      "w81occ8",
+      "w641",
+      "w283occ3",
+      "w20occ61",
+      "w6939occ2",
+      "w645occ4",
+      "w38occ36",
+      "w924occ2",
+      "w88occ25",
+      "w20occ62",
+      "w10067",
+      "w38occ37",
+      "w3011",
+      "w3228",
+      "p123occ22"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10occ24",
+     "in_pass2": false
+    },
+    {
+     "line": 111,
+     "kind": "surroundings",
+     "words": "The organization that will guide humanity's magical awakening.",
+     "occ": [
+      "w10occ35",
+      "w6345",
+      "w60occ45",
+      "w872occ8",
+      "w683",
+      "w7416occ2",
+      "p117occ20",
+      "w374occ2",
+      "w6039occ4",
+      "p123occ43"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10occ35",
+     "in_pass2": false
+    },
+    {
+     "line": 149,
+     "kind": "function",
+     "words": "The Mages Guild will have need of historians who understand the true scope of human potential.",
+     "occ": [
+      "w10occ40",
+      "w11274occ3",
+      "w16135occ3",
+      "w872occ19",
+      "w243occ17",
+      "w537occ4",
+      "w38occ90",
+      "w18554occ2",
+      "w81occ13",
+      "w737occ2",
+      "w20occ141",
+      "w923occ4",
+      "w6051occ2",
+      "w38occ91",
+      "w5447occ3",
+      "w40occ2",
+      "p123occ59"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w10occ40",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 850,
+    "generated_tokens": 107,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\n67 | function | The Mages Guild will need not only historians, but translators—those who can bridge the primal language of creation with the tongues of mortal minds.\n111 | surroundings | The organization that will guide humanity's magical awakening.\n149 | function | The Mages Guild will have need of historians who understand the true scope of human potential."
+  },
+  {
+   "key": "place",
+   "variants": [
+    {
+     "surface": "this place",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w530occ2"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2711",
+     "occs": [
+      "w2711"
+     ],
+     "line": 73,
+     "text": "place",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2711occ2",
+     "occs": [
+      "w2711occ2"
+     ],
+     "line": 145,
+     "text": "place",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     73,
+     73
+    ],
+    [
+     145,
+     145
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "realms beyond earth",
+   "variants": [
+    {
+     "surface": "realms beyond Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w284occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w284occ2",
+     "occs": [
+      "w284occ2",
+      "w378occ4",
+      "w116"
+     ],
+     "line": 73,
+     "text": "realms beyond Earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     73,
+     73
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "realms beyond Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    73
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 73,
+     "kind": "surroundings",
+     "words": "realms beyond Earth's protective embrace",
+     "occ": [
+      "w284occ2",
+      "w378occ4",
+      "w116",
+      "p117occ8",
+      "w6053",
+      "w9397occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w284occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 629,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n73 | surroundings | realms beyond Earth's protective embrace"
+  },
+  {
+   "key": "space",
+   "variants": [
+    {
+     "surface": "the space",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ69"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w190",
+     "occs": [
+      "w190"
+     ],
+     "line": 24,
+     "text": "space",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w190occ2",
+     "occs": [
+      "w190occ2"
+     ],
+     "line": 28,
+     "text": "space",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w190occ3",
+     "occs": [
+      "w190occ3"
+     ],
+     "line": 77,
+     "text": "space",
+     "pass1": "model"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w190occ4",
+     "occs": [
+      "w190occ4"
+     ],
+     "line": 83,
+     "text": "space",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w190occ5",
+     "occs": [
+      "w190occ5"
+     ],
+     "line": 89,
+     "text": "space",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w190occ6",
+     "occs": [
+      "w190occ6"
+     ],
+     "line": 161,
+     "text": "space",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w190occ7",
+     "occs": [
+      "w190occ7"
+     ],
+     "line": 197,
+     "text": "space",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     77,
+     77
+    ],
+    [
+     83,
+     83
+    ],
+    [
+     89,
+     89
+    ],
+    [
+     161,
+     161
+    ],
+    [
+     197,
+     197
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "earthen chamber",
+   "variants": [
+    {
+     "surface": "an earthen chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w1138occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w4857",
+     "occs": [
+      "w4857",
+      "w2662occ8"
+     ],
+     "line": 77,
+     "text": "earthen chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     77,
+     77
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "an earthen chamber",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    77
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 77,
+     "words": "a vast platform",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w27occ20",
+     "place": "an earthen chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 77,
+     "words": "suspended between dimensions",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2491",
+     "place": "an earthen chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 77,
+     "kind": "former_state",
+     "words": "an earthen chamber",
+     "occ": [
+      "w1138occ2",
+      "w4857",
+      "w2662occ8"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1138occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 683,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n77 | former_state | an earthen chamber"
+  },
+  {
+   "key": "cosmic observatory",
+   "variants": [
+    {
+     "surface": "a cosmic observatory",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w27occ19"
+    },
+    {
+     "surface": "the cosmic observatory",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ81"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w58occ6",
+     "occs": [
+      "w58occ6",
+      "w7297"
+     ],
+     "line": 77,
+     "text": "cosmic observatory",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w58occ8",
+     "occs": [
+      "w58occ8",
+      "w7297occ2"
+     ],
+     "line": 89,
+     "text": "cosmic observatory",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w58occ11",
+     "occs": [
+      "w58occ11",
+      "w7297occ3"
+     ],
+     "line": 107,
+     "text": "cosmic observatory",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w58occ19",
+     "occs": [
+      "w58occ19",
+      "w7297occ4"
+     ],
+     "line": 155,
+     "text": "cosmic observatory",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w58occ24",
+     "occs": [
+      "w58occ24",
+      "w7297occ5"
+     ],
+     "line": 177,
+     "text": "cosmic observatory",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     77,
+     77
+    ],
+    [
+     89,
+     89
+    ],
+    [
+     107,
+     107
+    ],
+    [
+     155,
+     155
+    ],
+    [
+     177,
+     177
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a cosmic observatory",
+     "status": "described",
+     "facts": 4
+    },
+    {
+     "surface": "the cosmic observatory",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    77,
+    79,
+    89,
+    107,
+    155,
+    177
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 77,
+     "words": "a vast platform suspended between dimensions",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w27occ20",
+     "place": "a cosmic observatory",
+     "verdict": "yes"
+    },
+    {
+     "line": 77,
+     "words": "a cosmic observatory",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w27occ19",
+     "place": "a cosmic observatory",
+     "verdict": "yes"
+    },
+    {
+     "line": 79,
+     "words": "the Moon, its crystalline cities gleaming despite their ruins",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w20occ71",
+     "place": "a cosmic observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 79,
+     "words": "the ancient libraries of Earth",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w20occ72",
+     "place": "a cosmic observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 89,
+     "words": "the cosmic observatory",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w20occ81",
+     "place": "the cosmic observatory",
+     "verdict": "yes"
+    },
+    {
+     "line": 107,
+     "words": "the cosmic observatory",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w20occ100",
+     "place": "the cosmic observatory",
+     "verdict": "yes"
+    },
+    {
+     "line": 107,
+     "words": "visions of Earth",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w8823",
+     "place": "the cosmic observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 155,
+     "words": "the cosmic observatory",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w20occ146",
+     "place": "the cosmic observatory",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 77,
+     "kind": "appearance",
+     "words": "a vast platform suspended between dimensions",
+     "occ": [
+      "w27occ20",
+      "w2181occ3",
+      "w2842",
+      "w2491",
+      "w22occ5",
+      "w250occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w27occ20",
+     "in_pass2": true
+    },
+    {
+     "line": 79,
+     "kind": "surroundings",
+     "words": "reality opened like flower petals, revealing glimpses of distant realms",
+     "occ": [
+      "w62occ4",
+      "w1407",
+      "w32occ8",
+      "w8254",
+      "w16734",
+      "p26occ68",
+      "w4195",
+      "w7055",
+      "w38occ39",
+      "w1707",
+      "w284occ3"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w62occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 89,
+     "kind": "function",
+     "words": "shifted once more, revealing a figure that had been waiting in the space between moments",
+     "occ": [
+      "w1572occ3",
+      "w351occ2",
+      "w359occ2",
+      "p26occ81",
+      "w4195occ2",
+      "w27occ21",
+      "w6896",
+      "w60occ33",
+      "w98occ17",
+      "w244occ7",
+      "w1067occ2",
+      "w19occ26",
+      "w20occ82",
+      "w190occ5",
+      "w22occ8",
+      "w1488"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1572occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 107,
+     "kind": "surroundings",
+     "words": "visions of Earth that bloomed in the cosmic observatory's depths",
+     "occ": [
+      "w8823",
+      "w38occ61",
+      "w116occ3",
+      "w60occ41",
+      "w2967",
+      "w19occ34",
+      "w20occ100",
+      "w58occ11",
+      "w7297occ3",
+      "p117occ16",
+      "w1088occ4"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w8823",
+     "in_pass2": true
+    },
+    {
+     "line": 155,
+     "kind": "surroundings",
+     "words": "reality to bend around him like light around a gravitational lens",
+     "occ": [
+      "w62occ8",
+      "w71occ82",
+      "w10699",
+      "w267occ8",
+      "w3149occ5",
+      "w32occ10",
+      "w1136occ6",
+      "w267occ9",
+      "w27occ43",
+      "w4124",
+      "w11032"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w62occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 177,
+     "kind": "former_state",
+     "words": "began to fade back into the more mundane reality of Echo Temple",
+     "occ": [
+      "w577occ8",
+      "w71occ90",
+      "w7993",
+      "w276occ4",
+      "w65occ16",
+      "w20occ166",
+      "w359occ6",
+      "w5750",
+      "w62occ9",
+      "w38occ103",
+      "w9131occ2",
+      "w9068occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w577occ8",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.0,
+    "truncated": false,
+    "prompt_tokens": 1269,
+    "generated_tokens": 175,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\nf6 | yes\nf7 | no\nf8 | yes\n77 | appearance | a vast platform suspended between dimensions\n79 | surroundings | reality opened like flower petals, revealing glimpses of distant realms\n89 | function | shifted once more, revealing a figure that had been waiting in the space between moments\n107 | surroundings | visions of Earth that bloomed in the cosmic observatory's depths\n155 | surroundings | reality to bend around him like light around a gravitational lens\n177 | former_state | began to fade back into the more mundane reality of Echo Temple"
+  },
+  {
+   "key": "ancient libraries of earth",
+   "variants": [
+    {
+     "surface": "the ancient libraries of Earth",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ72"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w821occ4",
+     "occs": [
+      "w821occ4",
+      "w4683",
+      "w38occ41",
+      "w116occ2"
+     ],
+     "line": 79,
+     "text": "ancient libraries of Earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     79,
+     79
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ancient libraries of Earth",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    79
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 79,
+     "words": "glowing with the promise of First Tongue secrets yet to be unlocked",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1837",
+     "place": "the ancient libraries of Earth",
+     "verdict": "yes"
+    },
+    {
+     "line": 79,
+     "words": "repositories of knowledge",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w17436",
+     "place": "the ancient libraries of Earth",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 79,
+     "kind": "surroundings",
+     "words": "Around them, reality opened like flower petals, revealing glimpses of distant realms. There was the Moon, its crystalline cities gleaming despite their ruins, calling to Keen's lunar heritage with voices that sang of queenship waiting to be claimed. There were the ancient libraries of Earth, their repositories of knowledge glowing with the promise of First Tongue secrets yet to be unlocked. And beyond both, corridors of pure possibility that led to worlds whose names existed only in the oldest cosmic archives.",
+     "occ": [
+      "w1207occ2",
+      "w147occ5",
+      "p26occ67",
+      "w62occ4",
+      "w1407",
+      "w32occ8",
+      "w8254",
+      "w16734",
+      "p26occ68",
+      "w4195",
+      "w7055",
+      "w38occ39",
+      "w1707",
+      "w284occ3",
+      "p7occ59",
+      "w4648",
+      "w69occ8",
+      "w20occ71",
+      "w16116occ2",
+      "p26occ69",
+      "w265occ5",
+      "w36occ3",
+      "w718",
+      "w7564",
+      "w2100",
+      "w48occ15",
+      "w1110",
+      "p26occ70",
+      "w3447",
+      "w71occ31",
+      "w6613occ6",
+      "p117occ9",
+      "w16105occ2",
+      "w4739occ3",
+      "w88occ27",
+      "w2284occ2",
+      "w60occ27",
+      "w2560",
+      "w38occ40",
+      "w17932occ2",
+      "w1067",
+      "w71occ32",
+      "w368occ6",
+      "w2440",
+      "p7occ60",
+      "w4648occ2",
+      "w365occ3",
+      "w20occ72",
+      "w821occ4",
+      "w4683",
+      "w38occ41",
+      "w116occ2",
+      "p26occ71",
+      "w48occ16",
+      "w17436",
+      "w38occ42",
+      "w270occ2",
+      "w1837",
+      "w88occ28",
+      "w20occ73",
+      "w2467occ2",
+      "w38occ43",
+      "w1678occ8",
+      "w2047occ8",
+      "w4027",
+      "w557occ3",
+      "w71occ33",
+      "w368occ7",
+      "w9598",
+      "p7occ61",
+      "w658occ2",
+      "w378occ5",
+      "w689occ4",
+      "p26occ72",
+      "w2206",
+      "w38occ44",
+      "w39occ3",
+      "w2419occ3",
+      "w60occ28",
+      "w529occ2",
+      "w71occ34",
+      "w3155occ4",
+      "w131",
+      "w3016",
+      "w18occ3",
+      "w507occ4",
+      "w19occ24",
+      "w20occ74",
+      "w14936",
+      "w58occ7",
+      "w303",
+      "p7occ62"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1207occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 720,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n79 | surroundings | Around them, reality opened like flower petals, revealing glimpses of distant realms. There was the Moon, its crystalline cities gleaming despite their ruins, calling to Keen's lunar heritage with voices that sang of queenship waiting to be claimed. There were the ancient libraries of Earth, their repositories of knowledge glowing with the promise of First Tongue secrets yet to be unlocked. And beyond both, corridors of pure possibility that led to worlds whose names existed only in the oldest cosmic archives."
+  },
+  {
+   "key": "corridors of pure possibility",
+   "variants": [
+    {
+     "surface": "corridors of pure possibility",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w2206"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2206",
+     "occs": [
+      "w2206",
+      "w38occ44",
+      "w39occ3",
+      "w2419occ3"
+     ],
+     "line": 79,
+     "text": "corridors of pure possibility",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     79,
+     79
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "corridors of pure possibility",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    79
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 79,
+     "words": "reality opened like flower petals",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w62occ4",
+     "place": "corridors of pure possibility",
+     "verdict": "no"
+    },
+    {
+     "line": 79,
+     "words": "crystalline cities gleaming",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w36occ3",
+     "place": "corridors of pure possibility",
+     "verdict": "no"
+    },
+    {
+     "line": 79,
+     "words": "voices that sang",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2284occ2",
+     "place": "corridors of pure possibility",
+     "verdict": "no"
+    },
+    {
+     "line": 79,
+     "words": "beyond both",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w378occ5",
+     "place": "corridors of pure possibility",
+     "verdict": "no"
+    },
+    {
+     "line": 79,
+     "words": "worlds whose names existed only in the oldest cosmic archives",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3155occ4",
+     "place": "corridors of pure possibility",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 79,
+     "kind": "surroundings",
+     "words": "reality opened like flower petals, revealing glimpses of distant realms. There was the Moon, its crystalline cities gleaming despite their ruins, calling to Keen's lunar heritage with voices that sang of queenship waiting to be claimed. There were the ancient libraries of Earth, their repositories of knowledge glowing with the promise of First Tongue secrets yet to be unlocked. And beyond both, corridors of pure possibility that led to worlds whose names existed only in the oldest cosmic archives.",
+     "occ": [
+      "w62occ4",
+      "w1407",
+      "w32occ8",
+      "w8254",
+      "w16734",
+      "p26occ68",
+      "w4195",
+      "w7055",
+      "w38occ39",
+      "w1707",
+      "w284occ3",
+      "p7occ59",
+      "w4648",
+      "w69occ8",
+      "w20occ71",
+      "w16116occ2",
+      "p26occ69",
+      "w265occ5",
+      "w36occ3",
+      "w718",
+      "w7564",
+      "w2100",
+      "w48occ15",
+      "w1110",
+      "p26occ70",
+      "w3447",
+      "w71occ31",
+      "w6613occ6",
+      "p117occ9",
+      "w16105occ2",
+      "w4739occ3",
+      "w88occ27",
+      "w2284occ2",
+      "w60occ27",
+      "w2560",
+      "w38occ40",
+      "w17932occ2",
+      "w1067",
+      "w71occ32",
+      "w368occ6",
+      "w2440",
+      "p7occ60",
+      "w4648occ2",
+      "w365occ3",
+      "w20occ72",
+      "w821occ4",
+      "w4683",
+      "w38occ41",
+      "w116occ2",
+      "p26occ71",
+      "w48occ16",
+      "w17436",
+      "w38occ42",
+      "w270occ2",
+      "w1837",
+      "w88occ28",
+      "w20occ73",
+      "w2467occ2",
+      "w38occ43",
+      "w1678occ8",
+      "w2047occ8",
+      "w4027",
+      "w557occ3",
+      "w71occ33",
+      "w368occ7",
+      "w9598",
+      "p7occ61",
+      "w658occ2",
+      "w378occ5",
+      "w689occ4",
+      "p26occ72",
+      "w2206",
+      "w38occ44",
+      "w39occ3",
+      "w2419occ3",
+      "w60occ28",
+      "w529occ2",
+      "w71occ34",
+      "w3155occ4",
+      "w131",
+      "w3016",
+      "w18occ3",
+      "w507occ4",
+      "w19occ24",
+      "w20occ74",
+      "w14936",
+      "w58occ7",
+      "w303",
+      "p7occ62"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w62occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 753,
+    "generated_tokens": 131,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n79 | surroundings | reality opened like flower petals, revealing glimpses of distant realms. There was the Moon, its crystalline cities gleaming despite their ruins, calling to Keen's lunar heritage with voices that sang of queenship waiting to be claimed. There were the ancient libraries of Earth, their repositories of knowledge glowing with the promise of First Tongue secrets yet to be unlocked. And beyond both, corridors of pure possibility that led to worlds whose names existed only in the oldest cosmic archives."
+  },
+  {
+   "key": "moon kingdom",
+   "variants": [
+    {
+     "surface": "The Moon Kingdom",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w10occ27"
+    },
+    {
+     "surface": "the Moon Kingdom",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ96"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16116occ3",
+     "occs": [
+      "w16116occ3",
+      "w16224"
+     ],
+     "line": 83,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16116occ5",
+     "occs": [
+      "w16116occ5",
+      "w16224occ2"
+     ],
+     "line": 97,
+     "text": "Moon Kingdom",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16116occ6",
+     "occs": [
+      "w16116occ6",
+      "w16224occ3"
+     ],
+     "line": 107,
+     "text": "Moon Kingdom",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     83,
+     83
+    ],
+    [
+     97,
+     97
+    ],
+    [
+     107,
+     107
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Moon Kingdom",
+     "status": "described",
+     "facts": 3
+    },
+    {
+     "surface": "the Moon Kingdom",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    83,
+    97,
+    107
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 83,
+     "words": "lies in ruins",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3889",
+     "place": "The Moon Kingdom",
+     "verdict": "yes"
+    },
+    {
+     "line": 83,
+     "words": "its defenders scattered",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w265occ6",
+     "place": "The Moon Kingdom",
+     "verdict": "yes"
+    },
+    {
+     "line": 83,
+     "words": "its artifacts drained of power",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w265occ7",
+     "place": "The Moon Kingdom",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 83,
+     "kind": "former_state",
+     "words": "lies in ruins",
+     "occ": [
+      "w3889",
+      "w19occ25",
+      "w1110occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3889",
+     "in_pass2": true
+    },
+    {
+     "line": 83,
+     "kind": "inhabitant",
+     "words": "its defenders scattered",
+     "occ": [
+      "w265occ6",
+      "w5108",
+      "w783"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w265occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 83,
+     "kind": "function",
+     "words": "its artifacts drained of power",
+     "occ": [
+      "w265occ7",
+      "w9177",
+      "w7622",
+      "w38occ48",
+      "w2566occ3"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w265occ7",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 917,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\nf1 | yes\nf2 | yes\nf3 | yes\n83 | former_state | lies in ruins\n83 | inhabitant | its defenders scattered\n83 | function | its artifacts drained of power"
+  },
+  {
+   "key": "temporal currents",
+   "variants": [
+    {
+     "surface": "temporal currents",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w133"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w133",
+     "occs": [
+      "w133",
+      "w93"
+     ],
+     "line": 91,
+     "text": "temporal currents",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w133occ2",
+     "occs": [
+      "w133occ2",
+      "w93occ3"
+     ],
+     "line": 115,
+     "text": "temporal currents",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     91,
+     91
+    ],
+    [
+     115,
+     115
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "temporal currents",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    91,
+    115
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 91,
+     "words": "temporal currents that parted around him like curtains of liquid starlight",
+     "ref": "lessons_of_inheritance/introducing_the_sage#w133",
+     "place": "temporal currents",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 91,
+     "kind": "surroundings",
+     "words": "liquid starlight",
+     "occ": [
+      "w33occ2",
+      "w2749occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w33occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 115,
+     "kind": "surroundings",
+     "words": "accumulated grief and hard-won wisdom",
+     "occ": [
+      "w2043occ2",
+      "w2333",
+      "w24occ34",
+      "w2305",
+      "p189occ8",
+      "w2411occ2",
+      "w3432occ6"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w2043occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 753,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n91 | surroundings | liquid starlight\n115 | surroundings | accumulated grief and hard-won wisdom"
+  },
+  {
+   "key": "temporal nexus",
+   "variants": [
+    {
+     "surface": "the Temporal Nexus",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ89"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w6535occ2",
+     "occs": [
+      "w6535occ2",
+      "w2766"
+     ],
+     "line": 93,
+     "text": "Temporal Nexus",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     93,
+     93
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Temporal Nexus",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    93
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 93,
+     "kind": "function",
+     "words": "training in the Temporal Nexus",
+     "occ": [
+      "w3387occ3",
+      "w19occ29",
+      "w20occ89",
+      "w6535occ2",
+      "w2766"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w3387occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n93 | function | training in the Temporal Nexus"
+  },
+  {
+   "key": "lunar realm",
+   "variants": [
+    {
+     "surface": "the lunar realm",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ93"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16105occ3",
+     "occs": [
+      "w16105occ3",
+      "w5106"
+     ],
+     "line": 97,
+     "text": "lunar realm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w16105occ7",
+     "occs": [
+      "w16105occ7",
+      "w5106occ3"
+     ],
+     "line": 169,
+     "text": "lunar realm",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     97,
+     97
+    ],
+    [
+     169,
+     169
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the lunar realm",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    97,
+    169
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 97,
+     "kind": "surroundings",
+     "words": "visible through the dimensional barriers",
+     "occ": [
+      "w1552",
+      "w35occ11",
+      "w20occ94",
+      "w95",
+      "w3608occ3"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w1552",
+     "in_pass2": false
+    },
+    {
+     "line": 169,
+     "kind": "surroundings",
+     "words": "where queenship and guardianship awaited",
+     "occ": [
+      "w29occ3",
+      "w17932occ3",
+      "w24occ54",
+      "w9182occ2",
+      "w3829"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w29occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 737,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\n97 | surroundings | visible through the dimensional barriers\n169 | surroundings | where queenship and guardianship awaited"
+  },
+  {
+   "key": "dimensional barriers",
+   "variants": [
+    {
+     "surface": "the dimensional barriers",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ94"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w95",
+     "occs": [
+      "w95",
+      "w3608occ3"
+     ],
+     "line": 97,
+     "text": "dimensional barriers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     97,
+     97
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the dimensional barriers",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    97
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 656,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the lunar realm visible through the dimensional barriers"
+  },
+  {
+   "key": "primordial ocean",
+   "variants": [
+    {
+     "surface": "the primordial ocean",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w20occ113"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w66",
+     "occs": [
+      "w66",
+      "w1255"
+     ],
+     "line": 127,
+     "text": "primordial ocean",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     127,
+     127
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the primordial ocean",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    127
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | a droplet of the primordial ocean"
+  },
+  {
+   "key": "any gap between realities",
+   "variants": [
+    {
+     "surface": "any gap between realities",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/introducing_the_sage#w254occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/introducing_the_sage#w254occ3",
+     "occs": [
+      "w254occ3",
+      "w834occ2",
+      "w22occ10",
+      "w8104occ2"
+     ],
+     "line": 135,
+     "text": "any gap between realities",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     135,
+     135
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "any gap between realities",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    135
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 135,
+     "kind": "function",
+     "words": "bridge any gap between realities",
+     "occ": [
+      "w283occ6",
+      "w254occ3",
+      "w834occ2",
+      "w22occ10",
+      "w8104occ2"
+     ],
+     "ref": "lessons_of_inheritance/introducing_the_sage#w283occ6",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 664,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\n135 | function | bridge any gap between realities"
+  }
+ ],
+ "counts": {
+  "subjects": 33,
+  "read": 25,
+  "occurrences": 109,
+  "pass1_model": 52,
+  "pass1_text match": 37,
+  "pass1_missing": 20,
+  "usage": {
+   "place": 62,
+   "figurative": 7,
+   "adjective": 6,
+   "other": 0,
+   "unclear": 0,
+   "null": 34
+  },
+  "type_conflicts": 2,
+  "pass2_judged": {
+   "yes": 45,
+   "no": 37,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 9,
+   "surroundings": 29,
+   "spatial": 1,
+   "former_state": 6,
+   "function": 8,
+   "guardian": 1,
+   "inhabitant": 1,
+   "rule": 1,
+   "alias": 0
+  },
+  "missed_descriptions": 13,
+  "unverified": 18,
+  "unparsed": 1,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 50.5
+ },
+ "seconds_this_run": 50.8
+}

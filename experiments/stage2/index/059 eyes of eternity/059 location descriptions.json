@@ -1,0 +1,3319 @@
+{
+ "chapter": "infernal_vigil/eyes_of_eternity",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w10",
+   "surface": "The 3,000-Year Vigil",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    4
+   ],
+   "context_lines": [
+    4,
+    7
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 404,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w233occ2",
+   "surface": "A Prologue of Starlight",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    7
+   ],
+   "context_lines": [
+    4,
+    7,
+    9
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 453,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ9",
+   "surface": "the First Stars",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    13,
+    14,
+    16
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "orphaned worlds",
+     "occ": [
+      "w16099",
+      "w3155"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w16099"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "tidal pools",
+     "occ": [
+      "w231",
+      "w232"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w231"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "galaxies",
+     "occ": [
+      "w10920"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w10920"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "black holes",
+     "occ": [
+      "w2923",
+      "w10261"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w2923"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "nebular dust",
+     "occ": [
+      "w13051",
+      "w2508"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w13051"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ10",
+   "surface": "the void",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14,
+    48,
+    60,
+    118
+   ],
+   "context_lines": [
+    13,
+    14,
+    16,
+    46,
+    48,
+    50,
+    58,
+    60,
+    62,
+    116,
+    118,
+    120
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 14,
+     "aspect": "surroundings",
+     "words": "tidal pools",
+     "occ": [
+      "w231",
+      "w232"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w231"
+    },
+    {
+     "line": 14,
+     "aspect": "surroundings",
+     "words": "nebular dust",
+     "occ": [
+      "w13051",
+      "w2508"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w13051"
+    },
+    {
+     "line": 48,
+     "aspect": "surroundings",
+     "words": "the void",
+     "occ": [
+      "w20occ50",
+      "w1123occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ50"
+    },
+    {
+     "line": 48,
+     "aspect": "surroundings",
+     "words": "sea of molten gold",
+     "occ": [
+      "w462",
+      "w38occ25",
+      "w1681",
+      "w7454"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w462"
+    },
+    {
+     "line": 60,
+     "aspect": "surroundings",
+     "words": "the void",
+     "occ": [
+      "w20occ74",
+      "w1123occ3"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ74"
+    },
+    {
+     "line": 60,
+     "aspect": "surroundings",
+     "words": "the void",
+     "occ": [
+      "w20occ74",
+      "w1123occ3"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ74"
+    },
+    {
+     "line": 118,
+     "aspect": "surroundings",
+     "words": "the void",
+     "occ": [
+      "w20occ130",
+      "w1123occ4"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ130"
+    },
+    {
+     "line": 118,
+     "aspect": "spatial",
+     "words": "crossing the void",
+     "occ": [
+      "w9033",
+      "w20occ130",
+      "w1123occ4"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w9033"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 1139,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ11",
+   "surface": "the accretion disks",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    13,
+    14,
+    16
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "weep metals into the void",
+     "occ": [
+      "w13763",
+      "w10009",
+      "w65",
+      "w20occ10",
+      "w1123"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w13763"
+    },
+    {
+     "line": 14,
+     "aspect": "shape_size",
+     "words": "accretion disks",
+     "occ": [
+      "w17059",
+      "w17060"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17059"
+    },
+    {
+     "line": 14,
+     "aspect": "material",
+     "words": "accretion disks",
+     "occ": [
+      "w17059",
+      "w17060"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17059"
+    },
+    {
+     "line": 14,
+     "aspect": "surroundings",
+     "words": "orphaned worlds",
+     "occ": [
+      "w16099",
+      "w3155"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w16099"
+    },
+    {
+     "line": 14,
+     "aspect": "spatial",
+     "words": "accretion disks of orphaned worlds",
+     "occ": [
+      "w17059",
+      "w17060",
+      "w38occ5",
+      "w16099",
+      "w3155"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17059"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 543,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w16099",
+   "surface": "orphaned worlds",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    13,
+    14,
+    16
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "weep metals into the void",
+     "occ": [
+      "w13763",
+      "w10009",
+      "w65",
+      "w20occ10",
+      "w1123"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w13763"
+    },
+    {
+     "line": 14,
+     "aspect": "shape_size",
+     "words": "accretion disks",
+     "occ": [
+      "w17059",
+      "w17060"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17059"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 14,
+     "aspect": "light_atmosphere",
+     "words": "deep time"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "orphaned worlds",
+     "occ": [
+      "w16099",
+      "w3155"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w16099"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "First Stars",
+     "occ": [
+      "w1678occ2",
+      "w5928"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1678occ2"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "tidal pools",
+     "occ": [
+      "w231",
+      "w232"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w231"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "galaxies",
+     "occ": [
+      "w10920"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w10920"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "black holes",
+     "occ": [
+      "w2923",
+      "w10261"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w2923"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "nebular dust",
+     "occ": [
+      "w13051",
+      "w2508"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w13051"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "your world",
+     "occ": [
+      "w3890occ4",
+      "w510"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w3890occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 541,
+    "generated_tokens": 98,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w231",
+   "surface": "tidal pools",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    13,
+    14,
+    16
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "tidal pools",
+     "occ": [
+      "w231",
+      "w232"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w231"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 540,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w10920",
+   "surface": "galaxies",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    13,
+    14,
+    16
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "First Stars weep metals into the void",
+     "occ": [
+      "w1678occ2",
+      "w5928",
+      "w13763",
+      "w10009",
+      "w65",
+      "w20occ10",
+      "w1123"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1678occ2"
+    },
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "accretion disks of orphaned worlds",
+     "occ": [
+      "w17059",
+      "w17060",
+      "w38occ5",
+      "w16099",
+      "w3155"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17059"
+    },
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "Wise Ones when they were but frantic, chemical whispers in tidal pools",
+     "occ": [
+      "w16504",
+      "w6824",
+      "w722",
+      "w139",
+      "w365",
+      "w55occ4",
+      "w10370",
+      "p106",
+      "w1925",
+      "w4233",
+      "w19occ7",
+      "w231",
+      "w232"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w16504"
+    },
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "galaxies collide",
+     "occ": [
+      "w10920",
+      "w17061"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w10920"
+    },
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "black holes sing their hunger-songs",
+     "occ": [
+      "w2923",
+      "w10261",
+      "w2738",
+      "w48",
+      "w5690",
+      "p176",
+      "w6189"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w2923"
+    },
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "life—fragile, stubborn, magnificent life—ignite on a thousand million rocks",
+     "occ": [
+      "w452",
+      "p740",
+      "w4906",
+      "p106occ6",
+      "w2592",
+      "p106occ7",
+      "w1379",
+      "w452occ2",
+      "p740occ2",
+      "w17062",
+      "w605",
+      "w27occ5",
+      "w143",
+      "w1293",
+      "w2326"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w452"
+    },
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "dragons first carved their territories from nebular dust",
+     "occ": [
+      "w12998",
+      "w70occ3",
+      "w443",
+      "w48occ2",
+      "w2438",
+      "w63",
+      "w13051",
+      "w2508"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w12998"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "the harmonic resonance of deep time"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "orphaned worlds",
+     "occ": [
+      "w16099",
+      "w3155"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w16099"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "tidal pools",
+     "occ": [
+      "w231",
+      "w232"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w231"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "nebular dust",
+     "occ": [
+      "w13051",
+      "w2508"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w13051"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 539,
+    "generated_tokens": 146,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w2923",
+   "surface": "black holes",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    13,
+    14,
+    16
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 14,
+     "aspect": "light_atmosphere",
+     "words": "void",
+     "occ": [
+      "w1123"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1123"
+    },
+    {
+     "line": 14,
+     "aspect": "structure",
+     "words": "accretion disks",
+     "occ": [
+      "w17059",
+      "w17060"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17059"
+    },
+    {
+     "line": 14,
+     "aspect": "water",
+     "words": "tidal pools",
+     "occ": [
+      "w231",
+      "w232"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w231"
+    },
+    {
+     "line": 14,
+     "aspect": "structure",
+     "words": "black holes",
+     "occ": [
+      "w2923",
+      "w10261"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w2923"
+    },
+    {
+     "line": 14,
+     "aspect": "light_atmosphere",
+     "words": "hunger-songs",
+     "occ": [
+      "w5690",
+      "p176",
+      "w6189"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w5690"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "orphaned worlds",
+     "occ": [
+      "w16099",
+      "w3155"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w16099"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "galaxies",
+     "occ": [
+      "w10920"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w10920"
+    },
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "nebular dust",
+     "occ": [
+      "w13051",
+      "w2508"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w13051"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 540,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w27occ5",
+   "surface": "a thousand million rocks",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    13,
+    14,
+    16
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 14,
+     "aspect": "appearance",
+     "words": "life—fragile, stubborn, magnificent life—ignite",
+     "occ": [
+      "w452",
+      "p740",
+      "w4906",
+      "p106occ6",
+      "w2592",
+      "p106occ7",
+      "w1379",
+      "w452occ2",
+      "p740occ2",
+      "w17062"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w452"
+    },
+    {
+     "line": 14,
+     "aspect": "spatial",
+     "words": "on a thousand million rocks",
+     "occ": [
+      "w605",
+      "w27occ5",
+      "w143",
+      "w1293",
+      "w2326"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w605"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 542,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w3890occ4",
+   "surface": "your world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    14
+   ],
+   "context_lines": [
+    13,
+    14,
+    16
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 14,
+     "aspect": "new place",
+     "words": "your world",
+     "occ": [
+      "w3890occ4",
+      "w510"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w3890occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 540,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w17065",
+   "surface": "Andromeda",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    18
+   ],
+   "context_lines": [
+    16,
+    18,
+    19
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 18,
+     "aspect": "new place",
+     "words": "Andromeda",
+     "occ": [
+      "w17065"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17065"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 428,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w27occ9",
+   "surface": "a binary star system",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    19
+   ],
+   "context_lines": [
+    18,
+    19,
+    20
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 19,
+     "aspect": "light_atmosphere",
+     "words": "now long dark",
+     "occ": [
+      "w362",
+      "w2024",
+      "w1698"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w362"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 19,
+     "aspect": "new place",
+     "words": "Andromeda"
+    },
+    {
+     "line": 19,
+     "aspect": "new place",
+     "words": "Whirlpool Galaxy"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 438,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ16",
+   "surface": "the Whirlpool Galaxy",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    20
+   ],
+   "context_lines": [
+    19,
+    20,
+    21
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 20,
+     "aspect": "new place",
+     "words": "the Whirlpool Galaxy",
+     "occ": [
+      "w20occ16",
+      "w17067",
+      "w17068"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ16"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 462,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w10occ8",
+   "surface": "The Assyrian Genocide",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    21
+   ],
+   "context_lines": [
+    20,
+    21,
+    23
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 546,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ18",
+   "surface": "the Sun",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    21,
+    23,
+    25
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 23,
+     "aspect": "light_atmosphere",
+     "words": "faint, happy murmur of the biosphere on the third planet as it learned to breathe",
+     "occ": [
+      "w1839",
+      "p26occ20",
+      "w9313",
+      "w11182",
+      "w38occ15",
+      "w20occ24",
+      "w5660",
+      "w605occ2",
+      "w20occ25",
+      "w2781",
+      "w268",
+      "w52occ5",
+      "w281occ2",
+      "w2134",
+      "w71occ4",
+      "w6755"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1839"
+    },
+    {
+     "line": 23,
+     "aspect": "light_atmosphere",
+     "words": "feel of each ingested comet",
+     "occ": [
+      "w642",
+      "w38occ13",
+      "w198",
+      "w17072",
+      "w12265"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w642"
+    },
+    {
+     "line": 23,
+     "aspect": "light_atmosphere",
+     "words": "slight rhythmic pull of every planetary conjunction",
+     "occ": [
+      "w8024",
+      "w6900",
+      "w1857",
+      "w38occ14",
+      "w1116",
+      "w103",
+      "w17073"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w8024"
+    },
+    {
+     "line": 25,
+     "aspect": "light_atmosphere",
+     "words": "terrible lightness of a single moment",
+     "occ": [
+      "w2697",
+      "w17079",
+      "w38occ19",
+      "w27occ17",
+      "w1201occ2",
+      "w573"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w2697"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 75,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w530",
+   "surface": "this star",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    21,
+    23,
+    25
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 23,
+     "aspect": "new place",
+     "words": "the Sun",
+     "occ": [
+      "w20occ18",
+      "w13764"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ18"
+    },
+    {
+     "line": 23,
+     "aspect": "new place",
+     "words": "the planets",
+     "occ": [
+      "w20occ19",
+      "w7898"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ19"
+    },
+    {
+     "line": 23,
+     "aspect": "new place",
+     "words": "the third planet",
+     "occ": [
+      "w20occ25",
+      "w2781",
+      "w268"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ25"
+    },
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "The Bronze Dragon",
+     "occ": [
+      "w10occ9",
+      "w17077",
+      "w4535"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w10occ9"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w530occ2",
+   "surface": "this system",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    21,
+    23,
+    25
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 23,
+     "aspect": "light_atmosphere",
+     "words": "the faint, happy murmur of the biosphere",
+     "occ": [
+      "w20occ23",
+      "w1839",
+      "p26occ20",
+      "w9313",
+      "w11182",
+      "w38occ15",
+      "w20occ24",
+      "w5660"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ23"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "the celestial house"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 23,
+     "aspect": "new place",
+     "words": "the Sun",
+     "occ": [
+      "w20occ18",
+      "w13764"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ18"
+    },
+    {
+     "line": 23,
+     "aspect": "new place",
+     "words": "the planets",
+     "occ": [
+      "w20occ19",
+      "w7898"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ19"
+    },
+    {
+     "line": 23,
+     "aspect": "new place",
+     "words": "the third planet",
+     "occ": [
+      "w20occ25",
+      "w2781",
+      "w268"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ25"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ19",
+   "surface": "the planets",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    21,
+    23,
+    25
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 23,
+     "aspect": "new place",
+     "words": "the third planet",
+     "occ": [
+      "w20occ25",
+      "w2781",
+      "w268"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ25"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ25",
+   "surface": "the third planet",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    21,
+    23,
+    25
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 23,
+     "aspect": "light_atmosphere",
+     "words": "faint, happy murmur of the biosphere on the third planet as it learned to breathe",
+     "occ": [
+      "w1839",
+      "p26occ20",
+      "w9313",
+      "w11182",
+      "w38occ15",
+      "w20occ24",
+      "w5660",
+      "w605occ2",
+      "w20occ25",
+      "w2781",
+      "w268",
+      "w52occ5",
+      "w281occ2",
+      "w2134",
+      "w71occ4",
+      "w6755"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1839"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 633,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w530occ3",
+   "surface": "this entire celestial house",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    25
+   ],
+   "context_lines": [
+    23,
+    25,
+    27
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "this entire celestial house",
+     "occ": [
+      "w530occ3",
+      "w381",
+      "w4302",
+      "w4579"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w530occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 604,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w1906",
+   "surface": "spiral arms",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    31
+   ],
+   "context_lines": [
+    29,
+    31,
+    33
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 31,
+     "aspect": "new place",
+     "words": "cosmic epochs",
+     "occ": [
+      "w58occ2",
+      "w4426"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w58occ2"
+    },
+    {
+     "line": 31,
+     "aspect": "new place",
+     "words": "spiral arms",
+     "occ": [
+      "w1906",
+      "w1221"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1906"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 496,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ37",
+   "surface": "the core",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    33,
+    48
+   ],
+   "context_lines": [
+    31,
+    33,
+    35,
+    46,
+    48,
+    50
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 48,
+     "aspect": "appearance",
+     "words": "sea of molten gold",
+     "occ": [
+      "w462",
+      "w38occ25",
+      "w1681",
+      "w7454"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w462"
+    },
+    {
+     "line": 48,
+     "aspect": "material",
+     "words": "molten gold",
+     "occ": [
+      "w1681",
+      "w7454"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1681"
+    },
+    {
+     "line": 48,
+     "aspect": "spatial",
+     "words": "floating in a sea of molten gold",
+     "occ": [
+      "w5223",
+      "w19occ18",
+      "w27occ26",
+      "w462",
+      "w38occ25",
+      "w1681",
+      "w7454"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w5223"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 33,
+     "aspect": "new place",
+     "words": "the core",
+     "occ": [
+      "w20occ37",
+      "w104"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ37"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 695,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w10occ14",
+   "surface": "The cocoon",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    37,
+    54,
+    134
+   ],
+   "context_lines": [
+    35,
+    37,
+    39,
+    52,
+    54,
+    56,
+    132,
+    134,
+    136
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 37,
+     "aspect": "light_atmosphere",
+     "words": "The cocoon of light",
+     "occ": [
+      "w10occ14",
+      "w1164",
+      "w38occ23",
+      "w1136"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w10occ14"
+    },
+    {
+     "line": 37,
+     "aspect": "shape_size",
+     "words": "3,000 years",
+     "occ": [
+      "w3232occ2",
+      "p26occ36",
+      "w4266occ2",
+      "w144"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w3232occ2"
+    },
+    {
+     "line": 54,
+     "aspect": "shape_size",
+     "words": "lattice of light and information",
+     "occ": [
+      "w406",
+      "w38occ35",
+      "w1136occ2",
+      "w24occ15",
+      "w1799"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w406"
+    },
+    {
+     "line": 54,
+     "aspect": "material",
+     "words": "chrysalis woven from solar filaments",
+     "occ": [
+      "w16688",
+      "w1812",
+      "w63occ7",
+      "w3083occ4",
+      "w10993"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w16688"
+    },
+    {
+     "line": 54,
+     "aspect": "spatial",
+     "words": "hanging in the very heart of the furnace",
+     "occ": [
+      "w5569",
+      "w19occ20",
+      "w20occ66",
+      "w1593",
+      "w1922occ2",
+      "w38occ36",
+      "w20occ67",
+      "w11879"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w5569"
+    },
+    {
+     "line": 134,
+     "aspect": "light_atmosphere",
+     "words": "glows from within",
+     "occ": [
+      "w17146",
+      "w63occ18",
+      "w258"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17146"
+    },
+    {
+     "line": 134,
+     "aspect": "light_atmosphere",
+     "words": "faint, answering beacon",
+     "occ": [
+      "w1839occ2",
+      "p26occ162",
+      "w15007",
+      "w10707occ3"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1839occ2"
+    },
+    {
+     "line": 134,
+     "aspect": "light_atmosphere",
+     "words": "all-consuming fire",
+     "occ": [
+      "w148occ5",
+      "p189occ12",
+      "w2929",
+      "w3135"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w148occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 744,
+    "generated_tokens": 110,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w136occ3",
+   "surface": "his house",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    39
+   ],
+   "context_lines": [
+    37,
+    39,
+    41
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 39,
+     "aspect": "structure",
+     "words": "his house",
+     "occ": [
+      "w136occ3",
+      "w4579occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w136occ3"
+    },
+    {
+     "line": 39,
+     "aspect": "light_atmosphere",
+     "words": "all the lights on",
+     "occ": [
+      "w148occ2",
+      "w20occ49",
+      "w3781",
+      "w605occ3"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w148occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 508,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ57",
+   "surface": "the solar system",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    50
+   ],
+   "context_lines": [
+    48,
+    50,
+    52
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 50,
+     "aspect": "new place",
+     "words": "the solar system",
+     "occ": [
+      "w20occ57",
+      "w3083occ2",
+      "w382occ3"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ57"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 632,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w17091",
+   "surface": "infant planets",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    50
+   ],
+   "context_lines": [
+    48,
+    50,
+    52
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 50,
+     "aspect": "new place",
+     "words": "infant planets",
+     "occ": [
+      "w17091",
+      "w7898occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17091"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 631,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w27occ30",
+   "surface": "a blue-green marble",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    50
+   ],
+   "context_lines": [
+    48,
+    50,
+    52
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 50,
+     "aspect": "appearance",
+     "words": "blue-green marble",
+     "occ": [
+      "w449",
+      "p189occ5",
+      "w1119",
+      "w15959"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w449"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 633,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ61",
+   "surface": "the convection zone",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    52
+   ],
+   "context_lines": [
+    50,
+    52,
+    54
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 52,
+     "aspect": "light_atmosphere",
+     "words": "gentle rumble of the convection zone",
+     "occ": [
+      "w2718occ3",
+      "w1855",
+      "w38occ31",
+      "w20occ61",
+      "w17082occ2",
+      "w1081"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w2718occ3"
+    },
+    {
+     "line": 52,
+     "aspect": "light_atmosphere",
+     "words": "soft hiss of solar wind",
+     "occ": [
+      "w1723",
+      "w7977",
+      "w38occ32",
+      "w3083occ3",
+      "w579"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1723"
+    },
+    {
+     "line": 54,
+     "aspect": "structure",
+     "words": "lattice of light and information",
+     "occ": [
+      "w406",
+      "w38occ35",
+      "w1136occ2",
+      "w24occ15",
+      "w1799"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w406"
+    },
+    {
+     "line": 54,
+     "aspect": "structure",
+     "words": "chrysalis woven from solar filaments",
+     "occ": [
+      "w16688",
+      "w1812",
+      "w63occ7",
+      "w3083occ4",
+      "w10993"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w16688"
+    },
+    {
+     "line": 54,
+     "aspect": "spatial",
+     "words": "hanging in the very heart of the furnace",
+     "occ": [
+      "w5569",
+      "w19occ20",
+      "w20occ66",
+      "w1593",
+      "w1922occ2",
+      "w38occ36",
+      "w20occ67",
+      "w11879"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w5569"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 621,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ134",
+   "surface": "the sun",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    122
+   ],
+   "context_lines": [
+    120,
+    122,
+    124
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 122,
+     "aspect": "light_atmosphere",
+     "words": "For a long, slow pulse of the sun",
+     "occ": [
+      "w572occ4",
+      "w27occ85",
+      "w2024occ5",
+      "p26occ144",
+      "w473occ3",
+      "w1838occ4",
+      "w38occ88",
+      "w20occ134",
+      "w797occ3"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w572occ4"
+    },
+    {
+     "line": 122,
+     "aspect": "light_atmosphere",
+     "words": "fighting through the corona",
+     "occ": [
+      "w1217",
+      "w35occ2",
+      "w20occ135",
+      "w15655"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1217"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ72",
+   "surface": "the spiral arm",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    60
+   ],
+   "context_lines": [
+    58,
+    60,
+    62
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 60,
+     "aspect": "new place",
+     "words": "the Dragon Wars",
+     "occ": [
+      "w20occ71",
+      "w4535occ3",
+      "w15286"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ71"
+    },
+    {
+     "line": 60,
+     "aspect": "new place",
+     "words": "constellations",
+     "occ": [
+      "w2933"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w2933"
+    },
+    {
+     "line": 60,
+     "aspect": "new place",
+     "words": "leviathans of the void",
+     "occ": [
+      "w17101",
+      "w38occ39",
+      "w20occ74",
+      "w1123occ3"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17101"
+    },
+    {
+     "line": 62,
+     "aspect": "new place",
+     "words": "Assyrian genocide",
+     "occ": [
+      "w17069occ2",
+      "w4000"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17069occ2"
+    },
+    {
+     "line": 62,
+     "aspect": "new place",
+     "words": "a tiny world",
+     "occ": [
+      "w27occ40",
+      "w1294",
+      "w510occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w27occ40"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 620,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ82",
+   "surface": "the lunar plain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    72
+   ],
+   "context_lines": [
+    70,
+    72,
+    74
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 72,
+     "aspect": "terrain",
+     "words": "the lunar plain",
+     "occ": [
+      "w20occ82",
+      "w16105",
+      "w11931"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ82"
+    },
+    {
+     "line": 74,
+     "aspect": "light_atmosphere",
+     "words": "dark side of the moon",
+     "occ": [
+      "w1698occ2",
+      "w2961",
+      "w38occ55",
+      "w20occ88",
+      "w269"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1698occ2"
+    },
+    {
+     "line": 74,
+     "aspect": "light_atmosphere",
+     "words": "pulse of silver light",
+     "occ": [
+      "w1838occ3",
+      "w38occ56",
+      "w7438",
+      "w1136occ5"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1838occ3"
+    },
+    {
+     "line": 74,
+     "aspect": "light_atmosphere",
+     "words": "cold, clear lunar energy",
+     "occ": [
+      "w2268occ2",
+      "p26occ94",
+      "w1867",
+      "w16105occ2",
+      "w375"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w2268occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 72,
+     "aspect": "new place",
+     "words": "the blue-green marble",
+     "occ": [
+      "w20occ85",
+      "w449occ2",
+      "p189occ7",
+      "w1119occ2",
+      "w15959occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ85"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 559,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ85",
+   "surface": "the blue-green marble",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    72
+   ],
+   "context_lines": [
+    70,
+    72,
+    74
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 72,
+     "aspect": "appearance",
+     "words": "blue-green marble",
+     "occ": [
+      "w449occ2",
+      "p189occ7",
+      "w1119occ2",
+      "w15959occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w449occ2"
+    },
+    {
+     "line": 72,
+     "aspect": "spatial",
+     "words": "on the blue-green marble",
+     "occ": [
+      "w605occ6",
+      "w20occ85",
+      "w449occ2",
+      "p189occ7",
+      "w1119occ2",
+      "w15959occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w605occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 560,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ87",
+   "surface": "the dark side of the moon",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    74
+   ],
+   "context_lines": [
+    72,
+    74,
+    76
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 74,
+     "aspect": "light_atmosphere",
+     "words": "pulse of silver light",
+     "occ": [
+      "w1838occ3",
+      "w38occ56",
+      "w7438",
+      "w1136occ5"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1838occ3"
+    },
+    {
+     "line": 74,
+     "aspect": "light_atmosphere",
+     "words": "cold, clear lunar energy",
+     "occ": [
+      "w2268occ2",
+      "p26occ94",
+      "w1867",
+      "w16105occ2",
+      "w375"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w2268occ2"
+    },
+    {
+     "line": 74,
+     "aspect": "spatial",
+     "words": "dark side of the moon",
+     "occ": [
+      "w1698occ2",
+      "w2961",
+      "w38occ55",
+      "w20occ88",
+      "w269"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1698occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 579,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ102",
+   "surface": "the lunar kingdom",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    98
+   ],
+   "context_lines": [
+    96,
+    98,
+    100
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 98,
+     "aspect": "new place",
+     "words": "the lunar kingdom",
+     "occ": [
+      "w20occ102",
+      "w16105occ3",
+      "w16558"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ102"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ103",
+   "surface": "the Umbral Plains",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    100
+   ],
+   "context_lines": [
+    98,
+    100,
+    102
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 100,
+     "aspect": "appearance",
+     "words": "weeping",
+     "occ": [
+      "w7063"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w7063"
+    },
+    {
+     "line": 100,
+     "aspect": "spatial",
+     "words": "From the shadows of the Assyrian genocide",
+     "occ": [
+      "w6812occ2",
+      "w20occ104",
+      "w2068",
+      "w38occ68",
+      "w20occ105",
+      "w17069occ3",
+      "w4000occ3"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w6812occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 640,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ110",
+   "surface": "the Ethereal",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    100
+   ],
+   "context_lines": [
+    98,
+    100,
+    102
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 100,
+     "aspect": "light_atmosphere",
+     "words": "shadows",
+     "occ": [
+      "w2068"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w2068"
+    },
+    {
+     "line": 100,
+     "aspect": "light_atmosphere",
+     "words": "trapped souls in the Ethereal",
+     "occ": [
+      "w3800",
+      "w12335occ2",
+      "w19occ37",
+      "w20occ110",
+      "w11"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w3800"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 100,
+     "aspect": "new place",
+     "words": "the Umbral Plains",
+     "occ": [
+      "w20occ103",
+      "w17126",
+      "w13762"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ103"
+    },
+    {
+     "line": 100,
+     "aspect": "new place",
+     "words": "the Assyrian genocide",
+     "occ": [
+      "w20occ105",
+      "w17069occ3",
+      "w4000occ3"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ105"
+    },
+    {
+     "line": 100,
+     "aspect": "new place",
+     "words": "the unseen Realm",
+     "occ": [
+      "w20occ109",
+      "w8870",
+      "w14"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ109"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 639,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w27occ74",
+   "surface": "a flat, featureless plain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    108
+   ],
+   "context_lines": [
+    106,
+    108,
+    110
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 108,
+     "aspect": "appearance",
+     "words": "flat, featureless plain",
+     "occ": [
+      "w2507",
+      "p26occ126",
+      "w4690",
+      "w11931occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w2507"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 108,
+     "aspect": "spatial",
+     "words": "out there"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 526,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w116occ2",
+   "surface": "Earth",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    118
+   ],
+   "context_lines": [
+    116,
+    118,
+    120
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 118,
+     "aspect": "spatial",
+     "words": "left Earth",
+     "occ": [
+      "w1064occ4",
+      "w116occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1064occ4"
+    },
+    {
+     "line": 118,
+     "aspect": "spatial",
+     "words": "crossing the void",
+     "occ": [
+      "w9033",
+      "w20occ130",
+      "w1123occ4"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w9033"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 118,
+     "aspect": "new place",
+     "words": "Earth",
+     "occ": [
+      "w116occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w116occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 474,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ135",
+   "surface": "the corona",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    122
+   ],
+   "context_lines": [
+    120,
+    122,
+    124
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 122,
+     "aspect": "new place",
+     "words": "the corona",
+     "occ": [
+      "w20occ135",
+      "w15655"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w20occ135"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w1074occ15",
+   "surface": "my cage",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    128
+   ],
+   "context_lines": [
+    126,
+    128,
+    130
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 128,
+     "aspect": "appearance",
+     "words": "my cage",
+     "occ": [
+      "w1074occ15",
+      "w4538occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w1074occ15"
+    },
+    {
+     "line": 128,
+     "aspect": "material",
+     "words": "lattice of my cocoon",
+     "occ": [
+      "w406occ3",
+      "w38occ95",
+      "w1074occ14",
+      "w1164occ7"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w406occ3"
+    },
+    {
+     "line": 128,
+     "aspect": "spatial",
+     "words": "Thang’s power, calling to the solar essence in my cage",
+     "occ": [
+      "w17125occ4",
+      "p4552occ26",
+      "w2566occ3",
+      "p26occ154",
+      "w3447",
+      "w71occ24",
+      "w20occ142",
+      "w3083occ10",
+      "w497occ8",
+      "w19occ43",
+      "w1074occ15",
+      "w4538occ2"
+     ],
+     "ref": "infernal_vigil/eyes_of_eternity#w17125occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 492,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w1138",
+   "surface": "an ocean",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ2",
+   "surface": "the silence",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ5",
+   "surface": "the nothing",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w13051",
+   "surface": "nebular dust",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ24",
+   "surface": "the biosphere",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w10occ9",
+   "surface": "The Bronze Dragon",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w12300",
+   "surface": "GERALT’S FUSION",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ36",
+   "surface": "the now",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ43",
+   "surface": "the stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w10occ16",
+   "surface": "The white flash",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w17086",
+   "surface": "ENTRY ONE: Fusion",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w27occ26",
+   "surface": "a sea of molten gold",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w3083occ3",
+   "surface": "solar wind",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w27occ35",
+   "surface": "a lattice of light and information",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w3083occ4",
+   "surface": "solar filaments",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w116",
+   "surface": "Earth’s atmosphere",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w2144",
+   "surface": "cool air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "infernal_vigil/eyes_of_eternity#w20occ148",
+   "surface": "the all-consuming fire",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "orphaned worlds",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ9",
+    "infernal_vigil/eyes_of_eternity#w16099",
+    "infernal_vigil/eyes_of_eternity#w10920",
+    "infernal_vigil/eyes_of_eternity#w2923"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w16099",
+    "infernal_vigil/eyes_of_eternity#w16099",
+    "infernal_vigil/eyes_of_eternity#w16099",
+    "infernal_vigil/eyes_of_eternity#w16099"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "tidal pools",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ9",
+    "infernal_vigil/eyes_of_eternity#w16099",
+    "infernal_vigil/eyes_of_eternity#w231",
+    "infernal_vigil/eyes_of_eternity#w10920"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w231",
+    "infernal_vigil/eyes_of_eternity#w231",
+    "infernal_vigil/eyes_of_eternity#w231",
+    "infernal_vigil/eyes_of_eternity#w231"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "galaxies",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ9",
+    "infernal_vigil/eyes_of_eternity#w16099",
+    "infernal_vigil/eyes_of_eternity#w2923"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w10920",
+    "infernal_vigil/eyes_of_eternity#w10920",
+    "infernal_vigil/eyes_of_eternity#w10920"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "black holes",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ9",
+    "infernal_vigil/eyes_of_eternity#w16099"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w2923",
+    "infernal_vigil/eyes_of_eternity#w2923"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "nebular dust",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ9",
+    "infernal_vigil/eyes_of_eternity#w16099",
+    "infernal_vigil/eyes_of_eternity#w10920",
+    "infernal_vigil/eyes_of_eternity#w2923"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w13051",
+    "infernal_vigil/eyes_of_eternity#w13051",
+    "infernal_vigil/eyes_of_eternity#w13051",
+    "infernal_vigil/eyes_of_eternity#w13051"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "First Stars",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w16099"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w1678occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "your world",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w16099",
+    "infernal_vigil/eyes_of_eternity#w3890occ4"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w3890occ4",
+    "infernal_vigil/eyes_of_eternity#w3890occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Andromeda",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w17065"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w17065"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Whirlpool Galaxy",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ16"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ16"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Sun",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w530",
+    "infernal_vigil/eyes_of_eternity#w530occ2"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ18",
+    "infernal_vigil/eyes_of_eternity#w20occ18"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the planets",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w530",
+    "infernal_vigil/eyes_of_eternity#w530occ2"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ19",
+    "infernal_vigil/eyes_of_eternity#w20occ19"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the third planet",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w530",
+    "infernal_vigil/eyes_of_eternity#w530occ2",
+    "infernal_vigil/eyes_of_eternity#w20occ19"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ25",
+    "infernal_vigil/eyes_of_eternity#w20occ25",
+    "infernal_vigil/eyes_of_eternity#w20occ25"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Bronze Dragon",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w530"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w10occ9"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "this entire celestial house",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w530occ3"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w530occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "cosmic epochs",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w1906"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w58occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "spiral arms",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w1906"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w1906"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the core",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ37"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ37"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the solar system",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ57"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ57"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "infant planets",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w17091"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w17091"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Dragon Wars",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ72"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ71"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "constellations",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ72"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w2933"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "leviathans of the void",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ72"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w17101"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Assyrian genocide",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ72"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w17069occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a tiny world",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ72"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w27occ40"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the blue-green marble",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ82"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ85"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the lunar kingdom",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ102"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ102"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Umbral Plains",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ110"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ103"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Assyrian genocide",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ110"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ105"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the unseen Realm",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ110"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ109"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Earth",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w116occ2"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w116occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the corona",
+   "seen_in": [
+    "infernal_vigil/eyes_of_eternity#w20occ135"
+   ],
+   "refs": [
+    "infernal_vigil/eyes_of_eternity#w20occ135"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 41,
+  "skipped": 18,
+  "described": 24,
+  "no description": 17,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 76,
+  "unverified": 6,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 8,
+  "model_seconds": 46.4
+ },
+ "seconds_total": 46.3,
+ "chapter_number": "059",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "6fc4b7d783e7"
+ },
+ "source": {
+  "path": "book_10_infernal_vigil/059_eyes_of_eternity.md",
+  "sha256": "3cd0842c35103177a5210fc800c876296c14c61bfa6e94cd71c35bc3d9fd5154"
+ },
+ "discovery": {
+  "file": "059 locations.json",
+  "sha256": "6fc4b7d783e72172fe39eee8279395e6a87705461b265252309954c31d84e0a4",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

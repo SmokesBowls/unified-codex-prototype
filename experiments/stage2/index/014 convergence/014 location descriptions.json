@@ -1,0 +1,740 @@
+{
+ "chapter": "the_reckoning/convergence",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": null,
+   "surface": "Central Valley Ritual Grounds",
+   "types": [
+    "region",
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9,
+    74
+   ],
+   "context_lines": [
+    8,
+    9,
+    10,
+    73,
+    74,
+    75
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 460,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w4155occ3",
+   "surface": "Subterranean",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    134
+   ],
+   "context_lines": [
+    132,
+    134,
+    136
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 134,
+     "aspect": "new place",
+     "words": "The Subterranean",
+     "occ": [
+      "w10occ40",
+      "w4155occ3"
+     ],
+     "ref": "the_reckoning/convergence#w10occ40"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 528,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w10occ2",
+   "surface": "The central valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    17
+   ],
+   "context_lines": [
+    15,
+    17,
+    19
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 17,
+     "aspect": "terrain",
+     "words": "lowest depression where water naturally pooled",
+     "occ": [
+      "w5193",
+      "w5194",
+      "w29",
+      "w571",
+      "w2906",
+      "w5195"
+     ],
+     "ref": "the_reckoning/convergence#w5193"
+    },
+    {
+     "line": 17,
+     "aspect": "terrain",
+     "words": "elevated ridges",
+     "occ": [
+      "w4443",
+      "w5196"
+     ],
+     "ref": "the_reckoning/convergence#w4443"
+    },
+    {
+     "line": 17,
+     "aspect": "structure",
+     "words": "excavated chambers",
+     "occ": [
+      "w2782",
+      "w2656"
+     ],
+     "ref": "the_reckoning/convergence#w2782"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 17,
+     "aspect": "new place",
+     "words": "The central valley",
+     "occ": [
+      "w10occ2",
+      "w2636",
+      "w2643"
+     ],
+     "ref": "the_reckoning/convergence#w10occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w20occ6",
+   "surface": "the lowest depression",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    17
+   ],
+   "context_lines": [
+    15,
+    17,
+    19
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 17,
+     "aspect": "terrain",
+     "words": "lowest depression",
+     "occ": [
+      "w5193",
+      "w5194"
+     ],
+     "ref": "the_reckoning/convergence#w5193"
+    },
+    {
+     "line": 17,
+     "aspect": "water",
+     "words": "where water naturally pooled",
+     "occ": [
+      "w29",
+      "w571",
+      "w2906",
+      "w5195"
+     ],
+     "ref": "the_reckoning/convergence#w29"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w4443",
+   "surface": "elevated ridges",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    17
+   ],
+   "context_lines": [
+    15,
+    17,
+    19
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 17,
+     "aspect": "terrain",
+     "words": "lowest depression where water naturally pooled",
+     "occ": [
+      "w5193",
+      "w5194",
+      "w29",
+      "w571",
+      "w2906",
+      "w5195"
+     ],
+     "ref": "the_reckoning/convergence#w5193"
+    },
+    {
+     "line": 17,
+     "aspect": "spatial",
+     "words": "elevated ridges where heat would concentrate most intensely",
+     "occ": [
+      "w4443",
+      "w5196",
+      "w29occ2",
+      "w536",
+      "w704",
+      "w2675",
+      "w183",
+      "w5197"
+     ],
+     "ref": "the_reckoning/convergence#w4443"
+    },
+    {
+     "line": 17,
+     "aspect": "spatial",
+     "words": "precisely calculated altitudes",
+     "occ": [
+      "w832",
+      "w748",
+      "w2759"
+     ],
+     "ref": "the_reckoning/convergence#w832"
+    },
+    {
+     "line": 17,
+     "aspect": "structure",
+     "words": "excavated chambers",
+     "occ": [
+      "w2782",
+      "w2656"
+     ],
+     "ref": "the_reckoning/convergence#w2782"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w2782",
+   "surface": "excavated chambers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    17
+   ],
+   "context_lines": [
+    15,
+    17,
+    19
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 17,
+     "aspect": "terrain",
+     "words": "lowest depression where water naturally pooled",
+     "occ": [
+      "w5193",
+      "w5194",
+      "w29",
+      "w571",
+      "w2906",
+      "w5195"
+     ],
+     "ref": "the_reckoning/convergence#w5193"
+    },
+    {
+     "line": 17,
+     "aspect": "terrain",
+     "words": "elevated ridges",
+     "occ": [
+      "w4443",
+      "w5196"
+     ],
+     "ref": "the_reckoning/convergence#w4443"
+    },
+    {
+     "line": 17,
+     "aspect": "structure",
+     "words": "excavated chambers",
+     "occ": [
+      "w2782",
+      "w2656"
+     ],
+     "ref": "the_reckoning/convergence#w2782"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 17,
+     "aspect": "new place",
+     "words": "The central valley",
+     "occ": [
+      "w10occ2",
+      "w2636",
+      "w2643"
+     ],
+     "ref": "the_reckoning/convergence#w10occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 536,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w20occ46",
+   "surface": "the valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    63
+   ],
+   "context_lines": [
+    61,
+    63,
+    65
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 63,
+     "aspect": "surroundings",
+     "words": "quantum foam surrounding the valley",
+     "occ": [
+      "w150occ2",
+      "w1013occ2",
+      "w2685",
+      "w20occ46",
+      "w2643occ4"
+     ],
+     "ref": "the_reckoning/convergence#w150occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 507,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w494",
+   "surface": "deep-earth",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    43
+   ],
+   "context_lines": [
+    41,
+    43,
+    45
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 43,
+     "aspect": "light_atmosphere",
+     "words": "orientation becoming meaningless as \"down\" lost stable definition",
+     "occ": [
+      "w5224",
+      "w1204occ2",
+      "w2374",
+      "w52occ5",
+      "p102occ6",
+      "w402",
+      "p107occ6",
+      "w314",
+      "w159",
+      "w5225"
+     ],
+     "ref": "the_reckoning/convergence#w5224"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 43,
+     "aspect": "new place",
+     "words": "Subterranean populations",
+     "occ": [
+      "w4155occ2",
+      "w3066occ2"
+     ],
+     "ref": "the_reckoning/convergence#w4155occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 531,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w20occ45",
+   "surface": "the quantum foam surrounding the valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    63
+   ],
+   "context_lines": [
+    61,
+    63,
+    65
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 63,
+     "aspect": "appearance",
+     "words": "Dark and light Ethereal forces mixing",
+     "occ": [
+      "w5250",
+      "w24occ8",
+      "w1136occ2",
+      "w11",
+      "w476occ7",
+      "w4349"
+     ],
+     "ref": "the_reckoning/convergence#w5250"
+    },
+    {
+     "line": 63,
+     "aspect": "shape_size",
+     "words": "coalescing",
+     "occ": [
+      "w4533occ2"
+     ],
+     "ref": "the_reckoning/convergence#w4533occ2"
+    },
+    {
+     "line": 63,
+     "aspect": "spatial",
+     "words": "surrounding the valley",
+     "occ": [
+      "w2685",
+      "w20occ46",
+      "w2643occ4"
+     ],
+     "ref": "the_reckoning/convergence#w2685"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": null,
+   "surface": "distributed purification sites",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    74
+   ],
+   "context_lines": [
+    73,
+    74,
+    75
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 413,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w2184",
+   "surface": "mountains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    116
+   ],
+   "context_lines": [
+    114,
+    116,
+    118
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 116,
+     "aspect": "material",
+     "words": "stone-flesh",
+     "occ": [
+      "w340occ5",
+      "p189occ23",
+      "w790occ2"
+     ],
+     "ref": "the_reckoning/convergence#w340occ5"
+    },
+    {
+     "line": 116,
+     "aspect": "terrain",
+     "words": "mountains",
+     "occ": [
+      "w2184"
+     ],
+     "ref": "the_reckoning/convergence#w2184"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 116,
+     "aspect": "light_atmosphere",
+     "words": "atmospheric extremes"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 552,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "the_reckoning/convergence#w2172occ3",
+   "surface": "glacial cold",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w340",
+   "surface": "stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w208",
+   "surface": "Water",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_reckoning/convergence#w1030",
+   "surface": "ice",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "The Subterranean",
+   "seen_in": [
+    "the_reckoning/convergence#w4155occ3"
+   ],
+   "refs": [
+    "the_reckoning/convergence#w10occ40"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The central valley",
+   "seen_in": [
+    "the_reckoning/convergence#w10occ2",
+    "the_reckoning/convergence#w2782"
+   ],
+   "refs": [
+    "the_reckoning/convergence#w10occ2",
+    "the_reckoning/convergence#w10occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Subterranean populations",
+   "seen_in": [
+    "the_reckoning/convergence#w494"
+   ],
+   "refs": [
+    "the_reckoning/convergence#w4155occ2"
+   ],
+   "already_discovered": false
+  }
+ ],
+ "counts": {
+  "places": 11,
+  "skipped": 4,
+  "described": 8,
+  "no description": 3,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 19,
+  "unverified": 1,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 2,
+  "model_seconds": 8.5
+ },
+ "seconds_total": 8.8,
+ "chapter_number": "014",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "d7563fed7b5f"
+ },
+ "source": {
+  "path": "book_03_the_reckoning/014_convergence.md",
+  "sha256": "1915b8caa72e6960c62dcb00c53aab56527062f91a3520b5da0195153cc304d2"
+ },
+ "discovery": {
+  "file": "014 locations.json",
+  "sha256": "d7563fed7b5fdc4c582e8894e163e8346a078c550874db59a382a4d28dc8b9de",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

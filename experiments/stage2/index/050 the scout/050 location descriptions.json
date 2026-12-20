@@ -1,0 +1,6476 @@
+{
+ "chapter": "bureaucratic_debt/the_scout",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w307",
+   "surface": "shattered obsidian plains",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "appearance",
+     "words": "landscape of shattered obsidian plains and roiling, mustard-yellow fog",
+     "occ": [
+      "w782",
+      "w38occ3",
+      "w307",
+      "w4603",
+      "w11349",
+      "w24",
+      "w11999",
+      "p26",
+      "w15349",
+      "p189occ3",
+      "w15260",
+      "w2905"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w782"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "roiling, mustard-yellow fog",
+     "occ": [
+      "w11999",
+      "p26",
+      "w15349",
+      "p189occ3",
+      "w15260",
+      "w2905"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w11999"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "The air tasted of acid and regret",
+     "occ": [
+      "w10occ2",
+      "w1245",
+      "w3678",
+      "w38occ4",
+      "w12888",
+      "w24occ2",
+      "w333"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ2"
+    },
+    {
+     "line": 6,
+     "aspect": "structure",
+     "words": "glassed the earth",
+     "occ": [
+      "w15350",
+      "w20occ5",
+      "w1717"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15350"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "The Eastern Fume-Wastes",
+     "occ": [
+      "w10",
+      "w4137",
+      "w15340",
+      "p189occ2",
+      "w10594"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 517,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w445",
+   "surface": "sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "appearance",
+     "words": "landscape of shattered obsidian plains and roiling, mustard-yellow fog",
+     "occ": [
+      "w782",
+      "w38occ3",
+      "w307",
+      "w4603",
+      "w11349",
+      "w24",
+      "w11999",
+      "p26",
+      "w15349",
+      "p189occ3",
+      "w15260",
+      "w2905"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w782"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "air tasted of acid and regret",
+     "occ": [
+      "w1245",
+      "w3678",
+      "w38occ4",
+      "w12888",
+      "w24occ2",
+      "w333"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1245"
+    },
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "poisoned the sky",
+     "occ": [
+      "w4064",
+      "w20occ6",
+      "w445"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w4064"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 514,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10750",
+   "surface": "settlement",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    20
+   ],
+   "context_lines": [
+    18,
+    20,
+    22
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 20,
+     "aspect": "appearance",
+     "words": "acrid stench of recent phospor-fire, layered over the deeper rot of abandoned lives",
+     "occ": [
+      "w10884",
+      "w7164",
+      "w38occ9",
+      "w5071",
+      "w15359",
+      "p189occ6",
+      "w3135",
+      "p26occ12",
+      "w2140",
+      "w490",
+      "w20occ16",
+      "w847",
+      "w12870",
+      "w38occ10",
+      "w4329",
+      "w2316"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10884"
+    },
+    {
+     "line": 20,
+     "aspect": "structure",
+     "words": "cluster of prefab domes, blasted open",
+     "occ": [
+      "w2013",
+      "w38occ11",
+      "w14482",
+      "w15360",
+      "p26occ13",
+      "w11880",
+      "w4455"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2013"
+    },
+    {
+     "line": 20,
+     "aspect": "terrain",
+     "words": "Scorched earth",
+     "occ": [
+      "w11347",
+      "w1717occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w11347"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 20,
+     "aspect": "new place",
+     "words": "Igigi"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 547,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w14482",
+   "surface": "prefab domes",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    20
+   ],
+   "context_lines": [
+    18,
+    20,
+    22
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 20,
+     "aspect": "appearance",
+     "words": "acrid stench of recent phospor-fire, layered over the deeper rot of abandoned lives",
+     "occ": [
+      "w10884",
+      "w7164",
+      "w38occ9",
+      "w5071",
+      "w15359",
+      "p189occ6",
+      "w3135",
+      "p26occ12",
+      "w2140",
+      "w490",
+      "w20occ16",
+      "w847",
+      "w12870",
+      "w38occ10",
+      "w4329",
+      "w2316"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10884"
+    },
+    {
+     "line": 20,
+     "aspect": "shape_size",
+     "words": "cluster of prefab domes",
+     "occ": [
+      "w2013",
+      "w38occ11",
+      "w14482",
+      "w15360"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2013"
+    },
+    {
+     "line": 20,
+     "aspect": "structure",
+     "words": "prefab domes, blasted open",
+     "occ": [
+      "w14482",
+      "w15360",
+      "p26occ13",
+      "w11880",
+      "w4455"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w14482"
+    },
+    {
+     "line": 20,
+     "aspect": "terrain",
+     "words": "Scorched earth",
+     "occ": [
+      "w11347",
+      "w1717occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w11347"
+    },
+    {
+     "line": 20,
+     "aspect": "surroundings",
+     "words": "No bodies",
+     "occ": [
+      "w1865",
+      "w316"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1865"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 549,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w11347",
+   "surface": "Scorched earth",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    20
+   ],
+   "context_lines": [
+    18,
+    20,
+    22
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 20,
+     "aspect": "appearance",
+     "words": "acrid stench of recent phospor-fire",
+     "occ": [
+      "w10884",
+      "w7164",
+      "w38occ9",
+      "w5071",
+      "w15359",
+      "p189occ6",
+      "w3135"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10884"
+    },
+    {
+     "line": 20,
+     "aspect": "appearance",
+     "words": "deeper rot of abandoned lives",
+     "occ": [
+      "w847",
+      "w12870",
+      "w38occ10",
+      "w4329",
+      "w2316"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w847"
+    },
+    {
+     "line": 20,
+     "aspect": "structure",
+     "words": "cluster of prefab domes",
+     "occ": [
+      "w2013",
+      "w38occ11",
+      "w14482",
+      "w15360"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2013"
+    },
+    {
+     "line": 20,
+     "aspect": "structure",
+     "words": "blasted open",
+     "occ": [
+      "w11880",
+      "w4455"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w11880"
+    },
+    {
+     "line": 20,
+     "aspect": "terrain",
+     "words": "Scorched earth",
+     "occ": [
+      "w11347",
+      "w1717occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w11347"
+    },
+    {
+     "line": 22,
+     "aspect": "material",
+     "words": "dark, crystalline substance",
+     "occ": [
+      "w1698",
+      "p26occ17",
+      "w36",
+      "w1011"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1698"
+    },
+    {
+     "line": 22,
+     "aspect": "terrain",
+     "words": "dust",
+     "occ": [
+      "w2508occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2508occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 549,
+    "generated_tokens": 73,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w8963",
+   "surface": "east",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    22
+   ],
+   "context_lines": [
+    20,
+    22,
+    24
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 22,
+     "aspect": "spatial",
+     "words": "leading east",
+     "occ": [
+      "w6523",
+      "w8963"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w6523"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w4425occ2",
+   "surface": "unstable silica sinks",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    32
+   ],
+   "context_lines": [
+    30,
+    32,
+    34
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 32,
+     "aspect": "new place",
+     "words": "unstable silica sinks",
+     "occ": [
+      "w4425occ2",
+      "w15364",
+      "w15365"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w4425occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w7153",
+   "surface": "narrow defiles",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    32
+   ],
+   "context_lines": [
+    30,
+    32,
+    34
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 32,
+     "aspect": "terrain",
+     "words": "unstable silica sinks",
+     "occ": [
+      "w4425occ2",
+      "w15364",
+      "w15365"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w4425occ2"
+    },
+    {
+     "line": 32,
+     "aspect": "spatial",
+     "words": "narrow defiles",
+     "occ": [
+      "w7153",
+      "w15366"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7153"
+    },
+    {
+     "line": 34,
+     "aspect": "structure",
+     "words": "black obsidian cliff",
+     "occ": [
+      "w2923",
+      "w4603occ2",
+      "w624"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2923"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w2923",
+   "surface": "black obsidian cliff",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    34
+   ],
+   "context_lines": [
+    32,
+    34,
+    36
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 34,
+     "aspect": "material",
+     "words": "black obsidian cliff",
+     "occ": [
+      "w2923",
+      "w4603occ2",
+      "w624"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2923"
+    },
+    {
+     "line": 34,
+     "aspect": "appearance",
+     "words": "face of a black obsidian cliff",
+     "occ": [
+      "w625occ2",
+      "w38occ13",
+      "w27occ12",
+      "w2923",
+      "w4603occ2",
+      "w624"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w625occ2"
+    },
+    {
+     "line": 34,
+     "aspect": "appearance",
+     "words": "letters shimmered",
+     "occ": [
+      "w14880",
+      "w3284"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w14880"
+    },
+    {
+     "line": 34,
+     "aspect": "light_atmosphere",
+     "words": "fading in and out of perception",
+     "occ": [
+      "w1650",
+      "w19occ5",
+      "w24occ5",
+      "w725",
+      "w38occ14",
+      "w3112"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1650"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w624occ2",
+   "surface": "cliff",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    59
+   ],
+   "context_lines": [
+    57,
+    59,
+    61
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 59,
+     "aspect": "appearance",
+     "words": "crystal",
+     "occ": [
+      "w1113"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1113"
+    },
+    {
+     "line": 59,
+     "aspect": "structure",
+     "words": "cliff face",
+     "occ": [
+      "w624occ2",
+      "w625occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w624occ2"
+    },
+    {
+     "line": 59,
+     "aspect": "material",
+     "words": "crystal",
+     "occ": [
+      "w1113"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1113"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 543,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w13460",
+   "surface": "box canyon",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    53
+   ],
+   "context_lines": [
+    51,
+    53,
+    55
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 53,
+     "aspect": "appearance",
+     "words": "jagged, purple crystalline formations",
+     "occ": [
+      "w11110",
+      "p26occ34",
+      "w1617",
+      "w36occ2",
+      "w1389"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w11110"
+    },
+    {
+     "line": 53,
+     "aspect": "terrain",
+     "words": "box canyon",
+     "occ": [
+      "w13460",
+      "w10662"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w13460"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 437,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ52",
+   "surface": "the folds",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    81
+   ],
+   "context_lines": [
+    79,
+    81,
+    83
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 81,
+     "aspect": "new place",
+     "words": "the folds",
+     "occ": [
+      "w20occ52",
+      "w15391occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ52"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 564,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ48",
+   "surface": "the routes",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 589,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w15406",
+   "surface": "Mir’s Reach",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    95
+   ],
+   "context_lines": [
+    93,
+    95,
+    97
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 95,
+     "aspect": "new place",
+     "words": "Mir’s Reach",
+     "occ": [
+      "w15406",
+      "p4552occ10",
+      "w4658"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15406"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 460,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ64",
+   "surface": "the present moment",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    101,
+    103,
+    105
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 103,
+     "aspect": "spatial",
+     "words": "tether to the present moment",
+     "occ": [
+      "w13987",
+      "w71occ17",
+      "w20occ64",
+      "w681occ2",
+      "w573"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w13987"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 103,
+     "aspect": "new place",
+     "words": "The Ghost Spire",
+     "occ": [
+      "w10occ21",
+      "w11719",
+      "w11128"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ21"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 566,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ67",
+   "surface": "the network map",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    113
+   ],
+   "context_lines": [
+    111,
+    113,
+    115
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 113,
+     "aspect": "appearance",
+     "words": "a web of light and shadow",
+     "occ": [
+      "w27occ39",
+      "w2815",
+      "w38occ33",
+      "w1136",
+      "w24occ10",
+      "w799"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ39"
+    },
+    {
+     "line": 113,
+     "aspect": "spatial",
+     "words": "hung in the air before them",
+     "occ": [
+      "w1364",
+      "w19occ18",
+      "w20occ68",
+      "w1245occ5",
+      "w326occ5",
+      "w147occ9"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1364"
+    },
+    {
+     "line": 113,
+     "aspect": "appearance",
+     "words": "a cancer of darkness",
+     "occ": [
+      "w27occ40",
+      "w15410",
+      "w38occ34",
+      "w1694"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ40"
+    },
+    {
+     "line": 113,
+     "aspect": "appearance",
+     "words": "tendrils of pure shadow bleeding out",
+     "occ": [
+      "w7987",
+      "w38occ35",
+      "w39",
+      "w799occ2",
+      "w1145",
+      "w725occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7987"
+    },
+    {
+     "line": 113,
+     "aspect": "structure",
+     "words": "infecting the luminous lattice around it",
+     "occ": [
+      "w15411",
+      "w20occ70",
+      "w4545",
+      "w406",
+      "w267occ4",
+      "w281occ6"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15411"
+    },
+    {
+     "line": 115,
+     "aspect": "spatial",
+     "words": "the spire",
+     "occ": [
+      "w20occ73",
+      "w4655"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ73"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ69",
+   "surface": "the Umbra Planes",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    113,
+    567
+   ],
+   "context_lines": [
+    111,
+    113,
+    115,
+    565,
+    567,
+    569
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 113,
+     "aspect": "appearance",
+     "words": "a cancer of darkness",
+     "occ": [
+      "w27occ40",
+      "w15410",
+      "w38occ34",
+      "w1694"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ40"
+    },
+    {
+     "line": 113,
+     "aspect": "appearance",
+     "words": "tendrils of pure shadow",
+     "occ": [
+      "w7987",
+      "w38occ35",
+      "w39",
+      "w799occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7987"
+    },
+    {
+     "line": 113,
+     "aspect": "appearance",
+     "words": "infecting the luminous lattice",
+     "occ": [
+      "w15411",
+      "w20occ70",
+      "w4545",
+      "w406"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15411"
+    },
+    {
+     "line": 115,
+     "aspect": "spatial",
+     "words": "in the places before light",
+     "occ": [
+      "w19occ19",
+      "w20occ71",
+      "w951",
+      "w326occ6",
+      "w1136occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w19occ19"
+    },
+    {
+     "line": 115,
+     "aspect": "structure",
+     "words": "the spire",
+     "occ": [
+      "w20occ73",
+      "w4655"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ73"
+    },
+    {
+     "line": 115,
+     "aspect": "spatial",
+     "words": "the fabric of its own shadow realm",
+     "occ": [
+      "w20occ74",
+      "w5493",
+      "w38occ36",
+      "w265occ4",
+      "w928occ4",
+      "w799occ3",
+      "w5106"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ74"
+    },
+    {
+     "line": 567,
+     "aspect": "light_atmosphere",
+     "words": "stable but silent",
+     "occ": [
+      "w159occ2",
+      "w55occ38",
+      "w2944occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w159occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 615,
+    "generated_tokens": 85,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ142",
+   "surface": "the spire",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    253,
+    279
+   ],
+   "context_lines": [
+    251,
+    253,
+    255,
+    277,
+    279,
+    281
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 253,
+     "aspect": "new place",
+     "words": "the spire around them",
+     "occ": [
+      "w20occ142",
+      "w4655occ3",
+      "w267occ8",
+      "w147occ18"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ142"
+    },
+    {
+     "line": 279,
+     "aspect": "new place",
+     "words": "the spire",
+     "occ": [
+      "w20occ157",
+      "w4655occ7"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ157"
+    },
+    {
+     "line": 281,
+     "aspect": "new place",
+     "words": "The Umbra Spire",
+     "occ": [
+      "w10occ59",
+      "w15262occ11",
+      "w11128occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ59"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 624,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ25",
+   "surface": "The folds",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    117
+   ],
+   "context_lines": [
+    115,
+    117,
+    119
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 117,
+     "aspect": "shape_size",
+     "words": "inverted",
+     "occ": [
+      "w9144"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w9144"
+    },
+    {
+     "line": 117,
+     "aspect": "surroundings",
+     "words": "bleeding tendrils",
+     "occ": [
+      "w1145occ2",
+      "w7987occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1145occ2"
+    },
+    {
+     "line": 117,
+     "aspect": "light_atmosphere",
+     "words": "negative of a storm",
+     "occ": [
+      "w15414",
+      "w38occ37",
+      "w27occ44",
+      "w4716occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15414"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ81",
+   "surface": "the canyon walls",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    135
+   ],
+   "context_lines": [
+    133,
+    135,
+    137
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 135,
+     "aspect": "terrain",
+     "words": "solid rock",
+     "occ": [
+      "w4777occ3",
+      "w632"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w4777occ3"
+    },
+    {
+     "line": 135,
+     "aspect": "structure",
+     "words": "canyon walls",
+     "occ": [
+      "w10662occ2",
+      "w1114"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10662occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ84",
+   "surface": "the wastes",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    141
+   ],
+   "context_lines": [
+    139,
+    141,
+    143
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 141,
+     "aspect": "light_atmosphere",
+     "words": "toxic fog",
+     "occ": [
+      "w12989occ3",
+      "w2905occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w12989occ3"
+    },
+    {
+     "line": 141,
+     "aspect": "surroundings",
+     "words": "the wastes",
+     "occ": [
+      "w20occ84",
+      "w14672"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ84"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 506,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ28",
+   "surface": "The Umbra Planes",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    149,
+    253,
+    297
+   ],
+   "context_lines": [
+    147,
+    149,
+    151,
+    251,
+    253,
+    255,
+    295,
+    297,
+    299
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 149,
+     "aspect": "spatial",
+     "words": "Where the dimensional stress is greatest",
+     "occ": [
+      "w2273occ2",
+      "w20occ87",
+      "w95occ4",
+      "w1023",
+      "w237occ22",
+      "w4510"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2273occ2"
+    },
+    {
+     "line": 149,
+     "aspect": "spatial",
+     "words": "Where the shadow bleed pulls strongest",
+     "occ": [
+      "w2273occ3",
+      "w20occ88",
+      "w799occ5",
+      "w5014occ2",
+      "w12148",
+      "w8107"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2273occ3"
+    },
+    {
+     "line": 253,
+     "aspect": "spatial",
+     "words": "the spire around them",
+     "occ": [
+      "w20occ142",
+      "w4655occ3",
+      "w267occ8",
+      "w147occ18"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ142"
+    },
+    {
+     "line": 253,
+     "aspect": "spatial",
+     "words": "the foundation",
+     "occ": [
+      "w20occ143",
+      "w1992"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ143"
+    },
+    {
+     "line": 253,
+     "aspect": "spatial",
+     "words": "The canvas",
+     "occ": [
+      "w10occ51",
+      "w15468"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ51"
+    },
+    {
+     "line": 255,
+     "aspect": "appearance",
+     "words": "cold, smooth surfaces",
+     "occ": [
+      "w2268occ3",
+      "p26occ172",
+      "w2732occ2",
+      "w1380"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2268occ3"
+    },
+    {
+     "line": 255,
+     "aspect": "light_atmosphere",
+     "words": "The shadows in the room thickened",
+     "occ": [
+      "w10occ52",
+      "w2068occ4",
+      "w19occ40",
+      "w20occ144",
+      "w8229occ3",
+      "w11382"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ52"
+    },
+    {
+     "line": 295,
+     "aspect": "spatial",
+     "words": "deep beneath the Spire",
+     "occ": [
+      "w494occ2",
+      "w341",
+      "w20occ164",
+      "w11128occ6"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w494occ2"
+    },
+    {
+     "line": 295,
+     "aspect": "terrain",
+     "words": "caverns",
+     "occ": [
+      "w532"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w532"
+    },
+    {
+     "line": 295,
+     "aspect": "light_atmosphere",
+     "words": "malevolent darkness",
+     "occ": [
+      "w6994",
+      "w1694occ9"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w6994"
+    },
+    {
+     "line": 297,
+     "aspect": "light_atmosphere",
+     "words": "A gentle, primal radiance",
+     "occ": [
+      "w233occ14",
+      "w2718",
+      "p106occ46",
+      "w6939",
+      "w1728occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w233occ14"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 297,
+     "aspect": "new place",
+     "words": "the Deep Vaults",
+     "occ": [
+      "w20occ165",
+      "w4156occ2",
+      "w15479"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ165"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 764,
+    "generated_tokens": 145,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w27occ52",
+   "surface": "a flat basin",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    151
+   ],
+   "context_lines": [
+    149,
+    151,
+    153
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 151,
+     "aspect": "shape_size",
+     "words": "flat basin",
+     "occ": [
+      "w2507",
+      "w2623"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2507"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ30",
+   "surface": "The Void Gate",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    159
+   ],
+   "context_lines": [
+    157,
+    159,
+    161
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 159,
+     "aspect": "light_atmosphere",
+     "words": "absence so profound it hurt to perceive",
+     "occ": [
+      "w1703",
+      "w559occ2",
+      "w3705occ2",
+      "w281occ12",
+      "w1247occ2",
+      "w71occ24",
+      "w115"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1703"
+    },
+    {
+     "line": 159,
+     "aspect": "structure",
+     "words": "The Void Gate",
+     "occ": [
+      "w10occ30",
+      "w5570occ3",
+      "w10767"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ30"
+    },
+    {
+     "line": 159,
+     "aspect": "appearance",
+     "words": "a wound",
+     "occ": [
+      "w27occ56",
+      "w3571"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ56"
+    },
+    {
+     "line": 161,
+     "aspect": "light_atmosphere",
+     "words": "screaming, shadow-clotted unknown",
+     "occ": [
+      "w4663",
+      "p26occ101",
+      "w799occ6",
+      "p189occ33",
+      "w15439",
+      "w1087"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w4663"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ97",
+   "surface": "the obsidian plain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    169
+   ],
+   "context_lines": [
+    167,
+    169,
+    171
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 169,
+     "aspect": "appearance",
+     "words": "obsidian plain",
+     "occ": [
+      "w4603occ3",
+      "w11931"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w4603occ3"
+    },
+    {
+     "line": 171,
+     "aspect": "light_atmosphere",
+     "words": "faint, apologetic pull",
+     "occ": [
+      "w1839occ2",
+      "p26occ102",
+      "w3794",
+      "w1857"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1839occ2"
+    },
+    {
+     "line": 171,
+     "aspect": "light_atmosphere",
+     "words": "drifting through water",
+     "occ": [
+      "w263",
+      "w35occ9",
+      "w571"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w263"
+    },
+    {
+     "line": 171,
+     "aspect": "light_atmosphere",
+     "words": "cold copper, ozone",
+     "occ": [
+      "w2268occ2",
+      "w1386occ2",
+      "p26occ104",
+      "w9894occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2268occ2"
+    },
+    {
+     "line": 171,
+     "aspect": "light_atmosphere",
+     "words": "scent of stone that had never seen light",
+     "occ": [
+      "w1315",
+      "w38occ43",
+      "w340occ4",
+      "w60occ10",
+      "w98occ6",
+      "w1129occ2",
+      "w1376occ2",
+      "w1136occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1315"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 459,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w27occ59",
+   "surface": "a vault door",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    173
+   ],
+   "context_lines": [
+    171,
+    173,
+    175
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 173,
+     "aspect": "structure",
+     "words": "a vault door",
+     "occ": [
+      "w27occ59",
+      "w12590",
+      "w6984"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ59"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 534,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w1999occ3",
+   "surface": "This realm",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    183
+   ],
+   "context_lines": [
+    181,
+    183,
+    185
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 181,
+     "aspect": "light_atmosphere",
+     "words": "light began to pool on the ground like spilled mercury",
+     "occ": [
+      "w1136occ7",
+      "w577occ2",
+      "w71occ25",
+      "w562",
+      "w605occ10",
+      "w20occ102",
+      "w196occ3",
+      "w32occ6",
+      "w3612",
+      "w11747"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1136occ7"
+    },
+    {
+     "line": 181,
+     "aspect": "light_atmosphere",
+     "words": "It coalesced, rose, and struggled to hold a shape",
+     "occ": [
+      "w291occ14",
+      "w11759",
+      "p26occ113",
+      "w422",
+      "p26occ114",
+      "w24occ21",
+      "w1405",
+      "w71occ26",
+      "w4685",
+      "w27occ63",
+      "w716occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w291occ14"
+    },
+    {
+     "line": 181,
+     "aspect": "light_atmosphere",
+     "words": "Translucent",
+     "occ": [
+      "w12919"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w12919"
+    },
+    {
+     "line": 181,
+     "aspect": "light_atmosphere",
+     "words": "Flickering at the edges like a failing hologram",
+     "occ": [
+      "w15446",
+      "w220occ16",
+      "w20occ103",
+      "w203",
+      "w32occ7",
+      "w27occ65",
+      "w4900",
+      "w2994"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15446"
+    },
+    {
+     "line": 181,
+     "aspect": "shape_size",
+     "words": "Her form wavered between a humanoid silhouette and abstract geometric patterns, unable to settle",
+     "occ": [
+      "w74",
+      "w25occ2",
+      "w8699",
+      "w22occ3",
+      "w27occ66",
+      "w1179",
+      "w2584",
+      "w24occ22",
+      "w1103",
+      "w1175",
+      "w97occ2",
+      "p26occ116",
+      "w3277",
+      "w71occ27",
+      "w2904"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w74"
+    },
+    {
+     "line": 183,
+     "aspect": "light_atmosphere",
+     "words": "her voice was static layered over broken glass",
+     "occ": [
+      "w109occ6",
+      "w1472occ10",
+      "w69occ34",
+      "w4647",
+      "w2140occ3",
+      "w490occ4",
+      "w2530occ4",
+      "w1227"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w109occ6"
+    },
+    {
+     "line": 183,
+     "aspect": "light_atmosphere",
+     "words": "This realm... rejects light on a ontological level",
+     "occ": [
+      "w1999occ3",
+      "w5106occ2",
+      "p123occ115",
+      "p123occ116",
+      "p123occ117",
+      "w7803",
+      "w1136occ8",
+      "w605occ11",
+      "w27occ67",
+      "w14112",
+      "w399occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1999occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 523,
+    "generated_tokens": 138,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w27occ73",
+   "surface": "a corridor of living darkness",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    195
+   ],
+   "context_lines": [
+    193,
+    195,
+    197
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 195,
+     "aspect": "appearance",
+     "words": "corridor of living darkness",
+     "occ": [
+      "w7141",
+      "w38occ49",
+      "w470",
+      "w1694occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7141"
+    },
+    {
+     "line": 195,
+     "aspect": "shape_size",
+     "words": "two precise lines",
+     "occ": [
+      "w212occ2",
+      "w699occ2",
+      "w1176occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w212occ2"
+    },
+    {
+     "line": 195,
+     "aspect": "spatial",
+     "words": "led toward a distant, jagged structure",
+     "occ": [
+      "w529occ2",
+      "w174occ3",
+      "w27occ74",
+      "w1707occ2",
+      "p26occ125",
+      "w11110occ2",
+      "w1594occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w529occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 195,
+     "aspect": "new place",
+     "words": "the Umbra Spire",
+     "occ": [
+      "w20occ112",
+      "w15262occ6",
+      "w11128occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ112"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 501,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ112",
+   "surface": "the Umbra Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    195,
+    547
+   ],
+   "context_lines": [
+    193,
+    195,
+    197,
+    545,
+    547,
+    549
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 195,
+     "aspect": "appearance",
+     "words": "negative-image lighthouse",
+     "occ": [
+      "w15414occ2",
+      "p189occ42",
+      "w4583",
+      "w15376occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15414occ2"
+    },
+    {
+     "line": 195,
+     "aspect": "appearance",
+     "words": "living darkness",
+     "occ": [
+      "w470",
+      "w1694occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w470"
+    },
+    {
+     "line": 195,
+     "aspect": "spatial",
+     "words": "distant",
+     "occ": [
+      "w1707occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1707occ2"
+    },
+    {
+     "line": 195,
+     "aspect": "terrain",
+     "words": "jagged",
+     "occ": [
+      "w11110occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w11110occ2"
+    },
+    {
+     "line": 547,
+     "aspect": "surroundings",
+     "words": "throne room",
+     "occ": [
+      "w5637occ8",
+      "w8229occ10"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w5637occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 595,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w27occ76",
+   "surface": "a starless void",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    195
+   ],
+   "context_lines": [
+    193,
+    195,
+    197
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 195,
+     "aspect": "light_atmosphere",
+     "words": "starless void",
+     "occ": [
+      "w14151",
+      "w1123"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w14151"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 195,
+     "aspect": "new place",
+     "words": "the Umbra Spire",
+     "occ": [
+      "w20occ112",
+      "w15262occ6",
+      "w11128occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ112"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 500,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ134",
+   "surface": "the throne room",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    239,
+    295,
+    321,
+    467,
+    489,
+    505,
+    547,
+    567
+   ],
+   "context_lines": [
+    237,
+    239,
+    241,
+    293,
+    295,
+    297,
+    319,
+    321,
+    323,
+    465,
+    467,
+    469,
+    487,
+    489,
+    491,
+    503,
+    505,
+    507,
+    545,
+    547,
+    549,
+    565,
+    567,
+    569
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 239,
+     "aspect": "shape_size",
+     "words": "so vast the ceiling vanished into formless dark",
+     "occ": [
+      "w559occ5",
+      "w2181occ2",
+      "w20occ135",
+      "w4928",
+      "w5599",
+      "w65occ19",
+      "w7901occ2",
+      "w1698occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w559occ5"
+    },
+    {
+     "line": 239,
+     "aspect": "structure",
+     "words": "a dais of void-glass",
+     "occ": [
+      "w27occ94",
+      "w12201",
+      "w38occ60",
+      "w1123occ2",
+      "p189occ52",
+      "w1227occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ94"
+    },
+    {
+     "line": 239,
+     "aspect": "appearance",
+     "words": "a cavern of negative space",
+     "occ": [
+      "w27occ93",
+      "w7142",
+      "w38occ59",
+      "w15414occ3",
+      "w190"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ93"
+    },
+    {
+     "line": 239,
+     "aspect": "light_atmosphere",
+     "words": "formless dark",
+     "occ": [
+      "w7901occ2",
+      "w1698occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7901occ2"
+    },
+    {
+     "line": 295,
+     "aspect": "surroundings",
+     "words": "shadows around the throne room",
+     "occ": [
+      "w2068occ7",
+      "w267occ10",
+      "w20occ163",
+      "w5637occ3",
+      "w8229occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2068occ7"
+    },
+    {
+     "line": 295,
+     "aspect": "shape_size",
+     "words": "a twisting, treacherous path",
+     "occ": [
+      "w27occ108",
+      "w1223occ2",
+      "p26occ181",
+      "w11442",
+      "w5188occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ108"
+    },
+    {
+     "line": 295,
+     "aspect": "surroundings",
+     "words": "caverns that pulsed with malevolent darkness",
+     "occ": [
+      "w532",
+      "w60occ23",
+      "w2167",
+      "w88occ28",
+      "w6994",
+      "w1694occ9"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w532"
+    },
+    {
+     "line": 467,
+     "aspect": "surroundings",
+     "words": "shadows writhing with palpable anticipation",
+     "occ": [
+      "w2068occ9",
+      "w5603",
+      "w88occ49",
+      "w11707",
+      "w2049"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2068occ9"
+    },
+    {
+     "line": 489,
+     "aspect": "light_atmosphere",
+     "words": "shadows erupting from its form",
+     "occ": [
+      "w2068occ11",
+      "w10293",
+      "w63occ29",
+      "w265occ21",
+      "w25occ11"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2068occ11"
+    },
+    {
+     "line": 489,
+     "aspect": "appearance",
+     "words": "Shadow consumes ALL",
+     "occ": [
+      "w4417occ2",
+      "w15528",
+      "w5238"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w4417occ2"
+    },
+    {
+     "line": 491,
+     "aspect": "structure",
+     "words": "Shadows solidified into blades, into walls, into crushing weights",
+     "occ": [
+      "w13245occ2",
+      "w1210occ2",
+      "w65occ33",
+      "w5734",
+      "p26occ291",
+      "w65occ34",
+      "w1114occ5",
+      "p26occ292",
+      "w65occ35",
+      "w1272",
+      "w15530"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w13245occ2"
+    },
+    {
+     "line": 505,
+     "aspect": "light_atmosphere",
+     "words": "Light pulsed erratically from the crystal",
+     "occ": [
+      "w6849occ10",
+      "w2167occ5",
+      "w11123",
+      "w63occ30",
+      "w20occ276",
+      "w1113occ7"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w6849occ10"
+    },
+    {
+     "line": 505,
+     "aspect": "light_atmosphere",
+     "words": "radiant energy",
+     "occ": [
+      "w9165occ6",
+      "w375occ8"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w9165occ6"
+    },
+    {
+     "line": 547,
+     "aspect": "light_atmosphere",
+     "words": "The oppressive darkness lifted",
+     "occ": [
+      "w10occ125",
+      "w6853occ2",
+      "w1694occ17",
+      "w2259occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ125"
+    },
+    {
+     "line": 547,
+     "aspect": "light_atmosphere",
+     "words": "replaced by a neutral grey",
+     "occ": [
+      "w7144occ2",
+      "w618occ12",
+      "w27occ153",
+      "w5282occ3",
+      "w1388occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7144occ2"
+    },
+    {
+     "line": 547,
+     "aspect": "surroundings",
+     "words": "The shadow-bleed from the Umbra Spire into the network ceased",
+     "occ": [
+      "w10occ126",
+      "w799occ23",
+      "p189occ80",
+      "w5014occ3",
+      "w63occ35",
+      "w20occ293",
+      "w15262occ15",
+      "w11128occ11",
+      "w65occ37",
+      "w20occ294",
+      "w2800occ19",
+      "w2942"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ126"
+    },
+    {
+     "line": 567,
+     "aspect": "surroundings",
+     "words": "the Umbra Planes now stable but silent",
+     "occ": [
+      "w20occ308",
+      "w15262occ17",
+      "w15263occ7",
+      "w362occ16",
+      "w159occ2",
+      "w55occ38",
+      "w2944occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ308"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 6.0,
+    "truncated": false,
+    "prompt_tokens": 1344,
+    "generated_tokens": 256,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ114",
+   "surface": "the corridor of shadows",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    201
+   ],
+   "context_lines": [
+    199,
+    201,
+    203
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 201,
+     "aspect": "appearance",
+     "words": "the darkness closed behind them like a mouth",
+     "occ": [
+      "w20occ115",
+      "w1694occ4",
+      "w5535",
+      "w2506occ2",
+      "w147occ16",
+      "w32occ8",
+      "w27occ79",
+      "w1406"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ115"
+    },
+    {
+     "line": 201,
+     "aspect": "light_atmosphere",
+     "words": "the corridor of shadows",
+     "occ": [
+      "w20occ114",
+      "w7141occ2",
+      "w38occ51",
+      "w2068occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ114"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 433,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w27occ83",
+   "surface": "a vast courtyard",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    213
+   ],
+   "context_lines": [
+    211,
+    213,
+    215
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 213,
+     "aspect": "appearance",
+     "words": "vast courtyard",
+     "occ": [
+      "w2181",
+      "w11996"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2181"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "before the Spire itself",
+     "occ": [
+      "w326occ8",
+      "w20occ120",
+      "w11128occ3",
+      "w271occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w326occ8"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "architecture turned inside out",
+     "occ": [
+      "w1186occ2",
+      "w793",
+      "w2660occ2",
+      "w725occ9"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1186occ2"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "buttresses that defied gravity",
+     "occ": [
+      "w15456",
+      "w60occ14",
+      "w5763",
+      "w1274"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15456"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "arches that led into solid walls",
+     "occ": [
+      "w15457",
+      "w60occ15",
+      "w529occ3",
+      "w65occ16",
+      "w4777occ4",
+      "w1114occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15457"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "stairways that spiraled into their own beginnings",
+     "occ": [
+      "w15458",
+      "w60occ16",
+      "w12160",
+      "w65occ17",
+      "w48occ4",
+      "w928occ7",
+      "w7609"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15458"
+    },
+    {
+     "line": 213,
+     "aspect": "material",
+     "words": "carved from crystallized shadow",
+     "occ": [
+      "w443occ3",
+      "w63occ11",
+      "w471",
+      "w799occ10"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w443occ3"
+    },
+    {
+     "line": 213,
+     "aspect": "light_atmosphere",
+     "words": "drinking what little luminescence they carried",
+     "occ": [
+      "w2735",
+      "w205occ3",
+      "w978",
+      "w7451",
+      "w139occ5",
+      "w331occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2735"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 512,
+    "generated_tokens": 105,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ120",
+   "surface": "the Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    213,
+    313
+   ],
+   "context_lines": [
+    211,
+    213,
+    215,
+    311,
+    313,
+    315
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 213,
+     "aspect": "appearance",
+     "words": "architecture turned inside out",
+     "occ": [
+      "w1186occ2",
+      "w793",
+      "w2660occ2",
+      "w725occ9"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1186occ2"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "buttresses that defied gravity",
+     "occ": [
+      "w15456",
+      "w60occ14",
+      "w5763",
+      "w1274"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15456"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "arches that led into solid walls",
+     "occ": [
+      "w15457",
+      "w60occ15",
+      "w529occ3",
+      "w65occ16",
+      "w4777occ4",
+      "w1114occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15457"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "stairways that spiraled into their own beginnings",
+     "occ": [
+      "w15458",
+      "w60occ16",
+      "w12160",
+      "w65occ17",
+      "w48occ4",
+      "w928occ7",
+      "w7609"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15458"
+    },
+    {
+     "line": 213,
+     "aspect": "material",
+     "words": "carved from crystallized shadow",
+     "occ": [
+      "w443occ3",
+      "w63occ11",
+      "w471",
+      "w799occ10"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w443occ3"
+    },
+    {
+     "line": 213,
+     "aspect": "light_atmosphere",
+     "words": "drinking what little luminescence they carried",
+     "occ": [
+      "w2735",
+      "w205occ3",
+      "w978",
+      "w7451",
+      "w139occ5",
+      "w331occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2735"
+    },
+    {
+     "line": 313,
+     "aspect": "light_atmosphere",
+     "words": "shadows bleeding more aggressively into the luminous lattice of the network map",
+     "occ": [
+      "w2068occ8",
+      "w1145occ3",
+      "w359occ5",
+      "w3567",
+      "w65occ22",
+      "w20occ172",
+      "w4545occ2",
+      "w406occ2",
+      "w38occ70",
+      "w20occ173",
+      "w2800occ11",
+      "w4589occ6"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2068occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 650,
+    "generated_tokens": 107,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w15456",
+   "surface": "buttresses",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    213
+   ],
+   "context_lines": [
+    211,
+    213,
+    215
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "buttresses that defied gravity",
+     "occ": [
+      "w15456",
+      "w60occ14",
+      "w5763",
+      "w1274"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15456"
+    },
+    {
+     "line": 213,
+     "aspect": "material",
+     "words": "crystallized shadow",
+     "occ": [
+      "w471",
+      "w799occ10"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w471"
+    },
+    {
+     "line": 213,
+     "aspect": "light_atmosphere",
+     "words": "drinking what little luminescence they carried",
+     "occ": [
+      "w2735",
+      "w205occ3",
+      "w978",
+      "w7451",
+      "w139occ5",
+      "w331occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2735"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w15457",
+   "surface": "arches",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    213
+   ],
+   "context_lines": [
+    211,
+    213,
+    215
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "buttresses that defied gravity",
+     "occ": [
+      "w15456",
+      "w60occ14",
+      "w5763",
+      "w1274"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15456"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "arches that led into solid walls",
+     "occ": [
+      "w15457",
+      "w60occ15",
+      "w529occ3",
+      "w65occ16",
+      "w4777occ4",
+      "w1114occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15457"
+    },
+    {
+     "line": 213,
+     "aspect": "material",
+     "words": "crystallized shadow",
+     "occ": [
+      "w471",
+      "w799occ10"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w471"
+    },
+    {
+     "line": 213,
+     "aspect": "light_atmosphere",
+     "words": "drinking what little luminescence they carried",
+     "occ": [
+      "w2735",
+      "w205occ3",
+      "w978",
+      "w7451",
+      "w139occ5",
+      "w331occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2735"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w15458",
+   "surface": "stairways",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    213
+   ],
+   "context_lines": [
+    211,
+    213,
+    215
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 213,
+     "aspect": "shape_size",
+     "words": "vast courtyard",
+     "occ": [
+      "w2181",
+      "w11996"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2181"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "the Spire itself",
+     "occ": [
+      "w20occ120",
+      "w11128occ3",
+      "w271occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ120"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "architecture turned inside out",
+     "occ": [
+      "w1186occ2",
+      "w793",
+      "w2660occ2",
+      "w725occ9"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1186occ2"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "buttresses that defied gravity",
+     "occ": [
+      "w15456",
+      "w60occ14",
+      "w5763",
+      "w1274"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15456"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "arches that led into solid walls",
+     "occ": [
+      "w15457",
+      "w60occ15",
+      "w529occ3",
+      "w65occ16",
+      "w4777occ4",
+      "w1114occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15457"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "stairways that spiraled into their own beginnings",
+     "occ": [
+      "w15458",
+      "w60occ16",
+      "w12160",
+      "w65occ17",
+      "w48occ4",
+      "w928occ7",
+      "w7609"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15458"
+    },
+    {
+     "line": 213,
+     "aspect": "material",
+     "words": "It was carved from crystallized shadow",
+     "occ": [
+      "w291occ15",
+      "w69occ44",
+      "w443occ3",
+      "w63occ11",
+      "w471",
+      "w799occ10"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w291occ15"
+    },
+    {
+     "line": 213,
+     "aspect": "light_atmosphere",
+     "words": "drinking what little luminescence they carried",
+     "occ": [
+      "w2735",
+      "w205occ3",
+      "w978",
+      "w7451",
+      "w139occ5",
+      "w331occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2735"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 107,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ122",
+   "surface": "the grand entrance",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    215
+   ],
+   "context_lines": [
+    213,
+    215,
+    217
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 213,
+     "aspect": "appearance",
+     "words": "architecture turned inside out",
+     "occ": [
+      "w1186occ2",
+      "w793",
+      "w2660occ2",
+      "w725occ9"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1186occ2"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "buttresses that defied gravity",
+     "occ": [
+      "w15456",
+      "w60occ14",
+      "w5763",
+      "w1274"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15456"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "arches that led into solid walls",
+     "occ": [
+      "w15457",
+      "w60occ15",
+      "w529occ3",
+      "w65occ16",
+      "w4777occ4",
+      "w1114occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15457"
+    },
+    {
+     "line": 213,
+     "aspect": "structure",
+     "words": "stairways that spiraled into their own beginnings",
+     "occ": [
+      "w15458",
+      "w60occ16",
+      "w12160",
+      "w65occ17",
+      "w48occ4",
+      "w928occ7",
+      "w7609"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15458"
+    },
+    {
+     "line": 213,
+     "aspect": "material",
+     "words": "crystallized shadow",
+     "occ": [
+      "w471",
+      "w799occ10"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w471"
+    },
+    {
+     "line": 213,
+     "aspect": "light_atmosphere",
+     "words": "drinking what little luminescence they carried",
+     "occ": [
+      "w2735",
+      "w205occ3",
+      "w978",
+      "w7451",
+      "w139occ5",
+      "w331occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2735"
+    },
+    {
+     "line": 215,
+     "aspect": "spatial",
+     "words": "At the base of the grand entrance",
+     "occ": [
+      "w2094",
+      "w20occ121",
+      "w2480",
+      "w38occ55",
+      "w20occ122",
+      "w7018",
+      "w3573"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2094"
+    },
+    {
+     "line": 215,
+     "aspect": "appearance",
+     "words": "Tall, robed in darkness that seemed to drift like smoke",
+     "occ": [
+      "w7450",
+      "p26occ140",
+      "w8908",
+      "w19occ33",
+      "w1694occ5",
+      "w60occ17",
+      "w780",
+      "w71occ31",
+      "w4470",
+      "w32occ10",
+      "w7928"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7450"
+    },
+    {
+     "line": 215,
+     "aspect": "appearance",
+     "words": "smooth, featureless plane that reflected nothing",
+     "occ": [
+      "w2732",
+      "p26occ141",
+      "w4690",
+      "w682",
+      "w60occ18",
+      "w1653",
+      "w574occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2732"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 130,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ45",
+   "surface": "The interior of the spire",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    229
+   ],
+   "context_lines": [
+    227,
+    229,
+    231
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 229,
+     "aspect": "appearance",
+     "words": "The interior of the spire was a psychological labyrinth",
+     "occ": [
+      "w10occ45",
+      "w2062",
+      "w38occ57",
+      "w20occ127",
+      "w4655occ2",
+      "w69occ47",
+      "w27occ87",
+      "w3809",
+      "w7104"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ45"
+    },
+    {
+     "line": 229,
+     "aspect": "structure",
+     "words": "The walls were not solid",
+     "occ": [
+      "w10occ46",
+      "w1114occ3",
+      "w365occ4",
+      "w51occ21",
+      "w4777occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ46"
+    },
+    {
+     "line": 229,
+     "aspect": "appearance",
+     "words": "showing scenes that were not memories but possibilities",
+     "occ": [
+      "w1633occ2",
+      "w6289",
+      "w60occ19",
+      "w365occ5",
+      "w51occ22",
+      "w542occ2",
+      "w55occ14",
+      "w6041"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1633occ2"
+    },
+    {
+     "line": 231,
+     "aspect": "spatial",
+     "words": "dying in the Hub",
+     "occ": [
+      "w1620occ4",
+      "w19occ37",
+      "w20occ128",
+      "w13950occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1620occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 231,
+     "aspect": "new place",
+     "words": "the journey here",
+     "occ": [
+      "w20occ129",
+      "w2275",
+      "w675occ7"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ129"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 467,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w27occ93",
+   "surface": "a cavern",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    239
+   ],
+   "context_lines": [
+    237,
+    239,
+    241
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 239,
+     "aspect": "appearance",
+     "words": "cavern of negative space",
+     "occ": [
+      "w7142",
+      "w38occ59",
+      "w15414occ3",
+      "w190"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7142"
+    },
+    {
+     "line": 239,
+     "aspect": "shape_size",
+     "words": "so vast the ceiling vanished into formless dark",
+     "occ": [
+      "w559occ5",
+      "w2181occ2",
+      "w20occ135",
+      "w4928",
+      "w5599",
+      "w65occ19",
+      "w7901occ2",
+      "w1698occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w559occ5"
+    },
+    {
+     "line": 239,
+     "aspect": "light_atmosphere",
+     "words": "formless dark",
+     "occ": [
+      "w7901occ2",
+      "w1698occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7901occ2"
+    },
+    {
+     "line": 239,
+     "aspect": "structure",
+     "words": "dais of void-glass",
+     "occ": [
+      "w12201",
+      "w38occ60",
+      "w1123occ2",
+      "p189occ52",
+      "w1227occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w12201"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 508,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ135",
+   "surface": "the ceiling",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    239
+   ],
+   "context_lines": [
+    237,
+    239,
+    241
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 239,
+     "aspect": "appearance",
+     "words": "formless dark",
+     "occ": [
+      "w7901occ2",
+      "w1698occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7901occ2"
+    },
+    {
+     "line": 239,
+     "aspect": "shape_size",
+     "words": "so vast",
+     "occ": [
+      "w559occ5",
+      "w2181occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w559occ5"
+    },
+    {
+     "line": 239,
+     "aspect": "structure",
+     "words": "throne room",
+     "occ": [
+      "w5637occ2",
+      "w8229occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w5637occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 508,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w27occ94",
+   "surface": "a dais",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    239
+   ],
+   "context_lines": [
+    237,
+    239,
+    241
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 239,
+     "aspect": "structure",
+     "words": "a dais of void-glass",
+     "occ": [
+      "w27occ94",
+      "w12201",
+      "w38occ60",
+      "w1123occ2",
+      "p189occ52",
+      "w1227occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ94"
+    },
+    {
+     "line": 239,
+     "aspect": "appearance",
+     "words": "cavern of negative space",
+     "occ": [
+      "w7142",
+      "w38occ59",
+      "w15414occ3",
+      "w190"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7142"
+    },
+    {
+     "line": 239,
+     "aspect": "shape_size",
+     "words": "so vast the ceiling vanished into formless dark",
+     "occ": [
+      "w559occ5",
+      "w2181occ2",
+      "w20occ135",
+      "w4928",
+      "w5599",
+      "w65occ19",
+      "w7901occ2",
+      "w1698occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w559occ5"
+    },
+    {
+     "line": 239,
+     "aspect": "material",
+     "words": "void-glass",
+     "occ": [
+      "w1123occ2",
+      "p189occ52",
+      "w1227occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1123occ2"
+    },
+    {
+     "line": 239,
+     "aspect": "light_atmosphere",
+     "words": "formless dark",
+     "occ": [
+      "w7901occ2",
+      "w1698occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7901occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 509,
+    "generated_tokens": 65,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ309",
+   "surface": "the void",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    569
+   ],
+   "context_lines": [
+    567,
+    569,
+    571
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 569,
+     "aspect": "light_atmosphere",
+     "words": "between Light and shadow",
+     "occ": [
+      "w22occ6",
+      "w6849occ14",
+      "w24occ60",
+      "w799occ25"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w22occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 569,
+     "aspect": "new place",
+     "words": "Light",
+     "occ": [
+      "w6849occ14"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w6849occ14"
+    },
+    {
+     "line": 569,
+     "aspect": "new place",
+     "words": "shadow",
+     "occ": [
+      "w799occ25"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w799occ25"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 443,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w15465",
+   "surface": "MY Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    245
+   ],
+   "context_lines": [
+    243,
+    245,
+    247
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 245,
+     "aspect": "new place",
+     "words": "MY Spire",
+     "occ": [
+      "w15465",
+      "w11128occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15465"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 417,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ144",
+   "surface": "the room",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    255
+   ],
+   "context_lines": [
+    253,
+    255,
+    257
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 255,
+     "aspect": "appearance",
+     "words": "The shadows in the room thickened, becoming tangible—cold, smooth surfaces that brushed against them with possessive weight.",
+     "occ": [
+      "w10occ52",
+      "w2068occ4",
+      "w19occ40",
+      "w20occ144",
+      "w8229occ3",
+      "w11382",
+      "p26occ171",
+      "w1204",
+      "w11101",
+      "p9occ21",
+      "w2268occ3",
+      "p26occ172",
+      "w2732occ2",
+      "w1380",
+      "w60occ21",
+      "w4661",
+      "w197occ3",
+      "w147occ19",
+      "w88occ24",
+      "w11937",
+      "w343occ3",
+      "p7occ191"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ52"
+    },
+    {
+     "line": 255,
+     "aspect": "light_atmosphere",
+     "words": "The shadows in the room thickened, becoming tangible—cold, smooth surfaces that brushed against them with possessive weight.",
+     "occ": [
+      "w10occ52",
+      "w2068occ4",
+      "w19occ40",
+      "w20occ144",
+      "w8229occ3",
+      "w11382",
+      "p26occ171",
+      "w1204",
+      "w11101",
+      "p9occ21",
+      "w2268occ3",
+      "p26occ172",
+      "w2732occ2",
+      "w1380",
+      "w60occ21",
+      "w4661",
+      "w197occ3",
+      "w147occ19",
+      "w88occ24",
+      "w11937",
+      "w343occ3",
+      "p7occ191"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ52"
+    },
+    {
+     "line": 255,
+     "aspect": "material",
+     "words": "The shadows in the room thickened, becoming tangible—cold, smooth surfaces that brushed against them with possessive weight.",
+     "occ": [
+      "w10occ52",
+      "w2068occ4",
+      "w19occ40",
+      "w20occ144",
+      "w8229occ3",
+      "w11382",
+      "p26occ171",
+      "w1204",
+      "w11101",
+      "p9occ21",
+      "w2268occ3",
+      "p26occ172",
+      "w2732occ2",
+      "w1380",
+      "w60occ21",
+      "w4661",
+      "w197occ3",
+      "w147occ19",
+      "w88occ24",
+      "w11937",
+      "w343occ3",
+      "p7occ191"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ52"
+    },
+    {
+     "line": 255,
+     "aspect": "terrain",
+     "words": "The shadows in the room thickened, becoming tangible—cold, smooth surfaces that brushed against them with possessive weight.",
+     "occ": [
+      "w10occ52",
+      "w2068occ4",
+      "w19occ40",
+      "w20occ144",
+      "w8229occ3",
+      "w11382",
+      "p26occ171",
+      "w1204",
+      "w11101",
+      "p9occ21",
+      "w2268occ3",
+      "p26occ172",
+      "w2732occ2",
+      "w1380",
+      "w60occ21",
+      "w4661",
+      "w197occ3",
+      "w147occ19",
+      "w88occ24",
+      "w11937",
+      "w343occ3",
+      "p7occ191"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ52"
+    },
+    {
+     "line": 255,
+     "aspect": "surroundings",
+     "words": "The shadows in the room thickened, becoming tangible—cold, smooth surfaces that brushed against them with possessive weight.",
+     "occ": [
+      "w10occ52",
+      "w2068occ4",
+      "w19occ40",
+      "w20occ144",
+      "w8229occ3",
+      "w11382",
+      "p26occ171",
+      "w1204",
+      "w11101",
+      "p9occ21",
+      "w2268occ3",
+      "p26occ172",
+      "w2732occ2",
+      "w1380",
+      "w60occ21",
+      "w4661",
+      "w197occ3",
+      "w147occ19",
+      "w88occ24",
+      "w11937",
+      "w343occ3",
+      "p7occ191"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ52"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.4,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 158,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w3890occ8",
+   "surface": "your towers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    257
+   ],
+   "context_lines": [
+    255,
+    257,
+    259
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 257,
+     "aspect": "new place",
+     "words": "the spire",
+     "occ": [
+      "w20occ145",
+      "w4655occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ145"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 449,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ55",
+   "surface": "The spire",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    263
+   ],
+   "context_lines": [
+    261,
+    263,
+    265
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 261,
+     "aspect": "light_atmosphere",
+     "words": "Shadow. Void. The quiet that existed before the first arrogant photon.",
+     "occ": [
+      "w4417",
+      "p123occ176",
+      "w5570occ4",
+      "p123occ177",
+      "w10occ54",
+      "w1783",
+      "w60occ22",
+      "w18",
+      "w326occ11",
+      "w20occ147",
+      "w70occ4",
+      "w4613",
+      "w15471",
+      "p123occ178"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w4417"
+    },
+    {
+     "line": 263,
+     "aspect": "structure",
+     "words": "The spire is a bridge. A neutral instrument.",
+     "occ": [
+      "w10occ55",
+      "w4655occ6",
+      "w237occ30",
+      "w27occ101",
+      "w283",
+      "p123occ179",
+      "w233occ12",
+      "w5282",
+      "w2742",
+      "p123occ180"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ55"
+    },
+    {
+     "line": 265,
+     "aspect": "spatial",
+     "words": "built on stolen land",
+     "occ": [
+      "w772occ2",
+      "w605occ18",
+      "w8140",
+      "w460occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w772occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 501,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w8140",
+   "surface": "stolen land",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    265
+   ],
+   "context_lines": [
+    263,
+    265,
+    267
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 265,
+     "aspect": "new place",
+     "words": "the network"
+    },
+    {
+     "line": 265,
+     "aspect": "new place",
+     "words": "the spire"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 265,
+     "aspect": "new place",
+     "words": "The Sovereign",
+     "occ": [
+      "w10occ56",
+      "w3870occ7"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ56"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 457,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ154",
+   "surface": "the same crumbling house",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    275
+   ],
+   "context_lines": [
+    273,
+    275,
+    277
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 275,
+     "aspect": "light_atmosphere",
+     "words": "Light and shadow, merged without consent",
+     "occ": [
+      "w6849occ2",
+      "w24occ30",
+      "w799occ12",
+      "p106occ40",
+      "w850occ2",
+      "w356",
+      "w6868"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w6849occ2"
+    },
+    {
+     "line": 275,
+     "aspect": "structure",
+     "words": "the same crumbling house",
+     "occ": [
+      "w20occ154",
+      "w1018occ2",
+      "w3718",
+      "w4579"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ154"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 275,
+     "aspect": "new place",
+     "words": "the Umbra Planes",
+     "occ": [
+      "w20occ153",
+      "w15262occ10",
+      "w15263occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ153"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w3882occ7",
+   "surface": "Your remaining spires",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    279
+   ],
+   "context_lines": [
+    277,
+    279,
+    281
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 279,
+     "aspect": "new place",
+     "words": "the Umbra Spire"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ127",
+   "surface": "The Umbra Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    559
+   ],
+   "context_lines": [
+    557,
+    559,
+    561
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 559,
+     "aspect": "new place",
+     "words": "The Umbra Spire",
+     "occ": [
+      "w10occ127",
+      "w15262occ16",
+      "w11128occ12"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ127"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 463,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ60",
+   "surface": "The room",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    285
+   ],
+   "context_lines": [
+    283,
+    285,
+    287
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 285,
+     "aspect": "light_atmosphere",
+     "words": "the darkness pressing in",
+     "occ": [
+      "w20occ161",
+      "w1694occ8",
+      "w2022",
+      "w19occ43"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ161"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 431,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w532",
+   "surface": "caverns",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    295,
+    355
+   ],
+   "context_lines": [
+    293,
+    295,
+    297,
+    353,
+    355,
+    357
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 295,
+     "aspect": "appearance",
+     "words": "twisting, treacherous path leading deep beneath the Spire into caverns that pulsed with malevolent darkness",
+     "occ": [
+      "w1223occ2",
+      "p26occ181",
+      "w11442",
+      "w5188occ2",
+      "w6523occ2",
+      "w494occ2",
+      "w341",
+      "w20occ164",
+      "w11128occ6",
+      "w65occ21",
+      "w532",
+      "w60occ23",
+      "w2167",
+      "w88occ28",
+      "w6994",
+      "w1694occ9"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1223occ2"
+    },
+    {
+     "line": 353,
+     "aspect": "light_atmosphere",
+     "words": "The darkness of the Deep Vaults was not an absence of light—it was a substance. It pressed against Geralt's armor with tangible resistance, cold and heavy as deep ocean water.",
+     "occ": [
+      "w10occ82",
+      "w1694occ12",
+      "w38occ81",
+      "w20occ196",
+      "w4156occ5",
+      "w15479occ5",
+      "w69occ61",
+      "w51occ37",
+      "w1138occ10",
+      "w1703occ2",
+      "w38occ82",
+      "w1136occ16",
+      "p9occ24",
+      "w281occ44",
+      "w69occ62",
+      "w27occ121",
+      "w1011occ2",
+      "p7occ240",
+      "w291occ26",
+      "w952",
+      "w197occ5",
+      "w6822occ36",
+      "p117occ30",
+      "w7457occ6",
+      "w88occ32",
+      "w11101occ2",
+      "w1246occ2",
+      "p26occ202",
+      "w2268occ5",
+      "w24occ39",
+      "w4146",
+      "w52occ20",
+      "w494occ3",
+      "w1255",
+      "w571occ2",
+      "p7occ241"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ82"
+    },
+    {
+     "line": 353,
+     "aspect": "light_atmosphere",
+     "words": "The only illumination came from Luminaire's flickering form and the faint glow of Geralt's dragon armor, which seemed to struggle against the oppressive gloom, its light dimmed and strained.",
+     "occ": [
+      "w10occ83",
+      "w507occ6",
+      "w5909",
+      "w849occ2",
+      "w63occ21",
+      "w11797occ28",
+      "p117occ31",
+      "w3548occ4",
+      "w25occ7",
+      "w24occ40",
+      "w20occ197",
+      "w1839occ4",
+      "w1791",
+      "w38occ83",
+      "w6822occ37",
+      "p117occ32",
+      "w9129occ3",
+      "w7457occ7",
+      "p26occ203",
+      "w1795occ5",
+      "w780occ5",
+      "w71occ57",
+      "w4020",
+      "w197occ6",
+      "w20occ198",
+      "w6853",
+      "w6989occ2",
+      "p26occ204",
+      "w265occ11",
+      "w1136occ17",
+      "w1822occ2",
+      "w24occ41",
+      "w4656occ2",
+      "p7occ242"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ83"
+    },
+    {
+     "line": 355,
+     "aspect": "material",
+     "words": "caverns carved from void-glass",
+     "occ": [
+      "w532occ2",
+      "w443occ4",
+      "w63occ22",
+      "w1123occ7",
+      "p189occ69",
+      "w1227occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w532occ2"
+    },
+    {
+     "line": 355,
+     "aspect": "spatial",
+     "words": "their footsteps echoing in ways that suggested spaces far larger than what they could see",
+     "occ": [
+      "w48occ10",
+      "w2061",
+      "w5486",
+      "w19occ51",
+      "w1196occ3",
+      "w60occ28",
+      "w1562",
+      "w21",
+      "w2165",
+      "w1452",
+      "w253occ3",
+      "w205occ5",
+      "w139occ10",
+      "w78occ9",
+      "w1118occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w48occ10"
+    },
+    {
+     "line": 355,
+     "aspect": "surroundings",
+     "words": "Strange, half-seen shapes moved at the edges of their vision—shadow predators that lunged and retreated, testing their defenses.",
+     "occ": [
+      "w15498",
+      "p26occ206",
+      "w1208occ2",
+      "p189occ70",
+      "w1376occ3",
+      "w2934occ2",
+      "w457occ5",
+      "w220occ20",
+      "w20occ199",
+      "w203occ2",
+      "w38occ84",
+      "w48occ11",
+      "w2717",
+      "p9occ25",
+      "w799occ16",
+      "w4322",
+      "w60occ29",
+      "w4689",
+      "w24occ42",
+      "w546",
+      "p26occ207",
+      "w9292",
+      "w48occ12",
+      "w3707",
+      "p7occ244"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15498"
+    },
+    {
+     "line": 357,
+     "aspect": "spatial",
+     "words": "Left here,\" he'd whisper, pulling them from a path that would have led into a temporal loop.",
+     "occ": [
+      "w1889",
+      "w675occ9",
+      "p106occ59",
+      "p107occ58",
+      "w161occ22",
+      "p1772occ2",
+      "w1232occ3",
+      "p26occ210",
+      "w811",
+      "w147occ26",
+      "w63occ23",
+      "w27occ122",
+      "w5188occ3",
+      "w60occ30",
+      "w704occ5",
+      "w243occ10",
+      "w529occ6",
+      "w65occ26",
+      "w27occ123",
+      "w133occ6",
+      "w4507occ2",
+      "p7occ247"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1889"
+    },
+    {
+     "line": 357,
+     "aspect": "terrain",
+     "words": "Don't step there—that's not ground, it's a memory of ground.",
+     "occ": [
+      "w2103occ4",
+      "p395occ9",
+      "w1059occ3",
+      "w207occ7",
+      "p740occ9",
+      "w60occ31",
+      "p117occ34",
+      "w51occ39",
+      "w196occ4",
+      "p106occ60",
+      "w281occ45",
+      "p117occ35",
+      "w27occ124",
+      "w768occ2",
+      "w38occ86",
+      "w196occ5",
+      "p123occ254"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2103occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 5.3,
+    "truncated": false,
+    "prompt_tokens": 746,
+    "generated_tokens": 244,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ165",
+   "surface": "the Deep Vaults",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    297,
+    317
+   ],
+   "context_lines": [
+    295,
+    297,
+    299,
+    315,
+    317,
+    319
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 295,
+     "aspect": "light_atmosphere",
+     "words": "malevolent darkness",
+     "occ": [
+      "w6994",
+      "w1694occ9"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w6994"
+    },
+    {
+     "line": 295,
+     "aspect": "spatial",
+     "words": "deep beneath the Spire",
+     "occ": [
+      "w494occ2",
+      "w341",
+      "w20occ164",
+      "w11128occ6"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w494occ2"
+    },
+    {
+     "line": 295,
+     "aspect": "structure",
+     "words": "throne room",
+     "occ": [
+      "w5637occ3",
+      "w8229occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w5637occ3"
+    },
+    {
+     "line": 297,
+     "aspect": "light_atmosphere",
+     "words": "Light",
+     "occ": [
+      "w6849occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w6849occ3"
+    },
+    {
+     "line": 297,
+     "aspect": "light_atmosphere",
+     "words": "primal radiance",
+     "occ": [
+      "w6939",
+      "w1728occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w6939"
+    },
+    {
+     "line": 317,
+     "aspect": "light_atmosphere",
+     "words": "hungry for light",
+     "occ": [
+      "w7222",
+      "w324occ7",
+      "w1136occ15"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w7222"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 297,
+     "aspect": "new place",
+     "words": "The Umbra Planes",
+     "occ": [
+      "w10occ63",
+      "w15262occ12",
+      "w15263occ6"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ63"
+    },
+    {
+     "line": 297,
+     "aspect": "new place",
+     "words": "stars",
+     "occ": [
+      "w1133occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1133occ2"
+    },
+    {
+     "line": 297,
+     "aspect": "new place",
+     "words": "the Deep Vaults",
+     "occ": [
+      "w20occ165",
+      "w4156occ2",
+      "w15479"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ165"
+    },
+    {
+     "line": 317,
+     "aspect": "new place",
+     "words": "the Deep Vaults",
+     "occ": [
+      "w20occ175",
+      "w4156occ3",
+      "w15479occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ175"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 594,
+    "generated_tokens": 115,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ66",
+   "surface": "The Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    307
+   ],
+   "context_lines": [
+    305,
+    307,
+    309
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 307,
+     "aspect": "spatial",
+     "words": "shared",
+     "occ": [
+      "w509"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w509"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 307,
+     "aspect": "new place",
+     "words": "The Shard"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w27occ113",
+   "surface": "a spiraling staircase",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    321
+   ],
+   "context_lines": [
+    319,
+    321,
+    323
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 321,
+     "aspect": "appearance",
+     "words": "seemed to bore into the planet's heart",
+     "occ": [
+      "w780occ3",
+      "w71occ50",
+      "w1509",
+      "w65occ23",
+      "w20occ178",
+      "w268",
+      "p117occ22",
+      "w1922occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w780occ3"
+    },
+    {
+     "line": 321,
+     "aspect": "light_atmosphere",
+     "words": "air grew colder, thicker",
+     "occ": [
+      "w1245occ13",
+      "w954occ2",
+      "w6962",
+      "p26occ186",
+      "w11284"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1245occ13"
+    },
+    {
+     "line": 321,
+     "aspect": "light_atmosphere",
+     "words": "each breath felt like swallowing liquid shadow",
+     "occ": [
+      "w198occ2",
+      "w2163occ2",
+      "w1077occ5",
+      "w32occ15",
+      "w2930",
+      "w33occ2",
+      "w799occ15"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w198occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ74",
+   "surface": "The Deep Vaults",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    323
+   ],
+   "context_lines": [
+    321,
+    323,
+    325
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 321,
+     "aspect": "light_atmosphere",
+     "words": "air grew colder, thicker",
+     "occ": [
+      "w1245occ13",
+      "w954occ2",
+      "w6962",
+      "p26occ186",
+      "w11284"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1245occ13"
+    },
+    {
+     "line": 321,
+     "aspect": "light_atmosphere",
+     "words": "liquid shadow",
+     "occ": [
+      "w33occ2",
+      "w799occ15"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w33occ2"
+    },
+    {
+     "line": 323,
+     "aspect": "structure",
+     "words": "The Deep Vaults were built by my architects",
+     "occ": [
+      "w10occ74",
+      "w4156occ4",
+      "w15479occ4",
+      "w365occ9",
+      "w772occ3",
+      "w618occ7",
+      "w1074occ7",
+      "w5491occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ74"
+    },
+    {
+     "line": 323,
+     "aspect": "structure",
+     "words": "as a prison for entities too dangerous to exist",
+     "occ": [
+      "w52occ19",
+      "w27occ114",
+      "w3307",
+      "w324occ8",
+      "w3031occ3",
+      "w2041occ2",
+      "w910occ2",
+      "w71occ51",
+      "w660occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w52occ19"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 492,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w212occ3",
+   "surface": "two massive doors",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    329
+   ],
+   "context_lines": [
+    327,
+    329,
+    331
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 329,
+     "aspect": "material",
+     "words": "two massive doors of void-glass",
+     "occ": [
+      "w212occ3",
+      "w420",
+      "w10242",
+      "w38occ75",
+      "w1123occ6",
+      "p189occ65",
+      "w1227occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w212occ3"
+    },
+    {
+     "line": 329,
+     "aspect": "appearance",
+     "words": "covered in runes that seemed to move when not directly observed",
+     "occ": [
+      "w3180",
+      "w19occ48",
+      "w7461",
+      "w60occ27",
+      "w780occ4",
+      "w71occ54",
+      "w578",
+      "w722occ3",
+      "w51occ33",
+      "w2272occ2",
+      "w108"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w3180"
+    },
+    {
+     "line": 329,
+     "aspect": "structure",
+     "words": "The doors were already slightly ajar",
+     "occ": [
+      "w10occ77",
+      "w10242occ2",
+      "w365occ11",
+      "w858occ3",
+      "w2860",
+      "w15492"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ77"
+    },
+    {
+     "line": 329,
+     "aspect": "light_atmosphere",
+     "words": "From within, a dry, whispering wind carried the scent of age and despair",
+     "occ": [
+      "w6812",
+      "w258occ5",
+      "p26occ190",
+      "w27occ115",
+      "w2001",
+      "p26occ191",
+      "w5081",
+      "w579",
+      "w331occ3",
+      "w20occ183",
+      "w1315occ2",
+      "w38occ76",
+      "w2859",
+      "w24occ35",
+      "w3675occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w6812"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w5472occ18",
+   "surface": "THE DEEP VAULTS",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    349
+   ],
+   "context_lines": [
+    347,
+    349,
+    351
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 400,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w27occ122",
+   "surface": "a path",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    357
+   ],
+   "context_lines": [
+    355,
+    357,
+    359
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 357,
+     "aspect": "spatial",
+     "words": "Left here",
+     "occ": [
+      "w1889",
+      "w675occ9"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1889"
+    },
+    {
+     "line": 357,
+     "aspect": "structure",
+     "words": "a path",
+     "occ": [
+      "w27occ122",
+      "w5188occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ122"
+    },
+    {
+     "line": 357,
+     "aspect": "terrain",
+     "words": "ground",
+     "occ": [
+      "w196occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w196occ4"
+    },
+    {
+     "line": 357,
+     "aspect": "light_atmosphere",
+     "words": "a memory of ground",
+     "occ": [
+      "w27occ124",
+      "w768occ2",
+      "w38occ86",
+      "w196occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ124"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 533,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w233occ16",
+   "surface": "A chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    363
+   ],
+   "context_lines": [
+    361,
+    363,
+    365
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 363,
+     "aspect": "appearance",
+     "words": "littered with skeletons still clad in armor of a design Geralt had never seen—sleek, elegant plates etched with luminous patterns now dark",
+     "occ": [
+      "w15500",
+      "w88occ34",
+      "w15501",
+      "w428occ2",
+      "w11475",
+      "w19occ53",
+      "w7457occ8",
+      "w38occ88",
+      "w27occ125",
+      "w1897",
+      "w6822occ38",
+      "w98occ15",
+      "w1129occ4",
+      "w1376occ4",
+      "p9occ26",
+      "w514",
+      "p26occ214",
+      "w3177",
+      "w157occ3",
+      "w4605occ2",
+      "w88occ35",
+      "w4545occ3",
+      "w97occ4",
+      "w362occ9",
+      "w1698occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15500"
+    },
+    {
+     "line": 365,
+     "aspect": "structure",
+     "words": "the Shard",
+     "occ": [
+      "w20occ205",
+      "w15481occ8"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ205"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 460,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ86",
+   "surface": "The final chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    383
+   ],
+   "context_lines": [
+    381,
+    383,
+    385
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 385,
+     "aspect": "shape_size",
+     "words": "massive geodesic space",
+     "occ": [
+      "w420occ2",
+      "w15509",
+      "w190occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w420occ2"
+    },
+    {
+     "line": 385,
+     "aspect": "material",
+     "words": "walls faceted with crystalline formations",
+     "occ": [
+      "w1114occ4",
+      "w15510",
+      "w88occ38",
+      "w36occ5",
+      "w1389occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1114occ4"
+    },
+    {
+     "line": 385,
+     "aspect": "light_atmosphere",
+     "words": "refracted what little light they carried into impossible patterns",
+     "occ": [
+      "w4847",
+      "w205occ9",
+      "w978occ2",
+      "w1136occ18",
+      "w139occ16",
+      "w331occ4",
+      "w65occ27",
+      "w802",
+      "w97occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w4847"
+    },
+    {
+     "line": 385,
+     "aspect": "light_atmosphere",
+     "words": "beam of pure, gentle radiance",
+     "occ": [
+      "w10457",
+      "w38occ90",
+      "w39occ3",
+      "p26occ224",
+      "w2718occ2",
+      "w1728occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10457"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 383,
+     "aspect": "new place",
+     "words": "The final chamber",
+     "occ": [
+      "w10occ86",
+      "w1046",
+      "w2662occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w10occ86"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 445,
+    "generated_tokens": 75,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w27occ127",
+   "surface": "a massive geodesic space",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    385
+   ],
+   "context_lines": [
+    383,
+    385,
+    387
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 385,
+     "aspect": "appearance",
+     "words": "walls faceted with crystalline formations that refracted what little light they carried into impossible patterns",
+     "occ": [
+      "w1114occ4",
+      "w15510",
+      "w88occ38",
+      "w36occ5",
+      "w1389occ2",
+      "w60occ33",
+      "w4847",
+      "w205occ9",
+      "w978occ2",
+      "w1136occ18",
+      "w139occ16",
+      "w331occ4",
+      "w65occ27",
+      "w802",
+      "w97occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1114occ4"
+    },
+    {
+     "line": 385,
+     "aspect": "light_atmosphere",
+     "words": "a beam of pure, gentle radiance",
+     "occ": [
+      "w27occ128",
+      "w10457",
+      "w38occ90",
+      "w39occ3",
+      "p26occ224",
+      "w2718occ2",
+      "w1728occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w27occ128"
+    },
+    {
+     "line": 385,
+     "aspect": "light_atmosphere",
+     "words": "what little light they carried",
+     "occ": [
+      "w205occ9",
+      "w978occ2",
+      "w1136occ18",
+      "w139occ16",
+      "w331occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w205occ9"
+    },
+    {
+     "line": 387,
+     "aspect": "light_atmosphere",
+     "words": "captured sunlight",
+     "occ": [
+      "w2748occ2",
+      "w1400"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2748occ2"
+    },
+    {
+     "line": 387,
+     "aspect": "light_atmosphere",
+     "words": "warmth",
+     "occ": [
+      "w1744"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1744"
+    },
+    {
+     "line": 387,
+     "aspect": "light_atmosphere",
+     "words": "darkness",
+     "occ": [
+      "w1694occ14"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w1694occ14"
+    },
+    {
+     "line": 387,
+     "aspect": "light_atmosphere",
+     "words": "illuminating without aggression",
+     "occ": [
+      "w3494",
+      "w356occ5",
+      "w3913"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w3494"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 477,
+    "generated_tokens": 106,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ216",
+   "surface": "the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    393,
+    439,
+    443,
+    485
+   ],
+   "context_lines": [
+    391,
+    393,
+    395,
+    437,
+    439,
+    441,
+    443,
+    445,
+    483,
+    485,
+    487
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 439,
+     "aspect": "light_atmosphere",
+     "words": "Silence returned to the chamber",
+     "occ": [
+      "w663",
+      "w272occ2",
+      "w71occ72",
+      "w20occ243",
+      "w2662occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w663"
+    },
+    {
+     "line": 443,
+     "aspect": "spatial",
+     "words": "at the chamber's center",
+     "occ": [
+      "w220occ28",
+      "w20occ244",
+      "w2662occ5",
+      "p117occ51",
+      "w2070occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w220occ28"
+    },
+    {
+     "line": 443,
+     "aspect": "light_atmosphere",
+     "words": "its light pulsed",
+     "occ": [
+      "w265occ19",
+      "w1136occ27",
+      "w2167occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w265occ19"
+    },
+    {
+     "line": 485,
+     "aspect": "structure",
+     "words": "Across the chamber",
+     "occ": [
+      "w3113",
+      "w20occ267",
+      "w2662occ6"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w3113"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 393,
+     "aspect": "new place",
+     "words": "the chamber",
+     "occ": [
+      "w20occ216",
+      "w2662occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ216"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 767,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ222",
+   "surface": "the Vault",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    401,
+    463
+   ],
+   "context_lines": [
+    399,
+    401,
+    403,
+    461,
+    463,
+    465
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 401,
+     "aspect": "structure",
+     "words": "the Vault",
+     "occ": [
+      "w20occ222",
+      "w15514"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ222"
+    },
+    {
+     "line": 463,
+     "aspect": "structure",
+     "words": "the Vault entrance",
+     "occ": [
+      "w20occ252",
+      "w15514occ2",
+      "w3573occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ252"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 581,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ239",
+   "surface": "the Shard of First Dawn",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    429,
+    459
+   ],
+   "context_lines": [
+    427,
+    429,
+    431,
+    457,
+    459,
+    461
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 429,
+     "aspect": "spatial",
+     "words": "directly into the radiant heart of the Shard of First Dawn",
+     "occ": [
+      "w2272occ3",
+      "w65occ30",
+      "w20occ238",
+      "w9165occ2",
+      "w1922occ3",
+      "w38occ99",
+      "w20occ239",
+      "w15481occ16",
+      "w38occ100",
+      "w1678occ3",
+      "w6949occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2272occ3"
+    },
+    {
+     "line": 429,
+     "aspect": "light_atmosphere",
+     "words": "radiant heart",
+     "occ": [
+      "w9165occ2",
+      "w1922occ3"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w9165occ2"
+    },
+    {
+     "line": 431,
+     "aspect": "light_atmosphere",
+     "words": "silent, searing flash that blinded them all",
+     "occ": [
+      "w2944occ3",
+      "p26occ256",
+      "w7174occ2",
+      "w3904",
+      "w60occ41",
+      "w8895",
+      "w147occ29",
+      "w148occ9"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2944occ3"
+    },
+    {
+     "line": 459,
+     "aspect": "spatial",
+     "words": "carrying the Shard of First Dawn",
+     "occ": [
+      "w163",
+      "w20occ250",
+      "w15481occ23",
+      "w38occ105",
+      "w1678occ5",
+      "w6949occ5"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w163"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 578,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ96",
+   "surface": "The Shard of First Dawn",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    443
+   ],
+   "context_lines": [
+    441,
+    443,
+    445
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 443,
+     "aspect": "appearance",
+     "words": "still floated at the chamber's center",
+     "occ": [
+      "w428occ3",
+      "w8893occ2",
+      "w220occ28",
+      "w20occ244",
+      "w2662occ5",
+      "p117occ51",
+      "w2070occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w428occ3"
+    },
+    {
+     "line": 443,
+     "aspect": "light_atmosphere",
+     "words": "its light pulsed now with a strange, rhythmic cadence—like a heartbeat",
+     "occ": [
+      "w265occ19",
+      "w1136occ27",
+      "w2167occ4",
+      "w362occ10",
+      "w88occ45",
+      "w27occ142",
+      "w1546",
+      "p26occ263",
+      "w6900",
+      "w5545",
+      "p9occ34",
+      "w32occ17",
+      "w27occ143",
+      "w1450"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w265occ19"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 430,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ245",
+   "surface": "the Shard's temporal matrix",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    449
+   ],
+   "context_lines": [
+    447,
+    449,
+    451
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 447,
+     "aspect": "light_atmosphere",
+     "words": "warm",
+     "occ": [
+      "w2261"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2261"
+    },
+    {
+     "line": 447,
+     "aspect": "light_atmosphere",
+     "words": "silent",
+     "occ": [
+      "w2944occ4"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2944occ4"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 449,
+     "aspect": "light_atmosphere",
+     "words": "radiant"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 449,
+     "aspect": "new place",
+     "words": "the Shard's temporal matrix",
+     "occ": [
+      "w20occ245",
+      "w15481occ20",
+      "p117occ53",
+      "w133occ7",
+      "w5100"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ245"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 453,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ256",
+   "surface": "the dais",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    471
+   ],
+   "context_lines": [
+    469,
+    471,
+    473
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 471,
+     "aspect": "structure",
+     "words": "the dais",
+     "occ": [
+      "w20occ256",
+      "w12201occ2"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ256"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 446,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w13002",
+   "surface": "Mars",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    487
+   ],
+   "context_lines": [
+    485,
+    487,
+    489
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 487,
+     "aspect": "new place",
+     "words": "Zar'Vokh",
+     "occ": [
+      "w15257",
+      "p15527"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15257"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 470,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w15257",
+   "surface": "Zar'Vokh",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    487
+   ],
+   "context_lines": [
+    485,
+    487,
+    489
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 489,
+     "aspect": "light_atmosphere",
+     "words": "shadows erupting from its form",
+     "occ": [
+      "w2068occ11",
+      "w10293",
+      "w63occ29",
+      "w265occ21",
+      "w25occ11"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w2068occ11"
+    },
+    {
+     "line": 489,
+     "aspect": "light_atmosphere",
+     "words": "Shadow consumes ALL",
+     "occ": [
+      "w4417occ2",
+      "w15528",
+      "w5238"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w4417occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 487,
+     "aspect": "new place",
+     "words": "Mars",
+     "occ": [
+      "w13002"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w13002"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 474,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w15266",
+   "surface": "Pyroclast",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    563
+   ],
+   "context_lines": [
+    561,
+    563,
+    565
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 563,
+     "aspect": "structure",
+     "words": "the spire",
+     "occ": [
+      "w20occ305",
+      "w4655occ8"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w20occ305"
+    },
+    {
+     "line": 563,
+     "aspect": "light_atmosphere",
+     "words": "tearing itself apart from within",
+     "occ": [
+      "w3568",
+      "w271occ5",
+      "w1022",
+      "w63occ36",
+      "w258occ12"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w3568"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 563,
+     "aspect": "new place",
+     "words": "Pyroclast",
+     "occ": [
+      "w15266"
+     ],
+     "ref": "bureaucratic_debt/the_scout#w15266"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w794",
+   "surface": "red stone of the badlands",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w340occ2",
+   "surface": "stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w15349",
+   "surface": "mustard-yellow fog",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ31",
+   "surface": "The air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w12888",
+   "surface": "acid",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ118",
+   "surface": "the air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w11110",
+   "surface": "jagged, purple crystalline formations",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w36occ5",
+   "surface": "crystalline formations",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w1113",
+   "surface": "crystal",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w1136occ7",
+   "surface": "light",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ195",
+   "surface": "the darkness",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w471",
+   "surface": "crystallized shadow",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w15459",
+   "surface": "windchimes",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ46",
+   "surface": "The walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w1123occ7",
+   "surface": "void-glass",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w6849occ3",
+   "surface": "Light",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w27occ107",
+   "surface": "a map",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ166",
+   "surface": "the Shard",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ101",
+   "surface": "The Shard",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w2920",
+   "surface": "Darkness",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ82",
+   "surface": "The darkness",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ206",
+   "surface": "the void-glass floor",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ87",
+   "surface": "The crystalline formations",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w20occ219",
+   "surface": "the radiant crystal",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/the_scout#w10occ124",
+   "surface": "The pieces",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "The Eastern Fume-Wastes",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w307"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w10"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "unstable silica sinks",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w4425occ2"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w4425occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the folds",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ52"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w20occ52"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Mir’s Reach",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w15406"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w15406"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Ghost Spire",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ64"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w10occ21"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the spire around them",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ142"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w20occ142"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the spire",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ142",
+    "bureaucratic_debt/the_scout#w3890occ8"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w20occ157",
+    "bureaucratic_debt/the_scout#w20occ145"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Umbra Spire",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ142",
+    "bureaucratic_debt/the_scout#w10occ127"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w10occ59",
+    "bureaucratic_debt/the_scout#w10occ127"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Deep Vaults",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w10occ28",
+    "bureaucratic_debt/the_scout#w20occ165",
+    "bureaucratic_debt/the_scout#w20occ165"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w20occ165",
+    "bureaucratic_debt/the_scout#w20occ165",
+    "bureaucratic_debt/the_scout#w20occ175"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Umbra Spire",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w27occ73",
+    "bureaucratic_debt/the_scout#w27occ76"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w20occ112",
+    "bureaucratic_debt/the_scout#w20occ112"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the journey here",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w10occ45"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w20occ129"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Light",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ309"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w6849occ14"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "shadow",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ309"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w799occ25"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "MY Spire",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w15465"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w15465"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Sovereign",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w8140"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w10occ56"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Umbra Planes",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ154"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w20occ153"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Umbra Planes",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ165"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w10occ63"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "stars",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ165"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w1133occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The final chamber",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w10occ86"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w10occ86"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the chamber",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ216"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w20occ216"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Shard's temporal matrix",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w20occ245"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w20occ245"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Zar'Vokh",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w13002"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w15257"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Mars",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w15257"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w13002"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Pyroclast",
+   "seen_in": [
+    "bureaucratic_debt/the_scout#w15266"
+   ],
+   "refs": [
+    "bureaucratic_debt/the_scout#w15266"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 72,
+  "skipped": 25,
+  "described": 60,
+  "no description": 10,
+  "unresolved": 2,
+  "incomplete": 0,
+  "facts": 242,
+  "unverified": 6,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 7,
+  "model_seconds": 101.6
+ },
+ "seconds_total": 102.2,
+ "chapter_number": "050",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "f5075c688923"
+ },
+ "source": {
+  "path": "book_09_bureaucratic_debt/050_the_scout.md",
+  "sha256": "c70b20c40b3e7ce14079e3b879341b4d8aa747ceb59aa77ad919ad9aab4d1325"
+ },
+ "discovery": {
+  "file": "050 locations.json",
+  "sha256": "f5075c688923c321f6cc29f1f9e64b5c5f8712ddd7320b7d77c0f1eba67756e9",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

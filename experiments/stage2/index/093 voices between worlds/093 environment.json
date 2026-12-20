@@ -1,0 +1,930 @@
+{
+ "basis": "environmental details stated in the text, chapter level; no ownership, placement or hierarchy",
+ "groups": {
+  "terrain": [
+   {
+    "line": 6,
+    "words": "mountain paths",
+    "occ": [
+     "w717",
+     "w917"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w717",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 8,
+    "words": "Where once had stood a verdant canopy stretching to the horizon",
+    "occ": [
+     "w2273",
+     "w351",
+     "w98occ2",
+     "w464",
+     "w27",
+     "w13655",
+     "w12120",
+     "w1691",
+     "w71occ2",
+     "w20occ6",
+     "w1613"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w2273",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "verdant canopy",
+      "categories": [
+       "vegetation"
+      ],
+      "ref": "inquisition_of_yourself/voices_between_worlds#w13655"
+     }
+    ]
+   },
+   {
+    "line": 24,
+    "words": "treacherous",
+    "occ": [
+     "w11442"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w11442",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 120,
+    "words": "deeper into the forest",
+    "occ": [
+     "w847occ2",
+     "w65occ9",
+     "w20occ92",
+     "w1413occ13"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w847occ2",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 130,
+    "words": "dying forest",
+    "occ": [
+     "w1620occ4",
+     "w1413occ14"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1620occ4",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "forest",
+      "categories": [
+       "material"
+      ],
+      "ref": "inquisition_of_yourself/voices_between_worlds#w1413occ14"
+     }
+    ]
+   },
+   {
+    "line": 148,
+    "words": "dying forest",
+    "occ": [
+     "w1620occ5",
+     "w1413occ17"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1620occ5",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "vegetation": [
+   {
+    "line": 24,
+    "words": "withered husks",
+    "occ": [
+     "w16735",
+     "w12635"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w16735",
+    "categories": [
+     "vegetation"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 24,
+    "words": "Healthy trees",
+    "occ": [
+     "w19384",
+     "w1714"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w19384",
+    "categories": [
+     "vegetation"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 130,
+    "words": "tiny shoots of green",
+    "occ": [
+     "w1294",
+     "w13651",
+     "w38occ44",
+     "w1119"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1294",
+    "categories": [
+     "vegetation"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "water": [
+   {
+    "line": 24,
+    "words": "underground networks",
+    "occ": [
+     "w2146occ2",
+     "w37occ2"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w2146occ2",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "structure": [
+   {
+    "line": 48,
+    "words": "cage that held the being",
+    "occ": [
+     "w4538",
+     "w60occ7",
+     "w2243",
+     "w20occ49",
+     "w80occ2"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w4538",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 86,
+    "words": "the arrays",
+    "occ": [
+     "w20occ69",
+     "w4283occ8"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w20occ69",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 90,
+    "words": "it began to crack under the pressure",
+    "occ": [
+     "w281occ8",
+     "w577occ5",
+     "w71occ33",
+     "w2416",
+     "w976occ2",
+     "w20occ74",
+     "w527"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w281occ8",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "it began to crack",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "inquisition_of_yourself/voices_between_worlds#w281occ8"
+     }
+    ]
+   },
+   {
+    "line": 92,
+    "words": "the arrays",
+    "occ": [
+     "w20occ75",
+     "w4283occ10"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w20occ75",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 114,
+    "words": "observation drone hidden in the canopy",
+    "occ": [
+     "w137",
+     "w13158",
+     "w2715",
+     "w19occ21",
+     "w20occ84",
+     "w12120occ2"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w137",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "light_atmosphere": [
+   {
+    "line": 26,
+    "words": "The air itself felt different here—thinner",
+    "occ": [
+     "w10occ11",
+     "w1245",
+     "w271",
+     "w1077",
+     "w390",
+     "w675",
+     "p9occ3",
+     "w11840"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w10occ11",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 40,
+    "words": "the sky",
+    "occ": [
+     "w20occ42",
+     "w445"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w20occ42",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 130,
+    "words": "corruption spreading through the forest",
+    "occ": [
+     "w5265occ6",
+     "w2926occ2",
+     "w35occ7",
+     "w20occ104",
+     "w1413occ15"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w5265occ6",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "surroundings": [
+   {
+    "line": 14,
+    "words": "diseased forest below",
+    "occ": [
+     "w7157",
+     "w1413occ3",
+     "w416"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w7157",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "below",
+      "categories": [
+       "spatial"
+      ],
+      "ref": "inquisition_of_yourself/voices_between_worlds#w416"
+     }
+    ]
+   },
+   {
+    "line": 48,
+    "words": "extraction arrays",
+    "occ": [
+     "w3026occ4",
+     "w4283occ2"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w3026occ4",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "material": [
+   {
+    "line": 26,
+    "words": "forest",
+    "occ": [
+     "w1413occ7"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1413occ7",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 28,
+    "words": "tree trunk",
+    "occ": [
+     "w1371",
+     "w13680"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1371",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 36,
+    "words": "dying trees",
+    "occ": [
+     "w1620occ2",
+     "w1714occ2"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1620occ2",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 44,
+    "words": "underbrush",
+    "occ": [
+     "w16981"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w16981",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 48,
+    "words": "lattice of void energy",
+    "occ": [
+     "w406",
+     "w38occ18",
+     "w1123occ2",
+     "w375occ4"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w406",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 52,
+    "words": "being's form",
+    "occ": [
+     "w80occ3",
+     "p117occ7",
+     "w25occ4"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w80occ3",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 90,
+    "words": "glass made of shadow",
+    "occ": [
+     "w1227",
+     "w393occ4",
+     "w38occ31",
+     "w799"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1227",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 132,
+    "words": "emerging greenery",
+    "occ": [
+     "w219",
+     "w19394"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w219",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 152,
+    "words": "forest",
+    "occ": [
+     "w1413occ18"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1413occ18",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   },
+   {
+    "line": 156,
+    "words": "dying trees",
+    "occ": [
+     "w1620occ6",
+     "w1714occ3"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1620occ6",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   }
+  ],
+  "appearance": [
+   {
+    "line": 8,
+    "words": "patches of sickly gray-brown blight mottled the landscape like infected wounds",
+    "occ": [
+     "w7377",
+     "w38occ2",
+     "w11127",
+     "w13555",
+     "p189occ2",
+     "w1120",
+     "w14101",
+     "w1381",
+     "w20occ7",
+     "w782",
+     "w32",
+     "w8091",
+     "w3672"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w7377",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "patches of sickly gray-brown blight",
+      "categories": [
+       "vegetation"
+      ],
+      "ref": "inquisition_of_yourself/voices_between_worlds#w7377"
+     },
+     {
+      "words": "landscape",
+      "categories": [
+       "surroundings",
+       "terrain"
+      ],
+      "ref": "inquisition_of_yourself/voices_between_worlds#w782"
+     }
+    ]
+   },
+   {
+    "line": 12,
+    "words": "blight follows specific lines",
+    "occ": [
+     "w14101occ2",
+     "w4220",
+     "w1206",
+     "w1176"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w14101occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 12,
+    "words": "forest is dying in geometric patterns",
+    "occ": [
+     "w1413occ2",
+     "w237",
+     "w1620",
+     "w19occ4",
+     "w1175",
+     "w97occ2"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1413occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 14,
+    "words": "corruption patterns were indeed following paths",
+    "occ": [
+     "w5265occ3",
+     "w97occ3",
+     "w365occ2",
+     "w5249",
+     "w2362",
+     "w917occ2"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w5265occ3",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 36,
+    "words": "geometric patterns of pure void energy",
+    "occ": [
+     "w1175occ2",
+     "w97occ4",
+     "w38occ14",
+     "w39",
+     "w1123",
+     "w375occ2"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1175occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 84,
+    "words": "The void lattice began to waver",
+    "occ": [
+     "w10occ31",
+     "w1123occ6",
+     "w406occ4",
+     "w577occ3",
+     "w71occ28",
+     "w414"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w10occ31",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 90,
+    "words": "The geometric patterns flared brilliantly",
+    "occ": [
+     "w10occ34",
+     "w1175occ6",
+     "w97occ7",
+     "w5076",
+     "w18756"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w10occ34",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 94,
+    "words": "It was beautiful and terrible at once—a humanoid figure composed of living wood and crystal, with veins of pure vril energy running beneath translucent skin. Its features were almost human but too perfect, too symmetrical to be natural.",
+    "occ": [
+     "w291occ2",
+     "w69occ13",
+     "w1056",
+     "w24occ12",
+     "w2697",
+     "w220occ3",
+     "w351occ3",
+     "p9occ17",
+     "w27occ15",
+     "w1179",
+     "w6896",
+     "w469",
+     "w38occ32",
+     "w470",
+     "w2127occ2",
+     "w24occ13",
+     "w1113",
+     "p26occ66",
+     "w88occ9",
+     "w1423",
+     "w38occ33",
+     "w39occ4",
+     "w18942occ5",
+     "w375occ10",
+     "w1424",
+     "w341",
+     "w1225",
+     "w1045",
+     "p7occ88",
+     "w1403occ2",
+     "w3133",
+     "w365occ5",
+     "w1080",
+     "w5447occ6",
+     "w55occ4",
+     "w2041occ3",
+     "w585",
+     "p26occ67",
+     "w2041occ4",
+     "w18510",
+     "w71occ35",
+     "w368occ2",
+     "w1888occ3",
+     "p7occ89"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w291occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "shape_size": [
+   {
+    "line": 48,
+    "words": "massive creature",
+    "occ": [
+     "w420",
+     "w563"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w420",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 84,
+    "words": "its geometric precision",
+    "occ": [
+     "w265occ14",
+     "w1175occ5",
+     "w153"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w265occ14",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 148,
+    "words": "long",
+    "occ": [
+     "w2024occ2"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w2024occ2",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "spatial": [
+   {
+    "line": 6,
+    "words": "closer to the Forest Giant territories",
+    "occ": [
+     "w1640",
+     "w71",
+     "w20occ4",
+     "w2444",
+     "w1399",
+     "w2438"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1640",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 6,
+    "words": "descended from the Highland peaks",
+    "occ": [
+     "w2155",
+     "w63",
+     "w20",
+     "w4023",
+     "w2577"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w2155",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 10,
+    "words": "spreading from multiple points simultaneously",
+    "occ": [
+     "w2926",
+     "w63occ4",
+     "w1860",
+     "w950",
+     "w251"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w2926",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 12,
+    "words": "at an overlook",
+    "occ": [
+     "w220",
+     "w1138",
+     "w14480"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w220",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 114,
+    "words": "above",
+    "occ": [
+     "w1213"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1213",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 148,
+    "words": "ahead",
+    "occ": [
+     "w1807occ4"
+    ],
+    "ref": "inquisition_of_yourself/voices_between_worlds#w1807occ4",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ]
+ },
+ "counts": {
+  "description_copies": 52,
+  "unique_spans": 53,
+  "entries": 47,
+  "nested": 6,
+  "by_category": {
+   "terrain": 6,
+   "vegetation": 3,
+   "water": 1,
+   "structure": 5,
+   "light_atmosphere": 3,
+   "surroundings": 2,
+   "material": 10,
+   "appearance": 8,
+   "shape_size": 3,
+   "spatial": 6
+  }
+ },
+ "chapter": "inquisition_of_yourself/voices_between_worlds",
+ "chapter_number": "093",
+ "source": {
+  "path": "book_18_inquisition_of_yourself/093_voices_between_worlds.md",
+  "sha256": "48e557879452c0847b57b36af638bff028b40dd03a3265773f21a30aa5c7c5e2"
+ },
+ "inputs": {
+  "descriptions_sha256": "c9b92f3db32b6912cb9677c781f00da7a0de877d8527b0efaac130be47971222",
+  "locations_sha256": "624309d9cb9d987787089c1582f6c02310c3a025fcdfed6f04bbb9fff9b8a6c8"
+ }
+}

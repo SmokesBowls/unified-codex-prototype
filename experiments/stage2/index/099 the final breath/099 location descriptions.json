@@ -1,0 +1,3555 @@
+{
+ "chapter": "worthy_opponents_north/the_final_breath",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w19418",
+   "surface": "Enkialu",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    4
+   ],
+   "context_lines": [
+    4,
+    5
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 4,
+     "aspect": "new place",
+     "words": "Enkialu",
+     "occ": [
+      "w19418"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w19418"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 388,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ4",
+   "surface": "the final hill",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    7
+   ],
+   "context_lines": [
+    5,
+    7,
+    9
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "terrain",
+     "words": "sand",
+     "occ": [
+      "w1312"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1312"
+    },
+    {
+     "line": 7,
+     "aspect": "water",
+     "words": "waves",
+     "occ": [
+      "w1350"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1350"
+    },
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "salt wind",
+     "occ": [
+      "w11496",
+      "w579"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w11496"
+    },
+    {
+     "line": 7,
+     "aspect": "spatial",
+     "words": "Below them",
+     "occ": [
+      "w2843",
+      "w147"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2843"
+    },
+    {
+     "line": 7,
+     "aspect": "structure",
+     "words": "overlook",
+     "occ": [
+      "w14480"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w14480"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 7,
+     "aspect": "new place",
+     "words": "the Cerulean Coast",
+     "occ": [
+      "w20occ5",
+      "w10593",
+      "w19617"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 463,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ5",
+   "surface": "the Cerulean Coast",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    7
+   ],
+   "context_lines": [
+    5,
+    7,
+    9
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "shape_size",
+     "words": "perfect crescent",
+     "occ": [
+      "w585",
+      "w2593"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w585"
+    },
+    {
+     "line": 7,
+     "aspect": "water",
+     "words": "waves",
+     "occ": [
+      "w1350"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1350"
+    },
+    {
+     "line": 7,
+     "aspect": "terrain",
+     "words": "sand",
+     "occ": [
+      "w1312"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1312"
+    },
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "salt wind",
+     "occ": [
+      "w11496",
+      "w579"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w11496"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 7,
+     "aspect": "new place",
+     "words": "the final hill",
+     "occ": [
+      "w20occ4",
+      "w1046occ2",
+      "w13659"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 465,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ6",
+   "surface": "the overlook",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    7
+   ],
+   "context_lines": [
+    5,
+    7,
+    9
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "appearance",
+     "words": "waves painting endless patterns on sand that shifted between white and black",
+     "occ": [
+      "w1350",
+      "w1614",
+      "w5681",
+      "w97",
+      "w605",
+      "w1312",
+      "w60",
+      "w1572",
+      "w22",
+      "w2131",
+      "w24",
+      "w2923"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1350"
+    },
+    {
+     "line": 7,
+     "aspect": "terrain",
+     "words": "sand",
+     "occ": [
+      "w1312"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1312"
+    },
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "salt wind",
+     "occ": [
+      "w11496",
+      "w579"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w11496"
+    },
+    {
+     "line": 7,
+     "aspect": "structure",
+     "words": "the overlook",
+     "occ": [
+      "w20occ6",
+      "w14480"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ6"
+    },
+    {
+     "line": 7,
+     "aspect": "spatial",
+     "words": "Below them, the Cerulean Coast",
+     "occ": [
+      "w2843",
+      "w147",
+      "p26occ3",
+      "w20occ5",
+      "w10593",
+      "w19617"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2843"
+    },
+    {
+     "line": 7,
+     "aspect": "spatial",
+     "words": "crested the final hill",
+     "occ": [
+      "w4617",
+      "w20occ4",
+      "w1046occ2",
+      "w13659"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w4617"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 462,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ7",
+   "surface": "the ocean",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    7,
+    49,
+    79,
+    193
+   ],
+   "context_lines": [
+    5,
+    7,
+    9,
+    47,
+    49,
+    51,
+    77,
+    79,
+    81,
+    191,
+    193,
+    195
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "appearance",
+     "words": "waves painting endless patterns on sand that shifted between white and black",
+     "occ": [
+      "w1350",
+      "w1614",
+      "w5681",
+      "w97",
+      "w605",
+      "w1312",
+      "w60",
+      "w1572",
+      "w22",
+      "w2131",
+      "w24",
+      "w2923"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1350"
+    },
+    {
+     "line": 7,
+     "aspect": "appearance",
+     "words": "the ocean's breathing",
+     "occ": [
+      "w20occ7",
+      "w1255",
+      "p117",
+      "w587"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ7"
+    },
+    {
+     "line": 7,
+     "aspect": "surroundings",
+     "words": "the Cerulean Coast stretched in a perfect crescent",
+     "occ": [
+      "w20occ5",
+      "w10593",
+      "w19617",
+      "w1020",
+      "w19",
+      "w27",
+      "w585",
+      "w2593"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ5"
+    },
+    {
+     "line": 7,
+     "aspect": "surroundings",
+     "words": "Below them",
+     "occ": [
+      "w2843",
+      "w147"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2843"
+    },
+    {
+     "line": 47,
+     "aspect": "structure",
+     "words": "part natural formation, part architectural marvel",
+     "occ": [
+      "w1825",
+      "w1888occ2",
+      "w152",
+      "p26occ28",
+      "w1825occ2",
+      "w9104",
+      "w14680"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1825"
+    },
+    {
+     "line": 47,
+     "aspect": "material",
+     "words": "Coral and stone",
+     "occ": [
+      "w19627occ2",
+      "w24occ10",
+      "w340"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w19627occ2"
+    },
+    {
+     "line": 47,
+     "aspect": "structure",
+     "words": "creating chambers that were flooded at high tide and dry at low",
+     "occ": [
+      "w588",
+      "w2656",
+      "w60occ14",
+      "w365occ3",
+      "w1907",
+      "w220occ5",
+      "w2758",
+      "w2739occ3",
+      "w24occ11",
+      "w2001",
+      "w220occ6",
+      "w1365"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w588"
+    },
+    {
+     "line": 49,
+     "aspect": "structure",
+     "words": "The central chamber",
+     "occ": [
+      "w10occ16",
+      "w2636",
+      "w2662"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ16"
+    },
+    {
+     "line": 49,
+     "aspect": "water",
+     "words": "water lapping at terraces carved from living rock",
+     "occ": [
+      "w571occ5",
+      "w2160",
+      "w220occ7",
+      "w2654",
+      "w443occ2",
+      "w63occ4",
+      "w470occ2",
+      "w632"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w571occ5"
+    },
+    {
+     "line": 49,
+     "aspect": "spatial",
+     "words": "partially submerged",
+     "occ": [
+      "w2548",
+      "w1356"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2548"
+    },
+    {
+     "line": 49,
+     "aspect": "vegetation",
+     "words": "Anemones bloomed across their shoulders",
+     "occ": [
+      "w19632",
+      "w2967",
+      "w84occ2",
+      "w48occ6",
+      "w1391"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w19632"
+    },
+    {
+     "line": 49,
+     "aspect": "water",
+     "words": "schools of fish swam through their hair",
+     "occ": [
+      "w18907",
+      "w38occ14",
+      "w18424",
+      "w11454",
+      "w35",
+      "w48occ7",
+      "w10811"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w18907"
+    },
+    {
+     "line": 49,
+     "aspect": "spatial",
+     "words": "At its heart",
+     "occ": [
+      "w2094",
+      "w265occ2",
+      "w1922"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2094"
+    },
+    {
+     "line": 79,
+     "aspect": "surroundings",
+     "words": "in the calculated depths",
+     "occ": [
+      "w19occ15",
+      "w20occ64",
+      "w748",
+      "w1088occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w19occ15"
+    },
+    {
+     "line": 193,
+     "aspect": "water",
+     "words": "in the deepest waters",
+     "occ": [
+      "w19occ32",
+      "w20occ169",
+      "w301",
+      "w2741occ6"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w19occ32"
+    },
+    {
+     "line": 193,
+     "aspect": "water",
+     "words": "where sorrow had turned to corruption",
+     "occ": [
+      "w29occ10",
+      "w9236occ11",
+      "w98occ18",
+      "w793occ2",
+      "w71occ59",
+      "w5265occ13"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w29occ10"
+    },
+    {
+     "line": 193,
+     "aspect": "water",
+     "words": "the ocean breathed freely once more",
+     "occ": [
+      "w20occ170",
+      "w1255occ17",
+      "w481",
+      "w3874occ2",
+      "w351",
+      "w359occ8"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ170"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 4.5,
+    "truncated": false,
+    "prompt_tokens": 868,
+    "generated_tokens": 206,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ9",
+   "surface": "the scattered settlements",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    11
+   ],
+   "context_lines": [
+    9,
+    11,
+    13
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 11,
+     "aspect": "appearance",
+     "words": "scattered settlements visible along the shoreline",
+     "occ": [
+      "w783",
+      "w4662",
+      "w1552",
+      "w430",
+      "w20occ10",
+      "w2112"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w783"
+    },
+    {
+     "line": 11,
+     "aspect": "shape_size",
+     "words": "some clearly built for beings of enormous size",
+     "occ": [
+      "w544",
+      "w612",
+      "w772",
+      "w324",
+      "w325",
+      "w38occ3",
+      "w823",
+      "w1502"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w544"
+    },
+    {
+     "line": 11,
+     "aspect": "shape_size",
+     "words": "others smaller, more numerous",
+     "occ": [
+      "w114",
+      "w1430",
+      "p26occ9",
+      "w359occ2",
+      "w6272"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w114"
+    },
+    {
+     "line": 11,
+     "aspect": "surroundings",
+     "words": "adapted for creatures that moved between land and sea",
+     "occ": [
+      "w520",
+      "w324occ2",
+      "w1436",
+      "w60occ3",
+      "w457",
+      "w22occ2",
+      "w460",
+      "w24occ2",
+      "w462"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w520"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ10",
+   "surface": "the shoreline",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    11
+   ],
+   "context_lines": [
+    9,
+    11,
+    13
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 11,
+     "aspect": "surroundings",
+     "words": "scattered settlements visible along the shoreline",
+     "occ": [
+      "w783",
+      "w4662",
+      "w1552",
+      "w430",
+      "w20occ10",
+      "w2112"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w783"
+    },
+    {
+     "line": 11,
+     "aspect": "structure",
+     "words": "some clearly built for beings of enormous size",
+     "occ": [
+      "w544",
+      "w612",
+      "w772",
+      "w324",
+      "w325",
+      "w38occ3",
+      "w823",
+      "w1502"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w544"
+    },
+    {
+     "line": 11,
+     "aspect": "structure",
+     "words": "others smaller, more numerous, adapted for creatures that moved between land and sea",
+     "occ": [
+      "w114",
+      "w1430",
+      "p26occ9",
+      "w359occ2",
+      "w6272",
+      "p26occ10",
+      "w520",
+      "w324occ2",
+      "w1436",
+      "w60occ3",
+      "w457",
+      "w22occ2",
+      "w460",
+      "w24occ2",
+      "w462"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w114"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ11",
+   "surface": "the Sun",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    13
+   ],
+   "context_lines": [
+    11,
+    13,
+    15
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 13,
+     "aspect": "new place",
+     "words": "the Sun",
+     "occ": [
+      "w20occ11",
+      "w13764"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ11"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 506,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ25",
+   "surface": "the waves",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    27
+   ],
+   "context_lines": [
+    25,
+    27,
+    29
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 27,
+     "aspect": "appearance",
+     "words": "blue-green skin",
+     "occ": [
+      "w449",
+      "p189occ4",
+      "w1119",
+      "w1045"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w449"
+    },
+    {
+     "line": 27,
+     "aspect": "appearance",
+     "words": "skin that glistened with protective oils",
+     "occ": [
+      "w1045occ2",
+      "w60occ8",
+      "w6859",
+      "w88occ7",
+      "w6053",
+      "w19623"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1045occ2"
+    },
+    {
+     "line": 27,
+     "aspect": "terrain",
+     "words": "sand",
+     "occ": [
+      "w1312occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1312occ2"
+    },
+    {
+     "line": 27,
+     "aspect": "water",
+     "words": "waves",
+     "occ": [
+      "w1350occ4"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1350occ4"
+    },
+    {
+     "line": 29,
+     "aspect": "appearance",
+     "words": "barnacles and coral growing naturally on their skin",
+     "occ": [
+      "w16796",
+      "w24occ9",
+      "w1390",
+      "w1032occ2",
+      "w2906",
+      "w605occ3",
+      "w48occ3",
+      "w1045occ3"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w16796"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ15",
+   "surface": "the cliffs",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    19
+   ],
+   "context_lines": [
+    17,
+    19,
+    21
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 19,
+     "aspect": "terrain",
+     "words": "the cliffs",
+     "occ": [
+      "w20occ15",
+      "w9251"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ15"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 19,
+     "aspect": "spatial",
+     "words": "beneath the waves"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ7",
+   "surface": "The path",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    21,
+    23,
+    25
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 23,
+     "aspect": "appearance",
+     "words": "treacherous",
+     "occ": [
+      "w11442"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w11442"
+    },
+    {
+     "line": 23,
+     "aspect": "terrain",
+     "words": "carved by centuries of wind and water into steps",
+     "occ": [
+      "w443",
+      "w618",
+      "w2340",
+      "w38occ4",
+      "w579occ2",
+      "w24occ5",
+      "w571occ2",
+      "w65",
+      "w1401"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w443"
+    },
+    {
+     "line": 23,
+     "aspect": "surroundings",
+     "words": "the ocean",
+     "occ": [
+      "w20occ22",
+      "w1255occ3"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ22"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ23",
+   "surface": "the beach",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    23
+   ],
+   "context_lines": [
+    21,
+    23,
+    25
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 23,
+     "aspect": "terrain",
+     "words": "carved by centuries of wind and water into steps",
+     "occ": [
+      "w443",
+      "w618",
+      "w2340",
+      "w38occ4",
+      "w579occ2",
+      "w24occ5",
+      "w571occ2",
+      "w65",
+      "w1401"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w443"
+    },
+    {
+     "line": 23,
+     "aspect": "surroundings",
+     "words": "the ocean",
+     "occ": [
+      "w20occ22",
+      "w1255occ3"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ22"
+    },
+    {
+     "line": 25,
+     "aspect": "spatial",
+     "words": "by the Shore",
+     "occ": [
+      "w618occ2",
+      "w20occ24",
+      "w19621"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w618occ2"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 23,
+     "aspect": "spatial",
+     "words": "down the path"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ24",
+   "surface": "the Shore",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    25
+   ],
+   "context_lines": [
+    23,
+    25,
+    27
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "the Shore",
+     "occ": [
+      "w20occ24",
+      "w19621"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ24"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w148occ3",
+   "surface": "all waters",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    35
+   ],
+   "context_lines": [
+    33,
+    35,
+    37
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "all shores",
+     "occ": [
+      "w148occ4",
+      "w2323"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w148occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 515,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w148occ4",
+   "surface": "all shores",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    35
+   ],
+   "context_lines": [
+    33,
+    35,
+    37
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "all waters",
+     "occ": [
+      "w148occ3",
+      "w2741"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w148occ3"
+    },
+    {
+     "line": 35,
+     "aspect": "new place",
+     "words": "all shores",
+     "occ": [
+      "w148occ4",
+      "w2323"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w148occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 515,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ34",
+   "surface": "the currents",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    37
+   ],
+   "context_lines": [
+    35,
+    37,
+    39
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 37,
+     "aspect": "water",
+     "words": "From the waves emerged a Brajor elder",
+     "occ": [
+      "w6812",
+      "w20occ33",
+      "w1350occ5",
+      "w1236",
+      "w27occ9",
+      "w4467occ3",
+      "w3789"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w6812"
+    },
+    {
+     "line": 37,
+     "aspect": "water",
+     "words": "We have felt it in the currents",
+     "occ": [
+      "w354",
+      "w243occ2",
+      "w1077occ2",
+      "w281occ2",
+      "w19occ6",
+      "w20occ34",
+      "w93occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w354"
+    },
+    {
+     "line": 37,
+     "aspect": "light_atmosphere",
+     "words": "The water speaks of corruption spreading",
+     "occ": [
+      "w10occ12",
+      "w571occ3",
+      "w4202",
+      "w38occ11",
+      "w5265",
+      "w2926"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ12"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 474,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ15",
+   "surface": "The Coastal Sanctuary",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    45
+   ],
+   "context_lines": [
+    43,
+    45,
+    47
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 47,
+     "aspect": "structure",
+     "words": "part natural formation, part architectural marvel",
+     "occ": [
+      "w1825",
+      "w1888occ2",
+      "w152",
+      "p26occ28",
+      "w1825occ2",
+      "w9104",
+      "w14680"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1825"
+    },
+    {
+     "line": 47,
+     "aspect": "material",
+     "words": "Coral and stone",
+     "occ": [
+      "w19627occ2",
+      "w24occ10",
+      "w340"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w19627occ2"
+    },
+    {
+     "line": 47,
+     "aspect": "structure",
+     "words": "creating chambers that were flooded at high tide and dry at low",
+     "occ": [
+      "w588",
+      "w2656",
+      "w60occ14",
+      "w365occ3",
+      "w1907",
+      "w220occ5",
+      "w2758",
+      "w2739occ3",
+      "w24occ11",
+      "w2001",
+      "w220occ6",
+      "w1365"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w588"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 45,
+     "aspect": "new place",
+     "words": "The Coastal Sanctuary",
+     "occ": [
+      "w10occ15",
+      "w4163",
+      "w6173"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ15"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 499,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w27occ11",
+   "surface": "a structure",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    47
+   ],
+   "context_lines": [
+    45,
+    47,
+    49
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 47,
+     "aspect": "structure",
+     "words": "a structure",
+     "occ": [
+      "w27occ11",
+      "w1594"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w27occ11"
+    },
+    {
+     "line": 47,
+     "aspect": "material",
+     "words": "Coral and stone",
+     "occ": [
+      "w19627occ2",
+      "w24occ10",
+      "w340"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w19627occ2"
+    },
+    {
+     "line": 47,
+     "aspect": "structure",
+     "words": "chambers",
+     "occ": [
+      "w2656"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2656"
+    },
+    {
+     "line": 49,
+     "aspect": "structure",
+     "words": "The central chamber",
+     "occ": [
+      "w10occ16",
+      "w2636",
+      "w2662"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ16"
+    },
+    {
+     "line": 49,
+     "aspect": "water",
+     "words": "half-flooded",
+     "occ": [
+      "w1208",
+      "p189occ8",
+      "w1907occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1208"
+    },
+    {
+     "line": 49,
+     "aspect": "water",
+     "words": "water lapping",
+     "occ": [
+      "w571occ5",
+      "w2160"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w571occ5"
+    },
+    {
+     "line": 49,
+     "aspect": "terrain",
+     "words": "terraces carved from living rock",
+     "occ": [
+      "w2654",
+      "w443occ2",
+      "w63occ4",
+      "w470occ2",
+      "w632"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2654"
+    },
+    {
+     "line": 49,
+     "aspect": "structure",
+     "words": "At its heart, partially submerged",
+     "occ": [
+      "w2094",
+      "w265occ2",
+      "w1922",
+      "p26occ32",
+      "w2548",
+      "w1356"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2094"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 524,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w2656",
+   "surface": "chambers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    47
+   ],
+   "context_lines": [
+    45,
+    47,
+    49
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 47,
+     "aspect": "structure",
+     "words": "structure that defied easy categorization",
+     "occ": [
+      "w1594",
+      "w60occ13",
+      "w5763",
+      "w6693",
+      "w3272"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1594"
+    },
+    {
+     "line": 47,
+     "aspect": "material",
+     "words": "Coral and stone",
+     "occ": [
+      "w19627occ2",
+      "w24occ10",
+      "w340"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w19627occ2"
+    },
+    {
+     "line": 47,
+     "aspect": "structure",
+     "words": "chambers",
+     "occ": [
+      "w2656"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2656"
+    },
+    {
+     "line": 49,
+     "aspect": "shape_size",
+     "words": "central chamber",
+     "occ": [
+      "w2636",
+      "w2662"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2636"
+    },
+    {
+     "line": 49,
+     "aspect": "water",
+     "words": "half-flooded",
+     "occ": [
+      "w1208",
+      "p189occ8",
+      "w1907occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1208"
+    },
+    {
+     "line": 49,
+     "aspect": "terrain",
+     "words": "terraces carved from living rock",
+     "occ": [
+      "w2654",
+      "w443occ2",
+      "w63occ4",
+      "w470occ2",
+      "w632"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2654"
+    },
+    {
+     "line": 49,
+     "aspect": "water",
+     "words": "partially submerged",
+     "occ": [
+      "w2548",
+      "w1356"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2548"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 523,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ16",
+   "surface": "The central chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    49
+   ],
+   "context_lines": [
+    47,
+    49,
+    51
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 49,
+     "aspect": "water",
+     "words": "half-flooded",
+     "occ": [
+      "w1208",
+      "p189occ8",
+      "w1907occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1208"
+    },
+    {
+     "line": 49,
+     "aspect": "water",
+     "words": "water lapping",
+     "occ": [
+      "w571occ5",
+      "w2160"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w571occ5"
+    },
+    {
+     "line": 49,
+     "aspect": "terrain",
+     "words": "terraces carved from living rock",
+     "occ": [
+      "w2654",
+      "w443occ2",
+      "w63occ4",
+      "w470occ2",
+      "w632"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2654"
+    },
+    {
+     "line": 49,
+     "aspect": "vegetation",
+     "words": "Anemones bloomed",
+     "occ": [
+      "w19632",
+      "w2967"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w19632"
+    },
+    {
+     "line": 49,
+     "aspect": "vegetation",
+     "words": "schools of fish swam",
+     "occ": [
+      "w18907",
+      "w38occ14",
+      "w18424",
+      "w11454"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w18907"
+    },
+    {
+     "line": 49,
+     "aspect": "light_atmosphere",
+     "words": "depths that seemed to connect directly to the ocean's heart",
+     "occ": [
+      "w1088",
+      "w60occ16",
+      "w780occ6",
+      "w71occ15",
+      "w4100",
+      "w2272",
+      "w71occ16",
+      "w20occ42",
+      "w1255occ5",
+      "p117occ3",
+      "w1922occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1088"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 581,
+    "generated_tokens": 73,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w2654",
+   "surface": "terraces",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    49
+   ],
+   "context_lines": [
+    47,
+    49,
+    51
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 49,
+     "aspect": "appearance",
+     "words": "water lapping at terraces carved from living rock",
+     "occ": [
+      "w571occ5",
+      "w2160",
+      "w220occ7",
+      "w2654",
+      "w443occ2",
+      "w63occ4",
+      "w470occ2",
+      "w632"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w571occ5"
+    },
+    {
+     "line": 49,
+     "aspect": "shape_size",
+     "words": "half-flooded",
+     "occ": [
+      "w1208",
+      "p189occ8",
+      "w1907occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1208"
+    },
+    {
+     "line": 49,
+     "aspect": "water",
+     "words": "water lapping at terraces",
+     "occ": [
+      "w571occ5",
+      "w2160",
+      "w220occ7",
+      "w2654"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w571occ5"
+    },
+    {
+     "line": 49,
+     "aspect": "terrain",
+     "words": "terraces carved from living rock",
+     "occ": [
+      "w2654",
+      "w443occ2",
+      "w63occ4",
+      "w470occ2",
+      "w632"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2654"
+    },
+    {
+     "line": 49,
+     "aspect": "vegetation",
+     "words": "Anemones bloomed across their shoulders",
+     "occ": [
+      "w19632",
+      "w2967",
+      "w84occ2",
+      "w48occ6",
+      "w1391"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w19632"
+    },
+    {
+     "line": 49,
+     "aspect": "water",
+     "words": "schools of fish swam through their hair",
+     "occ": [
+      "w18907",
+      "w38occ14",
+      "w18424",
+      "w11454",
+      "w35",
+      "w48occ7",
+      "w10811"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w18907"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 580,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ98",
+   "surface": "the sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    119
+   ],
+   "context_lines": [
+    117,
+    119,
+    121
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 119,
+     "aspect": "light_atmosphere",
+     "words": "painting the sky in shades of coral and dying flame",
+     "occ": [
+      "w1614occ2",
+      "w20occ98",
+      "w445occ2",
+      "w19occ17",
+      "w1615",
+      "w38occ25",
+      "w1390occ2",
+      "w24occ23",
+      "w1620",
+      "w5258"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1614occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 466,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ56",
+   "surface": "the deep waters",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    65
+   ],
+   "context_lines": [
+    63,
+    65,
+    67
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 65,
+     "aspect": "water",
+     "words": "deep waters",
+     "occ": [
+      "w494occ3",
+      "w2741occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w494occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 460,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ62",
+   "surface": "the forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 79,
+     "aspect": "new place",
+     "words": "the forges",
+     "occ": [
+      "w20occ63",
+      "w3998"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ63"
+    },
+    {
+     "line": 79,
+     "aspect": "new place",
+     "words": "the calculated depths",
+     "occ": [
+      "w20occ64",
+      "w748",
+      "w1088occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ64"
+    },
+    {
+     "line": 79,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ65",
+      "w1255occ6"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ65"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 436,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ63",
+   "surface": "the forges",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 79,
+     "aspect": "new place",
+     "words": "the forest",
+     "occ": [
+      "w20occ62",
+      "w1413"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ62"
+    },
+    {
+     "line": 79,
+     "aspect": "new place",
+     "words": "the calculated depths",
+     "occ": [
+      "w20occ64",
+      "w748",
+      "w1088occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ64"
+    },
+    {
+     "line": 79,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ65",
+      "w1255occ6"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ65"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 437,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ64",
+   "surface": "the calculated depths",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 79,
+     "aspect": "new place",
+     "words": "the forest",
+     "occ": [
+      "w20occ62",
+      "w1413"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ62"
+    },
+    {
+     "line": 79,
+     "aspect": "new place",
+     "words": "the forges",
+     "occ": [
+      "w20occ63",
+      "w3998"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ63"
+    },
+    {
+     "line": 79,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ65",
+      "w1255occ6"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ65"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 437,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ69",
+   "surface": "the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    85,
+    95,
+    107,
+    119
+   ],
+   "context_lines": [
+    83,
+    85,
+    87,
+    93,
+    95,
+    97,
+    105,
+    107,
+    109,
+    117,
+    119,
+    121
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 85,
+     "aspect": "appearance",
+     "words": "something there—not the aggressive corruption they'd encountered before, but something more insidious. Melancholy given form",
+     "occ": [
+      "w128occ4",
+      "w207occ2",
+      "p9occ10",
+      "w51occ3",
+      "w20occ70",
+      "w1425",
+      "w5265occ5",
+      "w139occ5",
+      "p1772occ2",
+      "w5547occ2",
+      "w326occ3",
+      "p26occ44",
+      "w55occ5",
+      "w128occ5",
+      "w359occ5",
+      "w6978",
+      "p7occ58",
+      "w19640",
+      "w791occ2",
+      "w25occ7"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w128occ4"
+    },
+    {
+     "line": 85,
+     "aspect": "shape_size",
+     "words": "chamber's edges",
+     "occ": [
+      "w2662occ2",
+      "p117occ14",
+      "w203"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2662occ2"
+    },
+    {
+     "line": 95,
+     "aspect": "shape_size",
+     "words": "waist height",
+     "occ": [
+      "w10607",
+      "w2390"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10607"
+    },
+    {
+     "line": 95,
+     "aspect": "water",
+     "words": "The water had risen to waist height in the chamber",
+     "occ": [
+      "w10occ33",
+      "w571occ14",
+      "w98occ6",
+      "w10578",
+      "w71occ25",
+      "w10607",
+      "w2390",
+      "w19occ16",
+      "w20occ79",
+      "w2662occ3"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ33"
+    },
+    {
+     "line": 107,
+     "aspect": "spatial",
+     "words": "Across the chamber",
+     "occ": [
+      "w3113",
+      "w20occ85",
+      "w2662occ4"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w3113"
+    },
+    {
+     "line": 119,
+     "aspect": "water",
+     "words": "waves that should have flooded the chamber",
+     "occ": [
+      "w1350occ6",
+      "w60occ25",
+      "w818occ2",
+      "w243occ8",
+      "w1907occ3",
+      "w20occ99",
+      "w2662occ5"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1350occ6"
+    },
+    {
+     "line": 119,
+     "aspect": "water",
+     "words": "the water flowed in patterns that defied physics",
+     "occ": [
+      "w20occ100",
+      "w571occ17",
+      "w31",
+      "w19occ18",
+      "w97occ4",
+      "w60occ26",
+      "w5763occ2",
+      "w2997"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ100"
+    },
+    {
+     "line": 119,
+     "aspect": "spatial",
+     "words": "creating a clear space in the center",
+     "occ": [
+      "w588occ3",
+      "w27occ19",
+      "w1867occ3",
+      "w190occ3",
+      "w19occ19",
+      "w20occ101",
+      "w2070"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w588occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 934,
+    "generated_tokens": 117,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ30",
+   "surface": "The deep waters",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    87
+   ],
+   "context_lines": [
+    85,
+    87,
+    89
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 87,
+     "aspect": "water",
+     "words": "The deep waters remember everything—every drowning, every loss, every tear shed into the sea",
+     "occ": [
+      "w10occ30",
+      "w494occ5",
+      "w2741occ3",
+      "w819",
+      "w649",
+      "p740occ8",
+      "w1116",
+      "w7994occ2",
+      "p106occ37",
+      "w1116occ2",
+      "w3516",
+      "p106occ38",
+      "w1116occ3",
+      "w1021",
+      "w4894",
+      "w65occ3",
+      "w20occ72",
+      "w462occ3"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ30"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 480,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ34",
+   "surface": "The ocean",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    95
+   ],
+   "context_lines": [
+    93,
+    95,
+    97
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 95,
+     "aspect": "water",
+     "words": "The water had risen to waist height in the chamber",
+     "occ": [
+      "w10occ33",
+      "w571occ14",
+      "w98occ6",
+      "w10578",
+      "w71occ25",
+      "w10607",
+      "w2390",
+      "w19occ16",
+      "w20occ79",
+      "w2662occ3"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ33"
+    },
+    {
+     "line": 95,
+     "aspect": "light_atmosphere",
+     "words": "As the day waned toward evening",
+     "occ": [
+      "w764occ2",
+      "w20occ75",
+      "w792",
+      "w19375",
+      "w174",
+      "w2889"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w764occ2"
+    },
+    {
+     "line": 95,
+     "aspect": "surroundings",
+     "words": "The ocean had been his refuge after his solar imprisonment",
+     "occ": [
+      "w10occ34",
+      "w1255occ8",
+      "w98occ7",
+      "w244occ4",
+      "w136occ2",
+      "w5321",
+      "w2590occ2",
+      "w136occ3",
+      "w3083",
+      "w7392"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ34"
+    },
+    {
+     "line": 95,
+     "aspect": "light_atmosphere",
+     "words": "its vast indifference a comfort",
+     "occ": [
+      "w265occ4",
+      "w2181",
+      "w6919",
+      "w27occ15",
+      "w3470"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w265occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ35",
+   "surface": "The surface world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    105
+   ],
+   "context_lines": [
+    103,
+    105,
+    107
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 105,
+     "aspect": "light_atmosphere",
+     "words": "The surface world plans, calculates, remembers",
+     "occ": [
+      "w10occ35",
+      "w398occ3",
+      "w510occ2",
+      "w8499",
+      "p106occ48",
+      "w19604",
+      "p106occ49",
+      "w1588occ3"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ35"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 495,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ106",
+   "surface": "the Depth Spiral",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    125
+   ],
+   "context_lines": [
+    123,
+    125,
+    127
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 125,
+     "aspect": "water",
+     "words": "water in the center began to swirl, creating a vortex that descended into darkness",
+     "occ": [
+      "w571occ18",
+      "w19occ20",
+      "w20occ105",
+      "w2070occ2",
+      "w577",
+      "w71occ30",
+      "w18842",
+      "p26occ64",
+      "w588occ4",
+      "w27occ20",
+      "w1942",
+      "w60occ27",
+      "w2155occ2",
+      "w65occ5",
+      "w1694"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w571occ18"
+    },
+    {
+     "line": 125,
+     "aspect": "structure",
+     "words": "the Depth Spiral",
+     "occ": [
+      "w20occ106",
+      "w19629occ6",
+      "w19009"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ106"
+    },
+    {
+     "line": 127,
+     "aspect": "light_atmosphere",
+     "words": "eerie underwater auroras",
+     "occ": [
+      "w11570",
+      "w4998occ2",
+      "w1729"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w11570"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 125,
+     "aspect": "new place",
+     "words": "Abyssal-Heart",
+     "occ": [
+      "w4967occ5",
+      "p189occ27",
+      "w11917occ5"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w4967occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 58,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ41",
+   "surface": "The Deep Sorrow",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    131
+   ],
+   "context_lines": [
+    129,
+    131,
+    133
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 133,
+     "aspect": "spatial",
+     "words": "in a place that wasn't quite underwater, wasn't quite anywhere definable",
+     "occ": [
+      "w19occ21",
+      "w27occ21",
+      "w2711occ2",
+      "w60occ31",
+      "w69occ10",
+      "p395occ3",
+      "w1190",
+      "w4998occ3",
+      "p26occ76",
+      "w69occ11",
+      "p395occ4",
+      "w1190occ2",
+      "w9548occ2",
+      "w19652"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w19occ21"
+    },
+    {
+     "line": 133,
+     "aspect": "water",
+     "words": "The water here had weight beyond the physical",
+     "occ": [
+      "w10occ42",
+      "w571occ20",
+      "w675occ5",
+      "w98occ11",
+      "w343occ3",
+      "w378",
+      "w20occ110",
+      "w192occ3"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ42"
+    },
+    {
+     "line": 133,
+     "aspect": "light_atmosphere",
+     "words": "carried the accumulated grief of millennia",
+     "occ": [
+      "w331occ2",
+      "w20occ111",
+      "w2043",
+      "w2333",
+      "w38occ29",
+      "w491"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w331occ2"
+    },
+    {
+     "line": 133,
+     "aspect": "water",
+     "words": "Every creature that had ever drowned, every tear shed into the ocean, every sorrow given to the waves existed here in concentrated form",
+     "occ": [
+      "w1797occ2",
+      "w563",
+      "w60occ32",
+      "w98occ12",
+      "w1685",
+      "w11144",
+      "p26occ77",
+      "w1116occ4",
+      "w1021occ2",
+      "w4894occ2",
+      "w65occ6",
+      "w20occ112",
+      "w1255occ9",
+      "p26occ78",
+      "w1116occ5",
+      "w9236occ3",
+      "w791occ3",
+      "w71occ33",
+      "w20occ113",
+      "w1350occ7",
+      "w18",
+      "w675occ6",
+      "w19occ22",
+      "w1362",
+      "w25occ10"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1797occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 131,
+     "aspect": "new place",
+     "words": "The Deep Sorrow",
+     "occ": [
+      "w10occ41",
+      "w4156occ7",
+      "w3796"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ41"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 519,
+    "generated_tokens": 97,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w27occ21",
+   "surface": "a place that wasn't quite underwater, wasn't quite anywhere definable",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    133
+   ],
+   "context_lines": [
+    131,
+    133,
+    135
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 133,
+     "aspect": "appearance",
+     "words": "a place that wasn't quite underwater, wasn't quite anywhere definable",
+     "occ": [
+      "w27occ21",
+      "w2711occ2",
+      "w60occ31",
+      "w69occ10",
+      "p395occ3",
+      "w1190",
+      "w4998occ3",
+      "p26occ76",
+      "w69occ11",
+      "p395occ4",
+      "w1190occ2",
+      "w9548occ2",
+      "w19652"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w27occ21"
+    },
+    {
+     "line": 133,
+     "aspect": "water",
+     "words": "The water here had weight beyond the physical",
+     "occ": [
+      "w10occ42",
+      "w571occ20",
+      "w675occ5",
+      "w98occ11",
+      "w343occ3",
+      "w378",
+      "w20occ110",
+      "w192occ3"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ42"
+    },
+    {
+     "line": 133,
+     "aspect": "water",
+     "words": "it carried the accumulated grief of millennia",
+     "occ": [
+      "w281occ9",
+      "w331occ2",
+      "w20occ111",
+      "w2043",
+      "w2333",
+      "w38occ29",
+      "w491"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w281occ9"
+    },
+    {
+     "line": 133,
+     "aspect": "water",
+     "words": "Every creature that had ever drowned, every tear shed into the ocean, every sorrow given to the waves existed here in concentrated form",
+     "occ": [
+      "w1797occ2",
+      "w563",
+      "w60occ32",
+      "w98occ12",
+      "w1685",
+      "w11144",
+      "p26occ77",
+      "w1116occ4",
+      "w1021occ2",
+      "w4894occ2",
+      "w65occ6",
+      "w20occ112",
+      "w1255occ9",
+      "p26occ78",
+      "w1116occ5",
+      "w9236occ3",
+      "w791occ3",
+      "w71occ33",
+      "w20occ113",
+      "w1350occ7",
+      "w18",
+      "w675occ6",
+      "w19occ22",
+      "w1362",
+      "w25occ10"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1797occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 135,
+     "aspect": "new place",
+     "words": "the ocean",
+     "occ": [
+      "w20occ114",
+      "w1255occ10"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ114"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 494,
+    "generated_tokens": 92,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ138",
+   "surface": "the Tidecaller chamber",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    161
+   ],
+   "context_lines": [
+    159,
+    161,
+    163
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 161,
+     "aspect": "structure",
+     "words": "the Tidecaller chamber",
+     "occ": [
+      "w20occ138",
+      "w2699occ5",
+      "w2662occ6"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w20occ138"
+    },
+    {
+     "line": 161,
+     "aspect": "water",
+     "words": "The water around them lightened, warmed",
+     "occ": [
+      "w10occ51",
+      "w571occ25",
+      "w267",
+      "w147occ11",
+      "w19659",
+      "p26occ110",
+      "w3312"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ51"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w666",
+   "surface": "among the Tidecallers",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    173
+   ],
+   "context_lines": [
+    171,
+    173,
+    175
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 173,
+     "aspect": "new place",
+     "words": "Brajor",
+     "occ": [
+      "w4467occ10"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w4467occ10"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 493,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w2635",
+   "surface": "Ironspire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    181,
+    189
+   ],
+   "context_lines": [
+    179,
+    181,
+    183,
+    187,
+    189,
+    191
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 181,
+     "aspect": "structure",
+     "words": "The Grand Spire",
+     "occ": [
+      "w10occ57",
+      "w4896",
+      "w11128"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ57"
+    },
+    {
+     "line": 181,
+     "aspect": "spatial",
+     "words": "built on the convergence of all the ancient ley lines",
+     "occ": [
+      "w772occ2",
+      "w605occ6",
+      "w20occ157",
+      "w949occ2",
+      "w38occ53",
+      "w148occ12",
+      "w20occ158",
+      "w821occ9",
+      "w13679",
+      "w1176"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w772occ2"
+    },
+    {
+     "line": 189,
+     "aspect": "spatial",
+     "words": "The path led back to Ironspire",
+     "occ": [
+      "w10occ60",
+      "w5188occ2",
+      "w529occ2",
+      "w276occ2",
+      "w71occ55",
+      "w2635occ2"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ60"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 630,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ57",
+   "surface": "The Grand Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    181
+   ],
+   "context_lines": [
+    179,
+    181,
+    183
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 181,
+     "aspect": "structure",
+     "words": "It's built on the convergence of all the ancient ley lines",
+     "occ": [
+      "w291occ12",
+      "p117occ40",
+      "w772occ2",
+      "w605occ6",
+      "w20occ157",
+      "w949occ2",
+      "w38occ53",
+      "w148occ12",
+      "w20occ158",
+      "w821occ9",
+      "w13679",
+      "w1176"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w291occ12"
+    },
+    {
+     "line": 183,
+     "aspect": "surroundings",
+     "words": "The place that hoards power becomes the place where power is freely shared",
+     "occ": [
+      "w10occ58",
+      "w2711occ3",
+      "w60occ43",
+      "w11631",
+      "w2566",
+      "w3102occ3",
+      "w20occ159",
+      "w2711occ4",
+      "w29occ8",
+      "w2566occ2",
+      "w237occ14",
+      "w3874",
+      "w509"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ58"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 181,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w2635"
+    },
+    {
+     "line": 181,
+     "aspect": "new place",
+     "words": "The Grand Spire",
+     "occ": [
+      "w10occ57",
+      "w4896",
+      "w11128"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w10occ57"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ169",
+   "surface": "the deepest waters",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    193
+   ],
+   "context_lines": [
+    191,
+    193,
+    195
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 193,
+     "aspect": "water",
+     "words": "deepest waters",
+     "occ": [
+      "w301",
+      "w2741occ6"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w301"
+    },
+    {
+     "line": 193,
+     "aspect": "water",
+     "words": "ocean breathed freely once more",
+     "occ": [
+      "w1255occ17",
+      "w481",
+      "w3874occ2",
+      "w351",
+      "w359occ8"
+     ],
+     "ref": "worthy_opponents_north/the_final_breath#w1255occ17"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 447,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w19423",
+   "surface": "Hour of the Rising Tide",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ46",
+   "surface": "the water",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w1312",
+   "surface": "sand",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w17108occ11",
+   "surface": "Mr. GPT",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ2",
+   "surface": "The Tidecallers",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ3",
+   "surface": "The Brajor",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ12",
+   "surface": "the morning light",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10622occ2",
+   "surface": "Lyra",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ14",
+   "surface": "the air currents",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ5",
+   "surface": "The Morning Calling",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ26",
+   "surface": "the lead Tidecaller",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w19624",
+   "surface": "Tsunami-Singer",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ13",
+   "surface": "The water",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w3257",
+   "surface": "Elder Coral-Dream",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w19627occ2",
+   "surface": "Coral",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ14",
+   "surface": "The Depth-Speaker",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ91",
+   "surface": "the trial",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ38",
+   "surface": "the Breath of the Deep",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w340",
+   "surface": "stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w470occ2",
+   "surface": "living rock",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w19629occ2",
+   "surface": "Depth-Speaker Abyssal-Heart",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w4967occ3",
+   "surface": "Abyssal-Heart",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w10occ20",
+   "surface": "The Breath of the Deep",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w2506occ2",
+   "surface": "behind the Depth-Speaker's massive form",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ103",
+   "surface": "the Depth-Speaker",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w511occ2",
+   "surface": "these waters",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w20occ81",
+   "surface": "the Tidecaller",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w4998",
+   "surface": "underwater breathing techniques",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "worthy_opponents_north/the_final_breath#w1841occ6",
+   "surface": "Day 46 - Twilight Immersion",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Enkialu",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w19418"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w19418"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Cerulean Coast",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w20occ4"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w20occ5"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the final hill",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w20occ5"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w20occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Sun",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w20occ11"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w20occ11"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Shore",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w20occ24"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w20occ24"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "all shores",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w148occ3",
+    "worthy_opponents_north/the_final_breath#w148occ4"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w148occ4",
+    "worthy_opponents_north/the_final_breath#w148occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "all waters",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w148occ4"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w148occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Coastal Sanctuary",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w10occ15"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w10occ15"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the forges",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w20occ62",
+    "worthy_opponents_north/the_final_breath#w20occ64"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w20occ63",
+    "worthy_opponents_north/the_final_breath#w20occ63"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the calculated depths",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w20occ62",
+    "worthy_opponents_north/the_final_breath#w20occ63"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w20occ64",
+    "worthy_opponents_north/the_final_breath#w20occ64"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the ocean",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w20occ62",
+    "worthy_opponents_north/the_final_breath#w20occ63",
+    "worthy_opponents_north/the_final_breath#w20occ64",
+    "worthy_opponents_north/the_final_breath#w27occ21"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w20occ65",
+    "worthy_opponents_north/the_final_breath#w20occ65",
+    "worthy_opponents_north/the_final_breath#w20occ65",
+    "worthy_opponents_north/the_final_breath#w20occ114"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the forest",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w20occ63",
+    "worthy_opponents_north/the_final_breath#w20occ64"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w20occ62",
+    "worthy_opponents_north/the_final_breath#w20occ62"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Abyssal-Heart",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w20occ106"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w4967occ5"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Deep Sorrow",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w10occ41"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w10occ41"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Brajor",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w666"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w4467occ10"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Ironspire",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w10occ57"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w2635"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Grand Spire",
+   "seen_in": [
+    "worthy_opponents_north/the_final_breath#w10occ57"
+   ],
+   "refs": [
+    "worthy_opponents_north/the_final_breath#w10occ57"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 38,
+  "skipped": 29,
+  "described": 29,
+  "no description": 9,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 120,
+  "unverified": 2,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 1,
+  "model_seconds": 44.6
+ },
+ "seconds_total": 44.8,
+ "chapter_number": "099",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "23ef0fb61f4d"
+ },
+ "source": {
+  "path": "book_19_worthy_opponents_north/099_the_final_breath.md",
+  "sha256": "63b1b88d49af8fa64fcdb6b0159c6fdad7350c2ea8a57b3d5a008c8a85b8a8a7"
+ },
+ "discovery": {
+  "file": "099 locations.json",
+  "sha256": "23ef0fb61f4da7900c4b0a5548785597b06a59e7bacfccd220ab12289ac4c55a",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

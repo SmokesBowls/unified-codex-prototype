@@ -1,0 +1,229 @@
+---
+chapter_number: '036'
+chapter: the_ragnarok/highland_giants
+index_kind: locations
+source: book_06_the_ragnarok/036_highland_giants.md
+source_sha256: b6a73f83204c0984f8b9ec0eff466477aef296d425cc01adafc4478033c8c634
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Locations · the_ragnarok/highland_giants
+
+Identification only: every place the text mentions, as worded. No coordinates, size or connections.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The** ×132 (lines 4, 6, 8, 10, 14, 16, 18, 20, 22, 30, 32, 34, 36, 38, 40, 44, 46, 48, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 84, 86, 88, 92, 94, 96, 98, 100, 104, 106, 136, 138, 140, 142, 144, 146, 148, 150, 152) [variant of the]: the_ragnarok/highland_giants#w10, the_ragnarok/highland_giants#w10occ2, the_ragnarok/highland_giants#w10occ3, the_ragnarok/highland_giants#w10occ6, the_ragnarok/highland_giants#w10occ7, the_ragnarok/highland_giants#w10occ8 …
+- **the** ×427 (lines 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 28, 30, 32, 34, 36, 38, 40, 44, 46, 48, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 94, 96, 98, 100, 102, 104, 106, 109, 117, 136, 138, 140, 142, 144, 146, 148, 150, 152) [variant of The]: the_ragnarok/highland_giants#w20, the_ragnarok/highland_giants#w20occ2, the_ragnarok/highland_giants#w20occ3, the_ragnarok/highland_giants#w20occ5, the_ragnarok/highland_giants#w20occ6, the_ragnarok/highland_giants#w20occ8 …
+- **The flats** ×1 (lines 4): the_ragnarok/highland_giants#w10occ4
+- **The Tower** ×1 (lines 4) [?, variant of the Tower]: the_ragnarok/highland_giants#w10occ5
+- **the fractured salt** ×1 (lines 4): the_ragnarok/highland_giants#w20occ4
+- **the Tower** ×3 (lines 4, 152) [?, variant of The Tower]: the_ragnarok/highland_giants#w20occ7, the_ragnarok/highland_giants#w20occ484, the_ragnarok/highland_giants#w20occ493
+- **obsidian** ×12 (lines 8, 12, 18, 22, 30, 32, 54, 86, 100, 125, 152): the_ragnarok/highland_giants#w4603, the_ragnarok/highland_giants#w4603occ2, the_ragnarok/highland_giants#w4603occ3, the_ragnarok/highland_giants#w4603occ4, the_ragnarok/highland_giants#w4603occ5, the_ragnarok/highland_giants#w4603occ6 …
+- **Commander** ×13 (lines 8, 22, 40, 48, 58, 86, 98, 106, 140, 142, 146, 152) [capitalised mid-sentence]: the_ragnarok/highland_giants#w5602, the_ragnarok/highland_giants#w5602occ2, the_ragnarok/highland_giants#w5602occ3, the_ragnarok/highland_giants#w5602occ4, the_ragnarok/highland_giants#w5602occ5, the_ragnarok/highland_giants#w5602occ6 …
+- **the bruised sky** ×1 (lines 20): the_ragnarok/highland_giants#w20occ54
+- **the mirrored courtyard** ×1 (lines 20): the_ragnarok/highland_giants#w20occ55
+- **scout** ×5 (lines 22, 48, 54, 58): the_ragnarok/highland_giants#w4991, the_ragnarok/highland_giants#w4991occ2, the_ragnarok/highland_giants#w4991occ3, the_ragnarok/highland_giants#w4991occ4, the_ragnarok/highland_giants#w4991occ5
+- **the sterile obsidian chamber** ×1 (lines 22): the_ragnarok/highland_giants#w20occ64
+- **the desolate courtyard** ×1 (lines 22): the_ragnarok/highland_giants#w20occ66
+- **water** ×6 (lines 22, 46, 58, 80, 125, 142): the_ragnarok/highland_giants#w571, the_ragnarok/highland_giants#w571occ2, the_ragnarok/highland_giants#w571occ3, the_ragnarok/highland_giants#w571occ4, the_ragnarok/highland_giants#w571occ5, the_ragnarok/highland_giants#w571occ6
+- **The Echo Chamber** ×1 (lines 24): the_ragnarok/highland_giants#w10occ22
+- **+++++++++++++++++** ×1 (lines 26): the_ragnarok/highland_giants#p4253
+- **The Edge of the World Chasm** ×1 (lines 28): the_ragnarok/highland_giants#w10occ23
+- **the Scorch** ×2 (lines 28, 32): the_ragnarok/highland_giants#w20occ81, the_ragnarok/highland_giants#w20occ105
+- **the Heart’s crater** ×1 (lines 30): the_ragnarok/highland_giants#w20occ89
+- **dragon armor** ×5 (lines 30, 38, 52, 142, 148): the_ragnarok/highland_giants#w9129, the_ragnarok/highland_giants#w9129occ3, the_ragnarok/highland_giants#w9129occ5, the_ragnarok/highland_giants#w9129occ7, the_ragnarok/highland_giants#w9129occ8
+- **rocky plateaus** ×1 (lines 34): the_ragnarok/highland_giants#w10361
+- **Snow-capped peaks** ×1 (lines 34): the_ragnarok/highland_giants#w12039
+- **Crescent Mountains** ×1 (lines 34) [capitalised mid-sentence, also a Codex name: location Crescent Mountains]: the_ragnarok/highland_giants#w11861
+- **Scrubby trees** ×1 (lines 34): the_ragnarok/highland_giants#w12041
+- **fractured stone** ×1 (lines 34): the_ragnarok/highland_giants#w2541occ3
+- **Sand** ×1 (lines 34): the_ragnarok/highland_giants#w2218
+- **gravel** ×1 (lines 34): the_ragnarok/highland_giants#w4875
+- **packed earth** ×1 (lines 34): the_ragnarok/highland_giants#w2248
+- **alpine grasses** ×1 (lines 34): the_ragnarok/highland_giants#w11819
+- **ridge** ×1 (lines 34): the_ragnarok/highland_giants#w3342
+- **sheltered valley bowl** ×1 (lines 34): the_ragnarok/highland_giants#w10772
+- **rushing glacial stream** ×1 (lines 34): the_ragnarok/highland_giants#w6060
+- **small encampment** ×1 (lines 34): the_ragnarok/highland_giants#w1634occ2
+- **hide tents** ×1 (lines 34): the_ragnarok/highland_giants#w6937
+- **central fire pit** ×1 (lines 34): the_ragnarok/highland_giants#w2636
+- **fire** ×11 (lines 34, 36, 38, 46, 50, 52, 56, 58, 64, 68, 150): the_ragnarok/highland_giants#w3135, the_ragnarok/highland_giants#w3135occ2, the_ragnarok/highland_giants#w3135occ3, the_ragnarok/highland_giants#w3135occ5, the_ragnarok/highland_giants#w3135occ6, the_ragnarok/highland_giants#w3135occ7 …
+- **defensive perimeter** ×1 (lines 34): the_ragnarok/highland_giants#w2081
+- **remote location** ×1 (lines 34): the_ragnarok/highland_giants#w4281
+- **military precision** ×1 (lines 34): the_ragnarok/highland_giants#w3049
+- **slope** ×1 (lines 36): the_ragnarok/highland_giants#w2551
+- **perimeter stakes** ×1 (lines 36): the_ragnarok/highland_giants#w3536occ3
+- **Sella** ×10 (lines 42, 44, 46, 48, 52, 54, 58) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12066, the_ragnarok/highland_giants#w12066occ2, the_ragnarok/highland_giants#w12066occ3, the_ragnarok/highland_giants#w12066occ4, the_ragnarok/highland_giants#w12066occ5, the_ragnarok/highland_giants#w12066occ6 …
+- **dragon-scale pattern** ×1 (lines 44): the_ragnarok/highland_giants#w9129occ4
+- **pauldron** ×1 (lines 44): the_ragnarok/highland_giants#w12069
+- **Smoked meat** ×1 (lines 46): the_ragnarok/highland_giants#w12076
+- **fire pit** ×1 (lines 46): the_ragnarok/highland_giants#w3135occ4
+- **sharpened stakes** ×1 (lines 46): the_ragnarok/highland_giants#w8487
+- **hide stool** ×1 (lines 46): the_ragnarok/highland_giants#w6937occ2
+- **cleft** ×1 (lines 46): the_ragnarok/highland_giants#w11849
+- **bitter kaff** ×1 (lines 46): the_ragnarok/highland_giants#w4333
+- **dented pot** ×1 (lines 46): the_ragnarok/highland_giants#w12080
+- **Giants pass** ×1 (lines 46): the_ragnarok/highland_giants#w1378
+- **Jorik** ×40 (lines 48, 50, 54, 58, 60, 62, 64, 66, 68, 70, 72, 74, 86, 88, 92, 98, 100, 102, 136, 140) [capitalised mid-sentence, also a Codex name: character Jorik]: the_ragnarok/highland_giants#w12089, the_ragnarok/highland_giants#w12089occ2, the_ragnarok/highland_giants#w12089occ3, the_ragnarok/highland_giants#w12089occ4, the_ragnarok/highland_giants#w12089occ5, the_ragnarok/highland_giants#w12089occ6 …
+- **Giants** ×16 (lines 48, 52, 54, 56, 58, 60, 62, 70, 72, 76) [capitalised mid-sentence]: the_ragnarok/highland_giants#w1378occ2, the_ragnarok/highland_giants#w1378occ3, the_ragnarok/highland_giants#w1378occ4, the_ragnarok/highland_giants#w1378occ5, the_ragnarok/highland_giants#w1378occ6, the_ragnarok/highland_giants#w1378occ7 …
+- **Needle Spires** ×1 (lines 52) [capitalised mid-sentence]: the_ragnarok/highland_giants#w3448occ3
+- **Akashic records** ×1 (lines 52): the_ragnarok/highland_giants#w259
+- **a place where the Giants left offerings** ×1 (lines 54) [?]: the_ragnarok/highland_giants#w27occ50
+- **a mountain beast that tried to eat me** ×1 (lines 54) [?]: the_ragnarok/highland_giants#w27occ51
+- **the Star Needle Spire** ×1 (lines 56): the_ragnarok/highland_giants#w20occ175
+- **the distant swamps clinging to the mountain's lower flanks** ×1 (lines 56) [?]: the_ragnarok/highland_giants#w20occ176
+- **the Aeon Keepers** ×2 (lines 56, 80) [also a Codex name: faction Aeon Keepers]: the_ragnarok/highland_giants#w20occ182, the_ragnarok/highland_giants#w20occ311
+- **the peaks** ×1 (lines 58): the_ragnarok/highland_giants#w20occ187
+- **the Whispering Stone** ×2 (lines 58, 76): the_ragnarok/highland_giants#w20occ194, the_ragnarok/highland_giants#w20occ285
+- **The Spire** ×2 (lines 60, 78) [variant of The spire, variant of the spire]: the_ragnarok/highland_giants#w10occ65, the_ragnarok/highland_giants#w10occ109
+- **the Five** ×1 (lines 60) [variant of the five]: the_ragnarok/highland_giants#w20occ198
+- **the crashsite** ×1 (lines 60) [?]: the_ragnarok/highland_giants#w20occ201
+- **the five** ×1 (lines 60) [variant of the Five]: the_ragnarok/highland_giants#w20occ202
+- **the Giant's threshold** ×1 (lines 62): the_ragnarok/highland_giants#w20occ225
+- **The Giants** ×1 (lines 62): the_ragnarok/highland_giants#w10occ73
+- **The mountain** ×2 (lines 64) [variant of the mountain]: the_ragnarok/highland_giants#w10occ76, the_ragnarok/highland_giants#w10occ78
+- **Althurion, First Speaker** ×1 (lines 64) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12170
+- **the Aetherhold** ×2 (lines 64, 68): the_ragnarok/highland_giants#w20occ231, the_ragnarok/highland_giants#w20occ254
+- **the Nephoretti** ×1 (lines 64): the_ragnarok/highland_giants#w20occ232
+- **Althurion** ×12 (lines 66, 68, 70, 72, 74, 76, 78, 84) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12170occ2, the_ragnarok/highland_giants#w12170occ3, the_ragnarok/highland_giants#w12170occ4, the_ragnarok/highland_giants#w12170occ5, the_ragnarok/highland_giants#w12170occ6, the_ragnarok/highland_giants#w12170occ7 …
+- **the Star Needle emblem** ×1 (lines 66): the_ragnarok/highland_giants#w20occ234
+- **the Needle Spire** ×1 (lines 66) [variant of The Needle Spire]: the_ragnarok/highland_giants#w20occ235
+- **Xal'Zirith** ×1 (lines 68) [emphasis]: the_ragnarok/highland_giants#w10250
+- **the Harbinger** ×1 (lines 68): the_ragnarok/highland_giants#w20occ245
+- **The Devourer** ×1 (lines 68) [variant of the Devourer]: the_ragnarok/highland_giants#w10occ83
+- **the Devourer** ×2 (lines 68) [variant of The Devourer]: the_ragnarok/highland_giants#w20occ249, the_ragnarok/highland_giants#w20occ252
+- **The mist-platforms** ×1 (lines 68): the_ragnarok/highland_giants#w10occ87
+- **The path** ×1 (lines 68): the_ragnarok/highland_giants#w10occ90
+- **The cloud-bridge** ×1 (lines 70): the_ragnarok/highland_giants#w10occ92
+- **a vast, impossible plaza** ×1 (lines 70): the_ragnarok/highland_giants#w27occ80
+- **living cloud** ×1 (lines 70): the_ragnarok/highland_giants#w470occ2
+- **gleaming ice-crystal** ×1 (lines 70): the_ragnarok/highland_giants#w7564occ3
+- **libraries formed from frozen lightning** ×1 (lines 70): the_ragnarok/highland_giants#w4683
+- **archives held in suspended raindrops** ×1 (lines 70): the_ragnarok/highland_giants#w303occ2
+- **frost-pale eyes** ×1 (lines 70): the_ragnarok/highland_giants#w2137
+- **the Buried Resonance** ×1 (lines 72) [variant of The Buried Resonance, also a Codex name: object Heartpeak spire]: the_ragnarok/highland_giants#w20occ264
+- **the mountain** ×2 (lines 72, 82) [variant of The mountain]: the_ragnarok/highland_giants#w20occ266, the_ragnarok/highland_giants#w20occ326
+- **The Annunaki artifact** ×1 (lines 72): the_ragnarok/highland_giants#w10occ95
+- **crystalline archives** ×1 (lines 72): the_ragnarok/highland_giants#w36
+- **a vast, circular dais** ×1 (lines 74): the_ragnarok/highland_giants#w27occ86
+- **harmonic sigils** ×1 (lines 74): the_ragnarok/highland_giants#w112occ5
+- **a plinth of flawless blue ice** ×1 (lines 74): the_ragnarok/highland_giants#w27occ87
+- **a sphere of swirling, captured storm-light** ×1 (lines 74): the_ragnarok/highland_giants#w27occ88
+- **raw, chaotic chroniton energy** ×1 (lines 74): the_ragnarok/highland_giants#w202occ4
+- **the Vortex** ×1 (lines 74) [variant of The vortex, variant of the vortex]: the_ragnarok/highland_giants#w20occ273
+- **The vortex** ×1 (lines 74) [variant of the Vortex, variant of the vortex]: the_ragnarok/highland_giants#w10occ100
+- **the vortex** ×1 (lines 74) [variant of the Vortex, variant of The vortex]: the_ragnarok/highland_giants#w20occ281
+- **The Heartpeak** ×1 (lines 76) [also a Codex name: location Heartpeak]: the_ragnarok/highland_giants#w10occ104
+- **a narrow causeway of pure, transparent ice** ×1 (lines 78): the_ragnarok/highland_giants#w27occ97
+- **a fathomless chasm** ×1 (lines 78): the_ragnarok/highland_giants#w27occ98
+- **the apex of the Needle Spire** ×1 (lines 78): the_ragnarok/highland_giants#w20occ295
+- **a colossal spike of dark Annunaki metal** ×1 (lines 78): the_ragnarok/highland_giants#w27occ100
+- **The Buried Resonance** ×1 (lines 78) [variant of the Buried Resonance, also a Codex name: object Heartpeak spire]: the_ragnarok/highland_giants#w10occ105
+- **The spire** ×5 (lines 78, 82, 84, 96) [variant of The Spire, variant of the spire]: the_ragnarok/highland_giants#w10occ106, the_ragnarok/highland_giants#w10occ116, the_ragnarok/highland_giants#w10occ118, the_ragnarok/highland_giants#w10occ119, the_ragnarok/highland_giants#w10occ136
+- **the spire** ×4 (lines 78, 82) [variant of The Spire, variant of The spire]: the_ragnarok/highland_giants#w20occ299, the_ragnarok/highland_giants#w20occ318, the_ragnarok/highland_giants#w20occ320, the_ragnarok/highland_giants#w20occ325
+- **The Needle Spire** ×1 (lines 80) [variant of the Needle Spire]: the_ragnarok/highland_giants#w10occ111
+- **the icy floor of the Heartpeak cavern** ×1 (lines 80): the_ragnarok/highland_giants#w20occ303
+- **the Heartpeak cavern** ×1 (lines 80) [also a Codex name: location Heartpeak]: the_ragnarok/highland_giants#w20occ304
+- **The applicator** ×1 (lines 80) [variant of the applicator]: the_ragnarok/highland_giants#w10occ112
+- **the Continuum Nexus** ×1 (lines 80): the_ragnarok/highland_giants#w20occ307
+- **the vast halls** ×1 (lines 80): the_ragnarok/highland_giants#w20occ309
+- **the armor** ×1 (lines 80): the_ragnarok/highland_giants#w20occ310
+- **The Grand spire** ×1 (lines 80): the_ragnarok/highland_giants#w10occ115
+- **the applicator** ×1 (lines 82) [variant of The applicator]: the_ragnarok/highland_giants#w20occ316
+- **the Annunaki modifications** ×1 (lines 82): the_ragnarok/highland_giants#w20occ319
+- **the causeway** ×1 (lines 84): the_ragnarok/highland_giants#w20occ329
+- **the Heartpeak spire** ×1 (lines 86) [also a Codex name: object Heartpeak spire]: the_ragnarok/highland_giants#w20occ331
+- **The stairs** ×3 (lines 88, 90, 136): the_ragnarok/highland_giants#w10occ125, the_ragnarok/highland_giants#w10occ127, the_ragnarok/highland_giants#w10occ151
+- **the Akashic Records** ×1 (lines 88): the_ragnarok/highland_giants#w20occ334
+- **the spire’s silent beacon** ×1 (lines 90): the_ragnarok/highland_giants#w20occ336
+- **The descent** ×1 (lines 90): the_ragnarok/highland_giants#w10occ128
+- **the starfield** ×1 (lines 92): the_ragnarok/highland_giants#w20occ338
+- **The Light Aspect** ×3 (lines 92, 96) [variant of the Light Aspect]: the_ragnarok/highland_giants#w10occ130, the_ragnarok/highland_giants#w10occ135, the_ragnarok/highland_giants#w10occ137
+- **The Sound Aspect** ×3 (lines 92, 94, 100) [variant of the Sound Aspect]: the_ragnarok/highland_giants#w10occ131, the_ragnarok/highland_giants#w10occ134, the_ragnarok/highland_giants#w10occ145
+- **Luminara** ×11 (lines 94, 96, 102, 104, 106, 140) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12253, the_ragnarok/highland_giants#w12253occ2, the_ragnarok/highland_giants#w12253occ3, the_ragnarok/highland_giants#w12253occ4, the_ragnarok/highland_giants#w12253occ5, the_ragnarok/highland_giants#w12253occ6 …
+- **The Seed Jump** ×1 (lines 94): the_ragnarok/highland_giants#w10occ133
+- **the Catalyst’s halves** ×1 (lines 96): the_ragnarok/highland_giants#w20occ349
+- **the Light Aspect** ×1 (lines 96) [?, variant of The Light Aspect]: the_ragnarok/highland_giants#w20occ351
+- **the Sound Half** ×2 (lines 98): the_ragnarok/highland_giants#w20occ355, the_ragnarok/highland_giants#w20occ356
+- **the obsidian stair** ×1 (lines 100) [also a Codex name: location obsidian stairwell]: the_ragnarok/highland_giants#w20occ358
+- **The Star Needle applicator** ×1 (lines 100): the_ragnarok/highland_giants#w10occ143
+- **the Akashic substrate** ×1 (lines 100): the_ragnarok/highland_giants#w20occ359
+- **the Sound Aspect** ×1 (lines 100) [variant of The Sound Aspect]: the_ragnarok/highland_giants#w20occ360
+- **The stairwell** ×1 (lines 100): the_ragnarok/highland_giants#w10occ146
+- **The Akashic starscape** ×1 (lines 102): the_ragnarok/highland_giants#w10occ147
+- **the focal point** ×1 (lines 102): the_ragnarok/highland_giants#w20occ365
+- **the Akashic pathway** ×1 (lines 102): the_ragnarok/highland_giants#w20occ367
+- **the Catalyst** ×1 (lines 104): the_ragnarok/highland_giants#w20occ373
+- **the Akashic flow** ×2 (lines 104, 113): the_ragnarok/highland_giants#w20occ375, the_ragnarok/highland_giants#w20occ388
+- **the temporal bleed** ×1 (lines 106): the_ragnarok/highland_giants#w20occ380
+- **Xal'Zirith’s scar** ×1 (lines 106): the_ragnarok/highland_giants#w10250occ2
+- **the scar** ×1 (lines 106): the_ragnarok/highland_giants#w20occ381
+- **the Eddy** ×2 (lines 106): the_ragnarok/highland_giants#w20occ382, the_ragnarok/highland_giants#w20occ384
+- **Mika’s psychic signature** ×1 (lines 106): the_ragnarok/highland_giants#w7362occ41
+- **Luminara's form** ×1 (lines 109): the_ragnarok/highland_giants#w12253occ11
+- **the archway** ×1 (lines 115): the_ragnarok/highland_giants#w20occ389
+- **your world** ×1 (lines 121): the_ragnarok/highland_giants#w3890occ6
+- **these walls** ×1 (lines 122): the_ragnarok/highland_giants#w511occ3
+- **a pyramid** ×1 (lines 124): the_ragnarok/highland_giants#w27occ145
+- **The Echo Tower** ×1 (lines 136): the_ragnarok/highland_giants#w10occ153
+- **The Echo Tower corridor** ×1 (lines 148): the_ragnarok/highland_giants#w10occ166
+- **the obsidian depths** ×1 (lines 152): the_ragnarok/highland_giants#w20occ497
+
+## Not found in the cited line (kept for review)
+
+- L22: the bruised, turbulent sky
+- L28: the Heart’s crater
+- L50: Giants
+- L56: the Nephoretti
+- L56: the psychic signatures
+- L58: the scree slopes
+- L58: the knife-edge ridges
+- L76: the Giants' language
+- L78: the chroniton resonance
+- L80: the Void Spire
+- L80: the spiers
+- L82: the chroniton lattice
+- L84: the void spiers
+- L84: the needle spiers
+- L84: the Heartpeak spire
+- L86: the obsidian stairwell
+- L86: the infinite darkness
+- L88: the starscapes
+- L88: the constellations
+- L88: the nebulae
+- L88: the galaxies
+- L89: the air
+- L94: the Akashic pathways
+- L94: the Spire
+- L96: the jump-pathway
+- L96: the void
+- L96: the Sound Aspect
+- L98: the corridor
+- L102: the Spire node
+- L104: the Activator
+- L106: the Legion
+- L106: the temporal eddies
+- L106: the chroniton chaos
+- L106: the Legion Commander
+- L107: 
+- L110: the Akashic pulse
+- L111: the harmonic resonance
+- L112: the Light and Sound
+- L116: the archway
+- L117: the archway
+- L119: these walls
+- L120: your world
+- L126: water
+- L128: these walls
+- L129: these walls
+- L130: these walls
+- L134: the stairs
+- L136: the archway
+- L146: the Echo Tower corridor
+- L152: the Echo Tower corridor
+- L152: the salt-crusted stone
+
+> Output cut off at the token cap for lines 4–18, 115–144: locations late in those lines may be missing.

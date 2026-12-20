@@ -1,0 +1,6973 @@
+{
+ "chapter": "book_of_genesis/the_ethereal_vigil",
+ "chapter_number": "001",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "a1f329c3a22d",
+  "descriptions_sha": "343b7b289aea"
+ },
+ "source": {
+  "path": "book_01_book_of_genesis/001_the_ethereal_vigil.md",
+  "sha256": "6f2eee8f93e9b8af8a6623e2f944f9eca51ed4ca9d729e292370cee20ec7a54f"
+ },
+ "subjects": [
+  {
+   "key": "ethereal realm",
+   "variants": [
+    {
+     "surface": "The Ethereal Realm",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w10occ4"
+    },
+    {
+     "surface": "Ethereal Realm",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w11occ9"
+    },
+    {
+     "surface": "the Ethereal Realm",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w20occ16"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ2",
+     "occs": [
+      "w11occ2",
+      "w14"
+     ],
+     "line": 3,
+     "text": "Ethereal Realm",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ4",
+     "occs": [
+      "w11occ4",
+      "w14occ2"
+     ],
+     "line": 8,
+     "text": "Ethereal Realm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ5",
+     "occs": [
+      "w11occ5",
+      "w14occ3"
+     ],
+     "line": 24,
+     "text": "Ethereal Realm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ8",
+     "occs": [
+      "w11occ8",
+      "w14occ4"
+     ],
+     "line": 34,
+     "text": "Ethereal Realm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ9",
+     "occs": [
+      "w11occ9",
+      "w14occ5"
+     ],
+     "line": 70,
+     "text": "Ethereal Realm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ11",
+     "occs": [
+      "w11occ11",
+      "w14occ6"
+     ],
+     "line": 124,
+     "text": "Ethereal Realm",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ12",
+     "occs": [
+      "w11occ12",
+      "w14occ7"
+     ],
+     "line": 152,
+     "text": "Ethereal Realm",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Ethereal Realm",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "Ethereal Realm",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "the Ethereal Realm",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    24,
+    26,
+    34,
+    70,
+    124,
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "existed in the spaces between thought and form",
+     "ref": "book_of_genesis/the_ethereal_vigil#w18",
+     "place": "The Ethereal Realm",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "dimension where consciousness flowed like liquid geometry",
+     "ref": "book_of_genesis/the_ethereal_vigil#w28",
+     "place": "The Ethereal Realm",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "crystalline networks of pure potential",
+     "ref": "book_of_genesis/the_ethereal_vigil#w36",
+     "place": "The Ethereal Realm",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "aftermath of catastrophe",
+     "ref": "book_of_genesis/the_ethereal_vigil#w42",
+     "place": "The Ethereal Realm",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "six Aeon Keepers maintained their eternal vigil",
+     "ref": "book_of_genesis/the_ethereal_vigil#w44",
+     "place": "The Ethereal Realm",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "cosmic infrastructure that kept reality from collapsing into primordial chaos",
+     "ref": "book_of_genesis/the_ethereal_vigil#w58",
+     "place": "The Ethereal Realm",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "that great library drifting through the Ethereal Realm",
+     "ref": "book_of_genesis/the_ethereal_vigil#w60occ4",
+     "place": "the Ethereal Realm",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "maintaining its orbit around the forming planet like a moon of pure knowledge",
+     "ref": "book_of_genesis/the_ethereal_vigil#w264",
+     "place": "the Ethereal Realm",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "within the Ethereal",
+     "ref": "book_of_genesis/the_ethereal_vigil#w258occ2",
+     "place": "the Ethereal Realm",
+     "verdict": "yes"
+    },
+    {
+     "line": 124,
+     "words": "throughout the library",
+     "ref": "book_of_genesis/the_ethereal_vigil#w946",
+     "place": "the Ethereal Realm",
+     "verdict": "no"
+    },
+    {
+     "line": 124,
+     "words": "where the Ethereal Realm pressed most closely against physical reality",
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ9",
+     "place": "the Ethereal Realm",
+     "verdict": "yes"
+    },
+    {
+     "line": 124,
+     "words": "where the Veil grew thin enough for thought to pass through and become form",
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ10",
+     "place": "the Ethereal Realm",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "a dimension where consciousness flowed like liquid geometry through crystalline networks of pure potential",
+     "occ": [
+      "w27",
+      "w28",
+      "w29",
+      "w30",
+      "w31",
+      "w32",
+      "w33",
+      "w34",
+      "w35",
+      "w36",
+      "w37",
+      "w38",
+      "w39",
+      "w40"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w27",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "existed in the spaces between thought and form",
+     "occ": [
+      "w18",
+      "w19",
+      "w20",
+      "w21",
+      "w22",
+      "w23",
+      "w24",
+      "w25"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w18",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "inhabitant",
+     "words": "six Aeon Keepers maintained their eternal vigil",
+     "occ": [
+      "w44",
+      "w45",
+      "w46",
+      "w47",
+      "w48",
+      "w49",
+      "w50"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w44",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "function",
+     "words": "cosmic infrastructure that kept reality from collapsing into primordial chaos",
+     "occ": [
+      "w58",
+      "w59",
+      "w60",
+      "w61",
+      "w62",
+      "w63",
+      "w64",
+      "w65",
+      "w66",
+      "w67"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w58",
+     "in_pass2": true
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "that great library drifting through the Ethereal Realm",
+     "occ": [
+      "w60occ4",
+      "w261",
+      "w262",
+      "w263",
+      "w35occ4",
+      "w20occ16",
+      "w11occ5",
+      "w14occ3"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w60occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 24,
+     "kind": "spatial",
+     "words": "maintaining its orbit around the forming planet like a moon of pure knowledge",
+     "occ": [
+      "w264",
+      "w265",
+      "w266",
+      "w267",
+      "w20occ17",
+      "w120occ3",
+      "w268",
+      "w32occ3",
+      "w27occ5",
+      "w269",
+      "w38occ11",
+      "w39occ2",
+      "w270"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w264",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "within the Ethereal",
+     "occ": [
+      "w258occ2",
+      "w20occ20",
+      "w11occ6"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w258occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 124,
+     "kind": "surroundings",
+     "words": "where the Ethereal Realm pressed most closely against physical reality",
+     "occ": [
+      "w29occ9",
+      "w20occ138",
+      "w11occ11",
+      "w14occ6",
+      "w952",
+      "w183occ3",
+      "w953",
+      "w197occ3",
+      "w192occ13",
+      "w62occ8"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 124,
+     "kind": "surroundings",
+     "words": "where the Veil grew thin enough for thought to pass through and become form",
+     "occ": [
+      "w29occ10",
+      "w20occ139",
+      "w187occ3",
+      "w954",
+      "w955",
+      "w370occ2",
+      "w324occ11",
+      "w23occ6",
+      "w71occ52",
+      "w956",
+      "w35occ21",
+      "w24occ31",
+      "w363occ3",
+      "w25occ8"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 152,
+     "kind": "former_state",
+     "words": "when they left the safety of the Ethereal Realm entirely",
+     "occ": [
+      "w722occ4",
+      "w139occ27",
+      "w1064",
+      "w20occ169",
+      "w1065",
+      "w38occ58",
+      "w20occ170",
+      "w11occ12",
+      "w14occ7",
+      "w525occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w722occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.6,
+    "truncated": false,
+    "prompt_tokens": 1478,
+    "generated_tokens": 264,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\nf10 | no\nf11 | yes\nf12 | no\n8 | appearance | a dimension where consciousness flowed like liquid geometry through crystalline networks of pure potential\n8 | surroundings | existed in the spaces between thought and form\n8 | inhabitant | six Aeon Keepers maintained their eternal vigil\n8 | function | cosmic infrastructure that kept reality from collapsing into primordial chaos\n24 | surroundings | that great library drifting through the Ethereal Realm\n24 | spatial | maintaining its orbit around the forming planet like a moon of pure knowledge\n26 | surroundings | within the Ethereal\n124 | surroundings | where the Ethereal Realm pressed most closely against physical reality\n124 | surroundings | where the Veil grew thin enough for thought to pass through and become form\n152 | former_state | when they left the safety of the Ethereal Realm entirely"
+  },
+  {
+   "key": "crystalline networks",
+   "variants": [
+    {
+     "surface": "crystalline networks",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w36"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w36",
+     "occs": [
+      "w36",
+      "w37"
+     ],
+     "line": 8,
+     "text": "crystalline networks",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "dimensional strata",
+   "variants": [
+    {
+     "surface": "dimensional strata",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w95occ8"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w95",
+     "occs": [
+      "w95",
+      "w96"
+     ],
+     "line": 12,
+     "text": "dimensional strata",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w95occ8",
+     "occs": [
+      "w95occ8",
+      "w96occ2"
+     ],
+     "line": 136,
+     "text": "dimensional strata",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "dimensional strata",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    136
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 136,
+     "words": "downward through dimensional strata",
+     "ref": "book_of_genesis/the_ethereal_vigil#w1004",
+     "place": "dimensional strata",
+     "verdict": "yes"
+    },
+    {
+     "line": 136,
+     "words": "dimensional strata",
+     "ref": "book_of_genesis/the_ethereal_vigil#w95occ8",
+     "place": "dimensional strata",
+     "verdict": "yes"
+    },
+    {
+     "line": 136,
+     "words": "quantum foam",
+     "ref": "book_of_genesis/the_ethereal_vigil#w150occ2",
+     "place": "dimensional strata",
+     "verdict": "no"
+    },
+    {
+     "line": 136,
+     "words": "fundamental magical energy",
+     "ref": "book_of_genesis/the_ethereal_vigil#w755occ3",
+     "place": "dimensional strata",
+     "verdict": "no"
+    },
+    {
+     "line": 136,
+     "words": "connected all realms",
+     "ref": "book_of_genesis/the_ethereal_vigil#w1007",
+     "place": "dimensional strata",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "vrill currents flowing between dimensional strata",
+     "occ": [
+      "w92",
+      "w93",
+      "w94",
+      "w22occ2",
+      "w95",
+      "w96"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w92",
+     "in_pass2": false
+    },
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "It flowed downward through dimensional strata",
+     "occ": [
+      "w291occ5",
+      "w31occ2",
+      "w1004",
+      "w35occ26",
+      "w95occ8",
+      "w96occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w291occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 136,
+     "kind": "surroundings",
+     "words": "picking up complexity as it went",
+     "occ": [
+      "w1005",
+      "w1006",
+      "w974occ2",
+      "w52occ19",
+      "w281occ10",
+      "w540occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w1005",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 795,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n12 | surroundings | vrill currents flowing between dimensional strata\n136 | surroundings | It flowed downward through dimensional strata\n136 | surroundings | picking up complexity as it went"
+  },
+  {
+   "key": "veil",
+   "variants": [
+    {
+     "surface": "the Veil",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w20occ13"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w187",
+     "occs": [
+      "w187"
+     ],
+     "line": 20,
+     "text": "Veil",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w187occ2",
+     "occs": [
+      "w187occ2"
+     ],
+     "line": 74,
+     "text": "Veil",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w187occ3",
+     "occs": [
+      "w187occ3"
+     ],
+     "line": 124,
+     "text": "Veil",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w187occ4",
+     "occs": [
+      "w187occ4"
+     ],
+     "line": 126,
+     "text": "Veil",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w187occ5",
+     "occs": [
+      "w187occ5"
+     ],
+     "line": 138,
+     "text": "Veil",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w187occ6",
+     "occs": [
+      "w187occ6"
+     ],
+     "line": 148,
+     "text": "Veil",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w187occ7",
+     "occs": [
+      "w187occ7"
+     ],
+     "line": 154,
+     "text": "Veil",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     136,
+     140
+    ],
+    [
+     148,
+     148
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Veil",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    74,
+    124,
+    126,
+    136,
+    138,
+    140,
+    148,
+    154
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 20,
+     "words": "friction-space between ethereal and physical",
+     "ref": "book_of_genesis/the_ethereal_vigil#w188",
+     "place": "the Veil",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "where higher and lower vibrations ground against each other",
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ2",
+     "place": "the Veil",
+     "verdict": "yes"
+    },
+    {
+     "line": 20,
+     "words": "like cosmic gears",
+     "ref": "book_of_genesis/the_ethereal_vigil#w32occ2",
+     "place": "the Veil",
+     "verdict": "no"
+    },
+    {
+     "line": 20,
+     "words": "raw edges of forming reality",
+     "ref": "book_of_genesis/the_ethereal_vigil#w202",
+     "place": "the Veil",
+     "verdict": "yes"
+    },
+    {
+     "line": 140,
+     "words": "friction was immediate and violent",
+     "ref": "book_of_genesis/the_ethereal_vigil#w188occ4",
+     "place": "the Veil",
+     "verdict": "no"
+    },
+    {
+     "line": 140,
+     "words": "Higher frequency consciousness grinding against lower frequency reality",
+     "ref": "book_of_genesis/the_ethereal_vigil#w1014",
+     "place": "the Veil",
+     "verdict": "no"
+    },
+    {
+     "line": 140,
+     "words": "each trying to occupy the same dimensional space",
+     "ref": "book_of_genesis/the_ethereal_vigil#w198occ4",
+     "place": "the Veil",
+     "verdict": "no"
+    },
+    {
+     "line": 140,
+     "words": "The thought-seed shuddered, stretched, began to tear apart",
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ53",
+     "place": "the Veil",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 1421,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | figurative\no5 | place\no6 | place\no7 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no"
+  },
+  {
+   "key": "continental masses",
+   "variants": [
+    {
+     "surface": "continental masses",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w217occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w217",
+     "occs": [
+      "w217",
+      "w218"
+     ],
+     "line": 22,
+     "text": "continental masses",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w217occ2",
+     "occs": [
+      "w217occ2",
+      "w218occ2"
+     ],
+     "line": 104,
+     "text": "continental masses",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ],
+    [
+     104,
+     104
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "continental masses",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22,
+    104
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "Water coverage approximately seventy-two percent",
+     "occ": [
+      "w208",
+      "w209",
+      "w210",
+      "w211",
+      "p176occ2",
+      "w212",
+      "w213"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w208",
+     "in_pass2": false
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "Two major continental masses emerging at opposing poles",
+     "occ": [
+      "w215",
+      "w216",
+      "w217",
+      "w218",
+      "w219",
+      "w220",
+      "w221",
+      "w222"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w215",
+     "in_pass2": false
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "Volcanic activity decreasing",
+     "occ": [
+      "w223",
+      "w224",
+      "w225"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w223",
+     "in_pass2": false
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "Biological precursors detected in thermal vents and tidal pools",
+     "occ": [
+      "w226",
+      "w227",
+      "w228",
+      "w19occ4",
+      "w229",
+      "w230",
+      "w24occ5",
+      "w231",
+      "w232"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w226",
+     "in_pass2": false
+    },
+    {
+     "line": 104,
+     "kind": "surroundings",
+     "words": "One thousand Nephoretti",
+     "occ": [
+      "w621occ2",
+      "w143occ7",
+      "w688occ14"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w621occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 104,
+     "kind": "surroundings",
+     "words": "Enough to establish presence across both continental masses",
+     "occ": [
+      "w862",
+      "w71occ43",
+      "w504occ3",
+      "w863",
+      "w84occ5",
+      "w689occ3",
+      "w217occ2",
+      "w218occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w862",
+     "in_pass2": false
+    },
+    {
+     "line": 104,
+     "kind": "surroundings",
+     "words": "concentration in areas where the transformed Pelagor have gathered",
+     "occ": [
+      "w864",
+      "w19occ20",
+      "w865",
+      "w29occ8",
+      "w20occ116",
+      "w483occ8",
+      "w480occ14",
+      "w243occ7",
+      "w866"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w864",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 724,
+    "generated_tokens": 119,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\n22 | surroundings | Water coverage approximately seventy-two percent\n22 | surroundings | Two major continental masses emerging at opposing poles\n22 | surroundings | Volcanic activity decreasing\n22 | surroundings | Biological precursors detected in thermal vents and tidal pools\n104 | surroundings | One thousand Nephoretti\n104 | surroundings | Enough to establish presence across both continental masses\n104 | surroundings | concentration in areas where the transformed Pelagor have gathered"
+  },
+  {
+   "key": "akashic records",
+   "variants": [
+    {
+     "surface": "the Akashic Records",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w20occ15"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w259",
+     "occs": [
+      "w259",
+      "w260"
+     ],
+     "line": 24,
+     "text": "Akashic Records",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w259occ2",
+     "occs": [
+      "w259occ2",
+      "w260occ2"
+     ],
+     "line": 92,
+     "text": "Akashic Records",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     92,
+     92
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Akashic Records",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    26,
+    92
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 24,
+     "words": "great library",
+     "ref": "book_of_genesis/the_ethereal_vigil#w261",
+     "place": "the Akashic Records",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "drifting through the Ethereal Realm",
+     "ref": "book_of_genesis/the_ethereal_vigil#w263",
+     "place": "the Akashic Records",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "maintaining its orbit around the forming planet",
+     "ref": "book_of_genesis/the_ethereal_vigil#w264",
+     "place": "the Akashic Records",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "like a moon of pure knowledge",
+     "ref": "book_of_genesis/the_ethereal_vigil#w32occ3",
+     "place": "the Akashic Records",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "The library itself",
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ10",
+     "place": "the Akashic Records",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "settling back into the geosynchronous anchor-point",
+     "ref": "book_of_genesis/the_ethereal_vigil#w158occ2",
+     "place": "the Akashic Records",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "bridge between realms",
+     "ref": "book_of_genesis/the_ethereal_vigil#w283",
+     "place": "the Akashic Records",
+     "verdict": "yes"
+    },
+    {
+     "line": 92,
+     "words": "pulling them into the Akashic Records",
+     "ref": "book_of_genesis/the_ethereal_vigil#w811",
+     "place": "the Akashic Records",
+     "verdict": "yes"
+    },
+    {
+     "line": 92,
+     "words": "existed in this liminal space",
+     "ref": "book_of_genesis/the_ethereal_vigil#w18occ6",
+     "place": "the Akashic Records",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "the Ethereal Realm",
+     "occ": [
+      "w20occ16",
+      "w11occ5",
+      "w14occ3"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w20occ16",
+     "in_pass2": true
+    },
+    {
+     "line": 24,
+     "kind": "spatial",
+     "words": "around the forming planet",
+     "occ": [
+      "w267",
+      "w20occ17",
+      "w120occ3",
+      "w268"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w267",
+     "in_pass2": true
+    },
+    {
+     "line": 24,
+     "kind": "appearance",
+     "words": "like a moon of pure knowledge",
+     "occ": [
+      "w32occ3",
+      "w27occ5",
+      "w269",
+      "w38occ11",
+      "w39occ2",
+      "w270"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w32occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "function",
+     "words": "to serve as bridge between realms",
+     "occ": [
+      "w71occ5",
+      "w282",
+      "w52occ6",
+      "w283",
+      "w22occ4",
+      "w284"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w71occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "spatial",
+     "words": "geosynchronous anchor-point",
+     "occ": [
+      "w277",
+      "w278",
+      "p189occ2",
+      "w279"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w277",
+     "in_pass2": true
+    },
+    {
+     "line": 92,
+     "kind": "spatial",
+     "words": "into the Akashic Records",
+     "occ": [
+      "w65occ13",
+      "w20occ104",
+      "w259occ2",
+      "w260occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w65occ13",
+     "in_pass2": true
+    },
+    {
+     "line": 92,
+     "kind": "former_state",
+     "words": "liminal space",
+     "occ": [
+      "w815",
+      "w190occ3"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w815",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 24,
+     "kind": "appearance",
+     "words": "a great library drifting through the Ethereal Realm",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 969,
+    "generated_tokens": 147,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\nf8 | yes\nf9 | yes\n24 | appearance | a great library drifting through the Ethereal Realm\n24 | surroundings | the Ethereal Realm\n24 | spatial | around the forming planet\n24 | appearance | like a moon of pure knowledge\n26 | function | to serve as bridge between realms\n26 | spatial | geosynchronous anchor-point\n92 | spatial | into the Akashic Records\n92 | former_state | liminal space"
+  },
+  {
+   "key": "ethereal",
+   "variants": [
+    {
+     "surface": "the Ethereal",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w20occ20"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11",
+     "occs": [
+      "w11"
+     ],
+     "line": 2,
+     "text": "Ethereal",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ2",
+     "occs": [
+      "w11occ2"
+     ],
+     "line": 3,
+     "text": "Ethereal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ3",
+     "occs": [
+      "w11occ3"
+     ],
+     "line": 6,
+     "text": "Ethereal",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ4",
+     "occs": [
+      "w11occ4"
+     ],
+     "line": 8,
+     "text": "Ethereal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w191",
+     "occs": [
+      "w191"
+     ],
+     "line": 20,
+     "text": "ethereal",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ5",
+     "occs": [
+      "w11occ5"
+     ],
+     "line": 24,
+     "text": "Ethereal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ6",
+     "occs": [
+      "w11occ6"
+     ],
+     "line": 26,
+     "text": "Ethereal",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ7",
+     "occs": [
+      "w11occ7"
+     ],
+     "line": 28,
+     "text": "Ethereal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ8",
+     "occs": [
+      "w11occ8"
+     ],
+     "line": 34,
+     "text": "Ethereal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ9",
+     "occs": [
+      "w11occ9"
+     ],
+     "line": 70,
+     "text": "Ethereal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ10",
+     "occs": [
+      "w11occ10"
+     ],
+     "line": 82,
+     "text": "Ethereal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w191occ2",
+     "occs": [
+      "w191occ2"
+     ],
+     "line": 88,
+     "text": "ethereal",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w191occ3",
+     "occs": [
+      "w191occ3"
+     ],
+     "line": 88,
+     "text": "ethereal",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w191occ4",
+     "occs": [
+      "w191occ4"
+     ],
+     "line": 110,
+     "text": "ethereal",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ11",
+     "occs": [
+      "w11occ11"
+     ],
+     "line": 124,
+     "text": "Ethereal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w191occ5",
+     "occs": [
+      "w191occ5"
+     ],
+     "line": 130,
+     "text": "ethereal",
+     "pass1": "missing",
+     "usage": "adjective"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w11occ12",
+     "occs": [
+      "w11occ12"
+     ],
+     "line": 152,
+     "text": "Ethereal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w191occ6",
+     "occs": [
+      "w191occ6"
+     ],
+     "line": 162,
+     "text": "ethereal",
+     "pass1": "missing",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     1,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     110,
+     110
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     160,
+     162
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Ethereal",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    20,
+    24,
+    26,
+    28,
+    34,
+    70,
+    82,
+    88,
+    110,
+    124,
+    130,
+    152,
+    160,
+    162
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 24,
+     "words": "that great library",
+     "ref": "book_of_genesis/the_ethereal_vigil#w60occ4",
+     "place": "the Ethereal",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "drifting through the Ethereal Realm",
+     "ref": "book_of_genesis/the_ethereal_vigil#w263",
+     "place": "the Ethereal",
+     "verdict": "yes"
+    },
+    {
+     "line": 24,
+     "words": "orbit around the forming planet",
+     "ref": "book_of_genesis/the_ethereal_vigil#w266",
+     "place": "the Ethereal",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "like a moon of pure knowledge",
+     "ref": "book_of_genesis/the_ethereal_vigil#w32occ3",
+     "place": "the Ethereal",
+     "verdict": "no"
+    },
+    {
+     "line": 26,
+     "words": "remained within the Ethereal",
+     "ref": "book_of_genesis/the_ethereal_vigil#w286",
+     "place": "the Ethereal",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "a dimension where consciousness flowed like liquid geometry through crystalline networks of pure potential",
+     "occ": [
+      "w27",
+      "w28",
+      "w29",
+      "w30",
+      "w31",
+      "w32",
+      "w33",
+      "w34",
+      "w35",
+      "w36",
+      "w37",
+      "w38",
+      "w39",
+      "w40"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w27",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "the spaces between thought and form",
+     "occ": [
+      "w20",
+      "w21",
+      "w22",
+      "w23",
+      "w24",
+      "w25"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w20",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "guardian",
+     "words": "six Aeon Keepers",
+     "occ": [
+      "w44",
+      "w45",
+      "w46"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w44",
+     "in_pass2": false
+    },
+    {
+     "line": 8,
+     "kind": "inhabitant",
+     "words": "six Aeon Keepers",
+     "occ": [
+      "w44",
+      "w45",
+      "w46"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w44",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "drifting through the Ethereal Realm",
+     "occ": [
+      "w263",
+      "w35occ4",
+      "w20occ16",
+      "w11occ5",
+      "w14occ3"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w263",
+     "in_pass2": true
+    },
+    {
+     "line": 24,
+     "kind": "spatial",
+     "words": "orbit around the forming planet",
+     "occ": [
+      "w266",
+      "w267",
+      "w20occ17",
+      "w120occ3",
+      "w268"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w266",
+     "in_pass2": true
+    },
+    {
+     "line": 24,
+     "kind": "appearance",
+     "words": "like a moon of pure knowledge",
+     "occ": [
+      "w32occ3",
+      "w27occ5",
+      "w269",
+      "w38occ11",
+      "w39occ2",
+      "w270"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w32occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "within the Ethereal",
+     "occ": [
+      "w258occ2",
+      "w20occ20",
+      "w11occ6"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w258occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 28,
+     "kind": "function",
+     "words": "to preserve the vrill infrastructure while reality reformed itself",
+     "occ": [
+      "w71occ7",
+      "w311",
+      "w20occ26",
+      "w92occ3",
+      "w59occ2",
+      "w312",
+      "w62occ3",
+      "w313",
+      "w271occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w71occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 34,
+     "kind": "surroundings",
+     "words": "across the entire planetary system",
+     "occ": [
+      "w84occ3",
+      "w20occ34",
+      "w381",
+      "w103occ3",
+      "w382"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w84occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 82,
+     "kind": "surroundings",
+     "words": "only in the Ethereal",
+     "occ": [
+      "w507occ2",
+      "w19occ15",
+      "w20occ90",
+      "w11occ10"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w507occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "archives of sensation and experience that even ethereal existence could not erase",
+     "occ": [
+      "w303occ3",
+      "w38occ37",
+      "w339occ2",
+      "w24occ20",
+      "w769",
+      "w60occ20",
+      "w413occ2",
+      "w191occ2",
+      "w377occ3",
+      "w78occ8",
+      "w51occ10",
+      "w770"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w303occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 88,
+     "kind": "appearance",
+     "words": "thought made flesh, consciousness given form through the friction between ethereal and physical",
+     "occ": [
+      "w23occ5",
+      "w393occ3",
+      "w790",
+      "p26occ57",
+      "w30occ17",
+      "w791",
+      "w25occ4",
+      "w35occ15",
+      "w20occ99",
+      "w188occ2",
+      "w22occ10",
+      "w191occ3",
+      "w24occ21",
+      "w192occ7"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w23occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 110,
+     "kind": "surroundings",
+     "words": "between ethereal consciousness and physical reality",
+     "occ": [
+      "w22occ12",
+      "w191occ4",
+      "w30occ20",
+      "w24occ27",
+      "w192occ10",
+      "w62occ6"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w22occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 124,
+     "kind": "surroundings",
+     "words": "where the Ethereal Realm pressed most closely against physical reality",
+     "occ": [
+      "w29occ9",
+      "w20occ138",
+      "w11occ11",
+      "w14occ6",
+      "w952",
+      "w183occ3",
+      "w953",
+      "w197occ3",
+      "w192occ13",
+      "w62occ8"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ9",
+     "in_pass2": false
+    },
+    {
+     "line": 130,
+     "kind": "surroundings",
+     "words": "through the violent transformation of ethereal manifestation into physical form",
+     "occ": [
+      "w35occ24",
+      "w20occ147",
+      "w987",
+      "w335occ3",
+      "w38occ51",
+      "w191occ5",
+      "w751occ2",
+      "w65occ18",
+      "w192occ14",
+      "w25occ9"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w35occ24",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "the safety of the Ethereal Realm",
+     "occ": [
+      "w20occ169",
+      "w1065",
+      "w38occ58",
+      "w20occ170",
+      "w11occ12",
+      "w14occ7"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w20occ169",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 8,
+     "kind": "function",
+     "words": "to maintain the cosmic infrastructure that kept reality from collapsing into primordial chaos",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 20,
+     "kind": "surroundings",
+     "words": "the friction-space between ethereal and physical where higher and lower vibrations ground against each other like cosmic gears",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 34,
+     "kind": "function",
+     "words": "to maintain the circulation of magical energy between higher and lower dimensional frequencies",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 34,
+     "kind": "function",
+     "words": "to monitor the delicate balance that kept reality from fragmenting into chaos or crystallizing into stasis",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 70,
+     "kind": "function",
+     "words": "to maintain vrill flow while the planet we were created to serve reforms itself",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 152,
+     "kind": "function",
+     "words": "to plunge downward into the physical world waiting below",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 11.2,
+    "truncated": false,
+    "prompt_tokens": 2216,
+    "generated_tokens": 489,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\no2 | place\no3 | other\no4 | place\no5 | adjective\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | adjective\no13 | adjective\no14 | adjective\no15 | place\no16 | adjective\no17 | place\no18 | other\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | yes\n8 | appearance | a dimension where consciousness flowed like liquid geometry through crystalline networks of pure potential\n8 | surroundings | the spaces between thought and form\n8 | function | to maintain the cosmic infrastructure that kept reality from collapsing into primordial chaos\n8 | guardian | six Aeon Keepers\n8 | inhabitant | six Aeon Keepers\n20 | surroundings | the friction-space between ethereal and physical where higher and lower vibrations ground against each other like cosmic gears\n24 | surroundings | drifting through the Ethereal Realm\n24 | spatial | orbit around the forming planet\n24 | appearance | like a moon of pure knowledge\n26 | surroundings | within the Ethereal\n28 | function | to preserve the vrill infrastructure while reality reformed itself\n34 | function | to maintain the circulation of magical energy between higher and lower dimensional frequencies\n34 | surroundings | across the entire planetary system\n34 | function | to monitor the delicate balance that kept reality from fragmenting into chaos or crystallizing into stasis\n70 | function | to maintain vrill flow while the planet we were created to serve reforms itself\n82 | surroundings | only in the Ethereal\n88 | surroundings | archives of sensation and experience that even ethereal existence could not erase\n88 | appearance | thought made flesh, consciousness given form through the friction between ethereal and physical\n110 | surroundings | between ethereal consciousness and physical reality\n124 | surroundings | where the Ethereal Realm pressed most closely against physical reality\n130 | surroundings | through the violent transformation of ethereal manifestation into physical form\n152 | surroundings | the safety of the Ethereal Realm\n152 | function | to plunge downward into the physical world waiting below"
+  },
+  {
+   "key": "dimensional membrane",
+   "variants": [
+    {
+     "surface": "the dimensional membrane",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w20occ22"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w95occ2",
+     "occs": [
+      "w95occ2",
+      "w290"
+     ],
+     "line": 26,
+     "text": "dimensional membrane",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "library",
+   "variants": [
+    {
+     "surface": "the library",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w20occ135"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w262",
+     "occs": [
+      "w262"
+     ],
+     "line": 24,
+     "text": "library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w262occ2",
+     "occs": [
+      "w262occ2"
+     ],
+     "line": 26,
+     "text": "library",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w262occ3",
+     "occs": [
+      "w262occ3"
+     ],
+     "line": 28,
+     "text": "library",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w262occ4",
+     "occs": [
+      "w262occ4"
+     ],
+     "line": 40,
+     "text": "library",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w262occ5",
+     "occs": [
+      "w262occ5"
+     ],
+     "line": 56,
+     "text": "library",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w262occ6",
+     "occs": [
+      "w262occ6"
+     ],
+     "line": 124,
+     "text": "library",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w262occ7",
+     "occs": [
+      "w262occ7"
+     ],
+     "line": 148,
+     "text": "library",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w262occ8",
+     "occs": [
+      "w262occ8"
+     ],
+     "line": 154,
+     "text": "library",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     124,
+     124
+    ],
+    [
+     148,
+     148
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the library",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    26,
+    28,
+    40,
+    56,
+    124,
+    148,
+    154
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 124,
+     "words": "the library",
+     "ref": "book_of_genesis/the_ethereal_vigil#w20occ135",
+     "place": "the library",
+     "verdict": "yes"
+    },
+    {
+     "line": 124,
+     "words": "at one of the primary vrill convergence points",
+     "ref": "book_of_genesis/the_ethereal_vigil#w220occ5",
+     "place": "the library",
+     "verdict": "no"
+    },
+    {
+     "line": 124,
+     "words": "where the Ethereal Realm pressed most closely against physical reality",
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ9",
+     "place": "the library",
+     "verdict": "no"
+    },
+    {
+     "line": 124,
+     "words": "where the Veil grew thin enough for thought to pass through and become form",
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ10",
+     "place": "the library",
+     "verdict": "no"
+    },
+    {
+     "line": 154,
+     "words": "the library",
+     "ref": "book_of_genesis/the_ethereal_vigil#w20occ173",
+     "place": "the library",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "drifting through the Ethereal Realm",
+     "occ": [
+      "w263",
+      "w35occ4",
+      "w20occ16",
+      "w11occ5",
+      "w14occ3"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w263",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "maintaining its orbit around the forming planet",
+     "occ": [
+      "w264",
+      "w265",
+      "w266",
+      "w267",
+      "w20occ17",
+      "w120occ3",
+      "w268"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w264",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "surroundings",
+     "words": "settling back into the geosynchronous anchor-point",
+     "occ": [
+      "w158occ2",
+      "w276",
+      "w65occ4",
+      "w20occ18",
+      "w277",
+      "w278",
+      "p189occ2",
+      "w279"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w158occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 26,
+     "kind": "function",
+     "words": "serve as bridge between realms",
+     "occ": [
+      "w282",
+      "w52occ6",
+      "w283",
+      "w22occ4",
+      "w284"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w282",
+     "in_pass2": false
+    },
+    {
+     "line": 28,
+     "kind": "surroundings",
+     "words": "temporal archives",
+     "occ": [
+      "w133occ2",
+      "w303"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w133occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "observation lattice",
+     "occ": [
+      "w137occ4",
+      "w406"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w137occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "crystalline viewing windows",
+     "occ": [
+      "w36occ2",
+      "w408",
+      "w409"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w36occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 56,
+     "kind": "surroundings",
+     "words": "archives",
+     "occ": [
+      "w303occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w303occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 124,
+     "kind": "surroundings",
+     "words": "primary vrill convergence points",
+     "occ": [
+      "w948",
+      "w92occ11",
+      "w949",
+      "w950"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w948",
+     "in_pass2": true
+    },
+    {
+     "line": 124,
+     "kind": "surroundings",
+     "words": "where the Ethereal Realm pressed most closely against physical reality",
+     "occ": [
+      "w29occ9",
+      "w20occ138",
+      "w11occ11",
+      "w14occ6",
+      "w952",
+      "w183occ3",
+      "w953",
+      "w197occ3",
+      "w192occ13",
+      "w62occ8"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 124,
+     "kind": "surroundings",
+     "words": "where the Veil grew thin enough for thought to pass through and become form",
+     "occ": [
+      "w29occ10",
+      "w20occ139",
+      "w187occ3",
+      "w954",
+      "w955",
+      "w370occ2",
+      "w324occ11",
+      "w23occ6",
+      "w71occ52",
+      "w956",
+      "w35occ21",
+      "w24occ31",
+      "w363occ3",
+      "w25occ8"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 148,
+     "kind": "surroundings",
+     "words": "Throughout the library",
+     "occ": [
+      "w1049",
+      "w20occ163",
+      "w262occ7"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w1049",
+     "in_pass2": false
+    },
+    {
+     "line": 154,
+     "kind": "surroundings",
+     "words": "resonated through the library",
+     "occ": [
+      "w1070",
+      "w35occ28",
+      "w20occ173",
+      "w262occ8"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w1070",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.3,
+    "truncated": false,
+    "prompt_tokens": 1414,
+    "generated_tokens": 223,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\n24 | surroundings | drifting through the Ethereal Realm\n24 | surroundings | maintaining its orbit around the forming planet\n26 | surroundings | settling back into the geosynchronous anchor-point\n26 | function | serve as bridge between realms\n28 | surroundings | temporal archives\n40 | surroundings | observation lattice\n40 | surroundings | crystalline viewing windows\n56 | surroundings | archives\n124 | surroundings | primary vrill convergence points\n124 | surroundings | where the Ethereal Realm pressed most closely against physical reality\n124 | surroundings | where the Veil grew thin enough for thought to pass through and become form\n148 | surroundings | Throughout the library\n154 | surroundings | resonated through the library"
+  },
+  {
+   "key": "tiamat",
+   "variants": [
+    {
+     "surface": "Tiamat",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w308occ5"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308",
+     "occs": [
+      "w308"
+     ],
+     "line": 28,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ2",
+     "occs": [
+      "w308occ2"
+     ],
+     "line": 42,
+     "text": "Tiamat",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ3",
+     "occs": [
+      "w308occ3"
+     ],
+     "line": 50,
+     "text": "Tiamat",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ4",
+     "occs": [
+      "w308occ4"
+     ],
+     "line": 56,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ5",
+     "occs": [
+      "w308occ5"
+     ],
+     "line": 76,
+     "text": "Tiamat",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ6",
+     "occs": [
+      "w308occ6"
+     ],
+     "line": 80,
+     "text": "Tiamat",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ7",
+     "occs": [
+      "w308occ7"
+     ],
+     "line": 84,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ8",
+     "occs": [
+      "w308occ8"
+     ],
+     "line": 88,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ9",
+     "occs": [
+      "w308occ9"
+     ],
+     "line": 90,
+     "text": "Tiamat",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ10",
+     "occs": [
+      "w308occ10"
+     ],
+     "line": 110,
+     "text": "Tiamat",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ11",
+     "occs": [
+      "w308occ11"
+     ],
+     "line": 114,
+     "text": "Tiamat",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     80,
+     80
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     88,
+     88
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     110,
+     110
+    ],
+    [
+     114,
+     114
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Tiamat",
+     "status": "described",
+     "facts": 13
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    42,
+    50,
+    56,
+    76,
+    80,
+    84,
+    88,
+    90,
+    110,
+    114
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 80,
+     "words": "mountain cities",
+     "ref": "book_of_genesis/the_ethereal_vigil#w717",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 80,
+     "words": "living extensions of our consciousness",
+     "ref": "book_of_genesis/the_ethereal_vigil#w470occ3",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 80,
+     "words": "mountain",
+     "ref": "book_of_genesis/the_ethereal_vigil#w717",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "mountain cities built into cliff faces",
+     "ref": "book_of_genesis/the_ethereal_vigil#w717occ2",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "dwarven-style stonework",
+     "ref": "book_of_genesis/the_ethereal_vigil#w774",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "elven grace in structures",
+     "ref": "book_of_genesis/the_ethereal_vigil#w777",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "cliff faces",
+     "ref": "book_of_genesis/the_ethereal_vigil#w624occ2",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "coastlines",
+     "ref": "book_of_genesis/the_ethereal_vigil#w784",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "Pelagor colonies",
+     "ref": "book_of_genesis/the_ethereal_vigil#w480occ11",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "land-venturing octopi",
+     "ref": "book_of_genesis/the_ethereal_vigil#w460occ3",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "sky turned red",
+     "ref": "book_of_genesis/the_ethereal_vigil#w445occ2",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "Marduk's bulk had eclipsed their sun",
+     "ref": "book_of_genesis/the_ethereal_vigil#w305occ2",
+     "place": "Tiamat",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "casting Tiamat into shadow",
+     "ref": "book_of_genesis/the_ethereal_vigil#w798",
+     "place": "Tiamat",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "former_state",
+     "words": "shattered Tiamat",
+     "occ": [
+      "w307",
+      "w308"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w307",
+     "in_pass2": false
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "a blue that reminded them painfully of Tiamat's oceans",
+     "occ": [
+      "w27occ7",
+      "w449",
+      "w60occ11",
+      "w450",
+      "w147occ3",
+      "w451",
+      "w38occ19",
+      "w308occ2",
+      "p117occ5",
+      "w423occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w27occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "inhabitant",
+     "words": "The octopi that had once inhabited Tiamat's oceans",
+     "occ": [
+      "w10occ18",
+      "w498",
+      "w60occ14",
+      "w98occ11",
+      "w351occ3",
+      "w499",
+      "w308occ3",
+      "p117occ6",
+      "w423occ3"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ18",
+     "in_pass2": false
+    },
+    {
+     "line": 56,
+     "kind": "former_state",
+     "words": "When Tiamat shattered",
+     "occ": [
+      "w543",
+      "w308occ4",
+      "w307occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w543",
+     "in_pass2": false
+    },
+    {
+     "line": 90,
+     "kind": "surroundings",
+     "words": "casting Tiamat into shadow",
+     "occ": [
+      "w798",
+      "w308occ9",
+      "w65occ12",
+      "w799"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w798",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 76,
+     "kind": "place",
+     "words": "on Tiamat before the shattering",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 80,
+     "kind": "place",
+     "words": "On Tiamat",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 84,
+     "kind": "figurative",
+     "words": "Earth is not Tiamat",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "She remembered Tiamat. The mountain cities built into cliff faces... The Pelagor colonies scattered along coastlines...",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 100,
+     "kind": "place",
+     "words": "On Tiamat",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 114,
+     "kind": "figurative",
+     "words": "survivors of Tiamat",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.3,
+    "truncated": false,
+    "prompt_tokens": 2033,
+    "generated_tokens": 293,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | place\no5 | place\no6 | place\no7 | figurative\no8 | place\no9 | place\no10 | place\no11 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\n28 | former_state | shattered Tiamat\n42 | surroundings | a blue that reminded them painfully of Tiamat's oceans\n50 | inhabitant | The octopi that had once inhabited Tiamat's oceans\n56 | former_state | When Tiamat shattered\n76 | place | on Tiamat before the shattering\n80 | place | On Tiamat\n84 | figurative | Earth is not Tiamat\n88 | surroundings | She remembered Tiamat. The mountain cities built into cliff faces... The Pelagor colonies scattered along coastlines...\n90 | surroundings | casting Tiamat into shadow\n100 | place | On Tiamat\n114 | figurative | survivors of Tiamat"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w340"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 30,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 42,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 46,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 58,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 60,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w340occ6",
+     "occs": [
+      "w340occ6"
+     ],
+     "line": 62,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w340occ7",
+     "occs": [
+      "w340occ7"
+     ],
+     "line": 98,
+     "text": "stone",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     30,
+     30
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     98,
+     98
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "planet",
+   "variants": [
+    {
+     "surface": "The planet",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w10occ15"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w268",
+     "occs": [
+      "w268"
+     ],
+     "line": 24,
+     "text": "planet",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w268occ2",
+     "occs": [
+      "w268occ2"
+     ],
+     "line": 42,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w268occ3",
+     "occs": [
+      "w268occ3"
+     ],
+     "line": 70,
+     "text": "planet",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w268occ4",
+     "occs": [
+      "w268occ4"
+     ],
+     "line": 84,
+     "text": "planet",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     84,
+     84
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The planet",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    42,
+    70,
+    84
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "The planet below was healing",
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ15",
+     "place": "The planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "Continents had formed at the poles, massive landmasses that rose from the primordial oceans like the backs of slumbering titans",
+     "ref": "book_of_genesis/the_ethereal_vigil#w418",
+     "place": "The planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "Volcanic chains still smoked along tectonic boundaries",
+     "ref": "book_of_genesis/the_ethereal_vigil#w223occ2",
+     "place": "The planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "vegetation had begun to colonize the mineral-rich slopes",
+     "ref": "book_of_genesis/the_ethereal_vigil#w433",
+     "place": "The planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "Forests spread across valleys",
+     "ref": "book_of_genesis/the_ethereal_vigil#w439",
+     "place": "The planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "rivers carved pathways through virgin stone",
+     "ref": "book_of_genesis/the_ethereal_vigil#w442",
+     "place": "The planet",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "The sky, once choked with debris and ash, had cleared to a blue that reminded them painfully of Tiamat's oceans",
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ16",
+     "place": "The planet",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "the Ethereal Realm",
+     "occ": [
+      "w20occ16",
+      "w11occ5",
+      "w14occ3"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w20occ16",
+     "in_pass2": false
+    },
+    {
+     "line": 42,
+     "kind": "appearance",
+     "words": "healing",
+     "occ": [
+      "w417"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w417",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "Continents had formed at the poles, massive landmasses that rose from the primordial oceans like the backs of slumbering titans",
+     "occ": [
+      "w418",
+      "w98occ8",
+      "w419",
+      "w220occ2",
+      "w20occ40",
+      "w222occ2",
+      "p26occ24",
+      "w420",
+      "w421",
+      "w60occ10",
+      "w422",
+      "w63occ3",
+      "w20occ41",
+      "w66occ2",
+      "w423",
+      "w32occ4",
+      "w20occ42",
+      "w424",
+      "w38occ18",
+      "w425",
+      "w426"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w418",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "Volcanic chains still smoked along tectonic boundaries",
+     "occ": [
+      "w223occ2",
+      "w427",
+      "w428",
+      "w429",
+      "w430",
+      "w431",
+      "w432"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w223occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "vegetation had begun to colonize the mineral-rich slopes",
+     "occ": [
+      "w433",
+      "w98occ9",
+      "w434",
+      "w71occ10",
+      "w435",
+      "w20occ43",
+      "w436",
+      "p189occ3",
+      "w437",
+      "w438"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w433",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "Forests spread across valleys",
+     "occ": [
+      "w439",
+      "w440",
+      "w84occ4",
+      "w441"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w439",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "rivers carved pathways through virgin stone",
+     "occ": [
+      "w442",
+      "w443",
+      "w122occ2",
+      "w35occ8",
+      "w444",
+      "w340occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w442",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "The sky, once choked with debris and ash, had cleared to a blue that reminded them painfully of Tiamat's oceans",
+     "occ": [
+      "w10occ16",
+      "w445",
+      "p26occ26",
+      "w351occ2",
+      "w446",
+      "w88occ6",
+      "w124occ2",
+      "w24occ9",
+      "w447",
+      "p26occ27",
+      "w98occ10",
+      "w448",
+      "w71occ11",
+      "w27occ7",
+      "w449",
+      "w60occ11",
+      "w450",
+      "w147occ3",
+      "w451",
+      "w38occ19",
+      "w308occ2",
+      "p117occ5",
+      "w423occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ16",
+     "in_pass2": true
+    },
+    {
+     "line": 70,
+     "kind": "surroundings",
+     "words": "the Ethereal Realm",
+     "occ": [
+      "w20occ74",
+      "w11occ9",
+      "w14occ5"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w20occ74",
+     "in_pass2": false
+    },
+    {
+     "line": 70,
+     "kind": "function",
+     "words": "maintaining vrill flow",
+     "occ": [
+      "w264occ4",
+      "w92occ5",
+      "w287occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w264occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 70,
+     "kind": "function",
+     "words": "reforms itself",
+     "occ": [
+      "w662",
+      "w271occ4"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w662",
+     "in_pass2": false
+    },
+    {
+     "line": 84,
+     "kind": "function",
+     "words": "formation",
+     "occ": [
+      "w152occ4"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w152occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 84,
+     "kind": "surroundings",
+     "words": "unique characteristics",
+     "occ": [
+      "w738",
+      "w739"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w738",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.7,
+    "truncated": false,
+    "prompt_tokens": 1101,
+    "generated_tokens": 237,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | place\no4 | figurative\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | yes\n24 | surroundings | the Ethereal Realm\n42 | appearance | healing\n42 | surroundings | Continents had formed at the poles, massive landmasses that rose from the primordial oceans like the backs of slumbering titans\n42 | surroundings | Volcanic chains still smoked along tectonic boundaries\n42 | surroundings | vegetation had begun to colonize the mineral-rich slopes\n42 | surroundings | Forests spread across valleys\n42 | surroundings | rivers carved pathways through virgin stone\n42 | surroundings | The sky, once choked with debris and ash, had cleared to a blue that reminded them painfully of Tiamat's oceans\n70 | surroundings | the Ethereal Realm\n70 | function | maintaining vrill flow\n70 | function | reforms itself\n84 | function | formation\n84 | surroundings | unique characteristics"
+  },
+  {
+   "key": "continents",
+   "variants": [
+    {
+     "surface": "Continents",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w418"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w418",
+     "occs": [
+      "w418"
+     ],
+     "line": 42,
+     "text": "Continents",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w568",
+     "occs": [
+      "w568"
+     ],
+     "line": 58,
+     "text": "continents",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     58,
+     58
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Continents",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42,
+    58
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "massive landmasses",
+     "ref": "book_of_genesis/the_ethereal_vigil#w420",
+     "place": "Continents",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "primordial oceans",
+     "ref": "book_of_genesis/the_ethereal_vigil#w66occ2",
+     "place": "Continents",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "mineral-rich slopes",
+     "ref": "book_of_genesis/the_ethereal_vigil#w436",
+     "place": "Continents",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "vegetation",
+     "ref": "book_of_genesis/the_ethereal_vigil#w433",
+     "place": "Continents",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "Forests",
+     "ref": "book_of_genesis/the_ethereal_vigil#w439",
+     "place": "Continents",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "at the poles",
+     "ref": "book_of_genesis/the_ethereal_vigil#w220occ2",
+     "place": "Continents",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "across valleys",
+     "ref": "book_of_genesis/the_ethereal_vigil#w84occ4",
+     "place": "Continents",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "rivers",
+     "ref": "book_of_genesis/the_ethereal_vigil#w442",
+     "place": "Continents",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "blue",
+     "ref": "book_of_genesis/the_ethereal_vigil#w449",
+     "place": "Continents",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "appearance",
+     "words": "massive landmasses that rose from the primordial oceans",
+     "occ": [
+      "w420",
+      "w421",
+      "w60occ10",
+      "w422",
+      "w63occ3",
+      "w20occ41",
+      "w66occ2",
+      "w423"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w420",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "primordial oceans",
+     "occ": [
+      "w66occ2",
+      "w423"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w66occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "mineral-rich slopes",
+     "occ": [
+      "w436",
+      "p189occ3",
+      "w437",
+      "w438"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w436",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "valleys",
+     "occ": [
+      "w441"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w441",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "rivers",
+     "occ": [
+      "w442"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w442",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "blue",
+     "occ": [
+      "w449"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w449",
+     "in_pass2": true
+    },
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "shifting continents",
+     "occ": [
+      "w173occ2",
+      "w568"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w173occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 929,
+    "generated_tokens": 118,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n42 | appearance | massive landmasses that rose from the primordial oceans\n42 | surroundings | primordial oceans\n42 | surroundings | mineral-rich slopes\n42 | surroundings | valleys\n42 | surroundings | rivers\n42 | surroundings | blue\n58 | surroundings | shifting continents"
+  },
+  {
+   "key": "primordial oceans",
+   "variants": [
+    {
+     "surface": "primordial oceans",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w66occ2"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w66occ2",
+     "occs": [
+      "w66occ2",
+      "w423"
+     ],
+     "line": 42,
+     "text": "primordial oceans",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "volcanic chains",
+   "variants": [
+    {
+     "surface": "Volcanic chains",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w223occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w223occ2",
+     "occs": [
+      "w223occ2",
+      "w427"
+     ],
+     "line": 42,
+     "text": "Volcanic chains",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Volcanic chains",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "The planet below was healing",
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ15",
+     "place": "Volcanic chains",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "Continents had formed at the poles, massive landmasses",
+     "ref": "book_of_genesis/the_ethereal_vigil#w418",
+     "place": "Volcanic chains",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "rose from the primordial oceans like the backs of slumbering titans",
+     "ref": "book_of_genesis/the_ethereal_vigil#w422",
+     "place": "Volcanic chains",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "Volcanic chains still smoked along tectonic boundaries",
+     "ref": "book_of_genesis/the_ethereal_vigil#w223occ2",
+     "place": "Volcanic chains",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "vegetation had begun to colonize the mineral-rich slopes",
+     "ref": "book_of_genesis/the_ethereal_vigil#w433",
+     "place": "Volcanic chains",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "Forests spread across valleys",
+     "ref": "book_of_genesis/the_ethereal_vigil#w439",
+     "place": "Volcanic chains",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "where rivers carved pathways through virgin stone",
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ3",
+     "place": "Volcanic chains",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "The sky, once choked with debris and ash, had cleared to a blue",
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ16",
+     "place": "Volcanic chains",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "primordial oceans",
+     "occ": [
+      "w66occ2",
+      "w423"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w66occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "tectonic boundaries",
+     "occ": [
+      "w431",
+      "w432"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w431",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "mineral-rich slopes",
+     "occ": [
+      "w436",
+      "p189occ3",
+      "w437",
+      "w438"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w436",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "valleys",
+     "occ": [
+      "w441"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w441",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "virgin stone",
+     "occ": [
+      "w444",
+      "w340occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w444",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "debris and ash",
+     "occ": [
+      "w124occ2",
+      "w24occ9",
+      "w447"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w124occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 831,
+    "generated_tokens": 96,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n42 | surroundings | primordial oceans\n42 | surroundings | tectonic boundaries\n42 | surroundings | mineral-rich slopes\n42 | surroundings | valleys\n42 | surroundings | virgin stone\n42 | surroundings | debris and ash"
+  },
+  {
+   "key": "mineral-rich slopes",
+   "variants": [
+    {
+     "surface": "mineral-rich slopes",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w436"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w436",
+     "occs": [
+      "w436",
+      "p189occ3",
+      "w437",
+      "w438"
+     ],
+     "line": 42,
+     "text": "mineral-rich slopes",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mineral-rich slopes",
+     "status": "described",
+     "facts": 10
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "healing",
+     "ref": "book_of_genesis/the_ethereal_vigil#w417",
+     "place": "mineral-rich slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "massive landmasses",
+     "ref": "book_of_genesis/the_ethereal_vigil#w420",
+     "place": "mineral-rich slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "primordial oceans",
+     "ref": "book_of_genesis/the_ethereal_vigil#w66occ2",
+     "place": "mineral-rich slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "vegetation",
+     "ref": "book_of_genesis/the_ethereal_vigil#w433",
+     "place": "mineral-rich slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "Forests",
+     "ref": "book_of_genesis/the_ethereal_vigil#w439",
+     "place": "mineral-rich slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "across valleys",
+     "ref": "book_of_genesis/the_ethereal_vigil#w84occ4",
+     "place": "mineral-rich slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "where rivers carved pathways",
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ3",
+     "place": "mineral-rich slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "virgin stone",
+     "ref": "book_of_genesis/the_ethereal_vigil#w444",
+     "place": "mineral-rich slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "sky",
+     "ref": "book_of_genesis/the_ethereal_vigil#w445",
+     "place": "mineral-rich slopes",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "blue",
+     "ref": "book_of_genesis/the_ethereal_vigil#w449",
+     "place": "mineral-rich slopes",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "healing",
+     "occ": [
+      "w417"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w417",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 785,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\n42 | surroundings | healing"
+  },
+  {
+   "key": "forests",
+   "variants": [
+    {
+     "surface": "Forests",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w439"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w439",
+     "occs": [
+      "w439"
+     ],
+     "line": 42,
+     "text": "Forests",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "valleys",
+   "variants": [
+    {
+     "surface": "valleys",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w441"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w441",
+     "occs": [
+      "w441"
+     ],
+     "line": 42,
+     "text": "valleys",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "valleys",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "The planet below was healing",
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ15",
+     "place": "valleys",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "Continents had formed at the poles, massive landmasses that rose from the primordial oceans like the backs of slumbering titans",
+     "ref": "book_of_genesis/the_ethereal_vigil#w418",
+     "place": "valleys",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "Volcanic chains still smoked along tectonic boundaries",
+     "ref": "book_of_genesis/the_ethereal_vigil#w223occ2",
+     "place": "valleys",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "vegetation had begun to colonize the mineral-rich slopes",
+     "ref": "book_of_genesis/the_ethereal_vigil#w433",
+     "place": "valleys",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "Forests spread across valleys",
+     "ref": "book_of_genesis/the_ethereal_vigil#w439",
+     "place": "valleys",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "rivers carved pathways through virgin stone",
+     "ref": "book_of_genesis/the_ethereal_vigil#w442",
+     "place": "valleys",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "The sky, once choked with debris and ash, had cleared to a blue that reminded them painfully of Tiamat's oceans",
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ16",
+     "place": "valleys",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "across valleys where rivers carved pathways through virgin stone",
+     "ref": "book_of_genesis/the_ethereal_vigil#w84occ4",
+     "place": "valleys",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "mineral-rich slopes",
+     "occ": [
+      "w436",
+      "p189occ3",
+      "w437",
+      "w438"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w436",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "primordial oceans",
+     "occ": [
+      "w66occ2",
+      "w423"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w66occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "tectonic boundaries",
+     "occ": [
+      "w431",
+      "w432"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w431",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "virgin stone",
+     "occ": [
+      "w444",
+      "w340occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w444",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "blue",
+     "occ": [
+      "w449"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w449",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "debris and ash",
+     "occ": [
+      "w124occ2",
+      "w24occ9",
+      "w447"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w124occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 843,
+    "generated_tokens": 96,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\nf6 | yes\nf7 | no\nf8 | yes\n42 | surroundings | mineral-rich slopes\n42 | surroundings | primordial oceans\n42 | surroundings | tectonic boundaries\n42 | surroundings | virgin stone\n42 | surroundings | blue\n42 | surroundings | debris and ash"
+  },
+  {
+   "key": "rivers",
+   "variants": [
+    {
+     "surface": "rivers",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w442"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w442",
+     "occs": [
+      "w442"
+     ],
+     "line": 42,
+     "text": "rivers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "rivers",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "primordial oceans",
+     "ref": "book_of_genesis/the_ethereal_vigil#w66occ2",
+     "place": "rivers",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "mineral-rich slopes",
+     "ref": "book_of_genesis/the_ethereal_vigil#w436",
+     "place": "rivers",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "valleys",
+     "ref": "book_of_genesis/the_ethereal_vigil#w441",
+     "place": "rivers",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "rivers carved pathways through virgin stone",
+     "ref": "book_of_genesis/the_ethereal_vigil#w442",
+     "place": "rivers",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "Tiamat's oceans",
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ2",
+     "place": "rivers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "primordial oceans",
+     "occ": [
+      "w66occ2",
+      "w423"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w66occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "mineral-rich slopes",
+     "occ": [
+      "w436",
+      "p189occ3",
+      "w437",
+      "w438"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w436",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "valleys",
+     "occ": [
+      "w441"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w441",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "function",
+     "words": "rivers carved pathways through virgin stone",
+     "occ": [
+      "w442",
+      "w443",
+      "w122occ2",
+      "w35occ8",
+      "w444",
+      "w340occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w442",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "Tiamat's oceans",
+     "occ": [
+      "w308occ2",
+      "p117occ5",
+      "w423occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 737,
+    "generated_tokens": 77,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\nf5 | no\n42 | surroundings | primordial oceans\n42 | surroundings | mineral-rich slopes\n42 | surroundings | valleys\n42 | function | rivers carved pathways through virgin stone\n42 | surroundings | Tiamat's oceans"
+  },
+  {
+   "key": "virgin stone",
+   "variants": [
+    {
+     "surface": "virgin stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w444"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w444",
+     "occs": [
+      "w444",
+      "w340occ2"
+     ],
+     "line": 42,
+     "text": "virgin stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "sky",
+   "variants": [
+    {
+     "surface": "The sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w10occ16"
+    },
+    {
+     "surface": "the sky",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w20occ101"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w445",
+     "occs": [
+      "w445"
+     ],
+     "line": 42,
+     "text": "sky",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w445occ2",
+     "occs": [
+      "w445occ2"
+     ],
+     "line": 90,
+     "text": "sky",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     90,
+     90
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The sky",
+     "status": "described",
+     "facts": 2
+    },
+    {
+     "surface": "the sky",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42,
+    90
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 42,
+     "words": "The sky, once choked with debris and ash, had cleared to a blue that reminded them painfully of Tiamat's oceans.",
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ16",
+     "place": "The sky",
+     "verdict": "yes"
+    },
+    {
+     "line": 90,
+     "words": "the sky turned red",
+     "ref": "book_of_genesis/the_ethereal_vigil#w20occ101",
+     "place": "the sky",
+     "verdict": "yes"
+    },
+    {
+     "line": 90,
+     "words": "eclipsed their sun",
+     "ref": "book_of_genesis/the_ethereal_vigil#w796",
+     "place": "the sky",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "casting Tiamat into shadow",
+     "ref": "book_of_genesis/the_ethereal_vigil#w798",
+     "place": "the sky",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 42,
+     "kind": "former_state",
+     "words": "once choked with debris and ash",
+     "occ": [
+      "w351occ2",
+      "w446",
+      "w88occ6",
+      "w124occ2",
+      "w24occ9",
+      "w447"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w351occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "former_state",
+     "words": "had cleared to a blue",
+     "occ": [
+      "w98occ10",
+      "w448",
+      "w71occ11",
+      "w27occ7",
+      "w449"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w98occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 42,
+     "kind": "appearance",
+     "words": "a blue that reminded them painfully of Tiamat's oceans",
+     "occ": [
+      "w27occ7",
+      "w449",
+      "w60occ11",
+      "w450",
+      "w147occ3",
+      "w451",
+      "w38occ19",
+      "w308occ2",
+      "p117occ5",
+      "w423occ2"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w27occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 90,
+     "kind": "former_state",
+     "words": "turned red",
+     "occ": [
+      "w793",
+      "w794"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w793",
+     "in_pass2": true
+    },
+    {
+     "line": 90,
+     "kind": "surroundings",
+     "words": "eclipsed their sun",
+     "occ": [
+      "w796",
+      "w48occ18",
+      "w797"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w796",
+     "in_pass2": true
+    },
+    {
+     "line": 90,
+     "kind": "surroundings",
+     "words": "casting Tiamat into shadow",
+     "occ": [
+      "w798",
+      "w308occ9",
+      "w65occ12",
+      "w799"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w798",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 852,
+    "generated_tokens": 104,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\n42 | former_state | once choked with debris and ash\n42 | former_state | had cleared to a blue\n42 | appearance | a blue that reminded them painfully of Tiamat's oceans\n90 | former_state | turned red\n90 | surroundings | eclipsed their sun\n90 | surroundings | casting Tiamat into shadow"
+  },
+  {
+   "key": "tiamat's oceans",
+   "variants": [
+    {
+     "surface": "Tiamat's oceans",
+     "types": [
+      "material",
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w308occ2"
+    }
+   ],
+   "types": [
+    "material",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ2",
+     "occs": [
+      "w308occ2",
+      "p117occ5",
+      "w423occ2"
+     ],
+     "line": 42,
+     "text": "Tiamat's oceans",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w308occ3",
+     "occs": [
+      "w308occ3",
+      "p117occ6",
+      "w423occ3"
+     ],
+     "line": 50,
+     "text": "Tiamat's oceans",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [],
+   "read": true,
+   "shown_lines": [
+    42,
+    50
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 809,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\nf1 | no"
+  },
+  {
+   "key": "coastal regions",
+   "variants": [
+    {
+     "surface": "coastal regions",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w458"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w458",
+     "occs": [
+      "w458",
+      "w459"
+     ],
+     "line": 46,
+     "text": "coastal regions",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "coastal regions",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 46,
+     "words": "where land met sea",
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ4",
+     "place": "coastal regions",
+     "verdict": "yes"
+    },
+    {
+     "line": 46,
+     "words": "Massive forms",
+     "ref": "book_of_genesis/the_ethereal_vigil#w455",
+     "place": "coastal regions",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "twenty, thirty, forty feet tall",
+     "ref": "book_of_genesis/the_ethereal_vigil#w465",
+     "place": "coastal regions",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "living stone and crystallized minerals",
+     "ref": "book_of_genesis/the_ethereal_vigil#w470",
+     "place": "coastal regions",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 46,
+     "kind": "surroundings",
+     "words": "where land met sea",
+     "occ": [
+      "w29occ4",
+      "w460",
+      "w461",
+      "w462"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ4",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 687,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n46 | surroundings | where land met sea"
+  },
+  {
+   "key": "land",
+   "variants": [
+    {
+     "surface": "land",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w460"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w460",
+     "occs": [
+      "w460"
+     ],
+     "line": 46,
+     "text": "land",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w460occ2",
+     "occs": [
+      "w460occ2"
+     ],
+     "line": 50,
+     "text": "land",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w460occ3",
+     "occs": [
+      "w460occ3"
+     ],
+     "line": 88,
+     "text": "land",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "land",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    46,
+    50,
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 46,
+     "words": "coastal regions",
+     "ref": "book_of_genesis/the_ethereal_vigil#w458",
+     "place": "land",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "sea",
+     "ref": "book_of_genesis/the_ethereal_vigil#w462",
+     "place": "land",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "Massive forms",
+     "ref": "book_of_genesis/the_ethereal_vigil#w455",
+     "place": "land",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "living stone and crystallized minerals",
+     "ref": "book_of_genesis/the_ethereal_vigil#w470",
+     "place": "land",
+     "verdict": "no"
+    },
+    {
+     "line": 46,
+     "words": "twenty, thirty, forty feet tall",
+     "ref": "book_of_genesis/the_ethereal_vigil#w465",
+     "place": "land",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 985,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no"
+  },
+  {
+   "key": "sea",
+   "variants": [
+    {
+     "surface": "sea",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w462"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w462",
+     "occs": [
+      "w462"
+     ],
+     "line": 46,
+     "text": "sea",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "living stone",
+   "variants": [
+    {
+     "surface": "living stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w470"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w470",
+     "occs": [
+      "w470",
+      "w340occ3"
+     ],
+     "line": 46,
+     "text": "living stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystallized minerals",
+   "variants": [
+    {
+     "surface": "crystallized minerals",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w471"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w471",
+     "occs": [
+      "w471",
+      "w472"
+     ],
+     "line": 46,
+     "text": "crystallized minerals",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     46,
+     46
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "underground caverns",
+   "variants": [
+    {
+     "surface": "Underground caverns",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w531"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w531",
+     "occs": [
+      "w531",
+      "w532"
+     ],
+     "line": 54,
+     "text": "Underground caverns",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Underground caverns",
+     "status": "unresolved",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 652,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Underground caverns"
+  },
+  {
+   "key": "volcanic vents",
+   "variants": [
+    {
+     "surface": "Volcanic vents",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w223occ3"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w223occ3",
+     "occs": [
+      "w223occ3",
+      "w230occ2"
+     ],
+     "line": 54,
+     "text": "Volcanic vents",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     54,
+     54
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Volcanic vents",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    54
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 655,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | Volcanic vents providing heat and minerals"
+  },
+  {
+   "key": "deepest trenches",
+   "variants": [
+    {
+     "surface": "deepest trenches",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w301occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w301occ2",
+     "occs": [
+      "w301occ2",
+      "w547"
+     ],
+     "line": 56,
+     "text": "deepest trenches",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     56
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "deepest trenches",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    56
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 658,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | deepest trenches, the thermal caves where tectonic activity still generated habitable pockets"
+  },
+  {
+   "key": "thermal caves",
+   "variants": [
+    {
+     "surface": "thermal caves",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w229occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w229occ2",
+     "occs": [
+      "w229occ2",
+      "w548"
+     ],
+     "line": 56,
+     "text": "thermal caves",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     56
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "thermal caves",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    56,
+    58
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 56,
+     "words": "deepest trenches",
+     "ref": "book_of_genesis/the_ethereal_vigil#w301occ2",
+     "place": "thermal caves",
+     "verdict": "no"
+    },
+    {
+     "line": 56,
+     "words": "thermal caves",
+     "ref": "book_of_genesis/the_ethereal_vigil#w229occ2",
+     "place": "thermal caves",
+     "verdict": "yes"
+    },
+    {
+     "line": 56,
+     "words": "habitable pockets",
+     "ref": "book_of_genesis/the_ethereal_vigil#w550",
+     "place": "thermal caves",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "tidal pool",
+     "ref": "book_of_genesis/the_ethereal_vigil#w231occ2",
+     "place": "thermal caves",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 56,
+     "kind": "surroundings",
+     "words": "deepest trenches, the thermal caves where tectonic activity still generated habitable pockets",
+     "occ": [
+      "w301occ2",
+      "w547",
+      "p106occ14",
+      "w20occ55",
+      "w229occ2",
+      "w548",
+      "w29occ5",
+      "w431occ2",
+      "w224occ2",
+      "w428occ2",
+      "w549",
+      "w550",
+      "w551"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w301occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 812,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | yes\nf4 | no\n56 | surroundings | deepest trenches, the thermal caves where tectonic activity still generated habitable pockets"
+  },
+  {
+   "key": "tidal pool",
+   "variants": [
+    {
+     "surface": "tidal pool",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w231occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w231occ2",
+     "occs": [
+      "w231occ2",
+      "w562"
+     ],
+     "line": 58,
+     "text": "tidal pool",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     58,
+     58
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "tidal pool",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    58
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "tidal pool",
+     "ref": "book_of_genesis/the_ethereal_vigil#w231occ2",
+     "place": "tidal pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "water",
+     "ref": "book_of_genesis/the_ethereal_vigil#w571",
+     "place": "tidal pool",
+     "verdict": "yes"
+    },
+    {
+     "line": 58,
+     "words": "edge of a tidal pool",
+     "ref": "book_of_genesis/the_ethereal_vigil#w561",
+     "place": "tidal pool",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 58,
+     "kind": "surroundings",
+     "words": "massive beings—she could not yet think of them as Pelagor, so transformed were they—approach the edge of a tidal pool. The creature knelt, its stone-like body creaking with the sound of shifting continents, and placed massive hands into the water. For a moment, nothing happened. Then the water began to move—not from wind or current, but in response to the being's intention. Waves rose and fell in perfect synchronization with the creature's breathing, creating patterns that rippled outward in mathematical spirals.",
+     "occ": [
+      "w420occ3",
+      "w325occ3",
+      "p9occ14",
+      "w90occ7",
+      "w78occ4",
+      "w51occ4",
+      "w557",
+      "w558",
+      "w38occ26",
+      "w147occ5",
+      "w52occ11",
+      "w480occ5",
+      "p26occ41",
+      "w559",
+      "w483occ2",
+      "w365occ4",
+      "w139occ6",
+      "p9occ15",
+      "w560",
+      "w20occ58",
+      "w561",
+      "w38occ27",
+      "w27occ9",
+      "w231occ2",
+      "w562",
+      "p7occ62",
+      "w10occ21",
+      "w563",
+      "w564",
+      "p26occ42",
+      "w265occ3",
+      "w340occ4",
+      "p189occ4",
+      "w32occ5",
+      "w565",
+      "w566",
+      "w88occ9",
+      "w20occ59",
+      "w567",
+      "w38occ28",
+      "w173occ2",
+      "w568",
+      "p26occ43",
+      "w24occ14",
+      "w569",
+      "w420occ4",
+      "w570",
+      "w65occ8",
+      "w20occ60",
+      "w571",
+      "p7occ63",
+      "w572",
+      "w27occ10",
+      "w573",
+      "p26occ44",
+      "w574",
+      "w575",
+      "p7occ64",
+      "w576",
+      "w20occ61",
+      "w571occ2",
+      "w577",
+      "w71occ16",
+      "w578",
+      "p9occ16",
+      "w51occ5",
+      "w63occ6",
+      "w579",
+      "w386occ2",
+      "w580",
+      "p26occ45",
+      "w55occ8",
+      "w19occ9",
+      "w581",
+      "w71occ17",
+      "w20occ62",
+      "w80occ2",
+      "p117occ8",
+      "w582",
+      "p7occ65",
+      "w583",
+      "w422occ2",
+      "w24occ15",
+      "w584",
+      "w19occ10",
+      "w585",
+      "w586",
+      "w88occ10",
+      "w20occ63",
+      "w563occ2",
+      "p117occ9",
+      "w587",
+      "p26occ46",
+      "w588",
+      "w97occ3",
+      "w60occ17",
+      "w87occ2",
+      "w589",
+      "w19occ11",
+      "w590",
+      "w591",
+      "p7occ66"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w420occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 741,
+    "generated_tokens": 134,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\n58 | surroundings | massive beings—she could not yet think of them as Pelagor, so transformed were they—approach the edge of a tidal pool. The creature knelt, its stone-like body creaking with the sound of shifting continents, and placed massive hands into the water. For a moment, nothing happened. Then the water began to move—not from wind or current, but in response to the being's intention. Waves rose and fell in perfect synchronization with the creature's breathing, creating patterns that rippled outward in mathematical spirals."
+  },
+  {
+   "key": "cliff face",
+   "variants": [
+    {
+     "surface": "cliff face",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w624"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w624",
+     "occs": [
+      "w624",
+      "w625"
+     ],
+     "line": 62,
+     "text": "cliff face",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     62,
+     62
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cliff face",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    62
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 62,
+     "words": "cliff face",
+     "ref": "book_of_genesis/the_ethereal_vigil#w624",
+     "place": "cliff face",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 62,
+     "kind": "surroundings",
+     "words": "a cliff face",
+     "occ": [
+      "w27occ12",
+      "w624",
+      "w625"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w27occ12",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n62 | surroundings | a cliff face"
+  },
+  {
+   "key": "space",
+   "variants": [
+    {
+     "surface": "the space",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w20occ175"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w190",
+     "occs": [
+      "w190"
+     ],
+     "line": 20,
+     "text": "space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w190occ2",
+     "occs": [
+      "w190occ2"
+     ],
+     "line": 66,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w190occ3",
+     "occs": [
+      "w190occ3"
+     ],
+     "line": 92,
+     "text": "space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w190occ4",
+     "occs": [
+      "w190occ4"
+     ],
+     "line": 132,
+     "text": "space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w190occ5",
+     "occs": [
+      "w190occ5"
+     ],
+     "line": 140,
+     "text": "space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w190occ6",
+     "occs": [
+      "w190occ6"
+     ],
+     "line": 156,
+     "text": "space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     20,
+     20
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     92,
+     92
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     156,
+     156
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the space",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    20,
+    66,
+    92,
+    132,
+    140,
+    156
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 156,
+     "words": "thousand thought-seeds",
+     "ref": "book_of_genesis/the_ethereal_vigil#w143occ9",
+     "place": "the space",
+     "verdict": "no"
+    },
+    {
+     "line": 156,
+     "words": "just before physical manifestation",
+     "ref": "book_of_genesis/the_ethereal_vigil#w1079",
+     "place": "the space",
+     "verdict": "no"
+    },
+    {
+     "line": 156,
+     "words": "liminal zone",
+     "ref": "book_of_genesis/the_ethereal_vigil#w815occ2",
+     "place": "the space",
+     "verdict": "no"
+    },
+    {
+     "line": 156,
+     "words": "where thought touched matter",
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ11",
+     "place": "the space",
+     "verdict": "no"
+    },
+    {
+     "line": 156,
+     "words": "hadn't yet committed to the transformation",
+     "ref": "book_of_genesis/the_ethereal_vigil#w98occ32",
+     "place": "the space",
+     "verdict": "no"
+    },
+    {
+     "line": 156,
+     "words": "like divers at the edge of a cosmic cliff",
+     "ref": "book_of_genesis/the_ethereal_vigil#w32occ10",
+     "place": "the space",
+     "verdict": "no"
+    },
+    {
+     "line": 156,
+     "words": "gathering courage for the plunge into unknown depths",
+     "ref": "book_of_genesis/the_ethereal_vigil#w1084",
+     "place": "the space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 20,
+     "kind": "place",
+     "words": "friction-space between ethereal and physical",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 66,
+     "kind": "place",
+     "words": "the space between spaces",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 92,
+     "kind": "place",
+     "words": "this liminal space",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 132,
+     "kind": "place",
+     "words": "probability space",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 140,
+     "kind": "place",
+     "words": "dimensional space",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 156,
+     "kind": "place",
+     "words": "the space just before physical manifestation",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 1268,
+    "generated_tokens": 129,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\n20 | place | friction-space between ethereal and physical\n66 | place | the space between spaces\n92 | place | this liminal space\n132 | place | probability space\n140 | place | dimensional space\n156 | place | the space just before physical manifestation"
+  },
+  {
+   "key": "mountain cities",
+   "variants": [
+    {
+     "surface": "mountain cities",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w717"
+    },
+    {
+     "surface": "The mountain cities",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w10occ30"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w717",
+     "occs": [
+      "w717",
+      "w718"
+     ],
+     "line": 80,
+     "text": "mountain cities",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w717occ2",
+     "occs": [
+      "w717occ2",
+      "w718occ2"
+     ],
+     "line": 88,
+     "text": "mountain cities",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     80,
+     80
+    ],
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain cities",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "The mountain cities",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    80,
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "mountain cities built into cliff faces",
+     "ref": "book_of_genesis/the_ethereal_vigil#w717occ2",
+     "place": "The mountain cities",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "dwarven-style stonework",
+     "ref": "book_of_genesis/the_ethereal_vigil#w774",
+     "place": "The mountain cities",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "elven grace in structures",
+     "ref": "book_of_genesis/the_ethereal_vigil#w777",
+     "place": "The mountain cities",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "cliff faces",
+     "ref": "book_of_genesis/the_ethereal_vigil#w624occ2",
+     "place": "The mountain cities",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "the landscape",
+     "ref": "book_of_genesis/the_ethereal_vigil#w20occ98",
+     "place": "The mountain cities",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 80,
+     "kind": "function",
+     "words": "helped shape the mountain cities",
+     "occ": [
+      "w715",
+      "w716",
+      "w20occ86",
+      "w717",
+      "w718"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w715",
+     "in_pass2": false
+    },
+    {
+     "line": 88,
+     "kind": "appearance",
+     "words": "built into cliff faces",
+     "occ": [
+      "w772",
+      "w65occ11",
+      "w624occ2",
+      "w773"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w772",
+     "in_pass2": true
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "where dwarven-style stonework met elven grace",
+     "occ": [
+      "w29occ7",
+      "w774",
+      "p189occ8",
+      "w775",
+      "w776",
+      "w461occ2",
+      "w777",
+      "w778"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w29occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 88,
+     "kind": "appearance",
+     "words": "structures that seemed to grow from the landscape itself",
+     "occ": [
+      "w779",
+      "w60occ21",
+      "w780",
+      "w71occ31",
+      "w781",
+      "w63occ11",
+      "w20occ98",
+      "w782",
+      "w271occ5"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w779",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 879,
+    "generated_tokens": 88,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\n80 | function | helped shape the mountain cities\n88 | appearance | built into cliff faces\n88 | surroundings | where dwarven-style stonework met elven grace\n88 | appearance | structures that seemed to grow from the landscape itself"
+  },
+  {
+   "key": "cliff faces",
+   "variants": [
+    {
+     "surface": "cliff faces",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w624occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w624occ2",
+     "occs": [
+      "w624occ2",
+      "w773"
+     ],
+     "line": 88,
+     "text": "cliff faces",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cliff faces",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "mountain cities built into cliff faces",
+     "ref": "book_of_genesis/the_ethereal_vigil#w717occ2",
+     "place": "cliff faces",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "dwarven-style stonework",
+     "ref": "book_of_genesis/the_ethereal_vigil#w774",
+     "place": "cliff faces",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "elven grace in structures",
+     "ref": "book_of_genesis/the_ethereal_vigil#w777",
+     "place": "cliff faces",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "landscape itself",
+     "ref": "book_of_genesis/the_ethereal_vigil#w782",
+     "place": "cliff faces",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "mountain cities built into cliff faces",
+     "occ": [
+      "w717occ2",
+      "w718occ2",
+      "w772",
+      "w65occ11",
+      "w624occ2",
+      "w773"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w717occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 763,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\n88 | surroundings | mountain cities built into cliff faces"
+  },
+  {
+   "key": "pelagor colonies",
+   "variants": [
+    {
+     "surface": "The Pelagor colonies",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w10occ31"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w480occ11",
+     "occs": [
+      "w480occ11",
+      "w506occ2"
+     ],
+     "line": 88,
+     "text": "Pelagor colonies",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Pelagor colonies",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "scattered along coastlines",
+     "ref": "book_of_genesis/the_ethereal_vigil#w783",
+     "place": "The Pelagor colonies",
+     "verdict": "yes"
+    },
+    {
+     "line": 88,
+     "words": "territorial disputes with land-venturing octopi",
+     "ref": "book_of_genesis/the_ethereal_vigil#w505occ3",
+     "place": "The Pelagor colonies",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "coastlines",
+     "occ": [
+      "w784"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w784",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 740,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n88 | surroundings | coastlines"
+  },
+  {
+   "key": "coastlines",
+   "variants": [
+    {
+     "surface": "coastlines",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w784"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w784",
+     "occs": [
+      "w784"
+     ],
+     "line": 88,
+     "text": "coastlines",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     88,
+     88
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "coastlines",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    88
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 88,
+     "words": "mountain cities built into cliff faces",
+     "ref": "book_of_genesis/the_ethereal_vigil#w717occ2",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "dwarven-style stonework",
+     "ref": "book_of_genesis/the_ethereal_vigil#w774",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "elven grace in structures",
+     "ref": "book_of_genesis/the_ethereal_vigil#w777",
+     "place": "coastlines",
+     "verdict": "no"
+    },
+    {
+     "line": 88,
+     "words": "scattered along coastlines",
+     "ref": "book_of_genesis/the_ethereal_vigil#w783",
+     "place": "coastlines",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "mountain cities built into cliff faces",
+     "occ": [
+      "w717occ2",
+      "w718occ2",
+      "w772",
+      "w65occ11",
+      "w624occ2",
+      "w773"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w717occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "dwarven-style stonework",
+     "occ": [
+      "w774",
+      "p189occ8",
+      "w775",
+      "w776"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w774",
+     "in_pass2": true
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "elven grace in structures",
+     "occ": [
+      "w777",
+      "w778",
+      "w19occ16",
+      "w779"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w777",
+     "in_pass2": true
+    },
+    {
+     "line": 88,
+     "kind": "surroundings",
+     "words": "The Pelagor colonies scattered along coastlines",
+     "occ": [
+      "w10occ31",
+      "w480occ11",
+      "w506occ2",
+      "w783",
+      "w430occ2",
+      "w784"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ31",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 760,
+    "generated_tokens": 75,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n88 | surroundings | mountain cities built into cliff faces\n88 | surroundings | dwarven-style stonework\n88 | surroundings | elven grace in structures\n88 | surroundings | The Pelagor colonies scattered along coastlines"
+  },
+  {
+   "key": "liminal space",
+   "variants": [
+    {
+     "surface": "this liminal space",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w530occ5"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w815",
+     "occs": [
+      "w815",
+      "w190occ3"
+     ],
+     "line": 92,
+     "text": "liminal space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     92,
+     92
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "this liminal space",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    92
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 92,
+     "words": "in this liminal space",
+     "ref": "book_of_genesis/the_ethereal_vigil#w19occ18",
+     "place": "this liminal space",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 92,
+     "kind": "surroundings",
+     "words": "reality reformed itself around them",
+     "occ": [
+      "w62occ5",
+      "w313occ3",
+      "w271occ7",
+      "w267occ3",
+      "w147occ12"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w62occ5",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 674,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n92 | surroundings | reality reformed itself around them"
+  },
+  {
+   "key": "northern convergence point",
+   "variants": [
+    {
+     "surface": "the northern convergence point",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w20occ140"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w958",
+     "occs": [
+      "w958",
+      "w949occ2",
+      "w279occ2"
+     ],
+     "line": 126,
+     "text": "northern convergence point",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     126,
+     126
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the northern convergence point",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    126
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 126,
+     "words": "northern convergence point",
+     "ref": "book_of_genesis/the_ethereal_vigil#w958",
+     "place": "the northern convergence point",
+     "verdict": "yes"
+    },
+    {
+     "line": 126,
+     "words": "crystalline lattices",
+     "ref": "book_of_genesis/the_ethereal_vigil#w36occ3",
+     "place": "the northern convergence point",
+     "verdict": "no"
+    },
+    {
+     "line": 126,
+     "words": "vrill",
+     "ref": "book_of_genesis/the_ethereal_vigil#w92occ12",
+     "place": "the northern convergence point",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 126,
+     "kind": "surroundings",
+     "words": "crystalline lattices that channeled vrill from higher dimensional frequencies down through progressively denser vibrational states",
+     "occ": [
+      "w36occ3",
+      "w960",
+      "w60occ32",
+      "w961",
+      "w92occ12",
+      "w63occ14",
+      "w193occ3",
+      "w95occ7",
+      "w113occ5",
+      "w402occ4",
+      "w35occ23",
+      "w962",
+      "w963",
+      "w964",
+      "w965"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w36occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 675,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n126 | surroundings | crystalline lattices that channeled vrill from higher dimensional frequencies down through progressively denser vibrational states"
+  },
+  {
+   "key": "quantum foam",
+   "variants": [
+    {
+     "surface": "the quantum foam",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w20occ152"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w150occ2",
+     "occs": [
+      "w150occ2",
+      "w1013"
+     ],
+     "line": 136,
+     "text": "quantum foam",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     136,
+     136
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "physical existence",
+   "variants": [
+    {
+     "surface": "physical existence",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w192occ18"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w192occ18",
+     "occs": [
+      "w192occ18",
+      "w377occ4"
+     ],
+     "line": 146,
+     "text": "physical existence",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     146,
+     146
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "physical existence",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    146,
+    148
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 146,
+     "words": "like ice crystallizing around a nucleus, like flesh growing over skeletal framework",
+     "ref": "book_of_genesis/the_ethereal_vigil#w32occ8",
+     "place": "physical existence",
+     "verdict": "no"
+    },
+    {
+     "line": 146,
+     "words": "vrill patterns became muscles, sinew, the organic infrastructure of physical existence",
+     "ref": "book_of_genesis/the_ethereal_vigil#w92occ16",
+     "place": "physical existence",
+     "verdict": "yes"
+    },
+    {
+     "line": 146,
+     "words": "mathematical harmonics became neural networks, sensory organs, the biological machinery of consciousness-in-matter",
+     "ref": "book_of_genesis/the_ethereal_vigil#w590occ3",
+     "place": "physical existence",
+     "verdict": "no"
+    },
+    {
+     "line": 146,
+     "words": "emotional resonances became... skin",
+     "ref": "book_of_genesis/the_ethereal_vigil#w1043",
+     "place": "physical existence",
+     "verdict": "no"
+    },
+    {
+     "line": 146,
+     "words": "The final membrane between thought and world, the boundary that allowed interaction while maintaining identity",
+     "ref": "book_of_genesis/the_ethereal_vigil#w10occ58",
+     "place": "physical existence",
+     "verdict": "no"
+    },
+    {
+     "line": 148,
+     "words": "Throughout the library",
+     "ref": "book_of_genesis/the_ethereal_vigil#w1049",
+     "place": "physical existence",
+     "verdict": "no"
+    },
+    {
+     "line": 148,
+     "words": "Each Aeon Keeper crafting thought-seeds and releasing them into the vrill current",
+     "ref": "book_of_genesis/the_ethereal_vigil#w1051",
+     "place": "physical existence",
+     "verdict": "no"
+    },
+    {
+     "line": 148,
+     "words": "Each seed flowing downward through dimensional layers",
+     "ref": "book_of_genesis/the_ethereal_vigil#w1051occ2",
+     "place": "physical existence",
+     "verdict": "no"
+    },
+    {
+     "line": 148,
+     "words": "Each one touching the Veil",
+     "ref": "book_of_genesis/the_ethereal_vigil#w1051occ3",
+     "place": "physical existence",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 146,
+     "kind": "place",
+     "words": "the organic infrastructure of physical existence",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 146,
+     "kind": "place",
+     "words": "the biological machinery of consciousness-in-matter",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 148,
+     "kind": "place",
+     "words": "the library",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 148,
+     "kind": "place",
+     "words": "the vrill current",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 148,
+     "kind": "place",
+     "words": "dimensional layers",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 148,
+     "kind": "place",
+     "words": "the Veil",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 925,
+    "generated_tokens": 117,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\n146 | place | the organic infrastructure of physical existence\n146 | place | the biological machinery of consciousness-in-matter\n148 | place | the library\n148 | place | the vrill current\n148 | place | dimensional layers\n148 | place | the Veil"
+  },
+  {
+   "key": "physical world",
+   "variants": [
+    {
+     "surface": "the physical world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w20occ171"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w192occ19",
+     "occs": [
+      "w192occ19",
+      "w510occ8"
+     ],
+     "line": 152,
+     "text": "physical world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     152,
+     152
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the physical world",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    152
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 152,
+     "words": "below",
+     "ref": "book_of_genesis/the_ethereal_vigil#w416occ3",
+     "place": "the physical world",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 152,
+     "kind": "surroundings",
+     "words": "the physical world waiting below",
+     "occ": [
+      "w20occ171",
+      "w192occ19",
+      "w510occ8",
+      "w1067",
+      "w416occ3"
+     ],
+     "ref": "book_of_genesis/the_ethereal_vigil#w20occ171",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 633,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n152 | surroundings | the physical world waiting below"
+  },
+  {
+   "key": "cosmic cliff",
+   "variants": [
+    {
+     "surface": "a cosmic cliff",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "book_of_genesis/the_ethereal_vigil#w27occ20"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "book_of_genesis/the_ethereal_vigil#w58occ3",
+     "occs": [
+      "w58occ3",
+      "w624occ3"
+     ],
+     "line": 156,
+     "text": "cosmic cliff",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     156,
+     156
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a cosmic cliff",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    156
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 156,
+     "words": "like divers at the edge of a cosmic cliff",
+     "ref": "book_of_genesis/the_ethereal_vigil#w32occ10",
+     "place": "a cosmic cliff",
+     "verdict": "no"
+    },
+    {
+     "line": 156,
+     "words": "edge of a cosmic cliff",
+     "ref": "book_of_genesis/the_ethereal_vigil#w561occ2",
+     "place": "a cosmic cliff",
+     "verdict": "no"
+    },
+    {
+     "line": 156,
+     "words": "unknown depths",
+     "ref": "book_of_genesis/the_ethereal_vigil#w1087",
+     "place": "a cosmic cliff",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 156,
+     "kind": "figurative",
+     "words": "like divers at the edge of a cosmic cliff",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 696,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\nf2 | no\nf3 | no\n156 | figurative | like divers at the edge of a cosmic cliff"
+  }
+ ],
+ "counts": {
+  "subjects": 44,
+  "read": 34,
+  "occurrences": 113,
+  "pass1_model": 57,
+  "pass1_text match": 30,
+  "pass1_missing": 26,
+  "usage": {
+   "place": 77,
+   "figurative": 12,
+   "adjective": 5,
+   "other": 3,
+   "unclear": 0,
+   "null": 16
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 63,
+   "no": 101,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 10,
+   "surroundings": 88,
+   "spatial": 5,
+   "former_state": 7,
+   "function": 9,
+   "guardian": 1,
+   "inhabitant": 3,
+   "rule": 0,
+   "alias": 0
+  },
+  "missed_descriptions": 33,
+  "unverified": 26,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 86.4
+ },
+ "seconds_this_run": 86.5
+}

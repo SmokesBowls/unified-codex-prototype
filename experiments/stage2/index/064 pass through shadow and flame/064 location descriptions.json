@@ -1,0 +1,5825 @@
+{
+ "chapter": "blood_and_legacy/pass_through_shadow_and_flame",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10",
+   "surface": "The forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "vegetation",
+     "words": "Dense stands of ancient oak and pine",
+     "occ": [
+      "w17665",
+      "w6763",
+      "w38occ2",
+      "w821",
+      "w13681",
+      "w24occ3",
+      "w11691"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17665"
+    },
+    {
+     "line": 6,
+     "aspect": "vegetation",
+     "words": "undergrowth",
+     "occ": [
+      "w13254"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w13254"
+    },
+    {
+     "line": 6,
+     "aspect": "terrain",
+     "words": "terrain that seemed designed to frustrate anyone seeking easy passage through its depths",
+     "occ": [
+      "w3128",
+      "w60occ2",
+      "w780",
+      "w754",
+      "w71occ3",
+      "w17667",
+      "w2677",
+      "w4815",
+      "w6693",
+      "w1718",
+      "w35occ2",
+      "w265",
+      "w1088"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3128"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "Paths Through Shadow and Flame"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716",
+      "w11265"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w14716"
+    },
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the valley",
+     "occ": [
+      "w20occ3",
+      "w2643"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 67,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w14716",
+   "surface": "Falcon Ridge",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "vegetation",
+     "words": "Dense stands of ancient oak and pine",
+     "occ": [
+      "w17665",
+      "w6763",
+      "w38occ2",
+      "w821",
+      "w13681",
+      "w24occ3",
+      "w11691"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17665"
+    },
+    {
+     "line": 6,
+     "aspect": "vegetation",
+     "words": "undergrowth",
+     "occ": [
+      "w13254"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w13254"
+    },
+    {
+     "line": 6,
+     "aspect": "terrain",
+     "words": "terrain that seemed designed to frustrate anyone seeking easy passage through its depths",
+     "occ": [
+      "w3128",
+      "w60occ2",
+      "w780",
+      "w754",
+      "w71occ3",
+      "w17667",
+      "w2677",
+      "w4815",
+      "w6693",
+      "w1718",
+      "w35occ2",
+      "w265",
+      "w1088"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3128"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the agricultural communities scattered throughout the valley",
+     "occ": [
+      "w20occ2",
+      "w5716",
+      "w6341",
+      "w783",
+      "w946",
+      "w20occ3",
+      "w2643"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ2"
+    },
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the valley",
+     "occ": [
+      "w20occ3",
+      "w2643"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10749",
+   "surface": "wilderness",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "vegetation",
+     "words": "Dense stands of ancient oak and pine",
+     "occ": [
+      "w17665",
+      "w6763",
+      "w38occ2",
+      "w821",
+      "w13681",
+      "w24occ3",
+      "w11691"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17665"
+    },
+    {
+     "line": 6,
+     "aspect": "vegetation",
+     "words": "undergrowth",
+     "occ": [
+      "w13254"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w13254"
+    },
+    {
+     "line": 6,
+     "aspect": "terrain",
+     "words": "terrain that seemed designed to frustrate anyone seeking easy passage through its depths",
+     "occ": [
+      "w3128",
+      "w60occ2",
+      "w780",
+      "w754",
+      "w71occ3",
+      "w17667",
+      "w2677",
+      "w4815",
+      "w6693",
+      "w1718",
+      "w35occ2",
+      "w265",
+      "w1088"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3128"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 6,
+     "aspect": "light_atmosphere",
+     "words": "Paths Through Shadow and Flame"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716",
+      "w11265"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w14716"
+    },
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the valley",
+     "occ": [
+      "w20occ3",
+      "w2643"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 477,
+    "generated_tokens": 67,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ2",
+   "surface": "the agricultural communities",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "vegetation",
+     "words": "Dense stands of ancient oak and pine",
+     "occ": [
+      "w17665",
+      "w6763",
+      "w38occ2",
+      "w821",
+      "w13681",
+      "w24occ3",
+      "w11691"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17665"
+    },
+    {
+     "line": 6,
+     "aspect": "vegetation",
+     "words": "undergrowth",
+     "occ": [
+      "w13254"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w13254"
+    },
+    {
+     "line": 6,
+     "aspect": "terrain",
+     "words": "terrain that seemed designed to frustrate anyone seeking easy passage through its depths",
+     "occ": [
+      "w3128",
+      "w60occ2",
+      "w780",
+      "w754",
+      "w71occ3",
+      "w17667",
+      "w2677",
+      "w4815",
+      "w6693",
+      "w1718",
+      "w35occ2",
+      "w265",
+      "w1088"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3128"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the agricultural communities",
+     "occ": [
+      "w20occ2",
+      "w5716",
+      "w6341"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ2"
+    },
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the valley",
+     "occ": [
+      "w20occ3",
+      "w2643"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 479,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ3",
+   "surface": "the valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 6,
+     "aspect": "vegetation",
+     "words": "Dense stands of ancient oak and pine",
+     "occ": [
+      "w17665",
+      "w6763",
+      "w38occ2",
+      "w821",
+      "w13681",
+      "w24occ3",
+      "w11691"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17665"
+    },
+    {
+     "line": 6,
+     "aspect": "vegetation",
+     "words": "undergrowth",
+     "occ": [
+      "w13254"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w13254"
+    },
+    {
+     "line": 6,
+     "aspect": "terrain",
+     "words": "terrain that seemed designed to frustrate anyone seeking easy passage through its depths",
+     "occ": [
+      "w3128",
+      "w60occ2",
+      "w780",
+      "w754",
+      "w71occ3",
+      "w17667",
+      "w2677",
+      "w4815",
+      "w6693",
+      "w1718",
+      "w35occ2",
+      "w265",
+      "w1088"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3128"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716",
+      "w11265"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w14716"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w17671",
+   "surface": "deer paths",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "subtle wrongness",
+     "occ": [
+      "w1451",
+      "w2903"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1451"
+    },
+    {
+     "line": 10,
+     "aspect": "shape_size",
+     "words": "curved in fibonacci spirals",
+     "occ": [
+      "w990",
+      "w19occ3",
+      "w17672",
+      "w591"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w990"
+    },
+    {
+     "line": 10,
+     "aspect": "shape_size",
+     "words": "pentagonal formations",
+     "occ": [
+      "w17674",
+      "w1389"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17674"
+    },
+    {
+     "line": 10,
+     "aspect": "surroundings",
+     "words": "clearings",
+     "occ": [
+      "w17673"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17673"
+    },
+    {
+     "line": 10,
+     "aspect": "surroundings",
+     "words": "trees",
+     "occ": [
+      "w1714"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1714"
+    },
+    {
+     "line": 12,
+     "aspect": "surroundings",
+     "words": "forest",
+     "occ": [
+      "w1413occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1413occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 514,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w17673",
+   "surface": "clearings",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10,
+    16
+   ],
+   "context_lines": [
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "subtle wrongness",
+     "occ": [
+      "w1451",
+      "w2903"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1451"
+    },
+    {
+     "line": 10,
+     "aspect": "shape_size",
+     "words": "pentagonal formations",
+     "occ": [
+      "w17674",
+      "w1389"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17674"
+    },
+    {
+     "line": 10,
+     "aspect": "vegetation",
+     "words": "trees",
+     "occ": [
+      "w1714"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1714"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "geometric precision",
+     "occ": [
+      "w1175occ2",
+      "w153"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1175occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "shape_size",
+     "words": "mathematical relationships",
+     "occ": [
+      "w590occ2",
+      "w707"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w590occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "surroundings",
+     "words": "water channels",
+     "occ": [
+      "w571",
+      "w138"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w571"
+    },
+    {
+     "line": 16,
+     "aspect": "vegetation",
+     "words": "canopy",
+     "occ": [
+      "w12120"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w12120"
+    },
+    {
+     "line": 16,
+     "aspect": "light_atmosphere",
+     "words": "light filtered through the canopy",
+     "occ": [
+      "w1136",
+      "w6852",
+      "w35occ3",
+      "w20occ13",
+      "w12120"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1136"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 719,
+    "generated_tokens": 72,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w571",
+   "surface": "water channels",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    16
+   ],
+   "context_lines": [
+    14,
+    16,
+    18
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "geometric precision",
+     "occ": [
+      "w1175occ2",
+      "w153"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1175occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "clearings",
+     "occ": [
+      "w17673occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17673occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "terrain",
+     "words": "forest",
+     "occ": [
+      "w1413occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1413occ4"
+    },
+    {
+     "line": 16,
+     "aspect": "spatial",
+     "words": "around Sundrift",
+     "occ": [
+      "w267",
+      "w11361"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w267"
+    },
+    {
+     "line": 16,
+     "aspect": "spatial",
+     "words": "into the forest itself",
+     "occ": [
+      "w65",
+      "w20occ10",
+      "w1413occ4",
+      "w271occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w65"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 16,
+     "aspect": "spatial",
+     "words": "of the canopy"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 557,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ10",
+   "surface": "the forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    16,
+    84,
+    104,
+    106,
+    112,
+    162
+   ],
+   "context_lines": [
+    14,
+    16,
+    18,
+    82,
+    84,
+    86,
+    102,
+    104,
+    106,
+    108,
+    110,
+    112,
+    114,
+    160,
+    162,
+    164
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "geometric precision that characterized the water channels around Sundrift extended into the forest itself",
+     "occ": [
+      "w1175occ2",
+      "w153",
+      "w60occ8",
+      "w2258",
+      "w20occ9",
+      "w571",
+      "w138",
+      "w267",
+      "w11361",
+      "w135",
+      "w65",
+      "w20occ10",
+      "w1413occ4",
+      "w271occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1175occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "arrangement of clearings followed mathematical relationships",
+     "occ": [
+      "w5357",
+      "w38occ3",
+      "w17673occ2",
+      "w801",
+      "w590occ2",
+      "w707"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w5357"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "paths worn by deer and other wildlife curved according to principles",
+     "occ": [
+      "w917occ2",
+      "w7185",
+      "w618",
+      "w17671occ2",
+      "w24occ5",
+      "w199",
+      "w17679",
+      "w990occ2",
+      "w927",
+      "w71occ10",
+      "w3863"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w917occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "light_atmosphere",
+     "words": "way light filtered through the canopy seemed to create patterns",
+     "occ": [
+      "w1104",
+      "w1136",
+      "w6852",
+      "w35occ3",
+      "w20occ13",
+      "w12120",
+      "w780occ2",
+      "w71occ13",
+      "w708",
+      "w97occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1104"
+    },
+    {
+     "line": 104,
+     "aspect": "light_atmosphere",
+     "words": "quality of light shifted in ways that had nothing to do with the movement of sun or clouds",
+     "occ": [
+      "w1584",
+      "w38occ64",
+      "w1136occ3",
+      "w1572",
+      "w19occ28",
+      "w1196",
+      "w60occ71",
+      "w98occ27",
+      "w574occ3",
+      "w71occ59",
+      "w879occ2",
+      "w88occ21",
+      "w20occ99",
+      "w1276occ2",
+      "w38occ65",
+      "w797occ2",
+      "w386occ10",
+      "w1144"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1584"
+    },
+    {
+     "line": 104,
+     "aspect": "light_atmosphere",
+     "words": "taking on properties that spoke of illumination that originated from sources beyond the normal electromagnetic spectrum",
+     "occ": [
+      "w947",
+      "w605occ5",
+      "w2658",
+      "w60occ72",
+      "w2216occ4",
+      "w38occ66",
+      "w5909",
+      "w60occ73",
+      "w8073",
+      "w63occ10",
+      "w2077",
+      "w378occ15",
+      "w20occ100",
+      "w5638occ5",
+      "w5706occ2",
+      "w6786"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w947"
+    },
+    {
+     "line": 106,
+     "aspect": "appearance",
+     "words": "undergrowth seemed to part for them now",
+     "occ": [
+      "w13254occ2",
+      "w780occ5",
+      "w71occ60",
+      "w1825occ4",
+      "w324occ18",
+      "w147occ11",
+      "w362occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w13254occ2"
+    },
+    {
+     "line": 108,
+     "aspect": "terrain",
+     "words": "soil beneath their feet felt different",
+     "occ": [
+      "w1254",
+      "w341occ2",
+      "w48occ23",
+      "w342occ2",
+      "w1077occ2",
+      "w390occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1254"
+    },
+    {
+     "line": 108,
+     "aspect": "vegetation",
+     "words": "Ancient root systems formed circuit patterns",
+     "occ": [
+      "w3709occ2",
+      "w2648",
+      "w2649occ3",
+      "w419",
+      "w13433",
+      "w97occ11"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3709occ2"
+    },
+    {
+     "line": 112,
+     "aspect": "light_atmosphere",
+     "words": "sounds of the forest—wind in the leaves, the calls of birds, the rustle of small animals moving through the underbrush",
+     "occ": [
+      "w1704occ2",
+      "w38occ72",
+      "w20occ105",
+      "w1413occ8",
+      "p9occ14",
+      "w579",
+      "w19occ30",
+      "w20occ106",
+      "w5373",
+      "p26occ71",
+      "w20occ107",
+      "w12177",
+      "w38occ73",
+      "w1862",
+      "p26occ72",
+      "w20occ108",
+      "w13673",
+      "w38occ74",
+      "w1634",
+      "w3429",
+      "w789",
+      "w35occ12",
+      "w20occ109",
+      "w16981occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1704occ2"
+    },
+    {
+     "line": 112,
+     "aspect": "vegetation",
+     "words": "wind in the leaves",
+     "occ": [
+      "w579",
+      "w19occ30",
+      "w20occ106",
+      "w5373"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w579"
+    },
+    {
+     "line": 112,
+     "aspect": "vegetation",
+     "words": "calls of birds",
+     "occ": [
+      "w12177",
+      "w38occ73",
+      "w1862"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w12177"
+    },
+    {
+     "line": 112,
+     "aspect": "vegetation",
+     "words": "rustle of small animals moving through the underbrush",
+     "occ": [
+      "w13673",
+      "w38occ74",
+      "w1634",
+      "w3429",
+      "w789",
+      "w35occ12",
+      "w20occ109",
+      "w16981occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w13673"
+    },
+    {
+     "line": 162,
+     "aspect": "surroundings",
+     "words": "sounds of pursuit were growing closer as Ulric's forces continued their systematic search of the forest",
+     "occ": [
+      "w1704occ3",
+      "w38occ109",
+      "w4885occ4",
+      "w365occ10",
+      "w1032occ2",
+      "w1640",
+      "w52occ27",
+      "w17574occ4",
+      "p117occ35",
+      "w476occ11",
+      "w659occ2",
+      "w48occ33",
+      "w4474occ2",
+      "w6125occ3",
+      "w38occ110",
+      "w20occ164",
+      "w1413occ9"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1704occ3"
+    },
+    {
+     "line": 162,
+     "aspect": "light_atmosphere",
+     "words": "captain's voice carried clearly through the night air",
+     "occ": [
+      "w13670",
+      "p117occ36",
+      "w1472occ8",
+      "w331occ9",
+      "w612",
+      "w35occ17",
+      "w20occ165",
+      "w1683",
+      "w1245occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w13670"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 6.5,
+    "truncated": false,
+    "prompt_tokens": 1328,
+    "generated_tokens": 283,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ6",
+   "surface": "The paths",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    16
+   ],
+   "context_lines": [
+    14,
+    16,
+    18
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "geometric precision",
+     "occ": [
+      "w1175occ2",
+      "w153"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1175occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "clearings",
+     "occ": [
+      "w17673occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17673occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "patterns",
+     "occ": [
+      "w97occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w97occ3"
+    },
+    {
+     "line": 16,
+     "aspect": "terrain",
+     "words": "forest",
+     "occ": [
+      "w1413occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1413occ4"
+    },
+    {
+     "line": 16,
+     "aspect": "terrain",
+     "words": "clearings",
+     "occ": [
+      "w17673occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17673occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "terrain",
+     "words": "paths",
+     "occ": [
+      "w917occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w917occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "vegetation",
+     "words": "canopy",
+     "occ": [
+      "w12120"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w12120"
+    },
+    {
+     "line": 16,
+     "aspect": "light_atmosphere",
+     "words": "light",
+     "occ": [
+      "w1136"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1136"
+    },
+    {
+     "line": 16,
+     "aspect": "light_atmosphere",
+     "words": "frequencies",
+     "occ": [
+      "w113"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w113"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 557,
+    "generated_tokens": 72,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w2715",
+   "surface": "hidden pathways",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    18
+   ],
+   "context_lines": [
+    16,
+    18,
+    20
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "geometric precision",
+     "occ": [
+      "w1175occ2",
+      "w153"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1175occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "clearings",
+     "occ": [
+      "w17673occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17673occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "patterns",
+     "occ": [
+      "w97occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w97occ3"
+    },
+    {
+     "line": 16,
+     "aspect": "terrain",
+     "words": "forest",
+     "occ": [
+      "w1413occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1413occ4"
+    },
+    {
+     "line": 16,
+     "aspect": "terrain",
+     "words": "arrangement of clearings",
+     "occ": [
+      "w5357",
+      "w38occ3",
+      "w17673occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w5357"
+    },
+    {
+     "line": 16,
+     "aspect": "terrain",
+     "words": "paths worn by deer and other wildlife",
+     "occ": [
+      "w917occ2",
+      "w7185",
+      "w618",
+      "w17671occ2",
+      "w24occ5",
+      "w199",
+      "w17679"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w917occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "light_atmosphere",
+     "words": "light filtered through the canopy",
+     "occ": [
+      "w1136",
+      "w6852",
+      "w35occ3",
+      "w20occ13",
+      "w12120"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1136"
+    },
+    {
+     "line": 18,
+     "aspect": "spatial",
+     "words": "along these hidden pathways",
+     "occ": [
+      "w430",
+      "w511",
+      "w2715",
+      "w122"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w430"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 18,
+     "aspect": "new place",
+     "words": "wilderness",
+     "occ": [
+      "w10749occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10749occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 561,
+    "generated_tokens": 85,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w122occ7",
+   "surface": "pathways",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    374
+   ],
+   "context_lines": [
+    372,
+    374,
+    376
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 374,
+     "aspect": "new place",
+     "words": "the pathways that had carried them beyond the boundaries of normal human experience",
+     "occ": [
+      "w20occ409",
+      "w122occ7",
+      "w60occ309",
+      "w98occ100",
+      "w331occ21",
+      "w147occ59",
+      "w378occ50",
+      "w20occ410",
+      "w432occ9",
+      "w38occ280",
+      "w5638occ22",
+      "w5447occ10",
+      "w769occ10"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ409"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 590,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ15",
+   "surface": "the wilderness",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    18
+   ],
+   "context_lines": [
+    16,
+    18,
+    20
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "geometric precision that characterized the water channels",
+     "occ": [
+      "w1175occ2",
+      "w153",
+      "w60occ8",
+      "w2258",
+      "w20occ9",
+      "w571",
+      "w138"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1175occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "arrangement of clearings",
+     "occ": [
+      "w5357",
+      "w38occ3",
+      "w17673occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w5357"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "paths worn by deer and other wildlife",
+     "occ": [
+      "w917occ2",
+      "w7185",
+      "w618",
+      "w17671occ2",
+      "w24occ5",
+      "w199",
+      "w17679"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w917occ2"
+    },
+    {
+     "line": 16,
+     "aspect": "appearance",
+     "words": "way light filtered through the canopy",
+     "occ": [
+      "w1104",
+      "w1136",
+      "w6852",
+      "w35occ3",
+      "w20occ13",
+      "w12120"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1104"
+    },
+    {
+     "line": 16,
+     "aspect": "light_atmosphere",
+     "words": "light filtered through the canopy",
+     "occ": [
+      "w1136",
+      "w6852",
+      "w35occ3",
+      "w20occ13",
+      "w12120"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1136"
+    },
+    {
+     "line": 16,
+     "aspect": "terrain",
+     "words": "forest",
+     "occ": [
+      "w1413occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1413occ4"
+    },
+    {
+     "line": 16,
+     "aspect": "spatial",
+     "words": "around Sundrift",
+     "occ": [
+      "w267",
+      "w11361"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w267"
+    },
+    {
+     "line": 16,
+     "aspect": "spatial",
+     "words": "into the forest itself",
+     "occ": [
+      "w65",
+      "w20occ10",
+      "w1413occ4",
+      "w271occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w65"
+    },
+    {
+     "line": 18,
+     "aspect": "spatial",
+     "words": "along these hidden pathways",
+     "occ": [
+      "w430",
+      "w511",
+      "w2715",
+      "w122"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w430"
+    },
+    {
+     "line": 18,
+     "aspect": "spatial",
+     "words": "through the wilderness",
+     "occ": [
+      "w35occ4",
+      "w20occ15",
+      "w10749occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w35occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 561,
+    "generated_tokens": 107,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ25",
+   "surface": "the shadow of a massive oak",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    32
+   ],
+   "context_lines": [
+    30,
+    32,
+    34
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 32,
+     "aspect": "shape_size",
+     "words": "broad enough to conceal several human forms",
+     "occ": [
+      "w12056",
+      "w370occ2",
+      "w71occ17",
+      "w17690",
+      "w1265",
+      "w5447occ2",
+      "w456occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w12056"
+    },
+    {
+     "line": 32,
+     "aspect": "surroundings",
+     "words": "shadow of a massive oak",
+     "occ": [
+      "w799occ4",
+      "w38occ11",
+      "w27occ4",
+      "w420",
+      "w13681occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w799occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 588,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ31",
+   "surface": "the massive oak",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    40
+   ],
+   "context_lines": [
+    38,
+    40,
+    42
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 40,
+     "aspect": "appearance",
+     "words": "massive oak",
+     "occ": [
+      "w420occ2",
+      "w13681occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w420occ2"
+    },
+    {
+     "line": 40,
+     "aspect": "appearance",
+     "words": "living shadow",
+     "occ": [
+      "w470",
+      "w799occ5"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w470"
+    },
+    {
+     "line": 40,
+     "aspect": "vegetation",
+     "words": "underbrush",
+     "occ": [
+      "w16981"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w16981"
+    },
+    {
+     "line": 40,
+     "aspect": "vegetation",
+     "words": "leaf",
+     "occ": [
+      "w9633"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w9633"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ17",
+   "surface": "The roads",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    88
+   ],
+   "context_lines": [
+    86,
+    88,
+    90
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 584,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w8768",
+   "surface": "Gates",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    88
+   ],
+   "context_lines": [
+    86,
+    88,
+    90
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 583,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w116",
+   "surface": "Earth",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    98
+   ],
+   "context_lines": [
+    96,
+    98,
+    100
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 594,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ104",
+   "surface": "the ecosystem",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    108
+   ],
+   "context_lines": [
+    106,
+    108,
+    110
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 108,
+     "aspect": "material",
+     "words": "technologies buried so deep",
+     "occ": [
+      "w5567",
+      "w493",
+      "w559occ3",
+      "w494"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w5567"
+    },
+    {
+     "line": 108,
+     "aspect": "material",
+     "words": "part of the ecosystem itself",
+     "occ": [
+      "w1825occ5",
+      "w38occ71",
+      "w20occ104",
+      "w5668",
+      "w271occ9"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1825occ5"
+    },
+    {
+     "line": 108,
+     "aspect": "terrain",
+     "words": "soil beneath their feet",
+     "occ": [
+      "w1254",
+      "w341occ2",
+      "w48occ23",
+      "w342occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1254"
+    },
+    {
+     "line": 108,
+     "aspect": "vegetation",
+     "words": "Ancient root systems",
+     "occ": [
+      "w3709occ2",
+      "w2648",
+      "w2649occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3709occ2"
+    },
+    {
+     "line": 108,
+     "aspect": "light_atmosphere",
+     "words": "humming with subsonic frequencies",
+     "occ": [
+      "w6827",
+      "w88occ22",
+      "w12913occ2",
+      "w113occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w6827"
+    },
+    {
+     "line": 108,
+     "aspect": "structure",
+     "words": "circuit patterns",
+     "occ": [
+      "w13433",
+      "w97occ11"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w13433"
+    },
+    {
+     "line": 108,
+     "aspect": "surroundings",
+     "words": "biological networks",
+     "occ": [
+      "w1040",
+      "w37occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1040"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 496,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ21",
+   "surface": "a ridge",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    114
+   ],
+   "context_lines": [
+    112,
+    114,
+    116
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 114,
+     "aspect": "spatial",
+     "words": "crested a ridge",
+     "occ": [
+      "w4617",
+      "w27occ21",
+      "w3342"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w4617"
+    },
+    {
+     "line": 114,
+     "aspect": "terrain",
+     "words": "terrain ahead",
+     "occ": [
+      "w3128occ2",
+      "w1807occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3128occ2"
+    },
+    {
+     "line": 114,
+     "aspect": "structure",
+     "words": "Northern Eye",
+     "occ": [
+      "w4131",
+      "w17710"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w4131"
+    },
+    {
+     "line": 114,
+     "aspect": "structure",
+     "words": "structure",
+     "occ": [
+      "w1594"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1594"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 497,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ110",
+   "surface": "the terrain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    114
+   ],
+   "context_lines": [
+    112,
+    114,
+    116
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 114,
+     "aspect": "terrain",
+     "words": "terrain ahead",
+     "occ": [
+      "w3128occ2",
+      "w1807occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3128occ2"
+    },
+    {
+     "line": 114,
+     "aspect": "structure",
+     "words": "Northern Eye",
+     "occ": [
+      "w4131",
+      "w17710"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w4131"
+    },
+    {
+     "line": 114,
+     "aspect": "structure",
+     "words": "structure",
+     "occ": [
+      "w1594"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1594"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 497,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ25",
+   "surface": "The Northern Eye",
+   "types": [
+    "region",
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    114,
+    128,
+    204
+   ],
+   "context_lines": [
+    112,
+    114,
+    116,
+    126,
+    128,
+    130,
+    202,
+    204,
+    206
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 114,
+     "aspect": "appearance",
+     "words": "transcended both natural formation and conventional architecture",
+     "occ": [
+      "w1658occ4",
+      "w689occ3",
+      "w1888occ5",
+      "w152",
+      "w24occ36",
+      "w5174occ3",
+      "w1186"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1658occ4"
+    },
+    {
+     "line": 114,
+     "aspect": "structure",
+     "words": "a structure",
+     "occ": [
+      "w27occ23",
+      "w1594"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ23"
+    },
+    {
+     "line": 126,
+     "aspect": "appearance",
+     "words": "sheets of colored light that flowed across its surface",
+     "occ": [
+      "w10047occ2",
+      "w38occ83",
+      "w1885occ2",
+      "w1136occ5",
+      "w60occ92",
+      "w31occ3",
+      "w84occ4",
+      "w265occ8",
+      "w398occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10047occ2"
+    },
+    {
+     "line": 126,
+     "aspect": "light_atmosphere",
+     "words": "energies that created visual effects similar to aurora",
+     "occ": [
+      "w6055occ2",
+      "w60occ91",
+      "w661occ3",
+      "w5699occ2",
+      "w2663occ3",
+      "w1338occ2",
+      "w71occ69",
+      "w5961occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w6055occ2"
+    },
+    {
+     "line": 126,
+     "aspect": "structure",
+     "words": "geometric perfection of its construction",
+     "occ": [
+      "w1175occ5",
+      "w3009occ2",
+      "w38occ81",
+      "w265occ6",
+      "w2668"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1175occ5"
+    },
+    {
+     "line": 204,
+     "aspect": "spatial",
+     "words": "at the threshold",
+     "occ": [
+      "w220occ8",
+      "w20occ225",
+      "w2052"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w220occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 866,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ26",
+   "surface": "The formation",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    118
+   ],
+   "context_lines": [
+    116,
+    118,
+    120
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 118,
+     "aspect": "shape_size",
+     "words": "circular, perhaps a hundred yards in diameter",
+     "occ": [
+      "w8194",
+      "p26occ74",
+      "w839",
+      "w27occ24",
+      "w297",
+      "w1561occ2",
+      "w19occ33",
+      "w10369"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w8194"
+    },
+    {
+     "line": 118,
+     "aspect": "terrain",
+     "words": "carved into the living rock of the hillside",
+     "occ": [
+      "w443",
+      "w65occ7",
+      "w20occ113",
+      "w470occ2",
+      "w632",
+      "w38occ77",
+      "w20occ114",
+      "w14726"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w443"
+    },
+    {
+     "line": 120,
+     "aspect": "structure",
+     "words": "Crystalline formations grew from the carved stone",
+     "occ": [
+      "w6114",
+      "w1389occ2",
+      "w954occ3",
+      "w63occ13",
+      "w20occ117",
+      "w443occ2",
+      "w340"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w6114"
+    },
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "sheets of colored light that flowed across its surface",
+     "occ": [
+      "w10047",
+      "w38occ79",
+      "w1885",
+      "w1136occ4",
+      "w60occ88",
+      "w31occ2",
+      "w84occ3",
+      "w265occ5",
+      "w398"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10047"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 524,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ114",
+   "surface": "the hillside",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    118
+   ],
+   "context_lines": [
+    116,
+    118,
+    120
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 118,
+     "aspect": "shape_size",
+     "words": "circular, perhaps a hundred yards in diameter",
+     "occ": [
+      "w8194",
+      "p26occ74",
+      "w839",
+      "w27occ24",
+      "w297",
+      "w1561occ2",
+      "w19occ33",
+      "w10369"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w8194"
+    },
+    {
+     "line": 118,
+     "aspect": "terrain",
+     "words": "carved into the living rock of the hillside",
+     "occ": [
+      "w443",
+      "w65occ7",
+      "w20occ113",
+      "w470occ2",
+      "w632",
+      "w38occ77",
+      "w20occ114",
+      "w14726"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w443"
+    },
+    {
+     "line": 120,
+     "aspect": "material",
+     "words": "Crystalline formations",
+     "occ": [
+      "w6114",
+      "w1389occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w6114"
+    },
+    {
+     "line": 120,
+     "aspect": "structure",
+     "words": "natural amphitheater",
+     "occ": [
+      "w1888occ6",
+      "w16006"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1888occ6"
+    },
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "sheets of colored light that flowed across its surface",
+     "occ": [
+      "w10047",
+      "w38occ79",
+      "w1885",
+      "w1136occ4",
+      "w60occ88",
+      "w31occ2",
+      "w84occ3",
+      "w265occ5",
+      "w398"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10047"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 525,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w6114",
+   "surface": "Crystalline formations",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    120
+   ],
+   "context_lines": [
+    118,
+    120,
+    122
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 118,
+     "aspect": "shape_size",
+     "words": "circular, perhaps a hundred yards in diameter",
+     "occ": [
+      "w8194",
+      "p26occ74",
+      "w839",
+      "w27occ24",
+      "w297",
+      "w1561occ2",
+      "w19occ33",
+      "w10369"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w8194"
+    },
+    {
+     "line": 118,
+     "aspect": "structure",
+     "words": "carved into the living rock of the hillside",
+     "occ": [
+      "w443",
+      "w65occ7",
+      "w20occ113",
+      "w470occ2",
+      "w632",
+      "w38occ77",
+      "w20occ114",
+      "w14726"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w443"
+    },
+    {
+     "line": 120,
+     "aspect": "shape_size",
+     "words": "spiral patterns",
+     "occ": [
+      "w1906",
+      "w97occ12"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1906"
+    },
+    {
+     "line": 120,
+     "aspect": "structure",
+     "words": "natural amphitheater",
+     "occ": [
+      "w1888occ6",
+      "w16006"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1888occ6"
+    },
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "sheets of colored light that flowed across its surface",
+     "occ": [
+      "w10047",
+      "w38occ79",
+      "w1885",
+      "w1136occ4",
+      "w60occ88",
+      "w31occ2",
+      "w84occ3",
+      "w265occ5",
+      "w398"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10047"
+    },
+    {
+     "line": 122,
+     "aspect": "spatial",
+     "words": "within the circle",
+     "occ": [
+      "w258occ3",
+      "w20occ120",
+      "w5052"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w258occ3"
+    },
+    {
+     "line": 122,
+     "aspect": "shape_size",
+     "words": "deeper than physics should allow",
+     "occ": [
+      "w847occ4",
+      "w253occ8",
+      "w2997",
+      "w818",
+      "w925"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w847occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 555,
+    "generated_tokens": 95,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w1888occ6",
+   "surface": "natural amphitheater",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    120
+   ],
+   "context_lines": [
+    118,
+    120,
+    122
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 118,
+     "aspect": "shape_size",
+     "words": "circular, perhaps a hundred yards in diameter",
+     "occ": [
+      "w8194",
+      "p26occ74",
+      "w839",
+      "w27occ24",
+      "w297",
+      "w1561occ2",
+      "w19occ33",
+      "w10369"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w8194"
+    },
+    {
+     "line": 118,
+     "aspect": "terrain",
+     "words": "carved into the living rock of the hillside",
+     "occ": [
+      "w443",
+      "w65occ7",
+      "w20occ113",
+      "w470occ2",
+      "w632",
+      "w38occ77",
+      "w20occ114",
+      "w14726"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w443"
+    },
+    {
+     "line": 120,
+     "aspect": "material",
+     "words": "Crystalline formations",
+     "occ": [
+      "w6114",
+      "w1389occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w6114"
+    },
+    {
+     "line": 120,
+     "aspect": "structure",
+     "words": "natural amphitheater",
+     "occ": [
+      "w1888occ6",
+      "w16006"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1888occ6"
+    },
+    {
+     "line": 120,
+     "aspect": "light_atmosphere",
+     "words": "sheets of colored light that flowed across its surface",
+     "occ": [
+      "w10047",
+      "w38occ79",
+      "w1885",
+      "w1136occ4",
+      "w60occ88",
+      "w31occ2",
+      "w84occ3",
+      "w265occ5",
+      "w398"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10047"
+    },
+    {
+     "line": 122,
+     "aspect": "spatial",
+     "words": "within the circle",
+     "occ": [
+      "w258occ3",
+      "w20occ120",
+      "w5052"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w258occ3"
+    },
+    {
+     "line": 122,
+     "aspect": "shape_size",
+     "words": "deeper than physics should allow",
+     "occ": [
+      "w847occ4",
+      "w253occ8",
+      "w2997",
+      "w818",
+      "w925"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w847occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 554,
+    "generated_tokens": 97,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ27",
+   "surface": "The entire structure",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    120
+   ],
+   "context_lines": [
+    118,
+    120,
+    122
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 118,
+     "aspect": "shape_size",
+     "words": "circular, perhaps a hundred yards in diameter",
+     "occ": [
+      "w8194",
+      "p26occ74",
+      "w839",
+      "w27occ24",
+      "w297",
+      "w1561occ2",
+      "w19occ33",
+      "w10369"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w8194"
+    },
+    {
+     "line": 118,
+     "aspect": "terrain",
+     "words": "carved into the living rock of the hillside",
+     "occ": [
+      "w443",
+      "w65occ7",
+      "w20occ113",
+      "w470occ2",
+      "w632",
+      "w38occ77",
+      "w20occ114",
+      "w14726"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w443"
+    },
+    {
+     "line": 120,
+     "aspect": "appearance",
+     "words": "sheets of colored light that flowed across its surface",
+     "occ": [
+      "w10047",
+      "w38occ79",
+      "w1885",
+      "w1136occ4",
+      "w60occ88",
+      "w31occ2",
+      "w84occ3",
+      "w265occ5",
+      "w398"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10047"
+    },
+    {
+     "line": 122,
+     "aspect": "spatial",
+     "words": "within the circle",
+     "occ": [
+      "w258occ3",
+      "w20occ120",
+      "w5052"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w258occ3"
+    },
+    {
+     "line": 122,
+     "aspect": "shape_size",
+     "words": "deeper than physics should allow",
+     "occ": [
+      "w847occ4",
+      "w253occ8",
+      "w2997",
+      "w818",
+      "w925"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w847occ4"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 120,
+     "aspect": "material",
+     "words": "Crystalline formations, carved stone"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 553,
+    "generated_tokens": 86,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w530occ6",
+   "surface": "this place",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    258
+   ],
+   "context_lines": [
+    256,
+    258,
+    260
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 258,
+     "aspect": "structure",
+     "words": "crystalline structures",
+     "occ": [
+      "w36occ5",
+      "w779occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w36occ5"
+    },
+    {
+     "line": 258,
+     "aspect": "shape_size",
+     "words": "geometric patterns",
+     "occ": [
+      "w1175occ9",
+      "w97occ22"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1175occ9"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 258,
+     "aspect": "new place",
+     "words": "the spaces between dimensions",
+     "occ": [
+      "w20occ281",
+      "w21occ5",
+      "w22occ19",
+      "w250occ14"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ281"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 616,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ196",
+   "surface": "the structure",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    182,
+    186
+   ],
+   "context_lines": [
+    180,
+    182,
+    184,
+    186,
+    188
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 182,
+     "aspect": "structure",
+     "words": "the structure around them",
+     "occ": [
+      "w20occ196",
+      "w1594occ7",
+      "w267occ9",
+      "w147occ22"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ196"
+    },
+    {
+     "line": 184,
+     "aspect": "structure",
+     "words": "stone surfaces",
+     "occ": [
+      "w340occ5",
+      "w1380"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w340occ5"
+    },
+    {
+     "line": 186,
+     "aspect": "structure",
+     "words": "the structure",
+     "occ": [
+      "w20occ203",
+      "w1594occ8"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ203"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "damaged systems",
+     "occ": [
+      "w4366occ2",
+      "w2649occ7"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w4366occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 755,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ138",
+   "surface": "the Descent",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    134
+   ],
+   "context_lines": [
+    132,
+    134,
+    136
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 134,
+     "aspect": "structure",
+     "words": "the structure before them",
+     "occ": [
+      "w20occ137",
+      "w1594occ5",
+      "w326occ2",
+      "w147occ16"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ137"
+    },
+    {
+     "line": 134,
+     "aspect": "structure",
+     "words": "The network",
+     "occ": [
+      "w10occ30",
+      "w2800occ6"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ30"
+    },
+    {
+     "line": 136,
+     "aspect": "structure",
+     "words": "infrastructure",
+     "occ": [
+      "w59occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w59occ4"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 134,
+     "aspect": "structure",
+     "words": "whatever physical structures had been involved"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 134,
+     "aspect": "new place",
+     "words": "the Descent",
+     "occ": [
+      "w20occ138",
+      "w10024"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ138"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 597,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w17712occ6",
+   "surface": "Khe",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    322
+   ],
+   "context_lines": [
+    320,
+    322,
+    324
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 322,
+     "aspect": "appearance",
+     "words": "scarred",
+     "occ": [
+      "w4618occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w4618occ2"
+    },
+    {
+     "line": 322,
+     "aspect": "shape_size",
+     "words": "gaps",
+     "occ": [
+      "w991occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w991occ2"
+    },
+    {
+     "line": 322,
+     "aspect": "structure",
+     "words": "ancient infrastructure",
+     "occ": [
+      "w821occ17",
+      "w59occ9"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w821occ17"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 322,
+     "aspect": "new place",
+     "words": "Khe",
+     "occ": [
+      "w17712occ6"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17712occ6"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 495,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w3307",
+   "surface": "prison corridors",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    148
+   ],
+   "context_lines": [
+    146,
+    148,
+    150
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 150,
+     "aspect": "structure",
+     "words": "containment fields",
+     "occ": [
+      "w3056",
+      "w3303occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3056"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 148,
+     "aspect": "smell",
+     "words": "smell of lithium batteries and prison corridors",
+     "occ": [
+      "w10882",
+      "w38occ102",
+      "w17717",
+      "w17718",
+      "w24occ49",
+      "w3307",
+      "w2206"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10882"
+    },
+    {
+     "line": 148,
+     "aspect": "sound",
+     "words": "metallic clank of surgical trays",
+     "occ": [
+      "w7271",
+      "w17719",
+      "w38occ103",
+      "w4032",
+      "w17720"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w7271"
+    }
+   ],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 531,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w2976occ2",
+   "surface": "Anunnaki laboratories",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    148
+   ],
+   "context_lines": [
+    146,
+    148,
+    150
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 150,
+     "aspect": "appearance",
+     "words": "modern black sites",
+     "occ": [
+      "w17589",
+      "w2923occ2",
+      "w1359"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17589"
+    },
+    {
+     "line": 150,
+     "aspect": "appearance",
+     "words": "vacant stares",
+     "occ": [
+      "w7713",
+      "w7612"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w7713"
+    },
+    {
+     "line": 150,
+     "aspect": "structure",
+     "words": "Compliance = Safety\" glyphs glowing on containment fields",
+     "occ": [
+      "w8406",
+      "p17588",
+      "w8539",
+      "p107occ33",
+      "w9137",
+      "w1837",
+      "w605occ6",
+      "w3056",
+      "w3303occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w8406"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [
+    {
+     "line": 148,
+     "aspect": "smell",
+     "words": "smell of lithium batteries",
+     "occ": [
+      "w10882",
+      "w38occ102",
+      "w17717",
+      "w17718"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10882"
+    },
+    {
+     "line": 148,
+     "aspect": "sound",
+     "words": "metallic clank of surgical trays",
+     "occ": [
+      "w7271",
+      "w17719",
+      "w38occ103",
+      "w4032",
+      "w17720"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w7271"
+    },
+    {
+     "line": 148,
+     "aspect": "sound",
+     "words": "dissident Igigi screamed",
+     "occ": [
+      "w17721",
+      "w3093",
+      "w5241"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17721"
+    }
+   ],
+   "discovery_candidates": [
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "prison corridors",
+     "occ": [
+      "w3307",
+      "w2206"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3307"
+    },
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "Anunnaki laboratories",
+     "occ": [
+      "w2976occ2",
+      "w7952"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w2976occ2"
+    },
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "neural calibrators",
+     "occ": [
+      "w1037",
+      "w17722"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1037"
+    },
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "crystalline consciousness",
+     "occ": [
+      "w36",
+      "w30occ7"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w36"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 533,
+    "generated_tokens": 118,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w17589",
+   "surface": "modern black sites",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    150
+   ],
+   "context_lines": [
+    148,
+    150,
+    152
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 150,
+     "aspect": "appearance",
+     "words": "modern black sites",
+     "occ": [
+      "w17589",
+      "w2923occ2",
+      "w1359"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17589"
+    },
+    {
+     "line": 150,
+     "aspect": "appearance",
+     "words": "prisoners wore the same vacant stares",
+     "occ": [
+      "w53",
+      "w3139",
+      "w20occ153",
+      "w1018occ4",
+      "w7713",
+      "w7612"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w53"
+    },
+    {
+     "line": 150,
+     "aspect": "structure",
+     "words": "Compliance = Safety\" glyphs glowing on containment fields",
+     "occ": [
+      "w8406",
+      "p17588",
+      "w8539",
+      "p107occ33",
+      "w9137",
+      "w1837",
+      "w605occ6",
+      "w3056",
+      "w3303occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w8406"
+    },
+    {
+     "line": 150,
+     "aspect": "surroundings",
+     "words": "containment fields that looked exactly like the ones surrounding failing anchor points",
+     "occ": [
+      "w3056",
+      "w3303occ2",
+      "w60occ110",
+      "w1132",
+      "w1139",
+      "w32occ6",
+      "w20occ154",
+      "w1377",
+      "w2685",
+      "w4900",
+      "w278occ3",
+      "w950occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3056"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 549,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w3056",
+   "surface": "containment fields",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    150
+   ],
+   "context_lines": [
+    148,
+    150,
+    152
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 150,
+     "aspect": "appearance",
+     "words": "modern black sites",
+     "occ": [
+      "w17589",
+      "w2923occ2",
+      "w1359"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17589"
+    },
+    {
+     "line": 150,
+     "aspect": "appearance",
+     "words": "Compliance = Safety\" glyphs glowing",
+     "occ": [
+      "w8406",
+      "p17588",
+      "w8539",
+      "p107occ33",
+      "w9137",
+      "w1837"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w8406"
+    },
+    {
+     "line": 150,
+     "aspect": "structure",
+     "words": "containment fields",
+     "occ": [
+      "w3056",
+      "w3303occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3056"
+    },
+    {
+     "line": 150,
+     "aspect": "spatial",
+     "words": "surrounding failing anchor points",
+     "occ": [
+      "w2685",
+      "w4900",
+      "w278occ3",
+      "w950occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w2685"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 548,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ179",
+   "surface": "the circular depression",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    170
+   ],
+   "context_lines": [
+    168,
+    170,
+    172
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 170,
+     "aspect": "shape_size",
+     "words": "circular depression",
+     "occ": [
+      "w8194occ2",
+      "w5194"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w8194occ2"
+    },
+    {
+     "line": 170,
+     "aspect": "structure",
+     "words": "symbols carved into the stone",
+     "occ": [
+      "w6460",
+      "w443occ3",
+      "w65occ11",
+      "w20occ181",
+      "w340occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w6460"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 170,
+     "aspect": "surroundings",
+     "words": "ancient systems embedded in the stone"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 590,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ53",
+   "surface": "The circular depression",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    196
+   ],
+   "context_lines": [
+    194,
+    196,
+    198
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 196,
+     "aspect": "appearance",
+     "words": "The circular depression",
+     "occ": [
+      "w10occ53",
+      "w8194occ3",
+      "w5194occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ53"
+    },
+    {
+     "line": 196,
+     "aspect": "spatial",
+     "words": "around them",
+     "occ": [
+      "w267occ10",
+      "w147occ24"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w267occ10"
+    },
+    {
+     "line": 198,
+     "aspect": "light_atmosphere",
+     "words": "audible groans of strained spacetime",
+     "occ": [
+      "w4876",
+      "w10891",
+      "w38occ146",
+      "w4656",
+      "w13116"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w4876"
+    },
+    {
+     "line": 198,
+     "aspect": "light_atmosphere",
+     "words": "The air became thick as honey, then thin as vacuum in alternating waves",
+     "occ": [
+      "w10occ54",
+      "w1245occ4",
+      "w329occ4",
+      "w6862occ2",
+      "w52occ35",
+      "w13294",
+      "p26occ129",
+      "w235occ4",
+      "w955",
+      "w52occ36",
+      "w13054",
+      "w19occ69",
+      "w16814",
+      "w1350"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ54"
+    },
+    {
+     "line": 198,
+     "aspect": "light_atmosphere",
+     "words": "Thang's enhanced senses detected gravitational anomalies",
+     "occ": [
+      "w17125occ19",
+      "p117occ47",
+      "w3189occ5",
+      "w7871occ4",
+      "w228",
+      "w4124",
+      "w6020"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17125occ19"
+    },
+    {
+     "line": 198,
+     "aspect": "light_atmosphere",
+     "words": "Rongtai's shadow magic was stretched across dimensions",
+     "occ": [
+      "w17130occ19",
+      "p117occ48",
+      "w799occ15",
+      "w288occ11",
+      "w69occ45",
+      "w1020occ2",
+      "w84occ12",
+      "w250occ13"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17130occ19"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 517,
+    "generated_tokens": 98,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ36",
+   "surface": "a portal",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    196
+   ],
+   "context_lines": [
+    194,
+    196,
+    198
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 196,
+     "aspect": "appearance",
+     "words": "circular depression",
+     "occ": [
+      "w8194occ3",
+      "w5194occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w8194occ3"
+    },
+    {
+     "line": 196,
+     "aspect": "structure",
+     "words": "architectural feature",
+     "occ": [
+      "w9104",
+      "w10557"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w9104"
+    },
+    {
+     "line": 198,
+     "aspect": "light_atmosphere",
+     "words": "audible groans of strained spacetime",
+     "occ": [
+      "w4876",
+      "w10891",
+      "w38occ146",
+      "w4656",
+      "w13116"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w4876"
+    },
+    {
+     "line": 198,
+     "aspect": "light_atmosphere",
+     "words": "air became thick as honey",
+     "occ": [
+      "w1245occ4",
+      "w329occ4",
+      "w6862occ2",
+      "w52occ35",
+      "w13294"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1245occ4"
+    },
+    {
+     "line": 198,
+     "aspect": "light_atmosphere",
+     "words": "thin as vacuum",
+     "occ": [
+      "w955",
+      "w52occ36",
+      "w13054"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w955"
+    },
+    {
+     "line": 198,
+     "aspect": "light_atmosphere",
+     "words": "alternating waves",
+     "occ": [
+      "w16814",
+      "w1350"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w16814"
+    },
+    {
+     "line": 198,
+     "aspect": "light_atmosphere",
+     "words": "gravitational anomalies",
+     "occ": [
+      "w4124",
+      "w6020"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w4124"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 196,
+     "aspect": "new place",
+     "words": "realms",
+     "occ": [
+      "w284occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w284occ3"
+    },
+    {
+     "line": 196,
+     "aspect": "new place",
+     "words": "geographical location",
+     "occ": [
+      "w14093occ2",
+      "w5048occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w14093occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 106,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w629",
+   "surface": "cracks of absolute void",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    200
+   ],
+   "context_lines": [
+    198,
+    200,
+    202
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 200,
+     "aspect": "appearance",
+     "words": "cracks of absolute void",
+     "occ": [
+      "w629",
+      "w38occ148",
+      "w972",
+      "w1123"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w629"
+    },
+    {
+     "line": 200,
+     "aspect": "appearance",
+     "words": "not darkness",
+     "occ": [
+      "w51occ22",
+      "w1694occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w51occ22"
+    },
+    {
+     "line": 200,
+     "aspect": "appearance",
+     "words": "actual absence of existence",
+     "occ": [
+      "w1243",
+      "w1703",
+      "w38occ149",
+      "w377occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1243"
+    },
+    {
+     "line": 200,
+     "aspect": "surroundings",
+     "words": "pulled at their consciousness like spiritual quicksand",
+     "occ": [
+      "w6885",
+      "w220occ7",
+      "w48occ39",
+      "w30occ13",
+      "w32occ9",
+      "w10617occ2",
+      "w17735"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w6885"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 505,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ37",
+   "surface": "a gateway",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    204
+   ],
+   "context_lines": [
+    202,
+    204,
+    206
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 204,
+     "aspect": "structure",
+     "words": "a gateway",
+     "occ": [
+      "w27occ37",
+      "w8896"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ37"
+    },
+    {
+     "line": 204,
+     "aspect": "light_atmosphere",
+     "words": "impossible beauty",
+     "occ": [
+      "w802occ3",
+      "w2571"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w802occ3"
+    },
+    {
+     "line": 204,
+     "aspect": "surroundings",
+     "words": "realms where different laws of physics held sway",
+     "occ": [
+      "w284occ4",
+      "w29occ10",
+      "w390occ5",
+      "w4125occ2",
+      "w38occ152",
+      "w2997occ2",
+      "w2243occ3",
+      "w17487"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w284occ4"
+    },
+    {
+     "line": 204,
+     "aspect": "spatial",
+     "words": "opened onto vistas",
+     "occ": [
+      "w1407occ2",
+      "w503",
+      "w17736"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1407occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 204,
+     "aspect": "new place",
+     "words": "The Northern Eye",
+     "occ": [
+      "w10occ56",
+      "w4131occ4",
+      "w17710occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ56"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 525,
+    "generated_tokens": 57,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ227",
+   "surface": "the heart of the ancient network",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    206
+   ],
+   "context_lines": [
+    204,
+    206,
+    208
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 206,
+     "aspect": "spatial",
+     "words": "through the portal",
+     "occ": [
+      "w35occ21",
+      "w20occ226",
+      "w2280occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w35occ21"
+    },
+    {
+     "line": 208,
+     "aspect": "appearance",
+     "words": "crystalline structures",
+     "occ": [
+      "w36occ2",
+      "w779occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w36occ2"
+    },
+    {
+     "line": 208,
+     "aspect": "appearance",
+     "words": "geometric forms",
+     "occ": [
+      "w1175occ8",
+      "w456occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1175occ8"
+    },
+    {
+     "line": 208,
+     "aspect": "light_atmosphere",
+     "words": "eternal flame",
+     "occ": [
+      "w49",
+      "w5258occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w49"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 206,
+     "aspect": "new place",
+     "words": "the Northern Eye"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 586,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ252",
+   "surface": "the Sealed Passage",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    220
+   ],
+   "context_lines": [
+    218,
+    220,
+    222
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 583,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ40",
+   "surface": "a crystal pedestal",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    228
+   ],
+   "context_lines": [
+    226,
+    228,
+    230
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 228,
+     "aspect": "appearance",
+     "words": "crystal pedestal",
+     "occ": [
+      "w1113occ3",
+      "w14772"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1113occ3"
+    },
+    {
+     "line": 228,
+     "aspect": "spatial",
+     "words": "in the space between the portal and their current location",
+     "occ": [
+      "w19occ72",
+      "w20occ260",
+      "w190occ8",
+      "w22occ17",
+      "w20occ261",
+      "w2280occ5",
+      "w24occ91",
+      "w48occ46",
+      "w580occ9",
+      "w5048occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w19occ72"
+    },
+    {
+     "line": 228,
+     "aspect": "structure",
+     "words": "The structure pulsed with energies",
+     "occ": [
+      "w10occ68",
+      "w1594occ9",
+      "w2167occ3",
+      "w88occ48",
+      "w6055occ5"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ68"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ260",
+   "surface": "the space between the portal and their current location",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    228
+   ],
+   "context_lines": [
+    226,
+    228,
+    230
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 228,
+     "aspect": "spatial",
+     "words": "in the space between the portal and their current location",
+     "occ": [
+      "w19occ72",
+      "w20occ260",
+      "w190occ8",
+      "w22occ17",
+      "w20occ261",
+      "w2280occ5",
+      "w24occ91",
+      "w48occ46",
+      "w580occ9",
+      "w5048occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w19occ72"
+    },
+    {
+     "line": 228,
+     "aspect": "structure",
+     "words": "crystal pedestal",
+     "occ": [
+      "w1113occ3",
+      "w14772"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1113occ3"
+    },
+    {
+     "line": 228,
+     "aspect": "material",
+     "words": "crystal",
+     "occ": [
+      "w1113occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1113occ3"
+    },
+    {
+     "line": 228,
+     "aspect": "light_atmosphere",
+     "words": "energies that spoke of significance",
+     "occ": [
+      "w6055occ5",
+      "w60occ183",
+      "w2216occ11",
+      "w38occ177",
+      "w10878occ8"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w6055occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ70",
+   "surface": "The crystal stylus",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    234
+   ],
+   "context_lines": [
+    232,
+    234,
+    236
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 234,
+     "aspect": "appearance",
+     "words": "crystal stylus",
+     "occ": [
+      "w1113occ4",
+      "w17750"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1113occ4"
+    },
+    {
+     "line": 234,
+     "aspect": "material",
+     "words": "crystal",
+     "occ": [
+      "w1113occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1113occ4"
+    },
+    {
+     "line": 234,
+     "aspect": "shape_size",
+     "words": "faceted surface",
+     "occ": [
+      "w15510",
+      "w398occ5"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w15510"
+    },
+    {
+     "line": 234,
+     "aspect": "light_atmosphere",
+     "words": "chilled Thang's fingers",
+     "occ": [
+      "w17751",
+      "w17125occ22",
+      "p117occ54",
+      "w1757occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17751"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 463,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w233occ4",
+   "surface": "A physical void",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    238
+   ],
+   "context_lines": [
+    236,
+    238,
+    240
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 238,
+     "aspect": "appearance",
+     "words": "A physical void opened behind his sternum",
+     "occ": [
+      "w233occ4",
+      "w192occ9",
+      "w1123occ2",
+      "w1407occ3",
+      "w2506occ4",
+      "w136occ40",
+      "w15087"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w233occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 499,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ41",
+   "surface": "a labyrinthine EULA scroll",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    242
+   ],
+   "context_lines": [
+    240,
+    242,
+    244
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 242,
+     "aspect": "new place",
+     "words": "the fundamental equations of reality itself",
+     "occ": [
+      "w20occ273",
+      "w755occ11",
+      "w3454",
+      "w38occ182",
+      "w62occ8",
+      "w271occ18"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ273"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 500,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w17763",
+   "surface": "PHOENIX HOST",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    250
+   ],
+   "context_lines": [
+    248,
+    250,
+    252
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 250,
+     "aspect": "new place",
+     "words": "PHOENIX HOST",
+     "occ": [
+      "w17763",
+      "w10090"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17763"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 502,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w15196",
+   "surface": "VOID SCRIBE",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    252
+   ],
+   "context_lines": [
+    250,
+    252,
+    254
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 252,
+     "aspect": "new place",
+     "words": "VOID SCRIBE",
+     "occ": [
+      "w15196",
+      "w17764"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w15196"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 477,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ75",
+   "surface": "The Solar Throne",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    260,
+    304
+   ],
+   "context_lines": [
+    258,
+    260,
+    262,
+    302,
+    304,
+    306
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 900,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ287",
+   "surface": "the Shadow Seat",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    260
+   ],
+   "context_lines": [
+    258,
+    260,
+    262
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 627,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ289",
+   "surface": "the ancient roads",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    260
+   ],
+   "context_lines": [
+    258,
+    260,
+    262
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 260,
+     "aspect": "spatial",
+     "words": "lead to the destinations"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 260,
+     "aspect": "new place",
+     "words": "The Solar Throne",
+     "occ": [
+      "w10occ75",
+      "w17116occ3",
+      "w17765"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ75"
+    },
+    {
+     "line": 260,
+     "aspect": "new place",
+     "words": "the Shadow Seat",
+     "occ": [
+      "w20occ287",
+      "w4417occ2",
+      "w17766"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ287"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 627,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ291",
+   "surface": "the destinations",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    260
+   ],
+   "context_lines": [
+    258,
+    260,
+    262
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 626,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ356",
+   "surface": "the Network",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    314
+   ],
+   "context_lines": [
+    312,
+    314,
+    316
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 314,
+     "aspect": "new place",
+     "words": "the stellar pathway",
+     "occ": [
+      "w20occ355",
+      "w3071occ12",
+      "w5136occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ355"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 566,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ86",
+   "surface": "The Solar Realm",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    290,
+    328
+   ],
+   "context_lines": [
+    288,
+    290,
+    292,
+    326,
+    328,
+    330
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 290,
+     "aspect": "appearance",
+     "words": "blazed with the intensity of stellar fire",
+     "occ": [
+      "w7083",
+      "w88occ59",
+      "w20occ311",
+      "w1657occ2",
+      "w38occ217",
+      "w3071occ7",
+      "w3135occ15"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w7083"
+    },
+    {
+     "line": 290,
+     "aspect": "light_atmosphere",
+     "words": "radiance speaking of destinations",
+     "occ": [
+      "w1728",
+      "w2188occ3",
+      "w38occ218",
+      "w7116occ5"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1728"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 745,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ46",
+   "surface": "a pathway",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    290
+   ],
+   "context_lines": [
+    288,
+    290,
+    292
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 290,
+     "aspect": "appearance",
+     "words": "blazed with the intensity of stellar fire",
+     "occ": [
+      "w7083",
+      "w88occ59",
+      "w20occ311",
+      "w1657occ2",
+      "w38occ217",
+      "w3071occ7",
+      "w3135occ15"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w7083"
+    },
+    {
+     "line": 290,
+     "aspect": "light_atmosphere",
+     "words": "radiance speaking of destinations",
+     "occ": [
+      "w1728",
+      "w2188occ3",
+      "w38occ218",
+      "w7116occ5"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1728"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 594,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ88",
+   "surface": "The Ethereal Kingdoms",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    294
+   ],
+   "context_lines": [
+    292,
+    294,
+    296
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 294,
+     "aspect": "appearance",
+     "words": "a road that seemed to exist in multiple dimensions simultaneously, its form shifting and changing",
+     "occ": [
+      "w27occ47",
+      "w14154",
+      "w60occ233",
+      "w780occ18",
+      "w71occ176",
+      "w660occ4",
+      "w19occ93",
+      "w1860occ14",
+      "w250occ19",
+      "w251occ3",
+      "p26occ188",
+      "w265occ30",
+      "w25occ5",
+      "w173occ3",
+      "w24occ122",
+      "w5796occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ47"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 294,
+     "aspect": "spatial",
+     "words": "indicated a road"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 575,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ47",
+   "surface": "a road",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    294
+   ],
+   "context_lines": [
+    292,
+    294,
+    296
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 294,
+     "aspect": "appearance",
+     "words": "a road that seemed to exist in multiple dimensions simultaneously",
+     "occ": [
+      "w27occ47",
+      "w14154",
+      "w60occ233",
+      "w780occ18",
+      "w71occ176",
+      "w660occ4",
+      "w19occ93",
+      "w1860occ14",
+      "w250occ19",
+      "w251occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ47"
+    },
+    {
+     "line": 294,
+     "aspect": "shape_size",
+     "words": "its form shifting and changing",
+     "occ": [
+      "w265occ30",
+      "w25occ5",
+      "w173occ3",
+      "w24occ122",
+      "w5796occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w265occ30"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 572,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ317",
+   "surface": "the Ethereal Realm",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    296
+   ],
+   "context_lines": [
+    294,
+    296,
+    298
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 294,
+     "aspect": "appearance",
+     "words": "a road that seemed to exist in multiple dimensions simultaneously, its form shifting and changing in ways that spoke of destinations where the normal boundaries between realities held no meaning",
+     "occ": [
+      "w27occ47",
+      "w14154",
+      "w60occ233",
+      "w780occ18",
+      "w71occ176",
+      "w660occ4",
+      "w19occ93",
+      "w1860occ14",
+      "w250occ19",
+      "w251occ3",
+      "p26occ188",
+      "w265occ30",
+      "w25occ5",
+      "w173occ3",
+      "w24occ122",
+      "w5796occ2",
+      "w19occ94",
+      "w1196occ8",
+      "w60occ234",
+      "w2216occ12",
+      "w38occ219",
+      "w7116occ6",
+      "w29occ23",
+      "w20occ316",
+      "w5638occ19",
+      "w432occ8",
+      "w22occ22",
+      "w8104occ10",
+      "w2243occ8",
+      "w828occ4",
+      "w1131occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ47"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 296,
+     "aspect": "new place",
+     "words": "the Ethereal Realm",
+     "occ": [
+      "w20occ317",
+      "w11occ7",
+      "w14occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ317"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 556,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ321",
+   "surface": "the stellar pathway",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    300,
+    318
+   ],
+   "context_lines": [
+    298,
+    300,
+    302,
+    316,
+    318,
+    320
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 300,
+     "aspect": "appearance",
+     "words": "blazed with the intensity of solar fire",
+     "occ": [
+      "w7083occ2",
+      "w88occ62",
+      "w20occ322",
+      "w1657occ3",
+      "w38occ225",
+      "w3083occ4",
+      "w3135occ16"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w7083occ2"
+    },
+    {
+     "line": 318,
+     "aspect": "spatial",
+     "words": "between dimensions",
+     "occ": [
+      "w22occ25",
+      "w250occ21"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w22occ25"
+    },
+    {
+     "line": 320,
+     "aspect": "appearance",
+     "words": "stellar plasma",
+     "occ": [
+      "w3071occ15",
+      "w10801"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3071occ15"
+    },
+    {
+     "line": 320,
+     "aspect": "appearance",
+     "words": "crystalline void-spaces",
+     "occ": [
+      "w36occ6",
+      "w1123occ5",
+      "p189occ14",
+      "w21occ6"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w36occ6"
+    },
+    {
+     "line": 320,
+     "aspect": "spatial",
+     "words": "between universes",
+     "occ": [
+      "w22occ27",
+      "w17788"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w22occ27"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 727,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ338",
+   "surface": "the stellar realms",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    304
+   ],
+   "context_lines": [
+    302,
+    304,
+    306
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 626,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ354",
+   "surface": "the realms",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    312
+   ],
+   "context_lines": [
+    310,
+    312,
+    314
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 658,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ385",
+   "surface": "the Solar Realm",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    352
+   ],
+   "context_lines": [
+    350,
+    352,
+    354
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 352,
+     "aspect": "terrain",
+     "words": "an asteroid field",
+     "occ": [
+      "w1138occ7",
+      "w16113",
+      "w125"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1138occ7"
+    },
+    {
+     "line": 352,
+     "aspect": "light_atmosphere",
+     "words": "the cold vacuum",
+     "occ": [
+      "w20occ386",
+      "w2268occ2",
+      "w13054occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ386"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 352,
+     "aspect": "new place",
+     "words": "the Solar Realm",
+     "occ": [
+      "w20occ385",
+      "w17116occ11",
+      "w14occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ385"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 607,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w1138occ7",
+   "surface": "an asteroid field",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    352
+   ],
+   "context_lines": [
+    350,
+    352,
+    354
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 352,
+     "aspect": "terrain",
+     "words": "an asteroid field",
+     "occ": [
+      "w1138occ7",
+      "w16113",
+      "w125"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1138occ7"
+    },
+    {
+     "line": 352,
+     "aspect": "light_atmosphere",
+     "words": "the cold vacuum",
+     "occ": [
+      "w20occ386",
+      "w2268occ2",
+      "w13054occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ386"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 352,
+     "aspect": "new place",
+     "words": "the Solar Realm",
+     "occ": [
+      "w20occ385",
+      "w17116occ11",
+      "w14occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ385"
+    },
+    {
+     "line": 352,
+     "aspect": "new place",
+     "words": "the Solar Realm",
+     "occ": [
+      "w20occ385",
+      "w17116occ11",
+      "w14occ4"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ385"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 607,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w27occ61",
+   "surface": "a communication array",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    360
+   ],
+   "context_lines": [
+    358,
+    360,
+    362
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 360,
+     "aspect": "shape_size",
+     "words": "the size of a small solar system",
+     "occ": [
+      "w20occ392",
+      "w1502",
+      "w38occ271",
+      "w27occ62",
+      "w1634occ2",
+      "w3083occ7",
+      "w382occ8"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ392"
+    },
+    {
+     "line": 360,
+     "aspect": "structure",
+     "words": "communication array",
+     "occ": [
+      "w996occ3",
+      "w14316"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w996occ3"
+    },
+    {
+     "line": 362,
+     "aspect": "material",
+     "words": "crystal matrices",
+     "occ": [
+      "w1113occ6",
+      "w86occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1113occ6"
+    },
+    {
+     "line": 362,
+     "aspect": "terrain",
+     "words": "asteroids",
+     "occ": [
+      "w16479"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w16479"
+    },
+    {
+     "line": 362,
+     "aspect": "structure",
+     "words": "infrastructure",
+     "occ": [
+      "w59occ10"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w59occ10"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w530occ11",
+   "surface": "this sector of reality",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    362
+   ],
+   "context_lines": [
+    360,
+    362,
+    364
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 360,
+     "aspect": "shape_size",
+     "words": "the size of a small solar system",
+     "occ": [
+      "w20occ392",
+      "w1502",
+      "w38occ271",
+      "w27occ62",
+      "w1634occ2",
+      "w3083occ7",
+      "w382occ8"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ392"
+    },
+    {
+     "line": 360,
+     "aspect": "structure",
+     "words": "communication array",
+     "occ": [
+      "w996occ3",
+      "w14316"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w996occ3"
+    },
+    {
+     "line": 360,
+     "aspect": "terrain",
+     "words": "asteroid",
+     "occ": [
+      "w16113occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w16113occ3"
+    },
+    {
+     "line": 360,
+     "aspect": "water",
+     "words": "solar wind",
+     "occ": [
+      "w3083occ6",
+      "w579occ3"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3083occ6"
+    },
+    {
+     "line": 362,
+     "aspect": "material",
+     "words": "crystal matrices",
+     "occ": [
+      "w1113occ6",
+      "w86occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w1113occ6"
+    },
+    {
+     "line": 362,
+     "aspect": "structure",
+     "words": "infrastructure",
+     "occ": [
+      "w59occ10"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w59occ10"
+    },
+    {
+     "line": 362,
+     "aspect": "surroundings",
+     "words": "weapons",
+     "occ": [
+      "w3042occ2"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3042occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 362,
+     "aspect": "new place",
+     "words": "stellar pathway",
+     "occ": [
+      "w3071occ16",
+      "w5136occ8"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w3071occ16"
+    },
+    {
+     "line": 362,
+     "aspect": "new place",
+     "words": "dimensional resonance",
+     "occ": [
+      "w95occ5",
+      "w496occ5"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w95occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 86,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w17799",
+   "surface": "thrones",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    374
+   ],
+   "context_lines": [
+    372,
+    374,
+    376
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 374,
+     "aspect": "structure",
+     "words": "thrones that had stood vacant for too long",
+     "occ": [
+      "w17799",
+      "w60occ312",
+      "w98occ102",
+      "w464occ4",
+      "w7713occ4",
+      "w324occ40",
+      "w2041occ3",
+      "w2024occ5"
+     ],
+     "ref": "blood_and_legacy/pass_through_shadow_and_flame#w17799"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 591,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ103",
+   "surface": "the soil",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w443occ2",
+   "surface": "carved stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ175",
+   "surface": "the stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ208",
+   "surface": "the heart",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w36occ2",
+   "surface": "crystalline structures",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ240",
+   "surface": "the crystalline landscape",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w10occ62",
+   "surface": "The Record of Intent",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w3071occ15",
+   "surface": "stellar plasma",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w36occ6",
+   "surface": "crystalline void-spaces",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w20occ386",
+   "surface": "the cold vacuum",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "blood_and_legacy/pass_through_shadow_and_flame#w799occ25",
+   "surface": "shadow and flame",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Falcon Ridge",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w10",
+    "blood_and_legacy/pass_through_shadow_and_flame#w10749",
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ3"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w14716",
+    "blood_and_legacy/pass_through_shadow_and_flame#w14716",
+    "blood_and_legacy/pass_through_shadow_and_flame#w14716"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the valley",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w10",
+    "blood_and_legacy/pass_through_shadow_and_flame#w14716",
+    "blood_and_legacy/pass_through_shadow_and_flame#w10749",
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ3",
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ3",
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ3",
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the agricultural communities scattered throughout the valley",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w14716"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the agricultural communities",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "wilderness",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w2715"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w10749occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the pathways that had carried them beyond the boundaries of normal human experience",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w122occ7"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ409"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the spaces between dimensions",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w530occ6"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ281"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Descent",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ138"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ138"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Khe",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w17712occ6"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w17712occ6"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "prison corridors",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w2976occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w3307"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Anunnaki laboratories",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w2976occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w2976occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "neural calibrators",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w2976occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w1037"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "crystalline consciousness",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w2976occ2"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w36"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "realms",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w27occ36"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w284occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "geographical location",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w27occ36"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w14093occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Northern Eye",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w27occ37"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w10occ56"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the fundamental equations of reality itself",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w27occ41"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ273"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "PHOENIX HOST",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w17763"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w17763"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "VOID SCRIBE",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w15196"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w15196"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The Solar Throne",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ289"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w10occ75"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Shadow Seat",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ289"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ287"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the stellar pathway",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ356"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ355"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Ethereal Realm",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ317"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ317"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Solar Realm",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ385",
+    "blood_and_legacy/pass_through_shadow_and_flame#w1138occ7",
+    "blood_and_legacy/pass_through_shadow_and_flame#w1138occ7"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ385",
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ385",
+    "blood_and_legacy/pass_through_shadow_and_flame#w20occ385"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "stellar pathway",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w530occ11"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w3071occ16"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "dimensional resonance",
+   "seen_in": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w530occ11"
+   ],
+   "refs": [
+    "blood_and_legacy/pass_through_shadow_and_flame#w95occ5"
+   ],
+   "already_discovered": false
+  }
+ ],
+ "counts": {
+  "places": 67,
+  "skipped": 11,
+  "described": 52,
+  "no description": 14,
+  "unresolved": 1,
+  "incomplete": 0,
+  "facts": 223,
+  "unverified": 9,
+  "unauthorized": 5,
+  "unparsed_lines": 0,
+  "new_candidates": 10,
+  "model_seconds": 86.0
+ },
+ "seconds_total": 86.3,
+ "chapter_number": "064",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "1d32093ba18f"
+ },
+ "source": {
+  "path": "book_11_blood_and_legacy/064_pass_through_shadow_and_flame.md",
+  "sha256": "863e059b42bf4dcfa662713fb2ce3d999edea41be0934fbd52c8b6746386b7c7"
+ },
+ "discovery": {
+  "file": "064 locations.json",
+  "sha256": "1d32093ba18f3f622d405d484a64334e4935c7303b7a2d10042e0a8b4bd015e1",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

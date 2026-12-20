@@ -1,0 +1,1416 @@
+{
+ "chapter": "sage_saga/the_first_lesson",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "sage_saga/the_first_lesson#w6114",
+   "surface": "Crystalline Sanctuary Entrance",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9
+   ],
+   "context_lines": [
+    8,
+    9,
+    10
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 411,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w6173",
+   "surface": "Sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    9
+   ],
+   "context_lines": [
+    8,
+    9,
+    10
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 406,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w4884occ6",
+   "surface": "sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    83,
+    104,
+    107
+   ],
+   "context_lines": [
+    82,
+    83,
+    84,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 83,
+     "aspect": "surroundings",
+     "words": "Outside their sanctuary",
+     "occ": [
+      "w3475",
+      "w48occ18",
+      "w4884occ6"
+     ],
+     "ref": "sage_saga/the_first_lesson#w3475"
+    },
+    {
+     "line": 83,
+     "aspect": "light_atmosphere",
+     "words": "aurora danced across skies",
+     "occ": [
+      "w5961",
+      "w5920",
+      "w84occ3",
+      "w3554"
+     ],
+     "ref": "sage_saga/the_first_lesson#w5961"
+    },
+    {
+     "line": 83,
+     "aspect": "light_atmosphere",
+     "words": "reflected the transformed world's new magnetic patterns",
+     "occ": [
+      "w1653occ2",
+      "w20occ98",
+      "w483occ2",
+      "w510",
+      "p117occ6",
+      "w523",
+      "w6028",
+      "w97occ5"
+     ],
+     "ref": "sage_saga/the_first_lesson#w1653occ2"
+    },
+    {
+     "line": 104,
+     "aspect": "structure",
+     "words": "sanctuary's central chamber",
+     "occ": [
+      "w4884occ7",
+      "p117occ7",
+      "w2636",
+      "w2662"
+     ],
+     "ref": "sage_saga/the_first_lesson#w4884occ7"
+    },
+    {
+     "line": 107,
+     "aspect": "spatial",
+     "words": "in their sanctuary",
+     "occ": [
+      "w19occ26",
+      "w48occ21",
+      "w4884occ8"
+     ],
+     "ref": "sage_saga/the_first_lesson#w19occ26"
+    },
+    {
+     "line": 107,
+     "aspect": "surroundings",
+     "words": "shared space",
+     "occ": [
+      "w509",
+      "w190occ6"
+     ],
+     "ref": "sage_saga/the_first_lesson#w509"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 861,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w85occ16",
+   "surface": "probability space",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    150,
+    239
+   ],
+   "context_lines": [
+    149,
+    150,
+    151,
+    238,
+    239,
+    240
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 150,
+     "aspect": "structure",
+     "words": "crystalline matrices",
+     "occ": [
+      "w36occ4",
+      "w86occ9"
+     ],
+     "ref": "sage_saga/the_first_lesson#w36occ4"
+    },
+    {
+     "line": 150,
+     "aspect": "spatial",
+     "words": "archival chamber",
+     "occ": [
+      "w6560",
+      "w2662occ2"
+     ],
+     "ref": "sage_saga/the_first_lesson#w6560"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 150,
+     "aspect": "new place",
+     "words": "First Tongue sequence",
+     "occ": [
+      "w1678occ29",
+      "w2047occ29",
+      "w6490occ10"
+     ],
+     "ref": "sage_saga/the_first_lesson#w1678occ29"
+    },
+    {
+     "line": 150,
+     "aspect": "new place",
+     "words": "Deep Grammar principles",
+     "occ": [
+      "w4156occ22",
+      "w6476occ17",
+      "w3863occ15"
+     ],
+     "ref": "sage_saga/the_first_lesson#w4156occ22"
+    },
+    {
+     "line": 239,
+     "aspect": "new place",
+     "words": "Deep Grammar relationships",
+     "occ": [
+      "w4156occ29",
+      "w6476occ22",
+      "w707occ13"
+     ],
+     "ref": "sage_saga/the_first_lesson#w4156occ29"
+    },
+    {
+     "line": 239,
+     "aspect": "new place",
+     "words": "probability space",
+     "occ": [
+      "w85occ22",
+      "w190occ9"
+     ],
+     "ref": "sage_saga/the_first_lesson#w85occ22"
+    },
+    {
+     "line": 240,
+     "aspect": "new place",
+     "words": "Deep Waters",
+     "occ": [
+      "w4156occ30",
+      "w6160occ6"
+     ],
+     "ref": "sage_saga/the_first_lesson#w4156occ30"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 789,
+    "generated_tokens": 73,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w112occ15",
+   "surface": "harmonic space",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    62
+   ],
+   "context_lines": [
+    61,
+    62,
+    63
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 62,
+     "aspect": "new place",
+     "words": "harmonic space",
+     "occ": [
+      "w112occ15",
+      "w190occ4"
+     ],
+     "ref": "sage_saga/the_first_lesson#w112occ15"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 556,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w2849",
+   "surface": "Living Laboratory Sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    47
+   ],
+   "context_lines": [
+    46,
+    47,
+    48
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 406,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w192",
+   "surface": "physical space",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    59
+   ],
+   "context_lines": [
+    58,
+    59,
+    60
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 59,
+     "aspect": "structure",
+     "words": "crystalline formations",
+     "occ": [
+      "w36occ2",
+      "w1389occ2"
+     ],
+     "ref": "sage_saga/the_first_lesson#w36occ2"
+    },
+    {
+     "line": 59,
+     "aspect": "structure",
+     "words": "structures",
+     "occ": [
+      "w779"
+     ],
+     "ref": "sage_saga/the_first_lesson#w779"
+    },
+    {
+     "line": 59,
+     "aspect": "spatial",
+     "words": "physical space",
+     "occ": [
+      "w192",
+      "w190occ3"
+     ],
+     "ref": "sage_saga/the_first_lesson#w192"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 557,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w85occ4",
+   "surface": "probability dimensions",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    59
+   ],
+   "context_lines": [
+    58,
+    59,
+    60
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 59,
+     "aspect": "new place",
+     "words": "probability dimensions",
+     "occ": [
+      "w85occ4",
+      "w250occ2"
+     ],
+     "ref": "sage_saga/the_first_lesson#w85occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 557,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w48occ30",
+   "surface": "their sanctuary",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    128
+   ],
+   "context_lines": [
+    127,
+    128,
+    129
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 128,
+     "aspect": "surroundings",
+     "words": "universe itself changing around their sanctuary",
+     "occ": [
+      "w3472",
+      "w271occ25",
+      "w5796",
+      "w267occ3",
+      "w48occ30",
+      "w4884occ9"
+     ],
+     "ref": "sage_saga/the_first_lesson#w3472"
+    },
+    {
+     "line": 128,
+     "aspect": "spatial",
+     "words": "around their sanctuary",
+     "occ": [
+      "w267occ3",
+      "w48occ30",
+      "w4884occ9"
+     ],
+     "ref": "sage_saga/the_first_lesson#w267occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 510,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w3554",
+   "surface": "skies",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    83
+   ],
+   "context_lines": [
+    82,
+    83,
+    84
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 83,
+     "aspect": "light_atmosphere",
+     "words": "aurora danced across skies",
+     "occ": [
+      "w5961",
+      "w5920",
+      "w84occ3",
+      "w3554"
+     ],
+     "ref": "sage_saga/the_first_lesson#w5961"
+    },
+    {
+     "line": 83,
+     "aspect": "light_atmosphere",
+     "words": "reflected the transformed world's new magnetic patterns",
+     "occ": [
+      "w1653occ2",
+      "w20occ98",
+      "w483occ2",
+      "w510",
+      "p117occ6",
+      "w523",
+      "w6028",
+      "w97occ5"
+     ],
+     "ref": "sage_saga/the_first_lesson#w1653occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 458,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w483occ2",
+   "surface": "transformed world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    83
+   ],
+   "context_lines": [
+    82,
+    83,
+    84
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 83,
+     "aspect": "new place",
+     "words": "transformed world",
+     "occ": [
+      "w483occ2",
+      "w510"
+     ],
+     "ref": "sage_saga/the_first_lesson#w483occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 459,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w6114occ2",
+   "surface": "Crystalline Sanctuary",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    93
+   ],
+   "context_lines": [
+    92,
+    93,
+    94
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 405,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w2636",
+   "surface": "central chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    104
+   ],
+   "context_lines": [
+    103,
+    104,
+    105
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 104,
+     "aspect": "structure",
+     "words": "sanctuary's central chamber",
+     "occ": [
+      "w4884occ7",
+      "p117occ7",
+      "w2636",
+      "w2662"
+     ],
+     "ref": "sage_saga/the_first_lesson#w4884occ7"
+    },
+    {
+     "line": 104,
+     "aspect": "spatial",
+     "words": "central chamber",
+     "occ": [
+      "w2636",
+      "w2662"
+     ],
+     "ref": "sage_saga/the_first_lesson#w2636"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 577,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w95occ3",
+   "surface": "dimensional barriers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    194
+   ],
+   "context_lines": [
+    193,
+    194,
+    195
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 194,
+     "aspect": "structure",
+     "words": "dimensional barriers that separated the teaching centers",
+     "occ": [
+      "w95occ3",
+      "w3608occ3",
+      "w60occ180",
+      "w851",
+      "w20occ176",
+      "w2026occ11",
+      "w2756occ3"
+     ],
+     "ref": "sage_saga/the_first_lesson#w95occ3"
+    },
+    {
+     "line": 194,
+     "aspect": "spatial",
+     "words": "separated the teaching centers",
+     "occ": [
+      "w851",
+      "w20occ176",
+      "w2026occ11",
+      "w2756occ3"
+     ],
+     "ref": "sage_saga/the_first_lesson#w851"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 542,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w509",
+   "surface": "shared space",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    107
+   ],
+   "context_lines": [
+    106,
+    107,
+    108
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 107,
+     "aspect": "appearance",
+     "words": "harmonic frequencies that added new dimensions to their shared space",
+     "occ": [
+      "w112occ23",
+      "w113occ15",
+      "w60occ94",
+      "w317",
+      "w523occ2",
+      "w250occ3",
+      "w71occ72",
+      "w48occ22",
+      "w509",
+      "w190occ6"
+     ],
+     "ref": "sage_saga/the_first_lesson#w112occ23"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 107,
+     "aspect": "new place",
+     "words": "original identity-location",
+     "occ": [
+      "w2227",
+      "w986occ8",
+      "p189occ32",
+      "w5048occ4"
+     ],
+     "ref": "sage_saga/the_first_lesson#w2227"
+    },
+    {
+     "line": 107,
+     "aspect": "new place",
+     "words": "original identity-location",
+     "occ": [
+      "w2227",
+      "w986occ8",
+      "p189occ32",
+      "w5048occ4"
+     ],
+     "ref": "sage_saga/the_first_lesson#w2227"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 530,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w20occ139",
+   "surface": "the archival chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    150
+   ],
+   "context_lines": [
+    149,
+    150,
+    151
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 150,
+     "aspect": "structure",
+     "words": "archival chamber",
+     "occ": [
+      "w6560",
+      "w2662occ2"
+     ],
+     "ref": "sage_saga/the_first_lesson#w6560"
+    },
+    {
+     "line": 150,
+     "aspect": "material",
+     "words": "crystalline matrices",
+     "occ": [
+      "w36occ4",
+      "w86occ9"
+     ],
+     "ref": "sage_saga/the_first_lesson#w36occ4"
+    },
+    {
+     "line": 150,
+     "aspect": "water",
+     "words": "probability space",
+     "occ": [
+      "w85occ16",
+      "w190occ8"
+     ],
+     "ref": "sage_saga/the_first_lesson#w85occ16"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 556,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w6578",
+   "surface": "Distributed Star-System Network Centers",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    183
+   ],
+   "context_lines": [
+    182,
+    183,
+    184
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 411,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w6216occ5",
+   "surface": "Pythagoras Center",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    195
+   ],
+   "context_lines": [
+    194,
+    195,
+    196
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 553,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w6250occ9",
+   "surface": "Synthesis Center",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    197
+   ],
+   "context_lines": [
+    196,
+    197,
+    198
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 197,
+     "aspect": "structure",
+     "words": "The Synthesis Center",
+     "occ": [
+      "w10occ60",
+      "w6250occ9",
+      "w6586occ2"
+     ],
+     "ref": "sage_saga/the_first_lesson#w10occ60"
+    },
+    {
+     "line": 197,
+     "aspect": "spatial",
+     "words": "focal point",
+     "occ": [
+      "w6365",
+      "w279"
+     ],
+     "ref": "sage_saga/the_first_lesson#w6365"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 544,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w6426",
+   "surface": "Multidimensional Threshold",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    228
+   ],
+   "context_lines": [
+    227,
+    228,
+    229
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 228,
+     "aspect": "new place",
+     "words": "Multidimensional Threshold",
+     "occ": [
+      "w6426",
+      "w6611"
+     ],
+     "ref": "sage_saga/the_first_lesson#w6426"
+    },
+    {
+     "line": 228,
+     "aspect": "new place",
+     "words": "Planetary Matrix",
+     "occ": [
+      "w3001",
+      "w6349occ2"
+     ],
+     "ref": "sage_saga/the_first_lesson#w3001"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 411,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w3001",
+   "surface": "Planetary Matrix",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    228
+   ],
+   "context_lines": [
+    227,
+    228,
+    229
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 228,
+     "aspect": "new place",
+     "words": "Multidimensional Threshold",
+     "occ": [
+      "w6426",
+      "w6611"
+     ],
+     "ref": "sage_saga/the_first_lesson#w6426"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 410,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w2052",
+   "surface": "threshold",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    238
+   ],
+   "context_lines": [
+    237,
+    238,
+    239
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 238,
+     "aspect": "spatial",
+     "words": "between dimensions",
+     "occ": [
+      "w22occ24",
+      "w250occ4"
+     ],
+     "ref": "sage_saga/the_first_lesson#w22occ24"
+    },
+    {
+     "line": 238,
+     "aspect": "surroundings",
+     "words": "galactic regions",
+     "occ": [
+      "w3018occ4",
+      "w459occ2"
+     ],
+     "ref": "sage_saga/the_first_lesson#w3018occ4"
+    },
+    {
+     "line": 238,
+     "aspect": "structure",
+     "words": "probability matrices",
+     "occ": [
+      "w85occ21",
+      "w86occ13"
+     ],
+     "ref": "sage_saga/the_first_lesson#w85occ21"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 523,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "sage_saga/the_first_lesson#w1678occ39",
+   "surface": "First Tongue frequencies",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w4156occ27",
+   "surface": "Deep Waters",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w36",
+   "surface": "crystalline formations",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w150occ12",
+   "surface": "quantum foam",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w2972occ10",
+   "surface": "Year 3,500",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w6535occ2",
+   "surface": "Temporal consciousness",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w6381occ3",
+   "surface": "Quantum awareness",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w6525occ12",
+   "surface": "Harmonic consciousness",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w48occ31",
+   "surface": "their immediate environment",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w6551occ14",
+   "surface": "Codex",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w3449occ22",
+   "surface": "Convergence Resonance",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w36occ4",
+   "surface": "crystalline matrices",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w475occ8",
+   "surface": "geological memory",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w10occ48",
+   "surface": "The stone-dreams",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "sage_saga/the_first_lesson#w340occ2",
+   "surface": "stone-dreams",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "First Tongue sequence",
+   "seen_in": [
+    "sage_saga/the_first_lesson#w85occ16"
+   ],
+   "refs": [
+    "sage_saga/the_first_lesson#w1678occ29"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Deep Grammar principles",
+   "seen_in": [
+    "sage_saga/the_first_lesson#w85occ16"
+   ],
+   "refs": [
+    "sage_saga/the_first_lesson#w4156occ22"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Deep Grammar relationships",
+   "seen_in": [
+    "sage_saga/the_first_lesson#w85occ16"
+   ],
+   "refs": [
+    "sage_saga/the_first_lesson#w4156occ29"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "probability space",
+   "seen_in": [
+    "sage_saga/the_first_lesson#w85occ16"
+   ],
+   "refs": [
+    "sage_saga/the_first_lesson#w85occ22"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Deep Waters",
+   "seen_in": [
+    "sage_saga/the_first_lesson#w85occ16"
+   ],
+   "refs": [
+    "sage_saga/the_first_lesson#w4156occ30"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "harmonic space",
+   "seen_in": [
+    "sage_saga/the_first_lesson#w112occ15"
+   ],
+   "refs": [
+    "sage_saga/the_first_lesson#w112occ15"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "probability dimensions",
+   "seen_in": [
+    "sage_saga/the_first_lesson#w85occ4"
+   ],
+   "refs": [
+    "sage_saga/the_first_lesson#w85occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "transformed world",
+   "seen_in": [
+    "sage_saga/the_first_lesson#w483occ2"
+   ],
+   "refs": [
+    "sage_saga/the_first_lesson#w483occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "original identity-location",
+   "seen_in": [
+    "sage_saga/the_first_lesson#w509",
+    "sage_saga/the_first_lesson#w509"
+   ],
+   "refs": [
+    "sage_saga/the_first_lesson#w2227",
+    "sage_saga/the_first_lesson#w2227"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Multidimensional Threshold",
+   "seen_in": [
+    "sage_saga/the_first_lesson#w6426",
+    "sage_saga/the_first_lesson#w3001"
+   ],
+   "refs": [
+    "sage_saga/the_first_lesson#w6426",
+    "sage_saga/the_first_lesson#w6426"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Planetary Matrix",
+   "seen_in": [
+    "sage_saga/the_first_lesson#w6426"
+   ],
+   "refs": [
+    "sage_saga/the_first_lesson#w3001"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 22,
+  "skipped": 15,
+  "described": 11,
+  "no description": 11,
+  "unresolved": 0,
+  "incomplete": 0,
+  "facts": 28,
+  "unverified": 0,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 4,
+  "model_seconds": 15.8
+ },
+ "seconds_total": 16.0,
+ "chapter_number": "021",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "83a0abdc789e"
+ },
+ "source": {
+  "path": "book_04_sage_saga/021_the_first_lesson.md",
+  "sha256": "371cd67280af372e019e1196c6e87ff656e7bd0c32d9c36b8555c6875a7ed4b8"
+ },
+ "discovery": {
+  "file": "021 locations.json",
+  "sha256": "83a0abdc789e026c91737c921d8151defac8882fb7f04a6b7a63035fcd1d7e2e",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

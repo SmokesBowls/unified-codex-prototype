@@ -1,0 +1,14 @@
+{
+  "schema": "codex.spatial_regressions.v1",
+  "note": "Owner-confirmed failures (2026-12-18, chapter 036 run 1). Each case names one occurrence by line, surface and a quote from its sentence. spatial_pass checks them after every run of the chapter and reports PASS/FAIL; it never changes a reading to pass. Kept out of the prompt on purpose: a model shown these sentences would pass by copying.",
+  "cases": [
+    {"chapter": "the_ragnarok/highland_giants", "line": 54, "surface": "left", "quote": "the Giants left offerings",
+     "not_labels": ["departure"], "why": "placing offerings, not leaving a place"},
+    {"chapter": "the_ragnarok/highland_giants", "line": 10, "surface": "through", "quote": "her voice cutting through the stunned silence",
+     "not_contexts": ["physical"], "why": "figurative, not physical traversal"},
+    {"chapter": "the_ragnarok/highland_giants", "line": 22, "surface": "through", "quote": "I commune with the Aeon Keepers through the Nephoretti",
+     "context": "means", "why": "a means or medium"},
+    {"chapter": "the_ragnarok/highland_giants", "line": 56, "surface": "northward", "quote": "His thoughts drifted northward",
+     "not_contexts": ["physical"], "why": "thought, not physical travel"}
+  ]
+}

@@ -1,0 +1,5843 @@
+{
+ "chapter": "lessons_of_inheritance/anchor_points_of_time",
+ "chapter_number": "075",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "c3f5616f0a1d",
+  "descriptions_sha": "f0c3dd1a5666"
+ },
+ "source": {
+  "path": "book_14_lessons_of_inheritance/075_anchor_points_of_time.md",
+  "sha256": "919ea7d6aabcaa44f76bf7de8457b3d01e30eb7173bccf2b8b7156017343ae5d"
+ },
+ "subjects": [
+  {
+   "key": "temporal nexus",
+   "variants": [
+    {
+     "surface": "The Temporal Nexus",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w6535",
+     "occs": [
+      "w6535",
+      "w2766"
+     ],
+     "line": 4,
+     "text": "Temporal Nexus",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Temporal Nexus",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 4,
+     "words": "crystalline resonance",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36",
+     "place": "The Temporal Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "viewing portal",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w408",
+     "place": "The Temporal Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 4,
+     "words": "Green Mika's earthen domain",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2149",
+     "place": "The Temporal Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "chamber's central stone",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2662",
+     "place": "The Temporal Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "First Tree",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1678",
+     "place": "The Temporal Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "vast network of life",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2181",
+     "place": "The Temporal Nexus",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "appearance",
+     "words": "crystalline resonance",
+     "occ": [
+      "w36",
+      "w496"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "viewing portal",
+     "occ": [
+      "w408",
+      "w2280"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w408",
+     "in_pass2": true
+    },
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "Green Mika's earthen domain",
+     "occ": [
+      "w2149",
+      "w7362occ2",
+      "p117occ3",
+      "w4857",
+      "w11884"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2149",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "chamber's central stone",
+     "occ": [
+      "w2662",
+      "p117occ5",
+      "w2636",
+      "w340"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2662",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "First Tree",
+     "occ": [
+      "w1678",
+      "w18410"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1678",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "vast network of life",
+     "occ": [
+      "w2181",
+      "w2800",
+      "w38occ4",
+      "w452"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2181",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 864,
+    "generated_tokens": 86,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n4 | appearance | crystalline resonance\n4 | surroundings | viewing portal\n4 | surroundings | Green Mika's earthen domain\n6 | surroundings | chamber's central stone\n6 | surroundings | First Tree\n6 | surroundings | vast network of life"
+  },
+  {
+   "key": "green mika's earthen domain",
+   "variants": [
+    {
+     "surface": "Green Mika's earthen domain",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w2149"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2149",
+     "occs": [
+      "w2149",
+      "w7362occ2",
+      "p117occ3",
+      "w4857",
+      "w11884"
+     ],
+     "line": 4,
+     "text": "Green Mika's earthen domain",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Green Mika's earthen domain",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 4,
+     "kind": "surroundings",
+     "words": "Green Mika's earthen domain",
+     "occ": [
+      "w2149",
+      "w7362occ2",
+      "p117occ3",
+      "w4857",
+      "w11884"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2149",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 701,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n4 | surroundings | Green Mika's earthen domain"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 6,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 16,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 90,
+     "text": "chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w4897",
+     "occs": [
+      "w4897"
+     ],
+     "line": 276,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w4897occ2",
+     "occs": [
+      "w4897occ2"
+     ],
+     "line": 304,
+     "text": "Chamber",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     90,
+     90
+    ],
+    [
+     276,
+     276
+    ],
+    [
+     304,
+     304
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    16,
+    90,
+    276,
+    304
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "the chamber",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w20occ5",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 6,
+     "words": "the chamber's central stone",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w20occ5",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "Golden light",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w6917",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "the chamber",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w20occ28",
+     "place": "the chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "the portal's depths",
+     "occ": [
+      "w20occ4",
+      "w2280occ2",
+      "p117occ4",
+      "w1088"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w20occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "the vast network of life that pulsed beneath the planet's surface",
+     "occ": [
+      "w20occ6",
+      "w2181",
+      "w2800",
+      "w38occ4",
+      "w452",
+      "w60occ4",
+      "w2167",
+      "w341",
+      "w20occ7",
+      "w268",
+      "p117occ6",
+      "w398"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w20occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "Golden light was beginning to emanate from the chamber around her",
+     "occ": [
+      "w6917",
+      "w1136",
+      "w69occ6",
+      "w859",
+      "w71occ15",
+      "w6865",
+      "w63occ2",
+      "w20occ28",
+      "w2662occ2",
+      "w267",
+      "w109occ5"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w6917",
+     "in_pass2": true
+    },
+    {
+     "line": 90,
+     "kind": "surroundings",
+     "words": "beings from radically different species and cultures had gathered",
+     "occ": [
+      "w325",
+      "w63occ8",
+      "w18481",
+      "w390occ6",
+      "w1944occ2",
+      "w24occ27",
+      "w17412occ2",
+      "w98occ16",
+      "w866"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w325",
+     "in_pass2": false
+    },
+    {
+     "line": 276,
+     "kind": "surroundings",
+     "words": "the Foundation Chamber",
+     "occ": [
+      "w20occ326",
+      "w2805occ3",
+      "w4897"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w20occ326",
+     "in_pass2": false
+    },
+    {
+     "line": 304,
+     "kind": "surroundings",
+     "words": "the Foundation Chamber",
+     "occ": [
+      "w20occ358",
+      "w2805occ4",
+      "w4897occ2"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w20occ358",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.1,
+    "truncated": false,
+    "prompt_tokens": 1153,
+    "generated_tokens": 125,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n6 | surroundings | the portal's depths\n6 | surroundings | the vast network of life that pulsed beneath the planet's surface\n16 | surroundings | Golden light was beginning to emanate from the chamber around her\n90 | surroundings | beings from radically different species and cultures had gathered\n276 | surroundings | the Foundation Chamber\n304 | surroundings | the Foundation Chamber"
+  },
+  {
+   "key": "planet",
+   "variants": [
+    {
+     "surface": "the planet",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ7"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w268",
+     "occs": [
+      "w268"
+     ],
+     "line": 6,
+     "text": "planet",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the planet",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "beneath the planet's surface",
+     "occ": [
+      "w341",
+      "w20occ7",
+      "w268",
+      "p117occ6",
+      "w398"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w341",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 701,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n6 | surroundings | beneath the planet's surface"
+  },
+  {
+   "key": "first tree",
+   "variants": [
+    {
+     "surface": "the First Tree",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ215"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1678",
+     "occs": [
+      "w1678",
+      "w18410"
+     ],
+     "line": 6,
+     "text": "First Tree",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1678occ2",
+     "occs": [
+      "w1678occ2",
+      "w18410occ2"
+     ],
+     "line": 16,
+     "text": "First Tree",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1678occ3",
+     "occs": [
+      "w1678occ3",
+      "w18410occ3"
+     ],
+     "line": 188,
+     "text": "First Tree",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     188,
+     188
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the First Tree",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    16,
+    188
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 891,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place"
+  },
+  {
+   "key": "eternity",
+   "variants": [
+    {
+     "surface": "eternity",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w10068occ2"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w10068",
+     "occs": [
+      "w10068"
+     ],
+     "line": 6,
+     "text": "eternity",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w10068occ2",
+     "occs": [
+      "w10068occ2"
+     ],
+     "line": 54,
+     "text": "eternity",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w10068occ3",
+     "occs": [
+      "w10068occ3"
+     ],
+     "line": 234,
+     "text": "eternity",
+     "pass1": "text match",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     234,
+     234
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "eternity",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    54,
+    234
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 54,
+     "words": "points of light so subtle they were almost invisible",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w950occ6",
+     "place": "eternity",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 955,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\nf1 | no"
+  },
+  {
+   "key": "nexus",
+   "variants": [
+    {
+     "surface": "the Nexus",
+     "types": [
+      "region",
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ12"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766",
+     "occs": [
+      "w2766"
+     ],
+     "line": 4,
+     "text": "Nexus",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ2",
+     "occs": [
+      "w2766occ2"
+     ],
+     "line": 8,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ3",
+     "occs": [
+      "w2766occ3"
+     ],
+     "line": 12,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ4",
+     "occs": [
+      "w2766occ4"
+     ],
+     "line": 18,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ5",
+     "occs": [
+      "w2766occ5"
+     ],
+     "line": 26,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ6",
+     "occs": [
+      "w2766occ6"
+     ],
+     "line": 34,
+     "text": "Nexus",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ7",
+     "occs": [
+      "w2766occ7"
+     ],
+     "line": 36,
+     "text": "Nexus",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ8",
+     "occs": [
+      "w2766occ8"
+     ],
+     "line": 130,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ9",
+     "occs": [
+      "w2766occ9"
+     ],
+     "line": 144,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ10",
+     "occs": [
+      "w2766occ10"
+     ],
+     "line": 222,
+     "text": "Nexus",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ11",
+     "occs": [
+      "w2766occ11"
+     ],
+     "line": 248,
+     "text": "Nexus",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ12",
+     "occs": [
+      "w2766occ12"
+     ],
+     "line": 284,
+     "text": "Nexus",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ13",
+     "occs": [
+      "w2766occ13"
+     ],
+     "line": 294,
+     "text": "Nexus",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     130,
+     130
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     222,
+     222
+    ],
+    [
+     248,
+     248
+    ],
+    [
+     284,
+     284
+    ],
+    [
+     294,
+     294
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Nexus",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    8,
+    10,
+    12,
+    16,
+    18,
+    26,
+    34,
+    36,
+    130,
+    144,
+    222,
+    248,
+    284,
+    294
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "bark-smooth skin",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1395",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "crystalline walls of the Nexus",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36occ3",
+     "place": "the Nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "Golden light",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w6917",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 18,
+     "words": "glow with sympathetic resonance",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1791",
+     "place": "the Nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "crystalline structure",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36occ4",
+     "place": "the Nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 26,
+     "words": "sing in harmonic response",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2738",
+     "place": "the Nexus",
+     "verdict": "yes"
+    },
+    {
+     "line": 130,
+     "words": "golden light",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3008occ3",
+     "place": "the Nexus",
+     "verdict": "no"
+    },
+    {
+     "line": 144,
+     "words": "silver radiance",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w7438occ2",
+     "place": "the Nexus",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 2114,
+    "generated_tokens": 109,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | other\no11 | place\no12 | place\no13 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | no\nf8 | no"
+  },
+  {
+   "key": "viewing portal",
+   "variants": [
+    {
+     "surface": "the viewing portal",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ210"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w408",
+     "occs": [
+      "w408",
+      "w2280"
+     ],
+     "line": 4,
+     "text": "viewing portal",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w408occ2",
+     "occs": [
+      "w408occ2",
+      "w2280occ3"
+     ],
+     "line": 8,
+     "text": "viewing portal",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w408occ4",
+     "occs": [
+      "w408occ4",
+      "w2280occ5"
+     ],
+     "line": 182,
+     "text": "viewing portal",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w408occ5",
+     "occs": [
+      "w408occ5",
+      "w2280occ6"
+     ],
+     "line": 256,
+     "text": "viewing portal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w408occ6",
+     "occs": [
+      "w408occ6",
+      "w2280occ7"
+     ],
+     "line": 276,
+     "text": "viewing portal",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w408occ7",
+     "occs": [
+      "w408occ7",
+      "w2280occ8"
+     ],
+     "line": 304,
+     "text": "viewing portal",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     4,
+     4
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     182,
+     182
+    ],
+    [
+     256,
+     256
+    ],
+    [
+     276,
+     276
+    ],
+    [
+     304,
+     304
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the viewing portal",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    4,
+    8,
+    182,
+    256,
+    276,
+    304
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 182,
+     "words": "golden light that surrounded her",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3008occ4",
+     "place": "the viewing portal",
+     "verdict": "no"
+    },
+    {
+     "line": 182,
+     "words": "growing brighter",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1032occ4",
+     "place": "the viewing portal",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 1225,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | no"
+  },
+  {
+   "key": "crystalline space",
+   "variants": [
+    {
+     "surface": "the crystalline space",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ16"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36occ2",
+     "occs": [
+      "w36occ2",
+      "w190occ2"
+     ],
+     "line": 10,
+     "text": "crystalline space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the crystalline space",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    12
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "solid, grounded",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w4777",
+     "place": "the crystalline space",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "bark-smooth skin",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1395",
+     "place": "the crystalline space",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "crystalline space",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36occ2",
+     "place": "the crystalline space",
+     "verdict": "yes"
+    },
+    {
+     "line": 12,
+     "words": "crystalline walls",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36occ3",
+     "place": "the crystalline space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "Green Mika materialized in the crystalline space with movements that spoke of roots extending through multiple dimensions simultaneously. Their appearance was solid, grounded, their bark-smooth skin seeming to pulse with the slow heartbeat of geological time. Where Blue Mika had taught through demonstration of flowing grace, Green Mika radiated the immovable stability of bedrock that had withstood the pressure of eons.",
+     "occ": [
+      "w2149occ2",
+      "w7362occ4",
+      "w5583",
+      "w19occ5",
+      "w20occ16",
+      "w36occ2",
+      "w190occ2",
+      "w88occ7",
+      "w477",
+      "w60occ7",
+      "w2216occ2",
+      "w38occ10",
+      "w7780",
+      "w959",
+      "w35occ4",
+      "w1860",
+      "w250",
+      "w251",
+      "p7occ9",
+      "w293",
+      "w1507",
+      "w69occ4",
+      "w4777",
+      "p26occ10",
+      "w6635",
+      "p26occ11",
+      "w48",
+      "w1395",
+      "p189occ6",
+      "w2732",
+      "w1045",
+      "w4112",
+      "w71occ8",
+      "w1838occ2",
+      "w88occ8",
+      "w20occ17",
+      "w473",
+      "w1450",
+      "w38occ11",
+      "w475",
+      "w328occ2",
+      "p7occ10",
+      "w2273occ2",
+      "w7953occ3",
+      "w7362occ5",
+      "w98occ3",
+      "w146occ2",
+      "w35occ5",
+      "w1627",
+      "w38occ12",
+      "w94",
+      "w778",
+      "p26occ12",
+      "w2149occ3",
+      "w7362occ6",
+      "w6965",
+      "w20occ18",
+      "w349",
+      "w2646",
+      "w38occ13",
+      "w350",
+      "w60occ8",
+      "w98occ4",
+      "w18467",
+      "w20occ19",
+      "w527",
+      "w38occ14",
+      "w3137",
+      "p7occ11"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2149occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "Young Master of Chaos,\" Green Mika spoke, their voice carrying harmonics that made the crystalline walls of the Nexus resonate like struck bells. Each word seemed to sink into the structure of reality itself, creating echoes that would reverberate long after the sound had faded. \"You have learned to flow with time's current. Now you must learn to become the bedrock against which that current can push without moving you.",
+     "occ": [
+      "w6092",
+      "w1660",
+      "w38occ15",
+      "w10450",
+      "p106",
+      "p107",
+      "w2149occ4",
+      "w7362occ7",
+      "w2216occ3",
+      "p26occ13",
+      "w48occ2",
+      "w1472",
+      "w163",
+      "w998",
+      "w60occ9",
+      "w393",
+      "w20occ20",
+      "w36occ3",
+      "w1114",
+      "w38occ16",
+      "w20occ21",
+      "w2766occ3",
+      "w1506",
+      "w32occ3",
+      "w2118",
+      "w5899",
+      "p7occ12",
+      "w1051",
+      "w2569",
+      "w780",
+      "w71occ9",
+      "w8384",
+      "w65occ2",
+      "w20occ22",
+      "w1594",
+      "w38occ17",
+      "w62",
+      "w271occ2",
+      "p26occ14",
+      "w588",
+      "w2400",
+      "w60occ10",
+      "w704occ3",
+      "w18468",
+      "w2024",
+      "w2590",
+      "w20occ23",
+      "w567",
+      "w98occ5",
+      "w7650",
+      "p7occ13",
+      "p102occ2",
+      "w1445",
+      "w243",
+      "w2134",
+      "w71occ10",
+      "w287occ2",
+      "w88occ9",
+      "w328occ3",
+      "p117occ10",
+      "w580",
+      "p123",
+      "w729",
+      "w1279",
+      "w545",
+      "w984",
+      "w71occ11",
+      "w363",
+      "w20occ24",
+      "w350occ2",
+      "w197occ2",
+      "w1795",
+      "w60occ11",
+      "w580occ2",
+      "w641",
+      "w5148",
+      "w356",
+      "w789",
+      "w1279occ2",
+      "p123occ2"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w6092",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.2,
+    "truncated": false,
+    "prompt_tokens": 787,
+    "generated_tokens": 198,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\n10 | surroundings | Green Mika materialized in the crystalline space with movements that spoke of roots extending through multiple dimensions simultaneously. Their appearance was solid, grounded, their bark-smooth skin seeming to pulse with the slow heartbeat of geological time. Where Blue Mika had taught through demonstration of flowing grace, Green Mika radiated the immovable stability of bedrock that had withstood the pressure of eons.\n12 | surroundings | \"Young Master of Chaos,\" Green Mika spoke, their voice carrying harmonics that made the crystalline walls of the Nexus resonate like struck bells. Each word seemed to sink into the structure of reality itself, creating echoes that would reverberate long after the sound had faded. \"You have learned to flow with time's current. Now you must learn to become the bedrock against which that current can push without moving you.\""
+  },
+  {
+   "key": "crystalline walls",
+   "variants": [
+    {
+     "surface": "crystalline walls",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w36occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36occ3",
+     "occs": [
+      "w36occ3",
+      "w1114"
+     ],
+     "line": 12,
+     "text": "crystalline walls",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36occ5",
+     "occs": [
+      "w36occ5",
+      "w1114occ2"
+     ],
+     "line": 36,
+     "text": "crystalline walls",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     36,
+     36
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "crystalline walls",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    36,
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 36,
+     "words": "crystalline walls",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36occ5",
+     "place": "crystalline walls",
+     "verdict": "yes"
+    },
+    {
+     "line": 36,
+     "words": "expanding",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2177occ2",
+     "place": "crystalline walls",
+     "verdict": "yes"
+    },
+    {
+     "line": 36,
+     "words": "Nexus around them",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ7",
+     "place": "crystalline walls",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "vast three-dimensional structure",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2181occ4",
+     "place": "crystalline walls",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "web of light and force",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2815",
+     "place": "crystalline walls",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 12,
+     "kind": "appearance",
+     "words": "crystalline walls",
+     "occ": [
+      "w36occ3",
+      "w1114"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 12,
+     "kind": "function",
+     "words": "resonate like struck bells",
+     "occ": [
+      "w1506",
+      "w32occ3",
+      "w2118",
+      "w5899"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1506",
+     "in_pass2": false
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "of the Nexus",
+     "occ": [
+      "w38occ16",
+      "w20occ21",
+      "w2766occ3"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w38occ16",
+     "in_pass2": false
+    },
+    {
+     "line": 36,
+     "kind": "appearance",
+     "words": "crystalline walls",
+     "occ": [
+      "w36occ5",
+      "w1114occ2"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 36,
+     "kind": "function",
+     "words": "expanding",
+     "occ": [
+      "w2177occ2"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2177occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 36,
+     "kind": "surroundings",
+     "words": "to reveal something far more vast and complex than the simple training space",
+     "occ": [
+      "w71occ39",
+      "w2886",
+      "w128occ3",
+      "w2165occ2",
+      "w359occ3",
+      "w2181occ3",
+      "w24occ10",
+      "w1313occ2",
+      "w253occ4",
+      "w20occ55",
+      "w985occ2",
+      "w3387occ3",
+      "w190occ3"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w71occ39",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 908,
+    "generated_tokens": 98,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n12 | appearance | crystalline walls\n12 | function | resonate like struck bells\n12 | surroundings | of the Nexus\n36 | appearance | crystalline walls\n36 | function | expanding\n36 | surroundings | to reveal something far more vast and complex than the simple training space"
+  },
+  {
+   "key": "structure",
+   "variants": [
+    {
+     "surface": "the structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ85"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594",
+     "occs": [
+      "w1594"
+     ],
+     "line": 12,
+     "text": "structure",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ2",
+     "occs": [
+      "w1594occ2"
+     ],
+     "line": 26,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ3",
+     "occs": [
+      "w1594occ3"
+     ],
+     "line": 38,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ4",
+     "occs": [
+      "w1594occ4"
+     ],
+     "line": 52,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ5",
+     "occs": [
+      "w1594occ5"
+     ],
+     "line": 58,
+     "text": "structure",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ6",
+     "occs": [
+      "w1594occ6"
+     ],
+     "line": 118,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ7",
+     "occs": [
+      "w1594occ7"
+     ],
+     "line": 152,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ8",
+     "occs": [
+      "w1594occ8"
+     ],
+     "line": 160,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ9",
+     "occs": [
+      "w1594occ9"
+     ],
+     "line": 192,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ10",
+     "occs": [
+      "w1594occ10"
+     ],
+     "line": 196,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ11",
+     "occs": [
+      "w1594occ11"
+     ],
+     "line": 212,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ12",
+     "occs": [
+      "w1594occ12"
+     ],
+     "line": 246,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ13",
+     "occs": [
+      "w1594occ13"
+     ],
+     "line": 250,
+     "text": "structure",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     118,
+     118
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     192,
+     192
+    ],
+    [
+     196,
+     196
+    ],
+    [
+     212,
+     212
+    ],
+    [
+     246,
+     246
+    ],
+    [
+     250,
+     250
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the structure",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    26,
+    38,
+    52,
+    58,
+    118,
+    152,
+    160,
+    192,
+    196,
+    212,
+    246,
+    250
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 58,
+     "words": "the structure",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w20occ85",
+     "place": "the structure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 1669,
+    "generated_tokens": 76,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\nf1 | yes"
+  },
+  {
+   "key": "viewing screen",
+   "variants": [
+    {
+     "surface": "the viewing screen",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ26"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w408occ3",
+     "occs": [
+      "w408occ3",
+      "w16419"
+     ],
+     "line": 16,
+     "text": "viewing screen",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the viewing screen",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "the viewing screen",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w20occ26",
+     "place": "the viewing screen",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "surroundings",
+     "words": "where Keen was deep in communion with the First Tree",
+     "occ": [
+      "w29",
+      "w6613occ4",
+      "w69occ5",
+      "w494occ2",
+      "w19occ8",
+      "w248occ2",
+      "w88occ12",
+      "w20occ27",
+      "w1678occ2",
+      "w18410occ2"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w29",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 654,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n16 | surroundings | where Keen was deep in communion with the First Tree"
+  },
+  {
+   "key": "network",
+   "variants": [
+    {
+     "surface": "the network",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ373"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800",
+     "occs": [
+      "w2800"
+     ],
+     "line": 6,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ2",
+     "occs": [
+      "w2800occ2"
+     ],
+     "line": 24,
+     "text": "network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ3",
+     "occs": [
+      "w2800occ3"
+     ],
+     "line": 24,
+     "text": "network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ4",
+     "occs": [
+      "w2800occ4"
+     ],
+     "line": 38,
+     "text": "network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ5",
+     "occs": [
+      "w2800occ5"
+     ],
+     "line": 42,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ6",
+     "occs": [
+      "w2800occ6"
+     ],
+     "line": 44,
+     "text": "network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ7",
+     "occs": [
+      "w2800occ7"
+     ],
+     "line": 58,
+     "text": "network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ8",
+     "occs": [
+      "w2800occ8"
+     ],
+     "line": 74,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ9",
+     "occs": [
+      "w2800occ9"
+     ],
+     "line": 154,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ10",
+     "occs": [
+      "w2800occ10"
+     ],
+     "line": 158,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ11",
+     "occs": [
+      "w2800occ11"
+     ],
+     "line": 190,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ12",
+     "occs": [
+      "w2800occ12"
+     ],
+     "line": 258,
+     "text": "network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ13",
+     "occs": [
+      "w2800occ13"
+     ],
+     "line": 258,
+     "text": "network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ14",
+     "occs": [
+      "w2800occ14"
+     ],
+     "line": 294,
+     "text": "network",
+     "pass1": "missing"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2800occ15",
+     "occs": [
+      "w2800occ15"
+     ],
+     "line": 314,
+     "text": "network",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     38,
+     38
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     190,
+     190
+    ],
+    [
+     258,
+     258
+    ],
+    [
+     294,
+     294
+    ],
+    [
+     314,
+     314
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "cosmic forces",
+   "variants": [
+    {
+     "surface": "cosmic forces",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w58occ58"
+    },
+    {
+     "surface": "the cosmic forces",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ212"
+    }
+   ],
+   "types": [
+    "not_place",
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ5",
+     "occs": [
+      "w58occ5",
+      "w476occ3"
+     ],
+     "line": 28,
+     "text": "cosmic forces",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ10",
+     "occs": [
+      "w58occ10",
+      "w476occ5"
+     ],
+     "line": 56,
+     "text": "cosmic forces",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ27",
+     "occs": [
+      "w58occ27",
+      "w476occ16"
+     ],
+     "line": 182,
+     "text": "cosmic forces",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ43",
+     "occs": [
+      "w58occ43",
+      "w476occ23"
+     ],
+     "line": 272,
+     "text": "cosmic forces",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ50",
+     "occs": [
+      "w58occ50",
+      "w476occ25"
+     ],
+     "line": 290,
+     "text": "cosmic forces",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ54",
+     "occs": [
+      "w58occ54",
+      "w476occ27"
+     ],
+     "line": 298,
+     "text": "cosmic forces",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ57",
+     "occs": [
+      "w58occ57",
+      "w476occ28"
+     ],
+     "line": 310,
+     "text": "cosmic forces",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ58",
+     "occs": [
+      "w58occ58",
+      "w476occ29"
+     ],
+     "line": 312,
+     "text": "cosmic forces",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     182,
+     182
+    ],
+    [
+     272,
+     272
+    ],
+    [
+     290,
+     290
+    ],
+    [
+     298,
+     298
+    ],
+    [
+     310,
+     310
+    ],
+    [
+     312,
+     312
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cosmic forces",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28,
+    56,
+    182,
+    272,
+    290,
+    298,
+    310,
+    312
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 1314,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place"
+  },
+  {
+   "key": "simple training space",
+   "variants": [
+    {
+     "surface": "the simple training space",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ55"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w985occ2",
+     "occs": [
+      "w985occ2",
+      "w3387occ3",
+      "w190occ3"
+     ],
+     "line": 36,
+     "text": "simple training space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     36,
+     36
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the simple training space",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    36,
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 36,
+     "words": "crystalline walls",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w36occ5",
+     "place": "the simple training space",
+     "verdict": "no"
+    },
+    {
+     "line": 36,
+     "words": "around them",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w267occ3",
+     "place": "the simple training space",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "vast three-dimensional structure",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2181occ4",
+     "place": "the simple training space",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "stretched in all directions beyond the limits of perception",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1020occ2",
+     "place": "the simple training space",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "web of light and force",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2815",
+     "place": "the simple training space",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "pulsed with energies",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2167occ3",
+     "place": "the simple training space",
+     "verdict": "no"
+    },
+    {
+     "line": 38,
+     "words": "Each strand of the network glowed with different intensities",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1051occ2",
+     "place": "the simple training space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 36,
+     "kind": "other",
+     "words": "simple training space",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 806,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\n36 | other | simple training space"
+  },
+  {
+   "key": "vast three-dimensional structure",
+   "variants": [
+    {
+     "surface": "a vast three-dimensional structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w27occ4"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2181occ4",
+     "occs": [
+      "w2181occ4",
+      "w696",
+      "p189occ9",
+      "w95",
+      "w1594occ3"
+     ],
+     "line": 38,
+     "text": "vast three-dimensional structure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     38,
+     38
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a vast three-dimensional structure",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "vast three-dimensional structure",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2181occ4",
+     "place": "a vast three-dimensional structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "stretched in all directions beyond the limits of perception",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1020occ2",
+     "place": "a vast three-dimensional structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "web of light and force",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2815",
+     "place": "a vast three-dimensional structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "pulsed with energies",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2167occ3",
+     "place": "a vast three-dimensional structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "Each strand of the network glowed with different intensities",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1051occ2",
+     "place": "a vast three-dimensional structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "creating patterns that spoke of information and meaning flowing through systems too complex for normal consciousness to fully comprehend",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w588occ2",
+     "place": "a vast three-dimensional structure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 38,
+     "kind": "appearance",
+     "words": "a vast three-dimensional structure that stretched in all directions beyond the limits of perception—a web of light and force that pulsed with energies operating on cosmic scales",
+     "occ": [
+      "w27occ4",
+      "w2181occ4",
+      "w696",
+      "p189occ9",
+      "w95",
+      "w1594occ3",
+      "w60occ30",
+      "w1020occ2",
+      "w19occ17",
+      "w148",
+      "w1308",
+      "w378",
+      "w20occ56",
+      "w5217",
+      "w38occ28",
+      "w3112",
+      "p9occ8",
+      "w27occ5",
+      "w2815",
+      "w38occ29",
+      "w1136occ3",
+      "w24occ11",
+      "w620occ3",
+      "w60occ31",
+      "w2167occ3",
+      "w88occ22",
+      "w6055occ3",
+      "w3838",
+      "w605occ2",
+      "w58occ6",
+      "w3225"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w27occ4",
+     "in_pass2": true
+    },
+    {
+     "line": 38,
+     "kind": "surroundings",
+     "words": "suspended within",
+     "occ": [
+      "w2491",
+      "w258"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2491",
+     "in_pass2": false
+    },
+    {
+     "line": 38,
+     "kind": "function",
+     "words": "flowing through systems too complex for normal consciousness to fully comprehend",
+     "occ": [
+      "w94occ2",
+      "w35occ9",
+      "w2649",
+      "w2041occ2",
+      "w1313occ3",
+      "w324occ6",
+      "w5638",
+      "w30occ6",
+      "w71occ41",
+      "w2867",
+      "w6165"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w94occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 748,
+    "generated_tokens": 96,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\n38 | appearance | a vast three-dimensional structure that stretched in all directions beyond the limits of perception—a web of light and force that pulsed with energies operating on cosmic scales\n38 | surroundings | suspended within\n38 | function | flowing through systems too complex for normal consciousness to fully comprehend"
+  },
+  {
+   "key": "temporal foundation grid",
+   "variants": [
+    {
+     "surface": "The Temporal Foundation Grid",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w10occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w6535occ2",
+     "occs": [
+      "w6535occ2",
+      "w2805",
+      "w18377"
+     ],
+     "line": 40,
+     "text": "Temporal Foundation Grid",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Temporal Foundation Grid",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    38,
+    40,
+    42
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 38,
+     "words": "a vast three-dimensional structure that stretched in all directions beyond the limits of perception—a web of light and force",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w27occ4",
+     "place": "The Temporal Foundation Grid",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "Each strand of the network glowed with different intensities, creating patterns",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1051occ2",
+     "place": "The Temporal Foundation Grid",
+     "verdict": "yes"
+    },
+    {
+     "line": 38,
+     "words": "a web of light and force that pulsed with energies operating on cosmic scales",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w27occ5",
+     "place": "The Temporal Foundation Grid",
+     "verdict": "yes"
+    },
+    {
+     "line": 42,
+     "words": "not just through space but through time itself",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w51occ3",
+     "place": "The Temporal Foundation Grid",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 40,
+     "kind": "alias",
+     "words": "The Temporal Foundation Grid",
+     "occ": [
+      "w10occ10",
+      "w6535occ2",
+      "w2805",
+      "w18377"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w10occ10",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 892,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | yes\n40 | alias | The Temporal Foundation Grid"
+  },
+  {
+   "key": "galaxy",
+   "variants": [
+    {
+     "surface": "the galaxy",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ369"
+    },
+    {
+     "surface": "The galaxy",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w10occ92"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508",
+     "occs": [
+      "w5508"
+     ],
+     "line": 42,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508occ2",
+     "occs": [
+      "w5508occ2"
+     ],
+     "line": 56,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508occ3",
+     "occs": [
+      "w5508occ3"
+     ],
+     "line": 174,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508occ4",
+     "occs": [
+      "w5508occ4"
+     ],
+     "line": 238,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508occ5",
+     "occs": [
+      "w5508occ5"
+     ],
+     "line": 260,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508occ6",
+     "occs": [
+      "w5508occ6"
+     ],
+     "line": 268,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508occ7",
+     "occs": [
+      "w5508occ7"
+     ],
+     "line": 274,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508occ8",
+     "occs": [
+      "w5508occ8"
+     ],
+     "line": 284,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508occ9",
+     "occs": [
+      "w5508occ9"
+     ],
+     "line": 298,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508occ10",
+     "occs": [
+      "w5508occ10"
+     ],
+     "line": 306,
+     "text": "galaxy",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508occ11",
+     "occs": [
+      "w5508occ11"
+     ],
+     "line": 310,
+     "text": "galaxy",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5508occ12",
+     "occs": [
+      "w5508occ12"
+     ],
+     "line": 316,
+     "text": "galaxy",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     42,
+     42
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     174,
+     174
+    ],
+    [
+     238,
+     238
+    ],
+    [
+     260,
+     260
+    ],
+    [
+     268,
+     268
+    ],
+    [
+     274,
+     274
+    ],
+    [
+     284,
+     284
+    ],
+    [
+     298,
+     298
+    ],
+    [
+     306,
+     306
+    ],
+    [
+     310,
+     310
+    ],
+    [
+     316,
+     316
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the galaxy",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "The galaxy",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    42,
+    56,
+    174,
+    238,
+    260,
+    268,
+    274,
+    284,
+    298,
+    306,
+    310,
+    316
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 1701,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place"
+  },
+  {
+   "key": "entire regions of the grid",
+   "variants": [
+    {
+     "surface": "entire regions of the grid",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w381occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w381occ3",
+     "occs": [
+      "w381occ3",
+      "w459",
+      "w38occ41",
+      "w20occ70",
+      "w8629occ3"
+     ],
+     "line": 48,
+     "text": "entire regions of the grid",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "entire regions of the grid",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    48
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 48,
+     "words": "blazed with light",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w7083",
+     "place": "entire regions of the grid",
+     "verdict": "no"
+    },
+    {
+     "line": 48,
+     "words": "anchor points for entire regions of the grid",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w278occ3",
+     "place": "entire regions of the grid",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 48,
+     "kind": "function",
+     "words": "anchor points for entire regions of the grid",
+     "occ": [
+      "w278occ3",
+      "w950occ4",
+      "w324occ9",
+      "w381occ3",
+      "w459",
+      "w38occ41",
+      "w20occ70",
+      "w8629occ3"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w278occ3",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 676,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n48 | function | anchor points for entire regions of the grid"
+  },
+  {
+   "key": "planetary and regional changes",
+   "variants": [
+    {
+     "surface": "planetary and regional changes",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w103occ4"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w103occ4",
+     "occs": [
+      "w103occ4",
+      "w24occ15",
+      "w18474",
+      "w1978occ2"
+     ],
+     "line": 50,
+     "text": "planetary and regional changes",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     50,
+     50
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "planetary and regional changes",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    50
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 637,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | planetary and regional changes"
+  },
+  {
+   "key": "entire cosmic order",
+   "variants": [
+    {
+     "surface": "the entire cosmic order",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ82"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w381occ4",
+     "occs": [
+      "w381occ4",
+      "w58occ11",
+      "w3229occ2"
+     ],
+     "line": 56,
+     "text": "entire cosmic order",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     56
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the entire cosmic order",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    56
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 648,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the entire cosmic order"
+  },
+  {
+   "key": "cosmic order",
+   "variants": [
+    {
+     "surface": "the cosmic order",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ375"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ9",
+     "occs": [
+      "w58occ9",
+      "w3229"
+     ],
+     "line": 56,
+     "text": "cosmic order",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ11",
+     "occs": [
+      "w58occ11",
+      "w3229occ2"
+     ],
+     "line": 56,
+     "text": "cosmic order",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ13",
+     "occs": [
+      "w58occ13",
+      "w3229occ3"
+     ],
+     "line": 68,
+     "text": "cosmic order",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ18",
+     "occs": [
+      "w58occ18",
+      "w3229occ5"
+     ],
+     "line": 96,
+     "text": "cosmic order",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ22",
+     "occs": [
+      "w58occ22",
+      "w3229occ7"
+     ],
+     "line": 156,
+     "text": "cosmic order",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ31",
+     "occs": [
+      "w58occ31",
+      "w3229occ10"
+     ],
+     "line": 238,
+     "text": "cosmic order",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ32",
+     "occs": [
+      "w58occ32",
+      "w3229occ11"
+     ],
+     "line": 240,
+     "text": "cosmic order",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ35",
+     "occs": [
+      "w58occ35",
+      "w3229occ14"
+     ],
+     "line": 260,
+     "text": "cosmic order",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ36",
+     "occs": [
+      "w58occ36",
+      "w3229occ15"
+     ],
+     "line": 264,
+     "text": "cosmic order",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ59",
+     "occs": [
+      "w58occ59",
+      "w3229occ20"
+     ],
+     "line": 316,
+     "text": "cosmic order",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     56,
+     56
+    ],
+    [
+     68,
+     68
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     238,
+     238
+    ],
+    [
+     240,
+     240
+    ],
+    [
+     260,
+     260
+    ],
+    [
+     264,
+     264
+    ],
+    [
+     316,
+     316
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the cosmic order",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    56,
+    68,
+    96,
+    156,
+    238,
+    240,
+    260,
+    264,
+    316
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 1432,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative\no7 | figurative\no8 | figurative\no9 | figurative\no10 | figurative"
+  },
+  {
+   "key": "temporal grid",
+   "variants": [
+    {
+     "surface": "the temporal grid",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ346"
+    },
+    {
+     "surface": "The temporal grid",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w10occ88"
+    }
+   ],
+   "types": [
+    "material",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w133occ12",
+     "occs": [
+      "w133occ12",
+      "w8629occ9"
+     ],
+     "line": 72,
+     "text": "temporal grid",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w133occ26",
+     "occs": [
+      "w133occ26",
+      "w8629occ11"
+     ],
+     "line": 142,
+     "text": "temporal grid",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w133occ30",
+     "occs": [
+      "w133occ30",
+      "w8629occ13"
+     ],
+     "line": 152,
+     "text": "temporal grid",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w133occ40",
+     "occs": [
+      "w133occ40",
+      "w8629occ21"
+     ],
+     "line": 246,
+     "text": "temporal grid",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w133occ43",
+     "occs": [
+      "w133occ43",
+      "w8629occ24"
+     ],
+     "line": 260,
+     "text": "temporal grid",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w133occ44",
+     "occs": [
+      "w133occ44",
+      "w8629occ25"
+     ],
+     "line": 266,
+     "text": "temporal grid",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w133occ45",
+     "occs": [
+      "w133occ45",
+      "w8629occ27"
+     ],
+     "line": 270,
+     "text": "temporal grid",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w133occ46",
+     "occs": [
+      "w133occ46",
+      "w8629occ28"
+     ],
+     "line": 282,
+     "text": "temporal grid",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w133occ47",
+     "occs": [
+      "w133occ47",
+      "w8629occ29"
+     ],
+     "line": 294,
+     "text": "temporal grid",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w133occ48",
+     "occs": [
+      "w133occ48",
+      "w8629occ30"
+     ],
+     "line": 298,
+     "text": "temporal grid",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w133occ51",
+     "occs": [
+      "w133occ51",
+      "w8629occ31"
+     ],
+     "line": 312,
+     "text": "temporal grid",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     72,
+     72
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     152,
+     152
+    ],
+    [
+     246,
+     246
+    ],
+    [
+     260,
+     260
+    ],
+    [
+     266,
+     266
+    ],
+    [
+     270,
+     270
+    ],
+    [
+     282,
+     282
+    ],
+    [
+     294,
+     294
+    ],
+    [
+     298,
+     298
+    ],
+    [
+     312,
+     312
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The temporal grid",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    72,
+    142,
+    152,
+    246,
+    260,
+    266,
+    270,
+    282,
+    294,
+    298,
+    312,
+    314
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 312,
+     "words": "pulsed with approval",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2167occ8",
+     "place": "The temporal grid",
+     "verdict": "yes"
+    },
+    {
+     "line": 312,
+     "words": "The temporal grid",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w10occ88",
+     "place": "The temporal grid",
+     "verdict": "yes"
+    },
+    {
+     "line": 314,
+     "words": "the network",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w20occ373",
+     "place": "The temporal grid",
+     "verdict": "no"
+    },
+    {
+     "line": 314,
+     "words": "The anchor points",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w10occ91",
+     "place": "The temporal grid",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 72,
+     "kind": "function",
+     "words": "become part of the temporal grid",
+     "occ": [
+      "w363occ8",
+      "w1825occ3",
+      "w38occ61",
+      "w20occ100",
+      "w133occ12",
+      "w8629occ9"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w363occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 142,
+     "kind": "appearance",
+     "words": "glowing more brightly, more securely integrated into the temporal grid",
+     "occ": [
+      "w1837",
+      "w359occ12",
+      "w11722",
+      "p26occ100",
+      "w359occ13",
+      "w18490",
+      "w3547occ3",
+      "w65occ15",
+      "w20occ172",
+      "w133occ26",
+      "w8629occ11"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1837",
+     "in_pass2": false
+    },
+    {
+     "line": 152,
+     "kind": "function",
+     "words": "structure and function",
+     "occ": [
+      "w1594occ7",
+      "w24occ38",
+      "w3276"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1594occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 246,
+     "kind": "appearance",
+     "words": "stabilizing around the new configuration",
+     "occ": [
+      "w2610",
+      "w267occ7",
+      "w20occ292",
+      "w523occ8",
+      "w3076occ5"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2610",
+     "in_pass2": false
+    },
+    {
+     "line": 260,
+     "kind": "appearance",
+     "words": "pulse with harmonic resonance",
+     "occ": [
+      "w1838occ8",
+      "w88occ62",
+      "w112occ4",
+      "w496occ6"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1838occ8",
+     "in_pass2": false
+    },
+    {
+     "line": 266,
+     "kind": "surroundings",
+     "words": "disturbances building across multiple dimensions",
+     "occ": [
+      "w5462",
+      "w899occ3",
+      "w84occ28",
+      "w1860occ22",
+      "w250occ6"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5462",
+     "in_pass2": false
+    },
+    {
+     "line": 270,
+     "kind": "surroundings",
+     "words": "touch anchor points",
+     "occ": [
+      "w597occ3",
+      "w278occ32",
+      "w950occ18"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w597occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 282,
+     "kind": "surroundings",
+     "words": "remain permanently accessible",
+     "occ": [
+      "w3111occ3",
+      "w5303",
+      "w2775"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3111occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 294,
+     "kind": "surroundings",
+     "words": "connected to everything",
+     "occ": [
+      "w1007occ7",
+      "w71occ212",
+      "w649occ4"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1007occ7",
+     "in_pass2": false
+    },
+    {
+     "line": 298,
+     "kind": "surroundings",
+     "words": "sense the approach of convergence",
+     "occ": [
+      "w611occ6",
+      "w20occ353",
+      "w560",
+      "w38occ200",
+      "w949occ5"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w611occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 312,
+     "kind": "appearance",
+     "words": "pulsed with approval",
+     "occ": [
+      "w2167occ8",
+      "w88occ73",
+      "w4364occ9"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2167occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 314,
+     "kind": "surroundings",
+     "words": "The anchor points were secure",
+     "occ": [
+      "w10occ91",
+      "w278occ39",
+      "w950occ21",
+      "w365occ20",
+      "w4509occ5"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w10occ91",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.3,
+    "truncated": false,
+    "prompt_tokens": 1645,
+    "generated_tokens": 218,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\nf1 | yes\nf2 | yes\nf3 | no\nf4 | no\n72 | function | become part of the temporal grid\n142 | appearance | glowing more brightly, more securely integrated into the temporal grid\n152 | function | structure and function\n246 | appearance | stabilizing around the new configuration\n260 | appearance | pulse with harmonic resonance\n266 | surroundings | disturbances building across multiple dimensions\n270 | surroundings | touch anchor points\n282 | surroundings | remain permanently accessible\n294 | surroundings | connected to everything\n298 | surroundings | sense the approach of convergence\n312 | appearance | pulsed with approval\n314 | surroundings | The anchor points were secure"
+  },
+  {
+   "key": "flickering node",
+   "variants": [
+    {
+     "surface": "the flickering node",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ137"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3548occ3",
+     "occs": [
+      "w3548occ3",
+      "w6219occ5"
+     ],
+     "line": 114,
+     "text": "flickering node",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     114,
+     114
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the flickering node",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    114
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 114,
+     "kind": "other",
+     "words": "the flickering node that represented the Jhevari Decision",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 608,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n114 | other | the flickering node that represented the Jhevari Decision"
+  },
+  {
+   "key": "surrounding grid structure",
+   "variants": [
+    {
+     "surface": "the surrounding grid structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ141"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2685occ2",
+     "occs": [
+      "w2685occ2",
+      "w8629occ10",
+      "w1594occ6"
+     ],
+     "line": 118,
+     "text": "surrounding grid structure",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     118,
+     118
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the surrounding grid structure",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    118
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 118,
+     "words": "surrounding grid structure",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2685occ2",
+     "place": "the surrounding grid structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 118,
+     "words": "resonate with supportive energy",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1506occ2",
+     "place": "the surrounding grid structure",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 118,
+     "kind": "function",
+     "words": "resonate with supportive energy",
+     "occ": [
+      "w1506occ2",
+      "w88occ37",
+      "w17767",
+      "w375occ4"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1506occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 668,
+    "generated_tokens": 26,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n118 | function | resonate with supportive energy"
+  },
+  {
+   "key": "grid structure",
+   "variants": [
+    {
+     "surface": "the grid structure",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ238"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w8629occ10",
+     "occs": [
+      "w8629occ10",
+      "w1594occ6"
+     ],
+     "line": 118,
+     "text": "grid structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w8629occ14",
+     "occs": [
+      "w8629occ14",
+      "w1594occ8"
+     ],
+     "line": 160,
+     "text": "grid structure",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w8629occ17",
+     "occs": [
+      "w8629occ17",
+      "w1594occ10"
+     ],
+     "line": 196,
+     "text": "grid structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w8629occ19",
+     "occs": [
+      "w8629occ19",
+      "w1594occ11"
+     ],
+     "line": 212,
+     "text": "grid structure",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w8629occ22",
+     "occs": [
+      "w8629occ22",
+      "w1594occ12"
+     ],
+     "line": 246,
+     "text": "grid structure",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w8629occ23",
+     "occs": [
+      "w8629occ23",
+      "w1594occ13"
+     ],
+     "line": 250,
+     "text": "grid structure",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     118,
+     118
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     196,
+     196
+    ],
+    [
+     212,
+     212
+    ],
+    [
+     246,
+     246
+    ],
+    [
+     250,
+     250
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the grid structure",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    118,
+    160,
+    196,
+    212,
+    246,
+    250
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 212,
+     "words": "grid structure",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w8629occ19",
+     "place": "the grid structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 212,
+     "words": "spreading through the grid structure like a disease",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2926occ2",
+     "place": "the grid structure",
+     "verdict": "yes"
+    },
+    {
+     "line": 212,
+     "words": "foundations of temporal order",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2611occ2",
+     "place": "the grid structure",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 1019,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | yes\nf2 | yes\nf3 | no"
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w116occ2"
+    },
+    {
+     "surface": "earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w1717"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 162,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 182,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 182,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 262,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 276,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w116occ5",
+     "occs": [
+      "w116occ5"
+     ],
+     "line": 304,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ],
+    [
+     182,
+     182
+    ],
+    [
+     262,
+     262
+    ],
+    [
+     276,
+     276
+    ],
+    [
+     304,
+     304
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    162,
+    182,
+    262,
+    276,
+    304
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 162,
+     "kind": "function",
+     "words": "become a bridge between Earth and Moon",
+     "occ": [
+      "w363occ18",
+      "w27occ25",
+      "w283",
+      "w22occ10",
+      "w116",
+      "w24occ42",
+      "w16116"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w363occ18",
+     "in_pass2": false
+    },
+    {
+     "line": 262,
+     "kind": "alias",
+     "words": "Earth-Moon Bridge",
+     "occ": [
+      "w116occ3",
+      "p189occ17",
+      "w16116occ2",
+      "w1448occ2"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w116occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 262,
+     "kind": "function",
+     "words": "facilitate communication and cooperation",
+     "occ": [
+      "w14020occ2",
+      "w996occ2",
+      "w24occ72",
+      "w931occ7"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w14020occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 182,
+     "kind": "figurative",
+     "words": "Her earth magic was evolving",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 182,
+     "kind": "figurative",
+     "words": "between Earth itself and the cosmic forces",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 276,
+     "kind": "figurative",
+     "words": "linked her to both Earth and Moon",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 304,
+     "kind": "figurative",
+     "words": "linked Earth to the cosmic community",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 304,
+     "kind": "figurative",
+     "words": "become the bridge between worlds",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.3,
+    "truncated": false,
+    "prompt_tokens": 1100,
+    "generated_tokens": 142,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative\no4 | figurative\no5 | figurative\no6 | figurative\n162 | function | become a bridge between Earth and Moon\n182 | figurative | Her earth magic was evolving\n182 | figurative | between Earth itself and the cosmic forces\n262 | alias | Earth-Moon Bridge\n262 | function | facilitate communication and cooperation\n276 | figurative | linked her to both Earth and Moon\n304 | figurative | linked Earth to the cosmic community\n304 | figurative | become the bridge between worlds"
+  },
+  {
+   "key": "moon",
+   "variants": [
+    {
+     "surface": "Moon",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w16116occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w16116",
+     "occs": [
+      "w16116"
+     ],
+     "line": 162,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w16116occ2",
+     "occs": [
+      "w16116occ2"
+     ],
+     "line": 262,
+     "text": "Moon",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w16116occ3",
+     "occs": [
+      "w16116occ3"
+     ],
+     "line": 276,
+     "text": "Moon",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     162,
+     162
+    ],
+    [
+     262,
+     262
+    ],
+    [
+     276,
+     276
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Moon",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    162,
+    262,
+    276
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 848,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | figurative\no3 | figurative"
+  },
+  {
+   "key": "timeline",
+   "variants": [
+    {
+     "surface": "the timeline",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ236"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3204",
+     "occs": [
+      "w3204"
+     ],
+     "line": 26,
+     "text": "timeline",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3204occ2",
+     "occs": [
+      "w3204occ2"
+     ],
+     "line": 94,
+     "text": "timeline",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3204occ3",
+     "occs": [
+      "w3204occ3"
+     ],
+     "line": 180,
+     "text": "timeline",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3204occ4",
+     "occs": [
+      "w3204occ4"
+     ],
+     "line": 192,
+     "text": "timeline",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3204occ5",
+     "occs": [
+      "w3204occ5"
+     ],
+     "line": 210,
+     "text": "timeline",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3204occ6",
+     "occs": [
+      "w3204occ6"
+     ],
+     "line": 226,
+     "text": "timeline",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3204occ7",
+     "occs": [
+      "w3204occ7"
+     ],
+     "line": 226,
+     "text": "timeline",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3204occ8",
+     "occs": [
+      "w3204occ8"
+     ],
+     "line": 230,
+     "text": "timeline",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3204occ9",
+     "occs": [
+      "w3204occ9"
+     ],
+     "line": 236,
+     "text": "timeline",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3204occ10",
+     "occs": [
+      "w3204occ10"
+     ],
+     "line": 238,
+     "text": "timeline",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3204occ11",
+     "occs": [
+      "w3204occ11"
+     ],
+     "line": 240,
+     "text": "timeline",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     26,
+     26
+    ],
+    [
+     94,
+     94
+    ],
+    [
+     180,
+     180
+    ],
+    [
+     192,
+     192
+    ],
+    [
+     210,
+     210
+    ],
+    [
+     226,
+     226
+    ],
+    [
+     230,
+     230
+    ],
+    [
+     236,
+     236
+    ],
+    [
+     238,
+     238
+    ],
+    [
+     240,
+     240
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the timeline",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    26,
+    94,
+    180,
+    192,
+    210,
+    226,
+    230,
+    236,
+    238,
+    240
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 26,
+     "kind": "rule",
+     "words": "Every timeline has critical junctures—moments so important to causality that they must be preserved against alteration.",
+     "occ": [
+      "w1797",
+      "w3204",
+      "w126",
+      "w3491occ2",
+      "w15688",
+      "p740occ2",
+      "w1488occ3",
+      "w559",
+      "w4104",
+      "w71occ26",
+      "w5540",
+      "w60occ21",
+      "w139occ2",
+      "w545occ3",
+      "w368occ3",
+      "w4390",
+      "w197occ3",
+      "w10355",
+      "p123occ6"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1797",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 94,
+     "kind": "place",
+     "words": "in their own timeline",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 180,
+     "kind": "place",
+     "words": "against forces that could unravel the timeline itself",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 192,
+     "kind": "place",
+     "words": "no matter what realm or timeline you find yourself in",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 210,
+     "kind": "place",
+     "words": "until entire sections of the timeline become unstable",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 226,
+     "kind": "place",
+     "words": "Each intervention had created its own timeline, its own version of events, its own reality",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 226,
+     "kind": "place",
+     "words": "destroying the very foundations that allowed any timeline to exist",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 230,
+     "kind": "place",
+     "words": "Choose which one becomes the dominant timeline",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 236,
+     "kind": "place",
+     "words": "Choose which one becomes the dominant timeline",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 238,
+     "kind": "place",
+     "words": "He examined each timeline not for its internal consistency but for its consequences",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 240,
+     "kind": "place",
+     "words": "One timeline preserved the sacrifice that had made the first Temporal Guardian legendary",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.0,
+    "truncated": false,
+    "prompt_tokens": 1591,
+    "generated_tokens": 310,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n26 | rule | Every timeline has critical junctures—moments so important to causality that they must be preserved against alteration.\n94 | place | in their own timeline\n180 | place | against forces that could unravel the timeline itself\n192 | place | no matter what realm or timeline you find yourself in\n210 | place | until entire sections of the timeline become unstable\n226 | place | Each intervention had created its own timeline, its own version of events, its own reality\n226 | place | destroying the very foundations that allowed any timeline to exist\n230 | place | Choose which one becomes the dominant timeline\n236 | place | Choose which one becomes the dominant timeline\n238 | place | He examined each timeline not for its internal consistency but for its consequences\n240 | place | One timeline preserved the sacrifice that had made the first Temporal Guardian legendary"
+  },
+  {
+   "key": "foundation grid",
+   "variants": [
+    {
+     "surface": "the Foundation Grid",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ222"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2805",
+     "occs": [
+      "w2805",
+      "w18377"
+     ],
+     "line": 40,
+     "text": "Foundation Grid",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2805occ2",
+     "occs": [
+      "w2805occ2",
+      "w18377occ2"
+     ],
+     "line": 192,
+     "text": "Foundation Grid",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ],
+    [
+     192,
+     192
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Foundation Grid",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    192
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 747,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | unclear"
+  },
+  {
+   "key": "distant section of the grid",
+   "variants": [
+    {
+     "surface": "a distant section of the grid",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w27occ37"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1707",
+     "occs": [
+      "w1707",
+      "w4200occ3",
+      "w38occ141",
+      "w20occ227",
+      "w8629occ18"
+     ],
+     "line": 200,
+     "text": "distant section of the grid",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     200,
+     200
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a distant section of the grid",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    200
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 200,
+     "words": "In a distant section of the grid",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w379occ2",
+     "place": "a distant section of the grid",
+     "verdict": "yes"
+    },
+    {
+     "line": 200,
+     "words": "multiple nodes",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w1860occ11",
+     "place": "a distant section of the grid",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 200,
+     "kind": "surroundings",
+     "words": "a distant section of the grid",
+     "occ": [
+      "w27occ37",
+      "w1707",
+      "w4200occ3",
+      "w38occ141",
+      "w20occ227",
+      "w8629occ18"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w27occ37",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 688,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n200 | surroundings | a distant section of the grid"
+  },
+  {
+   "key": "fabric of causality",
+   "variants": [
+    {
+     "surface": "the fabric of causality",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ229"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w5493",
+     "occs": [
+      "w5493",
+      "w38occ143",
+      "w5540occ8"
+     ],
+     "line": 200,
+     "text": "fabric of causality",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     200,
+     200
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "universe",
+   "variants": [
+    {
+     "surface": "the universe",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ235"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3472",
+     "occs": [
+      "w3472"
+     ],
+     "line": 210,
+     "text": "universe",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3472occ2",
+     "occs": [
+      "w3472occ2"
+     ],
+     "line": 226,
+     "text": "universe",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3472occ3",
+     "occs": [
+      "w3472occ3"
+     ],
+     "line": 264,
+     "text": "universe",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     210,
+     210
+    ],
+    [
+     226,
+     226
+    ],
+    [
+     264,
+     264
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the universe",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    210,
+    226,
+    264
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 210,
+     "kind": "place",
+     "words": "the universe sometimes responds by allowing multiple versions of events to exist simultaneously",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 226,
+     "kind": "place",
+     "words": "the universe's attempt to accommodate all of these contradictory possibilities was destroying the very foundations that allowed any timeline to exist",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 264,
+     "kind": "place",
+     "words": "Beings who can convince the universe that causality is optional",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 883,
+    "generated_tokens": 98,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\nf2 | no\nf3 | no\n210 | place | the universe sometimes responds by allowing multiple versions of events to exist simultaneously\n226 | place | the universe's attempt to accommodate all of these contradictory possibilities was destroying the very foundations that allowed any timeline to exist\n264 | place | Beings who can convince the universe that causality is optional"
+  },
+  {
+   "key": "affected section of the grid",
+   "variants": [
+    {
+     "surface": "the affected section of the grid",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ245"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w10332occ2",
+     "occs": [
+      "w10332occ2",
+      "w4200occ4",
+      "w38occ157",
+      "w20occ246",
+      "w8629occ20"
+     ],
+     "line": 220,
+     "text": "affected section of the grid",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     220,
+     220
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the affected section of the grid",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    220
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 220,
+     "words": "flickering",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3548occ5",
+     "place": "the affected section of the grid",
+     "verdict": "no"
+    },
+    {
+     "line": 220,
+     "words": "paradoxical environment",
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w18502",
+     "place": "the affected section of the grid",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 220,
+     "kind": "surroundings",
+     "words": "paradoxical environment",
+     "occ": [
+      "w18502",
+      "w5874"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w18502",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 641,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\n220 | surroundings | paradoxical environment"
+  },
+  {
+   "key": "paradoxical environment",
+   "variants": [
+    {
+     "surface": "the paradoxical environment",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ247"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w18502",
+     "occs": [
+      "w18502",
+      "w5874"
+     ],
+     "line": 220,
+     "text": "paradoxical environment",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     220,
+     220
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "nexus choice",
+   "variants": [
+    {
+     "surface": "The Nexus Choice",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w10occ61"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2766occ10",
+     "occs": [
+      "w2766occ10",
+      "w7044"
+     ],
+     "line": 222,
+     "text": "Nexus Choice",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     222,
+     222
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Nexus Choice",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    222
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 222,
+     "kind": "other",
+     "words": "The Nexus Choice,\" he identified, his voice carrying strain as he described events that existed in multiple contradictory states simultaneously. \"When the first Temporal Guardian decided to sacrifice himself to prevent a galactic war. But the war happened anyway. And didn't happen. And was prevented by different means. And—",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 641,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other\nf1 | unclear\n222 | other | \"The Nexus Choice,\" he identified, his voice carrying strain as he described events that existed in multiple contradictory states simultaneously. \"When the first Temporal Guardian decided to sacrifice himself to prevent a galactic war. But the war happened anyway. And didn't happen. And was prevented by different means. And—\""
+  },
+  {
+   "key": "cosmic community",
+   "variants": [
+    {
+     "surface": "cosmic community",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w58occ60"
+    },
+    {
+     "surface": "the cosmic community",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ360"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ37",
+     "occs": [
+      "w58occ37",
+      "w1967"
+     ],
+     "line": 266,
+     "text": "cosmic community",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ56",
+     "occs": [
+      "w58occ56",
+      "w1967occ4"
+     ],
+     "line": 304,
+     "text": "cosmic community",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w58occ60",
+     "occs": [
+      "w58occ60",
+      "w1967occ5"
+     ],
+     "line": 318,
+     "text": "cosmic community",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     266,
+     266
+    ],
+    [
+     304,
+     304
+    ],
+    [
+     318,
+     318
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "cosmic community",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "the cosmic community",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    266,
+    304,
+    318
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 810,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place"
+  },
+  {
+   "key": "galactic order",
+   "variants": [
+    {
+     "surface": "the galactic order",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ364"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3018occ6",
+     "occs": [
+      "w3018occ6",
+      "w3229occ16"
+     ],
+     "line": 272,
+     "text": "galactic order",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w3018occ8",
+     "occs": [
+      "w3018occ8",
+      "w3229occ18"
+     ],
+     "line": 304,
+     "text": "galactic order",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     272,
+     272
+    ],
+    [
+     304,
+     304
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the galactic order",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    272,
+    304
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 272,
+     "kind": "function",
+     "words": "reshape the galactic order",
+     "occ": [
+      "w2954occ6",
+      "w20occ323",
+      "w3018occ6",
+      "w3229occ16"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2954occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 304,
+     "kind": "guardian",
+     "words": "the guardian of connections that could reshape the galactic order",
+     "occ": [
+      "w20occ363",
+      "w9114occ7",
+      "w38occ203",
+      "w7968occ14",
+      "w60occ206",
+      "w78occ50",
+      "w2954occ7",
+      "w20occ364",
+      "w3018occ8",
+      "w3229occ18"
+     ],
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w20occ363",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 718,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\nf1 | no\nf2 | no\n272 | function | reshape the galactic order\n304 | guardian | the guardian of connections that could reshape the galactic order"
+  },
+  {
+   "key": "foundation chamber",
+   "variants": [
+    {
+     "surface": "the Foundation Chamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "lessons_of_inheritance/anchor_points_of_time#w20occ326"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2805occ3",
+     "occs": [
+      "w2805occ3",
+      "w4897"
+     ],
+     "line": 276,
+     "text": "Foundation Chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "lessons_of_inheritance/anchor_points_of_time#w2805occ4",
+     "occs": [
+      "w2805occ4",
+      "w4897occ2"
+     ],
+     "line": 304,
+     "text": "Foundation Chamber",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     276,
+     276
+    ],
+    [
+     304,
+     304
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Foundation Chamber",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    276,
+    304
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 742,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no"
+  }
+ ],
+ "counts": {
+  "subjects": 39,
+  "read": 36,
+  "occurrences": 157,
+  "pass1_model": 57,
+  "pass1_text match": 54,
+  "pass1_missing": 46,
+  "usage": {
+   "place": 112,
+   "figurative": 26,
+   "adjective": 0,
+   "other": 2,
+   "unclear": 0,
+   "null": 17
+  },
+  "type_conflicts": 3,
+  "pass2_judged": {
+   "yes": 33,
+   "no": 31,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 8,
+   "surroundings": 27,
+   "spatial": 0,
+   "former_state": 0,
+   "function": 10,
+   "guardian": 1,
+   "inhabitant": 0,
+   "rule": 1,
+   "alias": 2
+  },
+  "missed_descriptions": 20,
+  "unverified": 21,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 62.1
+ },
+ "seconds_this_run": 62.5
+}

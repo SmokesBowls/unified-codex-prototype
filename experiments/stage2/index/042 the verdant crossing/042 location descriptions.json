@@ -1,0 +1,5196 @@
+{
+ "chapter": "the_vigil_of_the_anchor/the_verdant_crossing",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w11875",
+   "surface": "Edge of the Great Green Swamp",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Emberwood Forest",
+     "occ": [
+      "w13657",
+      "w2444"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13657"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 438,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13657",
+   "surface": "Emberwood Forest",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    6
+   ],
+   "context_lines": [
+    4,
+    6,
+    8
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 6,
+     "aspect": "spatial",
+     "words": "north of the Edge of the Great Green Swamp"
+    },
+    {
+     "line": 6,
+     "aspect": "spatial",
+     "words": "looking toward the Emberwood Forest"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "the Great Green Swamp",
+     "occ": [
+      "w20occ2",
+      "w2033",
+      "w2149",
+      "w13656"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 435,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w12828",
+   "surface": "Breathing Pyramid",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "spatial",
+     "words": "beside Mika on a low hill",
+     "occ": [
+      "w2217",
+      "w7362",
+      "w605",
+      "w27occ2",
+      "w1365",
+      "w13659"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2217"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "morning mist curling around their boots",
+     "occ": [
+      "w1671",
+      "w1363",
+      "w11356",
+      "w267",
+      "w48occ3",
+      "w11037"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1671"
+    },
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "swamp",
+     "occ": [
+      "w12831"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w12831"
+    },
+    {
+     "line": 10,
+     "aspect": "vegetation",
+     "words": "forest",
+     "occ": [
+      "w1413"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1413"
+    },
+    {
+     "line": 10,
+     "aspect": "vegetation",
+     "words": "canopy",
+     "occ": [
+      "w12120"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w12120"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "gray ash across the canopy",
+     "occ": [
+      "w13555",
+      "w447",
+      "w84",
+      "w20occ9",
+      "w12120"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13555"
+    },
+    {
+     "line": 10,
+     "aspect": "vegetation",
+     "words": "The green",
+     "occ": [
+      "w10",
+      "w1119"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "the Breathing Pyramid",
+     "occ": [
+      "w20occ4",
+      "w12828",
+      "w12829"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 494,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1365",
+   "surface": "low hill",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "spatial",
+     "words": "beside Mika",
+     "occ": [
+      "w2217",
+      "w7362"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2217"
+    },
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "low hill",
+     "occ": [
+      "w1365",
+      "w13659"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1365"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "morning mist curling around their boots",
+     "occ": [
+      "w1671",
+      "w1363",
+      "w11356",
+      "w267",
+      "w48occ3",
+      "w11037"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1671"
+    },
+    {
+     "line": 10,
+     "aspect": "surroundings",
+     "words": "swamp gave way to forest",
+     "occ": [
+      "w12831",
+      "w968",
+      "w1104",
+      "w71",
+      "w1413"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w12831"
+    },
+    {
+     "line": 10,
+     "aspect": "light_atmosphere",
+     "words": "gray ash across the canopy",
+     "occ": [
+      "w13555",
+      "w447",
+      "w84",
+      "w20occ9",
+      "w12120"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13555"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 10,
+     "aspect": "vegetation",
+     "words": "green being eaten from the inside out"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ140",
+   "surface": "the swamp",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    282
+   ],
+   "context_lines": [
+    280,
+    282,
+    284
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 282,
+     "aspect": "new place",
+     "words": "the swamp",
+     "occ": [
+      "w20occ140",
+      "w12831occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ140"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 454,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w12831",
+   "surface": "swamp",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "spatial",
+     "words": "beside Mika on a low hill",
+     "occ": [
+      "w2217",
+      "w7362",
+      "w605",
+      "w27occ2",
+      "w1365",
+      "w13659"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2217"
+    },
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "gray ash across the canopy",
+     "occ": [
+      "w13555",
+      "w447",
+      "w84",
+      "w20occ9",
+      "w12120"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13555"
+    },
+    {
+     "line": 10,
+     "aspect": "vegetation",
+     "words": "The green was being eaten from the inside out",
+     "occ": [
+      "w10",
+      "w1119",
+      "w69",
+      "w80",
+      "w13660",
+      "w63",
+      "w20occ10",
+      "w2660",
+      "w725"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10"
+    },
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "swamp gave way to forest",
+     "occ": [
+      "w12831",
+      "w968",
+      "w1104",
+      "w71",
+      "w1413"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w12831"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 502,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1413",
+   "surface": "forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    10
+   ],
+   "context_lines": [
+    8,
+    10,
+    12
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "gray ash across the canopy",
+     "occ": [
+      "w13555",
+      "w447",
+      "w84",
+      "w20occ9",
+      "w12120"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13555"
+    },
+    {
+     "line": 10,
+     "aspect": "appearance",
+     "words": "The green was being eaten from the inside out",
+     "occ": [
+      "w10",
+      "w1119",
+      "w69",
+      "w80",
+      "w13660",
+      "w63",
+      "w20occ10",
+      "w2660",
+      "w725"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10"
+    },
+    {
+     "line": 10,
+     "aspect": "terrain",
+     "words": "swamp gave way to forest",
+     "occ": [
+      "w12831",
+      "w968",
+      "w1104",
+      "w71",
+      "w1413"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w12831"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 502,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13664",
+   "surface": "Blackroot River",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    16
+   ],
+   "context_lines": [
+    14,
+    16,
+    18
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 16,
+     "aspect": "new place",
+     "words": "the Blackroot River",
+     "occ": [
+      "w20occ14",
+      "w13664",
+      "w13665"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ14"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 491,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ3",
+   "surface": "The Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    20,
+    294,
+    316
+   ],
+   "context_lines": [
+    18,
+    20,
+    22,
+    292,
+    294,
+    296,
+    314,
+    316,
+    318
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 294,
+     "aspect": "light_atmosphere",
+     "words": "a wave of gold light",
+     "occ": [
+      "w27occ62",
+      "w2499occ2",
+      "w38occ37",
+      "w7454occ2",
+      "w1136occ8"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ62"
+    },
+    {
+     "line": 294,
+     "aspect": "structure",
+     "words": "its peak",
+     "occ": [
+      "w265occ6",
+      "w2025"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w265occ6"
+    },
+    {
+     "line": 296,
+     "aspect": "vegetation",
+     "words": "dead trees",
+     "occ": [
+      "w3669occ13",
+      "w1714occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ13"
+    },
+    {
+     "line": 296,
+     "aspect": "light_atmosphere",
+     "words": "the air began to clear",
+     "occ": [
+      "w20occ154",
+      "w1245occ9",
+      "w577occ4",
+      "w71occ36",
+      "w1867occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ154"
+    },
+    {
+     "line": 316,
+     "aspect": "appearance",
+     "words": "golden",
+     "occ": [
+      "w3008occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3008occ2"
+    },
+    {
+     "line": 316,
+     "aspect": "structure",
+     "words": "a beacon",
+     "occ": [
+      "w27occ63",
+      "w10707"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ63"
+    },
+    {
+     "line": 316,
+     "aspect": "vegetation",
+     "words": "dead wood",
+     "occ": [
+      "w3669occ16",
+      "w2127occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ16"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 20,
+     "aspect": "new place",
+     "words": "the land",
+     "occ": [
+      "w20occ18",
+      "w460"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ18"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 666,
+    "generated_tokens": 83,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ76",
+   "surface": "the forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    110,
+    296
+   ],
+   "context_lines": [
+    108,
+    110,
+    112,
+    294,
+    296,
+    298
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 296,
+     "aspect": "terrain",
+     "words": "dead trees",
+     "occ": [
+      "w3669occ13",
+      "w1714occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ13"
+    },
+    {
+     "line": 296,
+     "aspect": "light_atmosphere",
+     "words": "the air began to clear",
+     "occ": [
+      "w20occ154",
+      "w1245occ9",
+      "w577occ4",
+      "w71occ36",
+      "w1867occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ154"
+    },
+    {
+     "line": 296,
+     "aspect": "spatial",
+     "words": "In the mile around the Needle",
+     "occ": [
+      "w379occ3",
+      "w20occ152",
+      "w10507",
+      "w267occ6",
+      "w20occ153",
+      "w3448occ13"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w379occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 110,
+     "aspect": "new place",
+     "words": "the forest",
+     "occ": [
+      "w20occ76",
+      "w1413occ12"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ76"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 567,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ77",
+   "surface": "the Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    112,
+    154,
+    164,
+    186,
+    350
+   ],
+   "context_lines": [
+    110,
+    112,
+    114,
+    152,
+    154,
+    156,
+    162,
+    164,
+    166,
+    184,
+    186,
+    188,
+    348,
+    350,
+    352
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 188,
+     "aspect": "appearance",
+     "words": "an obsidian spike three hundred feet tall, pulsing with violet light",
+     "occ": [
+      "w1138occ3",
+      "w4603",
+      "w11600",
+      "w696occ5",
+      "w297occ2",
+      "w342",
+      "w468",
+      "p26occ123",
+      "w2803",
+      "w88occ20",
+      "w7233occ2",
+      "w1136occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1138occ3"
+    },
+    {
+     "line": 188,
+     "aspect": "light_atmosphere",
+     "words": "Corruption radiated from it in visible waves, distorting the air like heat haze",
+     "occ": [
+      "w13032",
+      "w6965",
+      "w63occ10",
+      "w281occ23",
+      "w19occ21",
+      "w1552",
+      "w1350",
+      "p26occ124",
+      "w11899",
+      "w20occ111",
+      "w1245occ6",
+      "w32occ7",
+      "w536",
+      "w4880"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13032"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "a defensive perimeter glimmered—energy shields, guard towers, and patrols of corrupted Igigi",
+     "occ": [
+      "w27occ42",
+      "w2081",
+      "w3536",
+      "w11778",
+      "p9occ14",
+      "w375occ4",
+      "w9578occ2",
+      "p26occ126",
+      "w3614",
+      "w7706",
+      "p26occ127",
+      "w24occ17",
+      "w4378",
+      "w38occ23",
+      "w4792occ3",
+      "w3093occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ42"
+    },
+    {
+     "line": 188,
+     "aspect": "surroundings",
+     "words": "rose from the heart of the dead forest",
+     "occ": [
+      "w422",
+      "w63occ9",
+      "w20occ109",
+      "w1922",
+      "w38occ22",
+      "w20occ110",
+      "w3669occ9",
+      "w1413occ18"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w422"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 112,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ77",
+      "w3448occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ77"
+    },
+    {
+     "line": 154,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ93",
+      "w3448occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ93"
+    },
+    {
+     "line": 164,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ102",
+      "w3448occ8"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ102"
+    },
+    {
+     "line": 186,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ108",
+      "w3448occ9"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ108"
+    },
+    {
+     "line": 350,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ170",
+      "w3448occ17"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ170"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 900,
+    "generated_tokens": 138,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2182",
+   "surface": "hostile, dying terrain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    30
+   ],
+   "context_lines": [
+    28,
+    30,
+    32
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 30,
+     "aspect": "new place",
+     "words": "hostile, dying terrain",
+     "occ": [
+      "w2182",
+      "p106occ5",
+      "w1620occ3",
+      "w3128"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2182"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 482,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ110",
+   "surface": "the dead forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    188
+   ],
+   "context_lines": [
+    186,
+    188,
+    190
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 188,
+     "aspect": "appearance",
+     "words": "an obsidian spike",
+     "occ": [
+      "w1138occ3",
+      "w4603",
+      "w11600"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1138occ3"
+    },
+    {
+     "line": 188,
+     "aspect": "shape_size",
+     "words": "three hundred feet tall",
+     "occ": [
+      "w696occ5",
+      "w297occ2",
+      "w342",
+      "w468"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w696occ5"
+    },
+    {
+     "line": 188,
+     "aspect": "light_atmosphere",
+     "words": "pulsing with violet light",
+     "occ": [
+      "w2803",
+      "w88occ20",
+      "w7233occ2",
+      "w1136occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2803"
+    },
+    {
+     "line": 188,
+     "aspect": "light_atmosphere",
+     "words": "Corruption radiated from it in visible waves",
+     "occ": [
+      "w13032",
+      "w6965",
+      "w63occ10",
+      "w281occ23",
+      "w19occ21",
+      "w1552",
+      "w1350"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13032"
+    },
+    {
+     "line": 188,
+     "aspect": "light_atmosphere",
+     "words": "distorting the air like heat haze",
+     "occ": [
+      "w11899",
+      "w20occ111",
+      "w1245occ6",
+      "w32occ7",
+      "w536",
+      "w4880"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w11899"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "energy shields",
+     "occ": [
+      "w375occ4",
+      "w9578occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w375occ4"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "guard towers",
+     "occ": [
+      "w3614",
+      "w7706"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3614"
+    },
+    {
+     "line": 188,
+     "aspect": "surroundings",
+     "words": "patrols of corrupted Igigi",
+     "occ": [
+      "w4378",
+      "w38occ23",
+      "w4792occ3",
+      "w3093occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w4378"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 490,
+    "generated_tokens": 103,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w5472",
+   "surface": "THE DYING FOREST",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    48
+   ],
+   "context_lines": [
+    46,
+    48,
+    50
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 50,
+     "aspect": "light_atmosphere",
+     "words": "screamed in silence",
+     "occ": [
+      "w5241",
+      "w19occ6",
+      "w665occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w5241"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 48,
+     "aspect": "new place",
+     "words": "THE DYING FOREST",
+     "occ": [
+      "w5472",
+      "w13675",
+      "w13676"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w5472"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 434,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ47",
+   "surface": "The forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    302
+   ],
+   "context_lines": [
+    300,
+    302,
+    304
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 302,
+     "aspect": "new place",
+     "words": "The forest",
+     "occ": [
+      "w10occ47",
+      "w1413occ24"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ47"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 438,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ118",
+   "surface": "the tree line",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    210
+   ],
+   "context_lines": [
+    208,
+    210,
+    212
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 210,
+     "aspect": "terrain",
+     "words": "tree line",
+     "occ": [
+      "w1371occ2",
+      "w1372occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1371occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 449,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1371",
+   "surface": "tree line",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    52
+   ],
+   "context_lines": [
+    50,
+    52,
+    54
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 52,
+     "aspect": "appearance",
+     "words": "Leaves that should have been emerald were the color of bruised flesh, hanging limp",
+     "occ": [
+      "w13678",
+      "w60occ3",
+      "w818",
+      "w243occ2",
+      "w244occ3",
+      "w12340",
+      "w365occ3",
+      "w20occ46",
+      "w1504",
+      "w38occ6",
+      "w10885",
+      "w790",
+      "p26occ31",
+      "w5569",
+      "w13577"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13678"
+    },
+    {
+     "line": 52,
+     "aspect": "terrain",
+     "words": "The ground underfoot was soft and wet",
+     "occ": [
+      "w10occ6",
+      "w196",
+      "w11348",
+      "w69occ6",
+      "w1723",
+      "w24occ4",
+      "w1152"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ6"
+    },
+    {
+     "line": 52,
+     "aspect": "light_atmosphere",
+     "words": "the world turned monochrome",
+     "occ": [
+      "w20occ45",
+      "w510occ2",
+      "w793occ2",
+      "w13677"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ45"
+    },
+    {
+     "line": 52,
+     "aspect": "light_atmosphere",
+     "words": "The air carried a sweet, metallic scent",
+     "occ": [
+      "w10occ7",
+      "w1245occ2",
+      "w331",
+      "w27occ12",
+      "w11346",
+      "p26occ33",
+      "w7271",
+      "w1315"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 493,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ23",
+   "surface": "The ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    130
+   ],
+   "context_lines": [
+    128,
+    130,
+    132
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 130,
+     "aspect": "terrain",
+     "words": "The ground turned to ash in places",
+     "occ": [
+      "w10occ23",
+      "w196occ5",
+      "w793occ3",
+      "w71occ21",
+      "w447occ3",
+      "w19occ14",
+      "w951"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ23"
+    },
+    {
+     "line": 130,
+     "aspect": "terrain",
+     "words": "collapsing underfoot",
+     "occ": [
+      "w64",
+      "w11348occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w64"
+    },
+    {
+     "line": 130,
+     "aspect": "water",
+     "words": "sinkhole that opened without warning",
+     "occ": [
+      "w11029",
+      "w60occ8",
+      "w1407",
+      "w356occ3",
+      "w1410"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w11029"
+    },
+    {
+     "line": 130,
+     "aspect": "light_atmosphere",
+     "words": "gray dust",
+     "occ": [
+      "w13555occ4",
+      "w2508"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13555occ4"
+    },
+    {
+     "line": 130,
+     "aspect": "light_atmosphere",
+     "words": "choking on gray dust",
+     "occ": [
+      "w8044",
+      "w605occ8",
+      "w13555occ4",
+      "w2508"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w8044"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w196",
+   "surface": "ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    52
+   ],
+   "context_lines": [
+    50,
+    52,
+    54
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 52,
+     "aspect": "appearance",
+     "words": "Leaves that should have been emerald were the color of bruised flesh, hanging limp",
+     "occ": [
+      "w13678",
+      "w60occ3",
+      "w818",
+      "w243occ2",
+      "w244occ3",
+      "w12340",
+      "w365occ3",
+      "w20occ46",
+      "w1504",
+      "w38occ6",
+      "w10885",
+      "w790",
+      "p26occ31",
+      "w5569",
+      "w13577"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13678"
+    },
+    {
+     "line": 52,
+     "aspect": "terrain",
+     "words": "The ground underfoot was soft and wet",
+     "occ": [
+      "w10occ6",
+      "w196",
+      "w11348",
+      "w69occ6",
+      "w1723",
+      "w24occ4",
+      "w1152"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ6"
+    },
+    {
+     "line": 52,
+     "aspect": "water",
+     "words": "not with life but with decay",
+     "occ": [
+      "w51occ5",
+      "w88occ2",
+      "w452",
+      "w55occ2",
+      "w88occ3",
+      "w11129"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w51occ5"
+    },
+    {
+     "line": 52,
+     "aspect": "light_atmosphere",
+     "words": "The air carried a sweet, metallic scent that coated the tongue and made the eyes water",
+     "occ": [
+      "w10occ7",
+      "w1245occ2",
+      "w331",
+      "w27occ12",
+      "w11346",
+      "p26occ33",
+      "w7271",
+      "w1315",
+      "w60occ4",
+      "w10886",
+      "w20occ47",
+      "w6956",
+      "w24occ5",
+      "w393",
+      "w20occ48",
+      "w1180occ3",
+      "w571occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ7"
+    },
+    {
+     "line": 54,
+     "aspect": "spatial",
+     "words": "beside Geralt",
+     "occ": [
+      "w2217occ2",
+      "w6822occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2217occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 492,
+    "generated_tokens": 84,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13679",
+   "surface": "ley lines",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    54
+   ],
+   "context_lines": [
+    52,
+    54,
+    56
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 54,
+     "aspect": "new place",
+     "words": "the ley lines",
+     "occ": [
+      "w20occ50",
+      "w13679",
+      "w1176"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ50"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 545,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3299occ2",
+   "surface": "outside",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    298
+   ],
+   "context_lines": [
+    296,
+    298,
+    300
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 298,
+     "aspect": "new place",
+     "words": "the Legion",
+     "occ": [
+      "w20occ157",
+      "w10923occ10"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ157"
+    },
+    {
+     "line": 298,
+     "aspect": "new place",
+     "words": "the corrupted Igigi",
+     "occ": [
+      "w20occ155",
+      "w4792occ4",
+      "w3093occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ155"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 470,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w4816occ2",
+   "surface": "stream",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    68,
+    70,
+    72
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 70,
+     "aspect": "water",
+     "words": "a stream still ran clear",
+     "occ": [
+      "w27occ23",
+      "w4816occ2",
+      "w428occ3",
+      "w1769",
+      "w1867"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ23"
+    },
+    {
+     "line": 70,
+     "aspect": "terrain",
+     "words": "a gully",
+     "occ": [
+      "w27occ22",
+      "w13691"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ22"
+    },
+    {
+     "line": 70,
+     "aspect": "vegetation",
+     "words": "dead branches",
+     "occ": [
+      "w3669occ4",
+      "w5484"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ27",
+   "surface": "The Legion",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    152
+   ],
+   "context_lines": [
+    150,
+    152,
+    154
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 152,
+     "aspect": "structure",
+     "words": "shields locking",
+     "occ": [
+      "w9578",
+      "w8572"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w9578"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 152,
+     "aspect": "spatial",
+     "words": "before we even reach the Needle"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 483,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10776",
+   "surface": "makeshift camp",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    68,
+    70,
+    72
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 70,
+     "aspect": "appearance",
+     "words": "hidden",
+     "occ": [
+      "w2715"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2715"
+    },
+    {
+     "line": 70,
+     "aspect": "water",
+     "words": "a stream still ran clear",
+     "occ": [
+      "w27occ23",
+      "w4816occ2",
+      "w428occ3",
+      "w1769",
+      "w1867"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ23"
+    },
+    {
+     "line": 70,
+     "aspect": "structure",
+     "words": "makeshift camp",
+     "occ": [
+      "w10776",
+      "w9436"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10776"
+    },
+    {
+     "line": 70,
+     "aspect": "surroundings",
+     "words": "dead branches above",
+     "occ": [
+      "w3669occ4",
+      "w5484",
+      "w1213"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ4"
+    },
+    {
+     "line": 70,
+     "aspect": "appearance",
+     "words": "skin like dappled bark",
+     "occ": [
+      "w1045occ2",
+      "w32occ6",
+      "w4952",
+      "w1395occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1045occ2"
+    },
+    {
+     "line": 70,
+     "aspect": "shape_size",
+     "words": "shoulders brushed the dead branches above",
+     "occ": [
+      "w1391",
+      "w4661",
+      "w20occ60",
+      "w3669occ4",
+      "w5484",
+      "w1213"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1391"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 70,
+     "aspect": "new place",
+     "words": "a gully",
+     "occ": [
+      "w27occ22",
+      "w13691"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ22"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13691",
+   "surface": "gully",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    70
+   ],
+   "context_lines": [
+    68,
+    70,
+    72
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 70,
+     "aspect": "appearance",
+     "words": "hidden in a gully where a stream still ran clear",
+     "occ": [
+      "w2715",
+      "w19occ10",
+      "w27occ22",
+      "w13691",
+      "w29",
+      "w27occ23",
+      "w4816occ2",
+      "w428occ3",
+      "w1769",
+      "w1867"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2715"
+    },
+    {
+     "line": 70,
+     "aspect": "water",
+     "words": "a stream still ran clear",
+     "occ": [
+      "w27occ23",
+      "w4816occ2",
+      "w428occ3",
+      "w1769",
+      "w1867"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ23"
+    },
+    {
+     "line": 70,
+     "aspect": "surroundings",
+     "words": "dead branches above",
+     "occ": [
+      "w3669occ4",
+      "w5484",
+      "w1213"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ26",
+   "surface": "a Needle Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    88
+   ],
+   "context_lines": [
+    86,
+    88,
+    90
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 88,
+     "aspect": "new place",
+     "words": "the forest"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 465,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3448occ15",
+   "surface": "Needle Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    321
+   ],
+   "context_lines": [
+    320,
+    321,
+    322
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 392,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w530occ2",
+   "surface": "this forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    88,
+    340
+   ],
+   "context_lines": [
+    86,
+    88,
+    90,
+    338,
+    340,
+    342
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 340,
+     "aspect": "light_atmosphere",
+     "words": "quiet",
+     "occ": [
+      "w1783occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1783occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 88,
+     "aspect": "new place",
+     "words": "Needle Spire",
+     "occ": [
+      "w3448occ4",
+      "w11128"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3448occ4"
+    },
+    {
+     "line": 88,
+     "aspect": "new place",
+     "words": "this forest",
+     "occ": [
+      "w530occ2",
+      "w1413occ10"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w530occ2"
+    },
+    {
+     "line": 90,
+     "aspect": "new place",
+     "words": "this gully",
+     "occ": [
+      "w530occ3",
+      "w13691occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w530occ3"
+    },
+    {
+     "line": 340,
+     "aspect": "new place",
+     "words": "this forest",
+     "occ": [
+      "w530occ8",
+      "w1413occ28"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w530occ8"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 570,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w530occ3",
+   "surface": "this gully",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    90
+   ],
+   "context_lines": [
+    88,
+    90,
+    92
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 90,
+     "aspect": "terrain",
+     "words": "this gully",
+     "occ": [
+      "w530occ3",
+      "w13691occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w530occ3"
+    },
+    {
+     "line": 90,
+     "aspect": "water",
+     "words": "the water clean",
+     "occ": [
+      "w20occ63",
+      "w571occ3",
+      "w4719occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ63"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 90,
+     "aspect": "structure",
+     "words": "the Needle Spire"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ65",
+   "surface": "the ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    100
+   ],
+   "context_lines": [
+    98,
+    100,
+    102
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 100,
+     "aspect": "appearance",
+     "words": "gray receding, the soil darkening",
+     "occ": [
+      "w13555occ3",
+      "w7989",
+      "p26occ73",
+      "w20occ71",
+      "w1254",
+      "w5733"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13555occ3"
+    },
+    {
+     "line": 100,
+     "aspect": "material",
+     "words": "ground",
+     "occ": [
+      "w196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w196occ2"
+    },
+    {
+     "line": 100,
+     "aspect": "terrain",
+     "words": "circle of ground",
+     "occ": [
+      "w5052",
+      "w38occ16",
+      "w196occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w5052"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ28",
+   "surface": "a circle of ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    100
+   ],
+   "context_lines": [
+    98,
+    100,
+    102
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 100,
+     "aspect": "appearance",
+     "words": "a circle of ground around them began to clear",
+     "occ": [
+      "w27occ28",
+      "w5052",
+      "w38occ16",
+      "w196occ3",
+      "w267occ3",
+      "w147occ8",
+      "w577",
+      "w71occ12",
+      "w1867occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ28"
+    },
+    {
+     "line": 100,
+     "aspect": "appearance",
+     "words": "the gray receding",
+     "occ": [
+      "w20occ70",
+      "w13555occ3",
+      "w7989"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ70"
+    },
+    {
+     "line": 100,
+     "aspect": "appearance",
+     "words": "the soil darkening",
+     "occ": [
+      "w20occ71",
+      "w1254",
+      "w5733"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ71"
+    },
+    {
+     "line": 100,
+     "aspect": "terrain",
+     "words": "the ground",
+     "occ": [
+      "w20occ65",
+      "w196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ65"
+    },
+    {
+     "line": 100,
+     "aspect": "material",
+     "words": "the soil",
+     "occ": [
+      "w20occ71",
+      "w1254"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ71"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 471,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w530occ5",
+   "surface": "this ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    116
+   ],
+   "context_lines": [
+    114,
+    116,
+    118
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 116,
+     "aspect": "new place",
+     "words": "the forest"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 116,
+     "aspect": "new place",
+     "words": "your Legion",
+     "occ": [
+      "w3890occ3",
+      "w10923occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3890occ3"
+    },
+    {
+     "line": 118,
+     "aspect": "new place",
+     "words": "The forest",
+     "occ": [
+      "w10occ20",
+      "w1413occ13"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ20"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 442,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ78",
+   "surface": "the gully",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    120
+   ],
+   "context_lines": [
+    118,
+    120,
+    122
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 120,
+     "aspect": "shape_size",
+     "words": "the gully shrinking behind them",
+     "occ": [
+      "w20occ78",
+      "w13691occ3",
+      "w13700",
+      "w2506",
+      "w147occ12"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ78"
+    },
+    {
+     "line": 120,
+     "aspect": "surroundings",
+     "words": "marking trees, clearing corruption, holding the line",
+     "occ": [
+      "w5324",
+      "w1714occ2",
+      "p26occ86",
+      "w2539",
+      "w5265occ10",
+      "p26occ87",
+      "w2162occ2",
+      "w20occ79",
+      "w1372occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w5324"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 453,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ33",
+   "surface": "a sinkhole",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    130
+   ],
+   "context_lines": [
+    128,
+    130,
+    132
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 130,
+     "aspect": "appearance",
+     "words": "The ground turned to ash",
+     "occ": [
+      "w10occ23",
+      "w196occ5",
+      "w793occ3",
+      "w71occ21",
+      "w447occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ23"
+    },
+    {
+     "line": 130,
+     "aspect": "terrain",
+     "words": "collapsing underfoot",
+     "occ": [
+      "w64",
+      "w11348occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w64"
+    },
+    {
+     "line": 130,
+     "aspect": "appearance",
+     "words": "gray dust",
+     "occ": [
+      "w13555occ4",
+      "w2508"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13555occ4"
+    },
+    {
+     "line": 130,
+     "aspect": "light_atmosphere",
+     "words": "choking on gray dust",
+     "occ": [
+      "w8044",
+      "w605occ8",
+      "w13555occ4",
+      "w2508"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w8044"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 130,
+     "aspect": "new place",
+     "words": "a sinkhole",
+     "occ": [
+      "w27occ33",
+      "w11029"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ33"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 504,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ82",
+   "surface": "the dead trees",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    140
+   ],
+   "context_lines": [
+    138,
+    140,
+    142
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 140,
+     "aspect": "appearance",
+     "words": "dead trees",
+     "occ": [
+      "w3669occ6",
+      "w1714occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ6"
+    },
+    {
+     "line": 140,
+     "aspect": "spatial",
+     "words": "moving through the dead trees",
+     "occ": [
+      "w789occ3",
+      "w35occ6",
+      "w20occ82",
+      "w3669occ6",
+      "w1714occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w789occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1837",
+   "surface": "glowing canisters",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    140
+   ],
+   "context_lines": [
+    138,
+    140,
+    142
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 140,
+     "aspect": "appearance",
+     "words": "glowing canisters",
+     "occ": [
+      "w1837",
+      "w13705"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1837"
+    },
+    {
+     "line": 140,
+     "aspect": "spatial",
+     "words": "storing it in glowing canisters",
+     "occ": [
+      "w13704",
+      "w281occ19",
+      "w19occ16",
+      "w1837",
+      "w13705"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13704"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ90",
+   "surface": "the trees",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    150
+   ],
+   "context_lines": [
+    148,
+    150,
+    152
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 150,
+     "aspect": "appearance",
+     "words": "corrupted forest dwellers, their bodies half-melted into the environment",
+     "occ": [
+      "w4792",
+      "w1413occ14",
+      "w3655",
+      "p26occ104",
+      "w48occ12",
+      "w316",
+      "w1208occ2",
+      "p189occ8",
+      "w4843",
+      "w65occ5",
+      "w20occ91",
+      "w5874"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w4792"
+    },
+    {
+     "line": 150,
+     "aspect": "terrain",
+     "words": "the environment",
+     "occ": [
+      "w20occ91",
+      "w5874"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ91"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 460,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ38",
+   "surface": "a circle of dead oaks",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    160
+   ],
+   "context_lines": [
+    158,
+    160,
+    162
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 160,
+     "aspect": "appearance",
+     "words": "circle of dead oaks",
+     "occ": [
+      "w5052occ2",
+      "w38occ19",
+      "w3669occ7",
+      "w13709"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w5052occ2"
+    },
+    {
+     "line": 160,
+     "aspect": "material",
+     "words": "dead oaks",
+     "occ": [
+      "w3669occ7",
+      "w13709"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ7"
+    },
+    {
+     "line": 160,
+     "aspect": "terrain",
+     "words": "unable to light fires",
+     "occ": [
+      "w3277",
+      "w71occ25",
+      "w1136occ3",
+      "w10319"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3277"
+    },
+    {
+     "line": 160,
+     "aspect": "light_atmosphere",
+     "words": "chill",
+     "occ": [
+      "w2917"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2917"
+    },
+    {
+     "line": 162,
+     "aspect": "spatial",
+     "words": "beside Geralt",
+     "occ": [
+      "w2217occ4",
+      "w6822occ21"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2217occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 470,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ101",
+   "surface": "the terrain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    162
+   ],
+   "context_lines": [
+    160,
+    162,
+    164
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 162,
+     "aspect": "terrain",
+     "words": "the terrain",
+     "occ": [
+      "w20occ101",
+      "w3128occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ101"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ67",
+   "surface": "a dying forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    356
+   ],
+   "context_lines": [
+    354,
+    356,
+    358
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 356,
+     "aspect": "new place",
+     "words": "the Rangers"
+    },
+    {
+     "line": 356,
+     "aspect": "new place",
+     "words": "the base"
+    },
+    {
+     "line": 356,
+     "aspect": "new place",
+     "words": "the forest"
+    },
+    {
+     "line": 356,
+     "aspect": "new place",
+     "words": "the rebirth"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 356,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ175",
+      "w3448occ18"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ175"
+    },
+    {
+     "line": 356,
+     "aspect": "new place",
+     "words": "the Legion",
+     "occ": [
+      "w20occ174",
+      "w10923occ12"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ174"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 447,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1138occ3",
+   "surface": "an obsidian spike",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    188
+   ],
+   "context_lines": [
+    186,
+    188,
+    190
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 188,
+     "aspect": "appearance",
+     "words": "an obsidian spike",
+     "occ": [
+      "w1138occ3",
+      "w4603",
+      "w11600"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1138occ3"
+    },
+    {
+     "line": 188,
+     "aspect": "shape_size",
+     "words": "three hundred feet tall",
+     "occ": [
+      "w696occ5",
+      "w297occ2",
+      "w342",
+      "w468"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w696occ5"
+    },
+    {
+     "line": 188,
+     "aspect": "light_atmosphere",
+     "words": "pulsing with violet light",
+     "occ": [
+      "w2803",
+      "w88occ20",
+      "w7233occ2",
+      "w1136occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2803"
+    },
+    {
+     "line": 188,
+     "aspect": "light_atmosphere",
+     "words": "Corruption radiated from it in visible waves",
+     "occ": [
+      "w13032",
+      "w6965",
+      "w63occ10",
+      "w281occ23",
+      "w19occ21",
+      "w1552",
+      "w1350"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13032"
+    },
+    {
+     "line": 188,
+     "aspect": "light_atmosphere",
+     "words": "distorting the air like heat haze",
+     "occ": [
+      "w11899",
+      "w20occ111",
+      "w1245occ6",
+      "w32occ7",
+      "w536",
+      "w4880"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w11899"
+    },
+    {
+     "line": 188,
+     "aspect": "surroundings",
+     "words": "the heart of the dead forest",
+     "occ": [
+      "w20occ109",
+      "w1922",
+      "w38occ22",
+      "w20occ110",
+      "w3669occ9",
+      "w1413occ18"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ109"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "defensive perimeter",
+     "occ": [
+      "w2081",
+      "w3536"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2081"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "energy shields",
+     "occ": [
+      "w375occ4",
+      "w9578occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w375occ4"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "guard towers",
+     "occ": [
+      "w3614",
+      "w7706"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3614"
+    },
+    {
+     "line": 188,
+     "aspect": "surroundings",
+     "words": "patrols of corrupted Igigi",
+     "occ": [
+      "w4378",
+      "w38occ23",
+      "w4792occ3",
+      "w3093occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w4378"
+    },
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "Shield generator",
+     "occ": [
+      "w12370",
+      "w12487"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w12370"
+    },
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "Guard posts",
+     "occ": [
+      "w7194",
+      "w7926"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w7194"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 186,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ108",
+      "w3448occ9"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ108"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.2,
+    "truncated": false,
+    "prompt_tokens": 491,
+    "generated_tokens": 153,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ42",
+   "surface": "a defensive perimeter",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    188
+   ],
+   "context_lines": [
+    186,
+    188,
+    190
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 188,
+     "aspect": "appearance",
+     "words": "an obsidian spike three hundred feet tall, pulsing with violet light",
+     "occ": [
+      "w1138occ3",
+      "w4603",
+      "w11600",
+      "w696occ5",
+      "w297occ2",
+      "w342",
+      "w468",
+      "p26occ123",
+      "w2803",
+      "w88occ20",
+      "w7233occ2",
+      "w1136occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1138occ3"
+    },
+    {
+     "line": 188,
+     "aspect": "terrain",
+     "words": "dead forest",
+     "occ": [
+      "w3669occ9",
+      "w1413occ18"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ9"
+    },
+    {
+     "line": 188,
+     "aspect": "surroundings",
+     "words": "Corruption radiated from it in visible waves, distorting the air like heat haze",
+     "occ": [
+      "w13032",
+      "w6965",
+      "w63occ10",
+      "w281occ23",
+      "w19occ21",
+      "w1552",
+      "w1350",
+      "p26occ124",
+      "w11899",
+      "w20occ111",
+      "w1245occ6",
+      "w32occ7",
+      "w536",
+      "w4880"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13032"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "energy shields, guard towers",
+     "occ": [
+      "w375occ4",
+      "w9578occ2",
+      "p26occ126",
+      "w3614",
+      "w7706"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w375occ4"
+    },
+    {
+     "line": 188,
+     "aspect": "surroundings",
+     "words": "patrols of corrupted Igigi",
+     "occ": [
+      "w4378",
+      "w38occ23",
+      "w4792occ3",
+      "w3093occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w4378"
+    },
+    {
+     "line": 188,
+     "aspect": "spatial",
+     "words": "Around its base",
+     "occ": [
+      "w1207",
+      "w265occ5",
+      "w2480"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1207"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 490,
+    "generated_tokens": 87,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3614",
+   "surface": "guard towers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    188
+   ],
+   "context_lines": [
+    186,
+    188,
+    190
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 188,
+     "aspect": "appearance",
+     "words": "obsidian spike",
+     "occ": [
+      "w4603",
+      "w11600"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w4603"
+    },
+    {
+     "line": 188,
+     "aspect": "shape_size",
+     "words": "three hundred feet tall",
+     "occ": [
+      "w696occ5",
+      "w297occ2",
+      "w342",
+      "w468"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w696occ5"
+    },
+    {
+     "line": 188,
+     "aspect": "light_atmosphere",
+     "words": "pulsing with violet light",
+     "occ": [
+      "w2803",
+      "w88occ20",
+      "w7233occ2",
+      "w1136occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2803"
+    },
+    {
+     "line": 188,
+     "aspect": "light_atmosphere",
+     "words": "Corruption radiated from it in visible waves",
+     "occ": [
+      "w13032",
+      "w6965",
+      "w63occ10",
+      "w281occ23",
+      "w19occ21",
+      "w1552",
+      "w1350"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13032"
+    },
+    {
+     "line": 188,
+     "aspect": "light_atmosphere",
+     "words": "distorting the air like heat haze",
+     "occ": [
+      "w11899",
+      "w20occ111",
+      "w1245occ6",
+      "w32occ7",
+      "w536",
+      "w4880"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w11899"
+    },
+    {
+     "line": 188,
+     "aspect": "surroundings",
+     "words": "dead forest",
+     "occ": [
+      "w3669occ9",
+      "w1413occ18"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ9"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "energy shields",
+     "occ": [
+      "w375occ4",
+      "w9578occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w375occ4"
+    },
+    {
+     "line": 188,
+     "aspect": "structure",
+     "words": "guard towers",
+     "occ": [
+      "w3614",
+      "w7706"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3614"
+    },
+    {
+     "line": 188,
+     "aspect": "surroundings",
+     "words": "patrols of corrupted Igigi",
+     "occ": [
+      "w4378",
+      "w38occ23",
+      "w4792occ3",
+      "w3093occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w4378"
+    },
+    {
+     "line": 190,
+     "aspect": "spatial",
+     "words": "north and south",
+     "occ": [
+      "w6226occ3",
+      "w24occ18",
+      "w10231"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w6226occ3"
+    },
+    {
+     "line": 190,
+     "aspect": "structure",
+     "words": "Guard posts",
+     "occ": [
+      "w7194",
+      "w7926"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w7194"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 489,
+    "generated_tokens": 130,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ112",
+   "surface": "the north",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    190
+   ],
+   "context_lines": [
+    188,
+    190,
+    192
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 190,
+     "aspect": "spatial",
+     "words": "at the north",
+     "occ": [
+      "w220occ10",
+      "w20occ112",
+      "w6226occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w220occ10"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 497,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13695occ9",
+   "surface": "Marek’s forest",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    194
+   ],
+   "context_lines": [
+    192,
+    194,
+    196
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 466,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ10",
+   "surface": "dead ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    212
+   ],
+   "context_lines": [
+    210,
+    212,
+    214
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 212,
+     "aspect": "terrain",
+     "words": "dead ground",
+     "occ": [
+      "w3669occ10",
+      "w196occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ10"
+    },
+    {
+     "line": 212,
+     "aspect": "structure",
+     "words": "crumbling ruins",
+     "occ": [
+      "w3718",
+      "w1110"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3718"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 212,
+     "aspect": "new place",
+     "words": "the northern shield generator"
+    },
+    {
+     "line": 212,
+     "aspect": "new place",
+     "words": "the Needle"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 474,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3718",
+   "surface": "crumbling ruins",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    212
+   ],
+   "context_lines": [
+    210,
+    212,
+    214
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 212,
+     "aspect": "terrain",
+     "words": "dead ground",
+     "occ": [
+      "w3669occ10",
+      "w196occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ10"
+    },
+    {
+     "line": 212,
+     "aspect": "structure",
+     "words": "crumbling ruins",
+     "occ": [
+      "w3718",
+      "w1110"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3718"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 474,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ121",
+   "surface": "the northern shield generator",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    214
+   ],
+   "context_lines": [
+    212,
+    214,
+    216
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 214,
+     "aspect": "structure",
+     "words": "crystalline structure",
+     "occ": [
+      "w36",
+      "w1594"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w36"
+    },
+    {
+     "line": 214,
+     "aspect": "light_atmosphere",
+     "words": "pulsing in time with the Needle",
+     "occ": [
+      "w2803occ2",
+      "w19occ23",
+      "w328",
+      "w88occ22",
+      "w20occ122",
+      "w3448occ10"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2803occ2"
+    },
+    {
+     "line": 214,
+     "aspect": "structure",
+     "words": "dome of violet energy",
+     "occ": [
+      "w10372",
+      "w38occ26",
+      "w7233occ3",
+      "w375occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10372"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 477,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ50",
+   "surface": "a dome",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    214
+   ],
+   "context_lines": [
+    212,
+    214,
+    216
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 214,
+     "aspect": "structure",
+     "words": "crystalline structure",
+     "occ": [
+      "w36",
+      "w1594"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w36"
+    },
+    {
+     "line": 214,
+     "aspect": "structure",
+     "words": "dome of violet energy",
+     "occ": [
+      "w10372",
+      "w38occ26",
+      "w7233occ3",
+      "w375occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10372"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ129",
+   "surface": "the Needle’s entrance",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    226
+   ],
+   "context_lines": [
+    224,
+    226,
+    228
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 226,
+     "aspect": "structure",
+     "words": "a dark archway",
+     "occ": [
+      "w27occ54",
+      "w1698",
+      "w11597"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ54"
+    },
+    {
+     "line": 226,
+     "aspect": "spatial",
+     "words": "at the base",
+     "occ": [
+      "w220occ11",
+      "w20occ130",
+      "w2480occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w220occ11"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ54",
+   "surface": "a dark archway",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    226
+   ],
+   "context_lines": [
+    224,
+    226,
+    228
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 226,
+     "aspect": "appearance",
+     "words": "a dark archway",
+     "occ": [
+      "w27occ54",
+      "w1698",
+      "w11597"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ54"
+    },
+    {
+     "line": 226,
+     "aspect": "spatial",
+     "words": "at the base",
+     "occ": [
+      "w220occ11",
+      "w20occ130",
+      "w2480occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w220occ11"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ131",
+   "surface": "the entrance",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    228
+   ],
+   "context_lines": [
+    226,
+    228,
+    230
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 226,
+     "aspect": "appearance",
+     "words": "a dark archway",
+     "occ": [
+      "w27occ54",
+      "w1698",
+      "w11597"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ54"
+    },
+    {
+     "line": 226,
+     "aspect": "spatial",
+     "words": "at the base",
+     "occ": [
+      "w220occ11",
+      "w20occ130",
+      "w2480occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w220occ11"
+    },
+    {
+     "line": 228,
+     "aspect": "spatial",
+     "words": "the entrance",
+     "occ": [
+      "w20occ131",
+      "w3573occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ131"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13722",
+   "surface": "DRAGON COUNCIL CUTAWAY",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    234
+   ],
+   "context_lines": [
+    232,
+    234,
+    236
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 409,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13545",
+   "surface": "INSIDE THE NEEDLE",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    276
+   ],
+   "context_lines": [
+    274,
+    276,
+    278
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 278,
+     "aspect": "light_atmosphere",
+     "words": "cold, dark",
+     "occ": [
+      "w2268",
+      "p26occ156",
+      "w1698occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2268"
+    },
+    {
+     "line": 278,
+     "aspect": "light_atmosphere",
+     "words": "humming with wrongness",
+     "occ": [
+      "w6827occ2",
+      "w88occ23",
+      "w2903"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w6827occ2"
+    },
+    {
+     "line": 278,
+     "aspect": "structure",
+     "words": "Holographic interfaces floated in the air",
+     "occ": [
+      "w13741",
+      "w410",
+      "w8893",
+      "w19occ25",
+      "w20occ138",
+      "w1245occ8"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13741"
+    },
+    {
+     "line": 278,
+     "aspect": "light_atmosphere",
+     "words": "streams of alien mathematics",
+     "occ": [
+      "w528",
+      "w38occ33",
+      "w3010",
+      "w2474"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w528"
+    },
+    {
+     "line": 278,
+     "aspect": "structure",
+     "words": "central crystal pulsing with violet light",
+     "occ": [
+      "w2636",
+      "w1113",
+      "w2803occ3",
+      "w88occ24",
+      "w7233occ5",
+      "w1136occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2636"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 428,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ37",
+   "surface": "The interior",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    278
+   ],
+   "context_lines": [
+    276,
+    278,
+    280
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 278,
+     "aspect": "light_atmosphere",
+     "words": "cold, dark",
+     "occ": [
+      "w2268",
+      "p26occ156",
+      "w1698occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2268"
+    },
+    {
+     "line": 278,
+     "aspect": "light_atmosphere",
+     "words": "humming with wrongness",
+     "occ": [
+      "w6827occ2",
+      "w88occ23",
+      "w2903"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w6827occ2"
+    },
+    {
+     "line": 278,
+     "aspect": "structure",
+     "words": "Holographic interfaces floated in the air",
+     "occ": [
+      "w13741",
+      "w410",
+      "w8893",
+      "w19occ25",
+      "w20occ138",
+      "w1245occ8"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13741"
+    },
+    {
+     "line": 278,
+     "aspect": "light_atmosphere",
+     "words": "streams of alien mathematics",
+     "occ": [
+      "w528",
+      "w38occ33",
+      "w3010",
+      "w2474"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w528"
+    },
+    {
+     "line": 278,
+     "aspect": "structure",
+     "words": "central crystal pulsing with violet light",
+     "occ": [
+      "w2636",
+      "w1113",
+      "w2803occ3",
+      "w88occ24",
+      "w7233occ5",
+      "w1136occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2636"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 447,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ59",
+   "surface": "a central crystal",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    278
+   ],
+   "context_lines": [
+    276,
+    278,
+    280
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 278,
+     "aspect": "light_atmosphere",
+     "words": "cold, dark, and humming with wrongness",
+     "occ": [
+      "w2268",
+      "p26occ156",
+      "w1698occ2",
+      "p26occ157",
+      "w24occ31",
+      "w6827occ2",
+      "w88occ23",
+      "w2903"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2268"
+    },
+    {
+     "line": 278,
+     "aspect": "light_atmosphere",
+     "words": "pulsing with violet light",
+     "occ": [
+      "w2803occ3",
+      "w88occ24",
+      "w7233occ5",
+      "w1136occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2803occ3"
+    },
+    {
+     "line": 278,
+     "aspect": "structure",
+     "words": "central crystal",
+     "occ": [
+      "w2636",
+      "w1113"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w2636"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 448,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ152",
+   "surface": "the mile",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    296
+   ],
+   "context_lines": [
+    294,
+    296,
+    298
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 296,
+     "aspect": "appearance",
+     "words": "The gray advance",
+     "occ": [
+      "w10occ45",
+      "w13555occ5",
+      "w1912"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ45"
+    },
+    {
+     "line": 296,
+     "aspect": "appearance",
+     "words": "the air",
+     "occ": [
+      "w20occ154",
+      "w1245occ9"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ154"
+    },
+    {
+     "line": 296,
+     "aspect": "terrain",
+     "words": "the forest",
+     "occ": [
+      "w20occ148",
+      "w1413occ23"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ148"
+    },
+    {
+     "line": 296,
+     "aspect": "light_atmosphere",
+     "words": "the air began to clear",
+     "occ": [
+      "w20occ154",
+      "w1245occ9",
+      "w577occ4",
+      "w71occ36",
+      "w1867occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ154"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 461,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w7501",
+   "surface": "console",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    300
+   ],
+   "context_lines": [
+    298,
+    300,
+    302
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 300,
+     "aspect": "appearance",
+     "words": "sweat dripping from his brow",
+     "occ": [
+      "w7165",
+      "w1170",
+      "w63occ17",
+      "w136occ25",
+      "w11140"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w7165"
+    },
+    {
+     "line": 300,
+     "aspect": "light_atmosphere",
+     "words": "Luminaire was faint, flickering",
+     "occ": [
+      "w11797occ11",
+      "w69occ28",
+      "w1839occ2",
+      "p26occ180",
+      "w3548"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w11797occ11"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 449,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ51",
+   "surface": "The Silent Tower",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    322
+   ],
+   "context_lines": [
+    321,
+    322,
+    323
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 397,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w4137",
+   "surface": "Eastern forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    326
+   ],
+   "context_lines": [
+    324,
+    326,
+    327
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 326,
+     "aspect": "new place",
+     "words": "Western forest"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 326,
+     "aspect": "new place",
+     "words": "Eastern forest",
+     "occ": [
+      "w4137",
+      "w1413occ26"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w4137"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 402,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w4150",
+   "surface": "Western forest",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    327
+   ],
+   "context_lines": [
+    326,
+    327,
+    329
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 405,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ163",
+   "surface": "the golden Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    336,
+    370
+   ],
+   "context_lines": [
+    334,
+    336,
+    338,
+    368,
+    370,
+    372
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 336,
+     "aspect": "appearance",
+     "words": "golden Needle",
+     "occ": [
+      "w3008occ3",
+      "w3448occ16"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3008occ3"
+    },
+    {
+     "line": 370,
+     "aspect": "appearance",
+     "words": "golden Needle",
+     "occ": [
+      "w3008occ4",
+      "w3448occ20"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3008occ4"
+    },
+    {
+     "line": 370,
+     "aspect": "surroundings",
+     "words": "dead trees stretching to the horizon",
+     "occ": [
+      "w3669occ18",
+      "w1714occ8",
+      "w1691",
+      "w71occ49",
+      "w20occ180",
+      "w1613"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ18"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 526,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ175",
+   "surface": "the Needle’s base",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    356
+   ],
+   "context_lines": [
+    354,
+    356,
+    358
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 356,
+     "aspect": "spatial",
+     "words": "at the Needle’s base",
+     "occ": [
+      "w220occ17",
+      "w20occ175",
+      "w3448occ18",
+      "p4552occ56",
+      "w2480occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w220occ17"
+    },
+    {
+     "line": 356,
+     "aspect": "surroundings",
+     "words": "a dying forest",
+     "occ": [
+      "w27occ67",
+      "w1620occ11",
+      "w1413occ31"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ67"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 356,
+     "aspect": "new place",
+     "words": "the Needle",
+     "occ": [
+      "w20occ175",
+      "w3448occ18"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ175"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 448,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ176",
+   "surface": "the next Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    362
+   ],
+   "context_lines": [
+    360,
+    362,
+    364
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 362,
+     "aspect": "terrain",
+     "words": "badlands",
+     "occ": [
+      "w13758"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13758"
+    },
+    {
+     "line": 362,
+     "aspect": "terrain",
+     "words": "volcanic region",
+     "occ": [
+      "w1511",
+      "w3072"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1511"
+    },
+    {
+     "line": 362,
+     "aspect": "spatial",
+     "words": "north",
+     "occ": [
+      "w6226occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w6226occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 362,
+     "aspect": "new place",
+     "words": "the next Needle",
+     "occ": [
+      "w20occ176",
+      "w1869",
+      "w3448occ19"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ176"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 427,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13758",
+   "surface": "badlands",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    362
+   ],
+   "context_lines": [
+    360,
+    362,
+    364
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 362,
+     "aspect": "terrain",
+     "words": "volcanic region",
+     "occ": [
+      "w1511",
+      "w3072"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1511"
+    },
+    {
+     "line": 362,
+     "aspect": "terrain",
+     "words": "Worse terrain",
+     "occ": [
+      "w10089",
+      "w3128occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10089"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 362,
+     "aspect": "new place",
+     "words": "the next Needle",
+     "occ": [
+      "w20occ176",
+      "w1869",
+      "w3448occ19"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ176"
+    },
+    {
+     "line": 362,
+     "aspect": "new place",
+     "words": "the badlands",
+     "occ": [
+      "w20occ177",
+      "w13758"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ177"
+    },
+    {
+     "line": 364,
+     "aspect": "new place",
+     "words": "this forest",
+     "occ": [
+      "w530occ10",
+      "w1413occ32"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w530occ10"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 426,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1511",
+   "surface": "volcanic region",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    362
+   ],
+   "context_lines": [
+    360,
+    362,
+    364
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 362,
+     "aspect": "new place",
+     "words": "the next Needle",
+     "occ": [
+      "w20occ176",
+      "w1869",
+      "w3448occ19"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ176"
+    },
+    {
+     "line": 362,
+     "aspect": "new place",
+     "words": "the badlands",
+     "occ": [
+      "w20occ177",
+      "w13758"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ177"
+    },
+    {
+     "line": 362,
+     "aspect": "new place",
+     "words": "volcanic region",
+     "occ": [
+      "w1511",
+      "w3072"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1511"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 426,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w696occ9",
+   "surface": "three days’ march",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    362
+   ],
+   "context_lines": [
+    360,
+    362,
+    364
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 362,
+     "aspect": "spatial",
+     "words": "three days’ march",
+     "occ": [
+      "w696occ9",
+      "w2003occ5",
+      "p4791occ3",
+      "w3392occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w696occ9"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 362,
+     "aspect": "new place",
+     "words": "the next Needle",
+     "occ": [
+      "w20occ176",
+      "w1869",
+      "w3448occ19"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ176"
+    },
+    {
+     "line": 362,
+     "aspect": "new place",
+     "words": "the badlands",
+     "occ": [
+      "w20occ177",
+      "w13758"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ177"
+    },
+    {
+     "line": 362,
+     "aspect": "new place",
+     "words": "volcanic region",
+     "occ": [
+      "w1511",
+      "w3072"
+     ],
+     "ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1511"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 428,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ182",
+   "surface": "the verdant crossing",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    376
+   ],
+   "context_lines": [
+    374,
+    376
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.1,
+    "truncated": false,
+    "prompt_tokens": 387,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ22",
+   "surface": "The air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10584",
+   "surface": "bubble of clean air",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13680",
+   "surface": "trunk of a great oak",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w1413occ7",
+   "surface": "forest creatures",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w445",
+   "surface": "sky-tyrants",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w20occ71",
+   "surface": "the soil",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w13555occ4",
+   "surface": "gray dust",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ18",
+   "surface": "dead trees",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w10occ29",
+   "surface": "The wood",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w3669occ16",
+   "surface": "dead wood",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/the_verdant_crossing#w27occ65",
+   "surface": "a carved leaf",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Emberwood Forest",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w11875"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w13657"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Great Green Swamp",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w13657"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Breathing Pyramid",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w12828"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ4"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the swamp",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ140"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ140"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Blackroot River",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w13664"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ14"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the land",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w10occ3"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ18"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the forest",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ76"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ76"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Needle",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ77",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ77",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ77",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ77",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ77",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w27occ67",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w1138occ3",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ175"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ77",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ93",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ102",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ108",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ170",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ175",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ108",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ175"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "hostile, dying terrain",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w2182"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w2182"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "THE DYING FOREST",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w5472"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w5472"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The forest",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w10occ47",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w530occ5"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w10occ47",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w10occ20"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the ley lines",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w13679"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ50"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Legion",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w3299occ2",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w27occ67"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ157",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ174"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the corrupted Igigi",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w3299occ2"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ155"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a gully",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w10776"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w27occ22"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Needle Spire",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w530occ2"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w3448occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "this forest",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w530occ2",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w530occ2",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w13758"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w530occ2",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w530occ8",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w530occ10"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "this gully",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w530occ2"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w530occ3"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "your Legion",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w530occ5"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w3890occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a sinkhole",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w27occ33"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w27occ33"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Eastern forest",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w4137"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w4137"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the next Needle",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ176",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w13758",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w1511",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w696occ9"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ176",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ176",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ176",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ176"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the badlands",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w13758",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w1511",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w696occ9"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ177",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ177",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w20occ177"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "volcanic region",
+   "seen_in": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w1511",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w696occ9"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/the_verdant_crossing#w1511",
+    "the_vigil_of_the_anchor/the_verdant_crossing#w1511"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 68,
+  "skipped": 11,
+  "described": 49,
+  "no description": 14,
+  "unresolved": 5,
+  "incomplete": 0,
+  "facts": 175,
+  "unverified": 14,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 9,
+  "model_seconds": 65.0
+ },
+ "seconds_total": 65.4,
+ "chapter_number": "042",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "cb65465a9439"
+ },
+ "source": {
+  "path": "book_08_the_vigil_of_the_anchor/042_the_verdant_crossing.md",
+  "sha256": "6f0816975657c8d64a341556a8da547538c93b06e0c2594096bbebfb78d01d91"
+ },
+ "discovery": {
+  "file": "042 locations.json",
+  "sha256": "cb65465a943906a5b54da90ed9615a06541682e84ad596e47a773912ae024cf7",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

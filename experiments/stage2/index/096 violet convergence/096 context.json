@@ -1,0 +1,2730 @@
+{
+ "chapter": "inquisition_of_yourself/violet_convergence",
+ "chapter_number": "096",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "56718a3056a0",
+  "descriptions_sha": "b85a75e7bb1a"
+ },
+ "source": {
+  "path": "book_18_inquisition_of_yourself/096_violet_convergence.md",
+  "sha256": "aeca4a8caca373b041e093b56948312f139f3f18457da3f26194583a6e7443d4"
+ },
+ "subjects": [
+  {
+   "key": "crystalline convergence",
+   "variants": [
+    {
+     "surface": "The Crystalline Convergence",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w10occ2"
+    },
+    {
+     "surface": "the Crystalline Convergence",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ96"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w6114",
+     "occs": [
+      "w6114",
+      "w3449occ2"
+     ],
+     "line": 9,
+     "text": "Crystalline Convergence",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w6114occ2",
+     "occs": [
+      "w6114occ2",
+      "w3449occ4"
+     ],
+     "line": 135,
+     "text": "Crystalline Convergence",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ],
+    [
+     135,
+     135
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Crystalline Convergence",
+     "status": "described",
+     "facts": 5
+    },
+    {
+     "surface": "the Crystalline Convergence",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9,
+    11,
+    135
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 9,
+     "words": "existed partially outside normal space",
+     "ref": "inquisition_of_yourself/violet_convergence#w18",
+     "place": "The Crystalline Convergence",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "a point where all possibilities touched without quite meeting",
+     "ref": "inquisition_of_yourself/violet_convergence#w27",
+     "place": "The Crystalline Convergence",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "entrance",
+     "ref": "inquisition_of_yourself/violet_convergence#w3573",
+     "place": "The Crystalline Convergence",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "aurora patterns in the air around him",
+     "ref": "inquisition_of_yourself/violet_convergence#w5961",
+     "place": "The Crystalline Convergence",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "Where all timelines touch",
+     "ref": "inquisition_of_yourself/violet_convergence#w2273",
+     "place": "The Crystalline Convergence",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 879,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | no"
+  },
+  {
+   "key": "its entrance",
+   "variants": [
+    {
+     "surface": "its entrance",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w265"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w265",
+     "occs": [
+      "w265",
+      "w3573"
+     ],
+     "line": 9,
+     "text": "its entrance",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "its entrance",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9,
+    11
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 9,
+     "words": "at what might have been its entrance",
+     "ref": "inquisition_of_yourself/violet_convergence#w220",
+     "place": "its entrance",
+     "verdict": "yes"
+    },
+    {
+     "line": 9,
+     "words": "aurora patterns in the air around him",
+     "ref": "inquisition_of_yourself/violet_convergence#w5961",
+     "place": "its entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 11,
+     "words": "a space that shouldn't have been large enough",
+     "ref": "inquisition_of_yourself/violet_convergence#w27occ2",
+     "place": "its entrance",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 9,
+     "kind": "place",
+     "words": "what might have been its entrance",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 771,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n9 | place | what might have been its entrance"
+  },
+  {
+   "key": "violet fragment",
+   "variants": [
+    {
+     "surface": "the Violet Fragment",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ72"
+    },
+    {
+     "surface": "The Violet Fragment",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w10occ28"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w7220occ2",
+     "occs": [
+      "w7220occ2",
+      "w14021"
+     ],
+     "line": 11,
+     "text": "Violet Fragment",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w7220occ3",
+     "occs": [
+      "w7220occ3",
+      "w14021occ2"
+     ],
+     "line": 15,
+     "text": "Violet Fragment",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w7220occ6",
+     "occs": [
+      "w7220occ6",
+      "w14021occ4"
+     ],
+     "line": 29,
+     "text": "Violet Fragment",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w7220occ8",
+     "occs": [
+      "w7220occ8",
+      "w14021occ5"
+     ],
+     "line": 37,
+     "text": "Violet Fragment",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w7220occ11",
+     "occs": [
+      "w7220occ11",
+      "w14021occ7"
+     ],
+     "line": 65,
+     "text": "Violet Fragment",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w7220occ14",
+     "occs": [
+      "w7220occ14",
+      "w14021occ9"
+     ],
+     "line": 99,
+     "text": "Violet Fragment",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w7220occ16",
+     "occs": [
+      "w7220occ16",
+      "w14021occ10"
+     ],
+     "line": 105,
+     "text": "Violet Fragment",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w7220occ18",
+     "occs": [
+      "w7220occ18",
+      "w14021occ11"
+     ],
+     "line": 133,
+     "text": "Violet Fragment",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     11,
+     11
+    ],
+    [
+     15,
+     15
+    ],
+    [
+     29,
+     29
+    ],
+    [
+     37,
+     37
+    ],
+    [
+     65,
+     65
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     105,
+     105
+    ],
+    [
+     133,
+     133
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "dragon mail",
+   "variants": [
+    {
+     "surface": "The dragon mail",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w10occ39"
+    },
+    {
+     "surface": "the dragon mail",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ47"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w9129",
+     "occs": [
+      "w9129",
+      "w19027"
+     ],
+     "line": 13,
+     "text": "dragon mail",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w9129occ2",
+     "occs": [
+      "w9129occ2",
+      "w19027occ2"
+     ],
+     "line": 27,
+     "text": "dragon mail",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w9129occ3",
+     "occs": [
+      "w9129occ3",
+      "w19027occ3"
+     ],
+     "line": 35,
+     "text": "dragon mail",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w9129occ4",
+     "occs": [
+      "w9129occ4",
+      "w19027occ4"
+     ],
+     "line": 45,
+     "text": "dragon mail",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w9129occ5",
+     "occs": [
+      "w9129occ5",
+      "w19027occ5"
+     ],
+     "line": 55,
+     "text": "dragon mail",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w9129occ6",
+     "occs": [
+      "w9129occ6",
+      "w19027occ6"
+     ],
+     "line": 67,
+     "text": "dragon mail",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w9129occ7",
+     "occs": [
+      "w9129occ7",
+      "w19027occ7"
+     ],
+     "line": 89,
+     "text": "dragon mail",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w9129occ8",
+     "occs": [
+      "w9129occ8",
+      "w19027occ8"
+     ],
+     "line": 105,
+     "text": "dragon mail",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w9129occ10",
+     "occs": [
+      "w9129occ10",
+      "w19027occ9"
+     ],
+     "line": 125,
+     "text": "dragon mail",
+     "pass1": "model"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w9129occ11",
+     "occs": [
+      "w9129occ11",
+      "w19027occ10"
+     ],
+     "line": 133,
+     "text": "dragon mail",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w9129occ12",
+     "occs": [
+      "w9129occ12",
+      "w19027occ11"
+     ],
+     "line": 137,
+     "text": "dragon mail",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     13,
+     13
+    ],
+    [
+     27,
+     27
+    ],
+    [
+     35,
+     35
+    ],
+    [
+     45,
+     45
+    ],
+    [
+     55,
+     55
+    ],
+    [
+     67,
+     67
+    ],
+    [
+     89,
+     89
+    ],
+    [
+     105,
+     105
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     133,
+     133
+    ],
+    [
+     137,
+     137
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "entrance",
+   "variants": [
+    {
+     "surface": "The entrance",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w10occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w3573",
+     "occs": [
+      "w3573"
+     ],
+     "line": 9,
+     "text": "entrance",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w3573occ2",
+     "occs": [
+      "w3573occ2"
+     ],
+     "line": 19,
+     "text": "entrance",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ],
+    [
+     19,
+     19
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The entrance",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9,
+    19
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 19,
+     "words": "shimmered like heat mirages rising from summer stone",
+     "ref": "inquisition_of_yourself/violet_convergence#w3284",
+     "place": "The entrance",
+     "verdict": "no"
+    },
+    {
+     "line": 19,
+     "words": "Through it, Tran could see not one path but dozens, all leading to the same destination through different realities",
+     "ref": "inquisition_of_yourself/violet_convergence#w1117",
+     "place": "The entrance",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 19,
+     "kind": "appearance",
+     "words": "shimmered like heat mirages rising from summer stone",
+     "occ": [
+      "w3284",
+      "w32",
+      "w536",
+      "w19483",
+      "w1124",
+      "w63",
+      "w17302",
+      "w340"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w3284",
+     "in_pass2": true
+    },
+    {
+     "line": 19,
+     "kind": "surroundings",
+     "words": "Through it, Tran could see not one path but dozens, all leading to the same destination through different realities",
+     "occ": [
+      "w1117",
+      "w281occ2",
+      "p26occ13",
+      "w5453occ3",
+      "w78occ4",
+      "w1118",
+      "w51",
+      "w556",
+      "w5188",
+      "w55occ2",
+      "w1560",
+      "p26occ14",
+      "w148occ4",
+      "w6523",
+      "w71",
+      "w20occ10",
+      "w1018",
+      "w5795",
+      "w35occ2",
+      "w390occ2",
+      "w8104"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w1117",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 795,
+    "generated_tokens": 63,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\n19 | appearance | shimmered like heat mirages rising from summer stone\n19 | surroundings | Through it, Tran could see not one path but dozens, all leading to the same destination through different realities"
+  },
+  {
+   "key": "summer stone",
+   "variants": [
+    {
+     "surface": "summer stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w17302"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w17302",
+     "occs": [
+      "w17302",
+      "w340"
+     ],
+     "line": 19,
+     "text": "summer stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     19,
+     19
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "space",
+   "variants": [
+    {
+     "surface": "the space",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ95"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w190",
+     "occs": [
+      "w190"
+     ],
+     "line": 9,
+     "text": "space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w190occ2",
+     "occs": [
+      "w190occ2"
+     ],
+     "line": 11,
+     "text": "space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w190occ3",
+     "occs": [
+      "w190occ3"
+     ],
+     "line": 23,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w190occ4",
+     "occs": [
+      "w190occ4"
+     ],
+     "line": 31,
+     "text": "space",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w190occ5",
+     "occs": [
+      "w190occ5"
+     ],
+     "line": 49,
+     "text": "space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w190occ6",
+     "occs": [
+      "w190occ6"
+     ],
+     "line": 95,
+     "text": "space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w190occ7",
+     "occs": [
+      "w190occ7"
+     ],
+     "line": 113,
+     "text": "space",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w190occ8",
+     "occs": [
+      "w190occ8"
+     ],
+     "line": 135,
+     "text": "space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     9,
+     9
+    ],
+    [
+     11,
+     11
+    ],
+    [
+     23,
+     23
+    ],
+    [
+     31,
+     31
+    ],
+    [
+     49,
+     49
+    ],
+    [
+     95,
+     95
+    ],
+    [
+     113,
+     113
+    ],
+    [
+     135,
+     135
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the space",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    9,
+    11,
+    23,
+    31,
+    49,
+    95,
+    113,
+    135
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 135,
+     "words": "flickered once more before fading entirely",
+     "ref": "inquisition_of_yourself/violet_convergence#w2048",
+     "place": "the space",
+     "verdict": "yes"
+    },
+    {
+     "line": 135,
+     "words": "Behind them",
+     "ref": "inquisition_of_yourself/violet_convergence#w1578",
+     "place": "the space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 9,
+     "kind": "place",
+     "words": "the location existed partially outside normal space",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 11,
+     "kind": "place",
+     "words": "a space that shouldn't have been large enough",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 23,
+     "kind": "figurative",
+     "words": "cut from the space between stars",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 31,
+     "kind": "place",
+     "words": "the space around them",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 49,
+     "kind": "place",
+     "words": "the crystalline space",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 95,
+     "kind": "place",
+     "words": "The convergence space",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 113,
+     "kind": "place",
+     "words": "The convergence space",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 135,
+     "kind": "place",
+     "words": "the space where the Crystalline Convergence had been",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 1264,
+    "generated_tokens": 149,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | yes\nf2 | no\n9 | place | the location existed partially outside normal space\n11 | place | a space that shouldn't have been large enough\n23 | figurative | cut from the space between stars\n31 | place | the space around them\n49 | place | the crystalline space\n95 | place | The convergence space\n113 | place | The convergence space\n135 | place | the space where the Crystalline Convergence had been"
+  },
+  {
+   "key": "crystalline space",
+   "variants": [
+    {
+     "surface": "the crystalline space",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ37"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w36",
+     "occs": [
+      "w36",
+      "w190occ5"
+     ],
+     "line": 49,
+     "text": "crystalline space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     49,
+     49
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the crystalline space",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    49
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 49,
+     "words": "distinct paths",
+     "ref": "inquisition_of_yourself/violet_convergence#w3599",
+     "place": "the crystalline space",
+     "verdict": "no"
+    },
+    {
+     "line": 49,
+     "words": "crystalline space",
+     "ref": "inquisition_of_yourself/violet_convergence#w36",
+     "place": "the crystalline space",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 49,
+     "kind": "surroundings",
+     "words": "distinct paths through the crystalline space",
+     "occ": [
+      "w3599",
+      "w917",
+      "w35occ3",
+      "w20occ37",
+      "w36",
+      "w190occ5"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w3599",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 627,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\n49 | surroundings | distinct paths through the crystalline space"
+  },
+  {
+   "key": "path of separation",
+   "variants": [
+    {
+     "surface": "The Path of Separation",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w10occ30"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w14993occ3",
+     "occs": [
+      "w14993occ3",
+      "w38occ22",
+      "w17655"
+     ],
+     "line": 57,
+     "text": "Path of Separation",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w14993occ8",
+     "occs": [
+      "w14993occ8",
+      "w38occ32",
+      "w17655occ2"
+     ],
+     "line": 75,
+     "text": "Path of Separation",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     57,
+     57
+    ],
+    [
+     75,
+     75
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Path of Separation",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    57,
+    75
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 704,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | unclear"
+  },
+  {
+   "key": "balance",
+   "variants": [
+    {
+     "surface": "Balance",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w13044occ2"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w13044",
+     "occs": [
+      "w13044"
+     ],
+     "line": 59,
+     "text": "Balance",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w13044occ2",
+     "occs": [
+      "w13044occ2"
+     ],
+     "line": 79,
+     "text": "Balance",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w178",
+     "occs": [
+      "w178"
+     ],
+     "line": 131,
+     "text": "balance",
+     "pass1": "missing",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     59,
+     59
+    ],
+    [
+     77,
+     81
+    ],
+    [
+     131,
+     131
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Balance",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    59,
+    77,
+    79,
+    81,
+    131
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 131,
+     "kind": "former_state",
+     "words": "not through domination or balance but through genuine transformation",
+     "occ": [
+      "w51occ7",
+      "w35occ8",
+      "w1636occ2",
+      "w386occ8",
+      "w178",
+      "w55occ27",
+      "w35occ9",
+      "w2435occ3",
+      "w335occ5"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w51occ7",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 837,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | figurative\n131 | former_state | not through domination or balance but through genuine transformation"
+  },
+  {
+   "key": "transcendence",
+   "variants": [
+    {
+     "surface": "Transcendence",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w6258occ2"
+    },
+    {
+     "surface": "transcendence",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w5926"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w6258",
+     "occs": [
+      "w6258"
+     ],
+     "line": 61,
+     "text": "Transcendence",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w6258occ2",
+     "occs": [
+      "w6258occ2"
+     ],
+     "line": 79,
+     "text": "Transcendence",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w5926",
+     "occs": [
+      "w5926"
+     ],
+     "line": 85,
+     "text": "transcendence",
+     "pass1": "model",
+     "usage": "figurative"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w6258occ3",
+     "occs": [
+      "w6258occ3"
+     ],
+     "line": 93,
+     "text": "Transcendence",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     61,
+     61
+    ],
+    [
+     77,
+     81
+    ],
+    [
+     85,
+     85
+    ],
+    [
+     91,
+     95
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Transcendence",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "transcendence",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    61,
+    77,
+    79,
+    81,
+    85,
+    91,
+    93,
+    95
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 61,
+     "kind": "surroundings",
+     "words": "Here stood a being that was neither fully Tran nor fully Zaron but something entirely new",
+     "occ": [
+      "w41occ3",
+      "w464occ5",
+      "w27occ11",
+      "w80occ2",
+      "w60occ8",
+      "w69occ9",
+      "w3651occ2",
+      "w2867",
+      "w5453occ10",
+      "w7866",
+      "w2867occ2",
+      "w8917occ4",
+      "w55occ13",
+      "w128occ2",
+      "w525occ3",
+      "w523"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w41occ3",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 79,
+     "kind": "figurative",
+     "words": "That left two paths—Balance and Transcendence",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 85,
+     "kind": "figurative",
+     "words": "On the other, transcendence offered something unprecedented—a genuine fusion that created something new",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 93,
+     "kind": "place",
+     "words": "He stepped onto the Path of Transcendence",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 939,
+    "generated_tokens": 122,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | figurative\no3 | figurative\no4 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n61 | surroundings | Here stood a being that was neither fully Tran nor fully Zaron but something entirely new\n79 | figurative | That left two paths—Balance and Transcendence\n85 | figurative | On the other, transcendence offered something unprecedented—a genuine fusion that created something new\n93 | place | He stepped onto the Path of Transcendence"
+  },
+  {
+   "key": "path of sacrifice",
+   "variants": [
+    {
+     "surface": "The Path of Sacrifice",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w10occ31"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w14993occ6",
+     "occs": [
+      "w14993occ6",
+      "w38occ25",
+      "w8922"
+     ],
+     "line": 63,
+     "text": "Path of Sacrifice",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w14993occ9",
+     "occs": [
+      "w14993occ9",
+      "w38occ33",
+      "w8922occ2"
+     ],
+     "line": 77,
+     "text": "Path of Sacrifice",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     63,
+     63
+    ],
+    [
+     77,
+     77
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Path of Sacrifice",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    63,
+    77
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 63,
+     "kind": "appearance",
+     "words": "The most painful vision",
+     "occ": [
+      "w10occ27",
+      "w183",
+      "w1290",
+      "w2717"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w10occ27",
+     "in_pass2": false
+    },
+    {
+     "line": 77,
+     "kind": "function",
+     "words": "pulled at his heroic nature",
+     "occ": [
+      "w6885",
+      "w220occ4",
+      "w136occ8",
+      "w8559",
+      "w922"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w6885",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 724,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n63 | appearance | The most painful vision\n77 | function | pulled at his heroic nature"
+  },
+  {
+   "key": "paths",
+   "variants": [
+    {
+     "surface": "the paths",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ48"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w17664",
+     "occs": [
+      "w17664"
+     ],
+     "line": 7,
+     "text": "Paths",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w917",
+     "occs": [
+      "w917"
+     ],
+     "line": 49,
+     "text": "paths",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w917occ2",
+     "occs": [
+      "w917occ2"
+     ],
+     "line": 53,
+     "text": "paths",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w17664occ2",
+     "occs": [
+      "w17664occ2"
+     ],
+     "line": 69,
+     "text": "Paths",
+     "pass1": "missing",
+     "usage": "figurative"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w917occ3",
+     "occs": [
+      "w917occ3"
+     ],
+     "line": 71,
+     "text": "paths",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w917occ4",
+     "occs": [
+      "w917occ4"
+     ],
+     "line": 79,
+     "text": "paths",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w917occ5",
+     "occs": [
+      "w917occ5"
+     ],
+     "line": 83,
+     "text": "paths",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     7
+    ],
+    [
+     49,
+     49
+    ],
+    [
+     53,
+     53
+    ],
+    [
+     67,
+     71
+    ],
+    [
+     77,
+     81
+    ],
+    [
+     83,
+     83
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the paths",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    7,
+    49,
+    53,
+    67,
+    69,
+    71,
+    77,
+    79,
+    81,
+    83
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 71,
+     "words": "One by one, Tran walked the paths",
+     "ref": "inquisition_of_yourself/violet_convergence#w621",
+     "place": "the paths",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 1056,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | place\no4 | figurative\no5 | place\no6 | place\no7 | place\nf1 | yes"
+  },
+  {
+   "key": "path of dominance",
+   "variants": [
+    {
+     "surface": "the Path of Dominance",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ49"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w14993occ2",
+     "occs": [
+      "w14993occ2",
+      "w38occ19",
+      "w19493"
+     ],
+     "line": 55,
+     "text": "Path of Dominance",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w14993occ7",
+     "occs": [
+      "w14993occ7",
+      "w38occ29",
+      "w19493occ2"
+     ],
+     "line": 73,
+     "text": "Path of Dominance",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     55,
+     55
+    ],
+    [
+     73,
+     73
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Path of Dominance",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    55,
+    73
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 73,
+     "words": "seductive pull of absolute power",
+     "ref": "inquisition_of_yourself/violet_convergence#w9215",
+     "place": "the Path of Dominance",
+     "verdict": "no"
+    },
+    {
+     "line": 73,
+     "words": "loss—his memories fading, his connections to others becoming distant echoes",
+     "ref": "inquisition_of_yourself/violet_convergence#w3516",
+     "place": "the Path of Dominance",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 55,
+     "kind": "surroundings",
+     "words": "Here",
+     "occ": [
+      "w41occ2"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w41occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 73,
+     "kind": "surroundings",
+     "words": "On",
+     "occ": [
+      "w712"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w712",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 771,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\n55 | surroundings | Here\n73 | surroundings | On"
+  },
+  {
+   "key": "balanced partnership",
+   "variants": [
+    {
+     "surface": "the balanced partnership",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ61"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w5205",
+     "occs": [
+      "w5205",
+      "w3560occ3"
+     ],
+     "line": 83,
+     "text": "balanced partnership",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     83,
+     83
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "path of transcendence",
+   "variants": [
+    {
+     "surface": "the Path of Transcendence",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ66"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w14993occ5",
+     "occs": [
+      "w14993occ5",
+      "w38occ24",
+      "w6258"
+     ],
+     "line": 61,
+     "text": "Path of Transcendence",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w14993occ10",
+     "occs": [
+      "w14993occ10",
+      "w38occ39",
+      "w6258occ3"
+     ],
+     "line": 93,
+     "text": "Path of Transcendence",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     61,
+     61
+    ],
+    [
+     91,
+     95
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Path of Transcendence",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    61,
+    91,
+    93,
+    95
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 95,
+     "words": "crystalline path",
+     "ref": "inquisition_of_yourself/violet_convergence#w36occ2",
+     "place": "the Path of Transcendence",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 61,
+     "kind": "appearance",
+     "words": "a being that was neither fully Tran nor fully Zaron but something entirely new",
+     "occ": [
+      "w27occ11",
+      "w80occ2",
+      "w60occ8",
+      "w69occ9",
+      "w3651occ2",
+      "w2867",
+      "w5453occ10",
+      "w7866",
+      "w2867occ2",
+      "w8917occ4",
+      "w55occ13",
+      "w128occ2",
+      "w525occ3",
+      "w523"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w27occ11",
+     "in_pass2": false
+    },
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "He stepped onto the Path of Transcendence",
+     "occ": [
+      "w3138",
+      "w2164occ2",
+      "w503",
+      "w20occ66",
+      "w14993occ10",
+      "w38occ39",
+      "w6258occ3"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w3138",
+     "in_pass2": false
+    },
+    {
+     "line": 95,
+     "kind": "appearance",
+     "words": "crystalline path",
+     "occ": [
+      "w36occ2",
+      "w5188occ4"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w36occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 751,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\n61 | appearance | a being that was neither fully Tran nor fully Zaron but something entirely new\n93 | surroundings | He stepped onto the Path of Transcendence\n95 | appearance | crystalline path"
+  },
+  {
+   "key": "crystalline path",
+   "variants": [
+    {
+     "surface": "the crystalline path",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ67"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w36occ2",
+     "occs": [
+      "w36occ2",
+      "w5188occ4"
+     ],
+     "line": 95,
+     "text": "crystalline path",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     95,
+     95
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "convergence space",
+   "variants": [
+    {
+     "surface": "The convergence space",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w10occ36"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w949occ5",
+     "occs": [
+      "w949occ5",
+      "w190occ6"
+     ],
+     "line": 95,
+     "text": "convergence space",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w949occ6",
+     "occs": [
+      "w949occ6",
+      "w190occ7"
+     ],
+     "line": 113,
+     "text": "convergence space",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     95,
+     95
+    ],
+    [
+     113,
+     113
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The convergence space",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    95,
+    113
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 95,
+     "words": "crystalline path",
+     "ref": "inquisition_of_yourself/violet_convergence#w36occ2",
+     "place": "The convergence space",
+     "verdict": "no"
+    },
+    {
+     "line": 95,
+     "words": "contracted",
+     "ref": "inquisition_of_yourself/violet_convergence#w6134",
+     "place": "The convergence space",
+     "verdict": "yes"
+    },
+    {
+     "line": 95,
+     "words": "central truth",
+     "ref": "inquisition_of_yourself/violet_convergence#w2636",
+     "place": "The convergence space",
+     "verdict": "no"
+    },
+    {
+     "line": 113,
+     "words": "dissolved",
+     "ref": "inquisition_of_yourself/violet_convergence#w5127",
+     "place": "The convergence space",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 95,
+     "kind": "surroundings",
+     "words": "crystalline path",
+     "occ": [
+      "w36occ2",
+      "w5188occ4"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w36occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 95,
+     "kind": "function",
+     "words": "contracted, focusing on the central truth of his choice",
+     "occ": [
+      "w6134",
+      "p26occ73",
+      "w5123",
+      "w605occ3",
+      "w20occ70",
+      "w2636",
+      "w1598occ2",
+      "w38occ40",
+      "w136occ11",
+      "w294occ7"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w6134",
+     "in_pass2": true
+    },
+    {
+     "line": 113,
+     "kind": "surroundings",
+     "words": "reality reasserting itself with gentle insistence",
+     "occ": [
+      "w62occ2",
+      "w10300",
+      "w271occ3",
+      "w88occ12",
+      "w2718",
+      "w19501"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w62occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 733,
+    "generated_tokens": 70,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | yes\n95 | surroundings | crystalline path\n95 | function | contracted, focusing on the central truth of his choice\n113 | surroundings | reality reasserting itself with gentle insistence"
+  },
+  {
+   "key": "others",
+   "variants": [
+    {
+     "surface": "the others",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ88"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w114",
+     "occs": [
+      "w114"
+     ],
+     "line": 41,
+     "text": "others",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w114occ2",
+     "occs": [
+      "w114occ2"
+     ],
+     "line": 73,
+     "text": "others",
+     "pass1": "missing"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w114occ3",
+     "occs": [
+      "w114occ3"
+     ],
+     "line": 99,
+     "text": "others",
+     "pass1": "text match"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w114occ4",
+     "occs": [
+      "w114occ4"
+     ],
+     "line": 129,
+     "text": "others",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     41,
+     41
+    ],
+    [
+     73,
+     73
+    ],
+    [
+     99,
+     99
+    ],
+    [
+     129,
+     129
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "four existing fragments",
+   "variants": [
+    {
+     "surface": "The four existing fragments",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w10occ41"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w296occ2",
+     "occs": [
+      "w296occ2",
+      "w3716",
+      "w1950occ3"
+     ],
+     "line": 105,
+     "text": "four existing fragments",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     105,
+     105
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "normal world",
+   "variants": [
+    {
+     "surface": "the normal world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ81"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w5638occ2",
+     "occs": [
+      "w5638occ2",
+      "w510"
+     ],
+     "line": 113,
+     "text": "normal world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     113,
+     113
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the normal world",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    113
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 622,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the normal world"
+  },
+  {
+   "key": "horse",
+   "variants": [
+    {
+     "surface": "the horse",
+     "types": [
+      "not_place"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w20occ85"
+    }
+   ],
+   "types": [
+    "not_place"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w16775",
+     "occs": [
+      "w16775"
+     ],
+     "line": 123,
+     "text": "horse",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     123,
+     123
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "five fragments",
+   "variants": [
+    {
+     "surface": "The five fragments",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w10occ47"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w1670occ2",
+     "occs": [
+      "w1670occ2",
+      "w1950occ4"
+     ],
+     "line": 125,
+     "text": "five fragments",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     125,
+     125
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ironspire",
+   "variants": [
+    {
+     "surface": "Ironspire",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w2635"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w2635",
+     "occs": [
+      "w2635"
+     ],
+     "line": 129,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     129,
+     129
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    129
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 129,
+     "words": "distant skyline",
+     "ref": "inquisition_of_yourself/violet_convergence#w1707occ2",
+     "place": "Ironspire",
+     "verdict": "yes"
+    },
+    {
+     "line": 129,
+     "words": "patterns of power",
+     "ref": "inquisition_of_yourself/violet_convergence#w97occ3",
+     "place": "Ironspire",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 129,
+     "kind": "surroundings",
+     "words": "distant skyline",
+     "occ": [
+      "w1707occ2",
+      "w16736"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w1707occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 645,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n129 | surroundings | distant skyline"
+  },
+  {
+   "key": "world",
+   "variants": [
+    {
+     "surface": "a world",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "inquisition_of_yourself/violet_convergence#w27occ29"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w11876",
+     "occs": [
+      "w11876"
+     ],
+     "line": 111,
+     "text": "World",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w510",
+     "occs": [
+      "w510"
+     ],
+     "line": 113,
+     "text": "world",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "inquisition_of_yourself/violet_convergence#w510occ2",
+     "occs": [
+      "w510occ2"
+     ],
+     "line": 131,
+     "text": "world",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     109,
+     113
+    ],
+    [
+     131,
+     131
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "a world",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    109,
+    111,
+    113,
+    131
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 111,
+     "kind": "alias",
+     "words": "Return to the World",
+     "occ": [
+      "w3925",
+      "w71occ14",
+      "w20occ80",
+      "w11876"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w3925",
+     "in_pass2": false
+    },
+    {
+     "line": 113,
+     "kind": "surroundings",
+     "words": "normal world",
+     "occ": [
+      "w5638occ2",
+      "w510"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w5638occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 131,
+     "kind": "surroundings",
+     "words": "world facing cosmic threat",
+     "occ": [
+      "w510occ2",
+      "w3897",
+      "w58",
+      "w788"
+     ],
+     "ref": "inquisition_of_yourself/violet_convergence#w510occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 820,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | no\n111 | alias | Return to the World\n113 | surroundings | normal world\n131 | surroundings | world facing cosmic threat"
+  }
+ ],
+ "counts": {
+  "subjects": 25,
+  "read": 16,
+  "occurrences": 72,
+  "pass1_model": 32,
+  "pass1_text match": 21,
+  "pass1_missing": 19,
+  "usage": {
+   "place": 37,
+   "figurative": 6,
+   "adjective": 0,
+   "other": 0,
+   "unclear": 0,
+   "null": 29
+  },
+  "type_conflicts": 1,
+  "pass2_judged": {
+   "yes": 13,
+   "no": 11,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 4,
+   "surroundings": 11,
+   "spatial": 0,
+   "former_state": 1,
+   "function": 2,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 0,
+   "alias": 1
+  },
+  "missed_descriptions": 9,
+  "unverified": 12,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 0,
+  "model_seconds": 20.4
+ },
+ "seconds_this_run": 20.6
+}

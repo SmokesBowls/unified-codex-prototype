@@ -1,0 +1,8255 @@
+{
+ "chapter": "blood_and_legacy/the_iron_hand",
+ "chapter_number": "063",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "64abe8413be2",
+  "descriptions_sha": "89e23ee9b7d5"
+ },
+ "source": {
+  "path": "book_11_blood_and_legacy/063_the_iron_hand.md",
+  "sha256": "5cffead10bcb0673fc28f2a9eeb7de5cd38093c2535a3722db7d61095006b973"
+ },
+ "subjects": [
+  {
+   "key": "falcon ridge",
+   "variants": [
+    {
+     "surface": "Falcon Ridge",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_iron_hand#w14716"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w14716",
+     "occs": [
+      "w14716",
+      "w11265"
+     ],
+     "line": 6,
+     "text": "Falcon Ridge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Falcon Ridge",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 6,
+     "words": "unnatural shadow cast by Nibiru's approach still painted the world in twilight hues",
+     "ref": "blood_and_legacy/the_iron_hand#w6027",
+     "place": "Falcon Ridge",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "quality to the light that spoke of changes deeper than merely astronomical phenomena",
+     "ref": "blood_and_legacy/the_iron_hand#w1584",
+     "place": "Falcon Ridge",
+     "verdict": "no"
+    },
+    {
+     "line": 6,
+     "words": "cosmic forces that had been awakened during the night's battle continued to pulse through the landscape like a heartbeat made of starlight and ancient memory",
+     "ref": "blood_and_legacy/the_iron_hand#w58",
+     "place": "Falcon Ridge",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "unnatural shadow cast by Nibiru's approach still painted the world in twilight hues",
+     "occ": [
+      "w6027",
+      "w799",
+      "w5711",
+      "w618",
+      "w4120",
+      "p117",
+      "w560",
+      "w428",
+      "w2046",
+      "w20occ5",
+      "w510",
+      "w19",
+      "w7891",
+      "w12343"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w6027",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "quality to the light that spoke of changes deeper than merely astronomical phenomena",
+     "occ": [
+      "w1584",
+      "w71occ2",
+      "w20occ6",
+      "w1136",
+      "w60occ3",
+      "w2216",
+      "w38occ3",
+      "w1978",
+      "w847",
+      "w253",
+      "w742",
+      "w17358",
+      "w5998"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1584",
+     "in_pass2": true
+    },
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "cosmic forces that had been awakened during the night's battle continued to pulse through the landscape like a heartbeat made of starlight and ancient memory",
+     "occ": [
+      "w58",
+      "w476",
+      "w60occ4",
+      "w98occ2",
+      "w244",
+      "w3114",
+      "w533",
+      "w20occ7",
+      "w1683",
+      "p117occ2",
+      "w5483",
+      "w659",
+      "w71occ3",
+      "w1838",
+      "w35",
+      "w20occ8",
+      "w782",
+      "w32",
+      "w27occ2",
+      "w1450",
+      "w393",
+      "w38occ4",
+      "w2749",
+      "w24",
+      "w821",
+      "w768"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w58",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 740,
+    "generated_tokens": 91,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n6 | surroundings | unnatural shadow cast by Nibiru's approach still painted the world in twilight hues\n6 | surroundings | quality to the light that spoke of changes deeper than merely astronomical phenomena\n6 | surroundings | cosmic forces that had been awakened during the night's battle continued to pulse through the landscape like a heartbeat made of starlight and ancient memory"
+  },
+  {
+   "key": "sundrift",
+   "variants": [
+    {
+     "surface": "Sundrift",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_iron_hand#w11361"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w11361",
+     "occs": [
+      "w11361"
+     ],
+     "line": 8,
+     "text": "Sundrift",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w11361occ2",
+     "occs": [
+      "w11361occ2"
+     ],
+     "line": 133,
+     "text": "Sundrift",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w11361occ3",
+     "occs": [
+      "w11361occ3"
+     ],
+     "line": 179,
+     "text": "Sundrift",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w11361occ4",
+     "occs": [
+      "w11361occ4"
+     ],
+     "line": 185,
+     "text": "Sundrift",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w11361occ5",
+     "occs": [
+      "w11361occ5"
+     ],
+     "line": 209,
+     "text": "Sundrift",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w11361occ6",
+     "occs": [
+      "w11361occ6"
+     ],
+     "line": 271,
+     "text": "Sundrift",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     133,
+     133
+    ],
+    [
+     179,
+     179
+    ],
+    [
+     185,
+     185
+    ],
+    [
+     209,
+     209
+    ],
+    [
+     271,
+     271
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Sundrift",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    133,
+    179,
+    185,
+    209,
+    271
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 1230,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place"
+  },
+  {
+   "key": "grass",
+   "variants": [
+    {
+     "surface": "the grass",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ13"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w11897",
+     "occs": [
+      "w11897"
+     ],
+     "line": 12,
+     "text": "grass",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w11897occ2",
+     "occs": [
+      "w11897occ2"
+     ],
+     "line": 109,
+     "text": "grass",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     109,
+     109
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "camp",
+   "variants": [
+    {
+     "surface": "the camp",
+     "types": [
+      "region",
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ16"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w9436",
+     "occs": [
+      "w9436"
+     ],
+     "line": 14,
+     "text": "camp",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w9436occ2",
+     "occs": [
+      "w9436occ2"
+     ],
+     "line": 22,
+     "text": "camp",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w9436occ3",
+     "occs": [
+      "w9436occ3"
+     ],
+     "line": 24,
+     "text": "camp",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w9436occ4",
+     "occs": [
+      "w9436occ4"
+     ],
+     "line": 32,
+     "text": "camp",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w9436occ5",
+     "occs": [
+      "w9436occ5"
+     ],
+     "line": 71,
+     "text": "camp",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     71,
+     71
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the camp",
+     "status": "described",
+     "facts": 13
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    14,
+    22,
+    24,
+    32,
+    71
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 12,
+     "words": "The morning dew on the grass glowed faintly purple",
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "place": "the camp",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "appeared normal under direct observation",
+     "ref": "blood_and_legacy/the_iron_hand#w1877",
+     "place": "the camp",
+     "verdict": "no"
+    },
+    {
+     "line": 14,
+     "words": "Around the camp",
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "place": "the camp",
+     "verdict": "yes"
+    },
+    {
+     "line": 22,
+     "words": "crown of silver light",
+     "ref": "blood_and_legacy/the_iron_hand#w8888",
+     "place": "the camp",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "gossamer threads of connection",
+     "ref": "blood_and_legacy/the_iron_hand#w16983",
+     "place": "the camp",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "warm gold light",
+     "ref": "blood_and_legacy/the_iron_hand#w2261occ2",
+     "place": "the camp",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "dim orange",
+     "ref": "blood_and_legacy/the_iron_hand#w2901",
+     "place": "the camp",
+     "verdict": "no"
+    },
+    {
+     "line": 22,
+     "words": "sickly green",
+     "ref": "blood_and_legacy/the_iron_hand#w11127",
+     "place": "the camp",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "steel-gray cords that vanished toward Ironspire",
+     "ref": "blood_and_legacy/the_iron_hand#w8619",
+     "place": "the camp",
+     "verdict": "no"
+    },
+    {
+     "line": 32,
+     "words": "ancient stone formations",
+     "ref": "blood_and_legacy/the_iron_hand#w821occ2",
+     "place": "the camp",
+     "verdict": "yes"
+    },
+    {
+     "line": 32,
+     "words": "natural shelter from both wind",
+     "ref": "blood_and_legacy/the_iron_hand#w1888",
+     "place": "the camp",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "At the camp's perimeter",
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "place": "the camp",
+     "verdict": "yes"
+    },
+    {
+     "line": 71,
+     "words": "perimeter",
+     "ref": "blood_and_legacy/the_iron_hand#w3536",
+     "place": "the camp",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    },
+    {
+     "line": 14,
+     "kind": "surroundings",
+     "words": "Around the camp",
+     "occ": [
+      "w1207",
+      "w20occ16",
+      "w9436"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1207",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "linking every person in the camp",
+     "occ": [
+      "w5121",
+      "w1116",
+      "w8102",
+      "w19occ7",
+      "w20occ23",
+      "w9436occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w5121",
+     "in_pass2": false
+    },
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "stretched beyond the camp",
+     "occ": [
+      "w1020",
+      "w378occ2",
+      "w20occ27",
+      "w9436occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1020",
+     "in_pass2": false
+    },
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "Near the edge of the camp",
+     "occ": [
+      "w8576",
+      "w20occ34",
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "in_pass2": false
+    },
+    {
+     "line": 71,
+     "kind": "surroundings",
+     "words": "At the camp's perimeter",
+     "occ": [
+      "w2094",
+      "w20occ61",
+      "w9436occ5",
+      "p117occ18",
+      "w3536"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2094",
+     "in_pass2": true
+    },
+    {
+     "line": 12,
+     "kind": "surroundings",
+     "words": "The morning dew on the grass",
+     "occ": [
+      "w10occ6",
+      "w1671occ2",
+      "w17529",
+      "w605occ2",
+      "w20occ13",
+      "w11897"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ6",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [
+    "14"
+   ],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 59.3,
+    "truncated": true,
+    "prompt_tokens": 1371,
+    "generated_tokens": 3000,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | yes\nf11 | yes\nf12 | yes\nf13 | yes\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14 | surroundings | Around the camp\n22 | surroundings | linking every person in the camp\n24 | surroundings | stretched beyond the camp\n32 | surroundings | Near the edge of the camp\n71 | surroundings | At the camp's perimeter\n12 | surroundings | The morning dew on the grass\n14"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w340occ5"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 14,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 32,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 40,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w340occ4",
+     "occs": [
+      "w340occ4"
+     ],
+     "line": 331,
+     "text": "stone",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w340occ5",
+     "occs": [
+      "w340occ5"
+     ],
+     "line": 355,
+     "text": "stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     14,
+     14
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     331,
+     331
+    ],
+    [
+     355,
+     355
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "ironspire",
+   "variants": [
+    {
+     "surface": "Ironspire",
+     "types": [
+      "region",
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_iron_hand#w2635"
+    }
+   ],
+   "types": [
+    "region",
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635",
+     "occs": [
+      "w2635"
+     ],
+     "line": 24,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ2",
+     "occs": [
+      "w2635occ2"
+     ],
+     "line": 56,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ3",
+     "occs": [
+      "w2635occ3"
+     ],
+     "line": 65,
+     "text": "Ironspire",
+     "pass1": "missing",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ4",
+     "occs": [
+      "w2635occ4"
+     ],
+     "line": 107,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ5",
+     "occs": [
+      "w2635occ5"
+     ],
+     "line": 111,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ6",
+     "occs": [
+      "w2635occ6"
+     ],
+     "line": 129,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ7",
+     "occs": [
+      "w2635occ7"
+     ],
+     "line": 133,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ8",
+     "occs": [
+      "w2635occ8"
+     ],
+     "line": 149,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ9",
+     "occs": [
+      "w2635occ9"
+     ],
+     "line": 179,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ10",
+     "occs": [
+      "w2635occ10"
+     ],
+     "line": 207,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ11",
+     "occs": [
+      "w2635occ11"
+     ],
+     "line": 209,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ12",
+     "occs": [
+      "w2635occ12"
+     ],
+     "line": 209,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ13",
+     "occs": [
+      "w2635occ13"
+     ],
+     "line": 211,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ14",
+     "occs": [
+      "w2635occ14"
+     ],
+     "line": 229,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ15",
+     "occs": [
+      "w2635occ15"
+     ],
+     "line": 251,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ16",
+     "occs": [
+      "w2635occ16"
+     ],
+     "line": 283,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ17",
+     "occs": [
+      "w2635occ17"
+     ],
+     "line": 285,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ18",
+     "occs": [
+      "w2635occ18"
+     ],
+     "line": 293,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ19",
+     "occs": [
+      "w2635occ19"
+     ],
+     "line": 293,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ20",
+     "occs": [
+      "w2635occ20"
+     ],
+     "line": 295,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ21",
+     "occs": [
+      "w2635occ21"
+     ],
+     "line": 315,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ22",
+     "occs": [
+      "w2635occ22"
+     ],
+     "line": 315,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ23",
+     "occs": [
+      "w2635occ23"
+     ],
+     "line": 327,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ24",
+     "occs": [
+      "w2635occ24"
+     ],
+     "line": 335,
+     "text": "Ironspire",
+     "pass1": "text match",
+     "usage": "other"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ25",
+     "occs": [
+      "w2635occ25"
+     ],
+     "line": 355,
+     "text": "Ironspire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     24,
+     24
+    ],
+    [
+     56,
+     56
+    ],
+    [
+     65,
+     65
+    ],
+    [
+     107,
+     107
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     133,
+     133
+    ],
+    [
+     149,
+     149
+    ],
+    [
+     179,
+     179
+    ],
+    [
+     207,
+     207
+    ],
+    [
+     209,
+     209
+    ],
+    [
+     211,
+     211
+    ],
+    [
+     229,
+     229
+    ],
+    [
+     251,
+     251
+    ],
+    [
+     283,
+     283
+    ],
+    [
+     285,
+     285
+    ],
+    [
+     293,
+     293
+    ],
+    [
+     295,
+     295
+    ],
+    [
+     315,
+     315
+    ],
+    [
+     327,
+     327
+    ],
+    [
+     335,
+     335
+    ],
+    [
+     355,
+     355
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    24,
+    56,
+    65,
+    107,
+    111,
+    129,
+    133,
+    149,
+    179,
+    207,
+    209,
+    211,
+    229,
+    251,
+    283,
+    285,
+    293,
+    295,
+    315,
+    327,
+    335,
+    355
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 24,
+     "words": "steel-gray cords",
+     "ref": "blood_and_legacy/the_iron_hand#w8619",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "subsonic note",
+     "ref": "blood_and_legacy/the_iron_hand#w12913",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "beyond the camp",
+     "ref": "blood_and_legacy/the_iron_hand#w378occ2",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 24,
+     "words": "toward Ironspire",
+     "ref": "blood_and_legacy/the_iron_hand#w174",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 355,
+     "words": "crystalline quality",
+     "ref": "blood_and_legacy/the_iron_hand#w36occ4",
+     "place": "Ironspire",
+     "verdict": "no"
+    },
+    {
+     "line": 355,
+     "words": "technological surfaces",
+     "ref": "blood_and_legacy/the_iron_hand#w3007occ3",
+     "place": "Ironspire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 24,
+     "kind": "surroundings",
+     "words": "steel-gray cords that vanished toward Ironspire",
+     "occ": [
+      "w8619",
+      "p189occ5",
+      "w13555",
+      "w6954",
+      "w60occ16",
+      "w5599",
+      "w174",
+      "w2635"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w8619",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 56,
+     "kind": "other",
+     "words": "Ironspire's facilities for studying and controlling magical abilities",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 65,
+     "kind": "other",
+     "words": "Ironspire's research facilities used the same design principles",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 107,
+     "kind": "other",
+     "words": "Old Man Hemlock being dragged away by Ironspire enforcers",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 111,
+     "kind": "other",
+     "words": "whose wife had died in Ironspire's medical facilities",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 129,
+     "kind": "other",
+     "words": "Ironspire's elite military force",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 133,
+     "kind": "other",
+     "words": "Lord Stormhelm and the Ironspire Council",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 149,
+     "kind": "other",
+     "words": "Ironspire existed to maintain",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 179,
+     "kind": "other",
+     "words": "Ironspire's interest in the Sundrift survivors",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 207,
+     "kind": "other",
+     "words": "Ironspire doesn't rescue people out of kindness",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 209,
+     "kind": "other",
+     "words": "Ironspire's reputation and methods",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 209,
+     "kind": "other",
+     "words": "Ironspire has... facilities... for that kind of research",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 211,
+     "kind": "other",
+     "words": "To accept Ironspire's protection",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 229,
+     "kind": "place",
+     "words": "I'll enter Ironspire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 251,
+     "kind": "other",
+     "words": "Ironspire's interest in magical capabilities",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 283,
+     "kind": "other",
+     "words": "Ironspire's awareness and capabilities",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 285,
+     "kind": "other",
+     "words": "Ironspire has a long reach and longer memory",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 293,
+     "kind": "other",
+     "words": "Isla's choice to accompany Keen to Ironspire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 293,
+     "kind": "place",
+     "words": "I'm going to Ironspire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 295,
+     "kind": "other",
+     "words": "The repositories of knowledge that Ironspire maintained",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 315,
+     "kind": "other",
+     "words": "Ironspire's capabilities and intentions",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 315,
+     "kind": "other",
+     "words": "Ironspire has its own dangers",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 327,
+     "kind": "place",
+     "words": "Keen and Isla moving toward Ironspire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 335,
+     "kind": "other",
+     "words": "those heading toward Ironspire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 355,
+     "kind": "place",
+     "words": "Where Keen and Isla walked toward Ironspire",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 13.4,
+    "truncated": false,
+    "prompt_tokens": 3227,
+    "generated_tokens": 564,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | other\no3 | other\no4 | other\no5 | other\no6 | other\no7 | other\no8 | other\no9 | other\no10 | other\no11 | other\no12 | other\no13 | other\no14 | place\no15 | other\no16 | other\no17 | other\no18 | other\no19 | place\no20 | other\no21 | other\no22 | other\no23 | place\no24 | other\no25 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n24 | surroundings | steel-gray cords that vanished toward Ironspire\n56 | other | Ironspire's facilities for studying and controlling magical abilities\n65 | other | Ironspire's research facilities used the same design principles\n107 | other | Old Man Hemlock being dragged away by Ironspire enforcers\n111 | other | whose wife had died in Ironspire's medical facilities\n129 | other | Ironspire's elite military force\n133 | other | Lord Stormhelm and the Ironspire Council\n149 | other | Ironspire existed to maintain\n179 | other | Ironspire's interest in the Sundrift survivors\n207 | other | Ironspire doesn't rescue people out of kindness\n209 | other | Ironspire's reputation and methods\n209 | other | Ironspire has... facilities... for that kind of research\n211 | other | To accept Ironspire's protection\n229 | place | I'll enter Ironspire\n251 | other | Ironspire's interest in magical capabilities\n283 | other | Ironspire's awareness and capabilities\n285 | other | Ironspire has a long reach and longer memory\n293 | other | Isla's choice to accompany Keen to Ironspire\n293 | place | I'm going to Ironspire\n295 | other | The repositories of knowledge that Ironspire maintained\n315 | other | Ironspire's capabilities and intentions\n315 | other | Ironspire has its own dangers\n327 | place | Keen and Isla moving toward Ironspire\n335 | other | those heading toward Ironspire\n355 | place | Where Keen and Isla walked toward Ironspire"
+  },
+  {
+   "key": "edge of the camp",
+   "variants": [
+    {
+     "surface": "the edge of the camp",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ34"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w561",
+     "occs": [
+      "w561",
+      "w38occ28",
+      "w20occ35",
+      "w9436occ4"
+     ],
+     "line": 32,
+     "text": "edge of the camp",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     32,
+     32
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the edge of the camp",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    32
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 32,
+     "words": "natural shelter from both wind and observation",
+     "ref": "blood_and_legacy/the_iron_hand#w1888",
+     "place": "the edge of the camp",
+     "verdict": "yes"
+    },
+    {
+     "line": 32,
+     "words": "Near the edge of the camp",
+     "ref": "blood_and_legacy/the_iron_hand#w8576",
+     "place": "the edge of the camp",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 32,
+     "kind": "surroundings",
+     "words": "ancient stone formations provided natural shelter from both wind and observation",
+     "occ": [
+      "w821occ2",
+      "w340occ2",
+      "w1389",
+      "w887",
+      "w1888",
+      "w1734",
+      "w63occ2",
+      "w689",
+      "w579",
+      "w24occ8",
+      "w137occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w821occ2",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 684,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n32 | surroundings | ancient stone formations provided natural shelter from both wind and observation"
+  },
+  {
+   "key": "geometric channels",
+   "variants": [
+    {
+     "surface": "geometric channels",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w1175occ9"
+    },
+    {
+     "surface": "the geometric channels",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ330"
+    }
+   ],
+   "types": [
+    "structure",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1175",
+     "occs": [
+      "w1175",
+      "w138"
+     ],
+     "line": 36,
+     "text": "geometric channels",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ4",
+     "occs": [
+      "w1175occ4",
+      "w138occ5"
+     ],
+     "line": 269,
+     "text": "geometric channels",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ6",
+     "occs": [
+      "w1175occ6",
+      "w138occ7"
+     ],
+     "line": 327,
+     "text": "geometric channels",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ7",
+     "occs": [
+      "w1175occ7",
+      "w138occ8"
+     ],
+     "line": 341,
+     "text": "geometric channels",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ8",
+     "occs": [
+      "w1175occ8",
+      "w138occ9"
+     ],
+     "line": 349,
+     "text": "geometric channels",
+     "pass1": "text match",
+     "usage": "figurative"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ9",
+     "occs": [
+      "w1175occ9",
+      "w138occ10"
+     ],
+     "line": 355,
+     "text": "geometric channels",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     36,
+     36
+    ],
+    [
+     269,
+     269
+    ],
+    [
+     327,
+     327
+    ],
+    [
+     341,
+     341
+    ],
+    [
+     349,
+     349
+    ],
+    [
+     355,
+     355
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "geometric channels",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "the geometric channels",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    36,
+    269,
+    327,
+    341,
+    349,
+    355
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 355,
+     "words": "light that seemed to carry blessings and warnings in equal measure",
+     "ref": "blood_and_legacy/the_iron_hand#w1136occ7",
+     "place": "geometric channels",
+     "verdict": "no"
+    },
+    {
+     "line": 355,
+     "words": "light took on a crystalline quality",
+     "ref": "blood_and_legacy/the_iron_hand#w1136occ8",
+     "place": "geometric channels",
+     "verdict": "no"
+    },
+    {
+     "line": 355,
+     "words": "technological surfaces gleam with cold efficiency",
+     "ref": "blood_and_legacy/the_iron_hand#w3007occ3",
+     "place": "geometric channels",
+     "verdict": "no"
+    },
+    {
+     "line": 355,
+     "words": "light warmed to gold and copper",
+     "ref": "blood_and_legacy/the_iron_hand#w1136occ9",
+     "place": "geometric channels",
+     "verdict": "no"
+    },
+    {
+     "line": 355,
+     "words": "ancient symbols carved into stone",
+     "ref": "blood_and_legacy/the_iron_hand#w821occ10",
+     "place": "geometric channels",
+     "verdict": "no"
+    },
+    {
+     "line": 355,
+     "words": "geometric channels",
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ9",
+     "place": "geometric channels",
+     "verdict": "yes"
+    },
+    {
+     "line": 341,
+     "words": "geometric channels",
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ7",
+     "place": "the geometric channels",
+     "verdict": "yes"
+    },
+    {
+     "line": 341,
+     "words": "patterns beneath their feet",
+     "ref": "blood_and_legacy/the_iron_hand#w97occ12",
+     "place": "the geometric channels",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 355,
+     "kind": "surroundings",
+     "words": "light that seemed to carry blessings and warnings in equal measure",
+     "occ": [
+      "w1136occ7",
+      "w60occ252",
+      "w780occ9",
+      "w71occ252",
+      "w2728occ3",
+      "w17661",
+      "w24occ148",
+      "w7716",
+      "w19occ72",
+      "w2050occ3",
+      "w2042occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1136occ7",
+     "in_pass2": true
+    },
+    {
+     "line": 355,
+     "kind": "surroundings",
+     "words": "light took on a crystalline quality",
+     "occ": [
+      "w1136occ8",
+      "w988",
+      "w605occ29",
+      "w27occ55",
+      "w36occ4",
+      "w1584occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1136occ8",
+     "in_pass2": true
+    },
+    {
+     "line": 355,
+     "kind": "surroundings",
+     "words": "technological surfaces gleam with cold efficiency",
+     "occ": [
+      "w3007occ3",
+      "w1380",
+      "w9462",
+      "w88occ94",
+      "w2268occ2",
+      "w3121"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w3007occ3",
+     "in_pass2": true
+    },
+    {
+     "line": 355,
+     "kind": "surroundings",
+     "words": "light warmed to gold and copper",
+     "occ": [
+      "w1136occ9",
+      "w3312",
+      "w71occ253",
+      "w7454occ2",
+      "w24occ151",
+      "w1386occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1136occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 355,
+     "kind": "surroundings",
+     "words": "ancient symbols carved into stone",
+     "occ": [
+      "w821occ10",
+      "w6460",
+      "w443occ6",
+      "w65occ14",
+      "w340occ5"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w821occ10",
+     "in_pass2": true
+    },
+    {
+     "line": 355,
+     "kind": "appearance",
+     "words": "geometric channels",
+     "occ": [
+      "w1175occ9",
+      "w138occ10"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ9",
+     "in_pass2": true
+    },
+    {
+     "line": 341,
+     "kind": "appearance",
+     "words": "patterns beneath their feet",
+     "occ": [
+      "w97occ12",
+      "w341occ8",
+      "w48occ59",
+      "w342occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w97occ12",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 36,
+     "kind": "figurative",
+     "words": "called like a lodestone in his blood",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 269,
+     "kind": "place",
+     "words": "ancient geometric channels",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 327,
+     "kind": "place",
+     "words": "geometric channels",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 341,
+     "kind": "place",
+     "words": "geometric channels",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 349,
+     "kind": "figurative",
+     "words": "ancient roadways or decorative patterns",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 355,
+     "kind": "place",
+     "words": "geometric channels",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.2,
+    "truncated": false,
+    "prompt_tokens": 1325,
+    "generated_tokens": 229,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\no2 | place\no3 | place\no4 | place\no5 | figurative\no6 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | yes\nf7 | yes\nf8 | yes\n36 | figurative | called like a lodestone in his blood\n269 | place | ancient geometric channels\n327 | place | geometric channels\n341 | place | geometric channels\n349 | figurative | ancient roadways or decorative patterns\n355 | place | geometric channels\n355 | surroundings | light that seemed to carry blessings and warnings in equal measure\n355 | surroundings | light took on a crystalline quality\n355 | surroundings | technological surfaces gleam with cold efficiency\n355 | surroundings | light warmed to gold and copper\n355 | surroundings | ancient symbols carved into stone\n355 | appearance | geometric channels\n341 | appearance | patterns beneath their feet"
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "earth",
+     "types": [
+      "material"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_iron_hand#w1717occ2"
+    },
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_iron_hand#w116"
+    },
+    {
+     "surface": "the earth",
+     "types": [
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ326"
+    }
+   ],
+   "types": [
+    "material",
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1717",
+     "occs": [
+      "w1717"
+     ],
+     "line": 36,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 42,
+     "text": "Earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1717occ2",
+     "occs": [
+      "w1717occ2"
+     ],
+     "line": 63,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 85,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 87,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1717occ3",
+     "occs": [
+      "w1717occ3"
+     ],
+     "line": 331,
+     "text": "earth",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1717occ4",
+     "occs": [
+      "w1717occ4"
+     ],
+     "line": 339,
+     "text": "earth",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 369,
+     "text": "Earth",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     36,
+     36
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     85,
+     85
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     331,
+     331
+    ],
+    [
+     339,
+     339
+    ],
+    [
+     369,
+     369
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "described",
+     "facts": 10
+    },
+    {
+     "surface": "the earth",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    36,
+    40,
+    42,
+    63,
+    85,
+    87,
+    331,
+    339,
+    341,
+    369
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 40,
+     "words": "glowing fractals",
+     "ref": "blood_and_legacy/the_iron_hand#w1837",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "luminous lichen",
+     "ref": "blood_and_legacy/the_iron_hand#w4545",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "wet stone",
+     "ref": "blood_and_legacy/the_iron_hand#w1152occ2",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "channel",
+     "ref": "blood_and_legacy/the_iron_hand#w3502",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "ozone stench",
+     "ref": "blood_and_legacy/the_iron_hand#w9894occ2",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "subsonic hum",
+     "ref": "blood_and_legacy/the_iron_hand#w12913occ2",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "hidden infrastructure",
+     "ref": "blood_and_legacy/the_iron_hand#w2715",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "waiting for activation",
+     "ref": "blood_and_legacy/the_iron_hand#w1067",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "geometric patterns",
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ2",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 42,
+     "words": "vast navigation system",
+     "ref": "blood_and_legacy/the_iron_hand#w2181occ3",
+     "place": "Earth",
+     "verdict": "no"
+    },
+    {
+     "line": 339,
+     "words": "The precise lines that had been cut into the earth",
+     "ref": "blood_and_legacy/the_iron_hand#w10occ71",
+     "place": "the earth",
+     "verdict": "no"
+    },
+    {
+     "line": 341,
+     "words": "geometric channels",
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ7",
+     "place": "the earth",
+     "verdict": "no"
+    },
+    {
+     "line": 341,
+     "words": "patterns beneath their feet",
+     "ref": "blood_and_legacy/the_iron_hand#w97occ12",
+     "place": "the earth",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 36,
+     "kind": "surroundings",
+     "words": "The earth trembled beneath his boots",
+     "occ": [
+      "w10occ12",
+      "w1717",
+      "w2115",
+      "w341",
+      "w136occ6",
+      "w11037"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ12",
+     "in_pass2": false
+    },
+    {
+     "line": 42,
+     "kind": "surroundings",
+     "words": "Earth's hidden infrastructure, waiting for activation",
+     "occ": [
+      "w116",
+      "p117occ12",
+      "w2715",
+      "w59",
+      "p26occ40",
+      "w1067",
+      "w324occ2",
+      "w5450"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w116",
+     "in_pass2": true
+    },
+    {
+     "line": 63,
+     "kind": "surroundings",
+     "words": "blood streaming from his nose onto thawing earth",
+     "occ": [
+      "w3611occ5",
+      "w6464",
+      "w63occ5",
+      "w136occ25",
+      "w7275",
+      "w503occ2",
+      "w17552",
+      "w1717occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w3611occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 85,
+     "kind": "surroundings",
+     "words": "the situation they had discovered on Earth",
+     "occ": [
+      "w20occ78",
+      "w1557occ2",
+      "w139occ9",
+      "w98occ32",
+      "w648",
+      "w605occ9",
+      "w116occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w20occ78",
+     "in_pass2": false
+    },
+    {
+     "line": 87,
+     "kind": "surroundings",
+     "words": "forces that had already demonstrated their willingness to use any means necessary to prevent Earth's magical development",
+     "occ": [
+      "w476occ6",
+      "w60occ59",
+      "w98occ34",
+      "w858occ2",
+      "w3604",
+      "w48occ16",
+      "w1000",
+      "w71occ69",
+      "w654",
+      "w254occ4",
+      "w842",
+      "w979",
+      "w71occ70",
+      "w3201",
+      "w116occ3",
+      "p117occ26",
+      "w374occ3",
+      "w2794"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w476occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 331,
+     "kind": "surroundings",
+     "words": "dissolving back into the earth",
+     "occ": [
+      "w1143",
+      "w276occ5",
+      "w65occ11",
+      "w20occ320",
+      "w1717occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1143",
+     "in_pass2": false
+    },
+    {
+     "line": 339,
+     "kind": "surroundings",
+     "words": "The precise lines that had been cut into the earth",
+     "occ": [
+      "w10occ71",
+      "w699occ4",
+      "w1176occ4",
+      "w60occ229",
+      "w98occ102",
+      "w244occ33",
+      "w4694",
+      "w65occ12",
+      "w20occ326",
+      "w1717occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ71",
+     "in_pass2": true
+    },
+    {
+     "line": 369,
+     "kind": "surroundings",
+     "words": "Earth's players finally beginning to understand the scope of the board",
+     "occ": [
+      "w116occ4",
+      "p117occ113",
+      "w17520",
+      "w669occ2",
+      "w859occ8",
+      "w71occ262",
+      "w737occ7",
+      "w20occ363",
+      "w6051occ7",
+      "w38occ291",
+      "w20occ364",
+      "w4303"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w116occ4",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 5.6,
+    "truncated": false,
+    "prompt_tokens": 1664,
+    "generated_tokens": 237,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\n36 | surroundings | The earth trembled beneath his boots\n42 | surroundings | Earth's hidden infrastructure, waiting for activation\n63 | surroundings | blood streaming from his nose onto thawing earth\n85 | surroundings | the situation they had discovered on Earth\n87 | surroundings | forces that had already demonstrated their willingness to use any means necessary to prevent Earth's magical development\n331 | surroundings | dissolving back into the earth\n339 | surroundings | The precise lines that had been cut into the earth\n369 | surroundings | Earth's players finally beginning to understand the scope of the board"
+  },
+  {
+   "key": "hillside",
+   "variants": [
+    {
+     "surface": "the hillside",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ42"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w14726",
+     "occs": [
+      "w14726"
+     ],
+     "line": 36,
+     "text": "hillside",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w14726occ2",
+     "occs": [
+      "w14726occ2"
+     ],
+     "line": 48,
+     "text": "hillside",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w14726occ3",
+     "occs": [
+      "w14726occ3"
+     ],
+     "line": 331,
+     "text": "hillside",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     36,
+     36
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     331,
+     331
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the hillside",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    36,
+    48,
+    331
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 36,
+     "words": "hillside",
+     "ref": "blood_and_legacy/the_iron_hand#w14726",
+     "place": "the hillside",
+     "verdict": "yes"
+    },
+    {
+     "line": 36,
+     "words": "carved path",
+     "ref": "blood_and_legacy/the_iron_hand#w443",
+     "place": "the hillside",
+     "verdict": "yes"
+    },
+    {
+     "line": 331,
+     "words": "ancient patterns carved into the hillside",
+     "ref": "blood_and_legacy/the_iron_hand#w821occ8",
+     "place": "the hillside",
+     "verdict": "yes"
+    },
+    {
+     "line": 331,
+     "words": "earth",
+     "ref": "blood_and_legacy/the_iron_hand#w1717occ3",
+     "place": "the hillside",
+     "verdict": "no"
+    },
+    {
+     "line": 331,
+     "words": "carved stone",
+     "ref": "blood_and_legacy/the_iron_hand#w443occ5",
+     "place": "the hillside",
+     "verdict": "yes"
+    },
+    {
+     "line": 331,
+     "words": "crystalline formations bloomed like ice flowers",
+     "ref": "blood_and_legacy/the_iron_hand#w36occ3",
+     "place": "the hillside",
+     "verdict": "no"
+    },
+    {
+     "line": 331,
+     "words": "along pathways",
+     "ref": "blood_and_legacy/the_iron_hand#w430occ4",
+     "place": "the hillside",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 36,
+     "kind": "place",
+     "words": "the precise line carved into the hillside",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 48,
+     "kind": "place",
+     "words": "The precise lines carved into the hillside by ancient hands",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 331,
+     "kind": "place",
+     "words": "The ancient patterns carved into the hillside",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 946,
+    "generated_tokens": 96,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | yes\nf4 | no\nf5 | yes\nf6 | no\nf7 | no\n36 | place | the precise line carved into the hillside\n48 | place | The precise lines carved into the hillside by ancient hands\n331 | place | The ancient patterns carved into the hillside"
+  },
+  {
+   "key": "thawing earth",
+   "variants": [
+    {
+     "surface": "thawing earth",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w17552"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w17552",
+     "occs": [
+      "w17552",
+      "w1717occ2"
+     ],
+     "line": 63,
+     "text": "thawing earth",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     63,
+     63
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "thawing earth",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    63
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 63,
+     "words": "thawing earth",
+     "ref": "blood_and_legacy/the_iron_hand#w17552",
+     "place": "thawing earth",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 63,
+     "kind": "appearance",
+     "words": "thawing earth",
+     "occ": [
+      "w17552",
+      "w1717occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w17552",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 641,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n63 | appearance | thawing earth"
+  },
+  {
+   "key": "smooth black tables",
+   "variants": [
+    {
+     "surface": "smooth black tables",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w2732"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2732",
+     "occs": [
+      "w2732",
+      "w2923",
+      "w14655"
+     ],
+     "line": 65,
+     "text": "smooth black tables",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     65,
+     65
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "smooth black tables",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    65
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 65,
+     "words": "smooth black tables",
+     "ref": "blood_and_legacy/the_iron_hand#w2732",
+     "place": "smooth black tables",
+     "verdict": "yes"
+    },
+    {
+     "line": 65,
+     "words": "in research wings",
+     "ref": "blood_and_legacy/the_iron_hand#w19occ21",
+     "place": "smooth black tables",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 65,
+     "kind": "surroundings",
+     "words": "research wings",
+     "occ": [
+      "w6302",
+      "w4537"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w6302",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 675,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n65 | surroundings | research wings"
+  },
+  {
+   "key": "research wings",
+   "variants": [
+    {
+     "surface": "research wings",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w6302"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w6302",
+     "occs": [
+      "w6302",
+      "w4537"
+     ],
+     "line": 65,
+     "text": "research wings",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     65,
+     65
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "research wings",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    65
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 65,
+     "words": "smooth black tables",
+     "ref": "blood_and_legacy/the_iron_hand#w2732",
+     "place": "research wings",
+     "verdict": "no"
+    },
+    {
+     "line": 65,
+     "words": "beings in white coats",
+     "ref": "blood_and_legacy/the_iron_hand#w325occ2",
+     "place": "research wings",
+     "verdict": "no"
+    },
+    {
+     "line": 65,
+     "words": "restraints",
+     "ref": "blood_and_legacy/the_iron_hand#w6898occ2",
+     "place": "research wings",
+     "verdict": "no"
+    },
+    {
+     "line": 65,
+     "words": "in research wings",
+     "ref": "blood_and_legacy/the_iron_hand#w19occ21",
+     "place": "research wings",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 65,
+     "kind": "place",
+     "words": "research wings",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 696,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n65 | place | research wings"
+  },
+  {
+   "key": "ironspire's research facilities",
+   "variants": [
+    {
+     "surface": "Ironspire's research facilities",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w2635occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2635occ3",
+     "occs": [
+      "w2635occ3",
+      "p117occ17",
+      "w6302occ2",
+      "w3097occ3"
+     ],
+     "line": 65,
+     "text": "Ironspire's research facilities",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     65,
+     65
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Ironspire's research facilities",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    65
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 65,
+     "words": "smooth black tables",
+     "ref": "blood_and_legacy/the_iron_hand#w2732",
+     "place": "Ironspire's research facilities",
+     "verdict": "no"
+    },
+    {
+     "line": 65,
+     "words": "beings in white coats",
+     "ref": "blood_and_legacy/the_iron_hand#w325occ2",
+     "place": "Ironspire's research facilities",
+     "verdict": "no"
+    },
+    {
+     "line": 65,
+     "words": "restraints",
+     "ref": "blood_and_legacy/the_iron_hand#w6898occ2",
+     "place": "Ironspire's research facilities",
+     "verdict": "no"
+    },
+    {
+     "line": 65,
+     "words": "in research wings",
+     "ref": "blood_and_legacy/the_iron_hand#w19occ21",
+     "place": "Ironspire's research facilities",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 65,
+     "kind": "place",
+     "words": "Ironspire's research facilities",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 699,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | yes\n65 | place | Ironspire's research facilities"
+  },
+  {
+   "key": "terrain",
+   "variants": [
+    {
+     "surface": "terrain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w3128"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w3128",
+     "occs": [
+      "w3128"
+     ],
+     "line": 89,
+     "text": "terrain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w3128occ2",
+     "occs": [
+      "w3128occ2"
+     ],
+     "line": 93,
+     "text": "terrain",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w3128occ3",
+     "occs": [
+      "w3128occ3"
+     ],
+     "line": 277,
+     "text": "terrain",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     89,
+     89
+    ],
+    [
+     93,
+     93
+    ],
+    [
+     277,
+     277
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "terrain",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    89,
+    93,
+    277
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 89,
+     "words": "difficult for conventional troops to navigate",
+     "ref": "blood_and_legacy/the_iron_hand#w3403",
+     "place": "terrain",
+     "verdict": "yes"
+    },
+    {
+     "line": 93,
+     "words": "different types of movement across terrain",
+     "ref": "blood_and_legacy/the_iron_hand#w390occ3",
+     "place": "terrain",
+     "verdict": "yes"
+    },
+    {
+     "line": 277,
+     "words": "terrain that would make conventional search and seizure operations extremely difficult",
+     "ref": "blood_and_legacy/the_iron_hand#w3128occ3",
+     "place": "terrain",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 89,
+     "kind": "surroundings",
+     "words": "distant rumble that spoke not of natural thunder but of organized forces moving with military precision across terrain that should have been difficult for conventional troops to navigate",
+     "occ": [
+      "w1707",
+      "w1855",
+      "w60occ62",
+      "w2216occ3",
+      "w51occ8",
+      "w38occ65",
+      "w1888occ3",
+      "w1231",
+      "w55occ11",
+      "w38occ66",
+      "w129",
+      "w476occ7",
+      "w789",
+      "w88occ19",
+      "w3049occ2",
+      "w153",
+      "w84occ5",
+      "w3128",
+      "w60occ63",
+      "w818occ2",
+      "w243occ2",
+      "w244occ8",
+      "w3403",
+      "w324occ10",
+      "w5174",
+      "w11018",
+      "w71occ71",
+      "w6285"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1707",
+     "in_pass2": true
+    },
+    {
+     "line": 93,
+     "kind": "surroundings",
+     "words": "rhythmic, mechanical, distinctly non-natural. Joriic Longbow, whose hunting experience had taught him to distinguish between different types of movement across terrain, raised his head like a wolf scenting danger",
+     "occ": [
+      "w6900",
+      "p26occ72",
+      "w5604",
+      "p26occ73",
+      "w10615",
+      "w1850",
+      "p189occ8",
+      "w1888occ4",
+      "p7occ77",
+      "w17508",
+      "w17509",
+      "p26occ74",
+      "w131occ6",
+      "w9673",
+      "w769",
+      "w98occ36",
+      "w146",
+      "w3149occ15",
+      "w71occ72",
+      "w2166",
+      "w22occ2",
+      "w390occ3",
+      "w2605",
+      "w38occ68",
+      "w1276occ2",
+      "w84occ6",
+      "w3128occ2",
+      "p26occ75",
+      "w2304",
+      "w136occ33",
+      "w1224",
+      "w32occ13",
+      "w27occ22",
+      "w11627",
+      "w17560",
+      "w3479"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w6900",
+     "in_pass2": true
+    },
+    {
+     "line": 277,
+     "kind": "surroundings",
+     "words": "His immediate instinct was to order pursuit, to deploy his forces in an effort to track down and capture the escapees before they could disappear entirely into terrain that would make conventional search and seizure operations extremely difficult",
+     "occ": [
+      "w3129occ14",
+      "w888occ10",
+      "w636occ2",
+      "w69occ47",
+      "w71occ185",
+      "w3229occ2",
+      "w4885occ3",
+      "p26occ184",
+      "w71occ186",
+      "w3996",
+      "w136occ91",
+      "w476occ19",
+      "w19occ53",
+      "w1138occ11",
+      "w1330occ2",
+      "w71occ187",
+      "w7256",
+      "w402occ3",
+      "w24occ97",
+      "w8815occ4",
+      "w20occ254",
+      "w17640",
+      "w326occ9",
+      "w139occ22",
+      "w78occ27",
+      "w1713",
+      "w525occ3",
+      "w65occ7",
+      "w3128occ3",
+      "w60occ162",
+      "w704occ17",
+      "w2355occ4",
+      "w5174occ3",
+      "w6125",
+      "w24occ98",
+      "w13476",
+      "w2993occ2",
+      "w17641",
+      "w3403occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w3129occ14",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.5,
+    "truncated": false,
+    "prompt_tokens": 898,
+    "generated_tokens": 159,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\nf3 | yes\n89 | surroundings | distant rumble that spoke not of natural thunder but of organized forces moving with military precision across terrain that should have been difficult for conventional troops to navigate\n93 | surroundings | rhythmic, mechanical, distinctly non-natural. Joriic Longbow, whose hunting experience had taught him to distinguish between different types of movement across terrain, raised his head like a wolf scenting danger\n277 | surroundings | His immediate instinct was to order pursuit, to deploy his forces in an effort to track down and capture the escapees before they could disappear entirely into terrain that would make conventional search and seizure operations extremely difficult"
+  },
+  {
+   "key": "river road",
+   "variants": [
+    {
+     "surface": "the river road",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ85"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1361",
+     "occs": [
+      "w1361",
+      "w14154"
+     ],
+     "line": 95,
+     "text": "river road",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     95,
+     95
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the river road",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    95
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 95,
+     "kind": "surroundings",
+     "words": "the river road",
+     "occ": [
+      "w20occ85",
+      "w1361",
+      "w14154"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w20occ85",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 600,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | unclear\n95 | surroundings | the river road"
+  },
+  {
+   "key": "ridge",
+   "variants": [
+    {
+     "surface": "the ridge",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ89"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w11265",
+     "occs": [
+      "w11265"
+     ],
+     "line": 6,
+     "text": "Ridge",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w3342",
+     "occs": [
+      "w3342"
+     ],
+     "line": 101,
+     "text": "ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w3342occ2",
+     "occs": [
+      "w3342occ2"
+     ],
+     "line": 123,
+     "text": "ridge",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w3342occ3",
+     "occs": [
+      "w3342occ3"
+     ],
+     "line": 131,
+     "text": "ridge",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     6,
+     6
+    ],
+    [
+     101,
+     101
+    ],
+    [
+     123,
+     123
+    ],
+    [
+     131,
+     131
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the ridge",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    6,
+    101,
+    123,
+    131
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 101,
+     "words": "highest point",
+     "ref": "blood_and_legacy/the_iron_hand#w2778",
+     "place": "the ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 101,
+     "words": "valley below",
+     "ref": "blood_and_legacy/the_iron_hand#w2643",
+     "place": "the ridge",
+     "verdict": "no"
+    },
+    {
+     "line": 123,
+     "words": "composite material",
+     "ref": "blood_and_legacy/the_iron_hand#w17579",
+     "place": "the ridge",
+     "verdict": "no"
+    },
+    {
+     "line": 123,
+     "words": "scanner arrays mounted on their helmets",
+     "ref": "blood_and_legacy/the_iron_hand#w12575",
+     "place": "the ridge",
+     "verdict": "no"
+    },
+    {
+     "line": 123,
+     "words": "swept the ridge",
+     "ref": "blood_and_legacy/the_iron_hand#w5086",
+     "place": "the ridge",
+     "verdict": "yes"
+    },
+    {
+     "line": 131,
+     "words": "across the ridge",
+     "ref": "blood_and_legacy/the_iron_hand#w84occ8",
+     "place": "the ridge",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 6,
+     "kind": "surroundings",
+     "words": "The morning that broke over Falcon Ridge",
+     "occ": [
+      "w10occ2",
+      "w1671",
+      "w60",
+      "w5404",
+      "w490",
+      "w14716",
+      "w11265"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w10occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 101,
+     "kind": "surroundings",
+     "words": "stood at the ridge's highest point and surveyed the valley below",
+     "occ": [
+      "w464occ2",
+      "w220occ4",
+      "w20occ89",
+      "w3342",
+      "p117occ28",
+      "w2778",
+      "w279",
+      "w24occ29",
+      "w11146",
+      "w20occ90",
+      "w2643",
+      "w416"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w464occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 123,
+     "kind": "surroundings",
+     "words": "scanner arrays mounted on their helmets swept the ridge",
+     "occ": [
+      "w12575",
+      "w4283",
+      "w11465",
+      "w605occ11",
+      "w48occ23",
+      "w12709",
+      "w5086",
+      "w20occ105",
+      "w3342occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w12575",
+     "in_pass2": true
+    },
+    {
+     "line": 131,
+     "kind": "surroundings",
+     "words": "rang out across the ridge",
+     "occ": [
+      "w7088",
+      "w725",
+      "w84occ8",
+      "w20occ113",
+      "w3342occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w7088",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 1047,
+    "generated_tokens": 109,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\nf1 | yes\nf2 | no\nf3 | no\nf4 | no\nf5 | yes\nf6 | yes\n6 | surroundings | The morning that broke over Falcon Ridge\n101 | surroundings | stood at the ridge's highest point and surveyed the valley below\n123 | surroundings | scanner arrays mounted on their helmets swept the ridge\n131 | surroundings | rang out across the ridge"
+  },
+  {
+   "key": "valley",
+   "variants": [
+    {
+     "surface": "the valley",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ90"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2643",
+     "occs": [
+      "w2643"
+     ],
+     "line": 101,
+     "text": "valley",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2643occ2",
+     "occs": [
+      "w2643occ2"
+     ],
+     "line": 261,
+     "text": "valley",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     101,
+     101
+    ],
+    [
+     261,
+     261
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the valley",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    101,
+    261
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 101,
+     "words": "surveyed the valley below",
+     "ref": "blood_and_legacy/the_iron_hand#w11146",
+     "place": "the valley",
+     "verdict": "yes"
+    },
+    {
+     "line": 261,
+     "words": "Less visible from the valley",
+     "ref": "blood_and_legacy/the_iron_hand#w2422",
+     "place": "the valley",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 101,
+     "kind": "surroundings",
+     "words": "the ridge's highest point",
+     "occ": [
+      "w20occ89",
+      "w3342",
+      "p117occ28",
+      "w2778",
+      "w279"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w20occ89",
+     "in_pass2": false
+    },
+    {
+     "line": 101,
+     "kind": "surroundings",
+     "words": "the valley below",
+     "occ": [
+      "w20occ90",
+      "w2643",
+      "w416"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w20occ90",
+     "in_pass2": true
+    },
+    {
+     "line": 101,
+     "kind": "surroundings",
+     "words": "landscapes",
+     "occ": [
+      "w17261"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w17261",
+     "in_pass2": false
+    },
+    {
+     "line": 261,
+     "kind": "surroundings",
+     "words": "the old roads",
+     "occ": [
+      "w20occ229",
+      "w2286",
+      "w9205"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w20occ229",
+     "in_pass2": false
+    },
+    {
+     "line": 261,
+     "kind": "surroundings",
+     "words": "the valley",
+     "occ": [
+      "w20occ230",
+      "w2643occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w20occ230",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 765,
+    "generated_tokens": 69,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | yes\n101 | surroundings | the ridge's highest point\n101 | surroundings | the valley below\n101 | surroundings | landscapes\n261 | surroundings | the old roads\n261 | surroundings | the valley"
+  },
+  {
+   "key": "westfold settlement",
+   "variants": [
+    {
+     "surface": "The Westfold settlement",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_iron_hand#w10occ29"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w17569",
+     "occs": [
+      "w17569",
+      "w10750"
+     ],
+     "line": 107,
+     "text": "Westfold settlement",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     107,
+     107
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Westfold settlement",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    107,
+    109
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 107,
+     "words": "an entire farming community",
+     "ref": "blood_and_legacy/the_iron_hand#w1138occ3",
+     "place": "The Westfold settlement",
+     "verdict": "yes"
+    },
+    {
+     "line": 107,
+     "words": "vanished overnight after reports of \"unusual agricultural yields",
+     "ref": "blood_and_legacy/the_iron_hand#w5599occ2",
+     "place": "The Westfold settlement",
+     "verdict": "yes"
+    },
+    {
+     "line": 109,
+     "words": "frost-crusted grass",
+     "ref": "blood_and_legacy/the_iron_hand#w2137",
+     "place": "The Westfold settlement",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [
+    "The Westfold settlement—an entire farming community that had vanished overnight after reports of \"unusual agricultural yields.\" | appearance | an entire farming community",
+    "The Westfold settlement—an entire farming community that had vanished overnight after reports of \"unusual agricultural yields.\" | former_state | vanished overnight",
+    "The Westfold settlement—an entire farming community that had vanished overnight after reports of \"unusual agricultural yields.\" | function | farming"
+   ],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 764,
+    "generated_tokens": 103,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\nf3 | no\nThe Westfold settlement—an entire farming community that had vanished overnight after reports of \"unusual agricultural yields.\" | appearance | an entire farming community\nThe Westfold settlement—an entire farming community that had vanished overnight after reports of \"unusual agricultural yields.\" | former_state | vanished overnight\nThe Westfold settlement—an entire farming community that had vanished overnight after reports of \"unusual agricultural yields.\" | function | farming"
+  },
+  {
+   "key": "frost-crusted grass",
+   "variants": [
+    {
+     "surface": "frost-crusted grass",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w2137"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2137",
+     "occs": [
+      "w2137",
+      "p189occ10",
+      "w7386",
+      "w11897occ2"
+     ],
+     "line": 109,
+     "text": "frost-crusted grass",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     109,
+     109
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "morning mist",
+   "variants": [
+    {
+     "surface": "the morning mist",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ101"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w1671occ4",
+     "occs": [
+      "w1671occ4",
+      "w1363"
+     ],
+     "line": 121,
+     "text": "morning mist",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     121,
+     121
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "anunnaki re-education camps",
+   "variants": [
+    {
+     "surface": "Anunnaki re-education camps",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_iron_hand#w2976"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2976",
+     "occs": [
+      "w2976",
+      "w10128",
+      "p189occ14",
+      "w5982",
+      "w9377"
+     ],
+     "line": 137,
+     "text": "Anunnaki re-education camps",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     137,
+     137
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Anunnaki re-education camps",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    137
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 137,
+     "kind": "alias",
+     "words": "Anunnaki re-education camps",
+     "occ": [
+      "w2976",
+      "w10128",
+      "p189occ14",
+      "w5982",
+      "w9377"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2976",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 682,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | no\n137 | alias | Anunnaki re-education camps"
+  },
+  {
+   "key": "modern detention facilities",
+   "variants": [
+    {
+     "surface": "modern detention facilities",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w17589"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w17589",
+     "occs": [
+      "w17589",
+      "w9518",
+      "w3097occ5"
+     ],
+     "line": 137,
+     "text": "modern detention facilities",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     137,
+     137
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "modern detention facilities",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    137
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 137,
+     "kind": "other",
+     "words": "modern detention facilities",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 675,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n137 | other | modern detention facilities"
+  },
+  {
+   "key": "solis ranch",
+   "variants": [
+    {
+     "surface": "Solis Ranch",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_iron_hand#w17601"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w17601",
+     "occs": [
+      "w17601",
+      "w17602"
+     ],
+     "line": 175,
+     "text": "Solis Ranch",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     175,
+     175
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Solis Ranch",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    175
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 175,
+     "kind": "alias",
+     "words": "Solis Ranch",
+     "occ": [
+      "w17601",
+      "w17602"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w17601",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 665,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n175 | alias | Solis Ranch"
+  },
+  {
+   "key": "tier three archive",
+   "variants": [
+    {
+     "surface": "Tier Three archive",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "blood_and_legacy/the_iron_hand#w17625"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w17625",
+     "occs": [
+      "w17625",
+      "w142",
+      "w8280"
+     ],
+     "line": 229,
+     "text": "Tier Three archive",
+     "pass1": "model",
+     "usage": "other"
+    }
+   ],
+   "paragraphs": [
+    [
+     229,
+     229
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Tier Three archive",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    229
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 621,
+    "generated_tokens": 5,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | other"
+  },
+  {
+   "key": "water channels",
+   "variants": [
+    {
+     "surface": "The water channels",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w10occ55"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w571",
+     "occs": [
+      "w571",
+      "w138occ3"
+     ],
+     "line": 48,
+     "text": "water channels",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w571occ2",
+     "occs": [
+      "w571occ2",
+      "w138occ4"
+     ],
+     "line": 261,
+     "text": "water channels",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w571occ3",
+     "occs": [
+      "w571occ3",
+      "w138occ6"
+     ],
+     "line": 303,
+     "text": "water channels",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     48,
+     48
+    ],
+    [
+     261,
+     261
+    ],
+    [
+     303,
+     303
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The water channels",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    48,
+    261,
+    303
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 261,
+     "words": "follow the old roads",
+     "ref": "blood_and_legacy/the_iron_hand#w3388",
+     "place": "The water channels",
+     "verdict": "yes"
+    },
+    {
+     "line": 261,
+     "words": "Less visible from the valley",
+     "ref": "blood_and_legacy/the_iron_hand#w2422",
+     "place": "The water channels",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 48,
+     "kind": "surroundings",
+     "words": "landscape",
+     "occ": [
+      "w782occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w782occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "function",
+     "words": "carrying the lifeblood",
+     "occ": [
+      "w163",
+      "w20occ47",
+      "w17544"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w163",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "appearance",
+     "words": "geometric",
+     "occ": [
+      "w1175occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 48,
+     "kind": "rule",
+     "words": "pulse with subtle energy",
+     "occ": [
+      "w1838occ3",
+      "w88occ10",
+      "w1451",
+      "w375occ3"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1838occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 261,
+     "kind": "function",
+     "words": "follow the old roads",
+     "occ": [
+      "w3388",
+      "w20occ229",
+      "w2286",
+      "w9205"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w3388",
+     "in_pass2": true
+    },
+    {
+     "line": 261,
+     "kind": "surroundings",
+     "words": "Less visible from the valley",
+     "occ": [
+      "w2422",
+      "w1552occ3",
+      "w63occ22",
+      "w20occ230",
+      "w2643occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2422",
+     "in_pass2": true
+    },
+    {
+     "line": 303,
+     "kind": "surroundings",
+     "words": "landscape",
+     "occ": [
+      "w782occ4"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w782occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 303,
+     "kind": "function",
+     "words": "carrying the lifeblood",
+     "occ": [
+      "w163occ19",
+      "w20occ282",
+      "w17544occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w163occ19",
+     "in_pass2": false
+    },
+    {
+     "line": 303,
+     "kind": "appearance",
+     "words": "geometric",
+     "occ": [
+      "w1175occ5"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w1175occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 303,
+     "kind": "rule",
+     "words": "called to him with voices",
+     "occ": [
+      "w245occ6",
+      "w71occ218",
+      "w3149occ33",
+      "w88occ75",
+      "w2284"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w245occ6",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 904,
+    "generated_tokens": 121,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\nf1 | yes\nf2 | yes\n48 | surroundings | landscape\n48 | function | carrying the lifeblood\n48 | appearance | geometric\n48 | rule | pulse with subtle energy\n261 | function | follow the old roads\n261 | surroundings | Less visible from the valley\n303 | surroundings | landscape\n303 | function | carrying the lifeblood\n303 | appearance | geometric\n303 | rule | called to him with voices"
+  },
+  {
+   "key": "old roads",
+   "variants": [
+    {
+     "surface": "the old roads",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ229"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w2286",
+     "occs": [
+      "w2286",
+      "w9205"
+     ],
+     "line": 261,
+     "text": "old roads",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     261,
+     261
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the old roads",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    261
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 261,
+     "words": "Less visible from the valley",
+     "ref": "blood_and_legacy/the_iron_hand#w2422",
+     "place": "the old roads",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 261,
+     "kind": "surroundings",
+     "words": "Less visible from the valley",
+     "occ": [
+      "w2422",
+      "w1552occ3",
+      "w63occ22",
+      "w20occ230",
+      "w2643occ2"
+     ],
+     "ref": "blood_and_legacy/the_iron_hand#w2422",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 666,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n261 | surroundings | Less visible from the valley"
+  },
+  {
+   "key": "patterns",
+   "variants": [
+    {
+     "surface": "the patterns",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ331"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97",
+     "occs": [
+      "w97"
+     ],
+     "line": 40,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ2",
+     "occs": [
+      "w97occ2"
+     ],
+     "line": 42,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ3",
+     "occs": [
+      "w97occ3"
+     ],
+     "line": 50,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ4",
+     "occs": [
+      "w97occ4"
+     ],
+     "line": 183,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ5",
+     "occs": [
+      "w97occ5"
+     ],
+     "line": 207,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ6",
+     "occs": [
+      "w97occ6"
+     ],
+     "line": 239,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ7",
+     "occs": [
+      "w97occ7"
+     ],
+     "line": 273,
+     "text": "patterns",
+     "pass1": "text match"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ8",
+     "occs": [
+      "w97occ8"
+     ],
+     "line": 303,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ9",
+     "occs": [
+      "w97occ9"
+     ],
+     "line": 313,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ10",
+     "occs": [
+      "w97occ10"
+     ],
+     "line": 331,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ11",
+     "occs": [
+      "w97occ11"
+     ],
+     "line": 331,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ12",
+     "occs": [
+      "w97occ12"
+     ],
+     "line": 341,
+     "text": "patterns",
+     "pass1": "model"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ13",
+     "occs": [
+      "w97occ13"
+     ],
+     "line": 347,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ14",
+     "occs": [
+      "w97occ14"
+     ],
+     "line": 349,
+     "text": "patterns",
+     "pass1": "missing"
+    },
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w97occ15",
+     "occs": [
+      "w97occ15"
+     ],
+     "line": 357,
+     "text": "patterns",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     40
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     183,
+     183
+    ],
+    [
+     207,
+     207
+    ],
+    [
+     239,
+     239
+    ],
+    [
+     273,
+     273
+    ],
+    [
+     303,
+     303
+    ],
+    [
+     313,
+     313
+    ],
+    [
+     331,
+     331
+    ],
+    [
+     341,
+     341
+    ],
+    [
+     347,
+     347
+    ],
+    [
+     349,
+     349
+    ],
+    [
+     357,
+     357
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "carved stone",
+   "variants": [
+    {
+     "surface": "the carved stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w20occ319"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w443occ5",
+     "occs": [
+      "w443occ5",
+      "w340occ4"
+     ],
+     "line": 331,
+     "text": "carved stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     331,
+     331
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystalline formations",
+   "variants": [
+    {
+     "surface": "crystalline formations",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "blood_and_legacy/the_iron_hand#w36occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "blood_and_legacy/the_iron_hand#w36occ3",
+     "occs": [
+      "w36occ3",
+      "w1389occ2"
+     ],
+     "line": 331,
+     "text": "crystalline formations",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     331,
+     331
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  }
+ ],
+ "counts": {
+  "subjects": 30,
+  "read": 23,
+  "occurrences": 104,
+  "pass1_model": 47,
+  "pass1_text match": 39,
+  "pass1_missing": 18,
+  "usage": {
+   "place": 54,
+   "figurative": 3,
+   "adjective": 0,
+   "other": 21,
+   "unclear": 0,
+   "null": 26
+  },
+  "type_conflicts": 4,
+  "pass2_judged": {
+   "yes": 32,
+   "no": 48,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 5,
+   "surroundings": 300,
+   "spatial": 0,
+   "former_state": 0,
+   "function": 3,
+   "guardian": 0,
+   "inhabitant": 0,
+   "rule": 2,
+   "alias": 2
+  },
+  "missed_descriptions": 147,
+  "unverified": 36,
+  "unparsed": 4,
+  "truncated": 1,
+  "failures": 0,
+  "model_seconds": 108.9
+ },
+ "seconds_this_run": 109.4
+}

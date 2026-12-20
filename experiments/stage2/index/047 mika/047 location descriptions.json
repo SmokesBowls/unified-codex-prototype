@@ -1,0 +1,8379 @@
+{
+ "chapter": "the_vigil_of_the_anchor/mika",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10",
+   "surface": "The desert",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    7
+   ],
+   "context_lines": [
+    5,
+    7,
+    9
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "The heat shimmered above the salt flats",
+     "occ": [
+      "w10occ3",
+      "w536",
+      "w3284",
+      "w1213",
+      "w20occ3",
+      "w11496",
+      "w11898"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ3"
+    },
+    {
+     "line": 7,
+     "aspect": "terrain",
+     "words": "salt flats",
+     "occ": [
+      "w11496",
+      "w11898"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11496"
+    },
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "The heat shimmered above the salt flats, distorting the memories of blood and battle into wavering ghosts",
+     "occ": [
+      "w10occ3",
+      "w536",
+      "w3284",
+      "w1213",
+      "w20occ3",
+      "w11496",
+      "w11898",
+      "p26occ5",
+      "w11899",
+      "w20occ4",
+      "w542",
+      "w38occ3",
+      "w3611",
+      "w24occ6",
+      "w5483",
+      "w65",
+      "w6265",
+      "w4675"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ3"
+    },
+    {
+     "line": 9,
+     "aspect": "light_atmosphere",
+     "words": "They caught the sun",
+     "occ": [
+      "w257occ2",
+      "w1652",
+      "w20occ6",
+      "w797"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w257occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 7,
+     "aspect": "new place",
+     "words": "The Scorch",
+     "occ": [
+      "w10occ2",
+      "w11870"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 577,
+    "generated_tokens": 73,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ2",
+   "surface": "The Scorch",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    7
+   ],
+   "context_lines": [
+    5,
+    7,
+    9
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "The heat shimmered above the salt flats",
+     "occ": [
+      "w10occ3",
+      "w536",
+      "w3284",
+      "w1213",
+      "w20occ3",
+      "w11496",
+      "w11898"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ3"
+    },
+    {
+     "line": 7,
+     "aspect": "terrain",
+     "words": "salt flats",
+     "occ": [
+      "w11496",
+      "w11898"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11496"
+    },
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "The Scorch breathed its dry, ancient breath",
+     "occ": [
+      "w10occ2",
+      "w11870",
+      "w481",
+      "w265",
+      "w2001",
+      "p26",
+      "w821",
+      "w2163"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ2"
+    },
+    {
+     "line": 9,
+     "aspect": "light_atmosphere",
+     "words": "They caught the sun",
+     "occ": [
+      "w257occ2",
+      "w1652",
+      "w20occ6",
+      "w797"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w257occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 7,
+     "aspect": "new place",
+     "words": "The desert",
+     "occ": [
+      "w10",
+      "w1508"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 578,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w11496",
+   "surface": "salt flats",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    7
+   ],
+   "context_lines": [
+    5,
+    7,
+    9
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 7,
+     "aspect": "light_atmosphere",
+     "words": "heat shimmered above the salt flats",
+     "occ": [
+      "w536",
+      "w3284",
+      "w1213",
+      "w20occ3",
+      "w11496",
+      "w11898"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w536"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 7,
+     "aspect": "new place",
+     "words": "The desert",
+     "occ": [
+      "w10",
+      "w1508"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10"
+    },
+    {
+     "line": 7,
+     "aspect": "new place",
+     "words": "The Scorch",
+     "occ": [
+      "w10occ2",
+      "w11870"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 577,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ12",
+   "surface": "the endless ochre wastes",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    11
+   ],
+   "context_lines": [
+    9,
+    11,
+    13
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 11,
+     "aspect": "light_atmosphere",
+     "words": "twin suns rising and setting",
+     "occ": [
+      "w7719",
+      "w3136",
+      "w1124",
+      "w24occ8",
+      "w9580"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w7719"
+    },
+    {
+     "line": 11,
+     "aspect": "terrain",
+     "words": "endless ochre wastes",
+     "occ": [
+      "w5681",
+      "w11444",
+      "w14672"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w5681"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 540,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ13",
+   "surface": "the Star Needle",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    11
+   ],
+   "context_lines": [
+    9,
+    11,
+    13
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 11,
+     "aspect": "spatial",
+     "words": "toward the crash site",
+     "occ": [
+      "w174",
+      "w20occ14",
+      "w10400",
+      "w1260"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w174"
+    },
+    {
+     "line": 11,
+     "aspect": "light_atmosphere",
+     "words": "twin suns rising and setting",
+     "occ": [
+      "w7719",
+      "w3136",
+      "w1124",
+      "w24occ8",
+      "w9580"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w7719"
+    },
+    {
+     "line": 11,
+     "aspect": "terrain",
+     "words": "endless ochre wastes",
+     "occ": [
+      "w5681",
+      "w11444",
+      "w14672"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w5681"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 11,
+     "aspect": "spatial",
+     "words": "toward the Star Needle"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 11,
+     "aspect": "new place",
+     "words": "the crash site",
+     "occ": [
+      "w20occ14",
+      "w10400",
+      "w1260"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ14"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 538,
+    "generated_tokens": 55,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w1114",
+   "surface": "walls",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    15
+   ],
+   "context_lines": [
+    13,
+    15,
+    17
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 15,
+     "aspect": "appearance",
+     "words": "A smudge on the horizon resolved into walls",
+     "occ": [
+      "w233",
+      "w14673",
+      "w605",
+      "w20occ16",
+      "w1613occ2",
+      "w8442",
+      "w65occ4",
+      "w1114"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233"
+    },
+    {
+     "line": 15,
+     "aspect": "material",
+     "words": "Real, constructed walls of fitted stone",
+     "occ": [
+      "w1128",
+      "p26occ17",
+      "w3699",
+      "w1114occ2",
+      "w38occ7",
+      "w14674",
+      "w340"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1128"
+    },
+    {
+     "line": 15,
+     "aspect": "surroundings",
+     "words": "rising from the mountain's scar",
+     "occ": [
+      "w1124occ2",
+      "w63",
+      "w20occ17",
+      "w717",
+      "p117occ3",
+      "w7391"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1124occ2"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "Smoke curled from chimneys",
+     "occ": [
+      "w11687",
+      "w7022",
+      "w63occ2",
+      "w11689"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11687"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "The skeletal wreckage of the Anunnaki ship was still visible",
+     "occ": [
+      "w10occ5",
+      "w1033",
+      "w2529",
+      "w38occ8",
+      "w20occ18",
+      "w2976",
+      "w7448",
+      "w69occ5",
+      "w428",
+      "w1552"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ5"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "girders repurposed as support beams",
+     "occ": [
+      "w11063",
+      "w4532",
+      "w52occ2",
+      "w2349",
+      "w6855"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11063"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "hull plating forming roofs",
+     "occ": [
+      "w3818",
+      "w7459",
+      "w120",
+      "w14675"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3818"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 17,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 470,
+    "generated_tokens": 105,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ17",
+   "surface": "the mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    15,
+    25
+   ],
+   "context_lines": [
+    13,
+    15,
+    17,
+    23,
+    25,
+    27
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 15,
+     "aspect": "appearance",
+     "words": "A smudge on the horizon resolved into walls",
+     "occ": [
+      "w233",
+      "w14673",
+      "w605",
+      "w20occ16",
+      "w1613occ2",
+      "w8442",
+      "w65occ4",
+      "w1114"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233"
+    },
+    {
+     "line": 15,
+     "aspect": "appearance",
+     "words": "Real, constructed walls of fitted stone",
+     "occ": [
+      "w1128",
+      "p26occ17",
+      "w3699",
+      "w1114occ2",
+      "w38occ7",
+      "w14674",
+      "w340"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1128"
+    },
+    {
+     "line": 15,
+     "aspect": "terrain",
+     "words": "rising from the mountain's scar",
+     "occ": [
+      "w1124occ2",
+      "w63",
+      "w20occ17",
+      "w717",
+      "p117occ3",
+      "w7391"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1124occ2"
+    },
+    {
+     "line": 15,
+     "aspect": "surroundings",
+     "words": "Smoke curled from chimneys",
+     "occ": [
+      "w11687",
+      "w7022",
+      "w63occ2",
+      "w11689"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11687"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "The skeletal wreckage of the Anunnaki ship",
+     "occ": [
+      "w10occ5",
+      "w1033",
+      "w2529",
+      "w38occ8",
+      "w20occ18",
+      "w2976",
+      "w7448"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ5"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "girders repurposed as support beams",
+     "occ": [
+      "w11063",
+      "w4532",
+      "w52occ2",
+      "w2349",
+      "w6855"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11063"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "hull plating forming roofs",
+     "occ": [
+      "w3818",
+      "w7459",
+      "w120",
+      "w14675"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3818"
+    },
+    {
+     "line": 17,
+     "aspect": "light_atmosphere",
+     "words": "dry wind",
+     "occ": [
+      "w2001occ2",
+      "w579"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2001occ2"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "Stone houses with metal-reinforced doors",
+     "occ": [
+      "w2395",
+      "w14681",
+      "w88occ4",
+      "w6899",
+      "p189occ4",
+      "w4810",
+      "w10242"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2395"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "A central well with a clever pulley system",
+     "occ": [
+      "w233occ2",
+      "w2636",
+      "w1024",
+      "w88occ5",
+      "w27occ10",
+      "w14682",
+      "w14683",
+      "w382"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ2"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "Workshops humming with activity",
+     "occ": [
+      "w14684",
+      "w6827",
+      "w88occ6",
+      "w224"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14684"
+    },
+    {
+     "line": 25,
+     "aspect": "vegetation",
+     "words": "Fields of hardy, genetically-modified crops",
+     "occ": [
+      "w12071",
+      "w38occ13",
+      "w10635",
+      "p26occ31",
+      "w3361",
+      "p189occ5",
+      "w8318",
+      "w5718"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w12071"
+    },
+    {
+     "line": 25,
+     "aspect": "terrain",
+     "words": "growing in terraced plots against the mountain",
+     "occ": [
+      "w1032",
+      "w19occ6",
+      "w14685",
+      "w14686",
+      "w197occ2",
+      "w20occ28",
+      "w717occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1032"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.7,
+    "truncated": false,
+    "prompt_tokens": 604,
+    "generated_tokens": 171,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ18",
+   "surface": "the Anunnaki ship",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    15
+   ],
+   "context_lines": [
+    13,
+    15,
+    17
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 15,
+     "aspect": "appearance",
+     "words": "A smudge on the horizon resolved into walls",
+     "occ": [
+      "w233",
+      "w14673",
+      "w605",
+      "w20occ16",
+      "w1613occ2",
+      "w8442",
+      "w65occ4",
+      "w1114"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233"
+    },
+    {
+     "line": 15,
+     "aspect": "appearance",
+     "words": "Real, constructed walls of fitted stone",
+     "occ": [
+      "w1128",
+      "p26occ17",
+      "w3699",
+      "w1114occ2",
+      "w38occ7",
+      "w14674",
+      "w340"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1128"
+    },
+    {
+     "line": 15,
+     "aspect": "appearance",
+     "words": "Smoke curled from chimneys",
+     "occ": [
+      "w11687",
+      "w7022",
+      "w63occ2",
+      "w11689"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11687"
+    },
+    {
+     "line": 15,
+     "aspect": "appearance",
+     "words": "The skeletal wreckage of the Anunnaki ship was still visible",
+     "occ": [
+      "w10occ5",
+      "w1033",
+      "w2529",
+      "w38occ8",
+      "w20occ18",
+      "w2976",
+      "w7448",
+      "w69occ5",
+      "w428",
+      "w1552"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ5"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "girders repurposed as support beams",
+     "occ": [
+      "w11063",
+      "w4532",
+      "w52occ2",
+      "w2349",
+      "w6855"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11063"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "hull plating forming roofs",
+     "occ": [
+      "w3818",
+      "w7459",
+      "w120",
+      "w14675"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3818"
+    },
+    {
+     "line": 15,
+     "aspect": "surroundings",
+     "words": "the mountain's scar",
+     "occ": [
+      "w20occ17",
+      "w717",
+      "p117occ3",
+      "w7391"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ17"
+    },
+    {
+     "line": 17,
+     "aspect": "light_atmosphere",
+     "words": "the dry wind",
+     "occ": [
+      "w20occ21",
+      "w2001occ2",
+      "w579"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ21"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 474,
+    "generated_tokens": 105,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w2635",
+   "surface": "Ironspire",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    17,
+    41,
+    49,
+    105,
+    152,
+    192
+   ],
+   "context_lines": [
+    15,
+    17,
+    19,
+    39,
+    41,
+    43,
+    47,
+    49,
+    51,
+    103,
+    105,
+    107,
+    150,
+    152,
+    154,
+    190,
+    192,
+    194
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "walls of fitted stone",
+     "occ": [
+      "w1114occ2",
+      "w38occ7",
+      "w14674",
+      "w340"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1114occ2"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "chimneys",
+     "occ": [
+      "w11689"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11689"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "girders repurposed as support beams",
+     "occ": [
+      "w11063",
+      "w4532",
+      "w52occ2",
+      "w2349",
+      "w6855"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11063"
+    },
+    {
+     "line": 15,
+     "aspect": "structure",
+     "words": "hull plating forming roofs",
+     "occ": [
+      "w3818",
+      "w7459",
+      "w120",
+      "w14675"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3818"
+    },
+    {
+     "line": 19,
+     "aspect": "shape_size",
+     "words": "a massive column",
+     "occ": [
+      "w27occ6",
+      "w420",
+      "w7062occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ6"
+    },
+    {
+     "line": 19,
+     "aspect": "structure",
+     "words": "walls",
+     "occ": [
+      "w1114occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1114occ3"
+    },
+    {
+     "line": 19,
+     "aspect": "structure",
+     "words": "gates",
+     "occ": [
+      "w8396"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8396"
+    },
+    {
+     "line": 41,
+     "aspect": "structure",
+     "words": "A school",
+     "occ": [
+      "w233occ4",
+      "w14698"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ4"
+    },
+    {
+     "line": 51,
+     "aspect": "structure",
+     "words": "Ironspire's gates",
+     "occ": [
+      "w2635occ4",
+      "p117occ11",
+      "w8396occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ4"
+    },
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "A low perimeter wall",
+     "occ": [
+      "w233occ9",
+      "w1365occ2",
+      "w3536",
+      "w1709"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ9"
+    },
+    {
+     "line": 152,
+     "aspect": "structure",
+     "words": "new walls",
+     "occ": [
+      "w523occ3",
+      "w1114occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w523occ3"
+    },
+    {
+     "line": 152,
+     "aspect": "structure",
+     "words": "watchtowers",
+     "occ": [
+      "w14752"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14752"
+    },
+    {
+     "line": 152,
+     "aspect": "light_atmosphere",
+     "words": "the smoke of industry",
+     "occ": [
+      "w20occ123",
+      "w7928",
+      "w38occ42",
+      "w14753"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ123"
+    },
+    {
+     "line": 192,
+     "aspect": "light_atmosphere",
+     "words": "noise and life",
+     "occ": [
+      "w1153",
+      "w24occ57",
+      "w452occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1153"
+    },
+    {
+     "line": 192,
+     "aspect": "surroundings",
+     "words": "children shouting",
+     "occ": [
+      "w640",
+      "w7159"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w640"
+    },
+    {
+     "line": 192,
+     "aspect": "surroundings",
+     "words": "blacksmiths hammering",
+     "occ": [
+      "w14769",
+      "w1926"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14769"
+    },
+    {
+     "line": 192,
+     "aspect": "light_atmosphere",
+     "words": "the smell of baking bread",
+     "occ": [
+      "w20occ138",
+      "w10882",
+      "w38occ48",
+      "w11892",
+      "w14770"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ138"
+    },
+    {
+     "line": 192,
+     "aspect": "structure",
+     "words": "the new library",
+     "occ": [
+      "w20occ140",
+      "w523occ5",
+      "w262"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ140"
+    },
+    {
+     "line": 192,
+     "aspect": "structure",
+     "words": "a grand structure of stone and glass",
+     "occ": [
+      "w27occ66",
+      "w7018",
+      "w1594occ2",
+      "w38occ50",
+      "w340occ12",
+      "w24occ58",
+      "w1227"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ66"
+    },
+    {
+     "line": 194,
+     "aspect": "light_atmosphere",
+     "words": "Sunlight streamed through high windows",
+     "occ": [
+      "w14771",
+      "w7303",
+      "w35occ8",
+      "w2758",
+      "w409"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14771"
+    },
+    {
+     "line": 194,
+     "aspect": "structure",
+     "words": "a central pedestal of polished black stone",
+     "occ": [
+      "w27occ67",
+      "w2636occ3",
+      "w14772",
+      "w38occ51",
+      "w2731",
+      "w2923",
+      "w340occ13"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ67"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 41,
+     "aspect": "structure",
+     "words": "an infirmary"
+    },
+    {
+     "line": 41,
+     "aspect": "structure",
+     "words": "temporary shelters"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 17,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635"
+    },
+    {
+     "line": 49,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ3"
+    },
+    {
+     "line": 51,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ4"
+    },
+    {
+     "line": 103,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ5"
+    },
+    {
+     "line": 105,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ6"
+    },
+    {
+     "line": 152,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ7"
+    },
+    {
+     "line": 192,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ9"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ9"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 7.5,
+    "truncated": false,
+    "prompt_tokens": 1475,
+    "generated_tokens": 326,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ6",
+   "surface": "The gates",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    19
+   ],
+   "context_lines": [
+    17,
+    19,
+    21
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 19,
+     "aspect": "appearance",
+     "words": "massive column",
+     "occ": [
+      "w420",
+      "w7062occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w420"
+    },
+    {
+     "line": 19,
+     "aspect": "structure",
+     "words": "walls",
+     "occ": [
+      "w1114occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1114occ3"
+    },
+    {
+     "line": 19,
+     "aspect": "structure",
+     "words": "The gates",
+     "occ": [
+      "w10occ6",
+      "w8396"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ6"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 21,
+     "aspect": "surroundings",
+     "words": "desert"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ46",
+   "surface": "The town",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    192
+   ],
+   "context_lines": [
+    190,
+    192,
+    194
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 192,
+     "aspect": "appearance",
+     "words": "bustling streets",
+     "occ": [
+      "w14767",
+      "w14768"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14767"
+    },
+    {
+     "line": 192,
+     "aspect": "light_atmosphere",
+     "words": "noise and life",
+     "occ": [
+      "w1153",
+      "w24occ57",
+      "w452occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1153"
+    },
+    {
+     "line": 192,
+     "aspect": "surroundings",
+     "words": "children shouting",
+     "occ": [
+      "w640",
+      "w7159"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w640"
+    },
+    {
+     "line": 192,
+     "aspect": "surroundings",
+     "words": "blacksmiths hammering",
+     "occ": [
+      "w14769",
+      "w1926"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14769"
+    },
+    {
+     "line": 192,
+     "aspect": "surroundings",
+     "words": "smell of baking bread",
+     "occ": [
+      "w10882",
+      "w38occ48",
+      "w11892",
+      "w14770"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10882"
+    },
+    {
+     "line": 192,
+     "aspect": "structure",
+     "words": "new library",
+     "occ": [
+      "w523occ5",
+      "w262"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w523occ5"
+    },
+    {
+     "line": 192,
+     "aspect": "material",
+     "words": "stone and glass",
+     "occ": [
+      "w340occ12",
+      "w24occ58",
+      "w1227"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w340occ12"
+    },
+    {
+     "line": 192,
+     "aspect": "spatial",
+     "words": "At the center of town",
+     "occ": [
+      "w2094",
+      "w20occ139",
+      "w2070occ3",
+      "w38occ49",
+      "w14679occ8"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2094"
+    },
+    {
+     "line": 194,
+     "aspect": "structure",
+     "words": "central pedestal",
+     "occ": [
+      "w2636occ3",
+      "w14772"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2636occ3"
+    },
+    {
+     "line": 194,
+     "aspect": "material",
+     "words": "polished black stone",
+     "occ": [
+      "w2731",
+      "w2923",
+      "w340occ13"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2731"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 192,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ9"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ9"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 492,
+    "generated_tokens": 115,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w2395",
+   "surface": "Stone houses",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    25
+   ],
+   "context_lines": [
+    23,
+    25,
+    27
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 25,
+     "aspect": "appearance",
+     "words": "pragmatic beauty",
+     "occ": [
+      "w184",
+      "w2571"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w184"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "Stone houses",
+     "occ": [
+      "w2395",
+      "w14681"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2395"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "metal-reinforced doors",
+     "occ": [
+      "w6899",
+      "p189occ4",
+      "w4810",
+      "w10242"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w6899"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "central well",
+     "occ": [
+      "w2636",
+      "w1024"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2636"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "clever pulley system",
+     "occ": [
+      "w14682",
+      "w14683",
+      "w382"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14682"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "Workshops",
+     "occ": [
+      "w14684"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14684"
+    },
+    {
+     "line": 25,
+     "aspect": "terrain",
+     "words": "terraced plots",
+     "occ": [
+      "w14685",
+      "w14686"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14685"
+    },
+    {
+     "line": 25,
+     "aspect": "vegetation",
+     "words": "Fields of hardy, genetically-modified crops",
+     "occ": [
+      "w12071",
+      "w38occ13",
+      "w10635",
+      "p26occ31",
+      "w3361",
+      "p189occ5",
+      "w8318",
+      "w5718"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w12071"
+    },
+    {
+     "line": 25,
+     "aspect": "spatial",
+     "words": "against the mountain",
+     "occ": [
+      "w197occ2",
+      "w20occ28",
+      "w717occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w197occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 85,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w14681occ2",
+   "surface": "houses",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    117
+   ],
+   "context_lines": [
+    115,
+    117,
+    119
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 117,
+     "aspect": "appearance",
+     "words": "The huts had become houses",
+     "occ": [
+      "w10occ24",
+      "w11685",
+      "w98occ11",
+      "w363occ2",
+      "w14681occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ24"
+    },
+    {
+     "line": 117,
+     "aspect": "structure",
+     "words": "a solid stone building with a vaulted ceiling, filled with empty shelves waiting for knowledge",
+     "occ": [
+      "w27occ45",
+      "w4777",
+      "w340occ8",
+      "w899occ2",
+      "w88occ16",
+      "w27occ46",
+      "w6851",
+      "w4928",
+      "p26occ116",
+      "w2924occ2",
+      "w88occ17",
+      "w6677occ2",
+      "w4995",
+      "w1067",
+      "w324occ11",
+      "w270"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ45"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 463,
+    "generated_tokens": 37,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w233occ2",
+   "surface": "A central well",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    25
+   ],
+   "context_lines": [
+    23,
+    25,
+    27
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 25,
+     "aspect": "appearance",
+     "words": "a marvel of pragmatic beauty",
+     "occ": [
+      "w27occ9",
+      "w14680",
+      "w38occ12",
+      "w184",
+      "w2571"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ9"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "Stone houses with metal-reinforced doors",
+     "occ": [
+      "w2395",
+      "w14681",
+      "w88occ4",
+      "w6899",
+      "p189occ4",
+      "w4810",
+      "w10242"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2395"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "A central well with a clever pulley system",
+     "occ": [
+      "w233occ2",
+      "w2636",
+      "w1024",
+      "w88occ5",
+      "w27occ10",
+      "w14682",
+      "w14683",
+      "w382"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ2"
+    },
+    {
+     "line": 25,
+     "aspect": "terrain",
+     "words": "terraced plots against the mountain",
+     "occ": [
+      "w14685",
+      "w14686",
+      "w197occ2",
+      "w20occ28",
+      "w717occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14685"
+    },
+    {
+     "line": 25,
+     "aspect": "vegetation",
+     "words": "Fields of hardy, genetically-modified crops",
+     "occ": [
+      "w12071",
+      "w38occ13",
+      "w10635",
+      "p26occ31",
+      "w3361",
+      "p189occ5",
+      "w8318",
+      "w5718"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w12071"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 67,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w14684",
+   "surface": "Workshops",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    25
+   ],
+   "context_lines": [
+    23,
+    25,
+    27
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 25,
+     "aspect": "appearance",
+     "words": "pragmatic beauty",
+     "occ": [
+      "w184",
+      "w2571"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w184"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "Stone houses with metal-reinforced doors",
+     "occ": [
+      "w2395",
+      "w14681",
+      "w88occ4",
+      "w6899",
+      "p189occ4",
+      "w4810",
+      "w10242"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2395"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "A central well with a clever pulley system",
+     "occ": [
+      "w233occ2",
+      "w2636",
+      "w1024",
+      "w88occ5",
+      "w27occ10",
+      "w14682",
+      "w14683",
+      "w382"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ2"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "Workshops humming with activity",
+     "occ": [
+      "w14684",
+      "w6827",
+      "w88occ6",
+      "w224"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14684"
+    },
+    {
+     "line": 25,
+     "aspect": "vegetation",
+     "words": "Fields of hardy, genetically-modified crops",
+     "occ": [
+      "w12071",
+      "w38occ13",
+      "w10635",
+      "p26occ31",
+      "w3361",
+      "p189occ5",
+      "w8318",
+      "w5718"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w12071"
+    },
+    {
+     "line": 25,
+     "aspect": "terrain",
+     "words": "terraced plots against the mountain",
+     "occ": [
+      "w14685",
+      "w14686",
+      "w197occ2",
+      "w20occ28",
+      "w717occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14685"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 74,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w12071",
+   "surface": "Fields",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    25
+   ],
+   "context_lines": [
+    23,
+    25,
+    27
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 25,
+     "aspect": "appearance",
+     "words": "pragmatic beauty",
+     "occ": [
+      "w184",
+      "w2571"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w184"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "Stone houses with metal-reinforced doors",
+     "occ": [
+      "w2395",
+      "w14681",
+      "w88occ4",
+      "w6899",
+      "p189occ4",
+      "w4810",
+      "w10242"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2395"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "A central well with a clever pulley system",
+     "occ": [
+      "w233occ2",
+      "w2636",
+      "w1024",
+      "w88occ5",
+      "w27occ10",
+      "w14682",
+      "w14683",
+      "w382"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ2"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "Workshops",
+     "occ": [
+      "w14684"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14684"
+    },
+    {
+     "line": 25,
+     "aspect": "vegetation",
+     "words": "Fields of hardy, genetically-modified crops",
+     "occ": [
+      "w12071",
+      "w38occ13",
+      "w10635",
+      "p26occ31",
+      "w3361",
+      "p189occ5",
+      "w8318",
+      "w5718"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w12071"
+    },
+    {
+     "line": 25,
+     "aspect": "terrain",
+     "words": "terraced plots against the mountain",
+     "occ": [
+      "w14685",
+      "w14686",
+      "w197occ2",
+      "w20occ28",
+      "w717occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14685"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 484,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w14685",
+   "surface": "terraced plots",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    25
+   ],
+   "context_lines": [
+    23,
+    25,
+    27
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 25,
+     "aspect": "appearance",
+     "words": "pragmatic beauty",
+     "occ": [
+      "w184",
+      "w2571"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w184"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "Stone houses with metal-reinforced doors",
+     "occ": [
+      "w2395",
+      "w14681",
+      "w88occ4",
+      "w6899",
+      "p189occ4",
+      "w4810",
+      "w10242"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2395"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "A central well with a clever pulley system",
+     "occ": [
+      "w233occ2",
+      "w2636",
+      "w1024",
+      "w88occ5",
+      "w27occ10",
+      "w14682",
+      "w14683",
+      "w382"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ2"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "Workshops",
+     "occ": [
+      "w14684"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14684"
+    },
+    {
+     "line": 25,
+     "aspect": "vegetation",
+     "words": "Fields of hardy, genetically-modified crops",
+     "occ": [
+      "w12071",
+      "w38occ13",
+      "w10635",
+      "p26occ31",
+      "w3361",
+      "p189occ5",
+      "w8318",
+      "w5718"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w12071"
+    },
+    {
+     "line": 25,
+     "aspect": "spatial",
+     "words": "against the mountain",
+     "occ": [
+      "w197occ2",
+      "w20occ28",
+      "w717occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w197occ2"
+    },
+    {
+     "line": 25,
+     "aspect": "shape_size",
+     "words": "terraced plots",
+     "occ": [
+      "w14685",
+      "w14686"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14685"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ11",
+   "surface": "a sturdy longhouse",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    31
+   ],
+   "context_lines": [
+    29,
+    31,
+    33
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 31,
+     "aspect": "structure",
+     "words": "a sturdy longhouse",
+     "occ": [
+      "w27occ11",
+      "w11846",
+      "w14688"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ11"
+    },
+    {
+     "line": 31,
+     "aspect": "spatial",
+     "words": "near the center of town",
+     "occ": [
+      "w1226",
+      "w20occ30",
+      "w2070",
+      "w38occ14",
+      "w14679occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1226"
+    },
+    {
+     "line": 31,
+     "aspect": "surroundings",
+     "words": "town",
+     "occ": [
+      "w14679occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14679occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 490,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ12",
+   "surface": "a room",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    31
+   ],
+   "context_lines": [
+    29,
+    31,
+    33
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 31,
+     "aspect": "structure",
+     "words": "a sturdy longhouse",
+     "occ": [
+      "w27occ11",
+      "w11846",
+      "w14688"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ11"
+    },
+    {
+     "line": 31,
+     "aspect": "spatial",
+     "words": "near the center of town",
+     "occ": [
+      "w1226",
+      "w20occ30",
+      "w2070",
+      "w38occ14",
+      "w14679occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1226"
+    },
+    {
+     "line": 31,
+     "aspect": "appearance",
+     "words": "filled with maps and building plans",
+     "occ": [
+      "w2924",
+      "w88occ7",
+      "w10201",
+      "w24occ14",
+      "w899",
+      "w8499"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2924"
+    },
+    {
+     "line": 31,
+     "aspect": "structure",
+     "words": "cots",
+     "occ": [
+      "w14689"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14689"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 488,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ37",
+   "surface": "the deep desert",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    43
+   ],
+   "context_lines": [
+    41,
+    43,
+    45
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 43,
+     "aspect": "new place",
+     "words": "the deep desert",
+     "occ": [
+      "w20occ37",
+      "w494",
+      "w1508occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ37"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 539,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ38",
+   "surface": "the western edge of town",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    45
+   ],
+   "context_lines": [
+    43,
+    45,
+    47
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 45,
+     "aspect": "appearance",
+     "words": "mountain scar deepened",
+     "occ": [
+      "w717occ3",
+      "w7391occ2",
+      "w5125"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w717occ3"
+    },
+    {
+     "line": 45,
+     "aspect": "terrain",
+     "words": "rock",
+     "occ": [
+      "w632"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w632"
+    },
+    {
+     "line": 45,
+     "aspect": "structure",
+     "words": "excavating something massive and metallic",
+     "occ": [
+      "w8014",
+      "w128",
+      "w420occ2",
+      "w24occ19",
+      "w7271"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8014"
+    },
+    {
+     "line": 45,
+     "aspect": "light_atmosphere",
+     "words": "low hum",
+     "occ": [
+      "w1365",
+      "w4495"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1365"
+    },
+    {
+     "line": 47,
+     "aspect": "spatial",
+     "words": "beneath the earth",
+     "occ": [
+      "w341",
+      "w20occ42",
+      "w1717"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w341"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 528,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ39",
+   "surface": "the mountain scar",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    45
+   ],
+   "context_lines": [
+    43,
+    45,
+    47
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 45,
+     "aspect": "appearance",
+     "words": "mountain scar deepened",
+     "occ": [
+      "w717occ3",
+      "w7391occ2",
+      "w5125"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w717occ3"
+    },
+    {
+     "line": 45,
+     "aspect": "spatial",
+     "words": "western edge of town",
+     "occ": [
+      "w13877",
+      "w561",
+      "w38occ18",
+      "w14679occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w13877"
+    },
+    {
+     "line": 45,
+     "aspect": "structure",
+     "words": "excavating something massive and metallic from the rock",
+     "occ": [
+      "w8014",
+      "w128",
+      "w420occ2",
+      "w24occ19",
+      "w7271",
+      "w63occ4",
+      "w20occ40",
+      "w632"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8014"
+    },
+    {
+     "line": 47,
+     "aspect": "spatial",
+     "words": "beneath the earth",
+     "occ": [
+      "w341",
+      "w20occ42",
+      "w1717"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w341"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 526,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ42",
+   "surface": "the earth",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    47,
+    91
+   ],
+   "context_lines": [
+    45,
+    47,
+    49,
+    89,
+    91,
+    93
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 91,
+     "aspect": "terrain",
+     "words": "valley",
+     "occ": [
+      "w2643occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2643occ3"
+    },
+    {
+     "line": 91,
+     "aspect": "water",
+     "words": "stream",
+     "occ": [
+      "w4816occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w4816occ2"
+    },
+    {
+     "line": 91,
+     "aspect": "spatial",
+     "words": "north",
+     "occ": [
+      "w6226occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w6226occ2"
+    },
+    {
+     "line": 91,
+     "aspect": "spatial",
+     "words": "heart of the valley",
+     "occ": [
+      "w1922occ2",
+      "w38occ27",
+      "w20occ78",
+      "w2643occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1922occ2"
+    },
+    {
+     "line": 91,
+     "aspect": "material",
+     "words": "earth",
+     "occ": [
+      "w1717occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1717occ2"
+    },
+    {
+     "line": 91,
+     "aspect": "vegetation",
+     "words": "fallen tree",
+     "occ": [
+      "w1374",
+      "w1371"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1374"
+    },
+    {
+     "line": 93,
+     "aspect": "light_atmosphere",
+     "words": "breeze",
+     "occ": [
+      "w14715"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14715"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 47,
+     "aspect": "new place",
+     "words": "Luminaire's Echo",
+     "occ": [
+      "w11797",
+      "p117occ9",
+      "w9131"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11797"
+    },
+    {
+     "line": 47,
+     "aspect": "new place",
+     "words": "ancient Void Spire",
+     "occ": [
+      "w821occ2",
+      "w5570",
+      "w11128"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w821occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 692,
+    "generated_tokens": 78,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w2635occ4",
+   "surface": "Ironspire's gates",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    51
+   ],
+   "context_lines": [
+    49,
+    51,
+    53
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 51,
+     "aspect": "spatial",
+     "words": "north and east",
+     "occ": [
+      "w6226",
+      "w24occ23",
+      "w8963"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w6226"
+    },
+    {
+     "line": 51,
+     "aspect": "terrain",
+     "words": "rocky foothills",
+     "occ": [
+      "w10361",
+      "w10664"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10361"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 51,
+     "aspect": "new place",
+     "words": "Star Needle Spire",
+     "occ": [
+      "w6579occ2",
+      "w3448occ3",
+      "w11128occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w6579occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 538,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ49",
+   "surface": "the rocky foothills",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    51
+   ],
+   "context_lines": [
+    49,
+    51,
+    53
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 51,
+     "aspect": "spatial",
+     "words": "north and east",
+     "occ": [
+      "w6226",
+      "w24occ23",
+      "w8963"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w6226"
+    },
+    {
+     "line": 51,
+     "aspect": "terrain",
+     "words": "rocky foothills",
+     "occ": [
+      "w10361",
+      "w10664"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10361"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 51,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ4"
+    },
+    {
+     "line": 51,
+     "aspect": "new place",
+     "words": "Star Needle Spire",
+     "occ": [
+      "w6579occ2",
+      "w3448occ3",
+      "w11128occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w6579occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 537,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ50",
+   "surface": "the plateau",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    57
+   ],
+   "context_lines": [
+    55,
+    57,
+    59
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 57,
+     "aspect": "appearance",
+     "words": "unremarkable—just a flat stretch of wind-scoured stone",
+     "occ": [
+      "w5585",
+      "p9occ5",
+      "w1079occ4",
+      "w27occ24",
+      "w2507",
+      "w1151",
+      "w38occ22",
+      "w579occ2",
+      "p189occ6",
+      "w11404",
+      "w340occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w5585"
+    },
+    {
+     "line": 57,
+     "aspect": "terrain",
+     "words": "flat stretch",
+     "occ": [
+      "w2507",
+      "w1151"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2507"
+    },
+    {
+     "line": 57,
+     "aspect": "surroundings",
+     "words": "between two ridges",
+     "occ": [
+      "w22occ2",
+      "w212occ4",
+      "w5196"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w22occ2"
+    },
+    {
+     "line": 57,
+     "aspect": "light_atmosphere",
+     "words": "air was thinner",
+     "occ": [
+      "w1245",
+      "w69occ15",
+      "w11840"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1245"
+    },
+    {
+     "line": 57,
+     "aspect": "light_atmosphere",
+     "words": "cooler",
+     "occ": [
+      "w8827"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8827"
+    },
+    {
+     "line": 59,
+     "aspect": "material",
+     "words": "rock",
+     "occ": [
+      "w632occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w632occ2"
+    },
+    {
+     "line": 59,
+     "aspect": "terrain",
+     "words": "depression in the rock",
+     "occ": [
+      "w5194",
+      "w19occ16",
+      "w20occ51",
+      "w632occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w5194"
+    },
+    {
+     "line": 59,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w340occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 481,
+    "generated_tokens": 83,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w212occ4",
+   "surface": "two ridges",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    57
+   ],
+   "context_lines": [
+    55,
+    57,
+    59
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 57,
+     "aspect": "appearance",
+     "words": "unremarkable—just a flat stretch of wind-scoured stone",
+     "occ": [
+      "w5585",
+      "p9occ5",
+      "w1079occ4",
+      "w27occ24",
+      "w2507",
+      "w1151",
+      "w38occ22",
+      "w579occ2",
+      "p189occ6",
+      "w11404",
+      "w340occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w5585"
+    },
+    {
+     "line": 57,
+     "aspect": "terrain",
+     "words": "between two ridges",
+     "occ": [
+      "w22occ2",
+      "w212occ4",
+      "w5196"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w22occ2"
+    },
+    {
+     "line": 57,
+     "aspect": "light_atmosphere",
+     "words": "air was thinner here, cooler",
+     "occ": [
+      "w1245",
+      "w69occ15",
+      "w11840",
+      "w675occ2",
+      "p26occ69",
+      "w8827"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1245"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 482,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ25",
+   "surface": "a particular depression in the rock",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    59
+   ],
+   "context_lines": [
+    57,
+    59,
+    61
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 59,
+     "aspect": "terrain",
+     "words": "depression in the rock",
+     "occ": [
+      "w5194",
+      "w19occ16",
+      "w20occ51",
+      "w632occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w5194"
+    },
+    {
+     "line": 59,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w340occ3"
+    },
+    {
+     "line": 57,
+     "aspect": "terrain",
+     "words": "flat stretch of wind-scoured stone",
+     "occ": [
+      "w2507",
+      "w1151",
+      "w38occ22",
+      "w579occ2",
+      "p189occ6",
+      "w11404",
+      "w340occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2507"
+    },
+    {
+     "line": 57,
+     "aspect": "surroundings",
+     "words": "between two ridges",
+     "occ": [
+      "w22occ2",
+      "w212occ4",
+      "w5196"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w22occ2"
+    },
+    {
+     "line": 57,
+     "aspect": "light_atmosphere",
+     "words": "air was thinner",
+     "occ": [
+      "w1245",
+      "w69occ15",
+      "w11840"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1245"
+    },
+    {
+     "line": 57,
+     "aspect": "light_atmosphere",
+     "words": "cooler",
+     "occ": [
+      "w8827"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8827"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 59,
+     "aspect": "new place",
+     "words": "the rock",
+     "occ": [
+      "w20occ51",
+      "w632occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ51"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 517,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ13",
+   "surface": "The Nexus",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    61
+   ],
+   "context_lines": [
+    59,
+    61,
+    63
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 59,
+     "aspect": "terrain",
+     "words": "depression in the rock",
+     "occ": [
+      "w5194",
+      "w19occ16",
+      "w20occ51",
+      "w632occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w5194"
+    },
+    {
+     "line": 59,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w340occ3"
+    },
+    {
+     "line": 59,
+     "aspect": "terrain",
+     "words": "scuffing the stone",
+     "occ": [
+      "w14709",
+      "w20occ52",
+      "w340occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14709"
+    },
+    {
+     "line": 61,
+     "aspect": "spatial",
+     "words": "east",
+     "occ": [
+      "w8963occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8963occ2"
+    },
+    {
+     "line": 61,
+     "aspect": "material",
+     "words": "darker stone",
+     "occ": [
+      "w11412",
+      "w340occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11412"
+    },
+    {
+     "line": 63,
+     "aspect": "spatial",
+     "words": "meters apart",
+     "occ": [
+      "w3161occ2",
+      "w1022"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3161occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 61,
+     "aspect": "new place",
+     "words": "The Nexus",
+     "occ": [
+      "w10occ13",
+      "w2766occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ13"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 514,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ57",
+   "surface": "the hard blue sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    67
+   ],
+   "context_lines": [
+    65,
+    67,
+    69
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 67,
+     "aspect": "light_atmosphere",
+     "words": "hard blue sky",
+     "occ": [
+      "w2305",
+      "w449",
+      "w445"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2305"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 429,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ59",
+   "surface": "the northern rise",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    67
+   ],
+   "context_lines": [
+    65,
+    67,
+    69
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 67,
+     "aspect": "light_atmosphere",
+     "words": "hard blue sky",
+     "occ": [
+      "w2305",
+      "w449",
+      "w445"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2305"
+    },
+    {
+     "line": 67,
+     "aspect": "spatial",
+     "words": "beyond the northern rise",
+     "occ": [
+      "w378",
+      "w20occ59",
+      "w958",
+      "w2183"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w378"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 428,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ60",
+   "surface": "the rise",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    75
+   ],
+   "context_lines": [
+    73,
+    75,
+    77
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 75,
+     "aspect": "terrain",
+     "words": "the rise",
+     "occ": [
+      "w20occ60",
+      "w2183occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ60"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 75,
+     "aspect": "spatial",
+     "words": "below them"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 400,
+    "generated_tokens": 16,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ61",
+   "surface": "the valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    77,
+    89,
+    91,
+    105,
+    121,
+    217
+   ],
+   "context_lines": [
+    75,
+    77,
+    79,
+    87,
+    89,
+    91,
+    93,
+    103,
+    105,
+    107,
+    119,
+    121,
+    123,
+    215,
+    217,
+    219
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 77,
+     "aspect": "appearance",
+     "words": "the valley opened below them",
+     "occ": [
+      "w20occ61",
+      "w2643",
+      "w1407",
+      "w416",
+      "w147occ14"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ61"
+    },
+    {
+     "line": 79,
+     "aspect": "appearance",
+     "words": "It was hidden, perfectly sheltered by the surrounding ridges",
+     "occ": [
+      "w291occ4",
+      "w69occ20",
+      "w2715",
+      "p26occ81",
+      "w1905",
+      "w10772",
+      "w618occ3",
+      "w20occ62",
+      "w2685",
+      "w5196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ4"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "A clear stream cut through its center",
+     "occ": [
+      "w233occ7",
+      "w1867",
+      "w4816",
+      "w4694",
+      "w35occ5",
+      "w265occ2",
+      "w2070occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ7"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "a waterfall that cascaded from the eastern cliff",
+     "occ": [
+      "w27occ29",
+      "w11512",
+      "w60occ4",
+      "w2138",
+      "w63occ7",
+      "w20occ63",
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ29"
+    },
+    {
+     "line": 79,
+     "aspect": "vegetation",
+     "words": "Ancient, gnarled trees dotted the slopes",
+     "occ": [
+      "w3709",
+      "p26occ83",
+      "w14710",
+      "w1714",
+      "w2845",
+      "w20occ64",
+      "w438"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3709"
+    },
+    {
+     "line": 79,
+     "aspect": "terrain",
+     "words": "the floor was rich, dark soil",
+     "occ": [
+      "w20occ65",
+      "w3710",
+      "w69occ21",
+      "w437",
+      "p26occ85",
+      "w1698",
+      "w1254"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ65"
+    },
+    {
+     "line": 79,
+     "aspect": "appearance",
+     "words": "It was a bowl of life carved into the stone desert",
+     "occ": [
+      "w291occ5",
+      "w69occ22",
+      "w27occ30",
+      "w12045",
+      "w38occ25",
+      "w452",
+      "w443",
+      "w65occ8",
+      "w20occ66",
+      "w340occ5",
+      "w1508occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ5"
+    },
+    {
+     "line": 89,
+     "aspect": "light_atmosphere",
+     "words": "The wind sighed through the valley",
+     "occ": [
+      "w10occ17",
+      "w579occ3",
+      "w10805",
+      "w35occ6",
+      "w20occ74",
+      "w2643occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ17"
+    },
+    {
+     "line": 91,
+     "aspect": "spatial",
+     "words": "down into the heart of the valley",
+     "occ": [
+      "w402",
+      "w65occ9",
+      "w20occ77",
+      "w1922occ2",
+      "w38occ27",
+      "w20occ78",
+      "w2643occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w402"
+    },
+    {
+     "line": 91,
+     "aspect": "water",
+     "words": "where the stream entered from the north",
+     "occ": [
+      "w29occ3",
+      "w20occ79",
+      "w4816occ2",
+      "w310",
+      "w63occ10",
+      "w20occ80",
+      "w6226occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w29occ3"
+    },
+    {
+     "line": 103,
+     "aspect": "terrain",
+     "words": "She walked the south-facing slope",
+     "occ": [
+      "w771occ7",
+      "w886occ6",
+      "w20occ87",
+      "w10231",
+      "p189occ10",
+      "w3897",
+      "w2551"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w771occ7"
+    },
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "A low perimeter wall began to snake around the valley's most accessible approaches",
+     "occ": [
+      "w233occ9",
+      "w1365occ2",
+      "w3536",
+      "w1709",
+      "w577occ2",
+      "w71occ22",
+      "w14728",
+      "w267occ2",
+      "w20occ94",
+      "w2643occ5",
+      "p117occ14",
+      "w183occ2",
+      "w2775",
+      "w5775"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ9"
+    },
+    {
+     "line": 107,
+     "aspect": "spatial",
+     "words": "It overlooked the only easy approach",
+     "occ": [
+      "w291occ9",
+      "w8049",
+      "w20occ95",
+      "w507occ2",
+      "w6693",
+      "w560"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ9"
+    },
+    {
+     "line": 107,
+     "aspect": "spatial",
+     "words": "The Star Needle Spire was a clear silhouette on the western horizon",
+     "occ": [
+      "w10occ22",
+      "w6579occ3",
+      "w3448occ4",
+      "w11128occ3",
+      "w69occ32",
+      "w27occ42",
+      "w1867occ2",
+      "w2584",
+      "w605occ8",
+      "w20occ96",
+      "w13877occ2",
+      "w1613occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ22"
+    },
+    {
+     "line": 121,
+     "aspect": "light_atmosphere",
+     "words": "You've heard it whispering here, in the valley's dreams",
+     "occ": [
+      "w1445occ3",
+      "p600",
+      "w1475",
+      "w281occ16",
+      "w5081",
+      "w675occ7",
+      "p106occ14",
+      "w19occ20",
+      "w20occ104",
+      "w2643occ7",
+      "p117occ19",
+      "w5886"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1445occ3"
+    },
+    {
+     "line": 217,
+     "aspect": "water",
+     "words": "the stream she’d charted",
+     "occ": [
+      "w20occ165",
+      "w4816occ5",
+      "w90occ15",
+      "p10894occ2",
+      "w14793"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ165"
+    },
+    {
+     "line": 217,
+     "aspect": "vegetation",
+     "words": "the trees they’d planted together",
+     "occ": [
+      "w20occ166",
+      "w1714occ2",
+      "w139occ8",
+      "p10894occ3",
+      "w3992occ2",
+      "w1230"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ166"
+    },
+    {
+     "line": 217,
+     "aspect": "structure",
+     "words": "the quiet industry of the home they’d built",
+     "occ": [
+      "w20occ167",
+      "w1783occ5",
+      "w14753occ2",
+      "w38occ56",
+      "w20occ168",
+      "w2709occ3",
+      "w139occ9",
+      "p10894occ4",
+      "w772occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ167"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 6.1,
+    "truncated": false,
+    "prompt_tokens": 1078,
+    "generated_tokens": 275,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ62",
+   "surface": "the surrounding ridges",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 79,
+     "aspect": "light_atmosphere",
+     "words": "It was hidden",
+     "occ": [
+      "w291occ4",
+      "w69occ20",
+      "w2715"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ4"
+    },
+    {
+     "line": 79,
+     "aspect": "structure",
+     "words": "perfectly sheltered by the surrounding ridges",
+     "occ": [
+      "w1905",
+      "w10772",
+      "w618occ3",
+      "w20occ62",
+      "w2685",
+      "w5196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1905"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "A clear stream cut through its center",
+     "occ": [
+      "w233occ7",
+      "w1867",
+      "w4816",
+      "w4694",
+      "w35occ5",
+      "w265occ2",
+      "w2070occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ7"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "fed by a waterfall that cascaded from the eastern cliff",
+     "occ": [
+      "w3419",
+      "w618occ4",
+      "w27occ29",
+      "w11512",
+      "w60occ4",
+      "w2138",
+      "w63occ7",
+      "w20occ63",
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3419"
+    },
+    {
+     "line": 79,
+     "aspect": "vegetation",
+     "words": "Ancient, gnarled trees dotted the slopes",
+     "occ": [
+      "w3709",
+      "p26occ83",
+      "w14710",
+      "w1714",
+      "w2845",
+      "w20occ64",
+      "w438"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3709"
+    },
+    {
+     "line": 79,
+     "aspect": "terrain",
+     "words": "the floor was rich, dark soil",
+     "occ": [
+      "w20occ65",
+      "w3710",
+      "w69occ21",
+      "w437",
+      "p26occ85",
+      "w1698",
+      "w1254"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ65"
+    },
+    {
+     "line": 79,
+     "aspect": "surroundings",
+     "words": "It was a bowl of life carved into the stone desert",
+     "occ": [
+      "w291occ5",
+      "w69occ22",
+      "w27occ30",
+      "w12045",
+      "w38occ25",
+      "w452",
+      "w443",
+      "w65occ8",
+      "w20occ66",
+      "w340occ5",
+      "w1508occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ5"
+    },
+    {
+     "line": 79,
+     "aspect": "spatial",
+     "words": "from the eastern cliff",
+     "occ": [
+      "w63occ7",
+      "w20occ63",
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w63occ7"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 79,
+     "aspect": "new place",
+     "words": "the valley"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 457,
+    "generated_tokens": 120,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w233occ7",
+   "surface": "A clear stream",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 79,
+     "aspect": "appearance",
+     "words": "clear stream",
+     "occ": [
+      "w1867",
+      "w4816"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1867"
+    },
+    {
+     "line": 79,
+     "aspect": "terrain",
+     "words": "floor was rich, dark soil",
+     "occ": [
+      "w3710",
+      "w69occ21",
+      "w437",
+      "p26occ85",
+      "w1698",
+      "w1254"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3710"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "clear stream",
+     "occ": [
+      "w1867",
+      "w4816"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1867"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "waterfall",
+     "occ": [
+      "w11512"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11512"
+    },
+    {
+     "line": 79,
+     "aspect": "vegetation",
+     "words": "Ancient, gnarled trees",
+     "occ": [
+      "w3709",
+      "p26occ83",
+      "w14710",
+      "w1714"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3709"
+    },
+    {
+     "line": 79,
+     "aspect": "surroundings",
+     "words": "surrounding ridges",
+     "occ": [
+      "w2685",
+      "w5196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2685"
+    },
+    {
+     "line": 79,
+     "aspect": "spatial",
+     "words": "center",
+     "occ": [
+      "w2070occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2070occ2"
+    },
+    {
+     "line": 79,
+     "aspect": "spatial",
+     "words": "eastern cliff",
+     "occ": [
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8015"
+    },
+    {
+     "line": 79,
+     "aspect": "structure",
+     "words": "stone desert",
+     "occ": [
+      "w340occ5",
+      "w1508occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w340occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 456,
+    "generated_tokens": 79,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ29",
+   "surface": "a waterfall",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 79,
+     "aspect": "appearance",
+     "words": "It was hidden, perfectly sheltered by the surrounding ridges",
+     "occ": [
+      "w291occ4",
+      "w69occ20",
+      "w2715",
+      "p26occ81",
+      "w1905",
+      "w10772",
+      "w618occ3",
+      "w20occ62",
+      "w2685",
+      "w5196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ4"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "A clear stream cut through its center",
+     "occ": [
+      "w233occ7",
+      "w1867",
+      "w4816",
+      "w4694",
+      "w35occ5",
+      "w265occ2",
+      "w2070occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ7"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "fed by a waterfall that cascaded from the eastern cliff",
+     "occ": [
+      "w3419",
+      "w618occ4",
+      "w27occ29",
+      "w11512",
+      "w60occ4",
+      "w2138",
+      "w63occ7",
+      "w20occ63",
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3419"
+    },
+    {
+     "line": 79,
+     "aspect": "vegetation",
+     "words": "Ancient, gnarled trees dotted the slopes",
+     "occ": [
+      "w3709",
+      "p26occ83",
+      "w14710",
+      "w1714",
+      "w2845",
+      "w20occ64",
+      "w438"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3709"
+    },
+    {
+     "line": 79,
+     "aspect": "terrain",
+     "words": "the floor was rich, dark soil",
+     "occ": [
+      "w20occ65",
+      "w3710",
+      "w69occ21",
+      "w437",
+      "p26occ85",
+      "w1698",
+      "w1254"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ65"
+    },
+    {
+     "line": 79,
+     "aspect": "structure",
+     "words": "carved into the stone desert",
+     "occ": [
+      "w443",
+      "w65occ8",
+      "w20occ66",
+      "w340occ5",
+      "w1508occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w443"
+    },
+    {
+     "line": 79,
+     "aspect": "surroundings",
+     "words": "the stone desert",
+     "occ": [
+      "w20occ66",
+      "w340occ5",
+      "w1508occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ66"
+    },
+    {
+     "line": 81,
+     "aspect": "spatial",
+     "words": "fifty meters",
+     "occ": [
+      "w2485occ3",
+      "w3161occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2485occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 455,
+    "generated_tokens": 104,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ63",
+   "surface": "the eastern cliff",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "A clear stream cut through its center",
+     "occ": [
+      "w233occ7",
+      "w1867",
+      "w4816",
+      "w4694",
+      "w35occ5",
+      "w265occ2",
+      "w2070occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ7"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "a waterfall that cascaded from the eastern cliff",
+     "occ": [
+      "w27occ29",
+      "w11512",
+      "w60occ4",
+      "w2138",
+      "w63occ7",
+      "w20occ63",
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ29"
+    },
+    {
+     "line": 79,
+     "aspect": "vegetation",
+     "words": "Ancient, gnarled trees dotted the slopes",
+     "occ": [
+      "w3709",
+      "p26occ83",
+      "w14710",
+      "w1714",
+      "w2845",
+      "w20occ64",
+      "w438"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3709"
+    },
+    {
+     "line": 79,
+     "aspect": "terrain",
+     "words": "the floor was rich, dark soil",
+     "occ": [
+      "w20occ65",
+      "w3710",
+      "w69occ21",
+      "w437",
+      "p26occ85",
+      "w1698",
+      "w1254"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ65"
+    },
+    {
+     "line": 79,
+     "aspect": "structure",
+     "words": "It was a bowl of life carved into the stone desert",
+     "occ": [
+      "w291occ5",
+      "w69occ22",
+      "w27occ30",
+      "w12045",
+      "w38occ25",
+      "w452",
+      "w443",
+      "w65occ8",
+      "w20occ66",
+      "w340occ5",
+      "w1508occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ5"
+    },
+    {
+     "line": 79,
+     "aspect": "surroundings",
+     "words": "perfectly sheltered by the surrounding ridges",
+     "occ": [
+      "w1905",
+      "w10772",
+      "w618occ3",
+      "w20occ62",
+      "w2685",
+      "w5196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1905"
+    },
+    {
+     "line": 79,
+     "aspect": "spatial",
+     "words": "from the eastern cliff",
+     "occ": [
+      "w63occ7",
+      "w20occ63",
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w63occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 456,
+    "generated_tokens": 97,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ64",
+   "surface": "the slopes",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 79,
+     "aspect": "appearance",
+     "words": "It was hidden, perfectly sheltered",
+     "occ": [
+      "w291occ4",
+      "w69occ20",
+      "w2715",
+      "p26occ81",
+      "w1905",
+      "w10772"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ4"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "A clear stream cut through its center",
+     "occ": [
+      "w233occ7",
+      "w1867",
+      "w4816",
+      "w4694",
+      "w35occ5",
+      "w265occ2",
+      "w2070occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ7"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "a waterfall that cascaded",
+     "occ": [
+      "w27occ29",
+      "w11512",
+      "w60occ4",
+      "w2138"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ29"
+    },
+    {
+     "line": 79,
+     "aspect": "vegetation",
+     "words": "Ancient, gnarled trees",
+     "occ": [
+      "w3709",
+      "p26occ83",
+      "w14710",
+      "w1714"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3709"
+    },
+    {
+     "line": 79,
+     "aspect": "terrain",
+     "words": "the floor was rich, dark soil",
+     "occ": [
+      "w20occ65",
+      "w3710",
+      "w69occ21",
+      "w437",
+      "p26occ85",
+      "w1698",
+      "w1254"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ65"
+    },
+    {
+     "line": 79,
+     "aspect": "surroundings",
+     "words": "the surrounding ridges",
+     "occ": [
+      "w20occ62",
+      "w2685",
+      "w5196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ62"
+    },
+    {
+     "line": 79,
+     "aspect": "spatial",
+     "words": "eastern cliff",
+     "occ": [
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8015"
+    },
+    {
+     "line": 79,
+     "aspect": "structure",
+     "words": "carved into the stone desert",
+     "occ": [
+      "w443",
+      "w65occ8",
+      "w20occ66",
+      "w340occ5",
+      "w1508occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w443"
+    },
+    {
+     "line": 81,
+     "aspect": "spatial",
+     "words": "fifty meters",
+     "occ": [
+      "w2485occ3",
+      "w3161occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2485occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 455,
+    "generated_tokens": 99,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ65",
+   "surface": "the floor",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 79,
+     "aspect": "appearance",
+     "words": "It was hidden, perfectly sheltered by the surrounding ridges",
+     "occ": [
+      "w291occ4",
+      "w69occ20",
+      "w2715",
+      "p26occ81",
+      "w1905",
+      "w10772",
+      "w618occ3",
+      "w20occ62",
+      "w2685",
+      "w5196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ4"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "A clear stream cut through its center",
+     "occ": [
+      "w233occ7",
+      "w1867",
+      "w4816",
+      "w4694",
+      "w35occ5",
+      "w265occ2",
+      "w2070occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ7"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "a waterfall that cascaded from the eastern cliff",
+     "occ": [
+      "w27occ29",
+      "w11512",
+      "w60occ4",
+      "w2138",
+      "w63occ7",
+      "w20occ63",
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ29"
+    },
+    {
+     "line": 79,
+     "aspect": "vegetation",
+     "words": "Ancient, gnarled trees dotted the slopes",
+     "occ": [
+      "w3709",
+      "p26occ83",
+      "w14710",
+      "w1714",
+      "w2845",
+      "w20occ64",
+      "w438"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3709"
+    },
+    {
+     "line": 79,
+     "aspect": "terrain",
+     "words": "the floor was rich, dark soil",
+     "occ": [
+      "w20occ65",
+      "w3710",
+      "w69occ21",
+      "w437",
+      "p26occ85",
+      "w1698",
+      "w1254"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ65"
+    },
+    {
+     "line": 79,
+     "aspect": "structure",
+     "words": "It was a bowl of life carved into the stone desert",
+     "occ": [
+      "w291occ5",
+      "w69occ22",
+      "w27occ30",
+      "w12045",
+      "w38occ25",
+      "w452",
+      "w443",
+      "w65occ8",
+      "w20occ66",
+      "w340occ5",
+      "w1508occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ5"
+    },
+    {
+     "line": 79,
+     "aspect": "surroundings",
+     "words": "the surrounding ridges",
+     "occ": [
+      "w20occ62",
+      "w2685",
+      "w5196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ62"
+    },
+    {
+     "line": 79,
+     "aspect": "spatial",
+     "words": "eastern cliff",
+     "occ": [
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8015"
+    },
+    {
+     "line": 81,
+     "aspect": "spatial",
+     "words": "fifty meters",
+     "occ": [
+      "w2485occ3",
+      "w3161occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2485occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 455,
+    "generated_tokens": 117,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ66",
+   "surface": "the stone desert",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    79
+   ],
+   "context_lines": [
+    77,
+    79,
+    81
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 79,
+     "aspect": "appearance",
+     "words": "It was hidden, perfectly sheltered by the surrounding ridges",
+     "occ": [
+      "w291occ4",
+      "w69occ20",
+      "w2715",
+      "p26occ81",
+      "w1905",
+      "w10772",
+      "w618occ3",
+      "w20occ62",
+      "w2685",
+      "w5196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ4"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "A clear stream cut through its center",
+     "occ": [
+      "w233occ7",
+      "w1867",
+      "w4816",
+      "w4694",
+      "w35occ5",
+      "w265occ2",
+      "w2070occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ7"
+    },
+    {
+     "line": 79,
+     "aspect": "water",
+     "words": "a waterfall that cascaded from the eastern cliff",
+     "occ": [
+      "w27occ29",
+      "w11512",
+      "w60occ4",
+      "w2138",
+      "w63occ7",
+      "w20occ63",
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ29"
+    },
+    {
+     "line": 79,
+     "aspect": "vegetation",
+     "words": "Ancient, gnarled trees dotted the slopes",
+     "occ": [
+      "w3709",
+      "p26occ83",
+      "w14710",
+      "w1714",
+      "w2845",
+      "w20occ64",
+      "w438"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3709"
+    },
+    {
+     "line": 79,
+     "aspect": "terrain",
+     "words": "the floor was rich, dark soil",
+     "occ": [
+      "w20occ65",
+      "w3710",
+      "w69occ21",
+      "w437",
+      "p26occ85",
+      "w1698",
+      "w1254"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ65"
+    },
+    {
+     "line": 79,
+     "aspect": "structure",
+     "words": "It was a bowl of life carved into the stone desert",
+     "occ": [
+      "w291occ5",
+      "w69occ22",
+      "w27occ30",
+      "w12045",
+      "w38occ25",
+      "w452",
+      "w443",
+      "w65occ8",
+      "w20occ66",
+      "w340occ5",
+      "w1508occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w291occ5"
+    },
+    {
+     "line": 79,
+     "aspect": "surroundings",
+     "words": "the surrounding ridges",
+     "occ": [
+      "w20occ62",
+      "w2685",
+      "w5196occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ62"
+    },
+    {
+     "line": 79,
+     "aspect": "spatial",
+     "words": "eastern cliff",
+     "occ": [
+      "w8015",
+      "w624"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8015"
+    },
+    {
+     "line": 81,
+     "aspect": "spatial",
+     "words": "fifty meters",
+     "occ": [
+      "w2485occ3",
+      "w3161occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2485occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 456,
+    "generated_tokens": 117,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ67",
+   "surface": "the cliff face",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    83
+   ],
+   "context_lines": [
+    81,
+    83,
+    85
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 83,
+     "aspect": "structure",
+     "words": "the cliff face",
+     "occ": [
+      "w20occ67",
+      "w624occ2",
+      "w625occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ67"
+    },
+    {
+     "line": 83,
+     "aspect": "terrain",
+     "words": "loose scree",
+     "occ": [
+      "w1416",
+      "w4483"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1416"
+    },
+    {
+     "line": 83,
+     "aspect": "spatial",
+     "words": "High on the cliff face",
+     "occ": [
+      "w11187",
+      "w605occ6",
+      "w20occ67",
+      "w624occ2",
+      "w625occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11187"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 486,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w530occ5",
+   "surface": "this very plateau",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    85
+   ],
+   "context_lines": [
+    83,
+    85,
+    87
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 85,
+     "aspect": "new place",
+     "words": "this very plateau",
+     "occ": [
+      "w530occ5",
+      "w1593",
+      "w11402occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w530occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 483,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ79",
+   "surface": "the stream",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    91,
+    101,
+    103,
+    217
+   ],
+   "context_lines": [
+    89,
+    91,
+    93,
+    99,
+    101,
+    103,
+    105,
+    215,
+    217,
+    219
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 91,
+     "aspect": "spatial",
+     "words": "entered from the north",
+     "occ": [
+      "w310",
+      "w63occ10",
+      "w20occ80",
+      "w6226occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w310"
+    },
+    {
+     "line": 101,
+     "aspect": "terrain",
+     "words": "flat space",
+     "occ": [
+      "w2507occ2",
+      "w190occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2507occ2"
+    },
+    {
+     "line": 101,
+     "aspect": "structure",
+     "words": "simple hut of stone and timber",
+     "occ": [
+      "w985occ2",
+      "w8105",
+      "w38occ28",
+      "w340occ6",
+      "w24occ31",
+      "w11825"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w985occ2"
+    },
+    {
+     "line": 101,
+     "aspect": "structure",
+     "words": "long barracks",
+     "occ": [
+      "w2024",
+      "w7705"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2024"
+    },
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "irrigation ditches",
+     "occ": [
+      "w14723",
+      "w14724"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14723"
+    },
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "storage cache",
+     "occ": [
+      "w2724",
+      "w14725"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2724"
+    },
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "low perimeter wall",
+     "occ": [
+      "w1365occ2",
+      "w3536",
+      "w1709"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1365occ2"
+    },
+    {
+     "line": 217,
+     "aspect": "surroundings",
+     "words": "the trees they’d planted together",
+     "occ": [
+      "w20occ166",
+      "w1714occ2",
+      "w139occ8",
+      "p10894occ3",
+      "w3992occ2",
+      "w1230"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ166"
+    },
+    {
+     "line": 217,
+     "aspect": "surroundings",
+     "words": "the home they’d built",
+     "occ": [
+      "w20occ168",
+      "w2709occ3",
+      "w139occ9",
+      "p10894occ4",
+      "w772occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ168"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.4,
+    "truncated": false,
+    "prompt_tokens": 856,
+    "generated_tokens": 95,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ80",
+   "surface": "the north",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    91
+   ],
+   "context_lines": [
+    89,
+    91,
+    93
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 91,
+     "aspect": "spatial",
+     "words": "from the north",
+     "occ": [
+      "w63occ10",
+      "w20occ80",
+      "w6226occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w63occ10"
+    },
+    {
+     "line": 91,
+     "aspect": "terrain",
+     "words": "the earth",
+     "occ": [
+      "w20occ82",
+      "w1717occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ82"
+    },
+    {
+     "line": 91,
+     "aspect": "vegetation",
+     "words": "fallen tree",
+     "occ": [
+      "w1374",
+      "w1371"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1374"
+    },
+    {
+     "line": 93,
+     "aspect": "light_atmosphere",
+     "words": "the breeze",
+     "occ": [
+      "w20occ83",
+      "w14715"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ83"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 482,
+    "generated_tokens": 36,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w14716",
+   "surface": "Falcon Ridge",
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    95,
+    117,
+    148,
+    152,
+    180,
+    209,
+    227
+   ],
+   "context_lines": [
+    93,
+    95,
+    97,
+    115,
+    117,
+    119,
+    146,
+    148,
+    150,
+    152,
+    154,
+    178,
+    180,
+    182,
+    207,
+    209,
+    211,
+    225,
+    227,
+    229
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 117,
+     "aspect": "appearance",
+     "words": "The fields were green",
+     "occ": [
+      "w10occ23",
+      "w3303occ2",
+      "w365occ4",
+      "w1119"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ23"
+    },
+    {
+     "line": 117,
+     "aspect": "structure",
+     "words": "The archive was Mika's pride—a solid stone building with a vaulted ceiling",
+     "occ": [
+      "w10occ25",
+      "w8280",
+      "w69occ35",
+      "w7362occ17",
+      "p117occ17",
+      "w2891",
+      "p9occ12",
+      "w27occ45",
+      "w4777",
+      "w340occ8",
+      "w899occ2",
+      "w88occ16",
+      "w27occ46",
+      "w6851",
+      "w4928"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ25"
+    },
+    {
+     "line": 148,
+     "aspect": "appearance",
+     "words": "Falcon Ridge remained smaller",
+     "occ": [
+      "w14716occ3",
+      "w11265occ3",
+      "w286",
+      "w1430occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14716occ3"
+    },
+    {
+     "line": 148,
+     "aspect": "vegetation",
+     "words": "green growth",
+     "occ": [
+      "w1119occ2",
+      "w1997"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1119occ2"
+    },
+    {
+     "line": 152,
+     "aspect": "spatial",
+     "words": "From the ridge, they could see Ironspire's expansion",
+     "occ": [
+      "w6812occ2",
+      "w20occ122",
+      "w3342",
+      "p26occ150",
+      "w139occ7",
+      "w78occ2",
+      "w1118",
+      "w2635occ7",
+      "p117occ22",
+      "w2532"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w6812occ2"
+    },
+    {
+     "line": 152,
+     "aspect": "structure",
+     "words": "new walls, watchtowers",
+     "occ": [
+      "w523occ3",
+      "w1114occ5",
+      "p26occ151",
+      "w14752"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w523occ3"
+    },
+    {
+     "line": 180,
+     "aspect": "light_atmosphere",
+     "words": "The stars above Falcon Ridge were impossibly bright",
+     "occ": [
+      "w10occ45",
+      "w1133",
+      "w1213occ3",
+      "w14716occ5",
+      "w11265occ5",
+      "w365occ6",
+      "w3578",
+      "w3868"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ45"
+    },
+    {
+     "line": 209,
+     "aspect": "spatial",
+     "words": "up to Falcon Ridge",
+     "occ": [
+      "w1006occ7",
+      "w71occ35",
+      "w14716occ6",
+      "w11265occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1006occ7"
+    },
+    {
+     "line": 209,
+     "aspect": "structure",
+     "words": "porch of their hut",
+     "occ": [
+      "w14788",
+      "w38occ54",
+      "w48occ8",
+      "w8105occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14788"
+    },
+    {
+     "line": 227,
+     "aspect": "light_atmosphere",
+     "words": "Geralt looked at the setting sun, painting Falcon Ridge in amber and violet",
+     "occ": [
+      "w6822occ28",
+      "w1132occ6",
+      "w220occ22",
+      "w20occ173",
+      "w9580occ2",
+      "w797occ5",
+      "p26occ200",
+      "w1614",
+      "w14716occ7",
+      "w11265occ7",
+      "w19occ35",
+      "w7781",
+      "w24occ62",
+      "w7233"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w6822occ28"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 95,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716",
+      "w11265"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14716"
+    },
+    {
+     "line": 152,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ7"
+    },
+    {
+     "line": 152,
+     "aspect": "new place",
+     "words": "the Sundrift Spire-town",
+     "occ": [
+      "w20occ125",
+      "w11361occ4",
+      "w11128occ5",
+      "p189occ13",
+      "w14679occ5"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ125"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 4.4,
+    "truncated": false,
+    "prompt_tokens": 1152,
+    "generated_tokens": 185,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ36",
+   "surface": "a flat space",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    101
+   ],
+   "context_lines": [
+    99,
+    101,
+    103
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 101,
+     "aspect": "appearance",
+     "words": "a flat space",
+     "occ": [
+      "w27occ36",
+      "w2507occ2",
+      "w190occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ36"
+    },
+    {
+     "line": 101,
+     "aspect": "structure",
+     "words": "a simple hut of stone and timber",
+     "occ": [
+      "w27occ37",
+      "w985occ2",
+      "w8105",
+      "w38occ28",
+      "w340occ6",
+      "w24occ31",
+      "w11825"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ37"
+    },
+    {
+     "line": 101,
+     "aspect": "structure",
+     "words": "a long barracks",
+     "occ": [
+      "w27occ38",
+      "w2024",
+      "w7705"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ38"
+    },
+    {
+     "line": 101,
+     "aspect": "surroundings",
+     "words": "near the stream",
+     "occ": [
+      "w1226occ2",
+      "w20occ85",
+      "w4816occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1226occ2"
+    },
+    {
+     "line": 103,
+     "aspect": "surroundings",
+     "words": "the south-facing slope",
+     "occ": [
+      "w20occ87",
+      "w10231",
+      "p189occ10",
+      "w3897",
+      "w2551"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ87"
+    },
+    {
+     "line": 103,
+     "aspect": "vegetation",
+     "words": "the first fields",
+     "occ": [
+      "w20occ89",
+      "w70occ4",
+      "w3303"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ89"
+    },
+    {
+     "line": 103,
+     "aspect": "water",
+     "words": "the stream",
+     "occ": [
+      "w20occ91",
+      "w4816occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ91"
+    },
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "irrigation ditches",
+     "occ": [
+      "w14723",
+      "w14724"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14723"
+    },
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "A storage cache",
+     "occ": [
+      "w233occ8",
+      "w2724",
+      "w14725"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ8"
+    },
+    {
+     "line": 103,
+     "aspect": "terrain",
+     "words": "a cool hillside",
+     "occ": [
+      "w27occ40",
+      "w2144",
+      "w14726"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ40"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 522,
+    "generated_tokens": 105,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ37",
+   "surface": "a simple hut",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    101
+   ],
+   "context_lines": [
+    99,
+    101,
+    103
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 101,
+     "aspect": "appearance",
+     "words": "simple hut",
+     "occ": [
+      "w985occ2",
+      "w8105"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w985occ2"
+    },
+    {
+     "line": 101,
+     "aspect": "material",
+     "words": "stone and timber",
+     "occ": [
+      "w340occ6",
+      "w24occ31",
+      "w11825"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w340occ6"
+    },
+    {
+     "line": 101,
+     "aspect": "structure",
+     "words": "first structure",
+     "occ": [
+      "w70occ3",
+      "w1594"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w70occ3"
+    },
+    {
+     "line": 101,
+     "aspect": "terrain",
+     "words": "flat space",
+     "occ": [
+      "w2507occ2",
+      "w190occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2507occ2"
+    },
+    {
+     "line": 101,
+     "aspect": "surroundings",
+     "words": "near the stream",
+     "occ": [
+      "w1226occ2",
+      "w20occ85",
+      "w4816occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1226occ2"
+    },
+    {
+     "line": 103,
+     "aspect": "spatial",
+     "words": "south-facing slope",
+     "occ": [
+      "w10231",
+      "p189occ10",
+      "w3897",
+      "w2551"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10231"
+    },
+    {
+     "line": 103,
+     "aspect": "terrain",
+     "words": "hillside",
+     "occ": [
+      "w14726"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14726"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 522,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w7705",
+   "surface": "barracks",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    101
+   ],
+   "context_lines": [
+    99,
+    101,
+    103
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 101,
+     "aspect": "appearance",
+     "words": "basic, drafty",
+     "occ": [
+      "w1185",
+      "p26occ99",
+      "w14719"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1185"
+    },
+    {
+     "line": 101,
+     "aspect": "structure",
+     "words": "long barracks",
+     "occ": [
+      "w2024",
+      "w7705"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2024"
+    },
+    {
+     "line": 101,
+     "aspect": "terrain",
+     "words": "flat space",
+     "occ": [
+      "w2507occ2",
+      "w190occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2507occ2"
+    },
+    {
+     "line": 101,
+     "aspect": "water",
+     "words": "near the stream",
+     "occ": [
+      "w1226occ2",
+      "w20occ85",
+      "w4816occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1226occ2"
+    },
+    {
+     "line": 101,
+     "aspect": "material",
+     "words": "stone and timber",
+     "occ": [
+      "w340occ6",
+      "w24occ31",
+      "w11825"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w340occ6"
+    },
+    {
+     "line": 103,
+     "aspect": "spatial",
+     "words": "south-facing slope",
+     "occ": [
+      "w10231",
+      "p189occ10",
+      "w3897",
+      "w2551"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10231"
+    },
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "irrigation ditches",
+     "occ": [
+      "w14723",
+      "w14724"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14723"
+    },
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "storage cache",
+     "occ": [
+      "w2724",
+      "w14725"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2724"
+    },
+    {
+     "line": 103,
+     "aspect": "terrain",
+     "words": "cool hillside",
+     "occ": [
+      "w2144",
+      "w14726"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2144"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 103,
+     "aspect": "water",
+     "words": "channelled the stream"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 520,
+    "generated_tokens": 99,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ87",
+   "surface": "the south-facing slope",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    101,
+    103,
+    105
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 103,
+     "aspect": "terrain",
+     "words": "south-facing slope",
+     "occ": [
+      "w10231",
+      "p189occ10",
+      "w3897",
+      "w2551"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10231"
+    },
+    {
+     "line": 103,
+     "aspect": "spatial",
+     "words": "south-facing slope",
+     "occ": [
+      "w10231",
+      "p189occ10",
+      "w3897",
+      "w2551"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10231"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 585,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ89",
+   "surface": "the first fields",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    101,
+    103,
+    105
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 103,
+     "aspect": "terrain",
+     "words": "south-facing slope",
+     "occ": [
+      "w10231",
+      "p189occ10",
+      "w3897",
+      "w2551"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10231"
+    },
+    {
+     "line": 103,
+     "aspect": "water",
+     "words": "stream",
+     "occ": [
+      "w4816occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w4816occ4"
+    },
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "irrigation ditches",
+     "occ": [
+      "w14723",
+      "w14724"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14723"
+    },
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "storage cache",
+     "occ": [
+      "w2724",
+      "w14725"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2724"
+    },
+    {
+     "line": 105,
+     "aspect": "terrain",
+     "words": "valley",
+     "occ": [
+      "w2643occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2643occ4"
+    },
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "perimeter wall",
+     "occ": [
+      "w3536",
+      "w1709"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3536"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 584,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w14723",
+   "surface": "irrigation ditches",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    101,
+    103,
+    105
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "irrigation ditches",
+     "occ": [
+      "w14723",
+      "w14724"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14723"
+    },
+    {
+     "line": 103,
+     "aspect": "terrain",
+     "words": "south-facing slope",
+     "occ": [
+      "w10231",
+      "p189occ10",
+      "w3897",
+      "w2551"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10231"
+    },
+    {
+     "line": 103,
+     "aspect": "water",
+     "words": "the stream",
+     "occ": [
+      "w20occ91",
+      "w4816occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ91"
+    },
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "storage cache",
+     "occ": [
+      "w2724",
+      "w14725"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2724"
+    },
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "perimeter wall",
+     "occ": [
+      "w3536",
+      "w1709"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3536"
+    },
+    {
+     "line": 105,
+     "aspect": "spatial",
+     "words": "around the valley's most accessible approaches",
+     "occ": [
+      "w267occ2",
+      "w20occ94",
+      "w2643occ5",
+      "p117occ14",
+      "w183occ2",
+      "w2775",
+      "w5775"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w267occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 584,
+    "generated_tokens": 61,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w233occ8",
+   "surface": "A storage cache",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    101,
+    103,
+    105
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 103,
+     "aspect": "structure",
+     "words": "A storage cache",
+     "occ": [
+      "w233occ8",
+      "w2724",
+      "w14725"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ8"
+    },
+    {
+     "line": 103,
+     "aspect": "terrain",
+     "words": "dug into a cool hillside",
+     "occ": [
+      "w7235",
+      "w65occ11",
+      "w27occ40",
+      "w2144",
+      "w14726"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w7235"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 584,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ40",
+   "surface": "a cool hillside",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    103
+   ],
+   "context_lines": [
+    101,
+    103,
+    105
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 103,
+     "aspect": "terrain",
+     "words": "cool hillside",
+     "occ": [
+      "w2144",
+      "w14726"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2144"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 585,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ41",
+   "surface": "a settlement",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    105
+   ],
+   "context_lines": [
+    103,
+    105,
+    107
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "defensive lines",
+     "occ": [
+      "w2081",
+      "w1176"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2081"
+    },
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "perimeter wall",
+     "occ": [
+      "w3536",
+      "w1709"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w3536"
+    },
+    {
+     "line": 107,
+     "aspect": "spatial",
+     "words": "western horizon",
+     "occ": [
+      "w13877occ2",
+      "w1613occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w13877occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 105,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ6"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ6"
+    },
+    {
+     "line": 105,
+     "aspect": "new place",
+     "words": "Oreck",
+     "occ": [
+      "w8879occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8879occ2"
+    },
+    {
+     "line": 107,
+     "aspect": "new place",
+     "words": "Star Needle Spire",
+     "occ": [
+      "w6579occ3",
+      "w3448occ4",
+      "w11128occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w6579occ3"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 578,
+    "generated_tokens": 60,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w233occ9",
+   "surface": "A low perimeter wall",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    105
+   ],
+   "context_lines": [
+    103,
+    105,
+    107
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "A low perimeter wall",
+     "occ": [
+      "w233occ9",
+      "w1365occ2",
+      "w3536",
+      "w1709"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ9"
+    },
+    {
+     "line": 105,
+     "aspect": "shape_size",
+     "words": "low",
+     "occ": [
+      "w1365occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1365occ2"
+    },
+    {
+     "line": 105,
+     "aspect": "shape_size",
+     "words": "snake around",
+     "occ": [
+      "w14728",
+      "w267occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14728"
+    },
+    {
+     "line": 105,
+     "aspect": "spatial",
+     "words": "around the valley's most accessible approaches",
+     "occ": [
+      "w267occ2",
+      "w20occ94",
+      "w2643occ5",
+      "p117occ14",
+      "w183occ2",
+      "w2775",
+      "w5775"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w267occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 580,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ21",
+   "surface": "The valley",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    107,
+    164
+   ],
+   "context_lines": [
+    105,
+    107,
+    109,
+    162,
+    164,
+    166
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 105,
+     "aspect": "appearance",
+     "words": "a settlement",
+     "occ": [
+      "w27occ41",
+      "w10750occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ41"
+    },
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "A low perimeter wall",
+     "occ": [
+      "w233occ9",
+      "w1365occ2",
+      "w3536",
+      "w1709"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w233occ9"
+    },
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "defensive lines",
+     "occ": [
+      "w2081",
+      "w1176"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2081"
+    },
+    {
+     "line": 105,
+     "aspect": "spatial",
+     "words": "around the valley's most accessible approaches",
+     "occ": [
+      "w267occ2",
+      "w20occ94",
+      "w2643occ5",
+      "p117occ14",
+      "w183occ2",
+      "w2775",
+      "w5775"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w267occ2"
+    },
+    {
+     "line": 107,
+     "aspect": "spatial",
+     "words": "overlooked the only easy approach",
+     "occ": [
+      "w8049",
+      "w20occ95",
+      "w507occ2",
+      "w6693",
+      "w560"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8049"
+    },
+    {
+     "line": 107,
+     "aspect": "spatial",
+     "words": "on the western horizon",
+     "occ": [
+      "w605occ8",
+      "w20occ96",
+      "w13877occ2",
+      "w1613occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w605occ8"
+    },
+    {
+     "line": 107,
+     "aspect": "light_atmosphere",
+     "words": "a clear silhouette",
+     "occ": [
+      "w27occ42",
+      "w1867occ2",
+      "w2584"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ42"
+    },
+    {
+     "line": 164,
+     "aspect": "light_atmosphere",
+     "words": "the rising sun",
+     "occ": [
+      "w20occ131",
+      "w1124occ3",
+      "w797occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ131"
+    },
+    {
+     "line": 164,
+     "aspect": "light_atmosphere",
+     "words": "quieter",
+     "occ": [
+      "w8356"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8356"
+    },
+    {
+     "line": 164,
+     "aspect": "light_atmosphere",
+     "words": "more peaceful",
+     "occ": [
+      "w359occ3",
+      "w6646"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w359occ3"
+    },
+    {
+     "line": 164,
+     "aspect": "light_atmosphere",
+     "words": "less complete",
+     "occ": [
+      "w4031occ2",
+      "w2639"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w4031occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 622,
+    "generated_tokens": 127,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ22",
+   "surface": "The Star Needle Spire",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    107
+   ],
+   "context_lines": [
+    105,
+    107,
+    109
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 107,
+     "aspect": "spatial",
+     "words": "on the western horizon",
+     "occ": [
+      "w605occ8",
+      "w20occ96",
+      "w13877occ2",
+      "w1613occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w605occ8"
+    },
+    {
+     "line": 107,
+     "aspect": "light_atmosphere",
+     "words": "a clear silhouette",
+     "occ": [
+      "w27occ42",
+      "w1867occ2",
+      "w2584"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ42"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 107,
+     "aspect": "new place",
+     "words": "Ironspire"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 537,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ96",
+   "surface": "the western horizon",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    107
+   ],
+   "context_lines": [
+    105,
+    107,
+    109
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 107,
+     "aspect": "spatial",
+     "words": "on the western horizon",
+     "occ": [
+      "w605occ8",
+      "w20occ96",
+      "w13877occ2",
+      "w1613occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w605occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 107,
+     "aspect": "new place",
+     "words": "The Star Needle Spire",
+     "occ": [
+      "w10occ22",
+      "w6579occ3",
+      "w3448occ4",
+      "w11128occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ22"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 535,
+    "generated_tokens": 24,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ23",
+   "surface": "The fields",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    117
+   ],
+   "context_lines": [
+    115,
+    117,
+    119
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 117,
+     "aspect": "appearance",
+     "words": "The fields were green",
+     "occ": [
+      "w10occ23",
+      "w3303occ2",
+      "w365occ4",
+      "w1119"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ23"
+    },
+    {
+     "line": 117,
+     "aspect": "structure",
+     "words": "The archive was Mika's pride—a solid stone building with a vaulted ceiling, filled with empty shelves waiting for knowledge",
+     "occ": [
+      "w10occ25",
+      "w8280",
+      "w69occ35",
+      "w7362occ17",
+      "p117occ17",
+      "w2891",
+      "p9occ12",
+      "w27occ45",
+      "w4777",
+      "w340occ8",
+      "w899occ2",
+      "w88occ16",
+      "w27occ46",
+      "w6851",
+      "w4928",
+      "p26occ116",
+      "w2924occ2",
+      "w88occ17",
+      "w6677occ2",
+      "w4995",
+      "w1067",
+      "w324occ11",
+      "w270"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ25"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 464,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ25",
+   "surface": "The archive",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    117
+   ],
+   "context_lines": [
+    115,
+    117,
+    119
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 117,
+     "aspect": "appearance",
+     "words": "a solid stone building with a vaulted ceiling, filled with empty shelves waiting for knowledge",
+     "occ": [
+      "w27occ45",
+      "w4777",
+      "w340occ8",
+      "w899occ2",
+      "w88occ16",
+      "w27occ46",
+      "w6851",
+      "w4928",
+      "p26occ116",
+      "w2924occ2",
+      "w88occ17",
+      "w6677occ2",
+      "w4995",
+      "w1067",
+      "w324occ11",
+      "w270"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ45"
+    },
+    {
+     "line": 117,
+     "aspect": "material",
+     "words": "stone",
+     "occ": [
+      "w340occ8"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w340occ8"
+    },
+    {
+     "line": 117,
+     "aspect": "structure",
+     "words": "a vaulted ceiling",
+     "occ": [
+      "w27occ46",
+      "w6851",
+      "w4928"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ46"
+    },
+    {
+     "line": 117,
+     "aspect": "structure",
+     "words": "shelves",
+     "occ": [
+      "w4995"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w4995"
+    },
+    {
+     "line": 117,
+     "aspect": "surroundings",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716occ2",
+      "w11265occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14716occ2"
+    },
+    {
+     "line": 117,
+     "aspect": "terrain",
+     "words": "The fields were green",
+     "occ": [
+      "w10occ23",
+      "w3303occ2",
+      "w365occ4",
+      "w1119"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ23"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 464,
+    "generated_tokens": 71,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ45",
+   "surface": "a solid stone building",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    117
+   ],
+   "context_lines": [
+    115,
+    117,
+    119
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 117,
+     "aspect": "appearance",
+     "words": "a solid stone building",
+     "occ": [
+      "w27occ45",
+      "w4777",
+      "w340occ8",
+      "w899occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ45"
+    },
+    {
+     "line": 117,
+     "aspect": "structure",
+     "words": "a vaulted ceiling",
+     "occ": [
+      "w27occ46",
+      "w6851",
+      "w4928"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ46"
+    },
+    {
+     "line": 117,
+     "aspect": "structure",
+     "words": "empty shelves",
+     "occ": [
+      "w6677occ2",
+      "w4995"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w6677occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 466,
+    "generated_tokens": 31,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ46",
+   "surface": "a vaulted ceiling",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    117
+   ],
+   "context_lines": [
+    115,
+    117,
+    119
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 117,
+     "aspect": "structure",
+     "words": "a solid stone building with a vaulted ceiling",
+     "occ": [
+      "w27occ45",
+      "w4777",
+      "w340occ8",
+      "w899occ2",
+      "w88occ16",
+      "w27occ46",
+      "w6851",
+      "w4928"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ45"
+    },
+    {
+     "line": 117,
+     "aspect": "appearance",
+     "words": "filled with empty shelves waiting for knowledge",
+     "occ": [
+      "w2924occ2",
+      "w88occ17",
+      "w6677occ2",
+      "w4995",
+      "w1067",
+      "w324occ11",
+      "w270"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2924occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 466,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ106",
+   "surface": "the air",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    129,
+    133
+   ],
+   "context_lines": [
+    127,
+    129,
+    131,
+    133,
+    135
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 129,
+     "aspect": "light_atmosphere",
+     "words": "a slight pressure change in the air",
+     "occ": [
+      "w27occ51",
+      "w8024",
+      "w527",
+      "w2352occ2",
+      "w19occ22",
+      "w20occ106",
+      "w1245occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ51"
+    },
+    {
+     "line": 129,
+     "aspect": "light_atmosphere",
+     "words": "a feeling of potential lifting",
+     "occ": [
+      "w27occ52",
+      "w1790",
+      "w38occ36",
+      "w40",
+      "w8655occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ52"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 565,
+    "generated_tokens": 32,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ53",
+   "surface": "a fist-sized stone",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    131
+   ],
+   "context_lines": [
+    129,
+    131,
+    133
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 131,
+     "aspect": "shape_size",
+     "words": "fist-sized stone",
+     "occ": [
+      "w623",
+      "p189occ12",
+      "w10677",
+      "w340occ9"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w623"
+    },
+    {
+     "line": 133,
+     "aspect": "appearance",
+     "words": "Smoothly",
+     "occ": [
+      "w14739"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14739"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 133,
+     "aspect": "spatial",
+     "words": "near her foot"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 511,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ112",
+   "surface": "the archive",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    141
+   ],
+   "context_lines": [
+    139,
+    141,
+    143
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 141,
+     "aspect": "light_atmosphere",
+     "words": "candlelight",
+     "occ": [
+      "w14743"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14743"
+    },
+    {
+     "line": 141,
+     "aspect": "structure",
+     "words": "the archive",
+     "occ": [
+      "w20occ112",
+      "w8280occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ112"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 462,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ113",
+   "surface": "the doorway",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    141
+   ],
+   "context_lines": [
+    139,
+    141,
+    143
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 141,
+     "aspect": "surroundings",
+     "words": "who watched from the doorway",
+     "occ": [
+      "w81occ2",
+      "w555",
+      "w63occ13",
+      "w20occ113",
+      "w9098"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w81occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 462,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ144",
+   "surface": "the first page",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    199
+   ],
+   "context_lines": [
+    197,
+    199,
+    201
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 428,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ36",
+   "surface": "The Needle Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    148
+   ],
+   "context_lines": [
+    146,
+    148,
+    150
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 148,
+     "aspect": "light_atmosphere",
+     "words": "soft, steady light",
+     "occ": [
+      "w1723",
+      "p26occ140",
+      "w348occ2",
+      "w1136"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1723"
+    },
+    {
+     "line": 148,
+     "aspect": "spatial",
+     "words": "on the horizon",
+     "occ": [
+      "w605occ12",
+      "w20occ115",
+      "w1613occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w605occ12"
+    },
+    {
+     "line": 148,
+     "aspect": "structure",
+     "words": "The Needle Spire",
+     "occ": [
+      "w10occ36",
+      "w3448occ5",
+      "w11128occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ36"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716occ3",
+      "w11265occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14716occ3"
+    },
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "The archive",
+     "occ": [
+      "w10occ35",
+      "w8280occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w10occ35"
+    },
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "the Sundrift family",
+     "occ": [
+      "w20occ116",
+      "w11361occ3",
+      "w6694occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ116"
+    },
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "a new settlement",
+     "occ": [
+      "w27occ58",
+      "w523occ2",
+      "w10750occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ58"
+    },
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "a community of engineers and mystics",
+     "occ": [
+      "w27occ59",
+      "w1967occ2",
+      "w38occ39",
+      "w12539",
+      "w24occ43",
+      "w14748"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ59"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 575,
+    "generated_tokens": 93,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ116",
+   "surface": "the Sundrift family",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    148
+   ],
+   "context_lines": [
+    146,
+    148,
+    150
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "the Sundrift family",
+     "occ": [
+      "w20occ116",
+      "w11361occ3",
+      "w6694occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ116"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 575,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ125",
+   "surface": "the Sundrift Spire-town",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    152
+   ],
+   "context_lines": [
+    150,
+    152,
+    154
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 152,
+     "aspect": "new place",
+     "words": "Ironspire",
+     "occ": [
+      "w2635occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2635occ7"
+    },
+    {
+     "line": 152,
+     "aspect": "new place",
+     "words": "Falcon Ridge",
+     "occ": [
+      "w14716occ4",
+      "w11265occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14716occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 597,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ127",
+   "surface": "the valley entrance",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    154,
+    209
+   ],
+   "context_lines": [
+    152,
+    154,
+    156,
+    207,
+    209,
+    211
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 154,
+     "aspect": "spatial",
+     "words": "at the valley entrance",
+     "occ": [
+      "w220occ15",
+      "w20occ127",
+      "w2643occ8",
+      "w3573"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w220occ15"
+    },
+    {
+     "line": 209,
+     "aspect": "spatial",
+     "words": "to the valley entrance",
+     "occ": [
+      "w71occ36",
+      "w20occ157",
+      "w2643occ10",
+      "w3573occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w71occ36"
+    },
+    {
+     "line": 209,
+     "aspect": "structure",
+     "words": "where the banner still flew",
+     "occ": [
+      "w29occ7",
+      "w20occ158",
+      "w14714occ2",
+      "w428occ5",
+      "w7949"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w29occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 623,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ140",
+   "surface": "the new library",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    192
+   ],
+   "context_lines": [
+    190,
+    192,
+    194
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 192,
+     "aspect": "structure",
+     "words": "a grand structure of stone and glass",
+     "occ": [
+      "w27occ66",
+      "w7018",
+      "w1594occ2",
+      "w38occ50",
+      "w340occ12",
+      "w24occ58",
+      "w1227"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w27occ66"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 192,
+     "aspect": "new place",
+     "words": "the new library",
+     "occ": [
+      "w20occ140",
+      "w523occ5",
+      "w262"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ140"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 493,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ141",
+   "surface": "the hushed interior",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    194
+   ],
+   "context_lines": [
+    192,
+    194,
+    196
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 194,
+     "aspect": "light_atmosphere",
+     "words": "hushed interior",
+     "occ": [
+      "w8731",
+      "w2062"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8731"
+    },
+    {
+     "line": 194,
+     "aspect": "light_atmosphere",
+     "words": "Sunlight streamed through high windows",
+     "occ": [
+      "w14771",
+      "w7303",
+      "w35occ8",
+      "w2758",
+      "w409"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w14771"
+    },
+    {
+     "line": 194,
+     "aspect": "structure",
+     "words": "central pedestal of polished black stone",
+     "occ": [
+      "w2636occ3",
+      "w14772",
+      "w38occ51",
+      "w2731",
+      "w2923",
+      "w340occ13"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2636occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 508,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ67",
+   "surface": "a central pedestal",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    194
+   ],
+   "context_lines": [
+    192,
+    194,
+    196
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 194,
+     "aspect": "appearance",
+     "words": "polished black stone",
+     "occ": [
+      "w2731",
+      "w2923",
+      "w340occ13"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2731"
+    },
+    {
+     "line": 194,
+     "aspect": "spatial",
+     "words": "central",
+     "occ": [
+      "w2636occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2636occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 507,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ148",
+   "surface": "the gates",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    203
+   ],
+   "context_lines": [
+    201,
+    203,
+    205
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 203,
+     "aspect": "structure",
+     "words": "the gates",
+     "occ": [
+      "w20occ148",
+      "w8396occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ148"
+    },
+    {
+     "line": 203,
+     "aspect": "surroundings",
+     "words": "the growing Sundrift settlement around the Needle Spire",
+     "occ": [
+      "w20occ149",
+      "w1032occ3",
+      "w11361occ6",
+      "w10750occ4",
+      "w267occ3",
+      "w20occ150",
+      "w3448occ6",
+      "w11128occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ149"
+    },
+    {
+     "line": 203,
+     "aspect": "vegetation",
+     "words": "late-blooming blueflowers",
+     "occ": [
+      "w4077occ2",
+      "p189occ17",
+      "w8255",
+      "w14786"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w4077occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ150",
+   "surface": "the Needle Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    203
+   ],
+   "context_lines": [
+    201,
+    203,
+    205
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 203,
+     "aspect": "surroundings",
+     "words": "the growing Sundrift settlement around the Needle Spire",
+     "occ": [
+      "w20occ149",
+      "w1032occ3",
+      "w11361occ6",
+      "w10750occ4",
+      "w267occ3",
+      "w20occ150",
+      "w3448occ6",
+      "w11128occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ149"
+    },
+    {
+     "line": 203,
+     "aspect": "vegetation",
+     "words": "late-blooming blueflowers",
+     "occ": [
+      "w4077occ2",
+      "p189occ17",
+      "w8255",
+      "w14786"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w4077occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ69",
+   "surface": "a market stall",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    203
+   ],
+   "context_lines": [
+    201,
+    203,
+    205
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 203,
+     "aspect": "structure",
+     "words": "market stall",
+     "occ": [
+      "w7695",
+      "w14782"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w7695"
+    },
+    {
+     "line": 203,
+     "aspect": "surroundings",
+     "words": "growing Sundrift settlement around the Needle Spire",
+     "occ": [
+      "w1032occ3",
+      "w11361occ6",
+      "w10750occ4",
+      "w267occ3",
+      "w20occ150",
+      "w3448occ6",
+      "w11128occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1032occ3"
+    },
+    {
+     "line": 203,
+     "aspect": "terrain",
+     "words": "small garden plot",
+     "occ": [
+      "w1634occ2",
+      "w2459",
+      "w14784"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1634occ2"
+    },
+    {
+     "line": 203,
+     "aspect": "vegetation",
+     "words": "late-blooming blueflowers",
+     "occ": [
+      "w4077occ2",
+      "p189occ17",
+      "w8255",
+      "w14786"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w4077occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 474,
+    "generated_tokens": 48,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ71",
+   "surface": "a small garden plot",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    203
+   ],
+   "context_lines": [
+    201,
+    203,
+    205
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 203,
+     "aspect": "structure",
+     "words": "gates",
+     "occ": [
+      "w8396occ3"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w8396occ3"
+    },
+    {
+     "line": 203,
+     "aspect": "surroundings",
+     "words": "Sundrift settlement",
+     "occ": [
+      "w11361occ6",
+      "w10750occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w11361occ6"
+    },
+    {
+     "line": 203,
+     "aspect": "spatial",
+     "words": "around the Needle Spire",
+     "occ": [
+      "w267occ3",
+      "w20occ150",
+      "w3448occ6",
+      "w11128occ7"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w267occ3"
+    },
+    {
+     "line": 203,
+     "aspect": "structure",
+     "words": "market stall",
+     "occ": [
+      "w7695",
+      "w14782"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w7695"
+    },
+    {
+     "line": 203,
+     "aspect": "vegetation",
+     "words": "late-blooming blueflowers",
+     "occ": [
+      "w4077occ2",
+      "p189occ17",
+      "w8255",
+      "w14786"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w4077occ2"
+    },
+    {
+     "line": 203,
+     "aspect": "spatial",
+     "words": "from a small garden plot",
+     "occ": [
+      "w63occ14",
+      "w27occ71",
+      "w1634occ2",
+      "w2459",
+      "w14784"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w63occ14"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 64,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ155",
+   "surface": "the porch",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    209
+   ],
+   "context_lines": [
+    207,
+    209,
+    211
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 209,
+     "aspect": "structure",
+     "words": "the porch of their hut",
+     "occ": [
+      "w20occ155",
+      "w14788",
+      "w38occ54",
+      "w48occ8",
+      "w8105occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ155"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 461,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ75",
+   "surface": "a simple stone marker",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    211
+   ],
+   "context_lines": [
+    209,
+    211,
+    213
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 211,
+     "aspect": "new place",
+     "words": "Falcon Ridge"
+    },
+    {
+     "line": 211,
+     "aspect": "new place",
+     "words": "the valley entrance"
+    },
+    {
+     "line": 211,
+     "aspect": "structure",
+     "words": "the banner"
+    },
+    {
+     "line": 211,
+     "aspect": "surroundings",
+     "words": "the porch of their hut"
+    },
+    {
+     "line": 211,
+     "aspect": "new place",
+     "words": "the hut"
+    },
+    {
+     "line": 211,
+     "aspect": "new place",
+     "words": "the scarf"
+    },
+    {
+     "line": 211,
+     "aspect": "light_atmosphere",
+     "words": "rust-colored whisper"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 213,
+     "aspect": "new place",
+     "words": "MIKA COVENANT",
+     "occ": [
+      "w13891",
+      "w14790"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w13891"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 457,
+    "generated_tokens": 88,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ163",
+   "surface": "the grave",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    217,
+    225
+   ],
+   "context_lines": [
+    215,
+    217,
+    219,
+    223,
+    225,
+    227
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 217,
+     "aspect": "appearance",
+     "words": "cool stone",
+     "occ": [
+      "w2144occ2",
+      "w340occ15"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2144occ2"
+    },
+    {
+     "line": 217,
+     "aspect": "spatial",
+     "words": "beside the grave",
+     "occ": [
+      "w2217occ3",
+      "w20occ163",
+      "w8648"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2217occ3"
+    },
+    {
+     "line": 225,
+     "aspect": "appearance",
+     "words": "weathered book",
+     "occ": [
+      "w1396",
+      "w2456occ4"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w1396"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 583,
+    "generated_tokens": 29,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ168",
+   "surface": "the home",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    217
+   ],
+   "context_lines": [
+    215,
+    217,
+    219
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 217,
+     "aspect": "appearance",
+     "words": "cool stone",
+     "occ": [
+      "w2144occ2",
+      "w340occ15"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w2144occ2"
+    },
+    {
+     "line": 217,
+     "aspect": "surroundings",
+     "words": "the valley",
+     "occ": [
+      "w20occ164",
+      "w2643occ11"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ164"
+    },
+    {
+     "line": 217,
+     "aspect": "water",
+     "words": "the stream she’d charted",
+     "occ": [
+      "w20occ165",
+      "w4816occ5",
+      "w90occ15",
+      "p10894occ2",
+      "w14793"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ165"
+    },
+    {
+     "line": 217,
+     "aspect": "vegetation",
+     "words": "the trees they’d planted together",
+     "occ": [
+      "w20occ166",
+      "w1714occ2",
+      "w139occ8",
+      "p10894occ3",
+      "w3992occ2",
+      "w1230"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ166"
+    },
+    {
+     "line": 217,
+     "aspect": "structure",
+     "words": "the home they’d built",
+     "occ": [
+      "w20occ168",
+      "w2709occ3",
+      "w139occ9",
+      "p10894occ4",
+      "w772occ2"
+     ],
+     "ref": "the_vigil_of_the_anchor/mika#w20occ168"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ3",
+   "surface": "The heat",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w340occ3",
+   "surface": "stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w5480occ8",
+   "surface": "Zephyr",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w579occ2",
+   "surface": "wind-scoured stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ27",
+   "surface": "a patch of darker stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w3709",
+   "surface": "Ancient, gnarled trees",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w27occ31",
+   "surface": "a scrap of fabric",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w11825",
+   "surface": "timber",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ98",
+   "surface": "the masonry",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ101",
+   "surface": "the central fire",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ34",
+   "surface": "The stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ39",
+   "surface": "The fire",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w10occ41",
+   "surface": "The First Tongue: A Primer for Those Who Would Speak Creation",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w13891",
+   "surface": "MIKA COVENANT",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ166",
+   "surface": "the trees",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "the_vigil_of_the_anchor/mika#w20occ173",
+   "surface": "the setting sun",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "The Scorch",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w10",
+    "the_vigil_of_the_anchor/mika#w11496"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w10occ2",
+    "the_vigil_of_the_anchor/mika#w10occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The desert",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w10occ2",
+    "the_vigil_of_the_anchor/mika#w11496"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w10",
+    "the_vigil_of_the_anchor/mika#w10"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the crash site",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w20occ13"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w20occ14"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Ironspire",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w1114",
+    "the_vigil_of_the_anchor/mika#w2635",
+    "the_vigil_of_the_anchor/mika#w2635",
+    "the_vigil_of_the_anchor/mika#w2635",
+    "the_vigil_of_the_anchor/mika#w2635",
+    "the_vigil_of_the_anchor/mika#w2635",
+    "the_vigil_of_the_anchor/mika#w2635",
+    "the_vigil_of_the_anchor/mika#w2635",
+    "the_vigil_of_the_anchor/mika#w10occ46",
+    "the_vigil_of_the_anchor/mika#w20occ49",
+    "the_vigil_of_the_anchor/mika#w14716",
+    "the_vigil_of_the_anchor/mika#w27occ41",
+    "the_vigil_of_the_anchor/mika#w20occ125"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w2635",
+    "the_vigil_of_the_anchor/mika#w2635",
+    "the_vigil_of_the_anchor/mika#w2635occ3",
+    "the_vigil_of_the_anchor/mika#w2635occ4",
+    "the_vigil_of_the_anchor/mika#w2635occ5",
+    "the_vigil_of_the_anchor/mika#w2635occ6",
+    "the_vigil_of_the_anchor/mika#w2635occ7",
+    "the_vigil_of_the_anchor/mika#w2635occ9",
+    "the_vigil_of_the_anchor/mika#w2635occ9",
+    "the_vigil_of_the_anchor/mika#w2635occ4",
+    "the_vigil_of_the_anchor/mika#w2635occ7",
+    "the_vigil_of_the_anchor/mika#w2635occ6",
+    "the_vigil_of_the_anchor/mika#w2635occ7"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the deep desert",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w20occ37"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w20occ37"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Luminaire's Echo",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w20occ42"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w11797"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "ancient Void Spire",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w20occ42"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w821occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Star Needle Spire",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w2635occ4",
+    "the_vigil_of_the_anchor/mika#w20occ49",
+    "the_vigil_of_the_anchor/mika#w27occ41"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w6579occ2",
+    "the_vigil_of_the_anchor/mika#w6579occ2",
+    "the_vigil_of_the_anchor/mika#w6579occ3"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the rock",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w27occ25"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w20occ51"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Nexus",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w10occ13"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w10occ13"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "this very plateau",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w530occ5"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w530occ5"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Falcon Ridge",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w14716",
+    "the_vigil_of_the_anchor/mika#w10occ36",
+    "the_vigil_of_the_anchor/mika#w20occ125"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w14716",
+    "the_vigil_of_the_anchor/mika#w14716occ3",
+    "the_vigil_of_the_anchor/mika#w14716occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Sundrift Spire-town",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w14716"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w20occ125"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Oreck",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w27occ41"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w8879occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The Star Needle Spire",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w20occ96"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w10occ22"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The archive",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w10occ36"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w10occ35"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Sundrift family",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w10occ36",
+    "the_vigil_of_the_anchor/mika#w20occ116"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w20occ116",
+    "the_vigil_of_the_anchor/mika#w20occ116"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "a new settlement",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w10occ36"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w27occ58"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a community of engineers and mystics",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w10occ36"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w27occ59"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the new library",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w20occ140"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w20occ140"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "MIKA COVENANT",
+   "seen_in": [
+    "the_vigil_of_the_anchor/mika#w27occ75"
+   ],
+   "refs": [
+    "the_vigil_of_the_anchor/mika#w13891"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 82,
+  "skipped": 16,
+  "described": 76,
+  "no description": 5,
+  "unresolved": 1,
+  "incomplete": 0,
+  "facts": 388,
+  "unverified": 16,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 8,
+  "model_seconds": 121.5
+ },
+ "seconds_total": 122.1,
+ "chapter_number": "047",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "26db36530be3"
+ },
+ "source": {
+  "path": "book_08_the_vigil_of_the_anchor/047_mika.md",
+  "sha256": "81956d549bd7bda8518a93b407f3b698fd7f37197f6446617063cf07c8e3c09f"
+ },
+ "discovery": {
+  "file": "047 locations.json",
+  "sha256": "26db36530be30e3ed9b6206976817b7dbf523cb47f79a9dea769f327f6e02f94",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

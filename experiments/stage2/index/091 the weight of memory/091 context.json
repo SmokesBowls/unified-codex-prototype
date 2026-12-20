@@ -1,0 +1,9059 @@
+{
+ "chapter": "ancestral_debt/the_weight_of_memory",
+ "chapter_number": "091",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "prompt_sha": "13ed74331cdc",
+  "caps": [
+   9000,
+   30,
+   40
+  ],
+  "discovery_sha": "264848209f65",
+  "descriptions_sha": "1fb7ec515325"
+ },
+ "source": {
+  "path": "book_17_ancestral_debt/091_the_weight_of_memory.md",
+  "sha256": "d5b5dcafc2f940c75221c31b022261df7222fce6950ee49ea77638498ab3e11e"
+ },
+ "subjects": [
+  {
+   "key": "zar'vokh",
+   "variants": [
+    {
+     "surface": "Zar'Vokh",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w15257"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [],
+   "paragraphs": [],
+   "pass2": [
+    {
+     "surface": "Zar'Vokh",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": false,
+   "failure": "retrieval found no occurrence of the key in its own chapter"
+  },
+  {
+   "key": "her chamber of still stars",
+   "variants": [
+    {
+     "surface": "her chamber of still stars",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w109"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w109",
+     "occs": [
+      "w109",
+      "w2662",
+      "w38occ2",
+      "w428",
+      "w1133"
+     ],
+     "line": 8,
+     "text": "her chamber of still stars",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "her chamber of still stars",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    10
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "her chamber of still stars",
+     "ref": "ancestral_debt/the_weight_of_memory#w109",
+     "place": "her chamber of still stars",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "light of forgotten suns",
+     "ref": "ancestral_debt/the_weight_of_memory#w1136",
+     "place": "her chamber of still stars",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "floor",
+     "ref": "ancestral_debt/the_weight_of_memory#w3710",
+     "place": "her chamber of still stars",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "thread",
+     "ref": "ancestral_debt/the_weight_of_memory#w10727",
+     "place": "her chamber of still stars",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "glass orbs",
+     "ref": "ancestral_debt/the_weight_of_memory#w1227",
+     "place": "her chamber of still stars",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "flickered",
+     "ref": "ancestral_debt/the_weight_of_memory#w2048",
+     "place": "her chamber of still stars",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "memories of a hundred failed bloodlines",
+     "ref": "ancestral_debt/the_weight_of_memory#w542",
+     "place": "her chamber of still stars",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "hummed softly",
+     "ref": "ancestral_debt/the_weight_of_memory#w2680",
+     "place": "her chamber of still stars",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "vibration",
+     "ref": "ancestral_debt/the_weight_of_memory#w1473",
+     "place": "her chamber of still stars",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "obsidian petals",
+     "ref": "ancestral_debt/the_weight_of_memory#w4603",
+     "place": "her chamber of still stars",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "Memory Bloom",
+     "ref": "ancestral_debt/the_weight_of_memory#w5210",
+     "place": "her chamber of still stars",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "where the light of forgotten suns had been woven into the floor like thread",
+     "occ": [
+      "w29",
+      "w20occ2",
+      "w1136",
+      "w38occ3",
+      "w2318",
+      "w3136",
+      "w98",
+      "w244",
+      "w1812",
+      "w65",
+      "w20occ3",
+      "w3710",
+      "w32",
+      "w10727"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w29",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "Around her, suspended in glass orbs, flickered the memories of a hundred failed bloodlines",
+     "occ": [
+      "w1207",
+      "w109occ2",
+      "p26occ2",
+      "w2491",
+      "w19occ2",
+      "w1227",
+      "w13989",
+      "p26occ3",
+      "w2048",
+      "w20occ4",
+      "w542",
+      "w38occ4",
+      "w27",
+      "w297",
+      "w1642",
+      "w17201"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w1207",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "a chamber of still stars",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.6,
+    "truncated": false,
+    "prompt_tokens": 795,
+    "generated_tokens": 115,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n8 | appearance | a chamber of still stars\n8 | surroundings | where the light of forgotten suns had been woven into the floor like thread\n8 | surroundings | Around her, suspended in glass orbs, flickered the memories of a hundred failed bloodlines"
+  },
+  {
+   "key": "chamber",
+   "variants": [
+    {
+     "surface": "chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w2662occ9"
+    },
+    {
+     "surface": "the chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ6"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662",
+     "occs": [
+      "w2662"
+     ],
+     "line": 8,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ2",
+     "occs": [
+      "w2662occ2"
+     ],
+     "line": 10,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ3",
+     "occs": [
+      "w2662occ3"
+     ],
+     "line": 22,
+     "text": "chamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ4",
+     "occs": [
+      "w2662occ4"
+     ],
+     "line": 41,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ5",
+     "occs": [
+      "w2662occ5"
+     ],
+     "line": 47,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ6",
+     "occs": [
+      "w2662occ6"
+     ],
+     "line": 50,
+     "text": "chamber",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ7",
+     "occs": [
+      "w2662occ7"
+     ],
+     "line": 91,
+     "text": "chamber",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ8",
+     "occs": [
+      "w2662occ8"
+     ],
+     "line": 101,
+     "text": "chamber",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ9",
+     "occs": [
+      "w2662occ9"
+     ],
+     "line": 107,
+     "text": "chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ10",
+     "occs": [
+      "w2662occ10"
+     ],
+     "line": 139,
+     "text": "chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ11",
+     "occs": [
+      "w2662occ11"
+     ],
+     "line": 145,
+     "text": "chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ12",
+     "occs": [
+      "w2662occ12"
+     ],
+     "line": 153,
+     "text": "chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ13",
+     "occs": [
+      "w2662occ13"
+     ],
+     "line": 163,
+     "text": "chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ14",
+     "occs": [
+      "w2662occ14"
+     ],
+     "line": 165,
+     "text": "chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ15",
+     "occs": [
+      "w2662occ15"
+     ],
+     "line": 167,
+     "text": "chamber",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ16",
+     "occs": [
+      "w2662occ16"
+     ],
+     "line": 175,
+     "text": "chamber",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     40,
+     109
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     145,
+     145
+    ],
+    [
+     153,
+     153
+    ],
+    [
+     163,
+     163
+    ],
+    [
+     165,
+     165
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     175,
+     175
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "chamber",
+     "status": "described",
+     "facts": 10
+    },
+    {
+     "surface": "the chamber",
+     "status": "described",
+     "facts": 7
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    10,
+    22,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    82,
+    93
+   ],
+   "unread_lines": [
+    81,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    139,
+    145,
+    153,
+    163,
+    165,
+    167,
+    175
+   ],
+   "unlisted_occurrences": 10,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 107,
+     "words": "chamber's entrance",
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ9",
+     "place": "chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 139,
+     "words": "filling the entire chamber with pulsing light",
+     "ref": "ancestral_debt/the_weight_of_memory#w1008",
+     "place": "chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 145,
+     "words": "crystal spire above them",
+     "ref": "ancestral_debt/the_weight_of_memory#w1113occ3",
+     "place": "chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 163,
+     "words": "chamber floor",
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ13",
+     "place": "chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 165,
+     "words": "chamber entrance",
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ14",
+     "place": "chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "crystal spire",
+     "ref": "ancestral_debt/the_weight_of_memory#w1113occ4",
+     "place": "chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "Resonance Pool",
+     "ref": "ancestral_debt/the_weight_of_memory#w6556occ5",
+     "place": "chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "chamber",
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ15",
+     "place": "chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 167,
+     "words": "vertical ribbon of energy",
+     "ref": "ancestral_debt/the_weight_of_memory#w2486",
+     "place": "chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "portal",
+     "ref": "ancestral_debt/the_weight_of_memory#w2280",
+     "place": "chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "chamber of still stars",
+     "ref": "ancestral_debt/the_weight_of_memory#w2662",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "light of forgotten suns",
+     "ref": "ancestral_debt/the_weight_of_memory#w1136",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "glass orbs",
+     "ref": "ancestral_debt/the_weight_of_memory#w1227",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "obsidian petals",
+     "ref": "ancestral_debt/the_weight_of_memory#w4603",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "at her side",
+     "ref": "ancestral_debt/the_weight_of_memory#w220",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 22,
+     "words": "shadows",
+     "ref": "ancestral_debt/the_weight_of_memory#w2068",
+     "place": "the chamber",
+     "verdict": "yes"
+    },
+    {
+     "line": 22,
+     "words": "coils of crimson light",
+     "ref": "ancestral_debt/the_weight_of_memory#w9163",
+     "place": "the chamber",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "chamber of still stars",
+     "occ": [
+      "w2662",
+      "w38occ2",
+      "w428",
+      "w1133"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w2662",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "light of forgotten suns",
+     "occ": [
+      "w1136",
+      "w38occ3",
+      "w2318",
+      "w3136"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w1136",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "glass orbs",
+     "occ": [
+      "w1227",
+      "w13989"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w1227",
+     "in_pass2": true
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "obsidian petals",
+     "occ": [
+      "w4603",
+      "w16734"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w4603",
+     "in_pass2": true
+    },
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "at her side",
+     "occ": [
+      "w220",
+      "w109occ3",
+      "w2961"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w220",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "shadows",
+     "occ": [
+      "w2068"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w2068",
+     "in_pass2": true
+    },
+    {
+     "line": 22,
+     "kind": "surroundings",
+     "words": "coils of crimson light",
+     "occ": [
+      "w9163",
+      "w38occ6",
+      "w7797",
+      "w1136occ2"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w9163",
+     "in_pass2": true
+    },
+    {
+     "line": 41,
+     "kind": "spatial",
+     "words": "chamber's center",
+     "occ": [
+      "w2662occ4",
+      "p117occ5",
+      "w2070"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ4",
+     "in_pass2": false
+    },
+    {
+     "line": 47,
+     "kind": "surroundings",
+     "words": "chamber",
+     "occ": [
+      "w2662occ5"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ5",
+     "in_pass2": false
+    },
+    {
+     "line": 50,
+     "kind": "surroundings",
+     "words": "chamber",
+     "occ": [
+      "w2662occ6"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ6",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 6.2,
+    "truncated": false,
+    "prompt_tokens": 3045,
+    "generated_tokens": 207,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | yes\nf5 | no\nf6 | no\nf7 | no\nf8 | yes\nf9 | no\nf10 | no\nf11 | yes\nf12 | yes\nf13 | yes\nf14 | yes\nf15 | yes\nf16 | yes\nf17 | yes\n8 | appearance | chamber of still stars\n8 | surroundings | light of forgotten suns\n8 | surroundings | glass orbs\n10 | surroundings | obsidian petals\n10 | surroundings | at her side\n22 | surroundings | shadows\n22 | surroundings | coils of crimson light\n41 | spatial | chamber's center\n47 | surroundings | chamber\n50 | surroundings | chamber"
+  },
+  {
+   "key": "floor",
+   "variants": [
+    {
+     "surface": "the floor",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ3"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w3710",
+     "occs": [
+      "w3710"
+     ],
+     "line": 8,
+     "text": "floor",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w3710occ2",
+     "occs": [
+      "w3710occ2"
+     ],
+     "line": 102,
+     "text": "floor",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w3710occ3",
+     "occs": [
+      "w3710occ3"
+     ],
+     "line": 163,
+     "text": "floor",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     40,
+     109
+    ],
+    [
+     163,
+     163
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "glass orbs",
+   "variants": [
+    {
+     "surface": "glass orbs",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w1227"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1227",
+     "occs": [
+      "w1227",
+      "w13989"
+     ],
+     "line": 8,
+     "text": "glass orbs",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1227occ2",
+     "occs": [
+      "w1227occ2",
+      "w13989occ2"
+     ],
+     "line": 30,
+     "text": "glass orbs",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     8,
+     8
+    ],
+    [
+     30,
+     30
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "glass orbs",
+     "status": "described",
+     "facts": 9
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    8,
+    10,
+    30
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 8,
+     "words": "chamber of still stars",
+     "ref": "ancestral_debt/the_weight_of_memory#w2662",
+     "place": "glass orbs",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "light of forgotten suns",
+     "ref": "ancestral_debt/the_weight_of_memory#w1136",
+     "place": "glass orbs",
+     "verdict": "no"
+    },
+    {
+     "line": 8,
+     "words": "glass orbs",
+     "ref": "ancestral_debt/the_weight_of_memory#w1227",
+     "place": "glass orbs",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "flickered the memories",
+     "ref": "ancestral_debt/the_weight_of_memory#w2048",
+     "place": "glass orbs",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "each one labeled",
+     "ref": "ancestral_debt/the_weight_of_memory#w198",
+     "place": "glass orbs",
+     "verdict": "yes"
+    },
+    {
+     "line": 8,
+     "words": "each one wept for",
+     "ref": "ancestral_debt/the_weight_of_memory#w198occ2",
+     "place": "glass orbs",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "chamber",
+     "ref": "ancestral_debt/the_weight_of_memory#w2662occ2",
+     "place": "glass orbs",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "vibration",
+     "ref": "ancestral_debt/the_weight_of_memory#w1473",
+     "place": "glass orbs",
+     "verdict": "no"
+    },
+    {
+     "line": 10,
+     "words": "Memory Bloom",
+     "ref": "ancestral_debt/the_weight_of_memory#w5210",
+     "place": "glass orbs",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "chamber of still stars",
+     "occ": [
+      "w2662",
+      "w38occ2",
+      "w428",
+      "w1133"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w2662",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "surroundings",
+     "words": "light of forgotten suns",
+     "occ": [
+      "w1136",
+      "w38occ3",
+      "w2318",
+      "w3136"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w1136",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "appearance",
+     "words": "suspended in glass orbs",
+     "occ": [
+      "w2491",
+      "w19occ2",
+      "w1227",
+      "w13989"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w2491",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "function",
+     "words": "flickered the memories",
+     "occ": [
+      "w2048",
+      "w20occ4",
+      "w542"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w2048",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "rule",
+     "words": "each one labeled",
+     "occ": [
+      "w198",
+      "w556",
+      "w11871"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w198",
+     "in_pass2": true
+    },
+    {
+     "line": 8,
+     "kind": "rule",
+     "words": "each one wept for",
+     "occ": [
+      "w198occ2",
+      "w556occ2",
+      "w7370",
+      "w324"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w198occ2",
+     "in_pass2": true
+    },
+    {
+     "line": 30,
+     "kind": "appearance",
+     "words": "from the glass orbs",
+     "occ": [
+      "w63occ2",
+      "w20occ15",
+      "w1227occ2",
+      "w13989occ2"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w63occ2",
+     "in_pass2": false
+    },
+    {
+     "line": 30,
+     "kind": "function",
+     "words": "came whispers",
+     "occ": [
+      "w849occ2",
+      "w4233"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w849occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 831,
+    "generated_tokens": 128,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | yes\nf5 | yes\nf6 | yes\nf7 | no\nf8 | no\nf9 | no\n8 | surroundings | chamber of still stars\n8 | surroundings | light of forgotten suns\n8 | appearance | suspended in glass orbs\n8 | function | flickered the memories\n8 | rule | each one labeled\n8 | rule | each one wept for\n30 | appearance | from the glass orbs\n30 | function | came whispers"
+  },
+  {
+   "key": "memory bloom",
+   "variants": [
+    {
+     "surface": "the Memory Bloom",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ8"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5210",
+     "occs": [
+      "w5210",
+      "w19313"
+     ],
+     "line": 10,
+     "text": "Memory Bloom",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     10,
+     10
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Memory Bloom",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    10,
+    12
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 10,
+     "words": "obsidian petals",
+     "ref": "ancestral_debt/the_weight_of_memory#w4603",
+     "place": "the Memory Bloom",
+     "verdict": "yes"
+    },
+    {
+     "line": 10,
+     "words": "hummed softly",
+     "ref": "ancestral_debt/the_weight_of_memory#w2680",
+     "place": "the Memory Bloom",
+     "verdict": "no"
+    },
+    {
+     "line": 12,
+     "words": "before her",
+     "ref": "ancestral_debt/the_weight_of_memory#w326",
+     "place": "the Memory Bloom",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 10,
+     "kind": "surroundings",
+     "words": "the chamber",
+     "occ": [
+      "w20occ6",
+      "w2662occ2"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w20occ6",
+     "in_pass2": false
+    },
+    {
+     "line": 10,
+     "kind": "appearance",
+     "words": "obsidian petals",
+     "occ": [
+      "w4603",
+      "w16734"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w4603",
+     "in_pass2": true
+    },
+    {
+     "line": 10,
+     "kind": "function",
+     "words": "stirring",
+     "occ": [
+      "w6632"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w6632",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 687,
+    "generated_tokens": 44,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\nf3 | no\n10 | surroundings | the chamber\n10 | appearance | obsidian petals\n10 | function | stirring"
+  },
+  {
+   "key": "umbrageous",
+   "variants": [
+    {
+     "surface": "Umbrageous",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w15267"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15267",
+     "occs": [
+      "w15267"
+     ],
+     "line": 12,
+     "text": "Umbrageous",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15267occ2",
+     "occs": [
+      "w15267occ2"
+     ],
+     "line": 90,
+     "text": "Umbrageous",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15267occ3",
+     "occs": [
+      "w15267occ3"
+     ],
+     "line": 143,
+     "text": "Umbrageous",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15267occ4",
+     "occs": [
+      "w15267occ4"
+     ],
+     "line": 179,
+     "text": "Umbrageous",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     12,
+     12
+    ],
+    [
+     40,
+     109
+    ],
+    [
+     143,
+     143
+    ],
+    [
+     179,
+     179
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Umbrageous",
+     "status": "described",
+     "facts": 3
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    12,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    95
+   ],
+   "unread_lines": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    143,
+    179
+   ],
+   "unlisted_occurrences": 3,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 90,
+     "words": "ambient light fading",
+     "ref": "ancestral_debt/the_weight_of_memory#w7216",
+     "place": "Umbrageous",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "sentinel's armor provided illumination",
+     "ref": "ancestral_debt/the_weight_of_memory#w12197occ5",
+     "place": "Umbrageous",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "deep places beneath Umbrageous",
+     "ref": "ancestral_debt/the_weight_of_memory#w494occ4",
+     "place": "Umbrageous",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 12,
+     "kind": "place",
+     "words": "Umbrageous",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 2711,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\n12 | place | Umbrageous"
+  },
+  {
+   "key": "spire-9",
+   "variants": [
+    {
+     "surface": "Spire-9",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w11128"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w11128",
+     "occs": [
+      "w11128",
+      "p176",
+      "w3646"
+     ],
+     "line": 16,
+     "text": "Spire-9",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Spire-9",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "Spire-9",
+     "ref": "ancestral_debt/the_weight_of_memory#w11128",
+     "place": "Spire-9",
+     "verdict": "yes"
+    },
+    {
+     "line": 16,
+     "words": "online",
+     "ref": "ancestral_debt/the_weight_of_memory#w13999",
+     "place": "Spire-9",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 16,
+     "kind": "function",
+     "words": "Spire-9 is online",
+     "occ": [
+      "w11128",
+      "p176",
+      "w3646",
+      "w237",
+      "w13999"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w11128",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 637,
+    "generated_tokens": 27,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | no\n16 | function | Spire-9 is online"
+  },
+  {
+   "key": "containment",
+   "variants": [
+    {
+     "surface": "containment",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w3056"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w3056",
+     "occs": [
+      "w3056"
+     ],
+     "line": 16,
+     "text": "containment",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w3056occ2",
+     "occs": [
+      "w3056occ2"
+     ],
+     "line": 65,
+     "text": "containment",
+     "pass1": "text match",
+     "usage": "adjective"
+    }
+   ],
+   "paragraphs": [
+    [
+     16,
+     16
+    ],
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "containment",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    16,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    93
+   ],
+   "unread_lines": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 16,
+     "words": "containment",
+     "ref": "ancestral_debt/the_weight_of_memory#w3056",
+     "place": "containment",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 2711,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | containment\no2 | adjective | permanent containment\nf1 | yes"
+  },
+  {
+   "key": "her throne",
+   "variants": [
+    {
+     "surface": "her throne",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w109occ5"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w109occ5",
+     "occs": [
+      "w109occ5",
+      "w5637"
+     ],
+     "line": 18,
+     "text": "her throne",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     18,
+     18
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "her throne",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    18
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 18,
+     "words": "a spiral, incomplete",
+     "ref": "ancestral_debt/the_weight_of_memory#w27occ5",
+     "place": "her throne",
+     "verdict": "yes"
+    },
+    {
+     "line": 18,
+     "words": "burned into her throne",
+     "ref": "ancestral_debt/the_weight_of_memory#w4571",
+     "place": "her throne",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 18,
+     "kind": "appearance",
+     "words": "a spiral, incomplete",
+     "occ": [
+      "w27occ5",
+      "w1906",
+      "p26occ11",
+      "w3836"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w27occ5",
+     "in_pass2": true
+    },
+    {
+     "line": 18,
+     "kind": "surroundings",
+     "words": "burned into her throne",
+     "occ": [
+      "w4571",
+      "w65occ2",
+      "w109occ5",
+      "w5637"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w4571",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 622,
+    "generated_tokens": 35,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\nf2 | yes\n18 | appearance | a spiral, incomplete\n18 | surroundings | burned into her throne"
+  },
+  {
+   "key": "shadows",
+   "variants": [
+    {
+     "surface": "the shadows",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ13"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2068",
+     "occs": [
+      "w2068"
+     ],
+     "line": 22,
+     "text": "shadows",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     22,
+     22
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the shadows",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    22
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 22,
+     "words": "Something old stirred in the shadows—coils of crimson light, restrained but writhing.",
+     "ref": "ancestral_debt/the_weight_of_memory#w392",
+     "place": "the shadows",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [
+    {
+     "line": 22,
+     "kind": "appearance",
+     "words": "coils of crimson light",
+     "occ": [
+      "w9163",
+      "w38occ6",
+      "w7797",
+      "w1136occ2"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w9163",
+     "in_pass2": true
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 646,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | yes\n22 | appearance | coils of crimson light"
+  },
+  {
+   "key": "fifth collapse",
+   "variants": [
+    {
+     "surface": "the Fifth Collapse",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ14"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w4405",
+     "occs": [
+      "w4405",
+      "w11866"
+     ],
+     "line": 28,
+     "text": "Fifth Collapse",
+     "pass1": "model",
+     "usage": "figurative"
+    }
+   ],
+   "paragraphs": [
+    [
+     28,
+     28
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Fifth Collapse",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    28
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 28,
+     "kind": "former_state",
+     "words": "before the Fifth Collapse",
+     "occ": [
+      "w326occ2",
+      "w20occ14",
+      "w4405",
+      "w11866"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w326occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 611,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | figurative\nf1 | unclear\n28 | former_state | before the Fifth Collapse"
+  },
+  {
+   "key": "resonance chambers",
+   "variants": [
+    {
+     "surface": "The Resonance Chambers",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w10occ10"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w6556",
+     "occs": [
+      "w6556",
+      "w2810"
+     ],
+     "line": 40,
+     "text": "Resonance Chambers",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Resonance Chambers",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 40,
+     "words": "luxurious apartments",
+     "ref": "ancestral_debt/the_weight_of_memory#w19315",
+     "place": "The Resonance Chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "furnishings that seemed to grow organically from the walls and floors",
+     "ref": "ancestral_debt/the_weight_of_memory#w19317",
+     "place": "The Resonance Chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "The Resonance Chambers of the City of Echoes",
+     "ref": "ancestral_debt/the_weight_of_memory#w10occ10",
+     "place": "The Resonance Chambers",
+     "verdict": "yes"
+    },
+    {
+     "line": 40,
+     "words": "the subtle harmonic barrier at the entrance",
+     "ref": "ancestral_debt/the_weight_of_memory#w20occ20",
+     "place": "The Resonance Chambers",
+     "verdict": "no"
+    },
+    {
+     "line": 41,
+     "words": "obsidian shard",
+     "ref": "ancestral_debt/the_weight_of_memory#w4603occ2",
+     "place": "The Resonance Chambers",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.7,
+    "truncated": false,
+    "prompt_tokens": 2716,
+    "generated_tokens": 42,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | The Resonance Chambers of the City of Echoes\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no"
+  },
+  {
+   "key": "city of echoes",
+   "variants": [
+    {
+     "surface": "the City of Echoes",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ16"
+    },
+    {
+     "surface": "City of Echoes",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w15999occ3"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15999",
+     "occs": [
+      "w15999",
+      "w38occ11",
+      "w12458"
+     ],
+     "line": 40,
+     "text": "City of Echoes",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15999occ2",
+     "occs": [
+      "w15999occ2",
+      "w38occ30",
+      "w12458occ2"
+     ],
+     "line": 81,
+     "text": "City of Echoes",
+     "pass1": "model",
+     "usage": null
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15999occ3",
+     "occs": [
+      "w15999occ3",
+      "w38occ31",
+      "w12458occ3"
+     ],
+     "line": 87,
+     "text": "City of Echoes",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the City of Echoes",
+     "status": "described",
+     "facts": 6
+    },
+    {
+     "surface": "City of Echoes",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 40,
+     "words": "luxurious apartments",
+     "ref": "ancestral_debt/the_weight_of_memory#w19315",
+     "place": "the City of Echoes",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "furnishings that seemed to grow organically from the walls and floors",
+     "ref": "ancestral_debt/the_weight_of_memory#w19317",
+     "place": "the City of Echoes",
+     "verdict": "no"
+    },
+    {
+     "line": 40,
+     "words": "harmonic barrier at the entrance",
+     "ref": "ancestral_debt/the_weight_of_memory#w112occ2",
+     "place": "the City of Echoes",
+     "verdict": "no"
+    },
+    {
+     "line": 41,
+     "words": "obsidian shard",
+     "ref": "ancestral_debt/the_weight_of_memory#w4603occ2",
+     "place": "the City of Echoes",
+     "verdict": "no"
+    },
+    {
+     "line": 41,
+     "words": "near the chamber's center",
+     "ref": "ancestral_debt/the_weight_of_memory#w1226",
+     "place": "the City of Echoes",
+     "verdict": "no"
+    },
+    {
+     "line": 81,
+     "words": "deep passages beneath the City of Echoes",
+     "ref": "ancestral_debt/the_weight_of_memory#w494",
+     "place": "the City of Echoes",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "passages that descended deep beneath the City of Echoes",
+     "ref": "ancestral_debt/the_weight_of_memory#w2737occ3",
+     "place": "City of Echoes",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "architecture",
+     "ref": "ancestral_debt/the_weight_of_memory#w1186",
+     "place": "City of Echoes",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "mountain's stone",
+     "ref": "ancestral_debt/the_weight_of_memory#w717",
+     "place": "City of Echoes",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "civilizations long forgotten",
+     "ref": "ancestral_debt/the_weight_of_memory#w2989",
+     "place": "City of Echoes",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "The Resonance Chambers of the City of Echoes",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "the spaces",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "the entrance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 41,
+     "kind": "place",
+     "words": "the chamber's center",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 41,
+     "kind": "place",
+     "words": "the chamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 42,
+     "kind": "place",
+     "words": "the entrance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 43,
+     "kind": "place",
+     "words": "the Void Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 43,
+     "kind": "place",
+     "words": "here",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 44,
+     "kind": "place",
+     "words": "They",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 45,
+     "kind": "place",
+     "words": "the harmonic barrier",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 46,
+     "kind": "place",
+     "words": "the chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 47,
+     "kind": "place",
+     "words": "the chamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 48,
+     "kind": "place",
+     "words": "here",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 49,
+     "kind": "place",
+     "words": "The harmonic scanning",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 50,
+     "kind": "place",
+     "words": "the entire chamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 51,
+     "kind": "place",
+     "words": "the marker",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 52,
+     "kind": "place",
+     "words": "The Underchamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 53,
+     "kind": "place",
+     "words": "generations ago",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 54,
+     "kind": "place",
+     "words": "The resonance signature",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 55,
+     "kind": "place",
+     "words": "the marker",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 56,
+     "kind": "place",
+     "words": "The Culling",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 57,
+     "kind": "place",
+     "words": "the Void Spire connection",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 57,
+     "kind": "place",
+     "words": "the Void Network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 57,
+     "kind": "place",
+     "words": "the Culling",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 58,
+     "kind": "place",
+     "words": "He",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 59,
+     "kind": "place",
+     "words": "The temporal fracture",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 59,
+     "kind": "place",
+     "words": "the network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 59,
+     "kind": "place",
+     "words": "Worlds",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 60,
+     "kind": "place",
+     "words": "the marker",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 60,
+     "kind": "place",
+     "words": "the gateway",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 61,
+     "kind": "place",
+     "words": "I",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 62,
+     "kind": "place",
+     "words": "The Underchamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 63,
+     "kind": "place",
+     "words": "a previous lifetime",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 64,
+     "kind": "place",
+     "words": "The Council",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 64,
+     "kind": "place",
+     "words": "another Void Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 65,
+     "kind": "place",
+     "words": "The Council",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 66,
+     "kind": "place",
+     "words": "Viên",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 67,
+     "kind": "place",
+     "words": "The Mars node",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 67,
+     "kind": "place",
+     "words": "the network",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 67,
+     "kind": "place",
+     "words": "control points",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 68,
+     "kind": "place",
+     "words": "him",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 69,
+     "kind": "place",
+     "words": "Mars",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 69,
+     "kind": "place",
+     "words": "the network",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 70,
+     "kind": "place",
+     "words": "sins",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 71,
+     "kind": "place",
+     "words": "He",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "Lentharis",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "the Void Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "the network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "this node",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 73,
+     "kind": "place",
+     "words": "Viên",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 74,
+     "kind": "place",
+     "words": "The High Council",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 74,
+     "kind": "place",
+     "words": "The Underchamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 75,
+     "kind": "place",
+     "words": "their presence",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 76,
+     "kind": "place",
+     "words": "They",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 77,
+     "kind": "place",
+     "words": "the Culling",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 77,
+     "kind": "place",
+     "words": "I",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 78,
+     "kind": "place",
+     "words": "A different life",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 79,
+     "kind": "place",
+     "words": "The same consciousness",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 79,
+     "kind": "place",
+     "words": "scattered across time",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 80,
+     "kind": "place",
+     "words": "the City of Echoes",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 81,
+     "kind": "place",
+     "words": "the deep passages beneath the City of Echoes",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 81,
+     "kind": "place",
+     "words": "the Resonance Pool",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 82,
+     "kind": "place",
+     "words": "Lentharis",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "The Solantri internal passages",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "the deep catacombs",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 84,
+     "kind": "place",
+     "words": "their path forward",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 14.3,
+    "truncated": false,
+    "prompt_tokens": 2828,
+    "generated_tokens": 634,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\n40 | place | The Resonance Chambers of the City of Echoes\n40 | place | the spaces\n40 | place | the entrance\n41 | place | the chamber's center\n41 | place | the chamber\n42 | place | the entrance\n43 | place | the Void Spire\n43 | place | here\n44 | place | They\n45 | place | the harmonic barrier\n46 | place | the chamber\n47 | place | the chamber\n48 | place | here\n49 | place | The harmonic scanning\n50 | place | the entire chamber\n51 | place | the marker\n52 | place | The Underchamber\n53 | place | generations ago\n54 | place | The resonance signature\n55 | place | the marker\n56 | place | The Culling\n57 | place | the Void Spire connection\n57 | place | the Void Network\n57 | place | the Culling\n58 | place | He\n59 | place | The temporal fracture\n59 | place | the network\n59 | place | Worlds\n60 | place | the marker\n60 | place | the gateway\n61 | place | I\n62 | place | The Underchamber\n63 | place | a previous lifetime\n64 | place | The Council\n64 | place | another Void Spire\n65 | place | The Council\n66 | place | Viên\n67 | place | The Mars node\n67 | place | the network\n67 | place | control points\n68 | place | him\n69 | place | Mars\n69 | place | the network\n70 | place | sins\n71 | place | He\n72 | place | Lentharis\n72 | place | the Void Spire\n72 | place | the network\n72 | place | this node\n73 | place | Viên\n74 | place | The High Council\n74 | place | The Underchamber\n75 | place | their presence\n76 | place | They\n77 | place | the Culling\n77 | place | I\n78 | place | A different life\n79 | place | The same consciousness\n79 | place | scattered across time\n80 | place | the City of Echoes\n81 | place | the deep passages beneath the City of Echoes\n81 | place | the Resonance Pool\n82 | place | Lentharis\n83 | place | The Solantri internal passages\n83 | place | the deep catacombs\n84 | place | their path forward"
+  },
+  {
+   "key": "walls",
+   "variants": [
+    {
+     "surface": "the walls",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ19"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1114",
+     "occs": [
+      "w1114"
+     ],
+     "line": 40,
+     "text": "walls",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "void spire",
+   "variants": [
+    {
+     "surface": "the Void Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ33"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570",
+     "occs": [
+      "w5570",
+      "w11128occ2"
+     ],
+     "line": 43,
+     "text": "Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ2",
+     "occs": [
+      "w5570occ2",
+      "w11128occ3"
+     ],
+     "line": 57,
+     "text": "Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ4",
+     "occs": [
+      "w5570occ4",
+      "w11128occ4"
+     ],
+     "line": 64,
+     "text": "Void Spire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ5",
+     "occs": [
+      "w5570occ5",
+      "w11128occ5"
+     ],
+     "line": 72,
+     "text": "Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ8",
+     "occs": [
+      "w5570occ8",
+      "w11128occ6"
+     ],
+     "line": 121,
+     "text": "Void Spire",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ10",
+     "occs": [
+      "w5570occ10",
+      "w11128occ7"
+     ],
+     "line": 129,
+     "text": "Void Spire",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ11",
+     "occs": [
+      "w5570occ11",
+      "w11128occ8"
+     ],
+     "line": 139,
+     "text": "Void Spire",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ12",
+     "occs": [
+      "w5570occ12",
+      "w11128occ9"
+     ],
+     "line": 143,
+     "text": "Void Spire",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ13",
+     "occs": [
+      "w5570occ13",
+      "w11128occ10"
+     ],
+     "line": 145,
+     "text": "Void Spire",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ14",
+     "occs": [
+      "w5570occ14",
+      "w11128occ11"
+     ],
+     "line": 151,
+     "text": "Void Spire",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ15",
+     "occs": [
+      "w5570occ15",
+      "w11128occ12"
+     ],
+     "line": 161,
+     "text": "Void Spire",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ16",
+     "occs": [
+      "w5570occ16",
+      "w11128occ13"
+     ],
+     "line": 167,
+     "text": "Void Spire",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ18",
+     "occs": [
+      "w5570occ18",
+      "w11128occ14"
+     ],
+     "line": 179,
+     "text": "Void Spire",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     121,
+     121
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     143,
+     143
+    ],
+    [
+     145,
+     145
+    ],
+    [
+     151,
+     151
+    ],
+    [
+     161,
+     161
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     179,
+     179
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Void Spire",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    121,
+    129,
+    139,
+    143,
+    145,
+    151,
+    161,
+    167,
+    179
+   ],
+   "unlisted_occurrences": 9,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 2769,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place"
+  },
+  {
+   "key": "solantri",
+   "variants": [
+    {
+     "surface": "the Solantri",
+     "types": [
+      "material",
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ36"
+    }
+   ],
+   "types": [
+    "material",
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002",
+     "occs": [
+      "w16002"
+     ],
+     "line": 46,
+     "text": "Solantri",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ2",
+     "occs": [
+      "w16002occ2"
+     ],
+     "line": 46,
+     "text": "Solantri",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ3",
+     "occs": [
+      "w16002occ3"
+     ],
+     "line": 49,
+     "text": "Solantri",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ4",
+     "occs": [
+      "w16002occ4"
+     ],
+     "line": 50,
+     "text": "Solantri",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ5",
+     "occs": [
+      "w16002occ5"
+     ],
+     "line": 52,
+     "text": "Solantri",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ6",
+     "occs": [
+      "w16002occ6"
+     ],
+     "line": 72,
+     "text": "Solantri",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ7",
+     "occs": [
+      "w16002occ7"
+     ],
+     "line": 80,
+     "text": "Solantri",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ8",
+     "occs": [
+      "w16002occ8"
+     ],
+     "line": 81,
+     "text": "Solantri",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ9",
+     "occs": [
+      "w16002occ9"
+     ],
+     "line": 83,
+     "text": "Solantri",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ10",
+     "occs": [
+      "w16002occ10"
+     ],
+     "line": 87,
+     "text": "Solantri",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ11",
+     "occs": [
+      "w16002occ11"
+     ],
+     "line": 92,
+     "text": "Solantri",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ12",
+     "occs": [
+      "w16002occ12"
+     ],
+     "line": 99,
+     "text": "Solantri",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ13",
+     "occs": [
+      "w16002occ13"
+     ],
+     "line": 107,
+     "text": "Solantri",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ14",
+     "occs": [
+      "w16002occ14"
+     ],
+     "line": 155,
+     "text": "Solantri",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ15",
+     "occs": [
+      "w16002occ15"
+     ],
+     "line": 165,
+     "text": "Solantri",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ16",
+     "occs": [
+      "w16002occ16"
+     ],
+     "line": 175,
+     "text": "Solantri",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     153,
+     157
+    ],
+    [
+     165,
+     165
+    ],
+    [
+     175,
+     175
+    ]
+   ],
+   "pass2": [],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    153,
+    155,
+    157,
+    165,
+    175
+   ],
+   "unlisted_occurrences": 7,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 2942,
+    "generated_tokens": 45,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place"
+  },
+  {
+   "key": "stone",
+   "variants": [
+    {
+     "surface": "stone",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w340"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w340",
+     "occs": [
+      "w340"
+     ],
+     "line": 52,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w340occ2",
+     "occs": [
+      "w340occ2"
+     ],
+     "line": 52,
+     "text": "stone",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w340occ3",
+     "occs": [
+      "w340occ3"
+     ],
+     "line": 87,
+     "text": "stone",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "void network",
+   "variants": [
+    {
+     "surface": "the Void Network",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ55"
+    },
+    {
+     "surface": "Void Network",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w5570occ17"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ3",
+     "occs": [
+      "w5570occ3",
+      "w3171"
+     ],
+     "line": 57,
+     "text": "Void Network",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ7",
+     "occs": [
+      "w5570occ7",
+      "w3171occ2"
+     ],
+     "line": 111,
+     "text": "Void Network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w5570occ17",
+     "occs": [
+      "w5570occ17",
+      "w3171occ6"
+     ],
+     "line": 177,
+     "text": "Void Network",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     111,
+     111
+    ],
+    [
+     177,
+     177
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Void Network",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "Void Network",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    111,
+    177
+   ],
+   "unlisted_occurrences": 2,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 2644,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the Void Network"
+  },
+  {
+   "key": "multiple worlds",
+   "variants": [
+    {
+     "surface": "multiple worlds",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w1860"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1860",
+     "occs": [
+      "w1860",
+      "w3155"
+     ],
+     "line": 57,
+     "text": "multiple worlds",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1860occ2",
+     "occs": [
+      "w1860occ2",
+      "w3155occ2"
+     ],
+     "line": 60,
+     "text": "multiple worlds",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1860occ5",
+     "occs": [
+      "w1860occ5",
+      "w3155occ5"
+     ],
+     "line": 177,
+     "text": "multiple worlds",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     177,
+     177
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "multiple worlds",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    177
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 2661,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place"
+  },
+  {
+   "key": "underchamber",
+   "variants": [
+    {
+     "surface": "The Underchamber",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w10occ28"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16013",
+     "occs": [
+      "w16013"
+     ],
+     "line": 52,
+     "text": "Underchamber",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16013occ2",
+     "occs": [
+      "w16013occ2"
+     ],
+     "line": 62,
+     "text": "Underchamber",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16013occ3",
+     "occs": [
+      "w16013occ3"
+     ],
+     "line": 74,
+     "text": "Underchamber",
+     "pass1": "text match",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Underchamber",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 2736,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place"
+  },
+  {
+   "key": "another void spire",
+   "variants": [
+    {
+     "surface": "another Void Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w1484occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1484occ2",
+     "occs": [
+      "w1484occ2",
+      "w5570occ4",
+      "w11128occ4"
+     ],
+     "line": 64,
+     "text": "another Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "another Void Spire",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 64,
+     "kind": "function",
+     "words": "activate another Void Spire",
+     "occ": [
+      "w4212",
+      "w1484occ2",
+      "w5570occ4",
+      "w11128occ4"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w4212",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 2650,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\n64 | function | activate another Void Spire"
+  },
+  {
+   "key": "mars node",
+   "variants": [
+    {
+     "surface": "The Mars node",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w10occ32"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002",
+     "occs": [
+      "w13002",
+      "w6219"
+     ],
+     "line": 67,
+     "text": "Mars node",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ5",
+     "occs": [
+      "w13002occ5",
+      "w6219occ4"
+     ],
+     "line": 147,
+     "text": "Mars node",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     147,
+     147
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Mars node",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    147
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 2651,
+    "generated_tokens": 14,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | The Mars node\nf1 | no"
+  },
+  {
+   "key": "mars",
+   "variants": [
+    {
+     "surface": "Mars",
+     "types": [
+      "region",
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w13002occ2"
+    }
+   ],
+   "types": [
+    "region",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002",
+     "occs": [
+      "w13002"
+     ],
+     "line": 67,
+     "text": "Mars",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ2",
+     "occs": [
+      "w13002occ2"
+     ],
+     "line": 69,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ3",
+     "occs": [
+      "w13002occ3"
+     ],
+     "line": 69,
+     "text": "Mars",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ4",
+     "occs": [
+      "w13002occ4"
+     ],
+     "line": 86,
+     "text": "Mars",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ5",
+     "occs": [
+      "w13002occ5"
+     ],
+     "line": 147,
+     "text": "Mars",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ6",
+     "occs": [
+      "w13002occ6"
+     ],
+     "line": 149,
+     "text": "Mars",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ7",
+     "occs": [
+      "w13002occ7"
+     ],
+     "line": 149,
+     "text": "Mars",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ8",
+     "occs": [
+      "w13002occ8"
+     ],
+     "line": 151,
+     "text": "Mars",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ9",
+     "occs": [
+      "w13002occ9"
+     ],
+     "line": 157,
+     "text": "Mars",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ10",
+     "occs": [
+      "w13002occ10"
+     ],
+     "line": 159,
+     "text": "Mars",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ11",
+     "occs": [
+      "w13002occ11"
+     ],
+     "line": 169,
+     "text": "Mars",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w13002occ12",
+     "occs": [
+      "w13002occ12"
+     ],
+     "line": 177,
+     "text": "Mars",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     147,
+     151
+    ],
+    [
+     157,
+     157
+    ],
+    [
+     159,
+     159
+    ],
+    [
+     169,
+     169
+    ],
+    [
+     177,
+     177
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Mars",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    147,
+    149,
+    151,
+    157,
+    159,
+    169,
+    177
+   ],
+   "unlisted_occurrences": 9,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 2723,
+    "generated_tokens": 15,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place"
+  },
+  {
+   "key": "entire network",
+   "variants": [
+    {
+     "surface": "the entire network",
+     "types": [
+      "region"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ71"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w381occ2",
+     "occs": [
+      "w381occ2",
+      "w2800occ3"
+     ],
+     "line": 67,
+     "text": "entire network",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w381occ3",
+     "occs": [
+      "w381occ3",
+      "w2800occ7"
+     ],
+     "line": 125,
+     "text": "entire network",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w381occ5",
+     "occs": [
+      "w381occ5",
+      "w2800occ9"
+     ],
+     "line": 157,
+     "text": "entire network",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     157,
+     157
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the entire network",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    125,
+    157
+   ],
+   "unlisted_occurrences": 2,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 67,
+     "kind": "function",
+     "words": "the entire network",
+     "occ": [
+      "w20occ71",
+      "w381occ2",
+      "w2800occ3"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w20occ71",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 2650,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the entire network\nf1 | no\n67 | function | the entire network"
+  },
+  {
+   "key": "lentharis",
+   "variants": [
+    {
+     "surface": "Lentharis",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w15318"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318",
+     "occs": [
+      "w15318"
+     ],
+     "line": 72,
+     "text": "Lentharis",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ2",
+     "occs": [
+      "w15318occ2"
+     ],
+     "line": 82,
+     "text": "Lentharis",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ3",
+     "occs": [
+      "w15318occ3"
+     ],
+     "line": 92,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ4",
+     "occs": [
+      "w15318occ4"
+     ],
+     "line": 93,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ5",
+     "occs": [
+      "w15318occ5"
+     ],
+     "line": 94,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ6",
+     "occs": [
+      "w15318occ6"
+     ],
+     "line": 98,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ7",
+     "occs": [
+      "w15318occ7"
+     ],
+     "line": 103,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ8",
+     "occs": [
+      "w15318occ8"
+     ],
+     "line": 121,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ9",
+     "occs": [
+      "w15318occ9"
+     ],
+     "line": 127,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ10",
+     "occs": [
+      "w15318occ10"
+     ],
+     "line": 129,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ11",
+     "occs": [
+      "w15318occ11"
+     ],
+     "line": 135,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ12",
+     "occs": [
+      "w15318occ12"
+     ],
+     "line": 137,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ13",
+     "occs": [
+      "w15318occ13"
+     ],
+     "line": 143,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ14",
+     "occs": [
+      "w15318occ14"
+     ],
+     "line": 147,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ15",
+     "occs": [
+      "w15318occ15"
+     ],
+     "line": 157,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ16",
+     "occs": [
+      "w15318occ16"
+     ],
+     "line": 161,
+     "text": "Lentharis",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15318occ17",
+     "occs": [
+      "w15318occ17"
+     ],
+     "line": 179,
+     "text": "Lentharis",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     121,
+     121
+    ],
+    [
+     127,
+     127
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     135,
+     135
+    ],
+    [
+     137,
+     137
+    ],
+    [
+     143,
+     143
+    ],
+    [
+     147,
+     147
+    ],
+    [
+     157,
+     157
+    ],
+    [
+     161,
+     161
+    ],
+    [
+     179,
+     179
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Lentharis",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    121,
+    127,
+    129,
+    135,
+    137,
+    143,
+    147,
+    157,
+    161,
+    179
+   ],
+   "unlisted_occurrences": 15,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 2678,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place"
+  },
+  {
+   "key": "node",
+   "variants": [
+    {
+     "surface": "this node",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w530"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w6219",
+     "occs": [
+      "w6219"
+     ],
+     "line": 67,
+     "text": "node",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w6219occ2",
+     "occs": [
+      "w6219occ2"
+     ],
+     "line": 72,
+     "text": "node",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w6219occ3",
+     "occs": [
+      "w6219occ3"
+     ],
+     "line": 131,
+     "text": "node",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w6219occ4",
+     "occs": [
+      "w6219occ4"
+     ],
+     "line": 147,
+     "text": "node",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     131,
+     131
+    ],
+    [
+     147,
+     147
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "this node",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    131,
+    147
+   ],
+   "unlisted_occurrences": 2,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 2674,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | The Mars node\no2 | place | this node\nf1 | no"
+  },
+  {
+   "key": "deep passages",
+   "variants": [
+    {
+     "surface": "the deep passages",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ88"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w494",
+     "occs": [
+      "w494",
+      "w2737"
+     ],
+     "line": 81,
+     "text": "deep passages",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the deep passages",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 81,
+     "words": "deep passages beneath the City of Echoes",
+     "ref": "ancestral_debt/the_weight_of_memory#w494",
+     "place": "the deep passages",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 2675,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | deep passages beneath the City of Echoes\nf1 | yes"
+  },
+  {
+   "key": "passages",
+   "variants": [
+    {
+     "surface": "passages",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w2737occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2737",
+     "occs": [
+      "w2737"
+     ],
+     "line": 81,
+     "text": "passages",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2737occ2",
+     "occs": [
+      "w2737occ2"
+     ],
+     "line": 83,
+     "text": "passages",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2737occ3",
+     "occs": [
+      "w2737occ3"
+     ],
+     "line": 87,
+     "text": "passages",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2737occ4",
+     "occs": [
+      "w2737occ4"
+     ],
+     "line": 87,
+     "text": "passages",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2737occ5",
+     "occs": [
+      "w2737occ5"
+     ],
+     "line": 89,
+     "text": "passages",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "passages",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 3,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 87,
+     "words": "descended deep beneath the City of Echoes",
+     "ref": "ancestral_debt/the_weight_of_memory#w2155",
+     "place": "passages",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "architecture changed as they went lower",
+     "ref": "ancestral_debt/the_weight_of_memory#w1186",
+     "place": "passages",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "losing the organic flow of the upper levels",
+     "ref": "ancestral_debt/the_weight_of_memory#w5055",
+     "place": "passages",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "becoming more angular",
+     "ref": "ancestral_debt/the_weight_of_memory#w1204occ2",
+     "place": "passages",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "more ancient",
+     "ref": "ancestral_debt/the_weight_of_memory#w359occ7",
+     "place": "passages",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "These passages predated the Solantri occupation",
+     "ref": "ancestral_debt/the_weight_of_memory#w522",
+     "place": "passages",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "cut from the mountain's stone",
+     "ref": "ancestral_debt/the_weight_of_memory#w4694",
+     "place": "passages",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "civilizations long forgotten",
+     "ref": "ancestral_debt/the_weight_of_memory#w2989",
+     "place": "passages",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 81,
+     "kind": "guardian",
+     "words": "Chronos-Sentinel-047, guardian of the deep passages beneath the City of Echoes",
+     "occ": [
+      "w19331",
+      "p176occ2",
+      "w12612",
+      "p176occ3",
+      "w14666",
+      "p106occ42",
+      "w9114",
+      "w38occ29",
+      "w20occ88",
+      "w494",
+      "w2737",
+      "w341occ2",
+      "w20occ89",
+      "w15999occ2",
+      "w38occ30",
+      "w12458occ2"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w19331",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "The Solantri internal passages remain sealed. You will access the deep catacombs, bypassing city authority.",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.1,
+    "truncated": false,
+    "prompt_tokens": 2806,
+    "generated_tokens": 106,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n81 | guardian | Chronos-Sentinel-047, guardian of the deep passages beneath the City of Echoes\n83 | place | The Solantri internal passages remain sealed. You will access the deep catacombs, bypassing city authority."
+  },
+  {
+   "key": "resonance pool",
+   "variants": [
+    {
+     "surface": "the Resonance Pool",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ90"
+    },
+    {
+     "surface": "Resonance Pool",
+     "types": [
+      "structure",
+      "terrain"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w6556occ3"
+    }
+   ],
+   "types": [
+    "structure",
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w6556occ2",
+     "occs": [
+      "w6556occ2",
+      "w16038"
+     ],
+     "line": 81,
+     "text": "Resonance Pool",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w6556occ3",
+     "occs": [
+      "w6556occ3",
+      "w16038occ2"
+     ],
+     "line": 103,
+     "text": "Resonance Pool",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w6556occ4",
+     "occs": [
+      "w6556occ4",
+      "w16038occ3"
+     ],
+     "line": 108,
+     "text": "Resonance Pool",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w6556occ5",
+     "occs": [
+      "w6556occ5",
+      "w16038occ4"
+     ],
+     "line": 167,
+     "text": "Resonance Pool",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     167,
+     167
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Resonance Pool",
+     "status": "no description",
+     "facts": 0
+    },
+    {
+     "surface": "Resonance Pool",
+     "status": "described",
+     "facts": 11
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    167
+   ],
+   "unlisted_occurrences": 3,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 102,
+     "words": "clear, transparent, with only the faintest hint of structure visible within its depths",
+     "ref": "ancestral_debt/the_weight_of_memory#w1867occ3",
+     "place": "Resonance Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "liquid light",
+     "ref": "ancestral_debt/the_weight_of_memory#w33",
+     "place": "Resonance Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "rippling with patterns",
+     "ref": "ancestral_debt/the_weight_of_memory#w1946",
+     "place": "Resonance Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "rippling with patterns that matched the temporal fluctuations beneath Viên's skin",
+     "ref": "ancestral_debt/the_weight_of_memory#w1946",
+     "place": "Resonance Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 104,
+     "words": "liquid light",
+     "ref": "ancestral_debt/the_weight_of_memory#w33occ2",
+     "place": "Resonance Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 108,
+     "words": "liquid light",
+     "ref": "ancestral_debt/the_weight_of_memory#w33occ3",
+     "place": "Resonance Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 108,
+     "words": "weightlessness, as if they were floating in pure energy",
+     "ref": "ancestral_debt/the_weight_of_memory#w19337",
+     "place": "Resonance Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 109,
+     "words": "radiance",
+     "ref": "ancestral_debt/the_weight_of_memory#w1728",
+     "place": "Resonance Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "vertical ribbon of energy",
+     "ref": "ancestral_debt/the_weight_of_memory#w2486",
+     "place": "Resonance Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "At the center of the chamber",
+     "ref": "ancestral_debt/the_weight_of_memory#w2094occ2",
+     "place": "Resonance Pool",
+     "verdict": "no"
+    },
+    {
+     "line": 167,
+     "words": "where the crystal spire met the now-empty Resonance Pool",
+     "ref": "ancestral_debt/the_weight_of_memory#w29occ3",
+     "place": "Resonance Pool",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 81,
+     "kind": "place",
+     "words": "the Resonance Pool",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.4,
+    "truncated": false,
+    "prompt_tokens": 2818,
+    "generated_tokens": 73,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\n81 | place | the Resonance Pool"
+  },
+  {
+   "key": "pool",
+   "variants": [
+    {
+     "surface": "pool",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w562occ2"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16038",
+     "occs": [
+      "w16038"
+     ],
+     "line": 81,
+     "text": "Pool",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w562",
+     "occs": [
+      "w562"
+     ],
+     "line": 82,
+     "text": "pool",
+     "pass1": "text match",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w562occ2",
+     "occs": [
+      "w562occ2"
+     ],
+     "line": 102,
+     "text": "pool",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16038occ2",
+     "occs": [
+      "w16038occ2"
+     ],
+     "line": 103,
+     "text": "Pool",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w562occ3",
+     "occs": [
+      "w562occ3"
+     ],
+     "line": 104,
+     "text": "pool",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16038occ3",
+     "occs": [
+      "w16038occ3"
+     ],
+     "line": 108,
+     "text": "Pool",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w562occ4",
+     "occs": [
+      "w562occ4"
+     ],
+     "line": 109,
+     "text": "pool",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16038occ4",
+     "occs": [
+      "w16038occ4"
+     ],
+     "line": 167,
+     "text": "Pool",
+     "pass1": "missing"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     167,
+     167
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "pool",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    167
+   ],
+   "unlisted_occurrences": 6,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 102,
+     "words": "vast circular space",
+     "ref": "ancestral_debt/the_weight_of_memory#w2181",
+     "place": "pool",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "single massive crystal",
+     "ref": "ancestral_debt/the_weight_of_memory#w1201",
+     "place": "pool",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "colossal spire",
+     "ref": "ancestral_debt/the_weight_of_memory#w11571",
+     "place": "pool",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "clear, transparent",
+     "ref": "ancestral_debt/the_weight_of_memory#w1867occ3",
+     "place": "pool",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "pool of what appeared to be liquid light",
+     "ref": "ancestral_debt/the_weight_of_memory#w562occ2",
+     "place": "pool",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "rippling with patterns",
+     "ref": "ancestral_debt/the_weight_of_memory#w1946",
+     "place": "pool",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.9,
+    "truncated": false,
+    "prompt_tokens": 2736,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the Resonance Pool\no2 | place | The pool\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no"
+  },
+  {
+   "key": "solantri internal passages",
+   "variants": [
+    {
+     "surface": "The Solantri internal passages",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w10occ41"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w16002occ9",
+     "occs": [
+      "w16002occ9",
+      "w2116",
+      "w2737occ2"
+     ],
+     "line": 83,
+     "text": "Solantri internal passages",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Solantri internal passages",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 83,
+     "words": "The Solantri internal passages remain sealed",
+     "ref": "ancestral_debt/the_weight_of_memory#w10occ41",
+     "place": "The Solantri internal passages",
+     "verdict": "yes"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.3,
+    "truncated": false,
+    "prompt_tokens": 2672,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | The Solantri internal passages remain sealed\nf1 | yes"
+  },
+  {
+   "key": "deep catacombs",
+   "variants": [
+    {
+     "surface": "the deep catacombs",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ91"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w494occ2",
+     "occs": [
+      "w494occ2",
+      "w16035"
+     ],
+     "line": 83,
+     "text": "deep catacombs",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the deep catacombs",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 2649,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place | the deep catacombs"
+  },
+  {
+   "key": "mountain",
+   "variants": [
+    {
+     "surface": "mountain",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w717"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w717",
+     "occs": [
+      "w717"
+     ],
+     "line": 87,
+     "text": "mountain",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "mountain",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 87,
+     "words": "passages",
+     "ref": "ancestral_debt/the_weight_of_memory#w2737occ3",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "architecture",
+     "ref": "ancestral_debt/the_weight_of_memory#w1186",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "stone",
+     "ref": "ancestral_debt/the_weight_of_memory#w340occ3",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "beneath the City of Echoes",
+     "ref": "ancestral_debt/the_weight_of_memory#w341occ3",
+     "place": "mountain",
+     "verdict": "no"
+    },
+    {
+     "line": 87,
+     "words": "lower",
+     "ref": "ancestral_debt/the_weight_of_memory#w194",
+     "place": "mountain",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 81,
+     "kind": "guardian",
+     "words": "Chronos-Sentinel-047, guardian of the deep passages beneath the City of Echoes",
+     "occ": [
+      "w19331",
+      "p176occ2",
+      "w12612",
+      "p176occ3",
+      "w14666",
+      "p106occ42",
+      "w9114",
+      "w38occ29",
+      "w20occ88",
+      "w494",
+      "w2737",
+      "w341occ2",
+      "w20occ89",
+      "w15999occ2",
+      "w38occ30",
+      "w12458occ2"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w19331",
+     "in_pass2": false
+    },
+    {
+     "line": 83,
+     "kind": "surroundings",
+     "words": "the deep catacombs",
+     "occ": [
+      "w20occ91",
+      "w494occ2",
+      "w16035"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w20occ91",
+     "in_pass2": false
+    },
+    {
+     "line": 84,
+     "kind": "surroundings",
+     "words": "The harmonic barrier",
+     "occ": [
+      "w10occ43",
+      "w112occ11",
+      "w1240occ6"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w10occ43",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 87,
+     "kind": "surroundings",
+     "words": "the deep passages beneath the City of Echoes",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 87,
+     "kind": "surroundings",
+     "words": "the Solantri internal passages",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 87,
+     "kind": "surroundings",
+     "words": "the deep catacombs",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.1,
+    "truncated": false,
+    "prompt_tokens": 2657,
+    "generated_tokens": 115,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\n81 | guardian | Chronos-Sentinel-047, guardian of the deep passages beneath the City of Echoes\n83 | surroundings | the deep catacombs\n84 | surroundings | the harmonic barrier\n87 | surroundings | the deep passages beneath the City of Echoes\n87 | surroundings | the Solantri internal passages\n87 | surroundings | the deep catacombs"
+  },
+  {
+   "key": "deep places",
+   "variants": [
+    {
+     "surface": "deep places",
+     "types": [
+      "terrain"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w494occ4"
+    }
+   ],
+   "types": [
+    "terrain"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w494occ4",
+     "occs": [
+      "w494occ4",
+      "w951"
+     ],
+     "line": 90,
+     "text": "deep places",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "deep places",
+     "status": "described",
+     "facts": 5
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 90,
+     "words": "ambient light fading",
+     "ref": "ancestral_debt/the_weight_of_memory#w7216",
+     "place": "deep places",
+     "verdict": "no"
+    },
+    {
+     "line": 90,
+     "words": "obsidian shard",
+     "ref": "ancestral_debt/the_weight_of_memory#w4603occ8",
+     "place": "deep places",
+     "verdict": "yes"
+    },
+    {
+     "line": 91,
+     "words": "crystalline structures",
+     "ref": "ancestral_debt/the_weight_of_memory#w36occ4",
+     "place": "deep places",
+     "verdict": "no"
+    },
+    {
+     "line": 91,
+     "words": "light long extinguished",
+     "ref": "ancestral_debt/the_weight_of_memory#w1136occ7",
+     "place": "deep places",
+     "verdict": "no"
+    },
+    {
+     "line": 91,
+     "words": "pulsed faintly",
+     "ref": "ancestral_debt/the_weight_of_memory#w2167occ2",
+     "place": "deep places",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "The Resonance Chambers of the City of Echoes",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "the spaces",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "luxurious apartments",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "the harmonic barrier at the entrance",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 41,
+     "kind": "place",
+     "words": "the chamber's center",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 41,
+     "kind": "place",
+     "words": "the obsidian shard",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 43,
+     "kind": "place",
+     "words": "the Void Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 45,
+     "kind": "place",
+     "words": "a ripple in the harmonic barrier",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 46,
+     "kind": "place",
+     "words": "the chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 48,
+     "kind": "place",
+     "words": "here",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 49,
+     "kind": "place",
+     "words": "The harmonic scanning",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 50,
+     "kind": "place",
+     "words": "the entire chamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 52,
+     "kind": "place",
+     "words": "The Underchamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 57,
+     "kind": "place",
+     "words": "the Void Spire connection",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 57,
+     "kind": "place",
+     "words": "the Void Network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 59,
+     "kind": "place",
+     "words": "the network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 64,
+     "kind": "place",
+     "words": "another Void Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 67,
+     "kind": "place",
+     "words": "the Mars node",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 67,
+     "kind": "place",
+     "words": "the entire network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "Lentharis",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "the Void Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "the Solantri",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "this node",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 81,
+     "kind": "place",
+     "words": "the deep passages beneath the City of Echoes",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 81,
+     "kind": "place",
+     "words": "the Resonance Pool",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "the deep catacombs",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "city authority",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 7.7,
+    "truncated": false,
+    "prompt_tokens": 2665,
+    "generated_tokens": 298,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | yes\nf3 | no\nf4 | no\nf5 | no\n40 | place | The Resonance Chambers of the City of Echoes\n40 | place | the spaces\n40 | place | luxurious apartments\n40 | place | the harmonic barrier at the entrance\n41 | place | the chamber's center\n41 | place | the obsidian shard\n43 | place | the Void Spire\n45 | place | a ripple in the harmonic barrier\n46 | place | the chamber\n48 | place | here\n49 | place | The harmonic scanning\n50 | place | the entire chamber\n52 | place | The Underchamber\n57 | place | the Void Spire connection\n57 | place | the Void Network\n59 | place | the network\n64 | place | another Void Spire\n67 | place | the Mars node\n67 | place | the entire network\n72 | place | Lentharis\n72 | place | the Void Spire\n72 | place | the Solantri\n72 | place | this node\n81 | place | the deep passages beneath the City of Echoes\n81 | place | the Resonance Pool\n83 | place | the deep catacombs\n83 | place | city authority"
+  },
+  {
+   "key": "massive chamber",
+   "variants": [
+    {
+     "surface": "massive chamber",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w420"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w420",
+     "occs": [
+      "w420",
+      "w2662occ7"
+     ],
+     "line": 91,
+     "text": "massive chamber",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "massive chamber",
+     "status": "described",
+     "facts": 6
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 91,
+     "words": "massive chamber filled with crystalline structures",
+     "ref": "ancestral_debt/the_weight_of_memory#w420",
+     "place": "massive chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 91,
+     "words": "massive",
+     "ref": "ancestral_debt/the_weight_of_memory#w420",
+     "place": "massive chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 91,
+     "words": "crystalline structures",
+     "ref": "ancestral_debt/the_weight_of_memory#w36occ4",
+     "place": "massive chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 91,
+     "words": "cracked or shattered",
+     "ref": "ancestral_debt/the_weight_of_memory#w2010",
+     "place": "massive chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 91,
+     "words": "light long extinguished",
+     "ref": "ancestral_debt/the_weight_of_memory#w1136occ7",
+     "place": "massive chamber",
+     "verdict": "no"
+    },
+    {
+     "line": 91,
+     "words": "pulsed faintly",
+     "ref": "ancestral_debt/the_weight_of_memory#w2167occ2",
+     "place": "massive chamber",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "The Resonance Chambers of the City of Echoes",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 41,
+     "kind": "place",
+     "words": "the chamber's center",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 42,
+     "kind": "place",
+     "words": "near the entrance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 48,
+     "kind": "place",
+     "words": "here",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 50,
+     "kind": "place",
+     "words": "the entire chamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 64,
+     "kind": "place",
+     "words": "the network",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "the network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 81,
+     "kind": "place",
+     "words": "the deep passages beneath the City of Echoes",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "the deep catacombs",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 4.4,
+    "truncated": false,
+    "prompt_tokens": 2678,
+    "generated_tokens": 129,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\n40 | place | The Resonance Chambers of the City of Echoes\n41 | place | the chamber's center\n42 | place | near the entrance\n48 | place | here\n50 | place | the entire chamber\n64 | place | the network\n72 | place | the network\n81 | place | the deep passages beneath the City of Echoes\n83 | place | the deep catacombs"
+  },
+  {
+   "key": "crystalline structures",
+   "variants": [
+    {
+     "surface": "crystalline structures",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w36occ4"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w36occ4",
+     "occs": [
+      "w36occ4",
+      "w779"
+     ],
+     "line": 91,
+     "text": "crystalline structures",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "old observatory",
+   "variants": [
+    {
+     "surface": "The Old Observatory",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w10occ47"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15147",
+     "occs": [
+      "w15147",
+      "w7288"
+     ],
+     "line": 92,
+     "text": "Old Observatory",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Old Observatory",
+     "status": "described",
+     "facts": 4
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 91,
+     "words": "massive chamber filled with crystalline structures",
+     "ref": "ancestral_debt/the_weight_of_memory#w420",
+     "place": "The Old Observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 91,
+     "words": "cracked or shattered",
+     "ref": "ancestral_debt/the_weight_of_memory#w2010",
+     "place": "The Old Observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 91,
+     "words": "light long extinguished",
+     "ref": "ancestral_debt/the_weight_of_memory#w1136occ7",
+     "place": "The Old Observatory",
+     "verdict": "no"
+    },
+    {
+     "line": 91,
+     "words": "pulsed faintly",
+     "ref": "ancestral_debt/the_weight_of_memory#w2167occ2",
+     "place": "The Old Observatory",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "The Resonance Chambers of the City of Echoes",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "the spaces",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "luxurious apartments",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 40,
+     "kind": "place",
+     "words": "the harmonic barrier at the entrance",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 41,
+     "kind": "place",
+     "words": "the chamber's center",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 41,
+     "kind": "place",
+     "words": "the obsidian shard",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 42,
+     "kind": "place",
+     "words": "the entrance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 42,
+     "kind": "place",
+     "words": "the harmonic barrier",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 43,
+     "kind": "place",
+     "words": "the Void Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 44,
+     "kind": "place",
+     "words": "the obsidian shard",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 45,
+     "kind": "place",
+     "words": "the harmonic barrier",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 46,
+     "kind": "place",
+     "words": "the chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 47,
+     "kind": "place",
+     "words": "the chamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 48,
+     "kind": "place",
+     "words": "here",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 49,
+     "kind": "place",
+     "words": "The harmonic scanning",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 49,
+     "kind": "place",
+     "words": "The Solantri High Council",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 50,
+     "kind": "place",
+     "words": "the entire chamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 51,
+     "kind": "place",
+     "words": "the marker",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 52,
+     "kind": "place",
+     "words": "The Underchamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 53,
+     "kind": "place",
+     "words": "generations ago",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 54,
+     "kind": "place",
+     "words": "The harmonic scan",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 54,
+     "kind": "place",
+     "words": "The resonance signature",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 55,
+     "kind": "place",
+     "words": "the marker",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 55,
+     "kind": "place",
+     "words": "the harmonic scanning",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 57,
+     "kind": "place",
+     "words": "the Void Spire connection",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 57,
+     "kind": "place",
+     "words": "the Void Network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 57,
+     "kind": "place",
+     "words": "the Culling",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 59,
+     "kind": "place",
+     "words": "the network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 59,
+     "kind": "place",
+     "words": "Worlds",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 60,
+     "kind": "place",
+     "words": "the marker",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 60,
+     "kind": "place",
+     "words": "the gateway",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 62,
+     "kind": "place",
+     "words": "The Underchamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 64,
+     "kind": "place",
+     "words": "The Council",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 64,
+     "kind": "place",
+     "words": "another Void Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 65,
+     "kind": "place",
+     "words": "The Council",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 67,
+     "kind": "place",
+     "words": "The Mars node",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 67,
+     "kind": "place",
+     "words": "the entire network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 67,
+     "kind": "place",
+     "words": "control points",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 69,
+     "kind": "place",
+     "words": "Mars",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "Lentharis",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "the Void Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "the Solantri",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "this node",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 73,
+     "kind": "place",
+     "words": "The Council",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 74,
+     "kind": "place",
+     "words": "The High Council",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 74,
+     "kind": "place",
+     "words": "The Underchamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 81,
+     "kind": "place",
+     "words": "the City of Echoes",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 81,
+     "kind": "place",
+     "words": "the deep passages beneath the City of Echoes",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 81,
+     "kind": "place",
+     "words": "the Resonance Pool",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 82,
+     "kind": "place",
+     "words": "Lentharis",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "The Solantri internal passages",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "the deep catacombs",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 84,
+     "kind": "place",
+     "words": "The harmonic barrier",
+     "reason": "unknown kind"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 12.1,
+    "truncated": false,
+    "prompt_tokens": 2659,
+    "generated_tokens": 521,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\n40 | place | The Resonance Chambers of the City of Echoes\n40 | place | the spaces\n40 | place | luxurious apartments\n40 | place | the harmonic barrier at the entrance\n41 | place | the chamber's center\n41 | place | the obsidian shard\n42 | place | the entrance\n42 | place | the harmonic barrier\n43 | place | the Void Spire\n44 | place | the obsidian shard\n45 | place | the harmonic barrier\n46 | place | the chamber\n47 | place | the chamber\n48 | place | here\n49 | place | The harmonic scanning\n49 | place | The Solantri High Council\n50 | place | the entire chamber\n51 | place | the marker\n52 | place | The Underchamber\n53 | place | generations ago\n54 | place | The harmonic scan\n54 | place | The resonance signature\n55 | place | the marker\n55 | place | the harmonic scanning\n57 | place | the Void Spire connection\n57 | place | the Void Network\n57 | place | the Culling\n59 | place | the network\n59 | place | Worlds\n60 | place | the marker\n60 | place | the gateway\n62 | place | The Underchamber\n64 | place | The Council\n64 | place | another Void Spire\n65 | place | The Council\n67 | place | The Mars node\n67 | place | the entire network\n67 | place | control points\n69 | place | Mars\n72 | place | Lentharis\n72 | place | the Void Spire\n72 | place | the Solantri\n72 | place | this node\n73 | place | The Council\n74 | place | The High Council\n74 | place | The Underchamber\n81 | place | the City of Echoes\n81 | place | the deep passages beneath the City of Echoes\n81 | place | the Resonance Pool\n82 | place | Lentharis\n83 | place | The Solantri internal passages\n83 | place | the deep catacombs\n84 | place | The harmonic barrier"
+  },
+  {
+   "key": "earth",
+   "variants": [
+    {
+     "surface": "Earth",
+     "types": [
+      "region"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w116occ6"
+    }
+   ],
+   "types": [
+    "region"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w116",
+     "occs": [
+      "w116"
+     ],
+     "line": 99,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w116occ2",
+     "occs": [
+      "w116occ2"
+     ],
+     "line": 125,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w116occ3",
+     "occs": [
+      "w116occ3"
+     ],
+     "line": 129,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w116occ4",
+     "occs": [
+      "w116occ4"
+     ],
+     "line": 133,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w116occ5",
+     "occs": [
+      "w116occ5"
+     ],
+     "line": 173,
+     "text": "Earth",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w116occ6",
+     "occs": [
+      "w116occ6"
+     ],
+     "line": 177,
+     "text": "Earth",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     133,
+     133
+    ],
+    [
+     173,
+     173
+    ],
+    [
+     177,
+     177
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "Earth",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    125,
+    129,
+    133,
+    173,
+    177
+   ],
+   "unlisted_occurrences": 6,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 40,
+     "kind": "surroundings",
+     "words": "The Resonance Chambers of the City of Echoes",
+     "occ": [
+      "w10occ10",
+      "w6556",
+      "w2810",
+      "w38occ10",
+      "w20occ16",
+      "w15999",
+      "w38occ11",
+      "w12458"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w10occ10",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [
+    {
+     "line": 41,
+     "kind": "place",
+     "words": "the chamber's center",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 42,
+     "kind": "place",
+     "words": "the entrance",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 43,
+     "kind": "place",
+     "words": "the Void Spire",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 44,
+     "kind": "place",
+     "words": "the Resonance Chambers",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 45,
+     "kind": "place",
+     "words": "the harmonic barrier",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 46,
+     "kind": "place",
+     "words": "the chamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 47,
+     "kind": "place",
+     "words": "the chamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 48,
+     "kind": "place",
+     "words": "here",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 49,
+     "kind": "place",
+     "words": "the harmonic scanning",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 50,
+     "kind": "place",
+     "words": "the entire chamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 51,
+     "kind": "place",
+     "words": "the marker",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 52,
+     "kind": "place",
+     "words": "the Underchamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 53,
+     "kind": "place",
+     "words": "generations ago",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 54,
+     "kind": "place",
+     "words": "the consciousness patterns",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 55,
+     "kind": "place",
+     "words": "the marker",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 56,
+     "kind": "place",
+     "words": "the Void Spire",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 57,
+     "kind": "place",
+     "words": "the Void Spire connection",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 58,
+     "kind": "place",
+     "words": "the Culling",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 59,
+     "kind": "place",
+     "words": "the network",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 60,
+     "kind": "place",
+     "words": "the marker",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 61,
+     "kind": "place",
+     "words": "the gateway",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 62,
+     "kind": "place",
+     "words": "the Underchamber",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 63,
+     "kind": "place",
+     "words": "a previous lifetime",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 64,
+     "kind": "place",
+     "words": "the network",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 65,
+     "kind": "place",
+     "words": "the Council",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 66,
+     "kind": "place",
+     "words": "the Solantri",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 67,
+     "kind": "place",
+     "words": "the Mars node",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 68,
+     "kind": "place",
+     "words": "the Underchamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 69,
+     "kind": "place",
+     "words": "the network",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 70,
+     "kind": "place",
+     "words": "the sins",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 71,
+     "kind": "place",
+     "words": "the Culling",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 72,
+     "kind": "place",
+     "words": "Lentharis",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 73,
+     "kind": "place",
+     "words": "the Void Spire",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 74,
+     "kind": "place",
+     "words": "the High Council",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 75,
+     "kind": "place",
+     "words": "the Underchamber",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 76,
+     "kind": "place",
+     "words": "a different life",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 77,
+     "kind": "place",
+     "words": "the Culling",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 78,
+     "kind": "place",
+     "words": "a different life",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 79,
+     "kind": "place",
+     "words": "time",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 80,
+     "kind": "place",
+     "words": "the deep passages beneath the City of Echoes",
+     "reason": "not in the cited line"
+    },
+    {
+     "line": 81,
+     "kind": "place",
+     "words": "the Resonance Pool",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 82,
+     "kind": "place",
+     "words": "Lentharis",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 83,
+     "kind": "place",
+     "words": "the deep catacombs",
+     "reason": "unknown kind"
+    },
+    {
+     "line": 84,
+     "kind": "place",
+     "words": "the Solantri internal passages",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 29.4,
+    "truncated": false,
+    "prompt_tokens": 2611,
+    "generated_tokens": 1412,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\no3 | place\no4 | place\no5 | place\no6 | place\no7 | place\no8 | place\no9 | place\no10 | place\no11 | place\no12 | place\no13 | place\no14 | place\no15 | place\no16 | place\no17 | place\no18 | place\no19 | place\no20 | place\no21 | place\no22 | place\no23 | place\no24 | place\no25 | place\no26 | place\no27 | place\no28 | place\no29 | place\no30 | place\no31 | place\no32 | place\no33 | place\no34 | place\no35 | place\no36 | place\no37 | place\no38 | place\no39 | place\no40 | place\no41 | place\no42 | place\no43 | place\no44 | place\no45 | place\no46 | place\no47 | place\no48 | place\no49 | place\no50 | place\no51 | place\no52 | place\no53 | place\no54 | place\no55 | place\no56 | place\no57 | place\no58 | place\no59 | place\no60 | place\no61 | place\no62 | place\no63 | place\no64 | place\no65 | place\no66 | place\no67 | place\no68 | place\no69 | place\no70 | place\no71 | place\no72 | place\no73 | place\no74 | place\no75 | place\no76 | place\no77 | place\no78 | place\no79 | place\no80 | place\no81 | place\no82 | place\no83 | place\no84 | place\nf1 | no\nf2 | no\nf3 | no\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\nf9 | no\nf10 | no\nf11 | no\nf12 | no\nf13 | no\nf14 | no\nf15 | no\nf16 | no\nf17 | no\nf18 | no\nf19 | no\nf20 | no\nf21 | no\nf22 | no\nf23 | no\nf24 | no\nf25 | no\nf26 | no\nf27 | no\nf28 | no\nf29 | no\nf30 | no\nf31 | no\nf32 | no\nf33 | no\nf34 | no\nf35 | no\nf36 | no\nf37 | no\nf38 | no\nf39 | no\nf40 | no\nf41 | no\nf42 | no\nf43 | no\nf44 | no\nf45 | no\nf46 | no\nf47 | no\nf48 | no\nf49 | no\nf50 | no\nf51 | no\nf52 | no\nf53 | no\nf54 | no\nf55 | no\nf56 | no\nf57 | no\nf58 | no\nf59 | no\nf60 | no\nf61 | no\nf62 | no\nf63 | no\nf64 | no\nf65 | no\nf66 | no\nf67 | no\nf68 | no\nf69 | no\nf70 | no\nf71 | no\nf72 | no\nf73 | no\nf74 | no\nf75 | no\nf76 | no\nf77 | no\nf78 | no\nf79 | no\nf80 | no\nf81 | no\nf82 | no\nf83 | no\nf84 | no\n40 | surroundings | The Resonance Chambers of the City of Echoes\n41 | place | the chamber's center\n42 | place | the entrance\n43 | place | the Void Spire\n44 | place | the Resonance Chambers\n45 | place | the harmonic barrier\n46 | place | the chamber\n47 | place | the chamber\n48 | place | here\n49 | place | the harmonic scanning\n50 | place | the entire chamber\n51 | place | the marker\n52 | place | the Underchamber\n53 | place | generations ago\n54 | place | the consciousness patterns\n55 | place | the marker\n56 | place | the Void Spire\n57 | place | the Void Spire connection\n58 | place | the Culling\n59 | place | the network\n60 | place | the marker\n61 | place | the gateway\n62 | place | the Underchamber\n63 | place | a previous lifetime\n64 | place | the network\n65 | place | the Council\n66 | place | the Solantri\n67 | place | the Mars node\n68 | place | the Underchamber\n69 | place | the network\n70 | place | the sins\n71 | place | the Culling\n72 | place | Lentharis\n73 | place | the Void Spire\n74 | place | the High Council\n75 | place | the Underchamber\n76 | place | a different life\n77 | place | the Culling\n78 | place | a different life\n79 | place | time\n80 | place | the deep passages beneath the City of Echoes\n81 | place | the Resonance Pool\n82 | place | Lentharis\n83 | place | the deep catacombs\n84 | place | the Solantri internal passages"
+  },
+  {
+   "key": "vast circular space",
+   "variants": [
+    {
+     "surface": "vast circular space",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w2181"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w2181",
+     "occs": [
+      "w2181",
+      "w8194",
+      "w190"
+     ],
+     "line": 102,
+     "text": "vast circular space",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "vast circular space",
+     "status": "described",
+     "facts": 8
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "unlisted_occurrences": 1,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 102,
+     "words": "clear, transparent",
+     "ref": "ancestral_debt/the_weight_of_memory#w1867occ3",
+     "place": "vast circular space",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "faintest hint of structure visible within its depths",
+     "ref": "ancestral_debt/the_weight_of_memory#w1716",
+     "place": "vast circular space",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "vast circular space",
+     "ref": "ancestral_debt/the_weight_of_memory#w2181",
+     "place": "vast circular space",
+     "verdict": "yes"
+    },
+    {
+     "line": 102,
+     "words": "single massive crystal",
+     "ref": "ancestral_debt/the_weight_of_memory#w1201",
+     "place": "vast circular space",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "colossal spire",
+     "ref": "ancestral_debt/the_weight_of_memory#w11571",
+     "place": "vast circular space",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "rose from floor to ceiling",
+     "ref": "ancestral_debt/the_weight_of_memory#w422",
+     "place": "vast circular space",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "pool of what appeared to be liquid light",
+     "ref": "ancestral_debt/the_weight_of_memory#w562occ2",
+     "place": "vast circular space",
+     "verdict": "no"
+    },
+    {
+     "line": 102,
+     "words": "rippling with patterns",
+     "ref": "ancestral_debt/the_weight_of_memory#w1946",
+     "place": "vast circular space",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [
+    {
+     "line": 102,
+     "kind": "appearance",
+     "words": "a vast circular space",
+     "reason": "not in the cited line"
+    }
+   ],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 2719,
+    "generated_tokens": 56,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no\nf2 | no\nf3 | yes\nf4 | no\nf5 | no\nf6 | no\nf7 | no\nf8 | no\n102 | appearance | a vast circular space"
+  },
+  {
+   "key": "crystal",
+   "variants": [
+    {
+     "surface": "crystal",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w1113"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1113",
+     "occs": [
+      "w1113"
+     ],
+     "line": 102,
+     "text": "crystal",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1113occ2",
+     "occs": [
+      "w1113occ2"
+     ],
+     "line": 102,
+     "text": "crystal",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1113occ3",
+     "occs": [
+      "w1113occ3"
+     ],
+     "line": 145,
+     "text": "crystal",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1113occ4",
+     "occs": [
+      "w1113occ4"
+     ],
+     "line": 167,
+     "text": "crystal",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     145,
+     145
+    ],
+    [
+     167,
+     167
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "liquid light",
+   "variants": [
+    {
+     "surface": "liquid light",
+     "types": [
+      "material"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w33"
+    }
+   ],
+   "types": [
+    "material"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w33",
+     "occs": [
+      "w33",
+      "w1136occ8"
+     ],
+     "line": 102,
+     "text": "liquid light",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w33occ2",
+     "occs": [
+      "w33occ2",
+      "w1136occ9"
+     ],
+     "line": 104,
+     "text": "liquid light",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w33occ3",
+     "occs": [
+      "w33occ3",
+      "w1136occ10"
+     ],
+     "line": 108,
+     "text": "liquid light",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w33occ4",
+     "occs": [
+      "w33occ4",
+      "w1136occ12"
+     ],
+     "line": 119,
+     "text": "liquid light",
+     "pass1": "model"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w33occ5",
+     "occs": [
+      "w33occ5",
+      "w1136occ14"
+     ],
+     "line": 141,
+     "text": "liquid light",
+     "pass1": "text match"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w33occ6",
+     "occs": [
+      "w33occ6",
+      "w1136occ15"
+     ],
+     "line": 163,
+     "text": "liquid light",
+     "pass1": "text match"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     119,
+     119
+    ],
+    [
+     141,
+     141
+    ],
+    [
+     163,
+     163
+    ]
+   ],
+   "pass2": [],
+   "read": false
+  },
+  {
+   "key": "crystal spire",
+   "variants": [
+    {
+     "surface": "crystal spire",
+     "types": [
+      "structure"
+     ],
+     "named": false,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w1113occ3"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1113occ3",
+     "occs": [
+      "w1113occ3",
+      "w4655occ3"
+     ],
+     "line": 145,
+     "text": "crystal spire",
+     "pass1": "model",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w1113occ4",
+     "occs": [
+      "w1113occ4",
+      "w4655occ5"
+     ],
+     "line": 167,
+     "text": "crystal spire",
+     "pass1": "missing",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     145,
+     145
+    ],
+    [
+     167,
+     167
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "crystal spire",
+     "status": "described",
+     "facts": 2
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    145,
+    167
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 145,
+     "words": "crystal spire above them beginning to pulse with renewed energy",
+     "ref": "ancestral_debt/the_weight_of_memory#w1113occ3",
+     "place": "crystal spire",
+     "verdict": "yes"
+    },
+    {
+     "line": 145,
+     "words": "above them",
+     "ref": "ancestral_debt/the_weight_of_memory#w1213",
+     "place": "crystal spire",
+     "verdict": "no"
+    }
+   ],
+   "facts": [
+    {
+     "line": 145,
+     "kind": "appearance",
+     "words": "the crystal spire above them beginning to pulse with renewed energy",
+     "occ": [
+      "w20occ163",
+      "w1113occ3",
+      "w4655occ3",
+      "w1213",
+      "w147occ8",
+      "w859occ2",
+      "w71occ71",
+      "w1838",
+      "w88occ27",
+      "w7597",
+      "w375occ2"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w20occ163",
+     "in_pass2": true
+    },
+    {
+     "line": 145,
+     "kind": "former_state",
+     "words": "The dormant Void Spire was awakening",
+     "occ": [
+      "w10occ73",
+      "w7394",
+      "w5570occ13",
+      "w11128occ10",
+      "w69occ16",
+      "w6039occ5"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w10occ73",
+     "in_pass2": false
+    },
+    {
+     "line": 167,
+     "kind": "spatial",
+     "words": "At the center of the chamber, where the crystal spire met the now-empty Resonance Pool",
+     "occ": [
+      "w2094occ2",
+      "w20occ177",
+      "w2070occ2",
+      "w38occ52",
+      "w20occ178",
+      "w2662occ15",
+      "p26occ139",
+      "w29occ3",
+      "w20occ179",
+      "w1113occ4",
+      "w4655occ5",
+      "w461",
+      "w20occ180",
+      "w362occ9",
+      "p189occ6",
+      "w6677",
+      "w6556occ5",
+      "w16038occ4"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w2094occ2",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.9,
+    "truncated": false,
+    "prompt_tokens": 740,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\nf1 | yes\nf2 | no\n145 | appearance | the crystal spire above them beginning to pulse with renewed energy\n145 | former_state | The dormant Void Spire was awakening\n167 | spatial | At the center of the chamber, where the crystal spire met the now-empty Resonance Pool"
+  },
+  {
+   "key": "umbrageous void spire",
+   "variants": [
+    {
+     "surface": "the Umbrageous Void Spire",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w20occ197"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15267occ3",
+     "occs": [
+      "w15267occ3",
+      "w5570occ12",
+      "w11128occ9"
+     ],
+     "line": 143,
+     "text": "Umbrageous Void Spire",
+     "pass1": "missing",
+     "usage": "place"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w15267occ4",
+     "occs": [
+      "w15267occ4",
+      "w5570occ18",
+      "w11128occ14"
+     ],
+     "line": 179,
+     "text": "Umbrageous Void Spire",
+     "pass1": "model",
+     "usage": "place"
+    }
+   ],
+   "paragraphs": [
+    [
+     143,
+     143
+    ],
+    [
+     179,
+     179
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "the Umbrageous Void Spire",
+     "status": "no description",
+     "facts": 0
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    143,
+    179
+   ],
+   "unread_lines": [],
+   "unlisted_occurrences": 0,
+   "unjudged_facts": 0,
+   "pass2_facts": [],
+   "facts": [
+    {
+     "line": 143,
+     "kind": "function",
+     "words": "Umbrageous Void Spire reactivating",
+     "occ": [
+      "w15267occ3",
+      "w5570occ12",
+      "w11128occ9",
+      "w18594"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w15267occ3",
+     "in_pass2": false
+    },
+    {
+     "line": 179,
+     "kind": "function",
+     "words": "fully reactivating the Umbrageous Void Spire",
+     "occ": [
+      "w2867",
+      "w18594occ2",
+      "w20occ197",
+      "w15267occ4",
+      "w5570occ18",
+      "w11128occ14"
+     ],
+     "ref": "ancestral_debt/the_weight_of_memory#w2867",
+     "in_pass2": false
+    }
+   ],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 720,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\no2 | place\n143 | function | Umbrageous Void Spire reactivating\n179 | function | fully reactivating the Umbrageous Void Spire"
+  },
+  {
+   "key": "observatory",
+   "variants": [
+    {
+     "surface": "The Observatory",
+     "types": [
+      "structure"
+     ],
+     "named": true,
+     "location_ref": "ancestral_debt/the_weight_of_memory#w10occ85"
+    }
+   ],
+   "types": [
+    "structure"
+   ],
+   "occurrences": [
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w7288",
+     "occs": [
+      "w7288"
+     ],
+     "line": 92,
+     "text": "Observatory",
+     "pass1": "missing"
+    },
+    {
+     "ref": "ancestral_debt/the_weight_of_memory#w7288occ2",
+     "occs": [
+      "w7288occ2"
+     ],
+     "line": 179,
+     "text": "Observatory",
+     "pass1": "model"
+    }
+   ],
+   "paragraphs": [
+    [
+     40,
+     109
+    ],
+    [
+     179,
+     179
+    ]
+   ],
+   "pass2": [
+    {
+     "surface": "The Observatory",
+     "status": "described",
+     "facts": 1
+    }
+   ],
+   "read": true,
+   "shown_lines": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "unread_lines": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    179
+   ],
+   "unlisted_occurrences": 2,
+   "unjudged_facts": 0,
+   "pass2_facts": [
+    {
+     "line": 179,
+     "words": "The Observatory",
+     "ref": "ancestral_debt/the_weight_of_memory#w10occ85",
+     "place": "The Observatory",
+     "verdict": "no"
+    }
+   ],
+   "facts": [],
+   "unverified": [],
+   "unparsed": [],
+   "invalid_answers": {
+    "usage": {},
+    "verdict": {}
+   },
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 2619,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   },
+   "raw": "o1 | place\nf1 | no"
+  }
+ ],
+ "counts": {
+  "subjects": 45,
+  "read": 38,
+  "occurrences": 166,
+  "pass1_model": 72,
+  "pass1_text match": 61,
+  "pass1_missing": 33,
+  "usage": {
+   "place": 58,
+   "figurative": 1,
+   "adjective": 1,
+   "other": 0,
+   "unclear": 0,
+   "null": 106
+  },
+  "type_conflicts": 3,
+  "pass2_judged": {
+   "yes": 28,
+   "no": 94,
+   "unclear": 0,
+   "null": 0
+  },
+  "facts": {
+   "appearance": 7,
+   "surroundings": 17,
+   "spatial": 2,
+   "former_state": 2,
+   "function": 8,
+   "guardian": 2,
+   "inhabitant": 0,
+   "rule": 2,
+   "alias": 0
+  },
+  "missed_descriptions": 9,
+  "unverified": 207,
+  "unparsed": 0,
+  "truncated": 0,
+  "failures": 1,
+  "model_seconds": 145.1
+ },
+ "seconds_this_run": 145.4
+}

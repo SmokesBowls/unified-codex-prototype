@@ -1,0 +1,1929 @@
+{
+ "chapter": "sage_saga/the_sacrafice",
+ "think": false,
+ "basis": "identification only: no owner, value, rank or approval",
+ "entries": [
+  {
+   "surface": "Torrhen's Ice Cave",
+   "count": 1,
+   "lines": [
+    9
+   ],
+   "mentions": [
+    {
+     "line": 9,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": null
+  },
+  {
+   "surface": "Ice",
+   "count": 1,
+   "lines": [
+    9
+   ],
+   "mentions": [
+    {
+     "line": 9,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [
+    "capitalised mid-sentence"
+   ],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": null
+  },
+  {
+   "surface": "Mountain Peak",
+   "count": 2,
+   "lines": [
+    9,
+    98
+   ],
+   "mentions": [
+    {
+     "line": 9,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": true
+    },
+    {
+     "line": 98,
+     "occ": [],
+     "ref": null,
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [
+    "capitalised mid-sentence"
+   ],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": null
+  },
+  {
+   "surface": "cave entrance",
+   "count": 2,
+   "lines": [
+    21,
+    24
+   ],
+   "mentions": [
+    {
+     "line": 21,
+     "occ": [
+      "w4922",
+      "w3573"
+     ],
+     "ref": "sage_saga/the_sacrafice#w4922",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    },
+    {
+     "line": 24,
+     "occ": [
+      "w4922occ2",
+      "w3573occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w4922occ2",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 2,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w4922"
+  },
+  {
+   "surface": "skies",
+   "count": 1,
+   "lines": [
+    21
+   ],
+   "mentions": [
+    {
+     "line": 21,
+     "occ": [
+      "w3554"
+     ],
+     "ref": "sage_saga/the_sacrafice#w3554",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w3554"
+  },
+  {
+   "surface": "aurora",
+   "count": 2,
+   "lines": [
+    21,
+    24
+   ],
+   "mentions": [
+    {
+     "line": 21,
+     "occ": [
+      "w5961"
+     ],
+     "ref": "sage_saga/the_sacrafice#w5961",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    },
+    {
+     "line": 24,
+     "occ": [
+      "w5961occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w5961occ2",
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "sage_saga/the_sacrafice#w5961"
+  },
+  {
+   "surface": "mountain",
+   "count": 3,
+   "lines": [
+    22,
+    30
+   ],
+   "mentions": [
+    {
+     "line": 22,
+     "occ": [
+      "w717"
+     ],
+     "ref": "sage_saga/the_sacrafice#w717",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 22,
+     "occ": [
+      "w717occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w717occ2",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 30,
+     "occ": [
+      "w717occ4"
+     ],
+     "ref": "sage_saga/the_sacrafice#w717occ4",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 3,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w717"
+  },
+  {
+   "surface": "glacier",
+   "count": 1,
+   "lines": [
+    22
+   ],
+   "mentions": [
+    {
+     "line": 22,
+     "occ": [
+      "w6029"
+     ],
+     "ref": "sage_saga/the_sacrafice#w6029",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w6029"
+  },
+  {
+   "surface": "frozen ocean",
+   "count": 1,
+   "lines": [
+    22
+   ],
+   "mentions": [
+    {
+     "line": 22,
+     "occ": [
+      "w1921",
+      "w1255"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1921",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w1921"
+  },
+  {
+   "surface": "continental structures",
+   "count": 1,
+   "lines": [
+    23
+   ],
+   "mentions": [
+    {
+     "line": 23,
+     "occ": [
+      "w217",
+      "w779"
+     ],
+     "ref": "sage_saga/the_sacrafice#w217",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w217"
+  },
+  {
+   "surface": "mountain ranges",
+   "count": 2,
+   "lines": [
+    24,
+    53
+   ],
+   "mentions": [
+    {
+     "line": 24,
+     "occ": [
+      "w717occ3",
+      "w4558"
+     ],
+     "ref": "sage_saga/the_sacrafice#w717occ3",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 53,
+     "occ": [
+      "w717occ5",
+      "w4558occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w717occ5",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 2,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w717occ3"
+  },
+  {
+   "surface": "stone",
+   "count": 8,
+   "lines": [
+    24,
+    43,
+    47,
+    53,
+    55,
+    59,
+    73,
+    83
+   ],
+   "mentions": [
+    {
+     "line": 24,
+     "occ": [
+      "w340"
+     ],
+     "ref": "sage_saga/the_sacrafice#w340",
+     "source": "text match"
+    },
+    {
+     "line": 43,
+     "occ": [
+      "w340occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w340occ2",
+     "source": "text match"
+    },
+    {
+     "line": 47,
+     "occ": [
+      "w340occ3"
+     ],
+     "ref": "sage_saga/the_sacrafice#w340occ3",
+     "source": "text match"
+    },
+    {
+     "line": 53,
+     "occ": [
+      "w340occ4"
+     ],
+     "ref": "sage_saga/the_sacrafice#w340occ4",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    },
+    {
+     "line": 55,
+     "occ": [
+      "w340occ5"
+     ],
+     "ref": "sage_saga/the_sacrafice#w340occ5",
+     "source": "text match"
+    },
+    {
+     "line": 59,
+     "occ": [
+      "w340occ6"
+     ],
+     "ref": "sage_saga/the_sacrafice#w340occ6",
+     "source": "text match"
+    },
+    {
+     "line": 73,
+     "occ": [],
+     "ref": null,
+     "source": "text match"
+    },
+    {
+     "line": 83,
+     "occ": [
+      "w340occ7"
+     ],
+     "ref": "sage_saga/the_sacrafice#w340occ7",
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 7,
+   "location_ref": "sage_saga/the_sacrafice#w340occ4"
+  },
+  {
+   "surface": "refuge",
+   "count": 1,
+   "lines": [
+    25
+   ],
+   "mentions": [
+    {
+     "line": 25,
+     "occ": [
+      "w5321"
+     ],
+     "ref": "sage_saga/the_sacrafice#w5321",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w5321"
+  },
+  {
+   "surface": "shelter",
+   "count": 2,
+   "lines": [
+    26,
+    41
+   ],
+   "mentions": [
+    {
+     "line": 26,
+     "occ": [
+      "w1734"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1734",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    },
+    {
+     "line": 41,
+     "occ": [
+      "w1734occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1734occ2",
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "sage_saga/the_sacrafice#w1734"
+  },
+  {
+   "surface": "tectonic plates",
+   "count": 1,
+   "lines": [
+    30
+   ],
+   "mentions": [
+    {
+     "line": 30,
+     "occ": [
+      "w431",
+      "w157"
+     ],
+     "ref": "sage_saga/the_sacrafice#w431",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w431"
+  },
+  {
+   "surface": "water",
+   "count": 11,
+   "lines": [
+    30,
+    33,
+    43,
+    47,
+    48,
+    55,
+    59,
+    73,
+    81,
+    83,
+    116
+   ],
+   "mentions": [
+    {
+     "line": 30,
+     "occ": [
+      "w571"
+     ],
+     "ref": "sage_saga/the_sacrafice#w571",
+     "source": "text match"
+    },
+    {
+     "line": 33,
+     "occ": [
+      "w571occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w571occ2",
+     "source": "text match"
+    },
+    {
+     "line": 43,
+     "occ": [
+      "w571occ3"
+     ],
+     "ref": "sage_saga/the_sacrafice#w571occ3",
+     "source": "text match"
+    },
+    {
+     "line": 47,
+     "occ": [
+      "w571occ4"
+     ],
+     "ref": "sage_saga/the_sacrafice#w571occ4",
+     "source": "text match"
+    },
+    {
+     "line": 48,
+     "occ": [
+      "w571occ5"
+     ],
+     "ref": "sage_saga/the_sacrafice#w571occ5",
+     "source": "text match"
+    },
+    {
+     "line": 55,
+     "occ": [
+      "w571occ6"
+     ],
+     "ref": "sage_saga/the_sacrafice#w571occ6",
+     "source": "text match"
+    },
+    {
+     "line": 59,
+     "occ": [
+      "w571occ7"
+     ],
+     "ref": "sage_saga/the_sacrafice#w571occ7",
+     "source": "text match"
+    },
+    {
+     "line": 73,
+     "occ": [],
+     "ref": null,
+     "source": "text match"
+    },
+    {
+     "line": 81,
+     "occ": [
+      "w571occ8"
+     ],
+     "ref": "sage_saga/the_sacrafice#w571occ8",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    },
+    {
+     "line": 83,
+     "occ": [
+      "w571occ9"
+     ],
+     "ref": "sage_saga/the_sacrafice#w571occ9",
+     "source": "text match"
+    },
+    {
+     "line": 116,
+     "occ": [
+      "w571occ11"
+     ],
+     "ref": "sage_saga/the_sacrafice#w571occ11",
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [
+    "Water"
+   ],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 10,
+   "location_ref": "sage_saga/the_sacrafice#w571occ8"
+  },
+  {
+   "surface": "ice formations",
+   "count": 1,
+   "lines": [
+    35
+   ],
+   "mentions": [
+    {
+     "line": 35,
+     "occ": [
+      "w1030occ5",
+      "w1389"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1030occ5",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w1030occ5"
+  },
+  {
+   "surface": "their cave",
+   "count": 1,
+   "lines": [
+    35
+   ],
+   "mentions": [
+    {
+     "line": 35,
+     "occ": [
+      "w48occ3",
+      "w4922occ3"
+     ],
+     "ref": "sage_saga/the_sacrafice#w48occ3",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w48occ3"
+  },
+  {
+   "surface": "the cave walls",
+   "count": 1,
+   "lines": [
+    39
+   ],
+   "mentions": [
+    {
+     "line": 39,
+     "occ": [
+      "w20occ40",
+      "w4922occ4",
+      "w1114"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ40",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w20occ40"
+  },
+  {
+   "surface": "the cave ceiling",
+   "count": 1,
+   "lines": [
+    44
+   ],
+   "mentions": [
+    {
+     "line": 44,
+     "occ": [
+      "w20occ51",
+      "w4922occ5",
+      "w4928"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ51",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w20occ51"
+  },
+  {
+   "surface": "rushing water",
+   "count": 1,
+   "lines": [
+    48
+   ],
+   "mentions": [
+    {
+     "line": 48,
+     "occ": [
+      "w6060",
+      "w571occ5"
+     ],
+     "ref": "sage_saga/the_sacrafice#w6060",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w6060"
+  },
+  {
+   "surface": "continents",
+   "count": 4,
+   "lines": [
+    53,
+    73,
+    85,
+    139
+   ],
+   "mentions": [
+    {
+     "line": 53,
+     "occ": [
+      "w568"
+     ],
+     "ref": "sage_saga/the_sacrafice#w568",
+     "source": "text match"
+    },
+    {
+     "line": 73,
+     "occ": [],
+     "ref": null,
+     "source": "text match"
+    },
+    {
+     "line": 85,
+     "occ": [
+      "w568occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w568occ2",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    },
+    {
+     "line": 139,
+     "occ": [
+      "w568occ3"
+     ],
+     "ref": "sage_saga/the_sacrafice#w568occ3",
+     "source": "text match"
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 3,
+   "location_ref": "sage_saga/the_sacrafice#w568occ2"
+  },
+  {
+   "surface": "the stone",
+   "count": 2,
+   "lines": [
+    55,
+    83
+   ],
+   "mentions": [
+    {
+     "line": 55,
+     "occ": [
+      "w20occ76",
+      "w340occ5"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ76",
+     "source": "text match"
+    },
+    {
+     "line": 83,
+     "occ": [
+      "w20occ103",
+      "w340occ7"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ103",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "sage_saga/the_sacrafice#w20occ103"
+  },
+  {
+   "surface": "the water",
+   "count": 2,
+   "lines": [
+    55,
+    83
+   ],
+   "mentions": [
+    {
+     "line": 55,
+     "occ": [
+      "w20occ77",
+      "w571occ6"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ77",
+     "source": "text match"
+    },
+    {
+     "line": 83,
+     "occ": [
+      "w20occ102",
+      "w571occ9"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ102",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "sage_saga/the_sacrafice#w20occ102"
+  },
+  {
+   "surface": "the stones",
+   "count": 1,
+   "lines": [
+    57
+   ],
+   "mentions": [
+    {
+     "line": 57,
+     "occ": [
+      "w20occ85",
+      "w1886"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ85",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w20occ85"
+  },
+  {
+   "surface": "the ice",
+   "count": 1,
+   "lines": [
+    57
+   ],
+   "mentions": [
+    {
+     "line": 57,
+     "occ": [
+      "w20occ86",
+      "w1030occ8"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ86",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w20occ86"
+  },
+  {
+   "surface": "the approaching waters",
+   "count": 1,
+   "lines": [
+    57
+   ],
+   "mentions": [
+    {
+     "line": 57,
+     "occ": [
+      "w20occ87",
+      "w168",
+      "w2741occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ87",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w20occ87"
+  },
+  {
+   "surface": "ancient stone",
+   "count": 1,
+   "lines": [
+    59
+   ],
+   "mentions": [
+    {
+     "line": 59,
+     "occ": [
+      "w821occ4",
+      "w340occ6"
+     ],
+     "ref": "sage_saga/the_sacrafice#w821occ4",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w821occ4"
+  },
+  {
+   "surface": "Transformed Sol-3 Surface",
+   "count": 1,
+   "lines": [
+    70
+   ],
+   "mentions": [
+    {
+     "line": 70,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "region",
+     "type_given": "region",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [
+    "capitalised mid-sentence"
+   ],
+   "variants": [],
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": null
+  },
+  {
+   "surface": "Planetary Matrix",
+   "count": 1,
+   "lines": [
+    70
+   ],
+   "mentions": [
+    {
+     "line": 70,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "region",
+     "type_given": "region",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [
+    "capitalised mid-sentence"
+   ],
+   "variants": [],
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": null
+  },
+  {
+   "surface": "Water",
+   "count": 1,
+   "lines": [
+    81
+   ],
+   "mentions": [
+    {
+     "line": 81,
+     "occ": [
+      "w208"
+     ],
+     "ref": "sage_saga/the_sacrafice#w208",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [
+    "water"
+   ],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w208"
+  },
+  {
+   "surface": "the mountains",
+   "count": 1,
+   "lines": [
+    81
+   ],
+   "mentions": [
+    {
+     "line": 81,
+     "occ": [
+      "w20occ95",
+      "w2184"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ95",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w20occ95"
+  },
+  {
+   "surface": "storm wind",
+   "count": 1,
+   "lines": [
+    83
+   ],
+   "mentions": [
+    {
+     "line": 83,
+     "occ": [
+      "w4716occ6",
+      "w579"
+     ],
+     "ref": "sage_saga/the_sacrafice#w4716occ6",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w4716occ6"
+  },
+  {
+   "surface": "wind",
+   "count": 3,
+   "lines": [
+    83,
+    116,
+    163
+   ],
+   "mentions": [
+    {
+     "line": 83,
+     "occ": [
+      "w579"
+     ],
+     "ref": "sage_saga/the_sacrafice#w579",
+     "source": "text match"
+    },
+    {
+     "line": 116,
+     "occ": [
+      "w579occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w579occ2",
+     "source": "text match"
+    },
+    {
+     "line": 163,
+     "occ": [
+      "w579occ3"
+     ],
+     "ref": "sage_saga/the_sacrafice#w579occ3",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 2,
+   "location_ref": "sage_saga/the_sacrafice#w579occ3"
+  },
+  {
+   "surface": "lightning",
+   "count": 1,
+   "lines": [
+    83
+   ],
+   "mentions": [
+    {
+     "line": 83,
+     "occ": [
+      "w6078"
+     ],
+     "ref": "sage_saga/the_sacrafice#w6078",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w6078"
+  },
+  {
+   "surface": "quantum foam",
+   "count": 4,
+   "lines": [
+    83,
+    109,
+    130,
+    149
+   ],
+   "mentions": [
+    {
+     "line": 83,
+     "occ": [
+      "w150occ2",
+      "w1013"
+     ],
+     "ref": "sage_saga/the_sacrafice#w150occ2",
+     "source": "text match"
+    },
+    {
+     "line": 109,
+     "occ": [
+      "w150occ3",
+      "w1013occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w150occ3",
+     "source": "text match"
+    },
+    {
+     "line": 130,
+     "occ": [],
+     "ref": null,
+     "source": "text match"
+    },
+    {
+     "line": 149,
+     "occ": [
+      "w150occ6",
+      "w1013occ3"
+     ],
+     "ref": "sage_saga/the_sacrafice#w150occ6",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 3,
+   "location_ref": "sage_saga/the_sacrafice#w150occ6"
+  },
+  {
+   "surface": "water molecules",
+   "count": 1,
+   "lines": [
+    84
+   ],
+   "mentions": [
+    {
+     "line": 84,
+     "occ": [
+      "w571occ10",
+      "w5859occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w571occ10",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w571occ10"
+  },
+  {
+   "surface": "new ones",
+   "count": 1,
+   "lines": [
+    85
+   ],
+   "mentions": [
+    {
+     "line": 85,
+     "occ": [
+      "w523occ3",
+      "w1377occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w523occ3",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w523occ3"
+  },
+  {
+   "surface": "the entire biosphere",
+   "count": 1,
+   "lines": [
+    85
+   ],
+   "mentions": [
+    {
+     "line": 85,
+     "occ": [
+      "w20occ111",
+      "w381occ2",
+      "w5660occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w20occ111",
+     "source": "model",
+     "type": "region",
+     "type_given": "region",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w20occ111"
+  },
+  {
+   "surface": "Island Mountain Peak",
+   "count": 1,
+   "lines": [
+    98
+   ],
+   "mentions": [
+    {
+     "line": 98,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [
+    "capitalised mid-sentence"
+   ],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": null
+  },
+  {
+   "surface": "an island",
+   "count": 2,
+   "lines": [
+    101,
+    108
+   ],
+   "mentions": [
+    {
+     "line": 101,
+     "occ": [],
+     "ref": null,
+     "source": "text match"
+    },
+    {
+     "line": 108,
+     "occ": [
+      "w1138",
+      "w2063"
+     ],
+     "ref": "sage_saga/the_sacrafice#w1138",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "sage_saga/the_sacrafice#w1138"
+  },
+  {
+   "surface": "a sea",
+   "count": 1,
+   "lines": [
+    108
+   ],
+   "mentions": [
+    {
+     "line": 108,
+     "occ": [
+      "w27occ8",
+      "w462"
+     ],
+     "ref": "sage_saga/the_sacrafice#w27occ8",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w27occ8"
+  },
+  {
+   "surface": "Hidden Sanctuary",
+   "count": 1,
+   "lines": [
+    127
+   ],
+   "mentions": [
+    {
+     "line": 127,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [
+    "capitalised mid-sentence"
+   ],
+   "variants": [
+    "hidden sanctuary"
+   ],
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": null
+  },
+  {
+   "surface": "Transformed World",
+   "count": 1,
+   "lines": [
+    127
+   ],
+   "mentions": [
+    {
+     "line": 127,
+     "occ": [],
+     "ref": null,
+     "source": "model",
+     "type": "region",
+     "type_given": "region",
+     "named": true
+    }
+   ],
+   "unsure": false,
+   "styling": [
+    "capitalised mid-sentence"
+   ],
+   "variants": [],
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": null
+  },
+  {
+   "surface": "hidden sanctuary",
+   "count": 2,
+   "lines": [
+    130,
+    153
+   ],
+   "mentions": [
+    {
+     "line": 130,
+     "occ": [],
+     "ref": null,
+     "source": "text match"
+    },
+    {
+     "line": 153,
+     "occ": [
+      "w2715",
+      "w4884"
+     ],
+     "ref": "sage_saga/the_sacrafice#w2715",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [
+    "Hidden Sanctuary"
+   ],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 1,
+   "location_ref": "sage_saga/the_sacrafice#w2715"
+  },
+  {
+   "surface": "sanctuary",
+   "count": 3,
+   "lines": [
+    130,
+    153,
+    163
+   ],
+   "mentions": [
+    {
+     "line": 130,
+     "occ": [],
+     "ref": null,
+     "source": "text match"
+    },
+    {
+     "line": 153,
+     "occ": [
+      "w4884"
+     ],
+     "ref": "sage_saga/the_sacrafice#w4884",
+     "source": "text match"
+    },
+    {
+     "line": 163,
+     "occ": [
+      "w4884occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w4884occ2",
+     "source": "model",
+     "type": "structure",
+     "type_given": "structure",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 2,
+   "location_ref": "sage_saga/the_sacrafice#w4884occ2"
+  },
+  {
+   "surface": "new continents",
+   "count": 1,
+   "lines": [
+    139
+   ],
+   "mentions": [
+    {
+     "line": 139,
+     "occ": [
+      "w523occ8",
+      "w568occ3"
+     ],
+     "ref": "sage_saga/the_sacrafice#w523occ8",
+     "source": "model",
+     "type": "terrain",
+     "type_given": "terrain",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w523occ8"
+  },
+  {
+   "surface": "crystalline formations",
+   "count": 1,
+   "lines": [
+    153
+   ],
+   "mentions": [
+    {
+     "line": 153,
+     "occ": [
+      "w36occ4",
+      "w1389occ2"
+     ],
+     "ref": "sage_saga/the_sacrafice#w36occ4",
+     "source": "model",
+     "type": "material",
+     "type_given": "material",
+     "named": false
+    }
+   ],
+   "unsure": false,
+   "styling": [],
+   "variants": [],
+   "types": [
+    "material"
+   ],
+   "named": false,
+   "model_count": 1,
+   "text_match_count": 0,
+   "location_ref": "sage_saga/the_sacrafice#w36occ4"
+  }
+ ],
+ "unverified": [],
+ "unparsed": [],
+ "calls": [
+  {
+   "seconds": 3.9,
+   "truncated": false,
+   "prompt_tokens": 1507,
+   "generated_tokens": 132,
+   "thinking_chars": 0,
+   "lines": [
+    4,
+    34
+   ]
+  },
+  {
+   "seconds": 2.4,
+   "truncated": false,
+   "prompt_tokens": 1514,
+   "generated_tokens": 57,
+   "thinking_chars": 0,
+   "lines": [
+    35,
+    56
+   ]
+  },
+  {
+   "seconds": 4.5,
+   "truncated": false,
+   "prompt_tokens": 1618,
+   "generated_tokens": 160,
+   "thinking_chars": 0,
+   "lines": [
+    57,
+    110
+   ]
+  },
+  {
+   "seconds": 2.4,
+   "truncated": false,
+   "prompt_tokens": 1522,
+   "generated_tokens": 56,
+   "thinking_chars": 0,
+   "lines": [
+    111,
+    155
+   ]
+  },
+  {
+   "seconds": 0.9,
+   "truncated": false,
+   "prompt_tokens": 595,
+   "generated_tokens": 16,
+   "thinking_chars": 0,
+   "lines": [
+    157,
+    169
+   ]
+  }
+ ],
+ "counts": {
+  "entries": 48,
+  "mentions": 86,
+  "model_mentions": 52,
+  "text_match_mentions": 34,
+  "unsure_entries": 0,
+  "unverified": 0,
+  "unparsed_lines": 0,
+  "calls": 5,
+  "truncated_calls": 0,
+  "rejected": 0,
+  "incomplete_lines": 0,
+  "named_entries": 8,
+  "type_structure": 9,
+  "type_terrain": 14,
+  "type_region": 4,
+  "type_material": 21,
+  "type_not_place": 0,
+  "type_ambiguous": 0,
+  "type_untyped": 0
+ },
+ "rejected": [],
+ "incomplete": [],
+ "seconds_total": 14.2,
+ "chapter_number": "019",
+ "source": {
+  "path": "book_04_sage_saga/019_the_sacrafice.md",
+  "sha256": "7bf24c97531a67ee6c97d2eac93d5eb9f356a089bfd61a94a015a96c8fa2a9d2"
+ },
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "chunk": 6000,
+  "think": false,
+  "prompt_sha": "edabc38771f6"
+ }
+}

@@ -1,0 +1,7322 @@
+{
+ "chapter": "bureaucratic_debt/arrival_in_fire",
+ "basis": "descriptions stated in the text about places found by Pass 1; model reading, unreviewed; no inferred relations",
+ "places": [
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w15266",
+   "surface": "Pyroclast",
+   "types": [
+    "region"
+   ],
+   "named": true,
+   "anchor_lines": [
+    6,
+    139,
+    408
+   ],
+   "context_lines": [
+    4,
+    6,
+    8,
+    137,
+    139,
+    141,
+    406,
+    408,
+    410
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "ash-choked sky the color of a fresh bruise",
+     "occ": [
+      "w447",
+      "p189occ3",
+      "w446",
+      "w445",
+      "w20",
+      "w1504",
+      "w38",
+      "w27occ4",
+      "w7657",
+      "w15543"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w447"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "Twin suns burned",
+     "occ": [
+      "w7701",
+      "w3136",
+      "w4571"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7701"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "Below them stretched pure, multi-faction chaos",
+     "occ": [
+      "w2843",
+      "w147",
+      "w1020",
+      "w39",
+      "p26",
+      "w4830",
+      "p189occ4",
+      "w2700",
+      "w67"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2843"
+    },
+    {
+     "line": 139,
+     "aspect": "structure",
+     "words": "deepest, hottest, and most collapsed maze",
+     "occ": [
+      "w301",
+      "p26occ73",
+      "w15606",
+      "p26occ74",
+      "w24occ18",
+      "w183",
+      "w1910occ3",
+      "w10484occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w301"
+    },
+    {
+     "line": 408,
+     "aspect": "light_atmosphere",
+     "words": "landscape of fire and ash",
+     "occ": [
+      "w782occ3",
+      "w38occ111",
+      "w3135occ18",
+      "w24occ59",
+      "w447occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w782occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 6,
+     "aspect": "new place",
+     "words": "Pyroclast",
+     "occ": [
+      "w15266"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15266"
+    },
+    {
+     "line": 139,
+     "aspect": "new place",
+     "words": "Pyroclast",
+     "occ": [
+      "w15266occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15266occ2"
+    },
+    {
+     "line": 408,
+     "aspect": "new place",
+     "words": "Pyroclast",
+     "occ": [
+      "w15266occ7"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15266occ7"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.5,
+    "truncated": false,
+    "prompt_tokens": 589,
+    "generated_tokens": 109,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w445",
+   "surface": "sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8,
+    39
+   ],
+   "context_lines": [
+    6,
+    8,
+    10,
+    37,
+    39,
+    41
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "ash-choked sky",
+     "occ": [
+      "w447",
+      "p189occ3",
+      "w446",
+      "w445"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w447"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "the color of a fresh bruise",
+     "occ": [
+      "w20",
+      "w1504",
+      "w38",
+      "w27occ4",
+      "w7657",
+      "w15543"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "Twin suns burned through",
+     "occ": [
+      "w7701",
+      "w3136",
+      "w4571",
+      "w35"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7701"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w2843",
+   "surface": "Below them",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    8
+   ],
+   "context_lines": [
+    6,
+    8,
+    10
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "ash-choked sky the color of a fresh bruise",
+     "occ": [
+      "w447",
+      "p189occ3",
+      "w446",
+      "w445",
+      "w20",
+      "w1504",
+      "w38",
+      "w27occ4",
+      "w7657",
+      "w15543"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w447"
+    },
+    {
+     "line": 8,
+     "aspect": "light_atmosphere",
+     "words": "Twin suns burned",
+     "occ": [
+      "w7701",
+      "w3136",
+      "w4571"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7701"
+    },
+    {
+     "line": 8,
+     "aspect": "terrain",
+     "words": "pure, multi-faction chaos",
+     "occ": [
+      "w39",
+      "p26",
+      "w4830",
+      "p189occ4",
+      "w2700",
+      "w67"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w39"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 8,
+     "aspect": "new place",
+     "words": "Pyroclast"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 443,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ131",
+   "surface": "the sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    235
+   ],
+   "context_lines": [
+    233,
+    235,
+    237
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 235,
+     "aspect": "light_atmosphere",
+     "words": "brilliant corona of heat around him",
+     "occ": [
+      "w7434",
+      "w15655",
+      "w38occ59",
+      "w536occ6",
+      "w267occ4",
+      "w3149occ7"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7434"
+    },
+    {
+     "line": 235,
+     "aspect": "light_atmosphere",
+     "words": "the sky",
+     "occ": [
+      "w20occ131",
+      "w445occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ131"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 524,
+    "generated_tokens": 28,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w268",
+   "surface": "planet's crust",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    13
+   ],
+   "context_lines": [
+    12,
+    13,
+    14
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 13,
+     "aspect": "structure",
+     "words": "planet's crust",
+     "occ": [
+      "w268",
+      "p117",
+      "w11497"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w268"
+    },
+    {
+     "line": 13,
+     "aspect": "terrain",
+     "words": "digging for something deep below",
+     "occ": [
+      "w8077",
+      "w324",
+      "w128",
+      "w494",
+      "w416"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w8077"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 13,
+     "aspect": "new place",
+     "words": "VALDRASIL-backed Anunnaki constructs",
+     "occ": [
+      "w13055",
+      "p189occ8",
+      "w1558",
+      "w2976",
+      "w3399"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13055"
+    },
+    {
+     "line": 13,
+     "aspect": "new place",
+     "words": "massive biomechanical horrors",
+     "occ": [
+      "w420",
+      "w15549",
+      "w12854"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w420"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 47,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w11497occ2",
+   "surface": "crust",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    83
+   ],
+   "context_lines": [
+    81,
+    83,
+    85
+   ],
+   "status": "unresolved",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [
+    {
+     "line": 83,
+     "aspect": "new place",
+     "words": "the chamber"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 83,
+     "aspect": "new place",
+     "words": "The planet",
+     "occ": [
+      "w10occ12",
+      "w268occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ12"
+    },
+    {
+     "line": 83,
+     "aspect": "new place",
+     "words": "The war",
+     "occ": [
+      "w10occ14",
+      "w4695"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ14"
+    },
+    {
+     "line": 83,
+     "aspect": "new place",
+     "words": "the planetary systems",
+     "occ": [
+      "w20occ32",
+      "w103",
+      "w2649"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ32"
+    },
+    {
+     "line": 85,
+     "aspect": "new place",
+     "words": "The fist",
+     "occ": [
+      "w10occ15",
+      "w623occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ15"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 485,
+    "generated_tokens": 46,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w196occ2",
+   "surface": "ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    59
+   ],
+   "context_lines": [
+    57,
+    59,
+    61
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 59,
+     "aspect": "terrain",
+     "words": "ground-shaking impact",
+     "occ": [
+      "w196occ2",
+      "p189occ19",
+      "w10079",
+      "w534"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w196occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 537,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w4887",
+   "surface": "dig-sites",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    15
+   ],
+   "context_lines": [
+    14,
+    15,
+    17
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 15,
+     "aspect": "new place",
+     "words": "Anunnaki dig-sites",
+     "occ": [
+      "w2976occ2",
+      "w4887",
+      "p189occ13",
+      "w1359"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2976occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 459,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w268occ3",
+   "surface": "planet",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    51
+   ],
+   "context_lines": [
+    49,
+    51,
+    53
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 51,
+     "aspect": "light_atmosphere",
+     "words": "superheated updrafts",
+     "occ": [
+      "w12771",
+      "w15569"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w12771"
+    },
+    {
+     "line": 51,
+     "aspect": "terrain",
+     "words": "carnage below",
+     "occ": [
+      "w3668",
+      "w416occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3668"
+    },
+    {
+     "line": 53,
+     "aspect": "structure",
+     "words": "falling debris",
+     "occ": [
+      "w1134",
+      "w124"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1134"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 51,
+     "aspect": "new place",
+     "words": "Aetheric Coil"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 51,
+     "aspect": "new place",
+     "words": "Aelxion",
+     "occ": [
+      "w13038occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13038occ4"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w13886",
+   "surface": "Magma vents",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    17
+   ],
+   "context_lines": [
+    15,
+    17,
+    19
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 17,
+     "aspect": "water",
+     "words": "molten rock",
+     "occ": [
+      "w1681",
+      "w632"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1681"
+    },
+    {
+     "line": 17,
+     "aspect": "light_atmosphere",
+     "words": "fire",
+     "occ": [
+      "w3135occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3135occ3"
+    },
+    {
+     "line": 17,
+     "aspect": "light_atmosphere",
+     "words": "choked air",
+     "occ": [
+      "w446occ2",
+      "w1245occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w446occ2"
+    },
+    {
+     "line": 19,
+     "aspect": "light_atmosphere",
+     "words": "heat",
+     "occ": [
+      "w536"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w536"
+    },
+    {
+     "line": 19,
+     "aspect": "light_atmosphere",
+     "words": "Ambient Temperature: 127°C",
+     "occ": [
+      "w11568",
+      "w1285",
+      "p4occ3",
+      "w15555",
+      "p14892",
+      "w14893"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w11568"
+    },
+    {
+     "line": 19,
+     "aspect": "light_atmosphere",
+     "words": "Atmospheric Toxicity: Extreme",
+     "occ": [
+      "w171",
+      "w15556",
+      "p4occ4",
+      "w10963"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w171"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 17,
+     "aspect": "new place",
+     "words": "the planet",
+     "occ": [
+      "w20occ5",
+      "w268occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ5"
+    },
+    {
+     "line": 17,
+     "aspect": "new place",
+     "words": "the landscape",
+     "occ": [
+      "w20occ6",
+      "w782"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ6"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 492,
+    "generated_tokens": 89,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w782",
+   "surface": "landscape",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    17
+   ],
+   "context_lines": [
+    15,
+    17,
+    19
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 17,
+     "aspect": "appearance",
+     "words": "hemorrhaging",
+     "occ": [
+      "w15554"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15554"
+    },
+    {
+     "line": 17,
+     "aspect": "terrain",
+     "words": "Magma vents exploded randomly across the landscape",
+     "occ": [
+      "w13886",
+      "w230",
+      "w2498",
+      "w2787",
+      "w84",
+      "w20occ6",
+      "w782"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13886"
+    },
+    {
+     "line": 17,
+     "aspect": "light_atmosphere",
+     "words": "vomiting fire and molten rock into the already choked air",
+     "occ": [
+      "w13068",
+      "w3135occ3",
+      "w24occ3",
+      "w1681",
+      "w632",
+      "w65occ2",
+      "w20occ7",
+      "w858",
+      "w446occ2",
+      "w1245occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13068"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 17,
+     "aspect": "water",
+     "words": "none"
+    },
+    {
+     "line": 17,
+     "aspect": "vegetation",
+     "words": "none"
+    },
+    {
+     "line": 17,
+     "aspect": "structure",
+     "words": "none"
+    },
+    {
+     "line": 17,
+     "aspect": "surroundings",
+     "words": "none"
+    },
+    {
+     "line": 17,
+     "aspect": "spatial",
+     "words": "none"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 17,
+     "aspect": "new place",
+     "words": "the planet",
+     "occ": [
+      "w20occ5",
+      "w268occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 490,
+    "generated_tokens": 86,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w6822",
+   "surface": "Geralt's armor",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    19
+   ],
+   "context_lines": [
+    17,
+    19,
+    21
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 19,
+     "aspect": "structure",
+     "words": "armor",
+     "occ": [
+      "w7457"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7457"
+    },
+    {
+     "line": 19,
+     "aspect": "light_atmosphere",
+     "words": "heat",
+     "occ": [
+      "w536"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w536"
+    },
+    {
+     "line": 19,
+     "aspect": "light_atmosphere",
+     "words": "Ambient Temperature: 127°C",
+     "occ": [
+      "w11568",
+      "w1285",
+      "p4occ3",
+      "w15555",
+      "p14892",
+      "w14893"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w11568"
+    },
+    {
+     "line": 19,
+     "aspect": "light_atmosphere",
+     "words": "Atmospheric Toxicity: Extreme",
+     "occ": [
+      "w171",
+      "w15556",
+      "p4occ4",
+      "w10963"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w171"
+    },
+    {
+     "line": 19,
+     "aspect": "light_atmosphere",
+     "words": "Survival Estimate: 17 minutes without protection",
+     "occ": [
+      "w8312",
+      "w4190",
+      "p4occ5",
+      "w3807",
+      "w1690",
+      "w356",
+      "w1747"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w8312"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 496,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w4537",
+   "surface": "wings",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    19
+   ],
+   "context_lines": [
+    17,
+    19,
+    21
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 19,
+     "aspect": "structure",
+     "words": "wings",
+     "occ": [
+      "w4537"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4537"
+    },
+    {
+     "line": 19,
+     "aspect": "light_atmosphere",
+     "words": "heat hit them like a physical wall",
+     "occ": [
+      "w536",
+      "w1148",
+      "w147occ3",
+      "w32",
+      "w27occ8",
+      "w192",
+      "w1709"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w536"
+    },
+    {
+     "line": 19,
+     "aspect": "light_atmosphere",
+     "words": "Ambient Temperature: 127°C",
+     "occ": [
+      "w11568",
+      "w1285",
+      "p4occ3",
+      "w15555",
+      "p14892",
+      "w14893"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w11568"
+    },
+    {
+     "line": 19,
+     "aspect": "light_atmosphere",
+     "words": "Atmospheric Toxicity: Extreme",
+     "occ": [
+      "w171",
+      "w15556",
+      "p4occ4",
+      "w10963"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w171"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 493,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w15557",
+   "surface": "hellscape",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    25
+   ],
+   "context_lines": [
+    23,
+    25,
+    27
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 25,
+     "aspect": "new place",
+     "words": "the hellscape",
+     "occ": [
+      "w20occ10",
+      "w15557"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ10"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 425,
+    "generated_tokens": 11,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w9129",
+   "surface": "dragon armor's wings",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    25
+   ],
+   "context_lines": [
+    23,
+    25,
+    27
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 25,
+     "aspect": "appearance",
+     "words": "shedding molten ash",
+     "occ": [
+      "w15558",
+      "w1681occ2",
+      "w447occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15558"
+    },
+    {
+     "line": 25,
+     "aspect": "structure",
+     "words": "dragon armor's wings",
+     "occ": [
+      "w9129",
+      "w7457occ2",
+      "p117occ3",
+      "w4537occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w9129"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 426,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w4858",
+   "surface": "burning maze",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    33
+   ],
+   "context_lines": [
+    31,
+    33,
+    35
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 33,
+     "aspect": "new place",
+     "words": "the burning maze",
+     "occ": [
+      "w20occ14",
+      "w4858",
+      "w10484"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ14"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w15131",
+   "surface": "SPIRE",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    35
+   ],
+   "context_lines": [
+    33,
+    35,
+    37
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 433,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ238",
+   "surface": "the Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    388
+   ],
+   "context_lines": [
+    386,
+    388,
+    390
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 388,
+     "aspect": "light_atmosphere",
+     "words": "scent of ozone",
+     "occ": [
+      "w1315occ2",
+      "w38occ103",
+      "w9894"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1315occ2"
+    },
+    {
+     "line": 388,
+     "aspect": "structure",
+     "words": "pulse of the Spire",
+     "occ": [
+      "w1838occ5",
+      "w38occ105",
+      "w20occ238",
+      "w11128occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1838occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 518,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w11128",
+   "surface": "Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    47,
+    71
+   ],
+   "context_lines": [
+    45,
+    47,
+    49,
+    69,
+    71,
+    73
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 71,
+     "aspect": "structure",
+     "words": "a crystalline structure of obsidian and frozen fire",
+     "occ": [
+      "w27occ26",
+      "w36",
+      "w1594",
+      "w38occ18",
+      "w4603",
+      "w24occ9",
+      "w1921",
+      "w3135occ7"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ26"
+    },
+    {
+     "line": 71,
+     "aspect": "terrain",
+     "words": "at the edge of the massive central caldera",
+     "occ": [
+      "w220occ4",
+      "w20occ26",
+      "w561",
+      "w38occ19",
+      "w20occ27",
+      "w420occ3",
+      "w2636",
+      "w13850"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w220occ4"
+    },
+    {
+     "line": 71,
+     "aspect": "material",
+     "words": "obsidian and frozen fire",
+     "occ": [
+      "w4603",
+      "w24occ9",
+      "w1921",
+      "w3135occ7"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4603"
+    },
+    {
+     "line": 71,
+     "aspect": "appearance",
+     "words": "marred by hairline fractures weeping molten light",
+     "occ": [
+      "w13093",
+      "w618",
+      "w14230",
+      "w4814",
+      "w7063",
+      "w1681occ3",
+      "w1136occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13093"
+    },
+    {
+     "line": 73,
+     "aspect": "light_atmosphere",
+     "words": "an oasis of comparative calm and crushing despair",
+     "occ": [
+      "w1138occ5",
+      "w15583",
+      "w38occ20",
+      "w15584",
+      "w3914",
+      "w24occ10",
+      "w1272",
+      "w3675"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1138occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 47,
+     "aspect": "new place",
+     "words": "the Spire",
+     "occ": [
+      "w20occ19",
+      "w11128"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ19"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 513,
+    "generated_tokens": 86,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w10occ18",
+   "surface": "The planet",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    153
+   ],
+   "context_lines": [
+    151,
+    153,
+    155
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 153,
+     "aspect": "new place",
+     "words": "Pyroclast",
+     "occ": [
+      "w15266occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15266occ3"
+    },
+    {
+     "line": 153,
+     "aspect": "new place",
+     "words": "Hydros Crystal",
+     "occ": [
+      "w15613",
+      "w6504"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15613"
+    },
+    {
+     "line": 155,
+     "aspect": "new place",
+     "words": "void-fire",
+     "occ": [
+      "w1123occ2",
+      "p176occ4",
+      "w3135occ10"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1123occ2"
+    },
+    {
+     "line": 155,
+     "aspect": "new place",
+     "words": "physical realm",
+     "occ": [
+      "w192occ2",
+      "w5106"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w192occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 521,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w7693occ2",
+   "surface": "Arcturian energy-ward",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    57
+   ],
+   "context_lines": [
+    55,
+    57,
+    59
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 57,
+     "aspect": "structure",
+     "words": "Arcturian energy-ward",
+     "occ": [
+      "w7693occ2",
+      "w375occ3",
+      "p189occ17",
+      "w11312"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7693occ2"
+    },
+    {
+     "line": 57,
+     "aspect": "appearance",
+     "words": "shimmering dome of blue light",
+     "occ": [
+      "w4844",
+      "w10372",
+      "w38occ11",
+      "w449",
+      "w1136occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4844"
+    },
+    {
+     "line": 57,
+     "aspect": "structure",
+     "words": "holding against a tide of Anunnaki constructs",
+     "occ": [
+      "w2162",
+      "w197occ2",
+      "w27occ18",
+      "w2739",
+      "w38occ12",
+      "w2976occ3",
+      "w3399occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2162"
+    },
+    {
+     "line": 57,
+     "aspect": "light_atmosphere",
+     "words": "blue light",
+     "occ": [
+      "w449",
+      "w1136occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w449"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 483,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w10372",
+   "surface": "dome",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    57
+   ],
+   "context_lines": [
+    55,
+    57,
+    59
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 57,
+     "aspect": "structure",
+     "words": "shimmering dome",
+     "occ": [
+      "w4844",
+      "w10372"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4844"
+    },
+    {
+     "line": 57,
+     "aspect": "material",
+     "words": "blue light",
+     "occ": [
+      "w449",
+      "w1136occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w449"
+    },
+    {
+     "line": 57,
+     "aspect": "light_atmosphere",
+     "words": "holding against a tide",
+     "occ": [
+      "w2162",
+      "w197occ2",
+      "w27occ18",
+      "w2739"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2162"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w2810",
+   "surface": "Chambers",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    61
+   ],
+   "context_lines": [
+    59,
+    61,
+    63
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 61,
+     "aspect": "new place",
+     "words": "Chambers",
+     "occ": [
+      "w2810"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2810"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 490,
+    "generated_tokens": 8,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w1372occ2",
+   "surface": "line",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    65
+   ],
+   "context_lines": [
+    63,
+    65,
+    67
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 65,
+     "aspect": "structure",
+     "words": "Geralt's armor",
+     "occ": [
+      "w6822occ7",
+      "p117occ9",
+      "w7457occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w6822occ7"
+    },
+    {
+     "line": 65,
+     "aspect": "material",
+     "words": "Anunnaki alloy",
+     "occ": [
+      "w2976occ4",
+      "w4567"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2976occ4"
+    },
+    {
+     "line": 65,
+     "aspect": "light_atmosphere",
+     "words": "showers of sparks",
+     "occ": [
+      "w15576",
+      "w38occ14",
+      "w7640"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15576"
+    },
+    {
+     "line": 65,
+     "aspect": "light_atmosphere",
+     "words": "glowing cherry-red",
+     "occ": [
+      "w1837",
+      "w15578",
+      "p189occ20",
+      "w794"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1837"
+    },
+    {
+     "line": 65,
+     "aspect": "light_atmosphere",
+     "words": "searing energy blasts",
+     "occ": [
+      "w7174",
+      "w375occ4",
+      "w12802"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7174"
+    },
+    {
+     "line": 65,
+     "aspect": "surroundings",
+     "words": "sea of madness",
+     "occ": [
+      "w462",
+      "w38occ16",
+      "w10088"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w462"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 66,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w462",
+   "surface": "sea",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    65
+   ],
+   "context_lines": [
+    63,
+    65,
+    67
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 65,
+     "aspect": "surroundings",
+     "words": "sea of madness",
+     "occ": [
+      "w462",
+      "w38occ16",
+      "w10088"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w462"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w13850",
+   "surface": "caldera",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    71
+   ],
+   "context_lines": [
+    69,
+    71,
+    73
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 71,
+     "aspect": "structure",
+     "words": "Spire—a crystalline structure of obsidian and frozen fire",
+     "occ": [
+      "w11128occ2",
+      "p9occ8",
+      "w27occ26",
+      "w36",
+      "w1594",
+      "w38occ18",
+      "w4603",
+      "w24occ9",
+      "w1921",
+      "w3135occ7"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w11128occ2"
+    },
+    {
+     "line": 71,
+     "aspect": "terrain",
+     "words": "edge of the massive central caldera",
+     "occ": [
+      "w561",
+      "w38occ19",
+      "w20occ27",
+      "w420occ3",
+      "w2636",
+      "w13850"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w561"
+    },
+    {
+     "line": 71,
+     "aspect": "appearance",
+     "words": "marred by hairline fractures weeping molten light",
+     "occ": [
+      "w13093",
+      "w618",
+      "w14230",
+      "w4814",
+      "w7063",
+      "w1681occ3",
+      "w1136occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13093"
+    },
+    {
+     "line": 73,
+     "aspect": "light_atmosphere",
+     "words": "crushing despair",
+     "occ": [
+      "w1272",
+      "w3675"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1272"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.4,
+    "truncated": false,
+    "prompt_tokens": 436,
+    "generated_tokens": 59,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w10occ53",
+   "surface": "The chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    318,
+    362
+   ],
+   "context_lines": [
+    316,
+    318,
+    320,
+    360,
+    362,
+    364
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 318,
+     "aspect": "appearance",
+     "words": "cramped and lethally hot",
+     "occ": [
+      "w15681",
+      "w24occ44",
+      "w15682",
+      "w1168occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15681"
+    },
+    {
+     "line": 318,
+     "aspect": "structure",
+     "words": "operating theater",
+     "occ": [
+      "w3838",
+      "w15473"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3838"
+    },
+    {
+     "line": 320,
+     "aspect": "material",
+     "words": "dragon armor",
+     "occ": [
+      "w9129occ6",
+      "w7457occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w9129occ6"
+    },
+    {
+     "line": 320,
+     "aspect": "light_atmosphere",
+     "words": "searing radiant heat",
+     "occ": [
+      "w7174occ3",
+      "w9165",
+      "w536occ12"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7174occ3"
+    },
+    {
+     "line": 362,
+     "aspect": "water",
+     "words": "geothermal energy",
+     "occ": [
+      "w14308occ2",
+      "w375occ10"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w14308occ2"
+    },
+    {
+     "line": 364,
+     "aspect": "structure",
+     "words": "ceiling",
+     "occ": [
+      "w4928occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4928occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 550,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w2662",
+   "surface": "chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    75,
+    77,
+    83
+   ],
+   "context_lines": [
+    73,
+    75,
+    77,
+    79,
+    81,
+    83,
+    85
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 75,
+     "aspect": "appearance",
+     "words": "cooler",
+     "occ": [
+      "w8827"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w8827"
+    },
+    {
+     "line": 75,
+     "aspect": "light_atmosphere",
+     "words": "air humming with a stabilizing frequency",
+     "occ": [
+      "w1245occ3",
+      "w6827",
+      "w88occ12",
+      "w27occ27",
+      "w2610",
+      "w1015"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1245occ3"
+    },
+    {
+     "line": 75,
+     "aspect": "structure",
+     "words": "suspended above a pool of shimmering liquid metal",
+     "occ": [
+      "w2491",
+      "w1213",
+      "w27occ28",
+      "w562",
+      "w38occ21",
+      "w4844occ2",
+      "w33",
+      "w6899"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2491"
+    },
+    {
+     "line": 77,
+     "aspect": "light_atmosphere",
+     "words": "reflecting the chamber's light",
+     "occ": [
+      "w4307",
+      "w20occ29",
+      "w2662occ2",
+      "p117occ11",
+      "w1136occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4307"
+    },
+    {
+     "line": 83,
+     "aspect": "surroundings",
+     "words": "The war outside damages the crust",
+     "occ": [
+      "w10occ14",
+      "w4695",
+      "w3299",
+      "w3883",
+      "w20occ33",
+      "w11497occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ14"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 600,
+    "generated_tokens": 64,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w562",
+   "surface": "pool",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    75
+   ],
+   "context_lines": [
+    73,
+    75,
+    77
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 75,
+     "aspect": "appearance",
+     "words": "shimmering liquid metal",
+     "occ": [
+      "w4844occ2",
+      "w33",
+      "w6899"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4844occ2"
+    },
+    {
+     "line": 75,
+     "aspect": "structure",
+     "words": "chamber",
+     "occ": [
+      "w2662"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2662"
+    },
+    {
+     "line": 75,
+     "aspect": "light_atmosphere",
+     "words": "cooler",
+     "occ": [
+      "w8827"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w8827"
+    },
+    {
+     "line": 75,
+     "aspect": "light_atmosphere",
+     "words": "air humming",
+     "occ": [
+      "w1245occ3",
+      "w6827"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1245occ3"
+    },
+    {
+     "line": 77,
+     "aspect": "light_atmosphere",
+     "words": "chamber's light",
+     "occ": [
+      "w2662occ2",
+      "p117occ11",
+      "w1136occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2662occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 449,
+    "generated_tokens": 50,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ178",
+   "surface": "the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    297,
+    332,
+    334,
+    372,
+    382,
+    398
+   ],
+   "context_lines": [
+    295,
+    297,
+    299,
+    330,
+    332,
+    334,
+    336,
+    370,
+    372,
+    374,
+    380,
+    382,
+    384,
+    396,
+    398,
+    400
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 295,
+     "aspect": "appearance",
+     "words": "a vast, spherical chamber",
+     "occ": [
+      "w27occ118",
+      "w2181",
+      "p26occ228",
+      "w15668",
+      "w2662occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ118"
+    },
+    {
+     "line": 295,
+     "aspect": "material",
+     "words": "walls were smooth, glassy",
+     "occ": [
+      "w1114occ6",
+      "w365occ8",
+      "w2732",
+      "p26occ229",
+      "w10918occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1114occ6"
+    },
+    {
+     "line": 295,
+     "aspect": "terrain",
+     "words": "scarred by ancient, violent flows",
+     "occ": [
+      "w4618",
+      "w618occ7",
+      "w821occ3",
+      "p26occ231",
+      "w987occ2",
+      "w358occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4618"
+    },
+    {
+     "line": 297,
+     "aspect": "structure",
+     "words": "connected to the chamber by thick, pulsating umbilical cords of crystalline flesh and metallic cabling",
+     "occ": [
+      "w1007",
+      "w71occ58",
+      "w20occ178",
+      "w2662occ7",
+      "w618occ8",
+      "w6862",
+      "p26occ233",
+      "w11613",
+      "w12438",
+      "w6954",
+      "w38occ80",
+      "w36occ3",
+      "w790",
+      "w24occ42",
+      "w7271occ2",
+      "w13173"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1007"
+    },
+    {
+     "line": 332,
+     "aspect": "appearance",
+     "words": "the chamber walls weep molten glass",
+     "occ": [
+      "w20occ203",
+      "w2662occ9",
+      "w1114occ7",
+      "w13763",
+      "w1681occ7",
+      "w1227occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ203"
+    },
+    {
+     "line": 332,
+     "aspect": "structure",
+     "words": "new cracks to race across the ceiling",
+     "occ": [
+      "w523occ2",
+      "w629",
+      "w71occ65",
+      "w10185occ2",
+      "w84occ2",
+      "w20occ204",
+      "w4928"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w523occ2"
+    },
+    {
+     "line": 334,
+     "aspect": "spatial",
+     "words": "trying to take the chamber with it",
+     "occ": [
+      "w1016occ2",
+      "w71occ66",
+      "w3968occ3",
+      "w20occ205",
+      "w2662occ10",
+      "w88occ36",
+      "w281occ45"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1016occ2"
+    },
+    {
+     "line": 372,
+     "aspect": "appearance",
+     "words": "the chamber imploded",
+     "occ": [
+      "w20occ227",
+      "w2662occ13",
+      "w14415"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ227"
+    },
+    {
+     "line": 382,
+     "aspect": "light_atmosphere",
+     "words": "The light in the chamber softened",
+     "occ": [
+      "w10occ73",
+      "w1136occ12",
+      "w19occ50",
+      "w20occ234",
+      "w2662occ15",
+      "w8101"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ73"
+    },
+    {
+     "line": 382,
+     "aspect": "material",
+     "words": "The hairline fractures in the walls ceased weeping molten light",
+     "occ": [
+      "w10occ74",
+      "w14230occ2",
+      "w4814occ3",
+      "w19occ51",
+      "w20occ235",
+      "w1114occ8",
+      "w2942occ2",
+      "w7063occ2",
+      "w1681occ8",
+      "w1136occ13"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ74"
+    },
+    {
+     "line": 398,
+     "aspect": "light_atmosphere",
+     "words": "A soft, silver-gold light coalesced in the center of the chamber",
+     "occ": [
+      "w233occ18",
+      "w1723",
+      "p26occ324",
+      "w7438occ2",
+      "p189occ59",
+      "w7454",
+      "w1136occ14",
+      "w11759",
+      "w19occ55",
+      "w20occ243",
+      "w2070occ3",
+      "w38occ106",
+      "w20occ244",
+      "w2662occ16"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w233occ18"
+    },
+    {
+     "line": 398,
+     "aspect": "structure",
+     "words": "Luminaire's emergency gate",
+     "occ": [
+      "w11797occ7",
+      "p117occ40",
+      "w5565occ2",
+      "w8675"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w11797occ7"
+    },
+    {
+     "line": 398,
+     "aspect": "spatial",
+     "words": "in the center of the chamber",
+     "occ": [
+      "w19occ55",
+      "w20occ243",
+      "w2070occ3",
+      "w38occ106",
+      "w20occ244",
+      "w2662occ16"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w19occ55"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 4.8,
+    "truncated": false,
+    "prompt_tokens": 973,
+    "generated_tokens": 208,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ38",
+   "surface": "the primary caldera nexus",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    93
+   ],
+   "context_lines": [
+    91,
+    93,
+    95
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 93,
+     "aspect": "spatial",
+     "words": "Deep in the primary caldera nexus",
+     "occ": [
+      "w4156",
+      "w19occ12",
+      "w20occ38",
+      "w948",
+      "w13850occ2",
+      "w3496"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4156"
+    },
+    {
+     "line": 95,
+     "aspect": "structure",
+     "words": "the caldera maze is collapsed",
+     "occ": [
+      "w20occ40",
+      "w13850occ3",
+      "w10484occ2",
+      "w237occ11",
+      "w1910"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ40"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 523,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ40",
+   "surface": "the caldera maze",
+   "types": [
+    "structure",
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    95,
+    243
+   ],
+   "context_lines": [
+    93,
+    95,
+    97,
+    241,
+    243,
+    245
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 95,
+     "aspect": "shape_size",
+     "words": "collapsed",
+     "occ": [
+      "w1910"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1910"
+    },
+    {
+     "line": 95,
+     "aspect": "terrain",
+     "words": "Impassable",
+     "occ": [
+      "w15597"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15597"
+    },
+    {
+     "line": 243,
+     "aspect": "light_atmosphere",
+     "words": "toxic heat",
+     "occ": [
+      "w12989",
+      "w536occ7"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w12989"
+    },
+    {
+     "line": 243,
+     "aspect": "terrain",
+     "words": "flooded",
+     "occ": [
+      "w1907"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1907"
+    },
+    {
+     "line": 243,
+     "aspect": "structure",
+     "words": "unstable",
+     "occ": [
+      "w4425"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4425"
+    },
+    {
+     "line": 243,
+     "aspect": "surroundings",
+     "words": "seismic ghosts",
+     "occ": [
+      "w2075",
+      "w4675"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2075"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 95,
+     "aspect": "new place",
+     "words": "the caldera maze",
+     "occ": [
+      "w20occ40",
+      "w13850occ3",
+      "w10484occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ40"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 670,
+    "generated_tokens": 64,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ225",
+   "surface": "the path",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    370
+   ],
+   "context_lines": [
+    368,
+    370,
+    372
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 368,
+     "aspect": "terrain",
+     "words": "There was no path back",
+     "occ": [
+      "w4648occ3",
+      "w69occ69",
+      "w828occ6",
+      "w5188occ5",
+      "w276occ10"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4648occ3"
+    },
+    {
+     "line": 370,
+     "aspect": "appearance",
+     "words": "ragged, screaming portal",
+     "occ": [
+      "w11043",
+      "p26occ296",
+      "w4663occ4",
+      "w2280occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w11043"
+    },
+    {
+     "line": 370,
+     "aspect": "spatial",
+     "words": "up, through solid rock",
+     "occ": [
+      "w1006occ4",
+      "p26occ298",
+      "w35occ22",
+      "w4777occ5",
+      "w632occ7"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1006occ4"
+    },
+    {
+     "line": 370,
+     "aspect": "spatial",
+     "words": "following the path of the new thermal flow",
+     "occ": [
+      "w2362",
+      "w20occ225",
+      "w5188occ6",
+      "w38occ96",
+      "w20occ226",
+      "w523occ3",
+      "w229occ11",
+      "w287occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2362"
+    },
+    {
+     "line": 372,
+     "aspect": "appearance",
+     "words": "flashing rock",
+     "occ": [
+      "w8709",
+      "w632occ8"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w8709"
+    },
+    {
+     "line": 372,
+     "aspect": "light_atmosphere",
+     "words": "blinding heat",
+     "occ": [
+      "w4848occ2",
+      "w536occ13"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4848occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.7,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 73,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ44",
+   "surface": "the corner of the chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    101
+   ],
+   "context_lines": [
+    99,
+    101,
+    103
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 101,
+     "aspect": "appearance",
+     "words": "A shadow detached itself from the corner of the chamber",
+     "occ": [
+      "w233occ6",
+      "w799",
+      "w4637",
+      "w271occ2",
+      "w63occ5",
+      "w20occ44",
+      "w7617",
+      "w38occ22",
+      "w20occ45",
+      "w2662occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w233occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 426,
+    "generated_tokens": 17,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w233occ7",
+   "surface": "A portal",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    105
+   ],
+   "context_lines": [
+    103,
+    105,
+    107
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 105,
+     "aspect": "appearance",
+     "words": "seamless darkness",
+     "occ": [
+      "w11972",
+      "w1694"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w11972"
+    },
+    {
+     "line": 105,
+     "aspect": "structure",
+     "words": "A portal",
+     "occ": [
+      "w233occ7",
+      "w2280"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w233occ7"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 412,
+    "generated_tokens": 18,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ48",
+   "surface": "the wall",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    109
+   ],
+   "context_lines": [
+    107,
+    109,
+    111
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 109,
+     "aspect": "structure",
+     "words": "the wall",
+     "occ": [
+      "w20occ48",
+      "w1709occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ48"
+    },
+    {
+     "line": 109,
+     "aspect": "spatial",
+     "words": "against the wall",
+     "occ": [
+      "w197occ3",
+      "w20occ48",
+      "w1709occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w197occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 464,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ57",
+   "surface": "the fractured Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    127
+   ],
+   "context_lines": [
+    125,
+    127,
+    129
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 127,
+     "aspect": "appearance",
+     "words": "fractured Spire",
+     "occ": [
+      "w2541",
+      "w11128occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2541"
+    },
+    {
+     "line": 127,
+     "aspect": "spatial",
+     "words": "distant sounds of a world dying in fire",
+     "occ": [
+      "w1707",
+      "w1704",
+      "w38occ27",
+      "w27occ42",
+      "w510occ2",
+      "w1620",
+      "w19occ15",
+      "w3135occ8"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1707"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 452,
+    "generated_tokens": 25,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ59",
+   "surface": "the planet's arteries",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    129
+   ],
+   "context_lines": [
+    127,
+    129,
+    131
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 129,
+     "aspect": "new place",
+     "words": "the planet's arteries",
+     "occ": [
+      "w20occ59",
+      "w268occ6",
+      "p117occ22",
+      "w13151occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ59"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 459,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w15608",
+   "surface": "NYXTHORIA",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    144
+   ],
+   "context_lines": [
+    142,
+    144,
+    146
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 146,
+     "aspect": "spatial",
+     "words": "at the edge of a reality-wound",
+     "occ": [
+      "w220occ10",
+      "w20occ67",
+      "w561occ2",
+      "w38occ29",
+      "w27occ46",
+      "w62",
+      "p189occ27",
+      "w3571"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w220occ10"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 144,
+     "aspect": "new place",
+     "words": "THE THREE CRYSTALS"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 144,
+     "aspect": "new place",
+     "words": "ACT 1: NYXTHORIA - CRYSTAL OF WATER",
+     "occ": [
+      "w13674occ7",
+      "w8occ2",
+      "p4occ12",
+      "w15608",
+      "p189occ26",
+      "w15609",
+      "w5239",
+      "w15610"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13674occ7"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 423,
+    "generated_tokens": 52,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ67",
+   "surface": "the edge of a reality-wound",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    146
+   ],
+   "context_lines": [
+    144,
+    146,
+    148
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 146,
+     "aspect": "spatial",
+     "words": "at the edge of a reality-wound",
+     "occ": [
+      "w220occ10",
+      "w20occ67",
+      "w561occ2",
+      "w38occ29",
+      "w27occ46",
+      "w62",
+      "p189occ27",
+      "w3571"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w220occ10"
+    },
+    {
+     "line": 148,
+     "aspect": "shape_size",
+     "words": "a jagged, vertical rift",
+     "occ": [
+      "w27occ48",
+      "w11110",
+      "p26occ78",
+      "w2486",
+      "w15012"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ48"
+    },
+    {
+     "line": 148,
+     "aspect": "light_atmosphere",
+     "words": "not light, but a slow, chilling anti-flame",
+     "occ": [
+      "w51occ6",
+      "w1136occ5",
+      "p26occ80",
+      "w55occ3",
+      "w27occ49",
+      "w473occ2",
+      "p26occ81",
+      "w11396",
+      "w11760",
+      "p189occ28",
+      "w5258"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w51occ6"
+    },
+    {
+     "line": 148,
+     "aspect": "light_atmosphere",
+     "words": "void-fire that consumed heat and left absolute cold",
+     "occ": [
+      "w1123",
+      "p189occ29",
+      "w3135occ9",
+      "w60occ5",
+      "w5555",
+      "w536occ2",
+      "w24occ19",
+      "w1064",
+      "w972",
+      "w2268occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1123"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 146,
+     "aspect": "new place",
+     "words": "Nyxthoria",
+     "occ": [
+      "w13043"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13043"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.8,
+    "truncated": false,
+    "prompt_tokens": 496,
+    "generated_tokens": 81,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ48",
+   "surface": "a jagged, vertical rift in the air",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    148
+   ],
+   "context_lines": [
+    146,
+    148,
+    150
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 148,
+     "aspect": "appearance",
+     "words": "a jagged, vertical rift in the air",
+     "occ": [
+      "w27occ48",
+      "w11110",
+      "p26occ78",
+      "w2486",
+      "w15012",
+      "w19occ16",
+      "w20occ69",
+      "w1245occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ48"
+    },
+    {
+     "line": 148,
+     "aspect": "appearance",
+     "words": "through which poured not light, but a slow, chilling anti-flame",
+     "occ": [
+      "w35occ10",
+      "w1795",
+      "w9864",
+      "w51occ6",
+      "w1136occ5",
+      "p26occ80",
+      "w55occ3",
+      "w27occ49",
+      "w473occ2",
+      "p26occ81",
+      "w11396",
+      "w11760",
+      "p189occ28",
+      "w5258"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w35occ10"
+    },
+    {
+     "line": 148,
+     "aspect": "appearance",
+     "words": "void-fire that consumed heat and left absolute cold in its wake",
+     "occ": [
+      "w1123",
+      "p189occ29",
+      "w3135occ9",
+      "w60occ5",
+      "w5555",
+      "w536occ2",
+      "w24occ19",
+      "w1064",
+      "w972",
+      "w2268occ3",
+      "w19occ17",
+      "w265occ4",
+      "w5800"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1123"
+    },
+    {
+     "line": 148,
+     "aspect": "material",
+     "words": "polished obsidian scales",
+     "occ": [
+      "w2731occ2",
+      "w4603occ2",
+      "w3225occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2731occ2"
+    },
+    {
+     "line": 148,
+     "aspect": "material",
+     "words": "eyes like smoked quartz",
+     "occ": [
+      "w1180occ4",
+      "w32occ5",
+      "w429",
+      "w15612"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1180occ4"
+    },
+    {
+     "line": 148,
+     "aspect": "structure",
+     "words": "her wings spread to contain the bleed",
+     "occ": [
+      "w109occ5",
+      "w4537occ4",
+      "w440",
+      "w71occ20",
+      "w1656",
+      "w20occ70",
+      "w5014"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w109occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 146,
+     "aspect": "new place",
+     "words": "Nyxthoria",
+     "occ": [
+      "w13043"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13043"
+    },
+    {
+     "line": 146,
+     "aspect": "new place",
+     "words": "edge of a reality-wound",
+     "occ": [
+      "w561occ2",
+      "w38occ29",
+      "w27occ46",
+      "w62",
+      "p189occ27",
+      "w3571"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w561occ2"
+    },
+    {
+     "line": 148,
+     "aspect": "new place",
+     "words": "Nyxthoria",
+     "occ": [
+      "w13043occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13043occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.8,
+    "truncated": false,
+    "prompt_tokens": 503,
+    "generated_tokens": 130,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ84",
+   "surface": "the burning sky",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    163,
+    400
+   ],
+   "context_lines": [
+    161,
+    163,
+    165,
+    398,
+    400,
+    402
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 163,
+     "aspect": "appearance",
+     "words": "the burning sky",
+     "occ": [
+      "w20occ84",
+      "w4858occ2",
+      "w445occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ84"
+    },
+    {
+     "line": 163,
+     "aspect": "surroundings",
+     "words": "the exploding magma vents",
+     "occ": [
+      "w20occ85",
+      "w4874occ2",
+      "w4489occ4",
+      "w230occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ85"
+    },
+    {
+     "line": 400,
+     "aspect": "appearance",
+     "words": "the burning sky of his home",
+     "occ": [
+      "w20occ249",
+      "w4858occ4",
+      "w445occ7",
+      "w38occ109",
+      "w136occ49",
+      "w2709"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ249"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 604,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w15622",
+   "surface": "ZERATHUNE",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    175
+   ],
+   "context_lines": [
+    173,
+    175,
+    177
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 173,
+     "aspect": "material",
+     "words": "crystal",
+     "occ": [
+      "w1113occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1113occ4"
+    },
+    {
+     "line": 173,
+     "aspect": "light_atmosphere",
+     "words": "too hot to touch",
+     "occ": [
+      "w2041occ3",
+      "w1168",
+      "w71occ32",
+      "w597"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2041occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 175,
+     "aspect": "new place",
+     "words": "ZERATHUNE",
+     "occ": [
+      "w15622"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15622"
+    },
+    {
+     "line": 175,
+     "aspect": "new place",
+     "words": "CRYSTAL OF EARTH",
+     "occ": [
+      "w15609occ2",
+      "w5239occ2",
+      "w15623"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15609occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.2,
+    "truncated": false,
+    "prompt_tokens": 447,
+    "generated_tokens": 49,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ63",
+   "surface": "a shattered basin",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    179
+   ],
+   "context_lines": [
+    177,
+    179,
+    181
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 179,
+     "aspect": "appearance",
+     "words": "black glass and red flame",
+     "occ": [
+      "w2923",
+      "w1227",
+      "w24occ23",
+      "w794occ2",
+      "w5258occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2923"
+    },
+    {
+     "line": 179,
+     "aspect": "appearance",
+     "words": "verdant scales",
+     "occ": [
+      "w13655",
+      "w3225occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13655"
+    },
+    {
+     "line": 179,
+     "aspect": "shape_size",
+     "words": "shattered basin",
+     "occ": [
+      "w307",
+      "w2623"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w307"
+    },
+    {
+     "line": 179,
+     "aspect": "structure",
+     "words": "bedrock",
+     "occ": [
+      "w350"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w350"
+    },
+    {
+     "line": 179,
+     "aspect": "structure",
+     "words": "tectonic fault line",
+     "occ": [
+      "w431occ2",
+      "w5165",
+      "w1372occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w431occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 487,
+    "generated_tokens": 53,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ66",
+   "surface": "a massive tectonic fault line",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    179
+   ],
+   "context_lines": [
+    177,
+    179,
+    181
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 179,
+     "aspect": "appearance",
+     "words": "black glass and red flame",
+     "occ": [
+      "w2923",
+      "w1227",
+      "w24occ23",
+      "w794occ2",
+      "w5258occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2923"
+    },
+    {
+     "line": 179,
+     "aspect": "terrain",
+     "words": "shattered basin",
+     "occ": [
+      "w307",
+      "w2623"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w307"
+    },
+    {
+     "line": 179,
+     "aspect": "structure",
+     "words": "bedrock",
+     "occ": [
+      "w350"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w350"
+    },
+    {
+     "line": 179,
+     "aspect": "structure",
+     "words": "massive tectonic fault line",
+     "occ": [
+      "w420occ4",
+      "w431occ2",
+      "w5165",
+      "w1372occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w420occ4"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 491,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w217",
+   "surface": "continental plates",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    185
+   ],
+   "context_lines": [
+    183,
+    185,
+    187
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 185,
+     "aspect": "light_atmosphere",
+     "words": "grind of continental plates—patient, immense, and tired",
+     "occ": [
+      "w8085",
+      "w38occ38",
+      "w217",
+      "w157occ2",
+      "p9occ13",
+      "w145",
+      "p26occ114",
+      "w4882",
+      "p26occ115",
+      "w24occ24",
+      "w4048"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w8085"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 508,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ98",
+   "surface": "the planet’s core",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    193
+   ],
+   "context_lines": [
+    191,
+    193,
+    195
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.2,
+    "truncated": false,
+    "prompt_tokens": 424,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w10occ25",
+   "surface": "The ground",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    195
+   ],
+   "context_lines": [
+    193,
+    195,
+    197
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 195,
+     "aspect": "terrain",
+     "words": "The ground beneath them trembled",
+     "occ": [
+      "w10occ25",
+      "w196occ3",
+      "w341",
+      "w147occ14",
+      "w2115"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ25"
+    },
+    {
+     "line": 197,
+     "aspect": "material",
+     "words": "the earth’s memory",
+     "occ": [
+      "w20occ99",
+      "w1717occ3",
+      "p4552occ8",
+      "w768"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ99"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 197,
+     "aspect": "new place",
+     "words": "a mountain",
+     "occ": [
+      "w27occ71",
+      "w717"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ71"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 448,
+    "generated_tokens": 34,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ99",
+   "surface": "the earth",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    197
+   ],
+   "context_lines": [
+    195,
+    197,
+    199
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 199,
+     "aspect": "material",
+     "words": "bedrock",
+     "occ": [
+      "w350occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w350occ2"
+    },
+    {
+     "line": 199,
+     "aspect": "terrain",
+     "words": "dead ash",
+     "occ": [
+      "w3669occ2",
+      "w447occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3669occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 197,
+     "aspect": "new place",
+     "words": "a mountain",
+     "occ": [
+      "w27occ71",
+      "w717"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ71"
+    },
+    {
+     "line": 197,
+     "aspect": "new place",
+     "words": "its own peak",
+     "occ": [
+      "w265occ5",
+      "w928",
+      "w2025"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w265occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 466,
+    "generated_tokens": 39,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ71",
+   "surface": "a mountain",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    197
+   ],
+   "context_lines": [
+    195,
+    197,
+    199
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 197,
+     "aspect": "new place",
+     "words": "a mountain",
+     "occ": [
+      "w27occ71",
+      "w717"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ71"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 466,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w265occ5",
+   "surface": "its own peak",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    197
+   ],
+   "context_lines": [
+    195,
+    197,
+    199
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 197,
+     "aspect": "new place",
+     "words": "a mountain",
+     "occ": [
+      "w27occ71",
+      "w717"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ71"
+    },
+    {
+     "line": 197,
+     "aspect": "new place",
+     "words": "its own peak",
+     "occ": [
+      "w265occ5",
+      "w928",
+      "w2025"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w265occ5"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 467,
+    "generated_tokens": 21,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ72",
+   "surface": "a living world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    199
+   ],
+   "context_lines": [
+    197,
+    199,
+    201
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 199,
+     "aspect": "new place",
+     "words": "dead ash",
+     "occ": [
+      "w3669occ2",
+      "w447occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3669occ2"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 472,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w10occ27",
+   "surface": "The fault line",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    205
+   ],
+   "context_lines": [
+    203,
+    205,
+    207
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 205,
+     "aspect": "appearance",
+     "words": "The fault line before him groaned",
+     "occ": [
+      "w10occ27",
+      "w5165occ2",
+      "w1372occ4",
+      "w326occ4",
+      "w3149occ5",
+      "w5219"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ27"
+    },
+    {
+     "line": 205,
+     "aspect": "light_atmosphere",
+     "words": "Zerathune visibly dimmed",
+     "occ": [
+      "w15624occ5",
+      "w10154",
+      "w1822"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15624occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.8,
+    "truncated": false,
+    "prompt_tokens": 491,
+    "generated_tokens": 30,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w1138occ7",
+   "surface": "an aerial engagement",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    213
+   ],
+   "context_lines": [
+    211,
+    213,
+    215
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 213,
+     "aspect": "spatial",
+     "words": "not on the ground",
+     "occ": [
+      "w51occ19",
+      "w605occ10",
+      "w20occ107",
+      "w196occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w51occ19"
+    },
+    {
+     "line": 213,
+     "aspect": "spatial",
+     "words": "in the midst of an aerial engagement",
+     "occ": [
+      "w19occ28",
+      "w20occ108",
+      "w7893",
+      "w38occ46",
+      "w1138occ7",
+      "w4024occ2",
+      "w3524"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w19occ28"
+    },
+    {
+     "line": 213,
+     "aspect": "spatial",
+     "words": "tearing through a flight of Anunnaki skirmishers",
+     "occ": [
+      "w3568",
+      "w35occ13",
+      "w27occ77",
+      "w1577",
+      "w38occ47",
+      "w2976occ6",
+      "w5031"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3568"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.1,
+    "truncated": false,
+    "prompt_tokens": 501,
+    "generated_tokens": 43,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ113",
+   "surface": "the core",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    219
+   ],
+   "context_lines": [
+    217,
+    219,
+    221
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 497,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ118",
+   "surface": "the battlefield",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    225
+   ],
+   "context_lines": [
+    223,
+    225,
+    227
+   ],
+   "status": "no description",
+   "model_said_none": true,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.3,
+    "truncated": false,
+    "prompt_tokens": 467,
+    "generated_tokens": 2,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ92",
+   "surface": "a wildfire",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    237
+   ],
+   "context_lines": [
+    235,
+    237,
+    239
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 237,
+     "aspect": "new place",
+     "words": "a wildfire",
+     "occ": [
+      "w27occ92",
+      "w10158"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ92"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 506,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w136occ34",
+   "surface": "his pool",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    243
+   ],
+   "context_lines": [
+    241,
+    243,
+    245
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 243,
+     "aspect": "structure",
+     "words": "Aetheric Coil",
+     "occ": [
+      "w15314occ3",
+      "w15315occ10"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15314occ3"
+    },
+    {
+     "line": 243,
+     "aspect": "spatial",
+     "words": "above his pool",
+     "occ": [
+      "w1213occ2",
+      "w136occ34",
+      "w562occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1213occ2"
+    },
+    {
+     "line": 243,
+     "aspect": "water",
+     "words": "flooded with toxic heat",
+     "occ": [
+      "w1907",
+      "w88occ24",
+      "w12989",
+      "w536occ7"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1907"
+    },
+    {
+     "line": 243,
+     "aspect": "light_atmosphere",
+     "words": "catching the crystals’ light",
+     "occ": [
+      "w4469occ2",
+      "w20occ137",
+      "w6263occ2",
+      "p4791",
+      "w1136occ8"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4469occ2"
+    },
+    {
+     "line": 243,
+     "aspect": "terrain",
+     "words": "caldera maze",
+     "occ": [
+      "w13850occ4",
+      "w10484occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13850occ4"
+    },
+    {
+     "line": 243,
+     "aspect": "terrain",
+     "words": "Collapsed, unstable",
+     "occ": [
+      "w15658",
+      "p106occ27",
+      "w4425"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15658"
+    },
+    {
+     "line": 243,
+     "aspect": "water",
+     "words": "flooded with toxic heat",
+     "occ": [
+      "w1907",
+      "w88occ24",
+      "w12989",
+      "w536occ7"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1907"
+    },
+    {
+     "line": 243,
+     "aspect": "light_atmosphere",
+     "words": "seismic ghosts",
+     "occ": [
+      "w2075",
+      "w4675"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2075"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 520,
+    "generated_tokens": 90,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ141",
+   "surface": "the environment",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    247
+   ],
+   "context_lines": [
+    245,
+    247,
+    249
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "The crystals",
+     "occ": [
+      "w10occ33",
+      "w6263occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ33"
+    },
+    {
+     "line": 247,
+     "aspect": "new place",
+     "words": "the environment",
+     "occ": [
+      "w20occ141",
+      "w5874"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ141"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 518,
+    "generated_tokens": 20,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ153",
+   "surface": "the entrance to the lower vents",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    259
+   ],
+   "context_lines": [
+    257,
+    259,
+    261
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "a gaping maw of darkness and remembered fire",
+     "occ": [
+      "w27occ101",
+      "w15662",
+      "w11976occ2",
+      "w38occ68",
+      "w1694occ2",
+      "w24occ37",
+      "w512",
+      "w3135occ17"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ101"
+    },
+    {
+     "line": 259,
+     "aspect": "structure",
+     "words": "entrance to the lower vents",
+     "occ": [
+      "w3573occ2",
+      "w71occ51",
+      "w20occ154",
+      "w194",
+      "w230occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3573occ2"
+    },
+    {
+     "line": 259,
+     "aspect": "surroundings",
+     "words": "the planet’s scorched arteries",
+     "occ": [
+      "w20occ155",
+      "w268occ12",
+      "p4552occ20",
+      "w11344",
+      "w13151occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ155"
+    },
+    {
+     "line": 259,
+     "aspect": "terrain",
+     "words": "empty caldera",
+     "occ": [
+      "w6677",
+      "w13850occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w6677"
+    },
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "silent, sprawling scar",
+     "occ": [
+      "w2944occ2",
+      "p26occ190",
+      "w8281",
+      "w7391"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2944occ2"
+    },
+    {
+     "line": 259,
+     "aspect": "structure",
+     "words": "passages",
+     "occ": [
+      "w2737"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2737"
+    },
+    {
+     "line": 259,
+     "aspect": "terrain",
+     "words": "labyrinth of collapsed magma tubes and trembling, half-molten rock",
+     "occ": [
+      "w7104",
+      "w38occ69",
+      "w1910occ5",
+      "w4489occ5",
+      "w14181",
+      "w24occ38",
+      "w1957",
+      "p26occ192",
+      "w1208",
+      "p189occ36",
+      "w1681occ5",
+      "w632occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7104"
+    },
+    {
+     "line": 261,
+     "aspect": "spatial",
+     "words": "descent into the belly",
+     "occ": [
+      "w1682occ2",
+      "w65occ9",
+      "w20occ156",
+      "w13909"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1682occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 101,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ155",
+   "surface": "the planet’s scorched arteries",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    259
+   ],
+   "context_lines": [
+    257,
+    259,
+    261
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "a gaping maw of darkness and remembered fire",
+     "occ": [
+      "w27occ101",
+      "w15662",
+      "w11976occ2",
+      "w38occ68",
+      "w1694occ2",
+      "w24occ37",
+      "w512",
+      "w3135occ17"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ101"
+    },
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "empty caldera",
+     "occ": [
+      "w6677",
+      "w13850occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w6677"
+    },
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "silent, sprawling scar",
+     "occ": [
+      "w2944occ2",
+      "p26occ190",
+      "w8281",
+      "w7391"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2944occ2"
+    },
+    {
+     "line": 259,
+     "aspect": "terrain",
+     "words": "labyrinth of collapsed magma tubes",
+     "occ": [
+      "w7104",
+      "w38occ69",
+      "w1910occ5",
+      "w4489occ5",
+      "w14181"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7104"
+    },
+    {
+     "line": 259,
+     "aspect": "material",
+     "words": "trembling, half-molten rock",
+     "occ": [
+      "w1957",
+      "p26occ192",
+      "w1208",
+      "p189occ36",
+      "w1681occ5",
+      "w632occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1957"
+    },
+    {
+     "line": 259,
+     "aspect": "spatial",
+     "words": "before them",
+     "occ": [
+      "w326occ9",
+      "w147occ22"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w326occ9"
+    },
+    {
+     "line": 261,
+     "aspect": "spatial",
+     "words": "into the belly of the burning world",
+     "occ": [
+      "w65occ9",
+      "w20occ156",
+      "w13909",
+      "w38occ70",
+      "w20occ157",
+      "w4858occ3",
+      "w510occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w65occ9"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 259,
+     "aspect": "new place",
+     "words": "the lower vents",
+     "occ": [
+      "w20occ154",
+      "w194",
+      "w230occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ154"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 97,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w10occ37",
+   "surface": "The empty caldera",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    259
+   ],
+   "context_lines": [
+    257,
+    259,
+    261
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "a gaping maw of darkness",
+     "occ": [
+      "w27occ101",
+      "w15662",
+      "w11976occ2",
+      "w38occ68",
+      "w1694occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ101"
+    },
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "silent",
+     "occ": [
+      "w2944occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2944occ2"
+    },
+    {
+     "line": 259,
+     "aspect": "shape_size",
+     "words": "sprawling",
+     "occ": [
+      "w8281"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w8281"
+    },
+    {
+     "line": 259,
+     "aspect": "spatial",
+     "words": "before them",
+     "occ": [
+      "w326occ9",
+      "w147occ22"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w326occ9"
+    },
+    {
+     "line": 259,
+     "aspect": "structure",
+     "words": "passages",
+     "occ": [
+      "w2737"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2737"
+    },
+    {
+     "line": 259,
+     "aspect": "structure",
+     "words": "a labyrinth of collapsed magma tubes",
+     "occ": [
+      "w27occ104",
+      "w7104",
+      "w38occ69",
+      "w1910occ5",
+      "w4489occ5",
+      "w14181"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ104"
+    },
+    {
+     "line": 259,
+     "aspect": "material",
+     "words": "trembling, half-molten rock",
+     "occ": [
+      "w1957",
+      "p26occ192",
+      "w1208",
+      "p189occ36",
+      "w1681occ5",
+      "w632occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1957"
+    },
+    {
+     "line": 261,
+     "aspect": "spatial",
+     "words": "into the belly of the burning world",
+     "occ": [
+      "w65occ9",
+      "w20occ156",
+      "w13909",
+      "w38occ70",
+      "w20occ157",
+      "w4858occ3",
+      "w510occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w65occ9"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "a scar"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.1,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 97,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w2737",
+   "surface": "passages",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    259
+   ],
+   "context_lines": [
+    257,
+    259,
+    261
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "gaping maw of darkness and remembered fire",
+     "occ": [
+      "w15662",
+      "w11976occ2",
+      "w38occ68",
+      "w1694occ2",
+      "w24occ37",
+      "w512",
+      "w3135occ17"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15662"
+    },
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "silent, sprawling scar",
+     "occ": [
+      "w2944occ2",
+      "p26occ190",
+      "w8281",
+      "w7391"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2944occ2"
+    },
+    {
+     "line": 259,
+     "aspect": "terrain",
+     "words": "collapsed magma tubes",
+     "occ": [
+      "w1910occ5",
+      "w4489occ5",
+      "w14181"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1910occ5"
+    },
+    {
+     "line": 259,
+     "aspect": "terrain",
+     "words": "trembling, half-molten rock",
+     "occ": [
+      "w1957",
+      "p26occ192",
+      "w1208",
+      "p189occ36",
+      "w1681occ5",
+      "w632occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1957"
+    },
+    {
+     "line": 259,
+     "aspect": "spatial",
+     "words": "entrance to the lower vents",
+     "occ": [
+      "w3573occ2",
+      "w71occ51",
+      "w20occ154",
+      "w194",
+      "w230occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3573occ2"
+    },
+    {
+     "line": 259,
+     "aspect": "spatial",
+     "words": "led into the planet’s scorched arteries",
+     "occ": [
+      "w529",
+      "w65occ8",
+      "w20occ155",
+      "w268occ12",
+      "p4552occ20",
+      "w11344",
+      "w13151occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w529"
+    },
+    {
+     "line": 259,
+     "aspect": "spatial",
+     "words": "before them",
+     "occ": [
+      "w326occ9",
+      "w147occ22"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w326occ9"
+    },
+    {
+     "line": 261,
+     "aspect": "spatial",
+     "words": "descent into the belly of the burning world",
+     "occ": [
+      "w1682occ2",
+      "w65occ9",
+      "w20occ156",
+      "w13909",
+      "w38occ70",
+      "w20occ157",
+      "w4858occ3",
+      "w510occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1682occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.2,
+    "truncated": false,
+    "prompt_tokens": 473,
+    "generated_tokens": 101,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ156",
+   "surface": "the belly of the burning world",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    261
+   ],
+   "context_lines": [
+    259,
+    261,
+    263
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "a gaping maw of darkness and remembered fire",
+     "occ": [
+      "w27occ101",
+      "w15662",
+      "w11976occ2",
+      "w38occ68",
+      "w1694occ2",
+      "w24occ37",
+      "w512",
+      "w3135occ17"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ101"
+    },
+    {
+     "line": 259,
+     "aspect": "appearance",
+     "words": "planet’s scorched arteries",
+     "occ": [
+      "w268occ12",
+      "p4552occ20",
+      "w11344",
+      "w13151occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w268occ12"
+    },
+    {
+     "line": 259,
+     "aspect": "shape_size",
+     "words": "empty caldera",
+     "occ": [
+      "w6677",
+      "w13850occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w6677"
+    },
+    {
+     "line": 259,
+     "aspect": "shape_size",
+     "words": "silent, sprawling scar",
+     "occ": [
+      "w2944occ2",
+      "p26occ190",
+      "w8281",
+      "w7391"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2944occ2"
+    },
+    {
+     "line": 259,
+     "aspect": "structure",
+     "words": "labyrinth of collapsed magma tubes",
+     "occ": [
+      "w7104",
+      "w38occ69",
+      "w1910occ5",
+      "w4489occ5",
+      "w14181"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7104"
+    },
+    {
+     "line": 259,
+     "aspect": "material",
+     "words": "trembling, half-molten rock",
+     "occ": [
+      "w1957",
+      "p26occ192",
+      "w1208",
+      "p189occ36",
+      "w1681occ5",
+      "w632occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1957"
+    },
+    {
+     "line": 261,
+     "aspect": "spatial",
+     "words": "into the belly of the burning world",
+     "occ": [
+      "w65occ9",
+      "w20occ156",
+      "w13909",
+      "w38occ70",
+      "w20occ157",
+      "w4858occ3",
+      "w510occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w65occ9"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 461,
+    "generated_tokens": 91,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ106",
+   "surface": "a claustrophobic cathedral of failed geology",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    269
+   ],
+   "context_lines": [
+    267,
+    269,
+    271
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 269,
+     "aspect": "appearance",
+     "words": "claustrophobic cathedral of failed geology",
+     "occ": [
+      "w15665",
+      "w2733",
+      "w38occ71",
+      "w1642",
+      "w15545occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15665"
+    },
+    {
+     "line": 271,
+     "aspect": "appearance",
+     "words": "walls glowed a dull, dangerous orange",
+     "occ": [
+      "w1114occ3",
+      "w1722",
+      "w27occ108",
+      "w7112",
+      "p26occ197",
+      "w910occ2",
+      "w1616"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1114occ3"
+    },
+    {
+     "line": 271,
+     "aspect": "terrain",
+     "words": "floor was unstable, a crust over flows that hadn't fully cooled",
+     "occ": [
+      "w3710",
+      "w69occ42",
+      "w4425occ2",
+      "p26occ199",
+      "w27occ109",
+      "w11497occ3",
+      "w490occ2",
+      "w358occ2",
+      "w60occ10",
+      "w98occ13",
+      "p395occ7",
+      "w2867occ2",
+      "w7051"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3710"
+    },
+    {
+     "line": 271,
+     "aspect": "light_atmosphere",
+     "words": "The air wasn't just hot—it was aggressive, searing the lungs with each breath",
+     "occ": [
+      "w10occ39",
+      "w1245occ8",
+      "w69occ40",
+      "p395occ6",
+      "w1079occ4",
+      "w1168occ2",
+      "p9occ20",
+      "w281occ37",
+      "w69occ41",
+      "w1425",
+      "p26occ196",
+      "w7174occ2",
+      "w20occ158",
+      "w1358",
+      "w88occ28",
+      "w198occ3",
+      "w2163occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ39"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 269,
+     "aspect": "new place",
+     "words": "The caldera",
+     "occ": [
+      "w10occ38",
+      "w13850occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ38"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 2.0,
+    "truncated": false,
+    "prompt_tokens": 478,
+    "generated_tokens": 89,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ107",
+   "surface": "a maze of collapsed magma arteries",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    271
+   ],
+   "context_lines": [
+    269,
+    271,
+    273
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 271,
+     "aspect": "appearance",
+     "words": "maze of collapsed magma arteries",
+     "occ": [
+      "w10484occ5",
+      "w38occ72",
+      "w1910occ6",
+      "w4489occ6",
+      "w13151occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10484occ5"
+    },
+    {
+     "line": 271,
+     "aspect": "appearance",
+     "words": "tunnels that had burned hollow",
+     "occ": [
+      "w4893",
+      "w60occ9",
+      "w98occ12",
+      "w4571occ2",
+      "w7604"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4893"
+    },
+    {
+     "line": 271,
+     "aspect": "terrain",
+     "words": "floor was unstable",
+     "occ": [
+      "w3710",
+      "w69occ42",
+      "w4425occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3710"
+    },
+    {
+     "line": 271,
+     "aspect": "terrain",
+     "words": "crust over flows that hadn't fully cooled",
+     "occ": [
+      "w11497occ3",
+      "w490occ2",
+      "w358occ2",
+      "w60occ10",
+      "w98occ13",
+      "p395occ7",
+      "w2867occ2",
+      "w7051"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w11497occ3"
+    },
+    {
+     "line": 271,
+     "aspect": "light_atmosphere",
+     "words": "air wasn't just hot",
+     "occ": [
+      "w1245occ8",
+      "w69occ40",
+      "p395occ6",
+      "w1079occ4",
+      "w1168occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1245occ8"
+    },
+    {
+     "line": 271,
+     "aspect": "light_atmosphere",
+     "words": "searing the lungs with each breath",
+     "occ": [
+      "w7174occ2",
+      "w20occ158",
+      "w1358",
+      "w88occ28",
+      "w198occ3",
+      "w2163occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7174occ2"
+    },
+    {
+     "line": 271,
+     "aspect": "light_atmosphere",
+     "words": "walls glowed a dull, dangerous orange",
+     "occ": [
+      "w1114occ3",
+      "w1722",
+      "w27occ108",
+      "w7112",
+      "p26occ197",
+      "w910occ2",
+      "w1616"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1114occ3"
+    },
+    {
+     "line": 269,
+     "aspect": "appearance",
+     "words": "claustrophobic cathedral of failed geology",
+     "occ": [
+      "w15665",
+      "w2733",
+      "w38occ71",
+      "w1642",
+      "w15545occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15665"
+    },
+    {
+     "line": 273,
+     "aspect": "structure",
+     "words": "walls of semi-molten rock",
+     "occ": [
+      "w1114occ4",
+      "w38occ73",
+      "w10616",
+      "p189occ40",
+      "w1681occ6",
+      "w632occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1114occ4"
+    },
+    {
+     "line": 273,
+     "aspect": "spatial",
+     "words": "negative spaces the rock had forgotten to fill",
+     "occ": [
+      "w15414",
+      "w21occ2",
+      "w20occ162",
+      "w632occ6",
+      "w98occ15",
+      "w2318",
+      "w71occ52",
+      "w9273"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15414"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 271,
+     "aspect": "material",
+     "words": "walls of semi-molten rock"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.4,
+    "truncated": false,
+    "prompt_tokens": 527,
+    "generated_tokens": 158,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w4893",
+   "surface": "tunnels",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    271
+   ],
+   "context_lines": [
+    269,
+    271,
+    273
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 271,
+     "aspect": "shape_size",
+     "words": "maze",
+     "occ": [
+      "w10484occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10484occ5"
+    },
+    {
+     "line": 271,
+     "aspect": "material",
+     "words": "collapsed magma arteries",
+     "occ": [
+      "w1910occ6",
+      "w4489occ6",
+      "w13151occ4"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1910occ6"
+    },
+    {
+     "line": 271,
+     "aspect": "terrain",
+     "words": "floor was unstable, a crust over flows that hadn't fully cooled",
+     "occ": [
+      "w3710",
+      "w69occ42",
+      "w4425occ2",
+      "p26occ199",
+      "w27occ109",
+      "w11497occ3",
+      "w490occ2",
+      "w358occ2",
+      "w60occ10",
+      "w98occ13",
+      "p395occ7",
+      "w2867occ2",
+      "w7051"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3710"
+    },
+    {
+     "line": 271,
+     "aspect": "light_atmosphere",
+     "words": "air wasn't just hot—it was aggressive, searing the lungs",
+     "occ": [
+      "w1245occ8",
+      "w69occ40",
+      "p395occ6",
+      "w1079occ4",
+      "w1168occ2",
+      "p9occ20",
+      "w281occ37",
+      "w69occ41",
+      "w1425",
+      "p26occ196",
+      "w7174occ2",
+      "w20occ158",
+      "w1358"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1245occ8"
+    },
+    {
+     "line": 271,
+     "aspect": "light_atmosphere",
+     "words": "walls glowed a dull, dangerous orange",
+     "occ": [
+      "w1114occ3",
+      "w1722",
+      "w27occ108",
+      "w7112",
+      "p26occ197",
+      "w910occ2",
+      "w1616"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1114occ3"
+    },
+    {
+     "line": 273,
+     "aspect": "structure",
+     "words": "walls of semi-molten rock",
+     "occ": [
+      "w1114occ4",
+      "w38occ73",
+      "w10616",
+      "p189occ40",
+      "w1681occ6",
+      "w632occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1114occ4"
+    },
+    {
+     "line": 273,
+     "aspect": "spatial",
+     "words": "negative spaces the rock had forgotten to fill",
+     "occ": [
+      "w15414",
+      "w21occ2",
+      "w20occ162",
+      "w632occ6",
+      "w98occ15",
+      "w2318",
+      "w71occ52",
+      "w9273"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15414"
+    }
+   ],
+   "unverified": [
+    {
+     "line": 271,
+     "aspect": "appearance",
+     "words": "claustrophobic cathedral of failed geology"
+    },
+    {
+     "line": 271,
+     "aspect": "material",
+     "words": "semi-molten rock"
+    }
+   ],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 3.0,
+    "truncated": false,
+    "prompt_tokens": 522,
+    "generated_tokens": 137,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ111",
+   "surface": "a tunnel",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    279
+   ],
+   "context_lines": [
+    277,
+    279,
+    280
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 279,
+     "aspect": "appearance",
+     "words": "dark and brittle",
+     "occ": [
+      "w1698occ4",
+      "w24occ40",
+      "w11868"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1698occ4"
+    },
+    {
+     "line": 279,
+     "aspect": "structure",
+     "words": "a tunnel ahead",
+     "occ": [
+      "w27occ111",
+      "w2838",
+      "w1807"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ111"
+    },
+    {
+     "line": 280,
+     "aspect": "terrain",
+     "words": "a stable, passable slope",
+     "occ": [
+      "w27occ114",
+      "w159",
+      "p26occ216",
+      "w10713",
+      "w2551"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ114"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.9,
+    "truncated": false,
+    "prompt_tokens": 499,
+    "generated_tokens": 33,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ114",
+   "surface": "a stable, passable slope",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    280
+   ],
+   "context_lines": [
+    279,
+    280,
+    282
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 280,
+     "aspect": "shape_size",
+     "words": "stable, passable slope",
+     "occ": [
+      "w159",
+      "p26occ216",
+      "w10713",
+      "w2551"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w159"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 515,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ235",
+   "surface": "the walls",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    382
+   ],
+   "context_lines": [
+    380,
+    382,
+    384
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 382,
+     "aspect": "appearance",
+     "words": "The light in the chamber softened",
+     "occ": [
+      "w10occ73",
+      "w1136occ12",
+      "w19occ50",
+      "w20occ234",
+      "w2662occ15",
+      "w8101"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ73"
+    },
+    {
+     "line": 382,
+     "aspect": "appearance",
+     "words": "hairline fractures in the walls ceased weeping molten light",
+     "occ": [
+      "w14230occ2",
+      "w4814occ3",
+      "w19occ51",
+      "w20occ235",
+      "w1114occ8",
+      "w2942occ2",
+      "w7063occ2",
+      "w1681occ8",
+      "w1136occ13"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w14230occ2"
+    },
+    {
+     "line": 382,
+     "aspect": "material",
+     "words": "walls",
+     "occ": [
+      "w1114occ8"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1114occ8"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 479,
+    "generated_tokens": 40,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ118",
+   "surface": "a vast, spherical chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    295
+   ],
+   "context_lines": [
+    293,
+    295,
+    297
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 295,
+     "aspect": "appearance",
+     "words": "a vast, spherical chamber",
+     "occ": [
+      "w27occ118",
+      "w2181",
+      "p26occ228",
+      "w15668",
+      "w2662occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ118"
+    },
+    {
+     "line": 295,
+     "aspect": "appearance",
+     "words": "smooth, glassy",
+     "occ": [
+      "w2732",
+      "p26occ229",
+      "w10918occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2732"
+    },
+    {
+     "line": 295,
+     "aspect": "appearance",
+     "words": "scarred by ancient, violent flows",
+     "occ": [
+      "w4618",
+      "w618occ7",
+      "w821occ3",
+      "p26occ231",
+      "w987occ2",
+      "w358occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4618"
+    },
+    {
+     "line": 295,
+     "aspect": "structure",
+     "words": "walls",
+     "occ": [
+      "w1114occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1114occ6"
+    },
+    {
+     "line": 297,
+     "aspect": "structure",
+     "words": "thick, pulsating umbilical cords of crystalline flesh and metallic cabling",
+     "occ": [
+      "w6862",
+      "p26occ233",
+      "w11613",
+      "w12438",
+      "w6954",
+      "w38occ80",
+      "w36occ3",
+      "w790",
+      "w24occ42",
+      "w7271occ2",
+      "w13173"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w6862"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.6,
+    "truncated": false,
+    "prompt_tokens": 456,
+    "generated_tokens": 68,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ183",
+   "surface": "the planet's heart",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    306
+   ],
+   "context_lines": [
+    304,
+    306,
+    308
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 306,
+     "aspect": "new place",
+     "words": "the planet's heart",
+     "occ": [
+      "w20occ183",
+      "w268occ13",
+      "p117occ26",
+      "w1922occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ183"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 475,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ197",
+   "surface": "the Worm's flanks",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    324
+   ],
+   "context_lines": [
+    322,
+    324,
+    326
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 324,
+     "aspect": "spatial",
+     "words": "at the Worm's flanks",
+     "occ": [
+      "w220occ20",
+      "w20occ197",
+      "w15669occ4",
+      "p117occ27",
+      "w12024"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w220occ20"
+    },
+    {
+     "line": 324,
+     "aspect": "spatial",
+     "words": "above it",
+     "occ": [
+      "w1213occ3",
+      "w281occ42"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1213occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 521,
+    "generated_tokens": 22,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w1213occ3",
+   "surface": "above it",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    324
+   ],
+   "context_lines": [
+    322,
+    324,
+    326
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 324,
+     "aspect": "spatial",
+     "words": "above it",
+     "occ": [
+      "w1213occ3",
+      "w281occ42"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1213occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 518,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ204",
+   "surface": "the ceiling",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    332,
+    364
+   ],
+   "context_lines": [
+    330,
+    332,
+    334,
+    362,
+    364,
+    366
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 332,
+     "aspect": "appearance",
+     "words": "weep molten glass",
+     "occ": [
+      "w13763",
+      "w1681occ7",
+      "w1227occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w13763"
+    },
+    {
+     "line": 332,
+     "aspect": "shape_size",
+     "words": "new cracks",
+     "occ": [
+      "w523occ2",
+      "w629"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w523occ2"
+    },
+    {
+     "line": 332,
+     "aspect": "spatial",
+     "words": "across the ceiling",
+     "occ": [
+      "w84occ2",
+      "w20occ204",
+      "w4928"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w84occ2"
+    },
+    {
+     "line": 364,
+     "aspect": "spatial",
+     "words": "the ceiling",
+     "occ": [
+      "w20occ222",
+      "w4928occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ222"
+    },
+    {
+     "line": 364,
+     "aspect": "appearance",
+     "words": "began to go",
+     "occ": [
+      "w577occ5",
+      "w71occ69",
+      "w3850"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w577occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 558,
+    "generated_tokens": 51,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ217",
+   "surface": "the core feeding chamber",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    350
+   ],
+   "context_lines": [
+    348,
+    350,
+    352
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 350,
+     "aspect": "new place",
+     "words": "the core feeding chamber",
+     "occ": [
+      "w20occ217",
+      "w104occ5",
+      "w7094",
+      "w2662occ11"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ217"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 457,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ219",
+   "surface": "the Worm's body",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    354
+   ],
+   "context_lines": [
+    352,
+    354,
+    356
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 354,
+     "aspect": "light_atmosphere",
+     "words": "a light brighter than the sun bled from every seam",
+     "occ": [
+      "w27occ142",
+      "w1136occ11",
+      "w7084occ2",
+      "w253occ6",
+      "w20occ218",
+      "w797",
+      "w3572",
+      "w63occ17",
+      "w1116occ2",
+      "w11052"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ142"
+    },
+    {
+     "line": 356,
+     "aspect": "structure",
+     "words": "a living shell",
+     "occ": [
+      "w27occ144",
+      "w470occ2",
+      "w4737"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ144"
+    },
+    {
+     "line": 356,
+     "aspect": "shape_size",
+     "words": "contained within",
+     "occ": [
+      "w2655occ5",
+      "w258occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2655occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 428,
+    "generated_tokens": 41,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ144",
+   "surface": "a living shell",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    356
+   ],
+   "context_lines": [
+    354,
+    356,
+    358
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 356,
+     "aspect": "structure",
+     "words": "a living shell",
+     "occ": [
+      "w27occ144",
+      "w470occ2",
+      "w4737"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ144"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 446,
+    "generated_tokens": 10,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ147",
+   "surface": "a door",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    370
+   ],
+   "context_lines": [
+    368,
+    370,
+    372
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 370,
+     "aspect": "appearance",
+     "words": "ragged, screaming portal",
+     "occ": [
+      "w11043",
+      "p26occ296",
+      "w4663occ4",
+      "w2280occ3"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w11043"
+    },
+    {
+     "line": 370,
+     "aspect": "spatial",
+     "words": "leading not sideways, but up, through solid rock",
+     "occ": [
+      "w6523occ2",
+      "w51occ35",
+      "w8644",
+      "p26occ297",
+      "w55occ23",
+      "w1006occ4",
+      "p26occ298",
+      "w35occ22",
+      "w4777occ5",
+      "w632occ7"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w6523occ2"
+    },
+    {
+     "line": 372,
+     "aspect": "surroundings",
+     "words": "chamber imploded behind them",
+     "occ": [
+      "w2662occ13",
+      "w14415",
+      "w2506occ3",
+      "w147occ26"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w2662occ13"
+    },
+    {
+     "line": 372,
+     "aspect": "light_atmosphere",
+     "words": "blinding heat",
+     "occ": [
+      "w4848occ2",
+      "w536occ13"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w4848occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.3,
+    "truncated": false,
+    "prompt_tokens": 476,
+    "generated_tokens": 54,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ230",
+   "surface": "the caldera",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    374
+   ],
+   "context_lines": [
+    372,
+    374,
+    376
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 374,
+     "aspect": "terrain",
+     "words": "scorched surface",
+     "occ": [
+      "w11344occ2",
+      "w398occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w11344occ2"
+    },
+    {
+     "line": 374,
+     "aspect": "terrain",
+     "words": "hot ash",
+     "occ": [
+      "w1168occ5",
+      "w447occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1168occ5"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.6,
+    "truncated": false,
+    "prompt_tokens": 469,
+    "generated_tokens": 19,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ232",
+   "surface": "the Spire chamber",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    378
+   ],
+   "context_lines": [
+    376,
+    378,
+    380
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 378,
+     "aspect": "new place",
+     "words": "the Spire chamber",
+     "occ": [
+      "w20occ232",
+      "w11128occ4",
+      "w2662occ14"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ232"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 465,
+    "generated_tokens": 12,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w10occ76",
+   "surface": "The Spire",
+   "types": [
+    "structure"
+   ],
+   "named": true,
+   "anchor_lines": [
+    386
+   ],
+   "context_lines": [
+    384,
+    386,
+    388
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 386,
+     "aspect": "light_atmosphere",
+     "words": "warmed in Geralt's mind",
+     "occ": [
+      "w3312",
+      "w19occ53",
+      "w6822occ37",
+      "p117occ36",
+      "w1750occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w3312"
+    },
+    {
+     "line": 386,
+     "aspect": "structure",
+     "words": "The Spire is stable",
+     "occ": [
+      "w10occ76",
+      "w11128occ5",
+      "w237occ53",
+      "w159occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w10occ76"
+    },
+    {
+     "line": 386,
+     "aspect": "light_atmosphere",
+     "words": "Returning to managed dormancy",
+     "occ": [
+      "w7363",
+      "w71occ73",
+      "w1331",
+      "w8830"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w7363"
+    },
+    {
+     "line": 388,
+     "aspect": "light_atmosphere",
+     "words": "now-gentle pulse of the Spire",
+     "occ": [
+      "w362occ6",
+      "p189occ57",
+      "w2718",
+      "w1838occ5",
+      "w38occ105",
+      "w20occ238",
+      "w11128occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w362occ6"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.5,
+    "truncated": false,
+    "prompt_tokens": 505,
+    "generated_tokens": 62,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w3475",
+   "surface": "Outside",
+   "types": [
+    "region"
+   ],
+   "named": false,
+   "anchor_lines": [
+    388
+   ],
+   "context_lines": [
+    386,
+    388,
+    390
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 388,
+     "aspect": "light_atmosphere",
+     "words": "gust of wind",
+     "occ": [
+      "w15693occ2",
+      "w38occ102",
+      "w579"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15693occ2"
+    },
+    {
+     "line": 388,
+     "aspect": "water",
+     "words": "scent of ozone",
+     "occ": [
+      "w1315occ2",
+      "w38occ103",
+      "w9894"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w1315occ2"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.7,
+    "truncated": false,
+    "prompt_tokens": 516,
+    "generated_tokens": 23,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ242",
+   "surface": "the Spire's paths",
+   "types": [
+    "terrain"
+   ],
+   "named": true,
+   "anchor_lines": [
+    394
+   ],
+   "context_lines": [
+    392,
+    394,
+    396
+   ],
+   "status": "no description",
+   "model_said_none": false,
+   "facts": [],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 394,
+     "aspect": "new place",
+     "words": "the Spire's paths",
+     "occ": [
+      "w20occ242",
+      "w11128occ7",
+      "p117occ38",
+      "w917occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ242"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.5,
+    "truncated": false,
+    "prompt_tokens": 513,
+    "generated_tokens": 13,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ252",
+   "surface": "the gate",
+   "types": [
+    "structure"
+   ],
+   "named": false,
+   "anchor_lines": [
+    406
+   ],
+   "context_lines": [
+    404,
+    406,
+    408
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 406,
+     "aspect": "structure",
+     "words": "the gate",
+     "occ": [
+      "w20occ252",
+      "w8675occ2"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w20occ252"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [],
+   "unparsed": [],
+   "call": {
+    "seconds": 0.4,
+    "truncated": false,
+    "prompt_tokens": 432,
+    "generated_tokens": 9,
+    "thinking_chars": 0
+   }
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ165",
+   "surface": "a landscape",
+   "types": [
+    "terrain"
+   ],
+   "named": false,
+   "anchor_lines": [
+    408
+   ],
+   "context_lines": [
+    406,
+    408,
+    410
+   ],
+   "status": "described",
+   "model_said_none": false,
+   "facts": [
+    {
+     "line": 408,
+     "aspect": "appearance",
+     "words": "a landscape of fire and ash",
+     "occ": [
+      "w27occ165",
+      "w782occ3",
+      "w38occ111",
+      "w3135occ18",
+      "w24occ59",
+      "w447occ6"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w27occ165"
+    },
+    {
+     "line": 408,
+     "aspect": "light_atmosphere",
+     "words": "beneath the chaos",
+     "occ": [
+      "w341occ3",
+      "w20occ253",
+      "w67occ5"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w341occ3"
+    }
+   ],
+   "unverified": [],
+   "unauthorized": [],
+   "discovery_candidates": [
+    {
+     "line": 408,
+     "aspect": "new place",
+     "words": "Pyroclast",
+     "occ": [
+      "w15266occ7"
+     ],
+     "ref": "bureaucratic_debt/arrival_in_fire#w15266occ7"
+    }
+   ],
+   "unparsed": [],
+   "call": {
+    "seconds": 1.0,
+    "truncated": false,
+    "prompt_tokens": 421,
+    "generated_tokens": 38,
+    "thinking_chars": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w447occ6",
+   "surface": "ash",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w3135occ18",
+   "surface": "fire",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w13038",
+   "surface": "Aelxion",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ88",
+   "surface": "a dragon",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w11976",
+   "surface": "maw",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w2800",
+   "surface": "network",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w15314occ2",
+   "surface": "Aetheric Coil",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w340occ2",
+   "surface": "stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w4489",
+   "surface": "magma regulation",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w103",
+   "surface": "planetary systems",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ127",
+   "surface": "the heart",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w799occ4",
+   "surface": "shadow",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ117",
+   "surface": "the war",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w1553occ2",
+   "surface": "steam",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ64",
+   "surface": "a landscape of black glass and red flame",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ94",
+   "surface": "the bedrock",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w13038occ10",
+   "surface": "Aelxion’s scent",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ95",
+   "surface": "the Terros Crystal",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ97",
+   "surface": "the earth-song",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w3669occ2",
+   "surface": "dead ash",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ74",
+   "surface": "a scale",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w15636",
+   "surface": "VAELTHANE",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w15609occ3",
+   "surface": "CRYSTAL OF FIRE",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w15637",
+   "surface": "Vaelthane",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ77",
+   "surface": "a flight of Anunnaki skirmishers",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ112",
+   "surface": "the Pyros Crystal",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w1074occ7",
+   "surface": "my internal flame",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ133",
+   "surface": "the three crystals",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w6822occ29",
+   "surface": "Geralt’s armor harness",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ134",
+   "surface": "the cold blue of Hydros",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ135",
+   "surface": "the steady brown of Terros",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ136",
+   "surface": "the blazing red of Pyros",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w4777occ3",
+   "surface": "solid rock",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w10occ33",
+   "surface": "The crystals",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w10occ40",
+   "surface": "The walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ159",
+   "surface": "the floor",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w1114occ4",
+   "surface": "walls of semi-molten rock",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ113",
+   "surface": "a tumble of sharp, glassy rubble",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ170",
+   "surface": "the stone",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w10occ46",
+   "surface": "The light from the walls",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ116",
+   "surface": "a hot wall",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w6862",
+   "surface": "thick, pulsating umbilical cords of crystalline flesh and metallic cabling",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w10occ49",
+   "surface": "The Litho-Thanatic Bore Leviathan",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w15674",
+   "surface": "Segmented body",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w233occ14",
+   "surface": "A carapace",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w27occ121",
+   "surface": "a forward bore-ring",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w3129occ10",
+   "surface": "His dragon armor",
+   "type": "not_place",
+   "reason": "typed not a place by discovery"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w20occ192",
+   "surface": "the crystal plates",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w15637occ6",
+   "surface": "Vaelthane's",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w8709",
+   "surface": "flashing rock",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w1168occ5",
+   "surface": "hot ash",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  },
+  {
+   "location_ref": "bureaucratic_debt/arrival_in_fire#w2508",
+   "surface": "dust",
+   "type": "material",
+   "reason": "environment material: described with the places around it"
+  }
+ ],
+ "discovery_candidates": [
+  {
+   "words": "Pyroclast",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w15266",
+    "bureaucratic_debt/arrival_in_fire#w15266",
+    "bureaucratic_debt/arrival_in_fire#w15266",
+    "bureaucratic_debt/arrival_in_fire#w10occ18",
+    "bureaucratic_debt/arrival_in_fire#w27occ165"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w15266",
+    "bureaucratic_debt/arrival_in_fire#w15266occ2",
+    "bureaucratic_debt/arrival_in_fire#w15266occ7",
+    "bureaucratic_debt/arrival_in_fire#w15266occ3",
+    "bureaucratic_debt/arrival_in_fire#w15266occ7"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "VALDRASIL-backed Anunnaki constructs",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w268"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w13055"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "massive biomechanical horrors",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w268"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w420"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The planet",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w11497occ2"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w10occ12"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The war",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w11497occ2"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w10occ14"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the planetary systems",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w11497occ2"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ32"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The fist",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w11497occ2"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w10occ15"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Anunnaki dig-sites",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w4887"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w2976occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Aelxion",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w268occ3"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w13038occ4"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the planet",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w13886",
+    "bureaucratic_debt/arrival_in_fire#w782"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ5",
+    "bureaucratic_debt/arrival_in_fire#w20occ5"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the landscape",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w13886"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ6"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the hellscape",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w15557"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ10"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the burning maze",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w4858"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ14"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "the Spire",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w11128"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ19"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "Hydros Crystal",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w10occ18"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w15613"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "void-fire",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w10occ18"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w1123occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "physical realm",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w10occ18"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w192occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Chambers",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w2810"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w2810"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the caldera maze",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w20occ40"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ40"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the planet's arteries",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w20occ59"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ59"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "ACT 1: NYXTHORIA - CRYSTAL OF WATER",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w15608"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w13674occ7"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "Nyxthoria",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w20occ67",
+    "bureaucratic_debt/arrival_in_fire#w27occ48",
+    "bureaucratic_debt/arrival_in_fire#w27occ48"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w13043",
+    "bureaucratic_debt/arrival_in_fire#w13043",
+    "bureaucratic_debt/arrival_in_fire#w13043occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "edge of a reality-wound",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w27occ48"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w561occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "ZERATHUNE",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w15622"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w15622"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "CRYSTAL OF EARTH",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w15622"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w15609occ2"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "a mountain",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w10occ25",
+    "bureaucratic_debt/arrival_in_fire#w20occ99",
+    "bureaucratic_debt/arrival_in_fire#w27occ71",
+    "bureaucratic_debt/arrival_in_fire#w265occ5"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w27occ71",
+    "bureaucratic_debt/arrival_in_fire#w27occ71",
+    "bureaucratic_debt/arrival_in_fire#w27occ71",
+    "bureaucratic_debt/arrival_in_fire#w27occ71"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "its own peak",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w20occ99",
+    "bureaucratic_debt/arrival_in_fire#w265occ5"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w265occ5",
+    "bureaucratic_debt/arrival_in_fire#w265occ5"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "dead ash",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w27occ72"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w3669occ2"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "a wildfire",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w27occ92"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w27occ92"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "The crystals",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w20occ141"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w10occ33"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the environment",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w20occ141"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ141"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the lower vents",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w20occ155"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ154"
+   ],
+   "already_discovered": false
+  },
+  {
+   "words": "The caldera",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w27occ106"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w10occ38"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the planet's heart",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w20occ183"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ183"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the core feeding chamber",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w20occ217"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ217"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Spire chamber",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w20occ232"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ232"
+   ],
+   "already_discovered": true
+  },
+  {
+   "words": "the Spire's paths",
+   "seen_in": [
+    "bureaucratic_debt/arrival_in_fire#w20occ242"
+   ],
+   "refs": [
+    "bureaucratic_debt/arrival_in_fire#w20occ242"
+   ],
+   "already_discovered": true
+  }
+ ],
+ "counts": {
+  "places": 86,
+  "skipped": 52,
+  "described": 66,
+  "no description": 19,
+  "unresolved": 1,
+  "incomplete": 0,
+  "facts": 255,
+  "unverified": 13,
+  "unauthorized": 0,
+  "unparsed_lines": 0,
+  "new_candidates": 15,
+  "model_seconds": 99.7
+ },
+ "seconds_total": 100.1,
+ "chapter_number": "051",
+ "settings": {
+  "model": "qwen3.5:9b",
+  "options": {
+   "temperature": 0,
+   "top_p": 0.8,
+   "top_k": 20,
+   "presence_penalty": 0,
+   "num_ctx": 8192,
+   "num_predict": 3000
+  },
+  "think": false,
+  "prompt_sha": "2fbd80e4f745",
+  "context_cap": 7000,
+  "discovery_sha": "7cc9e8e61687"
+ },
+ "source": {
+  "path": "book_09_bureaucratic_debt/051_arrival_in_fire.md",
+  "sha256": "ea4a3d52f01552814091a5b4df93ffb5e10085d232f3f1e9f9082fbec429dd4e"
+ },
+ "discovery": {
+  "file": "051 locations.json",
+  "sha256": "7cc9e8e616871d18e8e28f6d290cc5e40529101e00a7d7b73c8ecfb00e053de1",
+  "settings": {
+   "model": "qwen3.5:9b",
+   "options": {
+    "temperature": 0,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 0,
+    "num_ctx": 8192,
+    "num_predict": 3000
+   },
+   "chunk": 6000,
+   "think": false,
+   "prompt_sha": "edabc38771f6"
+  }
+ }
+}

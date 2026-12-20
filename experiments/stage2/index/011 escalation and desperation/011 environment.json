@@ -1,0 +1,992 @@
+{
+ "basis": "environmental details stated in the text, chapter level; no ownership, placement or hierarchy",
+ "groups": {
+  "terrain": [
+   {
+    "line": 39,
+    "words": "spider-webbed with fractures",
+    "occ": [
+     "w630",
+     "p189occ6",
+     "w4813",
+     "w88occ5",
+     "w4814"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w630",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 64,
+    "words": "desert",
+    "occ": [
+     "w1508occ6"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w1508occ6",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 70,
+    "words": "sandstone monolith",
+    "occ": [
+     "w2142",
+     "w4866"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w2142",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "sandstone",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_reckoning/escalation_and_desperation#w2142"
+     },
+     {
+      "words": "monolith",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_reckoning/escalation_and_desperation#w4866"
+     }
+    ]
+   },
+   {
+    "line": 76,
+    "words": "the earth",
+    "occ": [
+     "w20occ63",
+     "w1717occ5"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w20occ63",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 113,
+    "words": "mountain and desert fronts",
+    "occ": [
+     "w717",
+     "w24occ48",
+     "w1508occ8",
+     "w4948"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w717",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 139,
+    "words": "the deserts",
+    "occ": [
+     "w20occ160",
+     "w5021"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w20occ160",
+    "categories": [
+     "terrain"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "water": [
+   {
+    "line": 121,
+    "words": "the taste of plankton-rich water",
+    "occ": [
+     "w20occ123",
+     "w4347",
+     "w38occ59",
+     "w4969",
+     "p189occ32",
+     "w437",
+     "w571occ3"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w20occ123",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 145,
+    "words": "aquatic network",
+    "occ": [
+     "w515",
+     "w2800"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w515",
+    "categories": [
+     "water"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "structure": [
+   {
+    "line": 39,
+    "words": "chamber walls",
+    "occ": [
+     "w2662",
+     "w1114"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w2662",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 39,
+    "words": "reinforced Adamantine supports",
+    "occ": [
+     "w4810",
+     "w4811",
+     "w4812"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w4810",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 43,
+    "words": "the crumbling foundation",
+    "occ": [
+     "w20occ36",
+     "w3718",
+     "w1992"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w20occ36",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "supports and barriers",
+    "occ": [
+     "w4812occ2",
+     "w24occ35",
+     "w3608"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w4812occ2",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 129,
+    "words": "underwater caves",
+    "occ": [
+     "w4998",
+     "w548"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w4998",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 129,
+    "words": "Saltspire Lighthouse",
+    "occ": [
+     "w5000",
+     "w5001"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w5000",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 147,
+    "words": "The stone-kin offer shelter",
+    "occ": [
+     "w10occ53",
+     "w340occ11",
+     "p189occ36",
+     "w902occ3",
+     "w3854occ3",
+     "w1734"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w10occ53",
+    "categories": [
+     "structure"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "light_atmosphere": [
+   {
+    "line": 39,
+    "words": "sound wave",
+    "occ": [
+     "w567",
+     "w2499"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w567",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 64,
+    "words": "sun into blinding, painful needles of light",
+    "occ": [
+     "w797",
+     "w65occ3",
+     "w4848",
+     "p26occ53",
+     "w1290",
+     "w4849",
+     "w38occ32",
+     "w1136"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w797",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 68,
+    "words": "cold, ancient light",
+    "occ": [
+     "w2268occ3",
+     "p26occ59",
+     "w821occ2",
+     "w1136occ2"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w2268occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "the dark",
+    "occ": [
+     "w20occ65",
+     "w1698"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w20occ65",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "resonance",
+    "occ": [
+     "w496occ3"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w496occ3",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 78,
+    "words": "singing a discordant, deadly song",
+    "occ": [
+     "w2588",
+     "w27occ51",
+     "w4902",
+     "p26occ84",
+     "w4903",
+     "w2881"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w2588",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 86,
+    "words": "something moves in the deep oceans",
+    "occ": [
+     "w128occ2",
+     "w401",
+     "w19occ19",
+     "w20occ82",
+     "w494occ4",
+     "w423"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w128occ2",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "deep oceans",
+      "categories": [
+       "water"
+      ],
+      "ref": "the_reckoning/escalation_and_desperation#w494occ4"
+     }
+    ]
+   },
+   {
+    "line": 90,
+    "words": "in the dark",
+    "occ": [
+     "w19occ22",
+     "w20occ86",
+     "w1698occ2"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w19occ22",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 113,
+    "words": "dappled light filtering through the reef",
+    "occ": [
+     "w4952",
+     "w1136occ3",
+     "w3540",
+     "w35occ5",
+     "w20occ104",
+     "w4953"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w4952",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 121,
+    "words": "the coolness of the deep Abyssal Grotto",
+    "occ": [
+     "w20occ121",
+     "w4966",
+     "w38occ58",
+     "w20occ122",
+     "w494occ6",
+     "w4967",
+     "w4968"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w20occ121",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 129,
+    "words": "strange lights",
+    "occ": [
+     "w1546",
+     "w3781"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w1546",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 129,
+    "words": "the comforting darkness",
+    "occ": [
+     "w20occ140",
+     "w4997",
+     "w1694"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w20occ140",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "comforting darkness",
+      "categories": [
+       "light_atmosphere"
+      ],
+      "ref": "the_reckoning/escalation_and_desperation#w4997"
+     }
+    ]
+   },
+   {
+    "line": 129,
+    "words": "sacred silence",
+    "occ": [
+     "w2875",
+     "w665occ2"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w2875",
+    "categories": [
+     "light_atmosphere"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "surroundings": [
+   {
+    "line": 68,
+    "words": "the Desert Giant",
+    "occ": [
+     "w20occ53",
+     "w2441",
+     "w1399occ4"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w20occ53",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 129,
+    "words": "their waters",
+    "occ": [
+     "w48occ28",
+     "w2741"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w48occ28",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 139,
+    "words": "the mountains",
+    "occ": [
+     "w20occ159",
+     "w2184"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w20occ159",
+    "categories": [
+     "surroundings"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "material": [
+   {
+    "line": 68,
+    "words": "dense, earthen body",
+    "occ": [
+     "w3098occ3",
+     "p26occ57",
+     "w4857",
+     "w565occ2"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w3098occ3",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 76,
+    "words": "dust",
+    "occ": [
+     "w2508occ3"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w2508occ3",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 92,
+    "words": "glass",
+    "occ": [
+     "w1227occ4"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w1227occ4",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 135,
+    "words": "the bedrock of the world",
+    "occ": [
+     "w20occ153",
+     "w350",
+     "w38occ70",
+     "w20occ154",
+     "w510"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w20occ153",
+    "categories": [
+     "material"
+    ],
+    "sources": [
+     "discovery (material)"
+    ]
+   }
+  ],
+  "appearance": [
+   {
+    "line": 39,
+    "words": "hissed open",
+    "occ": [
+     "w4803",
+     "w4455"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w4803",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 64,
+    "words": "glass shards",
+    "occ": [
+     "w1227occ2",
+     "w4846"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w1227occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 64,
+    "words": "air shimmering",
+    "occ": [
+     "w1245occ4",
+     "w4844"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w1245occ4",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 64,
+    "words": "sand fused and melted",
+    "occ": [
+     "w1312occ2",
+     "w4842",
+     "w24occ27",
+     "w4843"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w1312occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 68,
+    "words": "magnificent and horrifying",
+    "occ": [
+     "w1379occ2",
+     "w24occ28",
+     "w4852"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w1379occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 78,
+    "words": "beautiful, crystalline structures",
+    "occ": [
+     "w1056occ2",
+     "p26occ83",
+     "w36occ3",
+     "w779occ2"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w1056occ2",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "crystalline structures",
+      "categories": [
+       "structure"
+      ],
+      "ref": "the_reckoning/escalation_and_desperation#w36occ3"
+     }
+    ]
+   },
+   {
+    "line": 90,
+    "words": "a large crystal formation near the ceiling",
+    "occ": [
+     "w27occ60",
+     "w2123",
+     "w1113",
+     "w152",
+     "w1226",
+     "w20occ85",
+     "w4928"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w27occ60",
+    "categories": [
+     "appearance"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "a large crystal formation",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_reckoning/escalation_and_desperation#w27occ60"
+     },
+     {
+      "words": "crystal",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_reckoning/escalation_and_desperation#w1113"
+     },
+     {
+      "words": "large",
+      "categories": [
+       "shape_size"
+      ],
+      "ref": "the_reckoning/escalation_and_desperation#w2123"
+     }
+    ]
+   }
+  ],
+  "shape_size": [
+   {
+    "line": 39,
+    "words": "heavy angles",
+    "occ": [
+     "w4146occ2",
+     "w2651"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w4146occ2",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 68,
+    "words": "vast, intricate wings",
+    "occ": [
+     "w2181occ2",
+     "p26occ55",
+     "w4742occ2",
+     "w4537"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w2181occ2",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 68,
+    "words": "powerful, leonine build",
+    "occ": [
+     "w3341",
+     "p26occ54",
+     "w4853",
+     "w706"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w3341",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 70,
+    "words": "multi-ton",
+    "occ": [
+     "w4830occ2",
+     "p189occ15",
+     "w4867"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w4830occ2",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 78,
+    "words": "a vast, hidden geode-city",
+    "occ": [
+     "w27occ49",
+     "w2181occ3",
+     "p26occ81",
+     "w2715",
+     "w4898",
+     "p189occ16",
+     "w2632"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w27occ49",
+    "categories": [
+     "shape_size"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   }
+  ],
+  "spatial": [
+   {
+    "line": 37,
+    "words": "southern expanse",
+    "occ": [
+     "w3499",
+     "w4799"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w3499",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 72,
+    "words": "To the deep chambers",
+    "occ": [
+     "w684",
+     "w20occ57",
+     "w494occ3",
+     "w2656occ4"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w684",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 74,
+    "words": "underground sanctuary",
+    "occ": [
+     "w2146",
+     "w4884"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w2146",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ]
+   },
+   {
+    "line": 145,
+    "words": "flowing from the Ison Reef to the Hallowmist mists",
+    "occ": [
+     "w94occ2",
+     "w63occ13",
+     "w20occ174",
+     "w4940occ2",
+     "w4941occ2",
+     "w71occ56",
+     "w20occ175",
+     "w5026",
+     "w4679"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w94occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the Hallowmist mists",
+      "categories": [
+       "material"
+      ],
+      "ref": "the_reckoning/escalation_and_desperation#w20occ175"
+     }
+    ]
+   },
+   {
+    "line": 149,
+    "words": "hidden paths of the reef",
+    "occ": [
+     "w2715occ2",
+     "w917",
+     "w38occ74",
+     "w20occ180",
+     "w4953occ2"
+    ],
+    "ref": "the_reckoning/escalation_and_desperation#w2715occ2",
+    "categories": [
+     "spatial"
+    ],
+    "sources": [
+     "description pass"
+    ],
+    "contains": [
+     {
+      "words": "the reef",
+      "categories": [
+       "terrain"
+      ],
+      "ref": "the_reckoning/escalation_and_desperation#w20occ180"
+     }
+    ]
+   }
+  ]
+ },
+ "counts": {
+  "description_copies": 62,
+  "unique_spans": 62,
+  "entries": 52,
+  "nested": 10,
+  "by_category": {
+   "terrain": 6,
+   "water": 2,
+   "structure": 7,
+   "light_atmosphere": 13,
+   "surroundings": 3,
+   "material": 4,
+   "appearance": 7,
+   "shape_size": 5,
+   "spatial": 5
+  }
+ },
+ "chapter": "the_reckoning/escalation_and_desperation",
+ "chapter_number": "011",
+ "source": {
+  "path": "book_03_the_reckoning/011_escalation_and_desperation.md",
+  "sha256": "332664c4b6c2f8c38833f53f42518fffa970c77e904654645d74b59a01b22bd3"
+ },
+ "inputs": {
+  "descriptions_sha256": "114602156fd7b33a65a6fea48b649c6f2101ba1ef7520950df402bff39445c7d",
+  "locations_sha256": "817b2ed0cd5c558da5fe6b504eb702e29bb7dfb32383f9f797ea807df51e0dda"
+ }
+}

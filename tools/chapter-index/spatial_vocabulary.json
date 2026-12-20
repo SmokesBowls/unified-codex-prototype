@@ -1,0 +1,20 @@
+{
+  "schema": "codex.spatial_vocabulary.v0",
+  "note": "Candidate words only: a listed word is a place to look, never a classification. Each occurrence is classified in its own sentence. Matched case-insensitively on Lexicon tokens; a phrase is a sequence of Lexicon tokens and wins over its single words. v0 seed (2026-12-18): the owner's examples, the positional and movement triggers of tier3/mettaext/passroom/pass1_spatial.py, and common English direction words. Very frequent small words (in, on, at, to, from, out, off, here, there) are left out for now; add them here to include them.",
+  "words": [
+    "left", "right", "above", "below", "behind", "ahead", "before", "after",
+    "north", "south", "east", "west", "northern", "southern", "eastern", "western",
+    "northward", "southward", "eastward", "westward",
+    "inside", "outside", "within", "beneath", "underneath", "under", "over",
+    "toward", "towards", "across", "through", "throughout", "between", "beyond", "beside", "alongside",
+    "near", "nearby", "far", "distant",
+    "up", "down", "upward", "upwards", "downward", "downwards", "into", "onto", "around", "along", "past",
+    "away", "forward", "forwards", "back", "backward", "backwards",
+    "approach", "approached", "approaching", "enter", "entered", "entering", "cross", "crossed", "crossing",
+    "retreat", "retreated", "withdrew", "descend", "descended", "descending", "ascend", "ascended", "ascending",
+    "climb", "climbed", "climbing", "leave", "leaving", "return", "returned", "turned", "faced", "facing"
+  ],
+  "phrases": [
+    "in front of", "on top of", "next to", "close to", "far from", "out of", "away from"
+  ]
+}
