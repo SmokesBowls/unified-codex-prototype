@@ -5,6 +5,8 @@
   python3 -m codex validate <vault> [--manuscript-root DIR]                 validation report only
   python3 -m codex scenes   <vault> [compile options] --player REF --kit RES_DIR --out-dir DIR
                                                                             EngAIn scene docs + asset pack (codex/scenes.py)
+  python3 -m codex construct <vault> --record REF --manuscript-root DIR --engain-root DIR --trixel-root DIR
+                            [--asset-pack NAME=DIR] [--temporary-asset-pack NAME=DIR] [--worldfield-dir DIR [--replace]]              compile a spatial block (codex/construct.py)
   python3 -m codex legacy   <file.md> [...]                                 read historical @tag entries
 Exit code 1 when validation fails.
 """
@@ -41,6 +43,16 @@ def main(argv=None) -> int:
                            help="environment whose ground structure the cast scenes copy as their floor")
             p.add_argument("--discovery-dir", metavar="DIR",
                            help="embed <scene_id>.discovery.json packets (tools/experiments/scene_discovery.py)")
+    p = sub.add_parser("construct")
+    p.add_argument("vault")
+    p.add_argument("--record", required=True, help="environment record_ref, e.g. 'proposed.loc.compound_1#environment'")
+    for root in ("--manuscript-root", "--engain-root", "--trixel-root"):
+        p.add_argument(root, required=True)
+    p.add_argument("--worldfield-dir", help="write authored/<field>.json and scenes/<scene>.json here (EngAIn tier2/worldfield)")
+    p.add_argument("--replace", action="store_true", help="overwrite files that differ from this compile")
+    p.add_argument("--asset-pack", action="append", default=[], metavar="NAME=DIR",
+                   help="asset packs, so kit sprites without a pixel region are measured (as for codex scenes)")
+    p.add_argument("--temporary-asset-pack", action="append", default=[], metavar="NAME=DIR")
     p = sub.add_parser("legacy")
     p.add_argument("files", nargs="+")
     a = ap.parse_args(argv)
@@ -59,6 +71,17 @@ def main(argv=None) -> int:
         if name in packs:
             raise SystemExit(f"asset pack {name!r} registered twice")
         packs[name] = os.path.abspath(d)
+    if a.cmd == "construct":
+        from .construct import ConstructionError, construct
+        try:
+            res = construct(a.vault, a.record, manuscript_root=a.manuscript_root, engain_root=a.engain_root,
+                            trixel_root=a.trixel_root, worldfield_dir=a.worldfield_dir, replace=a.replace,
+                            asset_packs=packs)
+        except ConstructionError as e:
+            print(json.dumps({"ok": False, "errors": [str(e)]}, indent=1, ensure_ascii=False))
+            return 1
+        print(json.dumps(res, indent=1, ensure_ascii=False))
+        return 0 if res["ok"] else 1
     out = compile_vault(a.vault, a.manuscript_root, packs, temporary)
     v = out["validation"]
     if a.cmd == "scenes":
