@@ -102,6 +102,14 @@ class Checker(unittest.TestCase):
         self.assertRefused(lambda b: b["objects"][0]["placement"].update(max_slope_deg=90), "max_slope_deg")
         self.assertRefused(lambda b: b["objects"][0]["dimensions_m"].update(height=0), "dimensions_m")
 
+    def test_visual_size_is_its_own_and_stretch_is_explicit(self):
+        for pres in ({"fit": "uniform", "height_m": 3.0}, {"fit": "stretch"}, {"height_m": 1}):
+            self.assertEqual(self.errors(lambda b: b["objects"][0]["presentation"].update(pres)), [], pres)
+        self.assertRefused(lambda b: b["objects"][0]["presentation"].update(fit="squash"), "presentation.fit")
+        self.assertRefused(lambda b: b["objects"][0]["presentation"].update(height_m=0), "presentation.height_m")
+        self.assertRefused(lambda b: b["objects"][0]["presentation"].update(fit="stretch", height_m=2),
+                           "only with fit uniform")
+
     def test_ids_resolve(self):
         self.assertRefused(lambda b: b["surfaces"][1].update(id="floor"), "id already used")
         self.assertRefused(lambda b: b["surfaces"][1].update(**{"from": "nowhere"}), "not an id in this block")

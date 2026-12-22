@@ -52,11 +52,12 @@ class Construct(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
-    def run_with(self, mutate=None, write=False, replace=False):
+    def run_with(self, mutate=None, write=False, replace=False, structures=None):
         block = copy.deepcopy(BLOCK)
         if mutate:
             mutate(block)
-        note = {"id": REF, "category": "environment", "title": "Env · dunes", "spatial": block}
+        note = {"id": REF, "category": "environment", "title": "Env · dunes", "spatial": block,
+                **({"structures": structures} if structures else {})}
         with open(os.path.join(self.vault, "Environments", "Env · dunes.md"), "w", encoding="utf-8") as f:
             f.write("---\n" + yaml.safe_dump(note, sort_keys=False, allow_unicode=True) + "---\nbody\n")
         return construct(self.vault, REF, manuscript_root=self.tmp.name, engain_root=ENGAIN, trixel_root=TRIXEL,
@@ -72,6 +73,28 @@ class Construct(unittest.TestCase):
         self.assertTrue(r["placement"]["ok"], r["placement"]["violations"])
         self.assertEqual(crate["anchor_position"], [-20.0, 0.0, 0.0])
         self.assertEqual(crate["support"]["foundation_depth_m"], 0.0)
+
+    def test_a_sprite_region_must_lie_inside_its_image(self):
+        from codex.construct import ConstructionError, sprite_metrics
+        with tempfile.TemporaryDirectory() as pack:
+            with open(os.path.join(pack, "c.aseprite"), "wb") as fh:   # Aseprite header: magic at 4, size at 8
+                fh.write((0).to_bytes(4, "little") + (0xA5E0).to_bytes(2, "little") + (1).to_bytes(2, "little")
+                         + (84).to_bytes(2, "little") + (84).to_bytes(2, "little") + bytes(116))
+            st = {"id": "c", "asset": "temp:c.aseprite"}
+            self.assertEqual(sprite_metrics(st, {"temp": pack}), {"kind": "sprite_2d", "pixel_size": [84, 84]})
+            self.assertEqual(sprite_metrics({**st, "region": [10, 0, 40, 84]}, {"temp": pack})["pixel_size"], [40, 84])
+            with self.assertRaisesRegex(ConstructionError, "outside the 84x84 px image"):
+                sprite_metrics({**st, "region": [60, 0, 40, 84]}, {"temp": pack})
+
+    def test_assigning_an_asset_never_renames_the_entity(self):
+        # The entity is the object's own id; the kit structure it names is only its asset (asset_ref).
+        doc_of = lambda r: json.load(open(r["written"]["scene"][0]))
+        before = doc_of(self.run_with(write=True))["placements"]["identity"]["crate"]
+        kit = [{"id": "barrel_kit", "kind": "prop", "at": [0, 0], "size": [1, 1]}]
+        after = doc_of(self.run_with(lambda b: b["objects"][0].update(kit_structure="barrel_kit"), write=True,
+                                     replace=True, structures=kit))["placements"]["identity"]["crate"]
+        self.assertEqual(before, {"entity_id": "dunes__crate", "asset_ref": None, "basis": "design"})
+        self.assertEqual(after, {"entity_id": "dunes__crate", "asset_ref": "dunes__barrel_kit", "basis": "design"})
 
     def test_placement_reports_faults_and_waits_for_builders(self):
         def on_dune_slope(b):

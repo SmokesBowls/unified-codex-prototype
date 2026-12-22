@@ -20,10 +20,14 @@ Outputs, all in out_dir:
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
+import shutil
+import subprocess
 
+from . import obj_mesh
 from .compile import ASSET_REF
 
 KINDS = {"ground", "water", "wall", "prop"}
@@ -54,6 +58,29 @@ def _resolve(ref: str, packs: dict, where: str, errors: list) -> str | None:
         errors.append(f"{where}: asset not found: {ref}")
         return None
     return path
+
+
+def _export_aseprite(src: str, out_dir: str, where: str, errors: list) -> str | None:
+    """An Aseprite source -> PNG sheet + JSON sidecar in out_dir/aseprite/, exported by the owner's Aseprite CLI
+    (frames left to right, the sidecar _sprite_frames reads). Named by the source's content hash: the same source
+    is exported once, a changed one gets a new file. The asset pack is never written."""
+    exe = shutil.which("aseprite")
+    if exe is None:
+        errors.append(f"{where}: {src} is an Aseprite source and the aseprite command is not installed; "
+                      "export a PNG and reference that")
+        return None
+    with open(src, "rb") as fh:
+        digest = hashlib.sha256(fh.read()).hexdigest()[:16]
+    stem = os.path.join(os.path.abspath(out_dir), "aseprite", f"{_slug(os.path.basename(src)[:-9])}-{digest}")
+    if not os.path.isfile(stem + ".png"):
+        os.makedirs(os.path.dirname(stem), exist_ok=True)
+        r = subprocess.run([exe, "-b", src, "--sheet", stem + ".png", "--sheet-type", "horizontal",
+                            "--data", stem + ".json", "--format", "json-hash"], capture_output=True, text=True,
+                           timeout=120)
+        if r.returncode != 0 or not os.path.isfile(stem + ".png"):
+            errors.append(f"{where}: aseprite could not export {src}: {r.stderr.strip()[-300:]}")
+            return None
+    return stem + ".png"
 
 
 def _xz(v, where: str, errors: list, name: str) -> list | None:
@@ -169,11 +196,23 @@ def emit_scenes(export: dict, player_ref: str, kit: str, out_dir: str, casts: li
                 continue
             tex, at, size = _resolve(s.get("asset"), packs, w, errors), _xz(s.get("at"), w, errors, "at"), \
                 _xz(s.get("size"), w, errors, "size")
-            if not (tex and at and size):
+            mesh = None
+            if tex and tex.lower().endswith(".obj"):
+                # A Trixel mesh: the entry pins its whole render closure (OBJ, MTL, textures) by SHA-256; Godot
+                # reads exactly these files and refuses any whose hash differs (trixel_proof/trixel32d_placement/godot/trixel_obj_mesh.gd).
+                try:
+                    mesh = obj_mesh.describe(tex, packs[s["asset"].split(":", 1)[0]], s["asset"])
+                except obj_mesh.ObjMeshError as e:
+                    errors.append(f"{w}: {e}")
+                    continue
+                tex = None
+            elif tex and tex.endswith(".aseprite"):
+                tex = _export_aseprite(tex, out_dir, w, errors)
+            if not ((tex or mesh) and at and size):
                 continue
             eid = entity_id_of(ref, s["id"])
             doc_entities.append({"entity_id": eid, "name": s["id"], "type": kind, "at": at})
-            entities[eid] = {"mode": "scene", "path": f"{kit}/codex_piece.tscn",
+            entities[eid] = {"mode": "scene", "path": f"{kit}/codex_piece.tscn", **({"mesh": mesh} if mesh else {}),
                              "codex": {"record_ref": ref, "structure": s["id"], "kind": kind, "texture": tex,
                                        "asset": s["asset"], "temporary": s["asset"].split(":", 1)[0] in temporary,
                                        "region": s.get("region"), "size": size, "tile": s.get("tile"),

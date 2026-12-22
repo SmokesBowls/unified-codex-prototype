@@ -22,6 +22,7 @@ VOLUME_KINDS = {"enclosure", "wall", "void"}
 ANCHORS = {"bottom_center", "center"}
 PLACEMENT_MODES = {"upright", "surface_aligned", "embedded", "fixed"}
 PRESENTATION = {"billboard", "mesh"}
+PRESENTATION_FIT = {"uniform", "stretch"}   # uniform (default) keeps the artwork's proportions; stretch is explicit
 COLLISION = {"box", "cylinder", "none"}
 ENTRANCE_KINDS = {"archway", "door", "gate", "fold", "opening"}
 FIT = {"exact", "substitute", "missing"}
@@ -222,8 +223,13 @@ def check_block(sp: dict, kit: dict, env_ids: set, ms: Manuscript, consumers: di
             E(f"{L}: placement.on {on!r} is not a region or surface id")
         if p.get("on_object") is not None and (on is not None or p["ground_snap"] is not False):
             E(f"{L}: placement.on_object rests on another object: no 'on' and ground_snap false")
-        if (o.get("presentation") or {}).get("type") not in PRESENTATION:
+        pres = o.get("presentation") or {}
+        if pres.get("type") not in PRESENTATION:
             E(f"{L}: presentation.type must be one of {sorted(PRESENTATION)}")
+        if pres.get("fit", "uniform") not in PRESENTATION_FIT:
+            E(f"{L}: presentation.fit must be one of {sorted(PRESENTATION_FIT)}")
+        if pres.get("height_m") is not None and (not _num(pres["height_m"], True) or pres.get("fit", "uniform") != "uniform"):
+            E(f"{L}: presentation.height_m (the drawn height) must be a positive number, and only with fit uniform")
         if (o.get("collision") or {}).get("shape") not in COLLISION:
             E(f"{L}: collision.shape must be one of {sorted(COLLISION)}")
         if o.get("surface") is not None:

@@ -20,7 +20,8 @@ from .sheet import PROFILE_REF_COLUMNS, sheet_properties
 
 CONTRACT = "codex.export.v0-prototype"
 # Asset references are asset identities, not engine paths: "<pack>:<path relative to the pack root>".
-ASSET_REF = re.compile(r"^(?P<pack>[a-z0-9_-]+):(?P<path>[^\s:]+)$")
+# Spaces may sit inside a path (owners' folders have them: "New Folder"); never at its ends, never tabs or newlines.
+ASSET_REF = re.compile(r"^(?P<pack>[a-z0-9_-]+):(?P<path>[^\s:](?:[^\t\n\r:]*[^\s:])?)$")
 ASSET_META = ("_basis", "_note", "_status")
 
 

@@ -24,6 +24,7 @@ import json
 import os
 import sys
 
+from . import obj_mesh
 from .evidence import Manuscript
 from .notes import read_vault
 from .scenes import _resolve, entity_id_of, scene_id_of
@@ -198,6 +199,18 @@ def _ground(placement_v1, packet: dict, plan: dict):
                                origin=plan["origin"])
 
 
+def image_size(path: str) -> tuple[int, int]:
+    """Width and height of a sprite source: a PNG, or an Aseprite file (its canvas, which is one frame), read from
+    the header only. The scene emit exports .aseprite sources to PNG with the owner's Aseprite (codex/scenes.py)."""
+    if path.endswith(".aseprite"):
+        with open(path, "rb") as fh:
+            head = fh.read(12)
+        if len(head) < 12 or int.from_bytes(head[4:6], "little") != 0xA5E0:
+            raise ConstructionError(f"{path}: not an Aseprite file")
+        return int.from_bytes(head[8:10], "little"), int.from_bytes(head[10:12], "little")
+    return png_size(path)
+
+
 def png_size(path: str) -> tuple[int, int]:
     """Width and height from a PNG header (no image library)."""
     with open(path, "rb") as fh:
@@ -208,21 +221,35 @@ def png_size(path: str) -> tuple[int, int]:
 
 
 def sprite_metrics(structure: dict | None, packs: dict | None) -> dict | None:
-    """The 2D asset Trixel scales: the pixels the registry entry presents (codex/scenes.py builds that entry from
-    the same kit structure): its region, or the whole image when there is none. None (the declared box) when the
-    structure has no asset, or its pack is not given."""
+    """The asset Trixel scales, as the registry entry presents it (codex/scenes.py builds that entry from the same
+    kit structure): a 2D sprite's pixels (its region, or the whole image when there is none), or a Trixel .obj
+    mesh's bounding box in metres (codex/obj_mesh.py, which also refuses an unsafe or oversized mesh). None (the
+    declared box) when the structure has no asset, or its pack is not given."""
     if not structure:
         return None
     region = structure.get("region")
-    if region:
-        return {"kind": "sprite_2d", "pixel_size": list(region[2:4])}
     if not structure.get("asset") or not packs:
-        return None
+        return {"kind": "sprite_2d", "pixel_size": list(region[2:4])} if region else None
     errors: list = []
     path = _resolve(structure["asset"], packs, f"structure {structure.get('id')!r}", errors)
     if path is None:
         raise ConstructionError("; ".join(errors))
-    return {"kind": "sprite_2d", "pixel_size": list(png_size(path))}
+    if path.lower().endswith(".obj"):
+        if region:
+            raise ConstructionError(f"structure {structure.get('id')!r}: region cuts a sprite sheet; a mesh has none")
+        try:
+            mesh = obj_mesh.describe(path, packs[structure["asset"].split(":", 1)[0]], structure["asset"])
+        except obj_mesh.ObjMeshError as e:
+            raise ConstructionError(f"structure {structure.get('id')!r}: {e}") from e
+        return {"kind": "mesh_3d", "aabb_min": mesh["aabb_min"], "aabb_max": mesh["aabb_max"]}
+    w, h = image_size(path)
+    if region:
+        x, y, rw, rh = region
+        if x < 0 or y < 0 or rw <= 0 or rh <= 0 or x + rw > w or y + rh > h:
+            raise ConstructionError(f"structure {structure.get('id')!r}: region {region} is outside the {w}x{h} px "
+                                    f"image {structure['asset']} (leave region out to use the whole image)")
+        return {"kind": "sprite_2d", "pixel_size": [rw, rh]}
+    return {"kind": "sprite_2d", "pixel_size": [w, h]}
 
 
 def place_objects(note, placement_v1, ground, surfaces: dict, packs: dict | None = None) -> dict:
@@ -244,6 +271,9 @@ def place_objects(note, placement_v1, ground, surfaces: dict, packs: dict | None
             pending.append(o["id"])
             continue
         asset = sprite_metrics(kit.get(o.get("kit_structure")), packs)
+        if asset and asset["kind"] == "mesh_3d" and (o.get("presentation") or {}).get("type") != "mesh":
+            raise ConstructionError(f"{note.path}: object {o['id']!r}: its asset is a 3D mesh, so presentation.type "
+                                    f"must be mesh (billboard is for 2D sprites)")
         ready.append({**{k: o[k] for k in ("id", "dimensions_m", "anchor", "position_xz", "placement",
                                            "presentation", "collision")}, "asset": asset})
     ready.sort(key=lambda o: o["placement"].get("on_object") is not None)  # supporters before what rests on them
@@ -272,8 +302,10 @@ def _godot_numbers(node):
 def placement_block(note, stem: str, placement: dict, *, terrain: bool, architecture: bool) -> dict | None:
     """What the scene declares for EngAInOS to place at runtime: Trixel's own inputs, plus identity.
 
-    Entity ids are the Codex kit ids (entity_id_of), so a constructed scene and the kit scene share one asset
-    registry: an asset assigned to an id is kept across rebuilds because nothing here writes the registry.
+    An object's entity id is its own record id (entity_id_of(record, object id)); its asset is the kit structure it
+    names (asset_ref = entity_id_of(record, kit_structure)), so assigning or replacing an asset never renames the
+    entity. In the records shipped before 2026-12-22 every kit_structure equals its object's id, so those ids are
+    unchanged. Nothing here writes the registry: an assignment is kept across rebuilds.
     """
     if not placement["requested"]:
         return None
@@ -282,7 +314,7 @@ def placement_block(note, stem: str, placement: dict, *, terrain: bool, architec
     for o in placement["requested"]:
         src = by_id[o["id"]]
         kit = src.get("kit_structure")
-        identity[o["id"]] = {"entity_id": entity_id_of(ref, kit or o["id"]),
+        identity[o["id"]] = {"entity_id": entity_id_of(ref, o["id"]),
                              "asset_ref": entity_id_of(ref, kit) if kit else None,
                              "basis": src["basis"]}
     return {"application_slot_id": f"slot-{stem}-placements",
@@ -367,10 +399,20 @@ def construct(vault: str, record_ref: str, *, manuscript_root: str, engain_root:
     note = next((n for n in notes if n.props.get("id") == record_ref), None)
     if note is None:
         raise ConstructionError(f"no environment record {record_ref!r}")
+    return construct_note(note, {n.props.get("id") for n in notes}, manuscript_root=manuscript_root,
+                          engain_root=engain_root, trixel_root=trixel_root, worldfield_dir=worldfield_dir,
+                          replace=replace, asset_packs=asset_packs)
+
+
+def construct_note(note, env_ids: set, *, manuscript_root: str, engain_root: str, trixel_root: str,
+                   worldfield_dir: str | None = None, replace: bool = False, asset_packs: dict | None = None) -> dict:
+    """Compile one record that need not be in the vault (a proposal); env_ids are the ids its entrances may target.
+    Writes only when worldfield_dir is given."""
+    record_ref = note.props.get("id")
     sp = note.props.get("spatial")
     if not isinstance(sp, dict):
         raise ConstructionError(f"{note.path}: no spatial block")
-    errs = check_block(sp, note.props, {n.props.get("id") for n in notes}, Manuscript(os.path.abspath(manuscript_root)),
+    errs = check_block(sp, note.props, env_ids, Manuscript(os.path.abspath(manuscript_root)),
                        load_consumers(engain_root, trixel_root))
     if errs:
         raise ConstructionError(f"{note.path}: spatial block fails its check: {errs}")

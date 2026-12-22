@@ -78,6 +78,35 @@ class SceneEmitTests(unittest.TestCase):
         top = json.load(open(os.path.join(self.out, "engain.manifest.json")))
         self.assertEqual(top["active"], {"asset_pack": "codex", "scene_library": "codex"})
 
+    @unittest.skipUnless(shutil.which("aseprite"), "the aseprite command is not installed")
+    def test_an_aseprite_source_is_exported_to_png_outside_the_pack(self):
+        import subprocess
+        from codex.construct import image_size
+        src = os.path.join(self.tmp, "src.png")       # a 6x10 RGBA PNG, saved as .aseprite by Aseprite itself
+        import struct, zlib
+        raw = b"".join(b"\x00" + b"\xff\x00\x00\xff" * 6 for _ in range(10))
+        chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d))
+        open(src, "wb").write(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", 6, 10, 8, 6, 0, 0, 0))
+                              + chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b""))
+        ase = os.path.join(self.pack, "pillar.aseprite")
+        subprocess.run(["aseprite", "-b", src, "--save-as", ase], check=True, capture_output=True)
+        self.assertEqual(image_size(ase), (6, 10))
+        before = sorted(os.listdir(self.pack))
+        self.export["records"][1]["properties"]["structures"].append(
+            {"id": "pillar", "kind": "prop", "asset": "temp:pillar.aseprite", "at": [0, 0], "size": [1, 2]})
+        res = self.emit()
+        self.assertTrue(res["ok"], res)
+        tex = json.load(open(os.path.join(self.out, "assets.manifest.json")))["entities"]["yard__pillar"]["codex"]["texture"]
+        self.assertTrue(tex.startswith(os.path.join(self.out, "aseprite", "pillar-")) and tex.endswith(".png"), tex)
+        self.assertEqual(image_size(tex), (6, 10))
+        self.assertEqual(sorted(os.listdir(self.pack)), before)       # the asset pack is never written
+
+    def test_asset_paths_may_hold_inner_spaces_only(self):
+        from codex.compile import ASSET_REF
+        self.assertEqual(ASSET_REF.match("temp:characters/New Folder/c.aseprite")["path"], "characters/New Folder/c.aseprite")
+        for bad in ("temp: c.png", "temp:c.png ", "temp:a\tb.png", "temp:a\nb.png", "temp:a:b.png", "temp:"):
+            self.assertIsNone(ASSET_REF.match(bad), bad)
+
     def test_missing_asset_and_unconnected_exit_write_nothing(self):
         self.export["records"][1]["properties"]["structures"][0]["asset"] = "temp:nope.png"
         self.export["records"][2]["properties"]["entrances"][0]["to"] = "proposed.loc.elsewhere#environment"
