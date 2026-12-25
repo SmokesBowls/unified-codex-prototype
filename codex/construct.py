@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import math
 import os
 import sys
 
@@ -32,6 +33,9 @@ from .spatial import check_block, load_consumers
 
 COMPILER = "codex.construct.v1"
 HEIGHT_TOLERANCE_M = 0.01
+PLAYER_STEP_M = 1.0  # from the threshold, so the body (kit capsule radius 0.35) stands wholly on the floor
+PLAYER_FLOOR_TOLERANCE_M = 0.5  # an entrance opens onto a floor at its own height
+SPAWN_LIFT_M = 0.1  # the body starts just above its floor and settles under gravity, as the kit's exits place it
 PATCH_CELLS = 16  # trixel.global_sample_patch.v1 cells per patch side (WorldField sample_field.PATCH_CELLS)
 
 
@@ -337,7 +341,41 @@ def architecture_block(note, stem: str, architecture: dict, *, terrain: bool) ->
             "request": _godot_numbers(req), "identity": identity}
 
 
-def scene_doc(note, field_doc: dict | None, plan: dict | None, placement: dict, architecture: dict | None) -> dict:
+def player_start(entrances: list | None, grounds: list, off_ground) -> dict | None:
+    """Where the player stands: PLAYER_STEP_M from the first entrance that has a floor at its own height on one side
+    (the way through it first; records face entrances either in or out). Heights are the ones Trixel places on
+    (terrain and walkable surfaces). off_ground is Trixel's PlacementError (the point is not on that ground)."""
+    for e in entrances or []:
+        x, y, z = e["at"]
+        t = math.radians(e.get("facing_deg") or 0)
+        fx, fz = math.sin(t), -math.cos(t)  # Trixel's compass: 0 faces north (-z), 90 east (+x)
+        for side in (1, -1):
+            px, pz = x + side * fx * PLAYER_STEP_M, z + side * fz * PLAYER_STEP_M
+            heights = []
+            for g in grounds:
+                try:
+                    heights.append(g.height_at(px, pz))
+                except off_ground:
+                    continue
+            floor = min(heights, key=lambda h: abs(h - y), default=None)
+            if floor is not None and abs(floor - y) <= PLAYER_FLOOR_TOLERANCE_M:
+                # floats: Godot sends the doc back to 8080 and it must hash to the same revision (see _godot_numbers)
+                # + 0.0: no -0.0 (cos 270 deg is -1.8e-16), which Godot would send back as a different number
+                return {"entrance": e["id"], "at": [round(v, 4) + 0.0 for v in (px, floor, pz)]}
+    return None
+
+
+def player_entity(player: dict, start: dict) -> dict:
+    """The scene's player, under the entity id codex scenes gives it, so its art comes from that emit's asset pack."""
+    pid = entity_id_of("codex.char", player["id"].rsplit(".", 1)[-1])
+    x, y, z = start["at"]
+    # EngAIn's bridge gives Godot (x, -z, y) of a doc position (bridge_integration._godot_to_upbge_pos): up is -z.
+    return {"entity_id": pid, "id": pid, "name": player.get("title", pid), "type": "player",
+            "position": {"x": x, "y": z, "z": -(y + SPAWN_LIFT_M)}}
+
+
+def scene_doc(note, field_doc: dict | None, plan: dict | None, placement: dict, architecture: dict | None,
+              player: tuple[dict, dict] | None = None) -> dict:
     p, sp = note.props, note.props["spatial"]
     sid = scene_id_of(p["id"]) + "_constructed"
     stem = sid.removeprefix("scene.")
@@ -359,7 +397,7 @@ def scene_doc(note, field_doc: dict | None, plan: dict | None, placement: dict, 
         "scene_id": sid, "@id": sid, "title": f"{p.get('title', p['id'])} (constructed)",
         "segments": [{"id": f"{sid}.seg_0", "type": "environment", "text": text}],
         "events": [{"text": text}],
-        "entities": [],
+        "entities": [player_entity(*player)] if player else [],
     }
     if terrain:
         doc["ground"] = {"authored": field_doc["field_id"] + ".json", "origin": plan["origin"]}
@@ -368,6 +406,9 @@ def scene_doc(note, field_doc: dict | None, plan: dict | None, placement: dict, 
     doc["codex"] = {"record_ref": p["id"], "note_path": note.path, "note_sha256": note.sha256, "compiler": COMPILER,
                     "spatial_status": sp["status"], "construction": sp["construction"], "constructed": constructed,
                     "pending": {k: v for k, v in pending.items() if v}}
+    if player:
+        doc["codex"]["player"] = {"record_ref": player[0]["id"], "entity_id": doc["entities"][0]["entity_id"],
+                                  **player[1]}
     if architecture:
         doc["architecture"] = architecture_block(note, stem, architecture, terrain=terrain)
     if block:
@@ -393,22 +434,34 @@ def _write(path: str, body: dict, replace: bool) -> str:
 
 
 def construct(vault: str, record_ref: str, *, manuscript_root: str, engain_root: str, trixel_root: str,
-              worldfield_dir: str | None = None, replace: bool = False, asset_packs: dict | None = None) -> dict:
-    """Compile one environment record. Writes only when worldfield_dir is given."""
-    notes = [n for n in read_vault(vault) if n.props.get("category") == "environment"]
+              worldfield_dir: str | None = None, replace: bool = False, asset_packs: dict | None = None,
+              player: str | None = None, library_pack: str | None = None) -> dict:
+    """Compile one environment record. Writes only when worldfield_dir is given. player: a character record_ref
+    to stand at the scene's first entrance. library_pack: see construct_note."""
+    everything = read_vault(vault)
+    notes = [n for n in everything if n.props.get("category") == "environment"]
+    player_props = None
+    if player is not None:
+        player_props = next((n.props for n in everything if n.props.get("id") == player), None)
+        if player_props is None or player_props.get("category") != "character":
+            raise ConstructionError(f"player {player!r} is not a character record")
     note = next((n for n in notes if n.props.get("id") == record_ref), None)
     if note is None:
         raise ConstructionError(f"no environment record {record_ref!r}")
     return construct_note(note, {n.props.get("id") for n in notes}, manuscript_root=manuscript_root,
                           engain_root=engain_root, trixel_root=trixel_root, worldfield_dir=worldfield_dir,
-                          replace=replace, asset_packs=asset_packs)
+                          replace=replace, asset_packs=asset_packs, player=player_props, library_pack=library_pack)
 
 
 def construct_note(note, env_ids: set, *, manuscript_root: str, engain_root: str, trixel_root: str,
-                   worldfield_dir: str | None = None, replace: bool = False, asset_packs: dict | None = None) -> dict:
+                   worldfield_dir: str | None = None, replace: bool = False, asset_packs: dict | None = None,
+                   player: dict | None = None, library_pack: str | None = None) -> dict:
     """Compile one record that need not be in the vault (a proposal); env_ids are the ids its entrances may target.
-    Writes only when worldfield_dir is given."""
+    Writes only when worldfield_dir is given. library_pack: the directory of an engain.assets_manifest.v1 pack (the
+    one `codex scenes` emits); with it, the scenes directory also gets an engain.manifest.v1 selecting its own
+    scene_index.json and that pack, as `codex scenes` writes for its library, so a game can be pointed at it."""
     record_ref = note.props.get("id")
+    pack = _library_pack(library_pack) if library_pack is not None else None
     sp = note.props.get("spatial")
     if not isinstance(sp, dict):
         raise ConstructionError(f"{note.path}: no spatial block")
@@ -442,7 +495,13 @@ def construct_note(note, env_ids: set, *, manuscript_root: str, engain_root: str
         placement["ok"] = placement["ok"] and not conflicts
     if not placement["ok"]:
         errors += [f"placement: {v}" for v in placement["violations"]]
-    doc = scene_doc(note, field_doc, plan, placement, architecture)
+    start = None
+    if player is not None:
+        start = player_start(sp.get("entrances"), ([ground] if ground is not None else []) + list(surfaces.values()),
+                             placement_v1.PlacementError)
+        if start is None:
+            errors.append("player: no entrance of this record stands on built ground")
+    doc = scene_doc(note, field_doc, plan, placement, architecture, (player, start) if start else None)
     report.update(ok=not errors, scene_id=doc["scene_id"], errors=errors, pending=doc["codex"]["pending"],
                   placement=placement, architecture=architecture)
     if errors or worldfield_dir is None:
@@ -462,4 +521,25 @@ def construct_note(note, env_ids: set, *, manuscript_root: str, engain_root: str
     entry = {"scene_id": doc["scene_id"], "file": os.path.abspath(q), "name": doc["title"]}
     index["scenes"] = [e for e in index["scenes"] if e.get("scene_id") != doc["scene_id"]] + [entry]
     report["written"]["index"] = [index_path, _write(index_path, index, True)]
+    if pack is not None:
+        manifest_path = os.path.join(worldfield_dir, "scenes", "engain.manifest.json")
+        manifest = {"spec_version": "engain.manifest.v1",
+                    "active": {"scene_library": "constructed", "asset_pack": pack["id"]},
+                    "asset_packs": {pack["id"]: {"root": pack["root"], "manifest": pack["manifest"]}},
+                    "scene_libraries": {"constructed": {"root": os.path.abspath(os.path.dirname(index_path)),
+                                                        "index": os.path.abspath(index_path)}}}
+        report["written"]["manifest"] = [manifest_path, _write(manifest_path, manifest, replace)]
     return report
+
+
+def _library_pack(root: str) -> dict:
+    """An engain.assets_manifest.v1 pack directory, checked before anything is written."""
+    manifest = os.path.abspath(os.path.join(root, "assets.manifest.json"))
+    try:
+        body = json.load(open(manifest, encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise ConstructionError(f"library asset pack {root!r}: no readable assets.manifest.json ({exc})") from exc
+    pack_id = body.get("asset_pack_id") if isinstance(body, dict) else None
+    if body.get("spec_version") != "engain.assets_manifest.v1" or not isinstance(pack_id, str) or not pack_id:
+        raise ConstructionError(f"library asset pack {root!r}: not an engain.assets_manifest.v1 pack with an asset_pack_id")
+    return {"id": pack_id, "root": os.path.abspath(root), "manifest": manifest}

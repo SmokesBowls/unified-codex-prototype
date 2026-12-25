@@ -47,6 +47,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from chapter_index import chapter_folder, read_occurrences  # noqa: E402
+import scope  # noqa: E402  (scene scope: --scope)
 
 MODEL = "qwen3:8b"
 # Qwen3's own settings for non-thinking mode (temperature 0.7, top_p 0.8, presence_penalty 1.5) against the repetition
@@ -352,8 +353,11 @@ def note_md(res: dict, kind: str = "objects") -> str:
 
 
 def settings(a) -> dict:
-    return {"model": a.model, "options": a.options, "chunk": a.chunk, "think": a.think, "prompt_sha": __import__(
+    cfg = {"model": a.model, "options": a.options, "chunk": a.chunk, "think": a.think, "prompt_sha": __import__(
         "hashlib").sha256(PROMPTS[a.kind].encode()).hexdigest()[:12]}
+    if getattr(a, "scope", None):  # a scoped result is never reused for another scope or the whole chapter
+        cfg["scope"] = scope.canonical(a.scope)
+    return cfg
 
 
 def done(base: str, meta: dict, cfg: dict) -> dict | None:
@@ -377,6 +381,9 @@ def process(meta: dict, a, names: dict, cfg: dict) -> tuple[dict, bool]:
         offsets.append(pos)
         pos += len(ln) + 1
     occ = read_occurrences(os.path.join(a.ledger, "chapters", meta["chapter_key"], "occurrences.tsv"))
+    if getattr(a, "scope", None):  # read only the selections (scope.py): same line numbers, offsets and ids
+        occ = scope.keep_occurrences(occ, text, a.scope)
+        text = scope.mask(text, a.scope)
     t = time.time()
     res = run(text, occ, offsets, meta["chapter_key"], a.chunk, a.think, names, PROMPTS[a.kind],
               **({"model": a.model, "options": a.options} if a.kind != "objects" else {}))
@@ -384,6 +391,8 @@ def process(meta: dict, a, names: dict, cfg: dict) -> tuple[dict, bool]:
     res["chapter_number"] = num
     res["source"] = {"path": meta["path"], "sha256": meta["sha256"]}
     res["settings"] = cfg
+    if getattr(a, "scope", None):
+        res["scope"] = scope.describe(a.scope)
     os.makedirs(os.path.dirname(base), exist_ok=True)
     json.dump(res, open(base + ".json.part", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     open(base + ".md", "w", encoding="utf-8").write(note_md(res, a.kind))
@@ -403,7 +412,13 @@ def main(argv=None) -> int:
     ap.add_argument("--model", help="Ollama tag (default: the kind's own, see kind_defaults)")
     ap.add_argument("--option", action="append", default=[], help="name=number over the kind's options")
     ap.add_argument("--vault", default=os.path.join(os.path.dirname(os.path.dirname(HERE)), "codex_vault"))
+    ap.add_argument("--scope", help="read only these selections of the one --chapter: L:C-L:C[,...] (scope.py)")
     a = ap.parse_args(argv)
+    if a.scope:
+        if a.all or len(a.chapter or []) != 1:
+            print("--scope needs exactly one --chapter", file=sys.stderr)
+            return 2
+        a.scope = scope.parse(a.scope)
     model, a.options = kind_defaults(a.kind)
     a.model = a.model or model
     a.options = dict(a.options)

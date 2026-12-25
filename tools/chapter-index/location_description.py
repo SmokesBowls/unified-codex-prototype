@@ -32,6 +32,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import object_pass  # noqa: E402  (model call, verification helpers, resume check)
 from chapter_index import chapter_folder, read_occurrences  # noqa: E402
+import scope  # noqa: E402  (scene scope: --scope)
 
 ASPECTS = ("appearance", "shape_size", "material", "terrain", "vegetation", "water", "light_atmosphere", "structure",
            "surroundings", "spatial")
@@ -64,7 +65,8 @@ Format example (made-up words):
 6 | new place | the old mill"""
 
 
-def context_lines(lines: dict[int, str], anchors: list[int], cap: int = CONTEXT_CAP) -> list[int]:
+def context_lines(lines: dict[int, str], anchors: list[int], cap: int = CONTEXT_CAP,
+                  groups: dict[int, int] | None = None) -> list[int]:
     order = sorted(lines)
     pick, size = [], 0
     neighbours = []
@@ -74,7 +76,8 @@ def context_lines(lines: dict[int, str], anchors: list[int], cap: int = CONTEXT_
             size += len(lines[n])
         i = order.index(n) if n in lines else None
         if i is not None:
-            neighbours += [order[j] for j in (i - 1, i + 1) if 0 <= j < len(order)]
+            neighbours += [order[j] for j in (i - 1, i + 1) if 0 <= j < len(order)
+                           and (groups is None or groups.get(order[j]) == groups.get(n))]  # scoped: same selection
     for n in neighbours:  # the paragraph before and after each anchor, while the cap allows
         if n not in pick and size + len(lines[n]) <= cap:
             pick.append(n)
@@ -98,9 +101,9 @@ def parse(text: str) -> tuple[list[dict], bool, list[str]]:
 
 
 def describe(place: dict, lines: dict[int, str], occ: list[dict], offsets: list[int], key: str, model: str,
-             options: dict) -> dict:
+             options: dict, groups: dict[int, int] | None = None) -> dict:
     anchors = sorted({m["line"] for m in place["mentions"] if m["source"] == "model"})
-    ctx = context_lines(lines, anchors)
+    ctx = context_lines(lines, anchors, groups=groups)
     user = f"Place: {place['surface']} (named on line {', '.join(map(str, anchors))})\n\n" + \
         "\n\n".join(f"[{n}] {lines[n]}" for n in ctx)
     c = object_pass.chat(user, False, PROMPT, model, options)
@@ -134,7 +137,8 @@ def describe(place: dict, lines: dict[int, str], occ: list[dict], offsets: list[
             "call": {k: v for k, v in c.items() if k != "content"}}
 
 
-def run(discovery: dict, chapter_text: list[str], occ: list[dict], key: str, model: str, options: dict) -> dict:
+def run(discovery: dict, chapter_text: list[str], occ: list[dict], key: str, model: str, options: dict,
+        groups: dict[int, int] | None = None) -> dict:
     lines = {i: t for i, t in enumerate(chapter_text, 1) if t.strip() and i > 2}
     offsets, pos = [], 0
     for ln in chapter_text:
@@ -149,7 +153,7 @@ def run(discovery: dict, chapter_text: list[str], occ: list[dict], key: str, mod
                             "reason": "environment material: described with the places around it" if t == "material"
                             else "typed not a place by discovery" if t == "not_place" else f"type {t}"})
             continue
-        places.append(describe(e, lines, occ, offsets, key, model, options))
+        places.append(describe(e, lines, occ, offsets, key, model, options, groups))
     cands = {}
     for p in places:
         for c in p["discovery_candidates"]:
@@ -216,7 +220,9 @@ def main(argv=None) -> int:
     for f in ("--ledger", "--out", "--chapter"):
         ap.add_argument(f, required=True)
     ap.add_argument("--model")
+    ap.add_argument("--scope", help="read only these selections: L:C-L:C[,...] (scope.py); Pass 1 must have the same scope")
     a = ap.parse_args(argv)
+    spans = scope.parse(a.scope) if a.scope else None
     model, options = object_pass.kind_defaults("locations")
     model = a.model or model
     manifest = json.load(open(os.path.join(a.ledger, "manifest.json"), encoding="utf-8"))
@@ -231,17 +237,26 @@ def main(argv=None) -> int:
     if discovery["source"]["sha256"] != meta["sha256"]:
         print("Pass 1 results are for another revision of this chapter: run discovery first", file=sys.stderr)
         return 2
+    if (discovery.get("scope") or {}).get("selections") != (scope.canonical(spans) if spans else None):
+        print("Pass 1 results were made with another scope: run discovery with the same --scope", file=sys.stderr)
+        return 2
     cfg = {"model": model, "options": options, "think": False,
            "prompt_sha": hashlib.sha256(PROMPT.encode()).hexdigest()[:12], "context_cap": CONTEXT_CAP,
            "discovery_sha": hashlib.sha256(raw).hexdigest()[:12]}
+    if spans:  # context_rule: neighbours stay inside their own selection (2026-12-25)
+        cfg.update(scope=scope.canonical(spans), context_rule="within-selection")
     base = os.path.join(a.out, folder, f"{num} location descriptions")
     if object_pass.done(base, meta, cfg):
         print(f"{a.chapter} already described with these settings")
         return 0
     text = open(os.path.join(manifest["source_root"], meta["path"]), encoding="utf-8").read().split("\n")
     occ = read_occurrences(os.path.join(a.ledger, "chapters", a.chapter, "occurrences.tsv"))
+    if spans:  # read only the selections (scope.py): same line numbers, offsets and ids
+        occ, text = scope.keep_occurrences(occ, text, spans), scope.mask(text, spans)
     t = time.time()
-    res = run(discovery, text, occ, a.chapter, model, options)
+    res = run(discovery, text, occ, a.chapter, model, options, scope.selection_of_line(spans) if spans else None)
+    if spans:
+        res["scope"] = scope.describe(spans)
     res.update(seconds_total=round(time.time() - t, 1), chapter_number=num, settings=cfg,
                source={"path": meta["path"], "sha256": meta["sha256"]},
                discovery={"file": os.path.basename(disc_path), "sha256": hashlib.sha256(raw).hexdigest(),

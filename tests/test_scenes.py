@@ -25,15 +25,27 @@ def env(ref, other, structures):
                            "entrances": [{"id": "door", "at": [0, -3], "size": [1, 1], "to": other, "arrive": [0, -1]}]}}
 
 
+def _png(path: str, w: int, h: int) -> None:
+    """A valid w x h transparent RGBA PNG (stdlib only)."""
+    import struct
+    import zlib
+    chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d) & 0xFFFFFFFF)
+    raw = b"".join(b"\x00" + b"\x00" * (4 * w) for _ in range(h))
+    with open(path, "wb") as fh:
+        fh.write(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 6, 0, 0, 0))
+                 + chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b""))
+
+
 class SceneEmitTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp(prefix="codex_scenes_")
         self.pack = os.path.join(self.tmp, "pack")
         os.makedirs(os.path.join(self.pack, "c"))
-        for name in ("wall.png", "c/hero.png"):
-            open(os.path.join(self.pack, name), "wb").write(b"png")
-        json.dump({"frames": {"0": {"frame": {"x": 0, "y": 0, "w": 9, "h": 12}},
-                              "1": {"frame": {"x": 9, "y": 0, "w": 9, "h": 12}}}},
+        open(os.path.join(self.pack, "wall.png"), "wb").write(b"png")
+        _png(os.path.join(self.pack, "c/hero.png"), 18, 12)   # a sheet the Aseprite JSON below describes
+        json.dump({"frames": {"0": {"frame": {"x": 0, "y": 0, "w": 9, "h": 12}, "duration": 100},
+                              "1": {"frame": {"x": 9, "y": 0, "w": 9, "h": 12}, "duration": 100}},
+                   "meta": {"size": {"w": 18, "h": 12}, "frameTags": [{"name": "walk", "from": 0, "to": 1}]}},
                   open(os.path.join(self.pack, "c/hero.json"), "w"))
         wall = {"id": "wall", "kind": "wall", "asset": "temp:wall.png", "at": [2, -4], "size": [4, 2]}
         self.export = {

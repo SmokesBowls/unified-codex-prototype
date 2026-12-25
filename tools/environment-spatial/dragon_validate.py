@@ -31,6 +31,7 @@ import yaml  # noqa: E402
 
 from codex import spatial  # noqa: E402
 from codex import obj_mesh  # noqa: E402
+from codex import sprite_sheet  # noqa: E402
 from codex.construct import ConstructionError, construct_note, image_size  # noqa: E402
 from codex.scenes import _resolve  # noqa: E402
 from codex.evidence import Manuscript  # noqa: E402
@@ -135,7 +136,10 @@ def describe_asset(ref, packs: dict) -> dict:
             w, h = image_size(path)
         except ConstructionError as e:
             return {"ok": False, "errors": [str(e)]}
-        return {"ok": True, "asset": ref, "kind": "sprite_2d", "pixel_size": [w, h], "presentation": "billboard"}
+        out = {"ok": True, "asset": ref, "kind": "sprite_2d", "pixel_size": [w, h], "presentation": "billboard"}
+        if path.lower().endswith(".png"):
+            out["animation"] = _animation(path, packs[pack], pack)
+        return out
     try:
         d = obj_mesh.describe(path, packs[pack], ref)
     except obj_mesh.ObjMeshError as e:
@@ -145,6 +149,24 @@ def describe_asset(ref, packs: dict) -> dict:
              materials={n: {**m, "texture": m["texture"] and f"{pack}:" + os.path.relpath(m["texture"], packs[pack])}
                         for n, m in d["materials"].items()}, presentation="mesh")
     return {"ok": True, **d}
+
+
+def _animation(png: str, root: str, pack: str) -> dict:
+    """A character sheet's animations as the Codex compiles them (codex/sprite_sheet.py), files as <pack>:<path>."""
+    try:
+        d = sprite_sheet.read(png)
+    except (OSError, sprite_sheet.SpriteSheetError) as e:
+        return {"ok": False, "error": str(e).replace(root.rstrip("/") + "/", f"{pack}:")}
+    ref = lambda f: f and f"{pack}:" + os.path.relpath(f["path"], root)
+    out = {"ok": True, "metadata": ref(d["data"]), "ranges": ref(d["ranges"]), "frame_size": d["frame_size"],
+           "frame_count": len(d["frames"]), "anchor_px": d["anchor_px"], "anchor_source": d["anchor_source"],
+           "animations": [{"name": a["name"], "action": a["action"], "facing": a["facing"], "frames": [a["from"], a["to"]],
+                           "direction": a["direction"], "steps": len(a["frames"]), "loop": a["loop"],
+                           "duration_ms": sum(d["frames"][i]["duration_ms"] for i in a["frames"])}
+                          for a in d["animations"]]}
+    if d["needs_tags"]:
+        out["missing"] = d["missing"]
+    return out
 
 
 def _summary(report: dict) -> dict:

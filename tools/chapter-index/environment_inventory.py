@@ -129,7 +129,8 @@ def main(argv=None) -> int:
     res = build(desc, disc)
     res.update(chapter=desc["chapter"], chapter_number=desc["chapter_number"], source=desc["source"],
                inputs={"descriptions_sha256": hashlib.sha256(draw).hexdigest(),
-                       "locations_sha256": hashlib.sha256(lraw).hexdigest()})
+                       "locations_sha256": hashlib.sha256(lraw).hexdigest()},
+               **({"scope": desc["scope"]} if desc.get("scope") else {}))  # a scene-scoped Pass 2 keeps its scope
     base = os.path.join(folder, f"{desc['chapter_number']} environment")
     json.dump(res, open(base + ".json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     open(base + ".md", "w", encoding="utf-8").write(note_md(res))

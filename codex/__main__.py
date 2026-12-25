@@ -6,7 +6,7 @@
   python3 -m codex scenes   <vault> [compile options] --player REF --kit RES_DIR --out-dir DIR
                                                                             EngAIn scene docs + asset pack (codex/scenes.py)
   python3 -m codex construct <vault> --record REF --manuscript-root DIR --engain-root DIR --trixel-root DIR
-                            [--asset-pack NAME=DIR] [--temporary-asset-pack NAME=DIR] [--worldfield-dir DIR [--replace]]              compile a spatial block (codex/construct.py)
+                            [--asset-pack NAME=DIR] [--temporary-asset-pack NAME=DIR] [--player REF] [--worldfield-dir DIR [--replace]]              compile a spatial block (codex/construct.py)
   python3 -m codex legacy   <file.md> [...]                                 read historical @tag entries
 Exit code 1 when validation fails.
 """
@@ -53,6 +53,11 @@ def main(argv=None) -> int:
     p.add_argument("--asset-pack", action="append", default=[], metavar="NAME=DIR",
                    help="asset packs, so kit sprites without a pixel region are measured (as for codex scenes)")
     p.add_argument("--temporary-asset-pack", action="append", default=[], metavar="NAME=DIR")
+    p.add_argument("--library-asset-pack", metavar="DIR",
+                   help="an engain.assets_manifest.v1 pack (the codex scenes output); also write scenes/engain.manifest.json "
+                        "selecting this scene_index.json and that pack, so a game can load this build")
+    p.add_argument("--player", metavar="CHARACTER_REF",
+                   help="stand this character at the first entrance (its art: the codex scenes emit for the same --player)")
     p = sub.add_parser("legacy")
     p.add_argument("files", nargs="+")
     a = ap.parse_args(argv)
@@ -76,7 +81,7 @@ def main(argv=None) -> int:
         try:
             res = construct(a.vault, a.record, manuscript_root=a.manuscript_root, engain_root=a.engain_root,
                             trixel_root=a.trixel_root, worldfield_dir=a.worldfield_dir, replace=a.replace,
-                            asset_packs=packs)
+                            asset_packs=packs, player=a.player, library_pack=a.library_asset_pack)
         except ConstructionError as e:
             print(json.dumps({"ok": False, "errors": [str(e)]}, indent=1, ensure_ascii=False))
             return 1

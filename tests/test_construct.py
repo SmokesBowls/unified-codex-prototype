@@ -52,7 +52,7 @@ class Construct(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
-    def run_with(self, mutate=None, write=False, replace=False, structures=None):
+    def run_with(self, mutate=None, write=False, replace=False, structures=None, player=None, library_pack=None):
         block = copy.deepcopy(BLOCK)
         if mutate:
             mutate(block)
@@ -61,7 +61,8 @@ class Construct(unittest.TestCase):
         with open(os.path.join(self.vault, "Environments", "Env · dunes.md"), "w", encoding="utf-8") as f:
             f.write("---\n" + yaml.safe_dump(note, sort_keys=False, allow_unicode=True) + "---\nbody\n")
         return construct(self.vault, REF, manuscript_root=self.tmp.name, engain_root=ENGAIN, trixel_root=TRIXEL,
-                         worldfield_dir=self.out if write else None, replace=replace)
+                         worldfield_dir=self.out if write else None, replace=replace, player=player,
+                         library_pack=library_pack)
 
     def test_compiles_and_validates_heights_on_worldfields_own_build(self):
         r = self.run_with()
@@ -208,6 +209,72 @@ class Construct(unittest.TestCase):
         for mutate, message in cases:
             with self.subTest(message), self.assertRaisesRegex(ConstructionError, message):
                 self.run_with(mutate)
+
+    def test_the_player_stands_on_the_built_ground_at_the_first_entrance(self):
+        os.makedirs(os.path.join(self.vault, "Characters"))
+        with open(os.path.join(self.vault, "Characters", "Mika.md"), "w", encoding="utf-8") as f:
+            f.write("---\nid: proposed.char.mika\ncategory: character\ntitle: Mika\n---\nbody\n")
+        gate = {"id": "gate", "kind": "gate", "at": [16, 2, 0], "facing_deg": 0, "width_m": 4, "height_m": 3,
+                "to": None, "to_note": "the open dunes", "kit_entrance": None, "basis": "design"}
+        r = self.run_with(lambda b: b.update(entrances=[gate]), write=True, player="proposed.char.mika")
+        self.assertTrue(r["ok"], r["errors"])
+        doc = json.load(open(r["written"]["scene"][0], encoding="utf-8"))
+        (ent,) = doc["entities"]
+        self.assertEqual((ent["entity_id"], ent["type"], ent["name"]), ("char__mika", "player", "Mika"))
+        start = doc["codex"]["player"]
+        from codex.construct import _godot_numbers  # Godot reads every number as a float; the revision must survive
+        self.assertEqual(json.dumps([ent, start]), json.dumps(_godot_numbers([ent, start])))
+        self.assertEqual((start["record_ref"], start["entrance"]), ("proposed.char.mika", "gate"))
+        self.assertTrue(1.5 < start["at"][1] < 2.0, start)  # on the dune (2 m top), one step down its flank
+        # EngAIn's bridge turns this into Godot (16, height + lift, 0).
+        from codex.construct import SPAWN_LIFT_M
+        # One step through the gate (facing 0 = north, -z), where the dune still stands.
+        self.assertEqual([start["at"][0], start["at"][2]], [16.0, -1.0])
+        self.assertEqual(ent["position"], {"x": 16.0, "y": -1.0, "z": -(start["at"][1] + SPAWN_LIFT_M)})
+        # Without --player nothing stands there; a player that is not a character, or no entrance, is refused.
+        self.assertEqual(self.run_with(lambda b: b.update(entrances=[gate]))["scene_id"], r["scene_id"])
+        with self.assertRaises(ConstructionError):
+            self.run_with(lambda b: b.update(entrances=[gate]), player=REF)
+        # Checked against EngAIn's own bridge: the position Godot receives (Main.gd spawns at entity["position"]).
+        import contextlib, io, sys
+        sys.path.insert(0, ENGAIN)
+        from tier2.godotsim.bridge_integration import bridge_entities_for_scene
+        with contextlib.redirect_stdout(io.StringIO()):
+            (godot,) = bridge_entities_for_scene(doc)
+        self.assertEqual(godot["position"], {"x": 16.0, "y": round(start["at"][1] + SPAWN_LIFT_M, 4), "z": -1.0})
+        bare = self.run_with(player="proposed.char.mika")
+        self.assertFalse(bare["ok"])
+        self.assertIn("player: no entrance of this record stands on built ground", bare["errors"])
+
+    def test_a_build_with_a_library_pack_is_a_library_a_game_can_load(self):
+        """2026-12-24 (production stage 15): construct writes the engain.manifest.v1 a game is pointed at, in the
+        shape `codex scenes` writes for its own library: this build's scene_index.json and the named asset pack."""
+        from codex.construct import ConstructionError
+        pack = os.path.join(self.tmp.name, "pack")
+        os.makedirs(pack)
+        with open(os.path.join(pack, "assets.manifest.json"), "w", encoding="utf-8") as fh:
+            json.dump({"spec_version": "engain.assets_manifest.v1", "asset_pack_id": "codex", "entities": {}}, fh)
+        r = self.run_with(write=True, library_pack=pack)
+        path, state = r["written"]["manifest"]
+        self.assertEqual((path, state), (os.path.join(self.out, "scenes", "engain.manifest.json"), "written"))
+        scenes = os.path.join(self.out, "scenes")
+        self.assertEqual(json.load(open(path)), {
+            "spec_version": "engain.manifest.v1", "active": {"scene_library": "constructed", "asset_pack": "codex"},
+            "asset_packs": {"codex": {"root": pack, "manifest": os.path.join(pack, "assets.manifest.json")}},
+            "scene_libraries": {"constructed": {"root": scenes, "index": os.path.join(scenes, "scene_index.json")}}})
+        index = json.load(open(os.path.join(scenes, "scene_index.json")))
+        self.assertEqual([e["file"] for e in index["scenes"]], [r["written"]["scene"][0]])
+        self.assertEqual(self.run_with(write=True, library_pack=pack)["written"]["manifest"][1], "unchanged")
+        # without a pack nothing is written (the repo's own worldfield manifest is maintained by hand)
+        bare = os.path.join(self.tmp.name, "bare")
+        self.out = bare
+        self.assertNotIn("manifest", self.run_with(write=True)["written"])
+        self.assertFalse(os.path.exists(os.path.join(bare, "scenes", "engain.manifest.json")))
+        # a directory that is not an asset pack is refused before anything is written
+        self.out = os.path.join(self.tmp.name, "refused")
+        with self.assertRaisesRegex(ConstructionError, "no readable assets.manifest.json"):
+            self.run_with(write=True, library_pack=os.path.join(self.tmp.name, "vault"))
+        self.assertFalse(os.path.exists(self.out))
 
 
 if __name__ == "__main__":

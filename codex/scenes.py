@@ -27,7 +27,7 @@ import re
 import shutil
 import subprocess
 
-from . import obj_mesh
+from . import obj_mesh, sprite_sheet
 from .compile import ASSET_REF
 
 KINDS = {"ground", "water", "wall", "prop"}
@@ -62,8 +62,8 @@ def _resolve(ref: str, packs: dict, where: str, errors: list) -> str | None:
 
 def _export_aseprite(src: str, out_dir: str, where: str, errors: list) -> str | None:
     """An Aseprite source -> PNG sheet + JSON sidecar in out_dir/aseprite/, exported by the owner's Aseprite CLI
-    (frames left to right, the sidecar _sprite_frames reads). Named by the source's content hash: the same source
-    is exported once, a changed one gets a new file. The asset pack is never written."""
+    (frames left to right, with its tags and slices: the sidecar codex/sprite_sheet.py reads). Named by the source's
+    content hash: the same source is exported once, a changed one gets a new file. The asset pack is never written."""
     exe = shutil.which("aseprite")
     if exe is None:
         errors.append(f"{where}: {src} is an Aseprite source and the aseprite command is not installed; "
@@ -71,11 +71,13 @@ def _export_aseprite(src: str, out_dir: str, where: str, errors: list) -> str | 
         return None
     with open(src, "rb") as fh:
         digest = hashlib.sha256(fh.read()).hexdigest()[:16]
-    stem = os.path.join(os.path.abspath(out_dir), "aseprite", f"{_slug(os.path.basename(src)[:-9])}-{digest}")
+    # "-t": exported with tags and slices (an earlier export of the same source had neither).
+    stem = os.path.join(os.path.abspath(out_dir), "aseprite", f"{_slug(os.path.basename(src)[:-9])}-{digest}-t")
     if not os.path.isfile(stem + ".png"):
         os.makedirs(os.path.dirname(stem), exist_ok=True)
         r = subprocess.run([exe, "-b", src, "--sheet", stem + ".png", "--sheet-type", "horizontal",
-                            "--data", stem + ".json", "--format", "json-hash"], capture_output=True, text=True,
+                            "--data", stem + ".json", "--format", "json-hash", "--list-tags", "--list-slices"],
+                           capture_output=True, text=True,
                            timeout=120)
         if r.returncode != 0 or not os.path.isfile(stem + ".png"):
             errors.append(f"{where}: aseprite could not export {src}: {r.stderr.strip()[-300:]}")
@@ -90,16 +92,21 @@ def _xz(v, where: str, errors: list, name: str) -> list | None:
     return None
 
 
-def _sprite_frames(png: str) -> dict:
-    """Aseprite JSON sidecar (same stem) -> {frames, frame_w, frame_h}; one frame when absent."""
-    side = os.path.splitext(png)[0] + ".json"
-    if not os.path.isfile(side):
+def _sprite_frames(png: str, where: str, errors: list) -> dict:
+    """A character sheet's animations (codex/sprite_sheet.py: its Aseprite JSON, or the owner's ranges file) ->
+    {frames, frame_w, frame_h, animation}; one frame and no animation when the sheet has no metadata at all."""
+    stem = os.path.splitext(png)[0]
+    if not (os.path.isfile(stem + ".json") or os.path.isfile(stem + ".tags.json")):
         return {"frames": 1}
-    frames = list((json.load(open(side, encoding="utf-8")).get("frames") or {}).values())
-    if not frames:
+    try:
+        desc = sprite_sheet.read(png)
+    except (OSError, sprite_sheet.SpriteSheetError) as e:
+        errors.append(f"{where}: {e}")
         return {"frames": 1}
-    f = frames[0]["frame"]
-    return {"frames": len(frames), "frame_w": f["w"], "frame_h": f["h"]}
+    if desc["frame_size"] is None:
+        return {"frames": 1}
+    return {"frames": len(desc["frames"]), "frame_w": desc["frame_size"][0], "frame_h": desc["frame_size"][1],
+            "animation": desc}
 
 
 CAST_SPACING = 2.0   # metres between capsules in a cast row
@@ -173,12 +180,14 @@ def emit_scenes(export: dict, player_ref: str, kit: str, out_dir: str, casts: li
         raise ValueError(f"player {player_ref!r} is not a character record")
     sprite_ref = player["properties"].get("asset_sprite_run") or player["properties"].get("asset_sprite_idle")
     sprite = _resolve(sprite_ref, packs, f"{player_ref}: asset_sprite_run", errors)
+    if sprite and sprite.endswith(".aseprite"):
+        sprite = _export_aseprite(sprite, out_dir, f"{player_ref}: asset_sprite_run", errors)
     player_id = entity_id_of("codex.char", player_ref.rsplit(".", 1)[-1])
     if sprite:
         entities[player_id] = {"mode": "scene", "path": f"{kit}/codex_player.tscn",
                                "codex": {"record_ref": player_ref, "kind": "player", "texture": sprite,
                                          "asset": sprite_ref, "temporary": sprite_ref.split(":", 1)[0] in temporary,
-                                         **_sprite_frames(sprite)}}
+                                         **_sprite_frames(sprite, f"{player_ref}: asset_sprite_run", errors)}}
 
     envs = [r for r in export["records"] if r["category"] == "environment"]
     for env in envs:

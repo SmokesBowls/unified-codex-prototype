@@ -33,7 +33,7 @@ connected_characters: []
 connected_locations: []
 connected_artifacts: []
 connected_factions: []
-asset_sprite_run: temp:characters/keen/keen.png
+asset_sprite_run: temp:characters/tran-zaron/tran-zaron.aseprite
 asset_sprite_run_basis: design
 asset_assignment_status: temporary_test_asset
 asset_assignment_note: 'Stand-in sprite (temporary pack, same as Mika), not Jorik artwork.'

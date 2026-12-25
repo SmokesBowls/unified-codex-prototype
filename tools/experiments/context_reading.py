@@ -17,7 +17,7 @@ not a claim that the variants are one entity, and alias answers are recorded as 
 Results are saved per subject as they finish ('<NNN> context.jsonl'), so a stopped run resumes; '<NNN> context.json'
 and '.md' are written when the chapter is complete. Pass 1, Pass 2 and inventory files are read, never changed.
 
-Usage (repo root; Ollama with qwen3.5:9b):
+Usage (repo root; Ollama, qwen3.5:9b unless --model TAG):
   python3 tools/experiments/context_reading.py --ledger codex_vault/Index/_lexicon_ledger \
       --index experiments/stage2/index --chapter the_ragnarok/highland_giants
 """
@@ -36,6 +36,7 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), "chapter-index"))
 import object_pass  # noqa: E402
 import word_passages as wp  # noqa: E402
+import scope  # noqa: E402  (tools/chapter-index/scope.py: --scope)
 from chapter_index import chapter_folder, read_occurrences  # noqa: E402
 
 PLACE_TYPES = ("structure", "terrain", "region", "ambiguous")
@@ -119,9 +120,17 @@ def group(discovery: dict) -> dict:
 
 
 def read_subject(key: str, subj: dict, lines: list[str], occ: list[dict], places: dict, chapter: str, model: str,
-                 options: dict) -> dict:
+                 options: dict, spans: list | None = None) -> dict:
     hits = wp.phrase_hits(occ, key)
-    ps, _ = wp.passages(lines, [dict(h, i=h["line"] - 1) for h in hits], 12)
+    if spans:  # scoped: passages are built inside each selection, so none reaches into another selection
+        ps = []
+        for sp in spans:
+            mine = [dict(h, i=h["line"] - 1) for h in hits if sp[0] <= h["line"] <= sp[2]]
+            if mine:
+                ps += wp.passages(scope.mask(lines, [sp]), mine, 12)[0]
+        ps.sort(key=lambda p: (p["a"], p["b"]))
+    else:
+        ps, _ = wp.passages(lines, [dict(h, i=h["line"] - 1) for h in hits], 12)
     variants = subj["variants"]
     model_occ = {o for e in variants for m in e["mentions"] if m["source"] == "model" for o in m["occ"]}
     match_occ = {o for e in variants for m in e["mentions"] if m["source"] != "model" for o in m["occ"]}
@@ -249,7 +258,7 @@ def note_md(res: dict) -> str:
     return "\n".join(out) + "\n"
 
 
-def run_chapter(ledger: str, index: str, chapter: str, model: str, options: dict) -> dict:
+def run_chapter(ledger: str, index: str, chapter: str, model: str, options: dict, spans: list | None = None) -> dict:
     manifest = json.load(open(os.path.join(ledger, "manifest.json"), encoding="utf-8"))
     meta = {c["chapter_key"]: c for c in manifest["chapters"]}[chapter]
     folder_name, num = chapter_folder(meta)
@@ -259,6 +268,8 @@ def run_chapter(ledger: str, index: str, chapter: str, model: str, options: dict
     cfg = {"model": model, "options": options, "prompt_sha": hashlib.sha256(PROMPT.encode()).hexdigest()[:12],
            "caps": [CAP_CHARS, CAP_OCC, CAP_FACTS], "discovery_sha": hashlib.sha256(disc_raw).hexdigest()[:12],
            "descriptions_sha": hashlib.sha256(desc_raw).hexdigest()[:12]}
+    if spans:  # a scoped result is never reused for another scope or the whole chapter; passages per selection
+        cfg.update(scope=scope.canonical(spans), context_rule="within-selection")
     base = os.path.join(folder, f"{num} context")
     try:
         old = json.load(open(base + ".json", encoding="utf-8"))
@@ -270,8 +281,13 @@ def run_chapter(ledger: str, index: str, chapter: str, model: str, options: dict
     raw = open(os.path.join(manifest["source_root"], meta["path"]), "rb").read()
     if hashlib.sha256(raw).hexdigest() != meta["sha256"] or disc["source"]["sha256"] != meta["sha256"]:
         raise ValueError("chapter source changed since the ledger or discovery")
+    want = scope.canonical(spans) if spans else None
+    if any((d.get("scope") or {}).get("selections") != want for d in (disc, desc)):
+        raise ValueError("Pass 1 or Pass 2 results were made with another scope: run them with the same --scope")
     lines = raw.decode("utf-8").split("\n")
     occ = read_occurrences(os.path.join(ledger, "chapters", chapter, "occurrences.tsv"))
+    if spans:  # retrieval sees only the selections: occurrences outside are dropped, text outside is blank
+        occ, lines = scope.keep_occurrences(occ, lines, spans), scope.mask(lines, spans)
     places = {p["surface"]: p for p in desc["places"]}
     done = {}
     if os.path.exists(base + ".jsonl"):  # finished subjects of an interrupted run with the same settings
@@ -286,12 +302,13 @@ def run_chapter(ledger: str, index: str, chapter: str, model: str, options: dict
             if key in done:
                 subjects.append(done[key])
                 continue
-            s = read_subject(key, subj, lines, occ, places, chapter, model, options)
+            s = read_subject(key, subj, lines, occ, places, chapter, model, options, spans)
             fh.write(json.dumps({"settings": cfg, "subject": s}, ensure_ascii=False) + "\n")
             fh.flush()
             subjects.append(s)
     res = {"chapter": chapter, "chapter_number": num, "settings": cfg, "source": {"path": meta["path"],
-           "sha256": meta["sha256"]}, "subjects": subjects, "counts": summarize(subjects),
+           "sha256": meta["sha256"]}, **({"scope": scope.describe(spans)} if spans else {}),
+           "subjects": subjects, "counts": summarize(subjects),
            "seconds_this_run": round(time.time() - t, 1)}
     json.dump(res, open(base + ".json.part", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     open(base + ".md", "w", encoding="utf-8").write(note_md(res))
@@ -304,9 +321,12 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     for f in ("--ledger", "--index", "--chapter"):
         ap.add_argument(f, required=True)
+    ap.add_argument("--scope", help="read only these selections: L:C-L:C[,...] (scope.py); Passes 1 and 2 must have the same scope")
+    ap.add_argument("--model", help="Ollama tag (default: the locations kind's own, see object_pass.kind_defaults)")
     a = ap.parse_args(argv)
     model, options = object_pass.kind_defaults("locations")
-    res = run_chapter(a.ledger, a.index, a.chapter, model, options)
+    model = a.model or model
+    res = run_chapter(a.ledger, a.index, a.chapter, model, options, scope.parse(a.scope) if a.scope else None)
     print(json.dumps(res["counts"]))
     return 0
 
