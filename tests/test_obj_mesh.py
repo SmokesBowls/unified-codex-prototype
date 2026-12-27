@@ -125,7 +125,7 @@ class MeshPlacement(unittest.TestCase):
         block = copy.deepcopy(BLOCK)
         block["objects"][0].update(kit_structure="m", presentation=presentation,
                                    dimensions_m={"width": 1, "height": 6, "depth": 1})
-        note = {"id": REF, "category": "environment", "title": "Env · dunes", "spatial": block,
+        note = {"id": REF, "category": "environment", "basis": "design", "title": "Env · dunes", "spatial": block,
                 "structures": [{"id": "m", "kind": "prop", "asset": "trixel:box.obj", "at": [-20, 0], "size": [1, 6]}]}
         import yaml
         open(os.path.join(self.tmp, "vault", "Environments", "dunes.md"), "w").write(

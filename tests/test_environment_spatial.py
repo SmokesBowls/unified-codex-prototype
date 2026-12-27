@@ -129,7 +129,7 @@ VAULT_ARGS = {"manuscript": "/home/mytruelove/Downloads/obsidianburdenNov25",
 
 @unittest.skipUnless(all(os.path.isdir(p) for p in VAULT_ARGS.values()), "manuscript, EngAIn or trixel3.2d not on this machine")
 class VaultRecords(unittest.TestCase):
-    def test_the_four_records_pass(self):
+    def test_the_vault_records_pass(self):
         import contextlib
         import io
         import json
@@ -140,7 +140,7 @@ class VaultRecords(unittest.TestCase):
         report = json.loads(out.getvalue())
         self.assertEqual(code, 0, report)
         self.assertEqual(sorted(os.path.basename(p) for p in report["records"]),
-                         sorted(["Env · Heartpeak.md", "Env · obsidian stairwell.md", "Env · compound_1.md",
+                         sorted(["Env · Book One island coast.md", "Env · Heartpeak.md", "Env · obsidian stairwell.md", "Env · compound_1.md",
                                  "Env · command center (former Overseer's quarters).md"]))
 
 

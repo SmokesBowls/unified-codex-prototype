@@ -120,6 +120,20 @@ class CodexTests(unittest.TestCase):
         self.assertTrue(out["validation"]["ok"])
         self.assertEqual(out["content_sha256"], self.good["content_sha256"])
 
+    def test_an_accessory_is_a_design_record_and_never_a_world_entity(self):
+        v = self.vault()
+        note = os.path.join(v, "Accessories", "Acc · Hood.md")
+        os.makedirs(os.path.dirname(note))
+        with open(note, "w", encoding="utf-8") as fh:
+            fh.write("---\nid: proposed.acc.hood\ncategory: accessory\nbasis: design\n---\n")
+        out = compile_vault(v, self.ms_root)
+        self.assertTrue(out["validation"]["ok"], out["validation"]["errors"][:5])
+        rec = next(r for r in out["records"] if r["record_ref"] == "proposed.acc.hood")
+        self.assertIsNone(rec["entity_id"])
+        self.assertEqual(out["counts"]["object"], self.good["counts"]["object"])
+        edit_prop(note, "basis", "basis: world_fact")
+        self.assertTrue(any("accessory records are design" in e for e in self.errors(v)))
+
     def test_plugin_hidden_folder_is_not_codex_content(self):
         v = self.vault()
         d = os.path.join(v, ".some-plugin", "templates")

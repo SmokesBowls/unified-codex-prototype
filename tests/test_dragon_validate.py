@@ -33,7 +33,8 @@ class DragonValidate(unittest.TestCase):
         self.tmp.cleanup()
 
     def proposal(self, block):
-        return yaml.safe_dump({"id": REF, "category": "environment", "title": "Env · dunes", "spatial": block})
+        return yaml.safe_dump({"id": REF, "category": "environment", "basis": "design",
+                               "title": "Env · dunes", "spatial": block})
 
     def test_a_proposal_outside_the_vault_validates_and_dry_runs_without_writing(self):
         before = _listing(self.tmp.name)
@@ -52,6 +53,25 @@ class DragonValidate(unittest.TestCase):
         with self.assertRaises(ValueError):
             dv.run({"op": "validate_spatial", "record_yaml": "id: x\n"}, self.args)
 
+    def test_a_record_the_vault_compiler_would_refuse_fails_the_check_too(self):
+        good = yaml.safe_load(self.proposal(BLOCK))
+        cases = {"environment records are design (basis: design)": {"basis": None},
+                 "asset assignments are design": {"asset_scene": "temp:x.png"},
+                 "mood: world_fact without evidence": {"mood_basis": "world_fact"}}
+        for expected, change in cases.items():
+            props = {k: v for k, v in {**good, **change}.items() if v is not None}
+            result = dv.run({"op": "validate_spatial", "record_yaml": yaml.safe_dump(props)}, self.args)
+            self.assertFalse(result["ok"], expected)
+            self.assertTrue(any(expected in e for e in result["errors"]), result["errors"])
+
+    def test_a_revision_of_a_saved_record_replaces_it_for_the_check(self):
+        path = os.path.join(self.args.vault, "Environments", "Env · dunes.md")
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("---\n" + self.proposal(BLOCK) + "---\n")
+        for request in ({"record_yaml": self.proposal(BLOCK)}, {"record_ref": REF}):
+            result = dv.run({"op": "validate_spatial", **request}, self.args)
+            self.assertTrue(result["ok"], result["errors"])
+
     def test_capabilities_come_from_the_code(self):
         caps = dv.run({"op": "capabilities"}, self.args)
         self.assertIn("stairs", caps["surface_kinds"])
@@ -60,7 +80,8 @@ class DragonValidate(unittest.TestCase):
     def test_an_unresolved_link_is_reported_like_the_vault_compiler_does(self):
         with open(os.path.join(self.args.vault, "Environments", "Env · tower.md"), "w", encoding="utf-8") as f:
             f.write("---\nid: test.loc.tower#environment\ncategory: environment\ntitle: Env · tower\n---\n")
-        props = {"id": REF, "category": "environment", "title": "Env · dunes", "spatial": BLOCK}
+        props = {"id": REF, "category": "environment", "basis": "design",
+                               "title": "Env · dunes", "spatial": BLOCK}
         missing = dv.run({"op": "validate_spatial", "record_yaml": yaml.safe_dump(
             {**props, "location": "[[Nowhere Tower]]"})}, self.args)
         self.assertFalse(missing["ok"])

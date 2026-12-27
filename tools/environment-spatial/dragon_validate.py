@@ -1,6 +1,7 @@
 """Dry-run validation for an agent's environment proposal: one JSON request on stdin, one JSON report on stdout.
 
-Runs the same code the owner runs: codex.spatial.check_block (the spatial checker), codex.construct.construct_note
+Runs the same code the owner runs: codex.compile.compile_vault (the record rules of `codex validate`),
+codex.spatial.check_block (the spatial checker), codex.construct.construct_note
 with no output folder (the construction compiler: WorldField, Trixel builders and placement maths, all in memory),
 and codex.evidence.Manuscript.verify. Writes nothing. Dragon's adapter (dragon_retrieval.py) runs it in a read-only
 bubblewrap sandbox, so a write would fail even if one were attempted.
@@ -32,6 +33,7 @@ import yaml  # noqa: E402
 from codex import spatial  # noqa: E402
 from codex import obj_mesh  # noqa: E402
 from codex import sprite_sheet  # noqa: E402
+from codex.compile import compile_vault  # noqa: E402
 from codex.construct import ConstructionError, construct_note, image_size  # noqa: E402
 from codex.scenes import _resolve  # noqa: E402
 from codex.evidence import Manuscript  # noqa: E402
@@ -88,6 +90,14 @@ def _link_errors(note: Note, all_notes: list) -> list[str]:
                 elif not t.props.get("category"):
                     errs.append(f"{key}: link [[{link}]] points at a non-record note {t.path}")
     return errs
+
+
+def _record_errors(note: Note, a: argparse.Namespace, packs: dict) -> list[str]:
+    """What `codex validate` would say about this record once it is in the vault. Links are left to _link_errors,
+    which reports the same ones with the field and the fix."""
+    errors = compile_vault(a.vault, a.manuscript_root, packs, proposal=note)["validation"]["errors"]
+    own = [e[len(note.path) + 2:] for e in errors if e.startswith(note.path + ": ")]
+    return [e for e in own if not e.startswith(("unresolved link [[", "link [[", "ambiguous link [["))]
 
 
 def _proposal(request: dict, notes: list) -> Note:
@@ -233,7 +243,7 @@ def run(request: dict, a: argparse.Namespace) -> dict:
         sp = note.props.get("spatial")
         if not isinstance(sp, dict):
             return {"ok": False, "errors": ["the record has no `spatial` mapping"]}
-        errs = _link_errors(note, all_notes) + spatial.check_block(
+        errs = _link_errors(note, all_notes) + _record_errors(note, a, packs) + spatial.check_block(
             sp, note.props, env_ids, Manuscript(os.path.abspath(a.manuscript_root)),
             spatial.load_consumers(a.engain_root, a.trixel_root))
         return {"ok": not errs, "record": note.path, "errors": errs[:MAX_ERRORS],

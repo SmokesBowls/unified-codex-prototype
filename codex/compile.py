@@ -15,7 +15,7 @@ import re
 from . import evidence as ev
 from .model import (BASIS, BLUEPRINTS, CATEGORIES, CONNECTED, ENTITY_CATEGORIES, LINK_FIELDS, RECORD_META, SCOPES,
                     admitted)
-from .notes import LinkIndex, NoteError, links_in, read_vault
+from .notes import LinkIndex, Note, NoteError, links_in, read_vault
 from .sheet import PROFILE_REF_COLUMNS, sheet_properties
 
 CONTRACT = "codex.export.v0-prototype"
@@ -30,10 +30,11 @@ def is_asset_slot(key: str) -> bool:
 
 
 def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: dict | None = None,
-                  temporary_packs: set | None = None) -> dict:
+                  temporary_packs: set | None = None, proposal: Note | None = None) -> dict:
     """asset_packs: {pack name: directory}. Assigned asset references in a registered pack must exist there;
     references to unregistered packs are reported as unverified warnings.
-    temporary_packs: names of registered packs whose assets are stand-ins; uses of them are reported as temporary."""
+    temporary_packs: names of registered packs whose assets are stand-ins; uses of them are reported as temporary.
+    proposal: a note not saved in the vault, compiled as if it were (in place of the record with the same id)."""
     asset_packs = dict(asset_packs or {})
     temporary_packs = set(temporary_packs or ())
     if temporary_packs - set(asset_packs):
@@ -41,6 +42,8 @@ def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: d
     root, resolved_via = ev.resolve_manuscript_root(manuscript_root)
     ms = ev.Manuscript(root)
     notes = read_vault(vault)
+    if proposal is not None:
+        notes = [n for n in notes if n.props.get("id") != proposal.props.get("id")] + [proposal]
     idx = LinkIndex(notes)
     errors, warnings = [], []
     E = lambda n, m: errors.append(f"{n.path}: {m}")
@@ -147,7 +150,7 @@ def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: d
             rec["evidence"]["assertion"] = evs
             assertions.append(rec)
         else:
-            if (cat in BLUEPRINTS or cat in ("environment", "explore_defaults")) and p.get("basis") != "design":
+            if (cat in BLUEPRINTS or cat in ("environment", "explore_defaults", "accessory")) and p.get("basis") != "design":
                 E(n, f"{cat} records are design (basis: design), never world facts")
             if cat == "explore_blueprint" and not p.get("subject"):
                 E(n, "explore_blueprint needs a subject (the record the camera stays on)")

@@ -13,8 +13,10 @@ Three kinds of reference are kept apart:
 """
 
 CATEGORIES = {"character", "location", "object", "faction", "event", "environment", "game_blueprint", "explore_blueprint",
-              "explore_defaults", "assertion"}
+              "explore_defaults", "accessory", "assertion"}
 BLUEPRINTS = {"game_blueprint", "explore_blueprint"}   # design records; they share assets, never own them
+# accessory: a reusable sprite set (asset only). Not an `object`: objects are things the manuscript names, and the
+# reading copy links their names in the text.
 ENTITY_CATEGORIES = {"character", "location", "object", "faction"}   # may later receive an EngAInOS entity id
 BASIS = {"world_fact", "design", "unknown", "registry_structure"}
 # world_fact          stated by the manuscript; must carry verifiable evidence
