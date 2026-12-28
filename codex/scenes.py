@@ -157,7 +157,7 @@ def cast_scene(label: str, refs: list[str], R: dict, player_id: str, player: dic
         "segments": [{"id": f"{sid}.seg_0", "type": "environment",
                       "text": f"Chapter {label} cast: " + ", ".join(r["title"] for r in people), "evidence": []}],
         "entities": [{"entity_id": d["entity_id"], "id": d["entity_id"], "name": d["name"], "type": d["type"],
-                      "position": {"x": d["at"][0], "y": d["at"][1], "z": 0.0},
+                      "position": {"x": d["at"][0], "y": 0.0, "z": d["at"][1]},
                       **({"codex_record_ref": d["codex_record_ref"]} if "codex_record_ref" in d else {})}
                      for d in doc_entities],
         "codex": {"cast_chapter": label, "cast": [r["record_ref"] for r in people], "extent": extent,
@@ -255,9 +255,9 @@ def emit_scenes(export: dict, player_ref: str, kit: str, out_dir: str, casts: li
             "scene_id": sid, "@id": sid, "title": env["title"],
             "segments": [{"id": f"{sid}.seg_0", "type": "environment",
                           "text": f"{env['title']}. " + "; ".join(facts), "evidence": evidence}],
-            # authored positions: EngAIn's bridge reads (x, y, z) with z up, so ground [x, z] -> {x, y: z, z: 0}
+            # EngAIn world axes (y up): a layout point is on the ground, [x, z]
             "entities": [{"entity_id": d["entity_id"], "id": d["entity_id"], "name": d["name"], "type": d["type"],
-                          "position": {"x": d["at"][0], "y": d["at"][1], "z": 0.0}} for d in doc_entities],
+                          "position": {"x": d["at"][0], "y": 0.0, "z": d["at"][1]}} for d in doc_entities],
             "codex": {"record_ref": ref, "location": p.get("location"), "extent": p.get("extent"),
                       "export_sha256": export.get("content_sha256")},
         }

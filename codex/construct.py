@@ -369,9 +369,8 @@ def player_entity(player: dict, start: dict) -> dict:
     """The scene's player, under the entity id codex scenes gives it, so its art comes from that emit's asset pack."""
     pid = entity_id_of("codex.char", player["id"].rsplit(".", 1)[-1])
     x, y, z = start["at"]
-    # EngAIn's bridge gives Godot (x, -z, y) of a doc position (bridge_integration._godot_to_upbge_pos): up is -z.
     return {"entity_id": pid, "id": pid, "name": player.get("title", pid), "type": "player",
-            "position": {"x": x, "y": z, "z": -(y + SPAWN_LIFT_M)}}
+            "position": {"x": x, "y": round(y + SPAWN_LIFT_M, 4), "z": z}}
 
 
 def scene_doc(note, field_doc: dict | None, plan: dict | None, placement: dict, architecture: dict | None,

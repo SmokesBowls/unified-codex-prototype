@@ -72,9 +72,9 @@ class SceneEmitTests(unittest.TestCase):
         self.assertEqual(res["skipped"], ["proposed.loc.empty#environment"])
         doc = json.load(open(os.path.join(self.out, "scenes", "scene.codex_yard.json")))
         by_id = {e["entity_id"]: e for e in doc["entities"]}
-        # ground [x, z] -> EngAIn's z-up authored position {x, y: z, z: 0}
-        self.assertEqual(by_id["yard__wall"]["position"], {"x": 2.0, "y": -4.0, "z": 0.0})
-        self.assertEqual(by_id["char__hero"]["position"], {"x": 0.0, "y": -1.0, "z": 0.0})  # first arrive point
+        # ground [x, z] in EngAIn's world axes, y up
+        self.assertEqual(by_id["yard__wall"]["position"], {"x": 2.0, "y": 0.0, "z": -4.0})
+        self.assertEqual(by_id["char__hero"]["position"], {"x": 0.0, "y": 0.0, "z": -1.0})  # first arrive point
         manifest = json.load(open(os.path.join(self.out, "assets.manifest.json")))
         self.assertEqual(manifest["spec_version"], "engain.assets_manifest.v1")
         wall = manifest["entities"]["yard__wall"]

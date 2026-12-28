@@ -226,22 +226,21 @@ class Construct(unittest.TestCase):
         self.assertEqual(json.dumps([ent, start]), json.dumps(_godot_numbers([ent, start])))
         self.assertEqual((start["record_ref"], start["entrance"]), ("proposed.char.mika", "gate"))
         self.assertTrue(1.5 < start["at"][1] < 2.0, start)  # on the dune (2 m top), one step down its flank
-        # EngAIn's bridge turns this into Godot (16, height + lift, 0).
         from codex.construct import SPAWN_LIFT_M
         # One step through the gate (facing 0 = north, -z), where the dune still stands.
         self.assertEqual([start["at"][0], start["at"][2]], [16.0, -1.0])
-        self.assertEqual(ent["position"], {"x": 16.0, "y": -1.0, "z": -(start["at"][1] + SPAWN_LIFT_M)})
+        self.assertEqual(ent["position"], {"x": 16.0, "y": round(start["at"][1] + SPAWN_LIFT_M, 4), "z": -1.0})
         # Without --player nothing stands there; a player that is not a character, or no entrance, is refused.
         self.assertEqual(self.run_with(lambda b: b.update(entrances=[gate]))["scene_id"], r["scene_id"])
         with self.assertRaises(ConstructionError):
             self.run_with(lambda b: b.update(entrances=[gate]), player=REF)
-        # Checked against EngAIn's own bridge: the position Godot receives (Main.gd spawns at entity["position"]).
+        # Checked against EngAIn's own bridge: the position clients draw at is the declared one, unchanged.
         import contextlib, io, sys
         sys.path.insert(0, ENGAIN)
         from tier2.godotsim.bridge_integration import bridge_entities_for_scene
         with contextlib.redirect_stdout(io.StringIO()):
             (godot,) = bridge_entities_for_scene(doc)
-        self.assertEqual(godot["position"], {"x": 16.0, "y": round(start["at"][1] + SPAWN_LIFT_M, 4), "z": -1.0})
+        self.assertEqual(godot["transform"]["position"], ent["position"])
         bare = self.run_with(player="proposed.char.mika")
         self.assertFalse(bare["ok"])
         self.assertIn("player: no entrance of this record stands on built ground", bare["errors"])
