@@ -14,6 +14,8 @@ and the joints, openings and supports they checked; objects go to Trixel's place
 built surface their placement names. The scene document declares the terrain slot (terrain only), an `architecture`
 block (Trixel's builder inputs + one entity per part) and a `placements` block; EngAInOS builds and applies them at
 runtime and GodotSim collides with the exact solids. Entrances stay pending: no exits are constructed yet.
+A door is an object fitted into an entrance (placement.in_opening) that carries `door`: how it hangs and starts. Its
+values are copied into the scene's `doors` as they are; GodotSim owns and runs the door, nothing here does.
 Every value keeps its basis: strokes say which region and basis they come from, and the source block names the
 record and note hash. Numbers stay design values; evidence stays in the record.
 """
@@ -256,22 +258,29 @@ def sprite_metrics(structure: dict | None, packs: dict | None) -> dict | None:
     return {"kind": "sprite_2d", "pixel_size": [w, h]}
 
 
-def place_objects(note, placement_v1, ground, surfaces: dict, packs: dict | None = None) -> dict:
+def place_objects(note, placement_v1, ground, surfaces: dict, packs: dict | None = None,
+                  cut: set | None = None) -> dict:
     """Hand the record's objects to Trixel's placement maths: on the terrain WorldField built (ground, None when the
     record has none) or on a built surface Trixel's builders made (surfaces: part id -> SurfaceGround).
 
     Positions are the record's metric design values. An object stands on what its placement.on names (a terrain
-    region or a built surface) or rests on another object (on_object); anything else waits. A kit structure with a
+    region or a built surface), rests on another object (on_object) or is fitted into an entrance (in_opening) that
+    Trixel cut in a wall (cut: those entrances' ids); anything else waits. A kit structure with a
     pixel region (or a measured sprite) is a 2D sprite of that size; anything else is its declared box.
     """
     sp, kit = note.props["spatial"], {s.get("id"): s for s in note.props.get("structures") or []}
     regions = {r["id"] for r in (sp.get("terrain") or {}).get("regions") or []}
+    openings = {e["id"]: {k: e[k] for k in ENTRANCE_FIELDS[1:]} for e in sp.get("entrances") or [] if e["id"] in (cut or ())}
     ready, pending = [], []
     for o in sp.get("objects") or []:
         p = o["placement"]
+        hole = p.get("in_opening")
+        if hole is not None and hole not in openings:
+            raise ConstructionError(f"{note.path}: object {o['id']!r}: entrance {hole!r} is not an opening cut in a "
+                                    f"wall, so nothing can be fitted into it")
         on = p.get("on")
         stands = on in surfaces or (ground is not None and (on is None or on in regions))
-        if not stands and p.get("on_object") is None:
+        if not stands and hole is None and p.get("on_object") is None:
             pending.append(o["id"])
             continue
         asset = sprite_metrics(kit.get(o.get("kit_structure")), packs)
@@ -279,10 +288,10 @@ def place_objects(note, placement_v1, ground, surfaces: dict, packs: dict | None
             raise ConstructionError(f"{note.path}: object {o['id']!r}: its asset is a 3D mesh, so presentation.type "
                                     f"must be mesh (billboard is for 2D sprites)")
         ready.append({**{k: o[k] for k in ("id", "dimensions_m", "anchor", "position_xz", "placement",
-                                           "presentation", "collision")}, "asset": asset})
+                                           "presentation", "collision") if k in o}, "asset": asset})
     ready.sort(key=lambda o: o["placement"].get("on_object") is not None)  # supporters before what rests on them
     try:
-        result = placement_v1.place(ground, ready, surfaces=surfaces) if ready else \
+        result = placement_v1.place(ground, ready, surfaces=surfaces, openings=openings) if ready else \
             {"contract": placement_v1.CONTRACT, "ok": True, "placements": [], "violations": []}
     except placement_v1.PlacementError as e:
         raise ConstructionError(f"{note.path}: Trixel refuses the placements: {e}") from e
@@ -385,7 +394,10 @@ def scene_doc(note, field_doc: dict | None, plan: dict | None, placement: dict, 
                for k in ("surfaces", "volumes", "objects")}
     # Entrances are built (cut as openings or reported as portals); travel through them is the kit's exits, not yet
     # constructed scenes'.
-    pending["entrances"] = [e["id"] for e in sp.get("entrances") or []]
+    # A door into nowhere else is complete: nothing about it waits.
+    doors = {o["id"]: o["door"] for o in sp.get("objects") or [] if o.get("door") and o["id"] in placed}
+    shut = {o["placement"]["in_opening"] for o in placement["requested"] if o["id"] in doors}
+    pending["entrances"] = [e["id"] for e in sp.get("entrances") or [] if e["id"] not in shut or e.get("to")]
     block = placement_block(note, stem, placement, terrain=terrain, architecture=architecture is not None)
     constructed = (["terrain"] if terrain else []) + (["architecture"] if architecture else []) + \
         (["objects"] if block else [])
@@ -412,6 +424,8 @@ def scene_doc(note, field_doc: dict | None, plan: dict | None, placement: dict, 
         doc["architecture"] = architecture_block(note, stem, architecture, terrain=terrain)
     if block:
         doc["placements"] = block
+    if doors:
+        doc["doors"] = _godot_numbers(doors)
     return doc
 
 
@@ -454,11 +468,12 @@ def construct(vault: str, record_ref: str, *, manuscript_root: str, engain_root:
 
 def construct_note(note, env_ids: set, *, manuscript_root: str, engain_root: str, trixel_root: str,
                    worldfield_dir: str | None = None, replace: bool = False, asset_packs: dict | None = None,
-                   player: dict | None = None, library_pack: str | None = None) -> dict:
+                   player: dict | None = None, library_pack: str | None = None, documents: bool = False) -> dict:
     """Compile one record that need not be in the vault (a proposal); env_ids are the ids its entrances may target.
     Writes only when worldfield_dir is given. library_pack: the directory of an engain.assets_manifest.v1 pack (the
     one `codex scenes` emits); with it, the scenes directory also gets an engain.manifest.v1 selecting its own
-    scene_index.json and that pack, as `codex scenes` writes for its library, so a game can be pointed at it."""
+    scene_index.json and that pack, as `codex scenes` writes for its library, so a game can be pointed at it.
+    documents: also return the scene (and terrain field) itself, for a caller that writes nothing here."""
     record_ref = note.props.get("id")
     pack = _library_pack(library_pack) if library_pack is not None else None
     sp = note.props.get("spatial")
@@ -487,7 +502,8 @@ def construct_note(note, env_ids: set, *, manuscript_root: str, engain_root: str
     if field_doc is None and architecture is None:
         errors.append(f"construction {sp['construction']!r} declares no surfaces or volumes to build")
     surfaces = builders.surface_grounds(architecture["solids"]) if architecture else {}
-    placement = place_objects(note, placement_v1, ground, surfaces, asset_packs)
+    cut = {o["entrance"] for o in architecture["openings"]} if architecture else set()
+    placement = place_objects(note, placement_v1, ground, surfaces, asset_packs, cut)
     if architecture:  # objects may stand on architecture, never inside it
         conflicts = builders.object_conflicts(architecture["solids"], placement["placements"])
         placement["violations"] += conflicts
@@ -502,7 +518,9 @@ def construct_note(note, env_ids: set, *, manuscript_root: str, engain_root: str
             errors.append("player: no entrance of this record stands on built ground")
     doc = scene_doc(note, field_doc, plan, placement, architecture, (player, start) if start else None)
     report.update(ok=not errors, scene_id=doc["scene_id"], errors=errors, pending=doc["codex"]["pending"],
-                  placement=placement, architecture=architecture)
+                  placement=placement, architecture=architecture, doors=doc.get("doors") or {})
+    if documents:
+        report.update(scene=doc, field=field_doc)
     if errors or worldfield_dir is None:
         return report
     scene_path = os.path.abspath(os.path.join(worldfield_dir, "scenes", doc["scene_id"] + ".json"))

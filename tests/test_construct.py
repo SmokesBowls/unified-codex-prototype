@@ -41,6 +41,20 @@ WALL = {"id": "yard_wall", "kind": "wall", "surface": "rock", "at": [-20, 1.5, -
         "size_m": {"width": 8, "depth": 0.5, "height": 3}, "basis": "design"}
 
 
+def with_door(block):
+    """A hollow hut round the crate, with a door in its south wall."""
+    block["construction_limits"] = dict(LIMITS)
+    block["volumes"] = [{"id": "hut", "kind": "enclosure", "surface": "rock", "at": [-20, 1.5, 0],
+                         "size_m": {"width": 6, "depth": 6, "height": 3}, "basis": "design"}]
+    block["entrances"] = [{"id": "hut_door", "kind": "door", "at": [-20, 0, 3], "facing_deg": 0, "width_m": 1.2, "height_m": 2.2,
+                           "to": None, "to_note": "inside the hut", "basis": "design"}]
+    block["objects"].append({
+        "id": "leaf", "kit_structure": None, "dimensions_m": {"width": 1.2, "height": 2.2, "depth": 0.12}, "anchor": "bottom_center",
+        "placement": {"mode": "fixed", "in_opening": "hut_door", "clearance_m": 0}, "presentation": {"type": "mesh"},
+        "collision": {"shape": "box"}, "door": {"hinge": "left", "swing": "both", "frame_m": 0.075, "state": "closed"},
+        "basis": "design"})
+
+
 @unittest.skipUnless(os.path.isdir(ENGAIN) and os.path.isdir(TRIXEL), "EngAIn or trixel3.2d not on this machine")
 class Construct(unittest.TestCase):
     def setUp(self):
@@ -74,6 +88,47 @@ class Construct(unittest.TestCase):
         self.assertTrue(r["placement"]["ok"], r["placement"]["violations"])
         self.assertEqual(crate["anchor_position"], [-20.0, 0.0, 0.0])
         self.assertEqual(crate["support"]["foundation_depth_m"], 0.0)
+
+    def test_a_door_is_copied_from_the_record_and_fitted_into_its_opening(self):
+        r = self.run_with(with_door, write=True)
+        self.assertTrue(r["ok"], r["errors"])
+        scene = json.load(open(r["written"]["scene"][0], encoding="utf-8"))
+        self.assertEqual(scene["doors"], {"leaf": {"hinge": "left", "swing": "both", "frame_m": 0.075, "state": "closed"}})
+        (leaf,) = [o for o in scene["placements"]["objects"] if o["id"] == "leaf"]
+        self.assertNotIn("position_xz", leaf)
+        self.assertEqual(leaf["placement"], {"mode": "fixed", "in_opening": "hut_door", "clearance_m": 0.0})
+        (placed,) = [p for p in r["placement"]["placements"] if p["id"] == "leaf"]
+        self.assertEqual((placed["anchor_position"], placed["support"]["kind"]), ([-20.0, 0.0, 3.0], "opening"))
+        self.assertEqual(r["pending"], {})  # it leads nowhere else, so nothing about it waits
+        self.assertNotIn("doors", json.load(open(self.run_with(write=True, replace=True)["written"]["scene"][0])))
+
+    def test_a_door_that_cannot_work_is_refused(self):
+        def leaf(**change):
+            def mutate(b):
+                with_door(b)
+                b["objects"][-1].update(change)
+            return mutate
+        door = {"hinge": "left", "swing": "both", "frame_m": 0.075, "state": "closed"}
+
+        def outside(b):
+            with_door(b)
+            b["entrances"][0]["at"] = [-20, 0, 6]
+
+        def two(b):
+            with_door(b)
+            b["objects"].append({**b["objects"][-1], "id": "leaf_2"})
+        for mutate, why in ((leaf(door={**door, "hinge": "top"}), "door must be exactly"),
+                            (leaf(door={**door, "locked": True}), "door must be exactly"),
+                            (leaf(door={**door, "frame_m": 0.4}), "frame_m must be"),
+                            (leaf(collision={"shape": "none"}), "collision shape box"),
+                            (leaf(position_xz=[-20, 3]), "takes its place"),
+                            (leaf(placement={"mode": "fixed", "in_opening": "gone", "clearance_m": 0}), "not an entrance id"),
+                            (leaf(placement=BLOCK["objects"][0]["placement"], position_xz=[-20, 3]), "fitted with placement.in_opening"),
+                            (two, "already holds the door"), (outside, "not an opening cut")):
+            with self.assertRaisesRegex(ConstructionError, why):
+                self.run_with(mutate)
+        small = self.run_with(leaf(dimensions_m={"width": 1.0, "height": 2.2, "depth": 0.1}))
+        self.assertIn("the opening is 1.2 m", " ".join(small["errors"]))
 
     def test_a_sprite_region_must_lie_inside_its_image(self):
         from codex.construct import ConstructionError, sprite_metrics

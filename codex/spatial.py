@@ -24,6 +24,13 @@ PLACEMENT_MODES = {"upright", "surface_aligned", "embedded", "fixed"}
 PRESENTATION = {"billboard", "mesh"}
 PRESENTATION_FIT = {"uniform", "stretch"}   # uniform (default) keeps the artwork's proportions; stretch is explicit
 COLLISION = {"box", "cylinder", "none"}
+# A door leaf: an object fitted into an entrance, with how it hangs. GodotSim's own terms (tier2/godotsim/doors.py), which
+# runs the door; the record only says what it is.
+OPENING_KEYS = {"mode", "in_opening", "clearance_m"}
+DOOR_HINGE = {"left", "right"}
+DOOR_SWING = {"front", "back", "both"}
+DOOR_STATE = {"closed", "open"}
+DOOR_KEYS = {"hinge", "swing", "frame_m", "state"}
 ENTRANCE_KINDS = {"archway", "door", "gate", "fold", "opening"}
 FIT = {"exact", "substitute", "missing"}
 # Topologist PGT_ARTIFACT_v0.1: RCC-8 QSLINK + OLINK, plus the two links construction needs.
@@ -208,20 +215,29 @@ def check_block(sp: dict, kit: dict, env_ids: set, ms: Manuscript, consumers: di
             E(f"{L}: dimensions_m needs positive width, height, depth")
         if o.get("anchor") not in ANCHORS:
             E(f"{L}: anchor must be one of {sorted(ANCHORS)}")
-        inside(o.get("position_xz"), L, needs_y=False)
         p = o.get("placement") or {}
+        fitted = p.get("in_opening") is not None
+        if fitted:
+            if set(p) != OPENING_KEYS or p["mode"] != "fixed" or o.get("anchor") != "bottom_center" or "position_xz" in o:
+                E(f"{L}: a part in an opening takes its place and facing from the entrance: anchor bottom_center, no "
+                  f"position_xz, and placement exactly {{mode: fixed, in_opening: <entrance id>, clearance_m: 0}}")
+        else:
+            inside(o.get("position_xz"), L, needs_y=False)
         if p.get("mode") not in PLACEMENT_MODES:
             E(f"{L}: placement.mode must be one of {sorted(PLACEMENT_MODES)}")
-        if not isinstance(p.get("ground_snap"), bool):
+        if not fitted and not isinstance(p.get("ground_snap"), bool):
             E(f"{L}: placement.ground_snap must be true or false")
-        if not _num(p.get("rotation_y_deg")) or not _num(p.get("clearance_m")) or p["clearance_m"] < 0:
+        if fitted:
+            if p.get("clearance_m") != 0:
+                E(f"{L}: placement.clearance_m is 0 for a part in an opening")
+        elif not _num(p.get("rotation_y_deg")) or not _num(p.get("clearance_m")) or p["clearance_m"] < 0:
             E(f"{L}: placement needs rotation_y_deg and clearance_m >= 0")
-        if not (_num(p.get("max_slope_deg")) and 0 <= p["max_slope_deg"] < 90):
+        if not fitted and not (_num(p.get("max_slope_deg")) and 0 <= p["max_slope_deg"] < 90):
             E(f"{L}: placement.max_slope_deg must be 0..90")
         on = p.get("on")
         if on is not None and ids.get(on) not in ("terrain.regions", "surfaces"):
             E(f"{L}: placement.on {on!r} is not a region or surface id")
-        if p.get("on_object") is not None and (on is not None or p["ground_snap"] is not False):
+        if p.get("on_object") is not None and (on is not None or p.get("ground_snap") is not False):
             E(f"{L}: placement.on_object rests on another object: no 'on' and ground_snap false")
         pres = o.get("presentation") or {}
         if pres.get("type") not in PRESENTATION:
@@ -232,6 +248,16 @@ def check_block(sp: dict, kit: dict, env_ids: set, ms: Manuscript, consumers: di
             E(f"{L}: presentation.height_m (the drawn height) must be a positive number, and only with fit uniform")
         if (o.get("collision") or {}).get("shape") not in COLLISION:
             E(f"{L}: collision.shape must be one of {sorted(COLLISION)}")
+        door = o.get("door")
+        if door is not None:
+            if not isinstance(door, dict) or set(door) != DOOR_KEYS or door["hinge"] not in DOOR_HINGE \
+                    or door["swing"] not in DOOR_SWING or door["state"] not in DOOR_STATE:
+                E(f"{L}: door must be exactly hinge {sorted(DOOR_HINGE)}, swing {sorted(DOOR_SWING)}, frame_m and "
+                  f"state {sorted(DOOR_STATE)}")
+            elif not _num(door["frame_m"]) or not _num(d.get("width")) or not 0 <= door["frame_m"] < d["width"] / 4:
+                E(f"{L}: door.frame_m must be from 0 to less than a quarter of the leaf's width")
+            if not fitted or (o.get("collision") or {}).get("shape") != "box":
+                E(f"{L}: a door is fitted with placement.in_opening and has collision shape box")
         if o.get("surface") is not None:
             surface_ok(o["surface"], L)
         claim(o, L)
@@ -254,7 +280,13 @@ def check_block(sp: dict, kit: dict, env_ids: set, ms: Manuscript, consumers: di
             E(f"{L}: kit_entrance {e['kit_entrance']!r} is not in this record's entrances")
         claim(e, L)
 
+    filled: dict[str, str] = {}
     for o in sp.get("objects") or []:
+        hole = (o.get("placement") or {}).get("in_opening")
+        if hole is not None and ids.get(hole) != "entrances":
+            E(f"objects.{o.get('id')}.placement.in_opening: {hole!r} is not an entrance id")
+        elif hole is not None and o.get("door") is not None and filled.setdefault(hole, o.get("id")) != o.get("id"):
+            E(f"objects.{o.get('id')}: {hole!r} already holds the door {filled[hole]!r}")
         under = (o.get("placement") or {}).get("on_object")
         if under is not None and (ids.get(under) != "objects" or under == o.get("id")):
             E(f"objects.{o.get('id')}.placement.on_object: {under!r} is not another object id")

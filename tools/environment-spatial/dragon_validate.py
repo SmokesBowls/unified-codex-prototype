@@ -14,6 +14,8 @@ Requests:
   {"op": "capabilities"}
   {"op": "validate_spatial", "record_yaml": "<record front matter as YAML>"}   or  "record_ref": "<record id>"
   {"op": "construct_dry_run", "record_yaml": "..."}                             or  "record_ref": "..."
+  {"op": "construct_scene", "record_yaml": "...", "player": "<character id>"?}   the dry run, plus the scene and field
+                                                                                 documents it would write (for a test view)
   {"op": "verify_evidence", "refs": ["<file>@<sha256>#L<n>[-<m>]", ...]}
 A proposal must carry `id`, `category: environment` and a `spatial` mapping; it is validated against the vault's
 real environment ids (so its entrances may target existing records), never written into it.
@@ -43,6 +45,9 @@ MAX_ERRORS = 80
 MAX_REFS = 60
 # Documented, not computed: what the builders and runtime cannot do yet (dragon_instructions/reference/construction.md).
 KNOWN_LIMITS = [
+    "a working door is an object with `door: {hinge, swing, frame_m, state}`, collision box, no position_xz, and placement "
+    "{mode: fixed, in_opening: <entrance id>, clearance_m: 0}; the entrance must be in an enclosure's wall or a wall volume, and the leaf as "
+    "wide and high as it (at most 0.05 m less). GodotSim runs it: E opens and closes it, and it never changes scenes",
     "no step-up: a walker climbs only risers lower than its radius (0.5 m default); keep max_riser_m <= 0.35",
     "discrete contacts: fast movers can pass a wall thinner than wall_thickness_m",
     "at most one opening per wall face",
@@ -181,7 +186,7 @@ def _animation(png: str, root: str, pack: str) -> dict:
 
 def _summary(report: dict) -> dict:
     arch, place = report.get("architecture") or {}, report.get("placement") or {}
-    out = {"ok": report.get("ok"), "construction": report.get("construction"), "scene_id": report.get("scene_id"),
+    out = {"ok": report.get("ok"), "doors": report.get("doors") or {}, "construction": report.get("construction"), "scene_id": report.get("scene_id"),
            "errors": (report.get("errors") or [])[:MAX_ERRORS], "pending": report.get("pending")}
     if arch:
         out["architecture"] = {
@@ -215,6 +220,8 @@ def run(request: dict, a: argparse.Namespace) -> dict:
                 "anchors": sorted(spatial.ANCHORS), "placement_modes": sorted(spatial.PLACEMENT_MODES),
                 "presentation": sorted(spatial.PRESENTATION), "presentation_fit": sorted(spatial.PRESENTATION_FIT),
                 "collision": sorted(spatial.COLLISION),
+                "door": {"hinge": sorted(spatial.DOOR_HINGE), "swing": sorted(spatial.DOOR_SWING),
+                         "state": sorted(spatial.DOOR_STATE), "frame_m": "0 to less than a quarter of the leaf's width"},
                 "surface_classes": sorted(spatial.SURFACE_CLASSES), "materials_fit": sorted(spatial.FIT),
                 "relations": sorted(spatial.RELATIONS), "construction_limit_keys": sorted(spatial.LIMIT_KEYS),
                 "measurement_bases": sorted(consumers["bases"]), "terrain_profiles": sorted(consumers["profiles"]),
@@ -233,7 +240,7 @@ def run(request: dict, a: argparse.Namespace) -> dict:
                          **({"text": ms.text(ref)} if status == "ok" else {})})
         return {"ok": all(r["status"] == "ok" for r in rows), "refs": rows,
                 **({"truncated_to": MAX_REFS} if len(refs) > MAX_REFS else {})}
-    if op not in ("validate_spatial", "construct_dry_run"):
+    if op not in ("validate_spatial", "construct_dry_run", "construct_scene"):
         raise ValueError(f"unknown op {op!r}")
     all_notes = read_vault(a.vault)
     notes = [n for n in all_notes if n.props.get("category") == "environment"]
@@ -248,12 +255,18 @@ def run(request: dict, a: argparse.Namespace) -> dict:
             spatial.load_consumers(a.engain_root, a.trixel_root))
         return {"ok": not errs, "record": note.path, "errors": errs[:MAX_ERRORS],
                 "gaps": [f"{g.get('consumer')}: {g.get('missing')}" for g in sp.get("construction_gaps") or []]}
+    player = next((n.props for n in all_notes if n.props.get("category") == "character"
+                   and n.props.get("id") == request.get("player")), None)
+    if request.get("player") is not None and player is None:
+        raise ValueError(f"player {request['player']!r} is not a character record")
     try:
         report = construct_note(note, env_ids, manuscript_root=a.manuscript_root, engain_root=a.engain_root,
-                                trixel_root=a.trixel_root, worldfield_dir=None, asset_packs=packs or None)
+                                trixel_root=a.trixel_root, worldfield_dir=None, asset_packs=packs or None,
+                                player=player, documents=op == "construct_scene")
     except ConstructionError as exc:
         return {"ok": False, "record": note.path, "errors": [str(exc)]}
-    return {"record": note.path, "dry_run": True, **_summary(report)}
+    return {"record": note.path, "dry_run": True, **_summary(report),
+            **({k: report[k] for k in ("scene", "field")} if op == "construct_scene" and report.get("ok") else {})}
 
 
 def main(argv=None) -> int:
